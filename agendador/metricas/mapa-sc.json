@@ -1,6 +1,46 @@
 {
- "conferido": "2026-11-28T13:37:02+00:00",
+ "conferido": "2026-11-28T16:02:26+00:00",
  "reels": [
+  {
+   "id": "17970168321236892",
+   "quando": "2026-11-28T15:50:00+0000",
+   "legenda": "Bom Jesus do Oeste: a cidade que nasceu de uma serraria entre araucárias #CatarinenseNoMapa #BomJesusDoOeste #SantaCatar",
+   "link": "https://www.instagram.com/reel/DgSnPdhtnB9/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18110790623561642",
+   "quando": "2026-11-28T15:46:54+0000",
+   "legenda": "Rio do Sul recebe os Jogos Abertos de SC #CatarinenseNoMapa #RioDoSul #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgSm6Soiu2e/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18401051179161880",
+   "quando": "2026-11-28T13:40:52+0000",
+   "legenda": "Guaramirim: da trilha do Peabiru ao arroz e à banana #CatarinenseNoMapa #Guaramirim #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgSYg9QhVBv/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 10,
+   "comentarios_top": [
+    "Canoinhas",
+    "Antônio carlos",
+    "Antônio carlos",
+    "Antônio carlos",
+    "Antônio carlos",
+    "Antônio carlos",
+    "Antônio carlos",
+    "Antônio carlos"
+   ],
+   "comentarios_lidos": 10,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18135950269834107",
    "quando": "2026-11-28T11:33:51+0000",
@@ -8,8 +48,7 @@
    "link": "https://www.instagram.com/reel/DgSJ9cwz9DP/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 1
   },
   {
    "id": "17980052637149046",
@@ -17,7 +56,7 @@
    "legenda": "Lajeado Grande, uma das menores de SC #CatarinenseNoMapa #LajeadoGrande #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgR9jkLjbIt/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 5,
    "comentarios_top": [
     "Santo amaro da Imperatriz",
@@ -45,7 +84,14 @@
    "link": "https://www.instagram.com/reel/DgRkuZ7Behu/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0
+   "comentarios": 3,
+   "comentarios_top": [
+    "FRAIBURGO VENCEU!!!!",
+    "Finalmente",
+    "AEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18365750350247883",
@@ -114,7 +160,7 @@
    "legenda": "Santa Rosa de Lima: capital nacional das abelhas sem ferrão #CatarinenseNoMapa #SantaRosaDeLima #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgQihfNBxxj/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 16,
    "comentarios_top": [
     "Faz Fraiburgo, sou um dos únicos que comenta",
@@ -204,7 +250,7 @@
    "legenda": "Coronel Martins: a cidade que nasceu de uma fazenda de pedra branca #CatarinenseNoMapa #CoronelMartins #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgP0TvBhW0B/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 35,
    "comentarios_top": [
     "Formosa do sul",
@@ -345,7 +391,7 @@
    "legenda": "Biguaçu_ já foi a capital de Santa Catarina #CatarinenseNoMapa #Biguaçu #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgOTSPHDsAx/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 2,
    "comentarios_top": [
     "Rio negrinho",
@@ -436,13 +482,7 @@
    "link": "https://www.instagram.com/reel/DgKLfAigpmH/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Timbó",
-    "FRAIBURGOOOOOOO TE IMPLOROOOOOOOOOO"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "18004712685008449",
@@ -493,13 +533,7 @@
    "link": "https://www.instagram.com/reel/DgG8HOgFEwY/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 2,
-   "comentarios_top": [
-    "FAZ DE FRAIBURGO!!!!!!",
-    "Timbó"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "18361828534170607",
@@ -508,33 +542,6 @@
    "link": "https://www.instagram.com/reel/DgGgkg_ONag/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 2
-  },
-  {
-   "id": "18106515692201462",
-   "quando": "2026-11-22T20:56:36+0000",
-   "legenda": "Jaraguá do Sul: a casa da WEG, que faturou R$ 40,8 bi em 2025 #CatarinenseNoMapa #JaraguádoSul #SC",
-   "link": "https://www.instagram.com/reel/DgDtoapuA9B/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 2
-  },
-  {
-   "id": "18026202617944079",
-   "quando": "2026-11-22T09:34:13+0000",
-   "legenda": "Palhoça: a única Reserva Mundial de Surfe do Brasil #CatarinenseNoMapa #Palhoça #SC",
-   "link": "https://www.instagram.com/reel/DgCfh9JOpRM/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1
-  },
-  {
-   "id": "17984492913137883",
-   "quando": "2026-11-21T19:29:59+0000",
-   "legenda": "Itajaí: Capital Nacional da Pesca por lei e regata volta em 2027 #CatarinenseNoMapa #Itajaí #SC",
-   "link": "https://www.instagram.com/reel/DgA-5NYOS6a/",
-   "tipo": "REELS",
-   "curtidas": 4,
    "comentarios": 2
   }
  ]

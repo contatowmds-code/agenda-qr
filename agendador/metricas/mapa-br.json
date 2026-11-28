@@ -1,5 +1,5 @@
 {
- "conferido": "2026-11-28T13:37:02+00:00",
+ "conferido": "2026-11-28T16:02:26+00:00",
  "reels": [
   {
    "id": "18120007754113355",
@@ -7,9 +7,15 @@
    "legenda": "Araguainha: a cidade que vive dentro de uma cratera de meteoro #BrasilNoMapa #Araguainha #MatoGrosso",
    "link": "https://www.instagram.com/reel/DgSXgZWTnx2/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Sinop",
+    "São Jerônimo da serra pr"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18062668049589118",
@@ -18,12 +24,13 @@
    "link": "https://www.instagram.com/reel/DgSLwIRiq0A/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 1,
+   "comentarios": 2,
    "comentarios_top": [
+    "Mapa",
     "@lanciane_oliver 👏"
    ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18120908840603299",
@@ -118,7 +125,7 @@
    "legenda": "Fortaleza_ a 4ª maior cidade do Brasil #BrasilNoMapa #Fortaleza #Ceará",
    "link": "https://www.instagram.com/reel/DgOQYvsEnSn/",
    "tipo": "REELS",
-   "curtidas": 409,
+   "curtidas": 413,
    "comentarios": 18,
    "comentarios_top": [
     "A mais rica do Nordeste",

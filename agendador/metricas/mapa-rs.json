@@ -1,6 +1,30 @@
 {
- "conferido": "2026-11-28T13:37:02+00:00",
+ "conferido": "2026-11-28T16:02:26+00:00",
  "reels": [
+  {
+   "id": "18102515369391903",
+   "quando": "2026-11-28T15:17:45+0000",
+   "legenda": "Engenho Velho, a 4ª menor do RS_ o nome vem de uma serraria! #GaúchoNoMapa #EngenhoVelho #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgSjnYvoZ4u/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "São Sepé"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "17958233718315400",
+   "quando": "2026-11-28T14:51:04+0000",
+   "legenda": "Cerro Grande do Sul: nome de parede de pedra #GaúchoNoMapa #CerroGrandeDoSul #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgSgfshyEvo/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17934756711165117",
    "quando": "2026-11-28T09:16:05+0000",
@@ -9,7 +33,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "São Borja 🔥"
    ],
@@ -106,7 +129,7 @@
    "legenda": "Lajeado_ obra de R$ 22,5 mi, Fruki e o atleta Marcel Stürmer! #GaúchoNoMapa #Lajeado #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgPU6RYM-PR/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 2,
    "comentarios_top": [
     "Caxias do Sul RS",
@@ -449,24 +472,6 @@
    "link": "https://www.instagram.com/reel/Df5a-fXKm0W/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 0
-  },
-  {
-   "id": "17975417583172902",
-   "quando": "2026-11-18T17:25:17+0000",
-   "legenda": "São Sepé: o fogo que arde há mais de 200 anos. Qual vem agora? 👇 #SãoSepé #RS",
-   "link": "https://www.instagram.com/reel/Df5CRQkyCLC/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 0
-  },
-  {
-   "id": "18002122761042914",
-   "quando": "2026-11-18T15:01:36+0000",
-   "legenda": "Pelotas: do charque ao Teatro Sete de Abril, a 4ª maior do RS. Qual vem agora? 👇 #Pelotas #RS",
-   "link": "https://www.instagram.com/reel/Df4x3EapoiG/",
-   "tipo": "REELS",
-   "curtidas": 1,
    "comentarios": 0
   }
  ]
