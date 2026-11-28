@@ -1,6 +1,16 @@
 {
- "conferido": "2026-11-28T19:03:21+00:00",
+ "conferido": "2026-11-28T21:32:09+00:00",
  "reels": [
+  {
+   "id": "18223070143356606",
+   "quando": "2026-11-28T21:23:38+0000",
+   "legenda": "Belém: o portal da Amazônia, o Ver-o-Peso e a comida que só existe no Pará #BrasilNoMapa #Belém #Pará",
+   "link": "https://www.instagram.com/reel/DgTNb-hA8By/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18232048558327644",
    "quando": "2026-11-28T18:21:58+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgS4o-AS5PR/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18088463273708888",
@@ -143,7 +152,7 @@
    "legenda": "Fortaleza_ a 4ª maior cidade do Brasil #BrasilNoMapa #Fortaleza #Ceará",
    "link": "https://www.instagram.com/reel/DgOQYvsEnSn/",
    "tipo": "REELS",
-   "curtidas": 416,
+   "curtidas": 418,
    "comentarios": 19,
    "comentarios_top": [
     "A mais rica do Nordeste",

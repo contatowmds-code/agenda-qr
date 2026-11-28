@@ -1,6 +1,25 @@
 {
- "conferido": "2026-11-28T19:03:21+00:00",
+ "conferido": "2026-11-28T21:32:09+00:00",
  "reels": [
+  {
+   "id": "18188059306420667",
+   "quando": "2026-11-28T21:18:52+0000",
+   "legenda": "Bagé_ a barragem do Exército e o Forte de 1773! #GaúchoNoMapa #Bagé #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgTM8uZIy9c/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17898056004683059",
+   "quando": "2026-11-28T19:59:32+0000",
+   "legenda": "São Borja: terra de dois presidentes e ponte pra Argentina #GaúchoNoMapa #SãoBorja #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgTDzitB61m/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18102515369391903",
    "quando": "2026-11-28T15:17:45+0000",
@@ -9,7 +28,6 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 5,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Pinhal da Serra",
     "Pinhal da Serra",
@@ -454,29 +472,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18074636111619743",
-   "quando": "2026-11-19T00:14:51+0000",
-   "legenda": "Carazinho: o cinema fechado há 15 anos virou festival. Qual vem agora? 👇 #Carazinho #RS",
-   "link": "https://www.instagram.com/reel/Df5xJQtszIC/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Cruz alta"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18136009456663985",
-   "quando": "2026-11-18T21:00:45+0000",
-   "legenda": "Pelotas: do charque ao Teatro Sete de Abril, a 4ª maior do RS. Qual vem agora? 👇 #Pelotas #RS",
-   "link": "https://www.instagram.com/reel/Df5a-fXKm0W/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ]
 }

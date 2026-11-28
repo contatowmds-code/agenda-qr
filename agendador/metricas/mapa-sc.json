@@ -1,6 +1,31 @@
 {
- "conferido": "2026-11-28T19:03:21+00:00",
+ "conferido": "2026-11-28T21:32:09+00:00",
  "reels": [
+  {
+   "id": "18126181496291192",
+   "quando": "2026-11-28T21:05:53+0000",
+   "legenda": "Painel: a terra da maçã, nascida de um portão de tropeiros #CatarinenseNoMapa #Painel #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgTLeZ2B4pX/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18167439940501473",
+   "quando": "2026-11-28T19:08:24+0000",
+   "legenda": "Timbó: da carta de Blumenau ao Morro Azul, a cidade dos dois rios #CatarinenseNoMapa #Timbó #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgS98xFhiQQ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Rio negrinho",
+    "São Joaquim"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17970168321236892",
    "quando": "2026-11-28T15:50:00+0000",
@@ -8,8 +33,7 @@
    "link": "https://www.instagram.com/reel/DgSnPdhtnB9/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 1
   },
   {
    "id": "18110790623561642",
@@ -324,13 +348,7 @@
    "link": "https://www.instagram.com/reel/DgOmkuLtY8a/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Senador Canedo GO",
-    "Senador Canedo"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "17883428478553955",
@@ -527,24 +545,6 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18125625046733247",
-   "quando": "2026-11-24T03:00:36+0000",
-   "legenda": "Brusque: berço da fiação de SC e a cidade menos arborizada do Brasil #CatarinenseNoMapa #Brusque #SC",
-   "link": "https://www.instagram.com/reel/DgG8HOgFEwY/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 2
-  },
-  {
-   "id": "18361828534170607",
-   "quando": "2026-11-23T23:02:46+0000",
-   "legenda": "Lages: a maior cidade de SC em área faz 260 anos #CatarinenseNoMapa #Lages #santacatarina",
-   "link": "https://www.instagram.com/reel/DgGgkg_ONag/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 2
   }
  ]
 }
