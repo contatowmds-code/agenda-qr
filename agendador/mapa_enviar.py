@@ -145,7 +145,7 @@ for tent in range(6):
         x.update(drive_id=drive_id, tamanho=tam, sha256=sha256, legenda=legenda, quando=horario(conta).isoformat(timespec="seconds")); x.pop("erros", None)
         (AQUI / "agenda.json").write_text(json.dumps(ag, ensure_ascii=False, indent=1), encoding="utf-8")
         git("add", "agendador/agenda.json"); git("-c", "user.name=agendador", "-c", "user.email=agendador@users.noreply.github.com", "commit", "-q", "-m", f"mapa: arquivo novo para {conta} {cod} (o antigo estava preso no Drive)")
-        if git("push", "-q", "origin", "HEAD:main").returncode == 0: print("NA FILA para publicar às", x["quando"][11:16], "de", x["quando"][:10], "(assumiu o lugar do arquivo antigo que estava preso) em:", ", ".join(x.get("plataformas", redes))); sys.exit(0)
+        if git("push", "-q", "origin", "HEAD:main").returncode == 0: print("NA FILA (enviado; assumiu o lugar do arquivo antigo que estava preso); o robô publica em: " + ", ".join(x.get("plataformas", redes)) + "  ||  PRÓXIMO PASSO OBRIGATÓRIO (regra do dono, ritmo do SC): NÃO encerre a resposta e NÃO espere a postagem. Se a outra cidade da esteira já está em produção, volte para ela AGORA; e reserve já mais uma (postar.py feitas, fila.py proxima, postar.py reservar) para ter SEMPRE 2 cidades andando: voz e render no fundo com nohup e log, e enquanto rodam, pesquisa e roteiro da seguinte. Nunca 2 renders juntos. Longo e curto alternando, 1080x1920, mesma qualidade."); sys.exit(0)
         time.sleep(3); atualizar(); continue
     recus = [x for x in ag if x.get("arquivo") == arq and x.get("conta") == conta and sha256 and "RECUSADO 1080" in json.dumps(x.get("erros") or {}, ensure_ascii=False)]
     if recus and not p:
@@ -164,6 +164,6 @@ for tent in range(6):
     (AQUI / "agenda.json").write_text(json.dumps(ag, ensure_ascii=False, indent=1), encoding="utf-8")
     git("add", "agendador/agenda.json"); git("-c", "user.name=agendador", "-c", "user.email=agendador@users.noreply.github.com", "commit", "-q", "-m", f"mapa: publicar agora {conta} {cod}")
     if git("push", "-q", "origin", "HEAD:main").returncode == 0:
-        print("NA FILA para publicar às", ag[-1]["quando"][11:16], "de", ag[-1]["quando"][:10], "(janela 05h-23h, até 10 por dia) em:", ", ".join(redes), "| faltam conectar:", ", ".join(r for r in REDES if r not in redes) or "nenhuma"); sys.exit(0)
+        print("NA FILA (enviado; o robô publica assim que baixar, sem esperar horário) em: " + ", ".join(redes) + "  ||  PRÓXIMO PASSO OBRIGATÓRIO (regra do dono, ritmo do SC): NÃO encerre a resposta e NÃO espere a postagem. Se a outra cidade da esteira já está em produção, volte para ela AGORA; e reserve já mais uma (postar.py feitas, fila.py proxima, postar.py reservar) para ter SEMPRE 2 cidades andando: voz e render no fundo com nohup e log, e enquanto rodam, pesquisa e roteiro da seguinte. Nunca 2 renders juntos. Longo e curto alternando, 1080x1920, mesma qualidade."); sys.exit(0)
     time.sleep(3); atualizar()
 sys.exit("não consegui gravar na agenda (push recusado)")
