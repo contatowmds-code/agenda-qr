@@ -37,7 +37,7 @@ if cmd == "feitas":
         try:
             for x in ler(arqj):
                 if x.get("conta") != c_: continue
-                mm = re.search(r"-(\d{7})(?:-tt)?\.mp4$", str(x.get("arquivo", "")))   # o código IBGE está no nome do arquivo: vale mesmo quando o título não começa pelo nome da cidade
+                mm = re.search(r"-(\d{7}(?:-v\d+)?)(?:-tt)?\.mp4$", str(x.get("arquivo", "")))   # o código IBGE está no nome do arquivo: vale mesmo quando o título não começa pelo nome da cidade
                 if mm: L.append(f"{contas[c_]['sigla']} | 000 | {mm.group(1)} | " + x.get("legenda", "").split("\n")[0][:80])
                 else: L.append(x.get("legenda", "").split("\n")[0])
         except Exception: pass
@@ -56,9 +56,9 @@ if cmd == "reservar":
         ATIVOS = ["mapa-sc", "mapa-rs", "mapa-pr", "mapa-mg", "mapa-mt", "mapa-sp", "mapa-norte", "mapa-br"]; META = 6
         hoje = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d"); n_ = {k: 0 for k in ATIVOS}
         for x in ler("publicados.json"):
-            if x.get("conta") in n_ and not x.get("limpeza") and str(x.get("arquivado_em", "")).startswith(hoje) and re.search(r"-\d{7}\.mp4$", str(x.get("arquivo", ""))): n_[x["conta"]] += 1
+            if x.get("conta") in n_ and not x.get("limpeza") and str(x.get("arquivado_em", "")).startswith(hoje) and re.search(r"-\d{7}(?:-v\d+)?\.mp4$", str(x.get("arquivo", ""))): n_[x["conta"]] += 1
         for x in ler("agenda.json"):
-            if x.get("conta") in n_ and str(x.get("quando", "")).startswith(hoje) and re.search(r"-\d{7}\.mp4$", str(x.get("arquivo", ""))): n_[x["conta"]] += 1
+            if x.get("conta") in n_ and str(x.get("quando", "")).startswith(hoje) and re.search(r"-\d{7}(?:-v\d+)?\.mp4$", str(x.get("arquivo", ""))): n_[x["conta"]] += 1
         if c_ in n_:
             meu, menor, maior = n_[c_], min(n_.values()), max(n_.values()); placar = ", ".join(f"{k[5:].upper()} {v}" for k, v in n_.items())
             if meu <= maior - 2:
