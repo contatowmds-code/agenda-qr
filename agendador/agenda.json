@@ -990,6 +990,9 @@
   "drive_id": "1eRMPggzJc49z-Z2mkqFFM9ldWU1BabmU",
   "tamanho": 262456275,
   "ia": true,
-  "sha256": "7b1466ab4f55f9fab1ba64b0c5a2b9d218ded23da2c2dbea5e6476bc89816719"
+  "sha256": "7b1466ab4f55f9fab1ba64b0c5a2b9d218ded23da2c2dbea5e6476bc89816719",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5100805.mp4",
+  "gh_asset": 805890454,
+  "drive_apagado": true
  }
 ]
