@@ -1,15 +1,29 @@
 {
- "conferido": "2026-11-28T16:02:26+00:00",
+ "conferido": "2026-11-28T19:03:21+00:00",
  "reels": [
+  {
+   "id": "17970702117210480",
+   "quando": "2026-11-28T17:33:18+0000",
+   "legenda": "Andirá, em tupi, quer dizer morcego! #ParanaenseNoMapa #Andirá #Paraná",
+   "link": "https://www.instagram.com/reel/DgSzEbkOHDM/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Brigadoooooooooo"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18041515844892811",
    "quando": "2026-11-28T15:05:51+0000",
    "legenda": "Jardim Olinda_ a 2ª menor cidade do Paraná em gente #ParanaenseNoMapa #JardimOlinda #Paraná",
    "link": "https://www.instagram.com/reel/DgSiSUgEbRN/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Três Barras do Paranáaaa",
     "Faz andirá por favor"
@@ -23,7 +37,7 @@
    "legenda": "Marilândia do Sul tem um castelo escondido na mata! #ParanaenseNoMapa #MarilândiaDoSul #Paraná",
    "link": "https://www.instagram.com/reel/DgSaizzg7rJ/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 2,
    "comentarios_top": [
     "Andirá",
@@ -70,7 +84,7 @@
    "legenda": "Castro: Capital Nacional do Leite e já foi capital do Paraná! #ParanaenseNoMapa #Castro #Paraná",
    "link": "https://www.instagram.com/reel/DgRTifFhoED/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -91,8 +105,8 @@
    "curtidas": 1,
    "comentarios": 2,
    "comentarios_top": [
-    "Terra boa",
-    "Faz andiráááááááá"
+    "Faz andiráááááááá",
+    "Terra boa"
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
@@ -347,12 +361,7 @@
    "link": "https://www.instagram.com/reel/DgK1jpiCVK8/",
    "tipo": "REELS",
    "curtidas": 8,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz a cidade de Sapopema"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17876436153637562",
@@ -477,15 +486,6 @@
    "link": "https://www.instagram.com/reel/Df8zkwANpWu/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18121938403951605",
-   "quando": "2026-11-20T00:27:23+0000",
-   "legenda": "Londrina: a cidade planejada por ingleses e a 2ª maior do Paraná! #ParanaenseNoMapa #Londrina #pr",
-   "link": "https://www.instagram.com/reel/Df8XAgHPaky/",
-   "tipo": "REELS",
-   "curtidas": 6,
    "comentarios": 0
   }
  ]

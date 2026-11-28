@@ -1,6 +1,16 @@
 {
- "conferido": "2026-11-28T16:02:26+00:00",
+ "conferido": "2026-11-28T19:03:21+00:00",
  "reels": [
+  {
+   "id": "17993042937093461",
+   "quando": "2026-11-28T18:29:37+0000",
+   "legenda": "São Vicente: a primeira vila do Brasil tem ponte pênsil e fonte histórica #PaulistaNoMapa #SãoVicente #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DgS5g55P1fX/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18212232664329626",
    "quando": "2026-11-28T15:28:49+0000",
@@ -8,8 +18,12 @@
    "link": "https://www.instagram.com/reel/DgSkyxnNkD3/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 1,
+   "comentarios_top": [
+    "Várzea Paulista"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17993146194076414",
@@ -17,7 +31,7 @@
    "legenda": "Santa Salete_ da expedição de 1830 à colonização de 1946 #PaulistaNoMapa #SantaSalete #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgSkq5cmbNZ/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -26,7 +40,7 @@
    "legenda": "Fernão tem 3 bois pra cada morador e só 1.695 habitantes #PaulistaNoMapa #Fernão #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgR7XhOCHa9/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -72,10 +86,9 @@
    "comentarios_top": [
     "Minha cidade Jundiai ❤️❤️",
     "Várzea Paulista",
-    "Boituvaaaaa",
     "Faz cotia"
    ],
-   "comentarios_lidos": 4,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -326,12 +339,7 @@
    "link": "https://www.instagram.com/reel/DgK4Tc_AGJM/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Descalvado 😢"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18054386741818345",
@@ -419,13 +427,13 @@
    "comentarios": 70,
    "comentarios_top": [
     "Fala de Jandira, nenhum perfil fala de Jandira",
+    "Votorantim",
     "Limeira capital da jóia e bijuterias",
     "Capela do alto",
     "Capela do alto",
     "Capela do alto",
     "Capela do alto sp",
-    "Capela do alto sp",
-    "Ibiúna"
+    "Capela do alto sp"
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
