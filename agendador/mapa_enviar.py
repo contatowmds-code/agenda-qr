@@ -49,6 +49,8 @@ if cmd == "feitas":
 if cmd == "reservar":
     # Uso: reservar <conta> "<UF | ep | cod | Cidade>"  -> grava a reserva (EM PRODUÇÃO) para outra sessão não pegar a mesma cidade
     c_, linha = sys.argv[2], sys.argv[3].replace(".txt", "").strip()
+    mf_ = re.match(r"\s*ep\s*(\d+)\s*\|\s*(.+?)\s*\|\s*c[oó]digo IBGE\s*(\d{7}(?:-v\d+)?)", linha)   # a sessão colou a linha do fila.py ("ep 50 | Rolândia | código IBGE 4122404 | ..."): põe no formato do registro
+    if mf_ and c_ in contas: linha = f"{contas[c_]['sigla']} | {int(mf_.group(1)):03d} | {mf_.group(3)} | {mf_.group(2)}"
     # PASSO IGUAL (28/11/2026, pedido do dono: "preciso que todos postem a mesma quantidade de vídeos"). Conta os vídeos de HOJE de cada perfil ativo
     # (publicados + na fila). O dono NÃO quer segurar quem está na frente nem encurtar vídeo (28/11, 14:32): quer TODOS no ritmo do SC.
     # Então aqui só se mostra o placar e, para quem está 2 ou mais atrás, manda trabalhar em esteira de 2 cidades (references/RITMO_SC.md), sem mexer em formato nem qualidade.
