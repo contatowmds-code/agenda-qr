@@ -49,6 +49,28 @@ if cmd == "feitas":
 if cmd == "reservar":
     # Uso: reservar <conta> "<UF | ep | cod | Cidade>"  -> grava a reserva (EM PRODUÇÃO) para outra sessão não pegar a mesma cidade
     c_, linha = sys.argv[2], sys.argv[3].replace(".txt", "").strip()
+    # PASSO IGUAL (28/11/2026, pedido do dono: "preciso que todos postem a mesma quantidade de vídeos"). Conta os vídeos de HOJE de cada perfil ativo
+    # (publicados + na fila). Até a meta do dia (6) todo perfil produz direto. Passou da meta, só começa outro vídeo quem NÃO está na frente do perfil
+    # mais atrasado: assim o limite de uso da conta (que é um só para todas as conversas) sobra para quem está atrás, e todos fecham o dia iguais.
+    try:
+        ATIVOS = ["mapa-sc", "mapa-rs", "mapa-pr", "mapa-mg", "mapa-mt", "mapa-sp", "mapa-norte", "mapa-br"]; META = 6
+        hoje = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%Y-%m-%d"); n_ = {k: 0 for k in ATIVOS}
+        for x in ler("publicados.json"):
+            if x.get("conta") in n_ and not x.get("limpeza") and str(x.get("arquivado_em", "")).startswith(hoje) and re.search(r"-\d{7}\.mp4$", str(x.get("arquivo", ""))): n_[x["conta"]] += 1
+        for x in ler("agenda.json"):
+            if x.get("conta") in n_ and str(x.get("quando", "")).startswith(hoje) and re.search(r"-\d{7}\.mp4$", str(x.get("arquivo", ""))): n_[x["conta"]] += 1
+        if c_ in n_:
+            meu, menor, maior = n_[c_], min(n_.values()), max(n_.values()); placar = ", ".join(f"{k[5:].upper()} {v}" for k, v in n_.items())
+            if meu >= META and meu > menor:
+                print(f"ESPERE (PASSO IGUAL, regra do dono): este perfil já tem {meu} vídeos hoje e o mais atrasado tem {menor} (placar de hoje: {placar}). "
+                      "NÃO é erro e NÃO é para escolher outra cidade: a cidade NÃO foi reservada. Não comece vídeo novo agora. Agende com send_later um aviso "
+                      "'VIGIA' para daqui a 30 min e pare; quando ele chegar, rode este MESMO comando de reservar de novo. À meia-noite de Brasília o placar zera."); sys.exit(6)
+            if meu <= maior - 2:
+                print(f"ATRASADO (PASSO IGUAL, regra do dono): este perfil tem {meu} vídeos hoje e o da frente tem {maior} (placar: {placar}). Faça ESTE vídeo no formato "
+                      "CURTO (grave 'curto' no FORMATO.txt), sem pausa entre as etapas, e emende o próximo assim que enviar, até alcançar os outros. Qualidade e 1080x1920 continuam valendo.")
+            else: print(f"placar de hoje (meta {META} por perfil, todos iguais): {placar}")
+    except SystemExit: raise
+    except Exception as e_: print("aviso: não consegui conferir o placar do dia:", e_)
     for tent in range(6):
         (AQUI / "feitas").mkdir(exist_ok=True); fr = AQUI / "feitas" / (c_ + ".reservas.txt"); ant = fr.read_text(encoding="utf-8") if fr.exists() else ""
         chave_ = "|".join(p.strip() for p in linha.split("|")[2:3])
