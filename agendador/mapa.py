@@ -307,6 +307,9 @@ def _zlista(r, *chaves):
     for k in chaves:
         if isinstance(r.get(k), list): return r[k]
     return []
+# CAPA DO TIKTOK (regra do dono, 29/11/2026): sem este campo a Zernio usa o quadro de 1 s (meio da roleta: todas as capas saíam iguais, com cidade errada).
+# 33 ms = dentro da capa do vídeo (quadros 0 e 1, que mostram a cidade do episódio); 0 pode ser lido como "não informado".
+CAPA_MS = 33
 def zernio_conta(conta):
     """Conta do TikTok deste perfil dentro da Zernio (ou None). Nunca devolve conta de outro perfil."""
     if not os.environ.get("ZERNIO_API_KEY"): return None
@@ -327,7 +330,7 @@ def zernio_tiktok(it, arq):
              "platforms": [{"platform": "tiktok", "accountId": a.get("_id") or a.get("id")}], "publishNow": True,
              "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
                                 "commercial_content_type": "none", "content_preview_confirmed": True, "express_consent_given": True,
-                                "media_type": "video", "auto_add_music": False, "video_made_with_ai": True}}
+                                "media_type": "video", "auto_add_music": False, "video_made_with_ai": True, "video_cover_timestamp_ms": CAPA_MS}}
     if a.get("profileId"): corpo["profileId"] = a["profileId"] if isinstance(a["profileId"], str) else (a["profileId"].get("_id") or a["profileId"].get("id"))
     j = requests.post(f"{ZERNIO}/posts", headers=_zh(), json=corpo, timeout=180).json()
     po = j.get("post") or j; pid = po.get("_id") or po.get("id")
@@ -383,7 +386,7 @@ def buffer_tiktok(it):
     url = url_video(it)
     q = """mutation($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }"""
     d = _bq(k, q, {"i": {"text": it["legenda"][:2200], "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": quando,
-                         "assets": [{"video": {"url": url, "metadata": {"thumbnailOffset": 0}}}]}}).get("createPost") or {}
+                         "assets": [{"video": {"url": url, "metadata": {"thumbnailOffset": CAPA_MS}}}]}}).get("createPost") or {}
     po = d.get("post") or {}
     if not po.get("id"): raise RuntimeError(f"buffer post: {str(d)[:300]}")
     print(f"  tiktok (Buffer {ch['n']}): agendado para já em {ch.get('nome')}, post {po['id']}")
