@@ -1,6 +1,16 @@
 {
- "conferido": "2026-11-29T08:34:14+00:00",
+ "conferido": "2026-11-29T11:34:12+00:00",
  "reels": [
+  {
+   "id": "18131548351868553",
+   "quando": "2026-11-29T08:44:21+0000",
+   "legenda": "Irati: a cidade nasceu da fuga da guerra! #ParanaenseNoMapa #Irati #Paraná",
+   "link": "https://www.instagram.com/reel/DgUbVUoqc-5/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18044376971839086",
    "quando": "2026-11-29T02:41:04+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Par"
    ],
@@ -53,8 +62,8 @@
    "curtidas": 2,
    "comentarios": 2,
    "comentarios_top": [
-    "Paraná londrina pr",
-    "Unifor"
+    "Unifor",
+    "Paraná londrina pr"
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
@@ -334,10 +343,10 @@
    "curtidas": 2,
    "comentarios": 4,
    "comentarios_top": [
+    "Cruzmaltina",
     "Andirá Paraná",
     "Andirá Paraná",
-    "Marialva",
-    "Cruzmaltina"
+    "Marialva"
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
@@ -360,8 +369,8 @@
    "curtidas": 2,
    "comentarios": 28,
    "comentarios_top": [
-    "Andirá",
     "Eu sou de Unifor",
+    "Andirá",
     "Andirá",
     "Andirá",
     "Andirá",
@@ -480,15 +489,6 @@
    "link": "https://www.instagram.com/reel/DgA-BYWP7P6/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 0
-  },
-  {
-   "id": "18202812622388288",
-   "quando": "2026-11-21T13:38:39+0000",
-   "legenda": "Foz do Iguaçu: 3 países, as Cataratas e a Itaipu numa cidade só! #ParanaenseNoMapa #FozDoIguaçu #pr",
-   "link": "https://www.instagram.com/reel/DgAWsUUsmRJ/",
-   "tipo": "REELS",
-   "curtidas": 6,
    "comentarios": 0
   }
  ]
