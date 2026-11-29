@@ -82,7 +82,11 @@ if cmd == "reservar":
                   "(initiation human_request) chamados VIGIA 30, VIGIA 60, VIGIA 120, VIGIA 300 e VIGIA 480, para daqui a 30, 60, 120, 300 e 480 minutos, todos com o texto: "
                   "'VIGIA. Se você está trabalhando normalmente, responda ok e continue sem agendar nada. Se a conversa estava parada (limite de uso, erro, espera, lote acabou): "
                   "rode git -C ~/mapa-motores pull, veja onde parou, corrija e continue do ponto em que parou; se o lote acabou, comece outro. Nunca pergunte nada ao dono.' "
-                  "(se já agendou os 5 há menos de 25 min, não repita). Depois trabalhe em ESTEIRA de 2 cidades (references/RITMO_SC.md)."); sys.exit(0)
+                  "(se já agendou os 5 há menos de 25 min, não repita). Depois trabalhe em ESTEIRA de 2 cidades (references/RITMO_SC.md)."
+                  f"  ||  MOTOR ATUAL OBRIGATÓRIO (o dono viu vídeo saindo com o GANCHO ANTIGO em 29/11): monte ESTA cidade em pasta NOVA, do zero: git -C ~/mapa-motores pull && bash ~/mapa-motores/{c_}/diorama/setup.sh ~/mapa/<cod>. "
+                  "PROIBIDO copiar a pasta, o web/scenes.js, o web/app.js ou o markup.py de um vídeo anterior (é isso que traz o gancho velho). O gancho é o da ROLETA: frase 'Esse é mais um episódio do <Perfil>, e hoje tu vai conhecer: <Cidade>!', "
+                  "roleta de cidades girando desde o 1º segundo, nome da cidade entre 3 e 6 s, depois o 3D da cidade e só depois o relevo; CTA do MAPA no MEIO do vídeo sobre a cidade 3D (references/FORMATO_V4.md, GANCHO_ROLETA.md). "
+                  "Antes de renderizar confira na pasta do projeto: grep -c 'R.fecha' web/scenes.js ; grep -c 'mais um episódio' markup.py ; python3 confere_ritmo.py -> os dois grep têm de dar 1 ou mais e o confere tem de passar; se der 0, o projeto está no motor antigo: refaça com o setup.sh."); sys.exit(0)
         time.sleep(3); atualizar()
     print("não consegui gravar a reserva (confira o add_repo do agenda-qr com access push)"); sys.exit(5)
 conta, cod = sys.argv[2], sys.argv[3]
