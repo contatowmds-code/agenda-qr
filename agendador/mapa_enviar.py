@@ -51,6 +51,14 @@ if cmd == "reservar":
     c_, linha = sys.argv[2], sys.argv[3].replace(".txt", "").strip()
     mf_ = re.match(r"\s*ep\s*(\d+)\s*\|\s*(.+?)\s*\|\s*c[oó]digo IBGE\s*(\d{7}(?:-v\d+)?)", linha)   # a sessão colou a linha do fila.py ("ep 50 | Rolândia | código IBGE 4122404 | ..."): põe no formato do registro
     if mf_ and c_ in contas: linha = f"{contas[c_]['sigla']} | {int(mf_.group(1)):03d} | {mf_.group(3)} | {mf_.group(2)}"
+    mc_ = re.fullmatch(r"(\d{7})(-v\d+)?", linha)   # a sessão mandou só o código IBGE (29/11/2026): completa sigla e nome, senão o fila.py não enxerga a reserva e a cidade repete
+    if mc_ and c_ in contas:
+        try:
+            import urllib.request, json as _j
+            d_ = _j.load(urllib.request.urlopen("https://servicodados.ibge.gov.br/api/v1/localidades/municipios/" + mc_.group(1), timeout=30))
+            sg_ = contas[c_]["sigla"] if len(str(contas[c_].get("sigla", ""))) == 2 and c_ not in ("mapa-norte", "mapa-br") else d_["microrregiao"]["mesorregiao"]["UF"]["sigla"]
+            linha = f"{sg_} | 000 | {linha} | {d_['nome']}"
+        except Exception as e_: print("RECUSADO: reserve com a linha inteira, no formato SIGLA | EP | CÓDIGO IBGE | Nome da cidade (só o código não vale):", str(e_)[:80]); sys.exit(5)
     # PASSO IGUAL (28/11/2026, pedido do dono: "preciso que todos postem a mesma quantidade de vídeos"). Conta os vídeos de HOJE de cada perfil ativo
     # (publicados + na fila). O dono NÃO quer segurar quem está na frente nem encurtar vídeo (28/11, 14:32): quer TODOS no ritmo do SC.
     # Então aqui só se mostra o placar e, para quem está 2 ou mais atrás, manda trabalhar em esteira de 2 cidades (references/RITMO_SC.md), sem mexer em formato nem qualidade.
