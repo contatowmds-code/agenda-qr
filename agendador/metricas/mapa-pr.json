@@ -1,6 +1,22 @@
 {
- "conferido": "2026-11-29T19:37:52+00:00",
+ "conferido": "2026-11-29T22:38:35+00:00",
  "reels": [
+  {
+   "id": "17992242120113524",
+   "quando": "2026-11-29T20:11:57+0000",
+   "legenda": "Marechal Cândido Rondon: uma cidade típica germânica! #ParanaenseNoMapa #MarechalCândidoRondon #Paraná",
+   "link": "https://www.instagram.com/reel/DgVp-smB_Eo/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 3,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Cd Sapopema?",
+    "MAPA"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 1
+  },
   {
    "id": "18087623303528950",
    "quando": "2026-11-29T13:51:41+0000",
@@ -9,7 +25,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Guapirama"
    ],
@@ -287,12 +302,7 @@
    "link": "https://www.instagram.com/reel/DgPafvTFPkc/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Andirá por favor"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18166062118545067",
@@ -398,7 +408,7 @@
    "legenda": "Paranaguá_ o maior porto do Paraná e a obra de R$ 650 mi #ParanaenseNoMapa #Paranaguá #PR",
    "link": "https://www.instagram.com/reel/DgLe2uKIBGB/",
    "tipo": "REELS",
-   "curtidas": 105,
+   "curtidas": 106,
    "comentarios": 11,
    "comentarios_top": [
     "Morretes PR, cidade do barreado, terra da banana",
@@ -483,15 +493,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 1
-  },
-  {
-   "id": "17917766349558372",
-   "quando": "2026-11-22T09:38:11+0000",
-   "legenda": "Toledo tem o maior rebanho de suínos do Brasil: 6 porcos por morador! #ParanaenseNoMapa #Toledo #pr",
-   "link": "https://www.instagram.com/reel/DgCf_Q8M3Qs/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ]
 }
