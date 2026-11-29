@@ -1,15 +1,24 @@
 {
- "conferido": "2026-11-29T00:36:58+00:00",
+ "conferido": "2026-11-29T03:03:11+00:00",
  "reels": [
+  {
+   "id": "18080283914586926",
+   "quando": "2026-11-29T02:47:26+0000",
+   "legenda": "Lacerdópolis: de Barra Fria à capital do milho, nascida da ferrovia #CatarinenseNoMapa #Lacerdópolis #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgTygrKySBT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18123281015082591",
    "quando": "2026-11-29T00:31:43+0000",
    "legenda": "Barra Velha: do porto de baleias à cidade que o Supremo anulou #CatarinenseNoMapa #BarraVelha #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgTi84hBRwm/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18418222972095340",
@@ -17,7 +26,7 @@
    "legenda": "Macieira_ 15 porcos para cada morador #CatarinenseNoMapa #Macieira #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgTeRptipMv/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -36,7 +45,13 @@
    "link": "https://www.instagram.com/reel/DgTLeZ2B4pX/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 2,
+   "comentarios_top": [
+    "Faz ipumirim",
+    "Campo belo do sul"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18167439940501473",
@@ -74,7 +89,7 @@
    "legenda": "Rio do Sul recebe os Jogos Abertos de SC #CatarinenseNoMapa #RioDoSul #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgSm6Soiu2e/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 3,
    "comentarios_top": [
     "Piratini Rs",
@@ -91,18 +106,18 @@
    "link": "https://www.instagram.com/reel/DgSYg9QhVBv/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 10,
+   "comentarios": 11,
    "comentarios_top": [
     "Canoinhas",
     "Antônio carlos",
-    "Antônio carlos",
+    "❤️",
     "Antônio carlos",
     "Antônio carlos",
     "Antônio carlos",
     "Antônio carlos",
     "Antônio carlos"
    ],
-   "comentarios_lidos": 10,
+   "comentarios_lidos": 11,
    "mapa_nos_comentarios": 0
   },
   {
@@ -381,13 +396,7 @@
    "link": "https://www.instagram.com/reel/DgOmkuLtY8a/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Senador Canedo GO",
-    "Senador Canedo"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "17883428478553955",
@@ -533,15 +542,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 1
-  },
-  {
-   "id": "18142147309651444",
-   "quando": "2026-11-25T09:12:45+0000",
-   "legenda": "Concórdia_ o 3º maior rebanho de suínos do Brasil #CatarinenseNoMapa #Concórdia #SC",
-   "link": "https://www.instagram.com/reel/DgKLfAigpmH/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 2
   }
  ]
 }

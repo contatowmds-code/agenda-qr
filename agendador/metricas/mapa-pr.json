@@ -1,6 +1,16 @@
 {
- "conferido": "2026-11-29T00:36:58+00:00",
+ "conferido": "2026-11-29T03:03:11+00:00",
  "reels": [
+  {
+   "id": "18044376971839086",
+   "quando": "2026-11-29T02:41:04+0000",
+   "legenda": "Inajá tem nome de palmeira! #ParanaenseNoMapa #Inajá #Paraná",
+   "link": "https://www.instagram.com/reel/DgTx0--Bsyf/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18118618343037784",
    "quando": "2026-11-28T23:13:23+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 4,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Unifor"
    ],
@@ -95,7 +104,7 @@
    "legenda": "Terra Boa honra o nome: a terra fértil batizou a cidade! #ParanaenseNoMapa #TerraBoa #Paraná",
    "link": "https://www.instagram.com/reel/DgSB9ArKs5L/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -322,13 +331,14 @@
    "link": "https://www.instagram.com/reel/DgOHj4vCruL/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 3,
+   "comentarios": 4,
    "comentarios_top": [
     "Andirá Paraná",
     "Andirá Paraná",
-    "Marialva"
+    "Marialva",
+    "Cruzmaltina"
    ],
-   "comentarios_lidos": 3,
+   "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
   },
   {
@@ -346,19 +356,19 @@
    "legenda": "Uniflor_ 254 galinhas pra cada morador! #ParanaenseNoMapa #Uniflor #Paraná",
    "link": "https://www.instagram.com/reel/DgM03YbjB1d/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 27,
+   "curtidas": 2,
+   "comentarios": 28,
    "comentarios_top": [
     "Andirá",
+    "Eu sou de Unifor",
     "Andirá",
     "Andirá",
     "Andirá",
     "Andirá",
     "Andirá",
-    "Andirá",
-    "ANDIRÁ"
+    "Andirá"
    ],
-   "comentarios_lidos": 27,
+   "comentarios_lidos": 28,
    "mapa_nos_comentarios": 0
   },
   {
@@ -478,15 +488,6 @@
    "link": "https://www.instagram.com/reel/DgAWsUUsmRJ/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18291601159289585",
-   "quando": "2026-11-20T22:41:01+0000",
-   "legenda": "Cascavel tem nome de cobra e uma feira com 430 mil pessoas! #ParanaenseNoMapa #Cascavel #pr",
-   "link": "https://www.instagram.com/reel/Df-v_oVvgcL/",
-   "tipo": "REELS",
-   "curtidas": 3,
    "comentarios": 0
   }
  ]

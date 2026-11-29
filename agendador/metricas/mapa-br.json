@@ -1,15 +1,24 @@
 {
- "conferido": "2026-11-29T00:36:58+00:00",
+ "conferido": "2026-11-29T03:03:11+00:00",
  "reels": [
+  {
+   "id": "18120834098003929",
+   "quando": "2026-11-29T02:20:26+0000",
+   "legenda": "São Paulo: Paulista, Ibirapuera e Mercadão na maior cidade do Brasil #BrasilNoMapa #SãoPaulo #Brasil",
+   "link": "https://www.instagram.com/reel/DgTvbhMRauo/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18095713793220726",
    "quando": "2026-11-28T23:04:27+0000",
    "legenda": "Bujaru: a cidade paraense onde o açaí vale 82% das lavouras #BrasilNoMapa #Bujaru #Pará",
    "link": "https://www.instagram.com/reel/DgTZB_hziFL/",
    "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18223070143356606",
@@ -44,7 +53,7 @@
    "legenda": "Araguainha: a cidade que vive dentro de uma cratera de meteoro #BrasilNoMapa #Araguainha #MatoGrosso",
    "link": "https://www.instagram.com/reel/DgSXgZWTnx2/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 2,
    "comentarios_top": [
     "Sinop",
@@ -59,7 +68,7 @@
    "legenda": "Itapipoca: a praia de dunas gigantes e o museu de fósseis do Ceará #BrasilNoMapa #Itapipoca #Ceará",
    "link": "https://www.instagram.com/reel/DgSLwIRiq0A/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 2,
    "comentarios_top": [
     "Mapa",
@@ -161,7 +170,7 @@
    "legenda": "Fortaleza_ a 4ª maior cidade do Brasil #BrasilNoMapa #Fortaleza #Ceará",
    "link": "https://www.instagram.com/reel/DgOQYvsEnSn/",
    "tipo": "REELS",
-   "curtidas": 418,
+   "curtidas": 422,
    "comentarios": 19,
    "comentarios_top": [
     "A mais rica do Nordeste",
