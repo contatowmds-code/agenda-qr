@@ -1,15 +1,49 @@
 {
- "conferido": "2026-11-28T21:32:09+00:00",
+ "conferido": "2026-11-29T00:36:58+00:00",
  "reels": [
+  {
+   "id": "18118618343037784",
+   "quando": "2026-11-28T23:13:23+0000",
+   "legenda": "Rolândia: o nome vem de um herói medieval! #ParanaenseNoMapa #Rolândia #Paraná",
+   "link": "https://www.instagram.com/reel/DgTaAY1sGR8/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 4,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Unifor"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18140666161635670",
+   "quando": "2026-11-28T23:07:20+0000",
+   "legenda": "Nova Aliança do Ivaí_ a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
+   "link": "https://www.instagram.com/reel/DgTZZTPjTjg/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Unifor"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17926797888226068",
    "quando": "2026-11-28T21:06:38+0000",
    "legenda": "Pinhais_ a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
    "link": "https://www.instagram.com/reel/DgTLlKcjP8U/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Paraná londrina pr",
+    "Unifor"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17970702117210480",
@@ -270,12 +304,7 @@
    "link": "https://www.instagram.com/reel/DgOXKkxByuB/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Andirá"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18016498181766960",
@@ -284,12 +313,7 @@
    "link": "https://www.instagram.com/reel/DgOVto6gS9W/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Marialva"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18123382018752189",
@@ -314,12 +338,7 @@
    "link": "https://www.instagram.com/reel/DgNeM8qEUTW/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz ,andirá Paraná, por favor"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18135320119844664",
@@ -468,24 +487,6 @@
    "link": "https://www.instagram.com/reel/Df-v_oVvgcL/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "17967851865229100",
-   "quando": "2026-11-20T19:10:40+0000",
-   "legenda": "São José dos Pinhais: o aeroporto de Curitiba fica aqui! #ParanaenseNoMapa #SãoJoséDosPinhais #PR",
-   "link": "https://www.instagram.com/reel/Df-X7I3Ph0H/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
-  },
-  {
-   "id": "17998342184844354",
-   "quando": "2026-11-20T09:54:57+0000",
-   "legenda": "Maringá nasceu numa prancheta e tem uma catedral de 124 metros! #ParanaenseNoMapa #Maringá #PR",
-   "link": "https://www.instagram.com/reel/Df9YTuHsEdf/",
-   "tipo": "REELS",
-   "curtidas": 9,
    "comentarios": 0
   }
  ]

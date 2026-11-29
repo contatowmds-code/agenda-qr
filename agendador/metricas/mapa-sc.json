@@ -1,15 +1,42 @@
 {
- "conferido": "2026-11-28T21:32:09+00:00",
+ "conferido": "2026-11-29T00:36:58+00:00",
  "reels": [
+  {
+   "id": "18123281015082591",
+   "quando": "2026-11-29T00:31:43+0000",
+   "legenda": "Barra Velha: do porto de baleias à cidade que o Supremo anulou #CatarinenseNoMapa #BarraVelha #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgTi84hBRwm/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18418222972095340",
+   "quando": "2026-11-28T23:50:45+0000",
+   "legenda": "Macieira_ 15 porcos para cada morador #CatarinenseNoMapa #Macieira #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgTeRptipMv/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17969551032212088",
+   "quando": "2026-11-28T21:47:39+0000",
+   "legenda": "Gaspar_ 122 moradores a mais que Indaial no ranking #CatarinenseNoMapa #Gaspar #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgTQM_ejbdS/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18126181496291192",
    "quando": "2026-11-28T21:05:53+0000",
    "legenda": "Painel: a terra da maçã, nascida de um portão de tropeiros #CatarinenseNoMapa #Painel #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgTLeZ2B4pX/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 1
   },
   {
    "id": "18167439940501473",
@@ -17,7 +44,7 @@
    "legenda": "Timbó: da carta de Blumenau ao Morro Azul, a cidade dos dois rios #CatarinenseNoMapa #Timbó #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgS98xFhiQQ/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 2,
    "comentarios_top": [
     "Rio negrinho",
@@ -32,8 +59,14 @@
    "legenda": "Bom Jesus do Oeste: a cidade que nasceu de uma serraria entre araucárias #CatarinenseNoMapa #BomJesusDoOeste #SantaCatar",
    "link": "https://www.instagram.com/reel/DgSnPdhtnB9/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1
+   "curtidas": 4,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Campo erê - SC",
+    "Maravilha SC"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18110790623561642",
@@ -57,7 +90,7 @@
    "legenda": "Guaramirim: da trilha do Peabiru ao arroz e à banana #CatarinenseNoMapa #Guaramirim #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgSYg9QhVBv/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 10,
    "comentarios_top": [
     "Canoinhas",
@@ -348,7 +381,13 @@
    "link": "https://www.instagram.com/reel/DgOmkuLtY8a/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "Senador Canedo GO",
+    "Senador Canedo"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17883428478553955",
@@ -503,48 +542,6 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 2
-  },
-  {
-   "id": "18004712685008449",
-   "quando": "2026-11-25T02:30:46+0000",
-   "legenda": "São Bento do Sul_ o maior polo exportador de móveis do Brasil #CatarinenseNoMapa #SãoBentoDoSul #SC",
-   "link": "https://www.instagram.com/reel/DgJdfExj3Nx/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
-  },
-  {
-   "id": "18185085490440124",
-   "quando": "2026-11-24T22:25:10+0000",
-   "legenda": "Tubarão: uma das cidades mais seguras do Brasil #CatarinenseNoMapa #Tubarão #SC",
-   "link": "https://www.instagram.com/reel/DgJBHstO1R4/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 4,
-   "comentarios_top": [
-    "São Joaquim São Joaquim",
-    "Pode favor",
-    "Fraiburgoooooooo",
-    "Timbó"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18122045197786021",
-   "quando": "2026-11-24T10:48:35+0000",
-   "legenda": "Balneário Camboriú: os prédios mais altos do Brasil #CatarinenseNoMapa #BalneárioCamboriú #SC",
-   "link": "https://www.instagram.com/reel/DgHxpkNOl5f/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 3,
-   "comentarios_top": [
-    "São Joaquim",
-    "Timbo",
-    "FAZ DE FRAIBURGO!!!!!!!!!!!!!!!!!!"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ]
 }

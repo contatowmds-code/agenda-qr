@@ -1,15 +1,43 @@
 {
- "conferido": "2026-11-28T21:32:09+00:00",
+ "conferido": "2026-11-29T00:36:58+00:00",
  "reels": [
+  {
+   "id": "18026515784946447",
+   "quando": "2026-11-28T23:19:14+0000",
+   "legenda": "Coqueiro Baixo, a cidade mais envelhecida do Brasil! #GaúchoNoMapa #CoqueiroBaixo #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgTaxC3tM02/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Canguçu"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18132743371863766",
+   "quando": "2026-11-28T22:50:40+0000",
+   "legenda": "Porto Alegre: lago, mercado de 1869 e a Redenção #GaúchoNoMapa #PortoAlegre #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgTXdBdh8j6/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0
+  },
   {
    "id": "18188059306420667",
    "quando": "2026-11-28T21:18:52+0000",
    "legenda": "Bagé_ a barragem do Exército e o Forte de 1773! #GaúchoNoMapa #Bagé #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgTM8uZIy9c/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Encruzilhada do Sul"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17898056004683059",
@@ -44,8 +72,13 @@
    "legenda": "Cerro Grande do Sul: nome de parede de pedra #GaúchoNoMapa #CerroGrandeDoSul #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgSgfshyEvo/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Finalmente 🙌🙌🙌"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17934756711165117",
@@ -444,34 +477,6 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "17993837087865218",
-   "quando": "2026-11-19T15:38:35+0000",
-   "legenda": "Santa Cruz do Sul: 2ª maior exportadora do RS. Qual vem agora? 👇 #SantaCruzDoSul #RS",
-   "link": "https://www.instagram.com/reel/Df7a1hGxzLd/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz de flores da cunha"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18116665577134558",
-   "quando": "2026-11-19T09:01:02+0000",
-   "legenda": "Gramado: 40 mil moradores e 6 milhões de turistas. Qual vem agora? 👇 #Gramado #RS",
-   "link": "https://www.instagram.com/reel/Df6tZpNoiGN/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Cruz alta"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ]
 }
