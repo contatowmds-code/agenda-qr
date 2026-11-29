@@ -1020,5 +1020,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4214102.mp4",
   "gh_asset": 808962751,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3513009 Cotia já teve a maior cooperativa agrícola d",
+  "arquivo": "videos/mapa-sp-3513009.mp4",
+  "legenda": "Cotia já teve a maior cooperativa agrícola do Brasil #PaulistaNoMapa #Cotia #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-11-29T13:01:48-03:00",
+  "drive_id": "1R8aTBPsHS2OuuNR_DCJEJ9hw5pNd5uGO",
+  "tamanho": 176351499,
+  "ia": true,
+  "sha256": "749929e893a0fe5f48d720fa07eb716b6f5aa25044caaa218f38982b0360ceca"
  }
 ]
