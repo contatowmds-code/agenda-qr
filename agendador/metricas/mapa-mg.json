@@ -1,15 +1,24 @@
 {
- "conferido": "2026-11-29T06:03:19+00:00",
+ "conferido": "2026-11-29T08:34:14+00:00",
  "reels": [
+  {
+   "id": "18095386184222043",
+   "quando": "2026-11-29T06:49:07+0000",
+   "legenda": "Belo Horizonte: a Pampulha é Patrimônio Mundial desde 2016 #MineiroNoMapa #BeloHorizonte #MinasGerais",
+   "link": "https://www.instagram.com/reel/DgUOLwStU4n/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18116051000184480",
    "quando": "2026-11-29T04:46:07+0000",
    "legenda": "Araguari: o café rende 740 milhões por ano no Triângulo #MineiroNoMapa #Araguari #MinasGerais",
    "link": "https://www.instagram.com/reel/DgUAEvgB7is/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18046389839836772",
@@ -236,7 +245,7 @@
    "legenda": "Ibirité tem parte do Parque Estadual Serra do Rola-Moça #MineiroNoMapa #Ibirité #MinasGerais",
    "link": "https://www.instagram.com/reel/DgLfiRITSc1/",
    "tipo": "REELS",
-   "curtidas": 1125,
+   "curtidas": 1127,
    "comentarios": 314,
    "comentarios_top": [
     "Ibirité é abençoada 🙌",
@@ -278,7 +287,7 @@
    "legenda": "Poços de Caldas fica dentro de um vulcão extinto #MineiroNoMapa #PoçosDeCaldas #MinasGerais",
    "link": "https://www.instagram.com/reel/DgKMxcOBf7q/",
    "tipo": "REELS",
-   "curtidas": 430,
+   "curtidas": 432,
    "comentarios": 58,
    "comentarios_top": [
     "Poços tem muito mais em população, essa conversa de 173 mil habitantes ja faz mais de 20 anos essa história, kkk, cresceu muito mais e agora a cidade está um caótica, sem estrutura, sem planejamento.",
@@ -527,7 +536,7 @@
    "legenda": "Juiz de Fora: a 4ª maior de Minas e que se reergue. Quem é de lá? #JuizDeFora #MineiroNoMapa #Minas",
    "link": "https://www.instagram.com/reel/Df8CCYRyK4z/",
    "tipo": "REELS",
-   "curtidas": 1109,
+   "curtidas": 1110,
    "comentarios": 80,
    "comentarios_top": [
     "Cidade grande, mas pobre. Não tem indústrias, nem empregos. Administração pessima.",
@@ -569,7 +578,7 @@
    "legenda": "Uberlândia, a 2ª maior cidade de Minas! Quem é de lá? #UberlândiaMG #MineiroNoMapa #Triângulo",
    "link": "https://www.instagram.com/reel/Df6tcmrwL9V/",
    "tipo": "REELS",
-   "curtidas": 1702,
+   "curtidas": 1705,
    "comentarios": 101,
    "comentarios_top": [
     "Engraçado, quando eu saí de Uberlândia em 2010, lá já tinha mais de 700 mil habitantes e hoje em 2026 só tem 713 mil???",
@@ -592,15 +601,6 @@
    "tipo": "REELS",
    "curtidas": 16,
    "comentarios": 6
-  },
-  {
-   "id": "18123097039962915",
-   "quando": "2026-11-18T07:47:35+0000",
-   "legenda": "Uberlândia: era distrito de Uberaba e hoje tem o dobro! 👇 #Minasgerais #Uberlandia #Triangulo",
-   "link": "https://www.instagram.com/reel/Df4AJ17yPxj/",
-   "tipo": "REELS",
-   "curtidas": 85,
-   "comentarios": 5
   }
  ]
 }
