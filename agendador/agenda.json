@@ -997,10 +997,9 @@
   "feito": {
    "youtube": "QNlyJWF2uXQ",
    "instagram": "18133757641627506",
-   "facebook": "1140415718748629"
+   "facebook": "1140415718748629",
+   "tiktok": "z:6b0bdd4d602194bc81a1befb"
   },
-  "erros": {
-   "tiktok": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  }
+  "erros": {}
  }
 ]
