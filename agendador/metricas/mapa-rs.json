@@ -1,6 +1,34 @@
 {
- "conferido": "2026-11-29T14:04:44+00:00",
+ "conferido": "2026-11-29T17:04:31+00:00",
  "reels": [
+  {
+   "id": "17914863414481145",
+   "quando": "2026-11-29T16:53:58+0000",
+   "legenda": "Canguçu: a Capital Nacional da Agricultura Familiar #GaúchoNoMapa #Canguçu #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgVTQyAhwFX/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17973221726965875",
+   "quando": "2026-11-29T15:21:22+0000",
+   "legenda": "União da Serra, a 2ª menor do RS, e a lenda do Pulador! #GaúchoNoMapa #UniãoDaSerra #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgVI3O2p9Sh/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18110575364262656",
+   "quando": "2026-11-29T14:29:03+0000",
+   "legenda": "Coronel Pilar: 90% da lavoura é uva #GaúchoNoMapa #CoronelPilar #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgVCu41BgDn/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18132130492868697",
    "quando": "2026-11-29T09:20:14+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/DgUfiw1PTzB/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18100038014670212",
@@ -72,8 +99,13 @@
    "legenda": "São Borja: terra de dois presidentes e ponte pra Argentina #GaúchoNoMapa #SãoBorja #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgTDzitB61m/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
+   "curtidas": 2,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Mapa"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18102515369391903",
@@ -254,12 +286,14 @@
    "link": "https://www.instagram.com/reel/DgOYdo-RD-i/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 2,
+   "comentarios": 4,
    "comentarios_top": [
     "Jacutinga",
-    "Jacutinga"
+    "Jacutinga",
+    "E faltou dizer que é uma cidade extremamente segura e com várias Falculdades/Universidades",
+    "Faltou dizer que Cachoeira tem o maior pomar e é o maior produtor de nozes pecan da América Latina com 1.500 hectares plantados\nE faltou dizer que Cachoeira é um dos maiores produtores de azeite de ol"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
   },
   {
@@ -435,38 +469,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "17941601952401026",
-   "quando": "2026-11-21T13:27:11+0000",
-   "legenda": "Santa Maria: uma romaria junta mais gente que os moradores da cidade! #GaúchoNoMapa #SantaMaria #RS",
-   "link": "https://www.instagram.com/reel/DgAVVGTAJK3/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18106511648635553",
-   "quando": "2026-11-20T22:27:52+0000",
-   "legenda": "Caxias do Sul: a 1ª imagem em cores da TV do Brasil saiu daqui! #GaúchoNoMapa #CaxiasDoSul #RS",
-   "link": "https://www.instagram.com/reel/Df-ueV_PwH0/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18089747837686428",
-   "quando": "2026-11-20T18:57:09+0000",
-   "legenda": "Pelotas: maior que São Paulo em área e chamada de Capital do Doce! #GaúchoNoMapa #Pelotas #RS",
-   "link": "https://www.instagram.com/reel/Df-WSGizLnu/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz Bagé"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ]
 }

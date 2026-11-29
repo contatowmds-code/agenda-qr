@@ -1,15 +1,30 @@
 {
- "conferido": "2026-11-29T14:04:44+00:00",
+ "conferido": "2026-11-29T17:04:31+00:00",
  "reels": [
+  {
+   "id": "17998822284024178",
+   "quando": "2026-11-29T16:04:01+0000",
+   "legenda": "Presidente Nereu: a cidade do fumo que já teve cinco nomes #CatarinenseNoMapa #PresidenteNereu #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgVNs95BVqa/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18499386775109327",
    "quando": "2026-11-29T13:43:51+0000",
    "legenda": "São Miguel do Oeste: a cidade mãe que nasceu de uma serraria de pinho #CatarinenseNoMapa #SãoMiguelDoOeste #SantaCatarin",
    "link": "https://www.instagram.com/reel/DgU9kKhpl3i/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Guaramirim",
+    "Faz ipumirim"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17947550436380781",
@@ -515,27 +530,6 @@
     "Mafra sc"
    ],
    "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18489898066117070",
-   "quando": "2026-11-26T21:36:53+0000",
-   "legenda": "Santiago do Sul_ quase 90 aves por morador #CatarinenseNoMapa #SantiagoDoSul #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgOFZPDE6xG/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 26,
-   "comentarios_top": [
-    "Senador Canedo go",
-    "Vc vai fazer o meu ?????",
-    "Fraiburgo",
-    "Fraiburgo",
-    "Senador Canedo GO",
-    "Itapiranga",
-    "???",
-    "????"
-   ],
-   "comentarios_lidos": 26,
    "mapa_nos_comentarios": 0
   }
  ]

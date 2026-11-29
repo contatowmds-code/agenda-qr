@@ -1,6 +1,30 @@
 {
- "conferido": "2026-11-29T14:04:44+00:00",
+ "conferido": "2026-11-29T17:04:31+00:00",
  "reels": [
+  {
+   "id": "18416518582090822",
+   "quando": "2026-11-29T16:10:13+0000",
+   "legenda": "Cotia já teve a maior cooperativa agrícola do Brasil #PaulistaNoMapa #Cotia #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DgVOaPdN-CZ/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "faz de Francisco Morato!"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18398800342167968",
+   "quando": "2026-11-29T14:08:18+0000",
+   "legenda": "Franco da Rocha: de parada de tropeiros ao Parque Estadual do Juquery #PaulistaNoMapa #FrancoDaRocha #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DgVAXsAh0QL/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18112094852578041",
    "quando": "2026-11-29T11:02:36+0000",
@@ -9,7 +33,6 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 4,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Palmeira do oeste",
     "Rubineia por favor",
@@ -34,7 +57,7 @@
    "legenda": "Aspásia nasceu numa fazenda e tem a laranja como rainha da lavoura #PaulistaNoMapa #Aspásia #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgUPK1CvXDG/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -93,7 +116,7 @@
    "legenda": "Fernão tem 3 bois pra cada morador e só 1.695 habitantes #PaulistaNoMapa #Fernão #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgR7XhOCHa9/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 9,
    "comentarios": 0
   },
   {
@@ -331,12 +354,13 @@
    "link": "https://www.instagram.com/reel/DgOVw8Vp_g9/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 2,
+   "comentarios": 3,
    "comentarios_top": [
     "São Paulo",
-    "Americanaaaaaaaaa"
+    "Americanaaaaaaaaa",
+    "Rio das Pedras"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -433,7 +457,12 @@
    "link": "https://www.instagram.com/reel/DgHoz6-hYmw/",
    "tipo": "REELS",
    "curtidas": 8,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "buri"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18026025137939009",
@@ -458,42 +487,6 @@
     "Indaiatuba"
    ],
    "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18119018086838149",
-   "quando": "2026-11-22T09:23:46+0000",
-   "legenda": "Osasco: o nome da cidade veio da terra natal de um italiano! #PaulistaNoMapa #Osasco #SP",
-   "link": "https://www.instagram.com/reel/DgCeWrWpLOc/",
-   "tipo": "REELS",
-   "curtidas": 13,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Barueri",
-    "Diadema - @paulistanomapaofc"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "17950640934361036",
-   "quando": "2026-11-21T18:58:42+0000",
-   "legenda": "Sorocaba já foi a Manchester Paulista e teve o maior mercado de mulas! #PaulistaNoMapa #Sorocaba #SP",
-   "link": "https://www.instagram.com/reel/DgA7Yjkvr_K/",
-   "tipo": "REELS",
-   "curtidas": 114,
-   "comentarios": 70,
-   "comentarios_top": [
-    "Fala de Jandira, nenhum perfil fala de Jandira",
-    "Votorantim",
-    "Limeira capital da jóia e bijuterias",
-    "Capela do alto",
-    "Capela do alto",
-    "Capela do alto",
-    "Capela do alto sp",
-    "Capela do alto sp"
-   ],
-   "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
   }
  ]

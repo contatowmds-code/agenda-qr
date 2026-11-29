@@ -1,6 +1,16 @@
 {
- "conferido": "2026-11-29T14:04:44+00:00",
+ "conferido": "2026-11-29T17:04:31+00:00",
  "reels": [
+  {
+   "id": "17908756131350377",
+   "quando": "2026-11-29T15:58:09+0000",
+   "legenda": "Ananindeua, a segunda maior cidade do Pará! #NorteNoMapa #Ananindeua #Pará",
+   "link": "https://www.instagram.com/reel/DgVM7YQADrV/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18184354489432657",
    "quando": "2026-11-29T10:28:19+0000",
@@ -9,10 +19,9 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 7,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
-    "Porto nacional to",
     "Boa vista Roraima",
+    "Porto nacional to",
     "Carazinho rs",
     "Carazinho rs",
     "Carazinho rs",
@@ -37,7 +46,7 @@
    "legenda": "Tupirama, a cidade que já se chamou Trindade! #NorteNoMapa #Tupirama #Tocantins",
    "link": "https://www.instagram.com/reel/DgTqQ8OhH42/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -382,15 +391,6 @@
    "link": "https://www.instagram.com/reel/Df9V3HKxILg/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17941462992400305",
-   "quando": "2026-11-20T00:05:49+0000",
-   "legenda": "Rio Branco: a capital que o Acre ganhou do Brasil #AcreanoNoMapa #RioBranco #AC",
-   "link": "https://www.instagram.com/reel/Df8U8OYtwQU/",
-   "tipo": "REELS",
-   "curtidas": 6,
    "comentarios": 0
   }
  ]

@@ -1,5 +1,5 @@
 {
- "conferido": "2026-11-29T14:04:44+00:00",
+ "conferido": "2026-11-29T17:04:31+00:00",
  "reels": [
   {
    "id": "18087623303528950",
@@ -7,9 +7,14 @@
    "legenda": "Rancho Alegre D'Oeste: ranchos alegres e causos de onça! #ParanaenseNoMapa #RanchoAlegreDOeste #Paraná",
    "link": "https://www.instagram.com/reel/DgU-jZJu9dz/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Guapirama"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18131548351868553",
@@ -41,7 +46,7 @@
    "link": "https://www.instagram.com/reel/DgTaAY1sGR8/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 5,
+   "comentarios": 7,
    "comentarios_top": [
     "Unifor"
    ],
@@ -160,7 +165,7 @@
    "legenda": "Castro: Capital Nacional do Leite e já foi capital do Paraná! #ParanaenseNoMapa #Castro #Paraná",
    "link": "https://www.instagram.com/reel/DgRTifFhoED/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -294,12 +299,7 @@
    "link": "https://www.instagram.com/reel/DgOjAW6PI0h/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Andirá Paraná"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18132714856807059",
