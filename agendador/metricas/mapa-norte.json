@@ -1,6 +1,16 @@
 {
- "conferido": "2026-11-29T17:04:31+00:00",
+ "conferido": "2026-11-29T19:37:52+00:00",
  "reels": [
+  {
+   "id": "18120101873122542",
+   "quando": "2026-11-29T19:07:11+0000",
+   "legenda": "Crixás do Tocantins, a cidade nascida com a Belém-Brasília! #NorteNoMapa #CrixásDoTocantins #Tocantins",
+   "link": "https://www.instagram.com/reel/DgVinplh8Rx/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17908756131350377",
    "quando": "2026-11-29T15:58:09+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgVM7YQADrV/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18184354489432657",
@@ -46,7 +55,7 @@
    "legenda": "Tupirama, a cidade que já se chamou Trindade! #NorteNoMapa #Tupirama #Tocantins",
    "link": "https://www.instagram.com/reel/DgTqQ8OhH42/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -382,15 +391,6 @@
    "link": "https://www.instagram.com/reel/Df-SRWCxT0Y/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18075533687756127",
-   "quando": "2026-11-20T09:33:20+0000",
-   "legenda": "Cruzeiro do Sul: a terra da farinha com selo de procedência #AcreanoNoMapa #CruzeiroDoSul #AC",
-   "link": "https://www.instagram.com/reel/Df9V3HKxILg/",
-   "tipo": "REELS",
-   "curtidas": 2,
    "comentarios": 0
   }
  ]

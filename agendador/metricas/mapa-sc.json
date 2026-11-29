@@ -1,15 +1,32 @@
 {
- "conferido": "2026-11-29T17:04:31+00:00",
+ "conferido": "2026-11-29T19:37:52+00:00",
  "reels": [
+  {
+   "id": "18125096012516883",
+   "quando": "2026-11-29T19:32:11+0000",
+   "legenda": "Laguna: berço de Anita Garibaldi e da República Juliana #CatarinenseNoMapa #Laguna #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgVlgWrPRiT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17998822284024178",
    "quando": "2026-11-29T16:04:01+0000",
    "legenda": "Presidente Nereu: a cidade do fumo que já teve cinco nomes #CatarinenseNoMapa #PresidenteNereu #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgVNs95BVqa/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 4,
+   "comentarios_top": [
+    "Faz schroeder",
+    "Antônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntônio carlosAntô",
+    "Faz são francisco donsul",
+    "Faz ipumirim"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18499386775109327",
@@ -345,7 +362,7 @@
    "legenda": "São Francisco do Sul: a primeira povoação de Santa Catarina #CatarinenseNoMapa #SãoFranciscoDoSul #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgQaMnEqaCq/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 1
   },
   {
@@ -471,7 +488,7 @@
    "legenda": "Indaial: criada, extinta e criada de novo #CatarinenseNoMapa #Indaial #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgOele1hIpI/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 16,
    "comentarios_top": [
     "Timbó",
@@ -515,22 +532,6 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18091047359322741",
-   "quando": "2026-11-26T23:38:09+0000",
-   "legenda": "Biguaçu_ já foi a capital de Santa Catarina #CatarinenseNoMapa #Biguaçu #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgOTSPHDsAx/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Ascure",
-    "Rio negrinho",
-    "Mafra sc"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ]
 }
