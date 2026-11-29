@@ -1,15 +1,24 @@
 {
- "conferido": "2026-11-29T11:34:12+00:00",
+ "conferido": "2026-11-29T14:04:44+00:00",
  "reels": [
+  {
+   "id": "18499386775109327",
+   "quando": "2026-11-29T13:43:51+0000",
+   "legenda": "São Miguel do Oeste: a cidade mãe que nasceu de uma serraria de pinho #CatarinenseNoMapa #SãoMiguelDoOeste #SantaCatarin",
+   "link": "https://www.instagram.com/reel/DgU9kKhpl3i/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17947550436380781",
    "quando": "2026-11-29T10:24:17+0000",
    "legenda": "Ermo: o primeiro plebiscito computadorizado da América do Sul #CatarinenseNoMapa #Ermo #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgUm1TLuAbs/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 4,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "São João Batista",
     "Faz schroeder meu nego"
@@ -80,9 +89,9 @@
    "curtidas": 4,
    "comentarios": 3,
    "comentarios_top": [
-    "Faz ipumirim",
     "Campo alegre",
-    "Campo belo do sul"
+    "Campo belo do sul",
+    "Faz ipumirim"
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
@@ -111,8 +120,8 @@
    "curtidas": 4,
    "comentarios": 2,
    "comentarios_top": [
-    "Campo erê - SC",
-    "Maravilha SC"
+    "Maravilha SC",
+    "Campo erê - SC"
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
@@ -142,9 +151,9 @@
    "curtidas": 7,
    "comentarios": 11,
    "comentarios_top": [
+    "❤️",
     "Canoinhas",
     "Antônio carlos",
-    "❤️",
     "Antônio carlos",
     "Antônio carlos",
     "Antônio carlos",
@@ -331,7 +340,13 @@
    "link": "https://www.instagram.com/reel/DgQWuYMhoj2/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "Senador Canedo GO",
+    "O meu"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18398844865166766",
@@ -404,7 +419,7 @@
    "legenda": "Barra Bonita_ a menor cidade de Santa Catarina #CatarinenseNoMapa #BarraBonita #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgPYGDuiru_/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 6,
    "comentarios_top": [
     "timbó sc",
@@ -521,27 +536,6 @@
     "????"
    ],
    "comentarios_lidos": 26,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18131181070649600",
-   "quando": "2026-11-26T15:33:43+0000",
-   "legenda": "Jardinópolis, a 7ª menor cidade de SC #CatarinenseNoMapa #Jardinópolis #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgNb0H3mfmu/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 8,
-   "comentarios_top": [
-    "Fraiburgo",
-    "São Joaquim",
-    "Timbó",
-    "F . Raí burgo",
-    "Fraiburgo",
-    "FRAIBURGOOOOOOO 😂",
-    "FRAIBURGO",
-    "FRAIBURGO"
-   ],
-   "comentarios_lidos": 8,
    "mapa_nos_comentarios": 0
   }
  ]

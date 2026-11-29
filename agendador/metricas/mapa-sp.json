@@ -1,5 +1,5 @@
 {
- "conferido": "2026-11-29T11:34:12+00:00",
+ "conferido": "2026-11-29T14:04:44+00:00",
  "reels": [
   {
    "id": "18112094852578041",
@@ -7,9 +7,17 @@
    "legenda": "Várzea Paulista: a cidade das orquídeas que nasceu por causa de um trem #PaulistaNoMapa #VárzeaPaulista #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgUrMeGq9-Q/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 4,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Palmeira do oeste",
+    "Rubineia por favor",
+    "Santa fé do sul por favor",
+    "Cabreúva, ao lado de Jundiaí"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18034746332916542",
@@ -85,7 +93,7 @@
    "legenda": "Fernão tem 3 bois pra cada morador e só 1.695 habitantes #PaulistaNoMapa #Fernão #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgR7XhOCHa9/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -425,12 +433,7 @@
    "link": "https://www.instagram.com/reel/DgHoz6-hYmw/",
    "tipo": "REELS",
    "curtidas": 8,
-   "comentarios": 1,
-   "comentarios_top": [
-    "buri"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18026025137939009",
@@ -447,7 +450,7 @@
    "legenda": "Campinas já se chamou São Carlos e só virou cidade em 1842! #PaulistaNoMapa #Campinas #SP",
    "link": "https://www.instagram.com/reel/DgDq00lPyOt/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 3,
    "comentarios_top": [
     "Indaiatuba",
