@@ -1,6 +1,16 @@
 {
- "conferido": "2026-11-29T03:03:11+00:00",
+ "conferido": "2026-11-29T06:03:19+00:00",
  "reels": [
+  {
+   "id": "18121404776091378",
+   "quando": "2026-11-29T03:55:25+0000",
+   "legenda": "São Sebastião do Rio Preto: a 3ª menor cidade de Minas Gerais já se chamou Cemitério #BrasilNoMapa #SãoSebastiãoDoRioPre",
+   "link": "https://www.instagram.com/reel/DgT6RGKB4Br/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18120834098003929",
    "quando": "2026-11-29T02:20:26+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgTvbhMRauo/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18095713793220726",
@@ -170,8 +179,8 @@
    "legenda": "Fortaleza_ a 4ª maior cidade do Brasil #BrasilNoMapa #Fortaleza #Ceará",
    "link": "https://www.instagram.com/reel/DgOQYvsEnSn/",
    "tipo": "REELS",
-   "curtidas": 422,
-   "comentarios": 19,
+   "curtidas": 423,
+   "comentarios": 20,
    "comentarios_top": [
     "A mais rica do Nordeste",
     "Ipú Ceará",
@@ -182,7 +191,7 @@
     "Moro em  Fortaleza",
     "Ipu"
    ],
-   "comentarios_lidos": 19,
+   "comentarios_lidos": 20,
    "mapa_nos_comentarios": 0
   },
   {
