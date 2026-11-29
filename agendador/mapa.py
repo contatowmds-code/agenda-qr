@@ -421,7 +421,19 @@ def resolucao(arq):
         if rot and abs(int(rot.group(1) or rot.group(2))) in (90, 270): w, h = h, w
         return w, h
     except Exception: return None
+def _amostra(arq):
+    """AMOSTRA DO GANCHO (29/11/2026): guarda no repositório uma folha pequena com 6 quadros dos primeiros 8 s do último vídeo de cada perfil
+    (agendador/amostras/<conta>.jpg, ~15 KB, sobrescreve). O cofre apaga o vídeo depois de postar; sem isso não dá para conferir se o gancho é o atual.
+    Nunca pode atrapalhar a postagem: qualquer erro é ignorado."""
+    try:
+        import re as _re, subprocess, pathlib
+        m = _re.match(r"(mapa-[a-z]+)-\d{7}", pathlib.Path(str(arq)).name)
+        if not m: return
+        d = pathlib.Path(__file__).resolve().parent / "amostras"; d.mkdir(exist_ok=True)
+        subprocess.run([_ffmpeg(), "-y", "-v", "error", "-t", "8.2", "-i", str(arq), "-vf", "fps=3/4,scale=150:-1,tile=6x1", "-frames:v", "1", "-q:v", "9", str(d / (m.group(1) + ".jpg"))], capture_output=True, timeout=120)
+    except Exception: pass
 def exige_1080(arq):
+    _amostra(arq)
     r = resolucao(arq)
     if r is not None and (r[0] < 1080 or r[1] < 1920): raise RuntimeError(f"RECUSADO 1080: o vídeo está em {r[0]}x{r[1]} e a regra do dono é no mínimo 1080x1920. Não foi postado; a sessão tem de renderizar de novo em 1080x1920.")
     return r

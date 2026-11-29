@@ -416,6 +416,7 @@ def arquivar(it, links):
         PUBLICADOS.write_text(json.dumps(pub, ensure_ascii=False, indent=1), encoding="utf-8")
         if not actions: return True
         _git("add", "agendador/agenda.json", "agendador/publicados.json")
+        if (AQUI / "amostras").is_dir(): _git("add", "-A", "agendador/amostras")   # folha do gancho do último vídeo de cada perfil (mapa.py _amostra)
         if _git("diff", "--cached", "--quiet").returncode == 0: ok = True
         else:
             _git("commit", "-q", "-m", f"publicado e arquivado: {it['id'][:40]}")
