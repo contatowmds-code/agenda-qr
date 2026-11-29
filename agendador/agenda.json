@@ -990,7 +990,10 @@
   "drive_id": "1TK2W71RVDHm7jh6TKP5QRZFCHUI6HTz4",
   "tamanho": 390838195,
   "ia": true,
-  "sha256": "e7d5539aee602c43aa02be5940df0f5b23e58b2d219516a62c2aff260e7b1f61"
+  "sha256": "e7d5539aee602c43aa02be5940df0f5b23e58b2d219516a62c2aff260e7b1f61",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3550308-v2.mp4",
+  "gh_asset": 806764792,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3505708 Barueri nasceu como aldeia em 1560 e tem PIB",
