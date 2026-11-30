@@ -1,6 +1,21 @@
 {
- "conferido": "2026-11-29T22:38:35+00:00",
+ "conferido": "2026-11-30T01:09:06+00:00",
  "reels": [
+  {
+   "id": "17917251261485691",
+   "quando": "2026-11-29T23:23:09+0000",
+   "legenda": "André da Rocha, a menor cidade do RS, ganha ponte nova! #GaúchoNoMapa #AndréDaRocha #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgWAA3kh8zU/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "A cidade da Paz..!"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18653426500029527",
    "quando": "2026-11-29T21:22:27+0000",
@@ -8,12 +23,12 @@
    "link": "https://www.instagram.com/reel/DgVyMfICJgQ/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios": 2,
    "comentarios_top": [
+    "Faz  IRAÍ",
     "Caxias do sul rs"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -63,7 +78,7 @@
    "legenda": "Esteio: casa da Expointer, com parque de 141 hectares #GaúchoNoMapa #Esteio #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgUUgHVshgq/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -95,7 +110,7 @@
    "legenda": "Porto Alegre: lago, mercado de 1869 e a Redenção #GaúchoNoMapa #PortoAlegre #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgTXdBdh8j6/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -469,15 +484,6 @@
    "link": "https://www.instagram.com/reel/DgDsEdeBxdl/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18101736956404021",
-   "quando": "2026-11-22T08:53:55+0000",
-   "legenda": "Passo Fundo: a Capital Nacional da Literatura e o segredo do trigo! #GaúchoNoMapa #PassoFundo #RS",
-   "link": "https://www.instagram.com/reel/DgCa6W-v2KI/",
-   "tipo": "REELS",
-   "curtidas": 3,
    "comentarios": 0
   }
  ]

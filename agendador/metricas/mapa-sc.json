@@ -1,6 +1,16 @@
 {
- "conferido": "2026-11-29T22:38:35+00:00",
+ "conferido": "2026-11-30T01:09:06+00:00",
  "reels": [
+  {
+   "id": "18419792650093307",
+   "quando": "2026-11-29T22:50:38+0000",
+   "legenda": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #CatarinenseNoMapa #Curitibanos #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgV8ONltYi2/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18125096012516883",
    "quando": "2026-11-29T19:32:11+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgVlgWrPRiT/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 1
   },
   {
    "id": "17998822284024178",
@@ -523,15 +532,6 @@
    ],
    "comentarios_lidos": 15,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18137520925739699",
-   "quando": "2026-11-27T00:05:43+0000",
-   "legenda": "São Miguel da Boa Vista: 4ª menor de SC #CatarinenseNoMapa #SãoMiguelDaBoaVista #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgOWYgdwrKj/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ]
 }

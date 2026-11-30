@@ -1,15 +1,24 @@
 {
- "conferido": "2026-11-29T22:38:35+00:00",
+ "conferido": "2026-11-30T01:09:06+00:00",
  "reels": [
+  {
+   "id": "17991752375881672",
+   "quando": "2026-11-29T22:59:01+0000",
+   "legenda": "Barcarena, a cidade do porto de Vila do Conde! #NorteNoMapa #Barcarena #Pará",
+   "link": "https://www.instagram.com/reel/DgV9JA-Txtb/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18120101873122542",
    "quando": "2026-11-29T19:07:11+0000",
    "legenda": "Crixás do Tocantins, a cidade nascida com a Belém-Brasília! #NorteNoMapa #CrixásDoTocantins #Tocantins",
    "link": "https://www.instagram.com/reel/DgVinplh8Rx/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "17908756131350377",
@@ -26,7 +35,7 @@
    "legenda": "Cachoeirinha, a cidade que nasceu de uma casa de palha! #NorteNoMapa #Cachoeirinha #Tocantins",
    "link": "https://www.instagram.com/reel/DgUnRYgAVJf/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 7,
    "comentarios_top": [
     "Boa vista Roraima",
@@ -382,15 +391,6 @@
    "link": "https://www.instagram.com/reel/Df-tBqsxdVs/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "17958509151273462",
-   "quando": "2026-11-20T18:21:20+0000",
-   "legenda": "Feijó é o maior município do Acre e tem povos isolados na floresta #AcreanoNoMapa #Feijó #AC",
-   "link": "https://www.instagram.com/reel/Df-SRWCxT0Y/",
-   "tipo": "REELS",
-   "curtidas": 1,
    "comentarios": 0
   }
  ]
