@@ -1,5 +1,5 @@
 {
- "conferido": "2026-11-30T01:09:06+00:00",
+ "conferido": "2026-11-30T04:09:51+00:00",
  "reels": [
   {
    "id": "18419792650093307",
@@ -8,8 +8,14 @@
    "link": "https://www.instagram.com/reel/DgV8ONltYi2/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Timbó faz o próximo",
+    "Timbó por favor vc nunca faz"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18125096012516883",
@@ -344,7 +350,7 @@
    "legenda": "Videira: Museu do Vinho e o berço da Perdigão #CatarinenseNoMapa #Videira #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgQhdEOBIKs/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 5,
    "comentarios_top": [
     "Fraiburgo",
@@ -381,13 +387,7 @@
    "link": "https://www.instagram.com/reel/DgQWuYMhoj2/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Senador Canedo GO",
-    "O meu"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "18398844865166766",
