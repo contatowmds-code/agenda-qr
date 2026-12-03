@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-02T22:19:34+00:00",
+ "conferido": "2026-12-03T00:50:15+00:00",
  "reels": [
+  {
+   "id": "18122748016974348",
+   "quando": "2026-12-02T22:44:16+0000",
+   "legenda": "Progresso - Gaúcho no Mapa - #progresso #gauchonomapa #cidade",
+   "link": "https://www.instagram.com/reel/DgdpsNmNOjp/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17917251261485691",
    "quando": "2026-11-29T23:23:09+0000",
@@ -9,10 +19,9 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
-    "A cidade da Paz..!",
-    "Faz AMETISTA DO SUL, PLANALTO e IRAÍ"
+    "Faz AMETISTA DO SUL, PLANALTO e IRAÍ",
+    "A cidade da Paz..!"
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
@@ -476,15 +485,6 @@
    "link": "https://www.instagram.com/reel/DgGeVbpOvAD/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "17968438677237578",
-   "quando": "2026-11-22T20:43:06+0000",
-   "legenda": "Gravataí: de aldeia guarani a 5 milhões de carros produzidos! #GaúchoNoMapa #Gravataí #rs",
-   "link": "https://www.instagram.com/reel/DgDsEdeBxdl/",
-   "tipo": "REELS",
-   "curtidas": 4,
    "comentarios": 0
   }
  ]
