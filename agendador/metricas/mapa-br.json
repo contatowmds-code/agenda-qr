@@ -1,6 +1,43 @@
 {
- "conferido": "2026-12-03T14:51:43+00:00",
+ "conferido": "2026-12-03T17:27:52+00:00",
  "reels": [
+  {
+   "id": "18124823822065050",
+   "quando": "2026-12-03T17:15:51+0000",
+   "legenda": "Carlos Gomes (RS): a cidade de 5 nomes e o atual veio de uma banda #CarlosGomes #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgfpFofBAK9/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18039123956903389",
+   "quando": "2026-12-03T16:37:54+0000",
+   "legenda": "São Gonçalo (RJ): a 2ª maior cidade do estado e a 'Cidade do Trabalho' #SãoGonçalo #RiodeJaneiro",
+   "link": "https://www.instagram.com/reel/DgfkxI1JBvq/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "17917250178664410",
+   "quando": "2026-12-03T16:10:24+0000",
+   "legenda": "Jardim Olinda (PR): nasceu de um loteamento de 8 alqueires #JardimOlinda #Paraná #curiosidades",
+   "link": "https://www.instagram.com/reel/DgfhmJdB1LT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18121572043797855",
+   "quando": "2026-12-03T15:19:39+0000",
+   "legenda": "Campo Grande (MS): o maior aquário de água doce do mundo e de graça #CampoGrande #MatoGrossoDoSul #turismo",
+   "link": "https://www.instagram.com/reel/Dgfbz53q2hW/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0
+  },
   {
    "id": "18001118682047900",
    "quando": "2026-12-03T14:40:21+0000",
@@ -8,8 +45,7 @@
    "link": "https://www.instagram.com/reel/DgfXS4Jz4pQ/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17995933805856005",
@@ -17,7 +53,7 @@
    "legenda": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Maceió #Alagoas #turismo",
    "link": "https://www.instagram.com/reel/DgfQxcSu045/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -269,7 +305,7 @@
    "legenda": "Fortaleza_ a 4ª maior cidade do Brasil #BrasilNoMapa #Fortaleza #Ceará",
    "link": "https://www.instagram.com/reel/DgOQYvsEnSn/",
    "tipo": "REELS",
-   "curtidas": 442,
+   "curtidas": 443,
    "comentarios": 20,
    "comentarios_top": [
     "A mais rica do Nordeste",

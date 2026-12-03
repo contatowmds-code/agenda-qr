@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-03T14:51:43+00:00",
+ "conferido": "2026-12-03T17:27:52+00:00",
  "reels": [
+  {
+   "id": "18107911619643680",
+   "quando": "2026-12-03T15:58:45+0000",
+   "legenda": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Monções #SãoPaulo #PaulistaNoMapa",
+   "link": "https://www.instagram.com/reel/DgfgTOQMePj/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18122226743085407",
    "quando": "2026-12-03T14:23:01+0000",
    "legenda": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Marinópolis #SãoPaulo #PaulistaNoMapa",
    "link": "https://www.instagram.com/reel/DgfVVjpBabA/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18129086977904896",
@@ -26,7 +35,7 @@
    "legenda": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #PaulistaNoMapa #SãoJoãoDeIracema #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgfLPO9h7pC/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 2,
    "comentarios_top": [
     "Santa fé do Sul",
@@ -41,7 +50,7 @@
    "legenda": "Diadema: de 4 bairros ligados por caminhos a uma das cidades mais densas #PaulistaNoMapa #Diadema #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgfH1oIJeQa/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -50,7 +59,7 @@
    "legenda": "Fernão: nasceu do primeiro café no sertão e hoje vive da laranja #PaulistaNoMapa #Fernão #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgV-R2WPMdV/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 2,
    "comentarios_top": [
     "Itaim Paulista",
@@ -471,15 +480,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18119633051464516",
-   "quando": "2026-11-25T21:45:03+0000",
-   "legenda": "São José dos Campos começou como fazenda dos jesuítas! #PaulistaNoMapa #SãoJoséDosCampos #SP",
-   "link": "https://www.instagram.com/reel/DgLhlh3kZHJ/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
   }
  ]
 }

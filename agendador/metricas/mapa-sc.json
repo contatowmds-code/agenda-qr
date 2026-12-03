@@ -1,15 +1,47 @@
 {
- "conferido": "2026-12-03T14:51:43+00:00",
+ "conferido": "2026-12-03T17:27:52+00:00",
  "reels": [
+  {
+   "id": "18119749289033219",
+   "quando": "2026-12-03T16:53:05+0000",
+   "legenda": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Pomerode #SantaCatarina #turismo",
+   "link": "https://www.instagram.com/reel/Dgfmg2LhQLb/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18133760251798235",
+   "quando": "2026-12-03T16:14:50+0000",
+   "legenda": "Frei Rogério (SC): a cenoura vale 36% da lavoura em 2.446 moradores #FreiRogerio #SantaCatarina #agro",
+   "link": "https://www.instagram.com/reel/DgfiIsnhgh_/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17872776126658691",
+   "quando": "2026-12-03T15:30:46+0000",
+   "legenda": "Campos Novos (SC): o Celeiro Catarinense com 74% da lavoura em soja #CamposNovos #SantaCatarina #agro",
+   "link": "https://www.instagram.com/reel/DgfdFpehgVt/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17899850577427468",
    "quando": "2026-12-03T14:17:25+0000",
    "legenda": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #RioNegrinho #SantaCatarina #turismo",
    "link": "https://www.instagram.com/reel/DgfUqMPh5mt/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Cadê São Joaquim!"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18661228273004182",
@@ -44,7 +76,12 @@
    "link": "https://www.instagram.com/reel/DgVlgWrPRiT/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz ipumirim"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17998822284024178",
@@ -126,7 +163,7 @@
    "legenda": "Barra Velha: do porto de baleias à cidade que o Supremo anulou #CatarinenseNoMapa #BarraVelha #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgTi84hBRwm/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -476,46 +513,6 @@
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18404298406204326",
-   "quando": "2026-11-27T09:39:30+0000",
-   "legenda": "Barra Bonita_ a menor cidade de Santa Catarina #CatarinenseNoMapa #BarraBonita #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgPYGDuiru_/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 6,
-   "comentarios_top": [
-    "timbó sc",
-    "Maravilha SC",
-    "Corupá SC",
-    "Concórdia SC",
-    "Maravilha SC",
-    "Maravilha SC"
-   ],
-   "comentarios_lidos": 6,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17969357201999501",
-   "quando": "2026-11-27T02:27:28+0000",
-   "legenda": "Alto Bela Vista: Caminho Encanto das Águas #CatarinenseNoMapa #AltoBelaVista #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgOmkuLtY8a/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 2,
-   "comentarios_top": [],
-   "comentarios_lidos": 0,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17883428478553955",
-   "quando": "2026-11-27T01:46:42+0000",
-   "legenda": "Içara: 85 toneladas de mel por ano #CatarinenseNoMapa #Içara #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgOh93PBSkl/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ]
 }

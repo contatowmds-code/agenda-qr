@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-03T14:51:43+00:00",
+ "conferido": "2026-12-03T17:27:52+00:00",
  "reels": [
+  {
+   "id": "18112268600295216",
+   "quando": "2026-12-03T16:57:34+0000",
+   "legenda": "Douradoquara: o Rio Dourados e a cidade do Triângulo Mineiro #MineiroNoMapa #Douradoquara #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dgfm_d5Bd3u/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18113476619189676",
+   "quando": "2026-12-03T15:44:27+0000",
+   "legenda": "Nova Lima: a cidade do ouro com PIB de 12 bilhões #MineiroNoMapa #NovaLima #MinasGerais",
+   "link": "https://www.instagram.com/reel/DgfejtgKKcL/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 2
+  },
   {
    "id": "18251668351311412",
    "quando": "2026-12-03T13:59:59+0000",
    "legenda": "Seritinga: o nome quer dizer morro branco #MineiroNoMapa #Seritinga #MinasGerais",
    "link": "https://www.instagram.com/reel/DgfSqi0ukrl/",
    "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "18124599229945569",
@@ -96,7 +114,14 @@
    "link": "https://www.instagram.com/reel/DgTRiJvBYxw/",
    "tipo": "REELS",
    "curtidas": 10,
-   "comentarios": 5
+   "comentarios": 5,
+   "comentarios_top": [
+    "São Miguel do anta por favor 😢",
+    "Esperando por Santo Antônio do Rio Abaixo",
+    "Esperando Felixlândia ainda😢"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18276707992305264",
@@ -245,7 +270,7 @@
    "legenda": "Teófilo Otoni virou capital de Minas e das pedras #MineiroNoMapa #TeófiloOtoni #MinasGerais",
    "link": "https://www.instagram.com/reel/DgOWuprMTY0/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 11,
    "comentarios": 239,
    "comentarios_top": [
     "Resplendor mg",
@@ -325,7 +350,7 @@
    "legenda": "Ibirité tem parte do Parque Estadual Serra do Rola-Moça #MineiroNoMapa #Ibirité #MinasGerais",
    "link": "https://www.instagram.com/reel/DgLfiRITSc1/",
    "tipo": "REELS",
-   "curtidas": 1317,
+   "curtidas": 1320,
    "comentarios": 320,
    "comentarios_top": [
     "Ibirité",
@@ -367,7 +392,7 @@
    "legenda": "Poços de Caldas fica dentro de um vulcão extinto #MineiroNoMapa #PoçosDeCaldas #MinasGerais",
    "link": "https://www.instagram.com/reel/DgKMxcOBf7q/",
    "tipo": "REELS",
-   "curtidas": 551,
+   "curtidas": 555,
    "comentarios": 67,
    "comentarios_top": [
     "Poços tem muito mais em população, essa conversa de 173 mil habitantes ja faz mais de 20 anos essa história, kkk, cresceu muito mais e agora a cidade está um caótica, sem estrutura, sem planejamento.",
@@ -388,7 +413,7 @@
    "legenda": "Santa Luzia tem Centro Histórico tombado e rua de 2 km #MineiroNoMapa #SantaLuzia #ᴍɪɴᴀsɢᴇʀᴀɪs",
    "link": "https://www.instagram.com/reel/DgJCZqCS6xe/",
    "tipo": "REELS",
-   "curtidas": 841,
+   "curtidas": 843,
    "comentarios": 138,
    "comentarios_top": [
     "Santa Luzia são Benedito Minas Gerais 😍😍😍😍😍",
@@ -409,7 +434,7 @@
    "legenda": "Sete Lagoas abriga o maior complexo da Iveco no mundo #MineiroNoMapa #SeteLagoas #ᴍɪɴᴀsɢᴇʀᴀɪs",
    "link": "https://www.instagram.com/reel/DgHwxsFSGfJ/",
    "tipo": "REELS",
-   "curtidas": 1254,
+   "curtidas": 1256,
    "comentarios": 140,
    "comentarios_top": [
     "Jequitibá MG",
@@ -472,7 +497,7 @@
    "legenda": "Governador Valadares é considerada capital do voo livre #MineiroNoMapa #GovernadorValadares #mg",
    "link": "https://www.instagram.com/reel/DgCaedzSPrB/",
    "tipo": "REELS",
-   "curtidas": 1372,
+   "curtidas": 1376,
    "comentarios": 372,
    "comentarios_top": [
     "Cidade do Peperes ❤️❤️❤️",
@@ -514,7 +539,7 @@
    "legenda": "Ipatinga cresceu em volta da Usiminas, inaugurada em 1962 #MineiroNoMapa #Ipatinga #mg",
    "link": "https://www.instagram.com/reel/DgA9dNPP8Kk/",
    "tipo": "REELS",
-   "curtidas": 5021,
+   "curtidas": 5023,
    "comentarios": 339,
    "comentarios_top": [
     "E temos uma cidade dentro de Ipatinga que se chama :  @bejotacabuloso",
@@ -557,48 +582,16 @@
    "link": "https://www.instagram.com/reel/Df-vboySwP6/",
    "tipo": "REELS",
    "curtidas": 22,
-   "comentarios": 6
-  },
-  {
-   "id": "18107354489365463",
-   "quando": "2026-11-20T19:03:55+0000",
-   "legenda": "Montes Claros: a cidade do Norte de Minas que tem dois aniversários #MineiroNoMapa #MontesClaros #mg",
-   "link": "https://www.instagram.com/reel/Df-XJRnygAt/",
-   "tipo": "REELS",
-   "curtidas": 506,
-   "comentarios": 46,
+   "comentarios": 6,
    "comentarios_top": [
-    "Montes Claros MG deve ter mais de 500 mil habitantes, muita gente de outras cidades vizinhas que moram e trabalham na cidade mas votam em seus respectivos municípios.",
-    "JANAÚBA MG",
-    "Faltou muita coisa importante",
-    "Montes Claros tem bem mais de 500 mil habitantes e uma população flutuante de 2 milhões de pessoas.",
-    "Não é 440.00 mil",
-    "Ubá",
-    "uai  só,sou de montês claros capital do pequi",
-    "Simmmmmm"
+    "🔥🔥🔥",
+    "Faz Bias fortes pls....",
+    "Por favor",
+    "Patrocinio",
+    "Minha querida e linda cidade",
+    "Matozinhos"
    ],
-   "comentarios_lidos": 41,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18105948578537930",
-   "quando": "2026-11-20T09:50:49+0000",
-   "legenda": "Contagem: o nome parece de matemática, mas vem de um posto de imposto #MineiroNoMapa #Contagem #MG",
-   "link": "https://www.instagram.com/reel/Df9X1dCSG6g/",
-   "tipo": "REELS",
-   "curtidas": 31,
-   "comentarios": 103,
-   "comentarios_top": [
-    "Matozinhos",
-    "Faz jaboticatubas",
-    "Carmo do Parnaíba",
-    "Carmo do Parnaíba",
-    "Carmo do Parnaíba",
-    "Carmo do Parnaíba",
-    "Carmo do Parnaíba",
-    "Carmo do Parnaíba"
-   ],
-   "comentarios_lidos": 50,
+   "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
   }
  ]

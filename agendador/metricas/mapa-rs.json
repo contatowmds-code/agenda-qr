@@ -1,15 +1,47 @@
 {
- "conferido": "2026-12-03T14:51:43+00:00",
+ "conferido": "2026-12-03T17:27:52+00:00",
  "reels": [
+  {
+   "id": "18116517748886378",
+   "quando": "2026-12-03T16:46:44+0000",
+   "legenda": "Giruá: a Terra do Butiá, com palmeiras de 300 anos #GaúchoNoMapa #Giruá #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgflwhPhRkm/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18061044818576412",
+   "quando": "2026-12-03T15:52:44+0000",
+   "legenda": "Iraí: água termal a 36 graus e meio #GaúchoNoMapa #Iraí #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgffgtnhBrn/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "OBRIGADO"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18123980707966181",
    "quando": "2026-12-03T14:32:36+0000",
    "legenda": "Planalto: daqui nasceu Ametista do Sul #GaúchoNoMapa #Planalto #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfWaQpNq_i/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 5,
+   "comentarios_top": [
+    "Três forquilhas RS vizinha de terra de areia",
+    "Obrigado",
+    "Tavares rs",
+    "Tavares rs",
+    "Soledade rs"
+   ],
+   "comentarios_lidos": 5,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18089534444735406",
@@ -17,8 +49,13 @@
    "legenda": "Ametista do Sul: a única igreja do mundo de ametista #GaúchoNoMapa #AmetistaDoSul #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfPOKVqh6T/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Obrigado"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17962695696014249",
@@ -440,36 +477,6 @@
     "Gravataí"
    ],
    "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18643169917062995",
-   "quando": "2026-11-25T21:33:59+0000",
-   "legenda": "Alvorada_ 187 mil pessoas em 72 km², quase como Porto Alegre! #GaúchoNoMapa #Alvorada #RS",
-   "link": "https://www.instagram.com/reel/DgLgWDSBA1R/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Faz Cerro Grande do Sul pfvr",
-    "Faz de Giruá"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18172778032466695",
-   "quando": "2026-11-25T15:33:08+0000",
-   "legenda": "Cachoeirinha_ a cidade mais densa do RS, com 3.112 pessoas por km²! #GaúchoNoMapa #Cachoeirinha #RS",
-   "link": "https://www.instagram.com/reel/DgK3DCEwFWU/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Santa rosa RS",
-    "Cerro Grande do Sul/ RS"
-   ],
-   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   }
  ]

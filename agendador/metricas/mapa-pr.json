@@ -1,6 +1,34 @@
 {
- "conferido": "2026-12-03T14:51:43+00:00",
+ "conferido": "2026-12-03T17:27:52+00:00",
  "reels": [
+  {
+   "id": "18095309393241631",
+   "quando": "2026-12-03T17:21:29+0000",
+   "legenda": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
+   "link": "https://www.instagram.com/reel/DgfpxGFKnel/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18102235379689219",
+   "quando": "2026-12-03T16:42:15+0000",
+   "legenda": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Flórida #Paraná #história",
+   "link": "https://www.instagram.com/reel/DgflPLJh_Pu/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18137256016689124",
+   "quando": "2026-12-03T16:04:32+0000",
+   "legenda": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #UniãoDaVitória #Paraná #história",
+   "link": "https://www.instagram.com/reel/Dgfg7HpBekZ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18120592850094932",
    "quando": "2026-12-03T11:45:21+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/DgfDTMNhVVt/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17992242120113524",
@@ -312,7 +339,12 @@
    "link": "https://www.instagram.com/reel/DgPafvTFPkc/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Andirá por favor"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18166062118545067",
@@ -321,7 +353,12 @@
    "link": "https://www.instagram.com/reel/DgOjAW6PI0h/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Andirá Paraná"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18132714856807059",
@@ -454,45 +491,6 @@
     "Londrinaa capital do cafe"
    ],
    "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18119285408601883",
-   "quando": "2026-11-24T22:31:32+0000",
-   "legenda": "Araucária: a cidade da refinaria que também tem imigração polonesa! #ParanaenseNoMapa #Araucária #pr",
-   "link": "https://www.instagram.com/reel/DgJB0NDvnxp/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18105587558342439",
-   "quando": "2026-11-24T10:44:14+0000",
-   "legenda": "Guarapuava: o maior município do Paraná e Capital do Malte! #ParanaenseNoMapa #Guarapuava #pr",
-   "link": "https://www.instagram.com/reel/DgHxKADxFmD/",
-   "tipo": "REELS",
-   "curtidas": 9,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Imbituva",
-    "Itati"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18003442176044609",
-   "quando": "2026-11-23T22:56:03+0000",
-   "legenda": "Guarapuava: o maior município do Paraná e Capital do Malte! #ParanaenseNoMapa #Guarapuava #pr",
-   "link": "https://www.instagram.com/reel/DgGf7fRPqnL/",
-   "tipo": "REELS",
-   "curtidas": 12,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Santa Terezinha de Itaipu",
-    "Santa Terezinha de Itaipu"
-   ],
-   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   }
  ]
