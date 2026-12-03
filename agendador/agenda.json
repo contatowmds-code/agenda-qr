@@ -1025,5 +1025,22 @@
   "erros": {
    "youtube": "youtube em espera até 03/12 22:57 (limite de envios do canal)"
   }
+ },
+ {
+  "id": "mapa-mg 3167004 Serranos (MG): cachoeira a 2 km do centro e ",
+  "arquivo": "videos/mapa-mg-3167004.mp4",
+  "legenda": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Serranos #MinasGerais #turismo",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-03T20:10:03-03:00",
+  "drive_id": "1T7wjmb6lyn2ElsOJ7julcz5Jxc7--kli",
+  "tamanho": 193272770,
+  "ia": true,
+  "sha256": "4b30a1c817b32fee096745baf14155e91ccd0d883ffd40c5590e2685504dd1ac"
  }
 ]
