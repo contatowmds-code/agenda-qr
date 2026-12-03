@@ -1146,7 +1146,10 @@
   "drive_id": "1ehEfNlcewdJNu7Zl4MLBpPzyVEHwaDkc",
   "tamanho": 191327173,
   "ia": true,
-  "sha256": "42cc5b74dcf232ce9ebafe30eab4591f45b6656d877ae33c93d93f81ee98a045"
+  "sha256": "42cc5b74dcf232ce9ebafe30eab4591f45b6656d877ae33c93d93f81ee98a045",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3304904.mp4",
+  "gh_asset": 828048625,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4108106 Flórida (PR): nasceu da luta de 2 famílias n",
