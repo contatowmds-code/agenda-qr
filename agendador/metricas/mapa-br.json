@@ -1,6 +1,43 @@
 {
- "conferido": "2026-12-03T11:51:34+00:00",
+ "conferido": "2026-12-03T14:51:43+00:00",
  "reels": [
+  {
+   "id": "18001118682047900",
+   "quando": "2026-12-03T14:40:21+0000",
+   "legenda": "Nova Aliança do Ivaí (PR): a menor cidade do estado e as 140 mil galinhas #NovaAliança #Paraná #turismo",
+   "link": "https://www.instagram.com/reel/DgfXS4Jz4pQ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17995933805856005",
+   "quando": "2026-12-03T13:43:46+0000",
+   "legenda": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Maceió #Alagoas #turismo",
+   "link": "https://www.instagram.com/reel/DgfQxcSu045/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18143284861633436",
+   "quando": "2026-12-03T13:02:27+0000",
+   "legenda": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #MiguelLeão #Piauí #turismo",
+   "link": "https://www.instagram.com/reel/DgfMGj2OsN3/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "17968787586034545",
+   "quando": "2026-12-03T11:54:19+0000",
+   "legenda": "Engenho Velho: a pequena cidade gaúcha onde mais da metade é terra indígena #BrasilNoMapa #EngenhoVelho #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgfEStMBhzB/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18139915024638646",
    "quando": "2026-11-29T22:22:36+0000",
@@ -8,8 +45,7 @@
    "link": "https://www.instagram.com/reel/DgV49zDRMXm/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17919006357548716",

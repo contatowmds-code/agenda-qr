@@ -1,6 +1,49 @@
 {
- "conferido": "2026-12-03T11:51:34+00:00",
+ "conferido": "2026-12-03T14:51:43+00:00",
  "reels": [
+  {
+   "id": "18122226743085407",
+   "quando": "2026-12-03T14:23:01+0000",
+   "legenda": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Marinópolis #SãoPaulo #PaulistaNoMapa",
+   "link": "https://www.instagram.com/reel/DgfVVjpBabA/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18129086977904896",
+   "quando": "2026-12-03T13:52:10+0000",
+   "legenda": "Suzano: do trem ao papel de eucalipto, a cidade que escreve com Z #PaulistaNoMapa #Suzano #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DgfRvitt51V/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17932116870429371",
+   "quando": "2026-12-03T12:55:05+0000",
+   "legenda": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #PaulistaNoMapa #SãoJoãoDeIracema #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DgfLPO9h7pC/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Santa fé do Sul",
+    "JOSE BONIFÁCIO PFVVVVVV"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18129597062316969",
+   "quando": "2026-12-03T12:25:39+0000",
+   "legenda": "Diadema: de 4 bairros ligados por caminhos a uma das cidades mais densas #PaulistaNoMapa #Diadema #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DgfH1oIJeQa/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18132956476864099",
    "quando": "2026-11-29T23:08:37+0000",
@@ -9,7 +52,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Itaim Paulista",
     "Cabreúva"
@@ -438,56 +480,6 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "18140548111660722",
-   "quando": "2026-11-25T15:44:16+0000",
-   "legenda": "São José do Rio Preto nasceu em 1852, em terreno doado! #PaulistaNoMapa #SãoJoséDoRioPreto #SP",
-   "link": "https://www.instagram.com/reel/DgK4Tc_AGJM/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Descalvado 😢"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18054386741818345",
-   "quando": "2026-11-25T09:43:04+0000",
-   "legenda": "Borá é a menor cidade de São Paulo, e não tem nenhum semáforo! #PaulistaNoMapa #Borá #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgKO9uqDTTV/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "17984408982129219",
-   "quando": "2026-11-24T22:55:28+0000",
-   "legenda": "Santo André herdou o nome de uma vila de 1553 que durou poucos anos! #PaulistaNoMapa #SantoAndré #SP",
-   "link": "https://www.instagram.com/reel/DgJEnDWPv-h/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Dia 3 pedindo Indaiatuba",
-    "Dia 3 pedindo Indaiatuba",
-    "Dia 3 pedindo Indaiatuba",
-    "Dia 3 pedindo Indaiatuba",
-    "Dia 3 pedindo Indaiatuba"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18142438756628630",
-   "quando": "2026-11-24T09:33:43+0000",
-   "legenda": "São Bernardo do Campo: a cidade do móvel e do automóvel! #PaulistaNoMapa #SãoBernardoDoCampo #SP",
-   "link": "https://www.instagram.com/reel/DgHoz6-hYmw/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 1
   }
  ]
 }

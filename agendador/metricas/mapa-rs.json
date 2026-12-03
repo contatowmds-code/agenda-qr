@@ -1,6 +1,34 @@
 {
- "conferido": "2026-12-03T11:51:34+00:00",
+ "conferido": "2026-12-03T14:51:43+00:00",
  "reels": [
+  {
+   "id": "18123980707966181",
+   "quando": "2026-12-03T14:32:36+0000",
+   "legenda": "Planalto: daqui nasceu Ametista do Sul #GaúchoNoMapa #Planalto #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgfWaQpNq_i/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18089534444735406",
+   "quando": "2026-12-03T13:30:09+0000",
+   "legenda": "Ametista do Sul: a única igreja do mundo de ametista #GaúchoNoMapa #AmetistaDoSul #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgfPOKVqh6T/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17962695696014249",
+   "quando": "2026-12-03T12:06:03+0000",
+   "legenda": "Cruzaltense: a cidade que a Justiça derrubou #GaúchoNoMapa #Cruzaltense #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgfFlL1In_0/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17920232604493768",
    "quando": "2026-12-03T11:34:24+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/DgfB9OyIaLy/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18122748016974348",
@@ -444,48 +471,6 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17914907580588390",
-   "quando": "2026-11-25T09:30:53+0000",
-   "legenda": "Santa Cruz do Sul_ tabaco, Oktoberfest e 4 cidades filhas! #GaúchoNoMapa #SantaCruzDoSul #RS",
-   "link": "https://www.instagram.com/reel/DgKNlrwz8D3/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Novo Cabrais",
-    "NOVO CABRAIIISSSS",
-    "Novo cabrais @schaurich.ariel @pfeifervicente @luciopettermann @koller.davi @erick526__ @yasminluana.0 @leozinn.rbx @menezesstahl",
-    "Novo cabrais",
-    "Cachoeira do sul"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17917258329287521",
-   "quando": "2026-11-24T22:45:58+0000",
-   "legenda": "São Leopoldo: Berço da Colonização Alemã e o segredo das motosserras! #GaúchoNoMapa #SãoLeopoldo #RS",
-   "link": "https://www.instagram.com/reel/DgJDdwEht8E/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Santo Antônio do Palma",
-    "Capela de Santana"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17978967192143697",
-   "quando": "2026-11-24T10:35:25+0000",
-   "legenda": "Viamão: a cidade que já foi capital do Rio Grande do Sul! #GaúchoNoMapa #Viamão #RS",
-   "link": "https://www.instagram.com/reel/DgHwIYHPvPl/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ]
 }

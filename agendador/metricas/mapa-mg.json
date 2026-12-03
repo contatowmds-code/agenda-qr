@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-03T11:51:34+00:00",
+ "conferido": "2026-12-03T14:51:43+00:00",
  "reels": [
+  {
+   "id": "18251668351311412",
+   "quando": "2026-12-03T13:59:59+0000",
+   "legenda": "Seritinga: o nome quer dizer morro branco #MineiroNoMapa #Seritinga #MinasGerais",
+   "link": "https://www.instagram.com/reel/DgfSqi0ukrl/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18124599229945569",
+   "quando": "2026-12-03T12:35:14+0000",
+   "legenda": "Passos: a cidade que produz quase 90 milhões de litros de leite #MineiroNoMapa #Passos #MinasGerais",
+   "link": "https://www.instagram.com/reel/DgfI5lfTefC/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 2
+  },
   {
    "id": "18634385218065384",
    "quando": "2026-11-29T22:00:51+0000",
@@ -9,7 +28,6 @@
    "tipo": "REELS",
    "curtidas": 10,
    "comentarios": 14,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Bias fortes por favor é pertinho de Pedro Teixeira 3 km",
     "Pq vc n faz ipaba mano",
@@ -279,7 +297,18 @@
    "link": "https://www.instagram.com/reel/DgNZpebF9JM/",
    "tipo": "REELS",
    "curtidas": 17,
-   "comentarios": 7
+   "comentarios": 7,
+   "comentarios_top": [
+    "Gonzaga Mg",
+    "Maravilhosa cidade ! Povo hospitaleiro ❤️😍 amo de mais",
+    "Leandro Ferreira",
+    "Jaboticatubassss pfvrrr",
+    "Bom demais! Deve ser a picanha mais barata do Brasil também.",
+    "Faz ipaba",
+    "São João do Oriente"
+   ],
+   "comentarios_lidos": 7,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18033657050693205",
@@ -296,7 +325,7 @@
    "legenda": "Ibirité tem parte do Parque Estadual Serra do Rola-Moça #MineiroNoMapa #Ibirité #MinasGerais",
    "link": "https://www.instagram.com/reel/DgLfiRITSc1/",
    "tipo": "REELS",
-   "curtidas": 1316,
+   "curtidas": 1317,
    "comentarios": 320,
    "comentarios_top": [
     "Ibirité",
@@ -338,7 +367,7 @@
    "legenda": "Poços de Caldas fica dentro de um vulcão extinto #MineiroNoMapa #PoçosDeCaldas #MinasGerais",
    "link": "https://www.instagram.com/reel/DgKMxcOBf7q/",
    "tipo": "REELS",
-   "curtidas": 550,
+   "curtidas": 551,
    "comentarios": 67,
    "comentarios_top": [
     "Poços tem muito mais em população, essa conversa de 173 mil habitantes ja faz mais de 20 anos essa história, kkk, cresceu muito mais e agora a cidade está um caótica, sem estrutura, sem planejamento.",
@@ -359,7 +388,7 @@
    "legenda": "Santa Luzia tem Centro Histórico tombado e rua de 2 km #MineiroNoMapa #SantaLuzia #ᴍɪɴᴀsɢᴇʀᴀɪs",
    "link": "https://www.instagram.com/reel/DgJCZqCS6xe/",
    "tipo": "REELS",
-   "curtidas": 840,
+   "curtidas": 841,
    "comentarios": 138,
    "comentarios_top": [
     "Santa Luzia são Benedito Minas Gerais 😍😍😍😍😍",
@@ -422,7 +451,7 @@
    "legenda": "Uberaba: onde acharam um dos maiores dinossauros do Brasil #MineiroNoMapa #Uberaba #mg",
    "link": "https://www.instagram.com/reel/DgDssJFyr3V/",
    "tipo": "REELS",
-   "curtidas": 341,
+   "curtidas": 342,
    "comentarios": 109,
    "comentarios_top": [
     "Uberaba, surpreendendo a cada dia… \nCrescendo com qualidade de vida pois só números não importam…\nFazendo do Triângulo SUL um polo tbm no Turismo…",
@@ -443,7 +472,7 @@
    "legenda": "Governador Valadares é considerada capital do voo livre #MineiroNoMapa #GovernadorValadares #mg",
    "link": "https://www.instagram.com/reel/DgCaedzSPrB/",
    "tipo": "REELS",
-   "curtidas": 1370,
+   "curtidas": 1372,
    "comentarios": 372,
    "comentarios_top": [
     "Cidade do Peperes ❤️❤️❤️",
@@ -485,7 +514,7 @@
    "legenda": "Ipatinga cresceu em volta da Usiminas, inaugurada em 1962 #MineiroNoMapa #Ipatinga #mg",
    "link": "https://www.instagram.com/reel/DgA9dNPP8Kk/",
    "tipo": "REELS",
-   "curtidas": 5020,
+   "curtidas": 5021,
    "comentarios": 339,
    "comentarios_top": [
     "E temos uma cidade dentro de Ipatinga que se chama :  @bejotacabuloso",
@@ -571,36 +600,6 @@
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18438282328148044",
-   "quando": "2026-11-20T00:17:13+0000",
-   "legenda": "Uberlândia: a 2ª maior cidade de Minas tinha 124 mil pessoas em 1970 #MineiroNoMapa #Uberlândia #mg",
-   "link": "https://www.instagram.com/reel/Df8WFXISvf_/",
-   "tipo": "REELS",
-   "curtidas": 50,
-   "comentarios": 5
-  },
-  {
-   "id": "18140877538653294",
-   "quando": "2026-11-19T21:21:43+0000",
-   "legenda": "Juiz de Fora: a 4ª maior de Minas e que se reergue. Quem é de lá? #JuizDeFora #MineiroNoMapa #Minas",
-   "link": "https://www.instagram.com/reel/Df8CCYRyK4z/",
-   "tipo": "REELS",
-   "curtidas": 1177,
-   "comentarios": 82,
-   "comentarios_top": [
-    "Cidade grande, mas pobre. Não tem indústrias, nem empregos. Administração pessima.",
-    "É morro desbarrancando, é fábrica fechando, é faculdade que não cabe mais….\nEra uma vez uma cidade mineira",
-    "Agora esta quebrada, triste Juiz de Fora.😢",
-    "Minha cidade natal mau administrada 😓",
-    "Infelizmente Juiz de Fora falta muita estrutura !",
-    "Amei JF, mas ela ficou esquecida no tempo. Não tem nada. Não tem investimentos, faltam locais de lazer…pessoal vai em lago de condomínio p ter o quê fazer! Cidade perdida.",
-    "Eu sou De Juiz  De  Fora  Linda 👏👏👏👏👏❤️❤️",
-    "Eu moro em Bias fortes 🔥🔥"
-   ],
-   "comentarios_lidos": 49,
-   "mapa_nos_comentarios": 2
   }
  ]
 }
