@@ -266,6 +266,23 @@ def instagram(it, d, arq):
 def facebook(it, d, arq):
     """Reel da Página do Facebook enviando o ARQUIVO."""
     pid, tok = d["fb_page_id"], d["fb_token"]
+    # POSTAR NO INSTAGRAM E NO FACEBOOK JUNTOS (dono, 03/12/2026): a API não tem a "caixinha" do Meta Business. O jeito é o dono ligar, no app do Instagram do perfil,
+    # o compartilhamento automático dos Reels com o Facebook; aí o próprio Instagram leva o Reel para a Página, como postagem cruzada. Perfil listado em
+    # agendador/fb_via_ig.txt (um por linha, ex.: mapa-sc) NÃO recebe o Reel separado do robô (senão duplica) e o robô só confere se o Reel chegou ao Facebook.
+    try: _via = [x.strip() for x in (Path(__file__).parent / "fb_via_ig.txt").read_text(encoding="utf-8").split() if x.strip() and not x.startswith("#")]
+    except Exception: _via = []
+    if it.get("conta") in _via:
+        L = [time.strftime("%d/%m %H:%M") + " UTC | " + str(it.get("conta")) + " | Facebook via Instagram (postagem cruzada)"]
+        try:
+            r = requests.get(f"{GRAPH}/{d['ig_user_id']}/media", params={"fields": "id,timestamp,permalink,media_product_type", "limit": 6, "access_token": tok}, timeout=60).json()
+            for x in r.get("data", []):
+                i2 = requests.get(f"{GRAPH}/{x['id']}/insights", params={"metric": "views,facebook_views,crossposted_views", "access_token": tok}, timeout=60).json()
+                L.append(f"{x.get('timestamp','')[:16]} | {x.get('permalink')} | " + (" ".join(f"{m.get('name')}={((m.get('values') or [{}])[0]).get('value')}" for m in i2.get("data", [])) or str(i2.get("error", i2))[:160]))
+            pr = requests.get(f"{GRAPH}/{pid}/video_reels", params={"fields": "id,created_time,length,views,permalink_url", "limit": 6, "access_token": tok}, timeout=60).json()
+            for x in pr.get("data", []): L.append(f"FB {x.get('created_time','')[:16]} | {int(float(x.get('length') or 0))} s | views={x.get('views')} | {x.get('permalink_url')}")
+        except Exception as e: L.append("ERRO na conferência: " + str(e)[:200])
+        pa = Path(__file__).parent / "amostras"; pa.mkdir(exist_ok=True); (pa / f"fb_{it.get('conta','x')}.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
+        print("  facebook: perfil com postagem cruzada pelo Instagram; não envio Reel separado"); return "via-instagram"
     a = requests.post(f"{GRAPH}/{pid}/video_reels", data={"upload_phase": "start", "access_token": tok}, timeout=60).json()
     if "video_id" not in a: raise RuntimeError(f"iniciar: {a}")
     n = arq.stat().st_size
