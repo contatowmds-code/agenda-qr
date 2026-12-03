@@ -184,11 +184,23 @@ def youtube(it):
         raise RuntimeError(f"iniciar: {r.text[:300]}")
     up = requests.put(loc, data=arquivo(it).read_bytes(), headers={"Content-Type": "video/mp4"}, timeout=1200).json()
     if "id" not in up: raise RuntimeError(f"enviar: {up}")
-    c = capa_local(it)   # capa do YouTube (melhor esforço)
+    c = capa_local(it)   # CAPA DO SHORTS = primeiro quadro (dono, 03/12/2026: "Shorts saindo sem a capa correta").
+    # O YouTube só passou a aceitar capa de Shorts por robô DEPOIS que o vídeo termina de processar; mandada logo após o envio ela respondia "OK" e não ficava.
+    # Então: espera o processamento (até uns 5 min), manda a capa e confere. 403 = o canal não tem capa personalizada liberada (falta verificar o canal com telefone).
     if c:
+        hh = {"Authorization": f"Bearer {tok['access_token']}"}
         try:
-            r2 = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={up['id']}", headers={"Authorization": f"Bearer {tok['access_token']}", "Content-Type": "image/jpeg"}, data=c.read_bytes(), timeout=120)
-            print("  capa youtube", "OK" if r2.status_code == 200 else f"AVISO {r2.status_code} {r2.text[:160]}")
+            pronto = False
+            for esp in (20, 30, 40, 50, 60, 60, 60):
+                time.sleep(esp)
+                st = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "status,processingDetails", "id": up["id"]}, headers=hh, timeout=60).json()
+                x = (st.get("items") or [{}])[0]
+                if (x.get("status") or {}).get("uploadStatus") == "processed" or (x.get("processingDetails") or {}).get("processingStatus") == "succeeded": pronto = True; break
+            for tent in range(3):
+                r2 = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={up['id']}", headers={**hh, "Content-Type": "image/jpeg"}, data=c.read_bytes(), timeout=120)
+                if r2.status_code == 200: print(f"  capa youtube OK (vídeo {'processado' if pronto else 'ainda processando'})"); break
+                if r2.status_code == 403: print(f"  CAPA YOUTUBE RECUSADA em {conta_id(it)}: o canal não tem capa personalizada liberada (verificar o canal no YouTube com o telefone). {r2.text[:120]}"); break
+                print(f"  AVISO capa youtube {r2.status_code} {r2.text[:160]}"); time.sleep(40)
         except Exception as e: print("  AVISO capa youtube:", str(e)[:200])
     return up["id"]
 
