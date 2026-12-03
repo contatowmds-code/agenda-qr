@@ -285,6 +285,15 @@ def facebook(it, d, arq):
                 time.sleep(15)
             else: print("  AVISO capa facebook:", str(t)[:200])
         except Exception as e: print("  AVISO capa facebook:", str(e)[:200])
+    try:   # DIAGNÓSTICO (dono, 03/12/2026: "vídeos do Facebook com 0 views"): estado real dos últimos reels da Página, guardado em agendador/amostras/fb_<conta>.txt
+        r = requests.get(f"{GRAPH}/{pid}/video_reels", params={"fields": "id,created_time,length,published,status,permalink_url,views,description", "limit": 8, "access_token": tok}, timeout=60).json()
+        L = [time.strftime("%d/%m %H:%M") + " UTC | página " + str(d.get("fb_nome") or pid)]
+        for x in r.get("data", []):
+            stt = x.get("status") or {}
+            L.append(f"{x.get('created_time','')[:16]} | {int(float(x.get('length') or 0))} s | publicado={x.get('published')} | estado={stt.get('video_status')} proc={ (stt.get('processing_phase') or {}).get('status')} pub={(stt.get('publishing_phase') or {}).get('status')} {str((stt.get('publishing_phase') or {}).get('errors') or (stt.get('processing_phase') or {}).get('errors') or '')[:160]} | views={x.get('views')} | {x.get('permalink_url')} | {(x.get('description') or '')[:40]}")
+        if "error" in r: L.append("ERRO: " + str(r["error"])[:300])
+        pa = Path(__file__).parent / "amostras"; pa.mkdir(exist_ok=True); (pa / f"fb_{it.get('conta','x')}.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
+    except Exception as e: print("  AVISO diagnóstico facebook:", str(e)[:200])
     story("facebook", d, arq)   # regra do dono: postou o Reel, posta também no story
     return a["video_id"]
 
