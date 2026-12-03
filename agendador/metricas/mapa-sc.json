@@ -1,15 +1,42 @@
 {
- "conferido": "2026-12-03T20:30:43+00:00",
+ "conferido": "2026-12-03T22:56:57+00:00",
  "reels": [
+  {
+   "id": "17875829649646527",
+   "quando": "2026-12-03T22:11:03+0000",
+   "legenda": "Jupiá (SC): soja vale 72% da lavoura de cidade com 2.744 pessoas #Jupiá #SantaCatarina #soja",
+   "link": "https://www.instagram.com/reel/DggK5_poDM9/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18377914342301398",
+   "quando": "2026-12-03T21:27:19+0000",
+   "legenda": "São João Batista (SC): população cresceu 77% em 10 anos #SãoJoãoBatista #SantaCatarina #crescimento",
+   "link": "https://www.instagram.com/reel/DggF5r9pkXI/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18024197933956721",
+   "quando": "2026-12-03T20:53:21+0000",
+   "legenda": "Mirim Doce (SC): arroz vale 93% da lavoura em cidade de 2.546 #MirimDoce #SantaCatarina #arroz",
+   "link": "https://www.instagram.com/reel/DggCAwNBg1S/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18047227355837125",
    "quando": "2026-12-03T20:18:38+0000",
    "legenda": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #PortoUnião #SantaCatarina #história",
    "link": "https://www.instagram.com/reel/Dgf-CW6BnxK/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "17980946588932730",
@@ -17,8 +44,13 @@
    "legenda": "Arvoredo (SC): indústria vale 49% da riqueza em cidade pequena #Arvoredo #SantaCatarina #indústria",
    "link": "https://www.instagram.com/reel/Dgf6ktSPGty/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Põe Dionísio Cerqueira"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18120319397020134",
@@ -26,7 +58,7 @@
    "legenda": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Penha #SantaCatarina #turismo",
    "link": "https://www.instagram.com/reel/Dgf2_TrBxyT/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -36,7 +68,12 @@
    "link": "https://www.instagram.com/reel/DgfzbU0hL1D/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "Caçador"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18114156104266910",
@@ -66,8 +103,8 @@
    "comentarios": 3,
    "comentarios_top": [
     "Criciúma",
-    "Antônio  carlosss",
-    "Passo de Torres"
+    "Passo de Torres",
+    "Antônio  carlosss"
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
@@ -204,12 +241,7 @@
    "link": "https://www.instagram.com/reel/DgUWz2FxIxt/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz ipumirim"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17910458061603098",
@@ -472,42 +504,6 @@
    ],
    "comentarios_lidos": 12,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17918943060547377",
-   "quando": "2026-11-27T20:21:05+0000",
-   "legenda": "Videira: Museu do Vinho e o berço da Perdigão #CatarinenseNoMapa #Videira #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgQhdEOBIKs/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Fraiburgo",
-    "Fraiburgo",
-    "Fraiburgo",
-    "Fraiburgo",
-    "Fraiburgo"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18120776132012903",
-   "quando": "2026-11-27T19:48:45+0000",
-   "legenda": "Araranguá: 17 galinhas para cada morador #CatarinenseNoMapa #Araranguá #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgQdsrezDwO/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
-  },
-  {
-   "id": "17987115827897951",
-   "quando": "2026-11-27T19:17:11+0000",
-   "legenda": "São Francisco do Sul: a primeira povoação de Santa Catarina #CatarinenseNoMapa #SãoFranciscoDoSul #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgQaMnEqaCq/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
   }
  ]
 }

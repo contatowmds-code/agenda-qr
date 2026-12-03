@@ -1,15 +1,38 @@
 {
- "conferido": "2026-12-03T20:30:43+00:00",
+ "conferido": "2026-12-03T22:56:57+00:00",
  "reels": [
+  {
+   "id": "18031663001700611",
+   "quando": "2026-12-03T21:45:55+0000",
+   "legenda": "Medianeira (PR): 19 milhões de litros de leite por ano #Medianeira #Paraná #curiosidade",
+   "link": "https://www.instagram.com/reel/DggH_KNMRHj/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18055415756819090",
+   "quando": "2026-12-03T21:03:53+0000",
+   "legenda": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #SãoPedroDoParaná #Paraná #curiosidade",
+   "link": "https://www.instagram.com/reel/DggDMzBqd2k/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18419144839085368",
    "quando": "2026-12-03T20:26:37+0000",
    "legenda": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #CampoMourão #Paraná #curiosidade",
    "link": "https://www.instagram.com/reel/Dgf-9Gwhl4H/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz ampére Paraná"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17894585088686498",
@@ -17,7 +40,7 @@
    "legenda": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #AriranhadoIvaí #Paraná #curiosidade",
    "link": "https://www.instagram.com/reel/Dgf7PCBR9ZL/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -26,7 +49,7 @@
    "legenda": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Cambé #Paraná #história",
    "link": "https://www.instagram.com/reel/Dgf2ciPBNJ5/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -44,8 +67,13 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz Moreira Sales"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18095309393241631",
@@ -53,7 +81,7 @@
    "legenda": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfpxGFKnel/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -62,7 +90,7 @@
    "legenda": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Flórida #Paraná #história",
    "link": "https://www.instagram.com/reel/DgflPLJh_Pu/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Rio Branco do sul"
@@ -76,7 +104,7 @@
    "legenda": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #UniãoDaVitória #Paraná #história",
    "link": "https://www.instagram.com/reel/Dgfg7HpBekZ/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -446,38 +474,7 @@
    "link": "https://www.instagram.com/reel/DgOXKkxByuB/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Andirá"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18016498181766960",
-   "quando": "2026-11-26T23:59:18+0000",
-   "legenda": "Miraselva_ a 5ª menor cidade do Paraná #ParanaenseNoMapa #Miraselva #Paraná",
-   "link": "https://www.instagram.com/reel/DgOVto6gS9W/",
-   "tipo": "REELS",
-   "curtidas": 3,
    "comentarios": 1
-  },
-  {
-   "id": "18123382018752189",
-   "quando": "2026-11-26T21:55:56+0000",
-   "legenda": "Sarandi_ a 5ª maior densidade do Paraná #ParanaenseNoMapa #Sarandi #Paraná",
-   "link": "https://www.instagram.com/reel/DgOHj4vCruL/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Cruzmaltina",
-    "Andirá Paraná",
-    "Andirá Paraná",
-    "Marialva"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
   }
  ]
 }

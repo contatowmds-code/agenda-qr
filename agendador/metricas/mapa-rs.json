@@ -1,15 +1,41 @@
 {
- "conferido": "2026-12-03T20:30:43+00:00",
+ "conferido": "2026-12-03T22:56:57+00:00",
  "reels": [
+  {
+   "id": "17987261696897267",
+   "quando": "2026-12-03T21:58:01+0000",
+   "legenda": "Tavares: onde pousam aves do Hemisfério Norte e há um farol de 1849 #GaúchoNoMapa #Tavares #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DggJV3BI89G/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17926786878224659",
+   "quando": "2026-12-03T20:42:32+0000",
+   "legenda": "Três Forquilhas: cascata de mais de 100 metros #GaúchoNoMapa #TrêsForquilhas #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DggAwQJTlOu/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 4,
+   "comentarios_top": [
+    "Quaraí",
+    "Quaraí",
+    "Faz com quaraí",
+    "Faz condor RS"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18123978862971644",
    "quando": "2026-12-03T20:00:08+0000",
    "legenda": "Farroupilha: a Capital Nacional do Moscatel #GaúchoNoMapa #Farroupilha #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dgf71rkPiWF/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18137015038682627",
@@ -100,7 +126,7 @@
    "legenda": "Cruzaltense: a cidade que a Justiça derrubou #GaúchoNoMapa #Cruzaltense #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfFlL1In_0/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -376,7 +402,7 @@
    "legenda": "Santo Ângelo: da missão de 1706 ao arco e à catedral #GaúchoNoMapa #SantoÂngelo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgQXMscNyXT/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -448,29 +474,6 @@
     "Jacutinga"
    ],
    "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17971185078227094",
-   "quando": "2026-11-26T23:57:29+0000",
-   "legenda": "Ijuí é a Capital Nacional das Etnias, por lei federal! #GaúchoNoMapa #Ijuí #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgOVciTKEzv/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "17952553707352280",
-   "quando": "2026-11-26T23:11:16+0000",
-   "legenda": "Guaíba_ berço da Revolução Farroupilha e gigante da celulose #GaúchoNoMapa #Guaíba #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgOQNO0AjSf/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Jacutinga"
-   ],
-   "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
   }
  ]
