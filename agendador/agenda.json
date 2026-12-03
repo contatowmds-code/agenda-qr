@@ -1065,7 +1065,10 @@
   "drive_id": "1xnM9DIaiVdRU1K4B8_EzDFWW-DthFDEQ",
   "tamanho": 196154545,
   "ia": true,
-  "sha256": "0026e3ed73abf3cfebe68769c67f3f79d8408ccb6e462cc04ef9627c2119ac85"
+  "sha256": "0026e3ed73abf3cfebe68769c67f3f79d8408ccb6e462cc04ef9627c2119ac85",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3548708.mp4",
+  "gh_asset": 829188283,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4115804 Medianeira (PR): 19 milhões de litros de lei",
