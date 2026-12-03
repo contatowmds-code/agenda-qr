@@ -76,6 +76,22 @@ if cmd == "reservar":
                 print(f"ATRASADO (regra do dono: todos os perfis no ritmo do SC): este perfil tem {meu} vídeos hoje e o da frente tem {maior} (placar: {placar}). "
                       "Mesma qualidade, 1080x1920, e todo vídeo de 1 min 03 s a 1 min 29 s (regra do dono, 03/12/2026). Este perfil está LERDO e o dono cobrou (03/12/2026): acelere SEM deixar genérico nem repetir cenário. Nada de pausa entre etapas, nada de esperar render ou voz parado, nada de refazer o que já passou na conferência; voz e render sempre em segundo plano com nohup; se travar numa etapa por mais de 15 min, resolva a causa e siga. O que muda é o RITMO: trabalhe em ESTEIRA "
                       "de 2 cidades como o SC (leia references/RITMO_SC.md agora): enquanto um vídeo renderiza, a pesquisa, o roteiro e a voz do próximo já andam; nenhuma pausa entre etapas.")
+                try:  # TEMPO POR VÍDEO (dono, 03/12/2026: "não pode ter um que faz 10 e outro que faz 2"): mostra ao perfil lerdo quanto ele leva e quanto leva o mais rápido
+                    def _ritmo(conta):
+                        ts = []
+                        for l in (Path(__file__).parent / "feitas" / f"{conta}.reservas.txt").read_text(encoding="utf-8").splitlines()[-6:]:
+                            m_ = re.search(r"(\d\d)/(\d\d) (\d\d):(\d\d)\s*$", l)
+                            if m_: ts.append(int(m_.group(1)) * 1440 + int(m_.group(3)) * 60 + int(m_.group(4)))
+                        d_ = sorted(b_ - a_ for a_, b_ in zip(ts, ts[1:]) if 5 < b_ - a_ < 600)
+                        return d_[len(d_) // 2] if d_ else None
+                    eu_ = _ritmo(c_); todos_ = {k: _ritmo(k) for k in ATIVOS}; bons_ = {k: v for k, v in todos_.items() if v}
+                    if eu_ and bons_:
+                        k_ = min(bons_, key=bons_.get)
+                        print(f"TEMPO POR VÍDEO: este perfil está levando cerca de {eu_} min por vídeo; o {k_[5:].upper()} leva cerca de {bons_[k_]} min, com o MESMO motor e as MESMAS regras. "
+                              "O que o perfil rápido faz: (a) reserva a próxima cidade ANTES de terminar a atual e já pesquisa e escreve o roteiro dela enquanto a voz e o render da atual rodam em segundo plano (nohup + log); "
+                              "(b) não espera parado: confere o log a cada poucos minutos e trabalha na outra cidade; (c) roda confere_ritmo.py cedo e corrige tudo de uma vez, em vez de renderizar e refazer; "
+                              "(d) não repete conferência que já passou; (e) assim que o render acaba: mix, conferência final e postar.py direto na mesma resposta. Meta: no máximo 60 min entre um envio e o próximo, sem cortar qualidade.")
+                except Exception: pass
             else: print(f"placar de hoje (meta: no mínimo {META} por perfil, todos no mesmo ritmo; esteira de 2 cidades, references/RITMO_SC.md): {placar}")
     except SystemExit: raise
     except Exception as e_: print("aviso: não consegui conferir o placar do dia:", e_)
