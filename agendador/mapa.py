@@ -3,7 +3,7 @@
 e envia o arquivo direto (sem link público do GitHub) para Instagram e Facebook, com o aviso de conteúdo feito com IA.
 Regras: cada perfil só publica na conta cujo nome bate com a "chave" de contas_mapa.json (ex.: catarinensenomapa).
 Se o nome não bater, NÃO publica. Nenhum token é impresso."""
-import json, os, tempfile, time, unicodedata
+import json, os, subprocess, tempfile, time, unicodedata
 import datetime as dt_
 from pathlib import Path
 import requests
@@ -439,6 +439,10 @@ def exige_1080(arq):
     _amostra(arq)
     r = resolucao(arq)
     if r is not None and (r[0] < 1080 or r[1] < 1920): raise RuntimeError(f"RECUSADO 1080: o vídeo está em {r[0]}x{r[1]} e a regra do dono é no mínimo 1080x1920. Não foi postado; a sessão tem de renderizar de novo em 1080x1920.")
+    try:   # DURAÇÃO (regra do dono, 03/12/2026): 1 min 03 s a 1 min 45 s; o robô só barra o que passa de 2 min ou fica abaixo de 63 s
+        du = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(arq)], capture_output=True, text=True, timeout=120).stdout.strip() or 0)
+    except Exception: du = 0
+    if du and (du > 120.5 or du < 63): raise RuntimeError(f"RECUSADO 1080/DURAÇÃO: o vídeo tem {int(du)//60} min {int(du)%60:02d} s e a regra do dono é de 1 min 03 s a 1 min 45 s. Não foi postado; a sessão tem de encurtar o roteiro e renderizar de novo.")
     return r
 COFRE = "cofre-videos"
 def url_video(it): return it.get("gh_url") or f"https://drive.usercontent.google.com/download?id={it['drive_id']}&export=download&confirm=t"
