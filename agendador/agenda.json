@@ -1133,7 +1133,10 @@
   "drive_id": "10st9jysLOzF_gpXwGy2AowR3M7up4ecd",
   "tamanho": 216796957,
   "ia": true,
-  "sha256": "fb15718e84a234d826915168486492e868dc956cc35fdfeca3d65080d9df8dbc"
+  "sha256": "fb15718e84a234d826915168486492e868dc956cc35fdfeca3d65080d9df8dbc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3303500.mp4",
+  "gh_asset": 829638990,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3145703 Oliveira Fortes (MG): a cidadezinha que colh",
