@@ -993,7 +993,10 @@
   "sha256": "b8cf0c48cfbad7c2c8c78d2061cbb2207e8e2952ad521055d2209b03cfc1815a",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3529104.mp4",
   "gh_asset": 827492984,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "pbCFHDav1qU"
+  }
  },
  {
   "id": "mapa-sc 4215000 Rio Negrinho (SC): a Maria Fumaça de 60 km e",
