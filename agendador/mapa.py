@@ -279,7 +279,18 @@ def facebook(it, d, arq, direto=False):
                 i2 = requests.get(f"{GRAPH}/{x['id']}/insights", params={"metric": "views,facebook_views,crossposted_views", "access_token": tok}, timeout=60).json()
                 L.append(f"{x.get('timestamp','')[:16]} | {x.get('permalink')} | " + (" ".join(f"{m.get('name')}={((m.get('values') or [{}])[0]).get('value')}" for m in i2.get("data", [])) or str(i2.get("error", i2))[:160]))
             pr = requests.get(f"{GRAPH}/{pid}/video_reels", params={"fields": "id,created_time,length,views,permalink_url", "limit": 6, "access_token": tok}, timeout=60).json()
-            for x in pr.get("data", []): L.append(f"FB {x.get('created_time','')[:16]} | {int(float(x.get('length') or 0))} s | views={x.get('views')} | {x.get('permalink_url')}")
+            for x in pr.get("data", []):
+                # ALCANCE REAL (dono, 03/12/2026: "as views no Facebook não saem de 0"): o campo views da lista às vezes vem 0 mesmo com exibições; os números certos são os do video_insights.
+                ins = ""
+                try:
+                    vi = requests.get(f"{GRAPH}/{x['id']}/video_insights", params={"metric": "blue_reels_play_count,fb_reels_total_plays,post_impressions_unique,post_video_avg_time_watched", "access_token": tok}, timeout=60).json()
+                    ins = " ".join(f"{m.get('name')}={((m.get('values') or [{}])[0]).get('value')}" for m in vi.get("data", [])) or ("insights: " + str(vi.get("error", {}).get("message", vi))[:90])
+                except Exception as e: ins = "insights falhou: " + str(e)[:60]
+                L.append(f"FB {x.get('created_time','')[:16]} | {int(float(x.get('length') or 0))} s | views={x.get('views')} | {ins} | {x.get('permalink_url')}")
+            try:
+                pg = requests.get(f"{GRAPH}/{pid}", params={"fields": "name,followers_count,fan_count,verification_status,is_published", "access_token": tok}, timeout=60).json()
+                L.append("PAGINA " + " ".join(f"{k}={v}" for k, v in pg.items() if k != "id"))
+            except Exception: pass
         except Exception as e: L.append("ERRO na conferência: " + str(e)[:200])
         pa = Path(__file__).parent / "amostras"; pa.mkdir(exist_ok=True); (pa / f"fb_{it.get('conta','x')}.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
         print("  facebook: perfil com postagem cruzada pelo Instagram; não envio Reel separado"); return "via-instagram"
