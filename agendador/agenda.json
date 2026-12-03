@@ -1020,5 +1020,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-SC.076.4201653.Arvoredo.mp4",
   "gh_asset": 828753039,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4101853 Ariranha do Ivaí (PR): 885 quilos de casulos",
+  "arquivo": "videos/mapa-pr-4101853.mp4",
+  "legenda": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #AriranhadoIvaí #Paraná #curiosidade",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-03T16:46:19-03:00",
+  "drive_id": "1zMiqyumV-ul881jeDmjCA4rQtIPZzF4k",
+  "tamanho": 189806679,
+  "ia": true,
+  "sha256": "df1c6beb33a37dd8c81cc1169e451b913829eb41f73f3c81a3f63fd191fe7b61"
  }
 ]
