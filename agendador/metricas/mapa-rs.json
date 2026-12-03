@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-03T09:20:52+00:00",
+ "conferido": "2026-12-03T11:51:34+00:00",
  "reels": [
+  {
+   "id": "17920232604493768",
+   "quando": "2026-12-03T11:34:24+0000",
+   "legenda": "Sapiranga: a Cidade das Rosas e do calçado #GaúchoNoMapa #Sapiranga #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgfB9OyIaLy/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18122748016974348",
    "quando": "2026-12-02T22:44:16+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgdpsNmNOjp/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17917251261485691",
@@ -476,15 +485,6 @@
    "link": "https://www.instagram.com/reel/DgHwIYHPvPl/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18040680086853490",
-   "quando": "2026-11-23T22:42:39+0000",
-   "legenda": "Novo Hamburgo, a Capital do Calçado, já foi parte de São Leopoldo! #GaúchoNoMapa #NovoHamburgo #RS",
-   "link": "https://www.instagram.com/reel/DgGeVbpOvAD/",
-   "tipo": "REELS",
-   "curtidas": 3,
    "comentarios": 0
   }
  ]

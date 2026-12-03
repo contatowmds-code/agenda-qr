@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-03T09:20:52+00:00",
+ "conferido": "2026-12-03T11:51:34+00:00",
  "reels": [
+  {
+   "id": "18120592850094932",
+   "quando": "2026-12-03T11:45:21+0000",
+   "legenda": "Cafeara: o nome da cidade é uma homenagem ao café! #ParanaenseNoMapa #Cafeara #Paraná",
+   "link": "https://www.instagram.com/reel/DgfDTMNhVVt/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17992242120113524",
    "quando": "2026-11-29T20:11:57+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 4,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Cd Sapopema?",
     "Santa cruz de monte castelo",
@@ -485,15 +494,6 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17918931849505552",
-   "quando": "2026-11-22T20:52:25+0000",
-   "legenda": "Colombo: o pedacinho da Itália perto de Curitiba, com Festa da Uva! #ParanaenseNoMapa #Colombo #pr",
-   "link": "https://www.instagram.com/reel/DgDtJhFP-j_/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1
   }
  ]
 }
