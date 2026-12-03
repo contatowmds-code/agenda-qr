@@ -1328,7 +1328,10 @@
   "drive_id": "11TxEmQOlSKqfIMVjF-AMhs3VzGqdK0nm",
   "tamanho": 183989925,
   "ia": true,
-  "sha256": "7dff646cee99666ae4d5b0e59f11d251c643ed1ea772394a39c0e2c3c071b225"
+  "sha256": "7dff646cee99666ae4d5b0e59f11d251c643ed1ea772394a39c0e2c3c071b225",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4110052.mp4",
+  "gh_asset": 828490946,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1101468 Pimenteiras do Oeste (RO): a menor cidade",
