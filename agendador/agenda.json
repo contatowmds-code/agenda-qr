@@ -1071,5 +1071,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4205407-v2.mp4",
   "gh_asset": 829514928,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 3127909 Grupiara, Minas Gerais: a cidade do diamante",
+  "arquivo": "videos/mapa-br-3127909.mp4",
+  "legenda": "Grupiara, Minas Gerais: a cidade do diamante #BrasilNoMapa #Grupiara #MinasGerais",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-03T20:17:10-03:00",
+  "drive_id": "1sY2NNK9J1rcvSUmVK4UZqeFbRq-pnzom",
+  "tamanho": 191539682,
+  "ia": true,
+  "sha256": "94b57f12516ab7a1c2cff29ef98e75bf2bdef1dd466300b8258839184d932977"
  }
 ]
