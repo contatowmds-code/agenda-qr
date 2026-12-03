@@ -364,6 +364,16 @@ def confirmado(plat, it, pid):
             d = meta(it); tok = d.get("ig_token") or d["fb_token"]
             r = requests.get(f"{GRAPH}/{pid}", params={"fields": "permalink", "access_token": tok}, timeout=60).json()
             return r.get("permalink")
+        if plat == "facebook" and str(pid) == "via-instagram":
+            # Facebook pelo Instagram (postagem cruzada): procura na Página o Reel com a MESMA legenda. Achou = chegou. Não achou em 25 min = arquiva dizendo que NÃO chegou (fica no registro para conferência).
+            d = meta(it); j = ja_postado("facebook", it)
+            if j:
+                r = requests.get(f"{GRAPH}/{j}", params={"fields": "permalink_url", "access_token": d["fb_token"]}, timeout=60).json()
+                return ("https://www.facebook.com" + r["permalink_url"]) if r.get("permalink_url") else f"facebook:{j}"
+            try: idade = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(str(it.get("quando"))).astimezone(dt.timezone.utc)).total_seconds() / 60
+            except Exception: idade = 999
+            if idade < 25: print("  facebook (via Instagram): ainda não apareceu na Página; confiro de novo na próxima volta"); return None
+            print("  facebook (via Instagram): NÃO apareceu na Página depois de 25 min"); return "via-instagram: NAO CHEGOU na Pagina"
         if plat == "facebook":
             d = meta(it)
             r = requests.get(f"{GRAPH}/{pid}", params={"fields": "permalink_url", "access_token": d["fb_token"]}, timeout=60).json()
