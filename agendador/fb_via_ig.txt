@@ -1,5 +1,10 @@
 # Perfis em que o Facebook recebe o Reel pelo Instagram (postagem cruzada ligada no app do Instagram). Um por linha.
+# Se o Reel não chegar à Página em 25 min, o robô manda direto na Página (sem duplicar).
 mapa-sc
+mapa-rs
 mapa-pr
+mapa-mg
 mapa-mt
 mapa-sp
+mapa-norte
+mapa-br

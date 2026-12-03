@@ -263,7 +263,7 @@ def instagram(it, d, arq):
     return p["id"]
 
 
-def facebook(it, d, arq):
+def facebook(it, d, arq, direto=False):
     """Reel da Página do Facebook enviando o ARQUIVO."""
     pid, tok = d["fb_page_id"], d["fb_token"]
     # POSTAR NO INSTAGRAM E NO FACEBOOK JUNTOS (dono, 03/12/2026): a API não tem a "caixinha" do Meta Business. O jeito é o dono ligar, no app do Instagram do perfil,
@@ -271,7 +271,7 @@ def facebook(it, d, arq):
     # agendador/fb_via_ig.txt (um por linha, ex.: mapa-sc) NÃO recebe o Reel separado do robô (senão duplica) e o robô só confere se o Reel chegou ao Facebook.
     try: _via = [x.strip() for x in (Path(__file__).parent / "fb_via_ig.txt").read_text(encoding="utf-8").split() if x.strip() and not x.startswith("#")]
     except Exception: _via = []
-    if it.get("conta") in _via:
+    if it.get("conta") in _via and not direto:
         L = [time.strftime("%d/%m %H:%M") + " UTC | " + str(it.get("conta")) + " | Facebook via Instagram (postagem cruzada)"]
         try:
             r = requests.get(f"{GRAPH}/{d['ig_user_id']}/media", params={"fields": "id,timestamp,permalink,media_product_type", "limit": 6, "access_token": tok}, timeout=60).json()

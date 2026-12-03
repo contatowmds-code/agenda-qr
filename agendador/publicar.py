@@ -373,7 +373,17 @@ def confirmado(plat, it, pid):
             try: idade = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(str(it.get("quando"))).astimezone(dt.timezone.utc)).total_seconds() / 60
             except Exception: idade = 999
             if idade < 25: print("  facebook (via Instagram): ainda não apareceu na Página; confiro de novo na próxima volta"); return None
-            print("  facebook (via Instagram): NÃO apareceu na Página depois de 25 min"); return "via-instagram: NAO CHEGOU na Pagina"
+            # RESERVA (dono, 03/12/2026): o Reel do Instagram não chegou à Página em 25 min -> o robô manda o Reel direto na Página, para o Facebook nunca ficar sem o vídeo.
+            # Antes de mandar confere de novo pela legenda (ja_postado), para NÃO DUPLICAR. Depois de 6 h não manda mais (vídeo velho): só registra.
+            if idade > 360: print("  facebook (via Instagram): não chegou e o vídeo já tem mais de 6 h; só registro"); return "via-instagram: NAO CHEGOU na Pagina"
+            print("  facebook (via Instagram): NÃO apareceu na Página em 25 min; mando o Reel direto na Página (sem duplicar)")
+            try:
+                novo = mapa.facebook(it, d, arquivo(it), direto=True)
+                it.setdefault("feito", {})["facebook"] = novo; persistir(it, "facebook", valor=novo)
+                r = requests.get(f"{GRAPH}/{novo}", params={"fields": "permalink_url", "access_token": d["fb_token"]}, timeout=60).json()
+                return ("https://www.facebook.com" + r["permalink_url"]) if r.get("permalink_url") else f"facebook:{novo} (enviado direto: o do Instagram não chegou)"
+            except Exception as e:
+                print(f"  facebook direto falhou: {str(e)[:160]}"); return None
         if plat == "facebook":
             d = meta(it)
             r = requests.get(f"{GRAPH}/{pid}", params={"fields": "permalink_url", "access_token": d["fb_token"]}, timeout=60).json()
