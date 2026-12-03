@@ -1070,6 +1070,9 @@
   "sha256": "94b57f12516ab7a1c2cff29ef98e75bf2bdef1dd466300b8258839184d932977",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3127909.mp4",
   "gh_asset": 829532158,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 03/12 22:57 (limite de envios do canal)"
+  }
  }
 ]
