@@ -49,6 +49,10 @@ if cmd == "feitas":
 if cmd == "reservar":
     # Uso: reservar <conta> "<UF | ep | cod | Cidade>"  -> grava a reserva (EM PRODUÇÃO) para outra sessão não pegar a mesma cidade
     c_, linha = sys.argv[2], sys.argv[3].replace(".txt", "").strip()
+    # LIMPEZA (04/12/2026): a sessão às vezes passa a saída inteira do fila.py (várias linhas, com o bloco de regras entre parênteses). Fica só a linha da cidade.
+    _ls = [l.strip() for l in linha.splitlines() if l.strip() and not l.strip().startswith("(")]
+    _ok = [l for l in _ls if re.search(r"\d{7}", l)]
+    linha = re.sub(r"\s*\(REGRAS .*$", "", (_ok or _ls or [linha.splitlines()[0] if linha else ""])[0]).strip()
     mf_ = re.match(r"\s*ep\s*(\d+)\s*\|\s*(.+?)\s*\|\s*c[oó]digo IBGE\s*(\d{7}(?:-v\d+)?)", linha)   # a sessão colou a linha do fila.py ("ep 50 | Rolândia | código IBGE 4122404 | ..."): põe no formato do registro
     if mf_ and c_ in contas: linha = f"{contas[c_]['sigla']} | {int(mf_.group(1)):03d} | {mf_.group(3)} | {mf_.group(2)}"
     mc_ = re.fullmatch(r"(\d{7})(-v\d+)?", linha)   # a sessão mandou só o código IBGE (29/11/2026): completa sigla e nome, senão o fila.py não enxerga a reserva e a cidade repete
