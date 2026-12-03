@@ -1042,7 +1042,10 @@
   "drive_id": "1IBZTFdC_bXmtQSBL1KRbeKeLDB7-ek5x",
   "tamanho": 171893062,
   "ia": true,
-  "sha256": "5120abbafd4ff738480a50d85d3ca80515a48ed651024e28931c2323514e27d0"
+  "sha256": "5120abbafd4ff738480a50d85d3ca80515a48ed651024e28931c2323514e27d0",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3166402.mp4",
+  "gh_asset": 827429652,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1720937 Taipas do Tocantins (TO): asfalto de R$ 6",
