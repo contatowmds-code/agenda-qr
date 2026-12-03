@@ -1068,7 +1068,10 @@
   "drive_id": "1rdtW60s64YVnB-y8g-Rn66WBu_on_SMC",
   "tamanho": 407898703,
   "ia": true,
-  "sha256": "7c9e4516081550abd2565a12c5ec0b5dfe1fef12b169755352ada943a0ebdb55"
+  "sha256": "7c9e4516081550abd2565a12c5ec0b5dfe1fef12b169755352ada943a0ebdb55",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4310504.mp4",
+  "gh_asset": 827862000,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3531001 Monções (SP): a cidade que pagou engenheiro ",
