@@ -71,6 +71,26 @@ if cmd == "reservar":
             if x.get("conta") in n_ and str(x.get("quando", "")).startswith(hoje) and re.search(r"-\d{7}(?:-v\d+)?\.mp4$", str(x.get("arquivo", ""))): n_[x["conta"]] += 1
         if c_ in n_:
             meu, menor, maior = n_[c_], min(n_.values()), max(n_.values()); placar = ", ".join(f"{k[5:].upper()} {v}" for k, v in n_.items())
+            # EQUILÍBRIO (dono, 03/12/2026: "não pode ter esse desbalanceamento": RS com 4 e MT com 0). Quem está 2 ou mais vídeos À FRENTE do perfil vivo mais atrasado
+            # NÃO começa cidade nova agora: espera. O limite de uso é um só para as 8 conversas, então quem espera deixa capacidade para quem está atrás.
+            # "Vivo" = fez alguma reserva nas últimas 4 h (perfil travado não segura os outros).
+            try:
+                agora_ = dt.datetime.utcnow(); vivos_ = {}
+                for k in ATIVOS:
+                    try:
+                        ul = [l for l in (AQUI / "feitas" / f"{k}.reservas.txt").read_text(encoding="utf-8").splitlines() if l.strip()][-1].split("|")[-1].strip()
+                        t_ = dt.datetime.strptime(f"{agora_.year}/{ul}", "%Y/%d/%m %H:%M")
+                        if (agora_ - t_).total_seconds() < 4 * 3600: vivos_[k] = n_[k]
+                    except Exception: pass
+                vivos_[c_] = meu; piso_ = min(vivos_.values())
+                if meu >= piso_ + 2 and len(vivos_) > 1:
+                    atras_ = ", ".join(f"{k[5:].upper()} {v}" for k, v in vivos_.items() if v == piso_)
+                    print(f"ESPERE (regra do dono, 03/12/2026: os 8 perfis têm de soltar a MESMA quantidade de vídeos): este perfil já tem {meu} hoje e o mais atrasado tem {piso_} ({atras_}); placar: {placar}. "
+                          "NÃO reserve nem comece cidade nova agora. Termine e envie o que já está em produção, se houver. Depois agende com send_later (30 min, initiation human_request) o aviso "
+                          "\"tente reservar a próxima cidade de novo\" e encerre a resposta em 1 linha. Quando o placar igualar (diferença menor que 2), a reserva volta a passar. Não é erro: é para os perfis andarem juntos.")
+                    sys.exit(3)
+            except SystemExit: raise
+            except Exception as e9_: print("aviso: não conferi o equilíbrio:", e9_)
             if meu <= maior - 2:
                 print(f"ATRASADO (regra do dono: todos os perfis no ritmo do SC): este perfil tem {meu} vídeos hoje e o da frente tem {maior} (placar: {placar}). "
                       "Mesma qualidade, 1080x1920, e todo vídeo de 1 min 03 s a 1 min 29 s (regra do dono, 03/12/2026). O que muda é o RITMO: trabalhe em ESTEIRA "
