@@ -1,15 +1,76 @@
 {
- "conferido": "2026-12-03T17:27:52+00:00",
+ "conferido": "2026-12-03T20:30:43+00:00",
  "reels": [
+  {
+   "id": "18047227355837125",
+   "quando": "2026-12-03T20:18:38+0000",
+   "legenda": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #PortoUnião #SantaCatarina #história",
+   "link": "https://www.instagram.com/reel/Dgf-CW6BnxK/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17980946588932730",
+   "quando": "2026-12-03T19:48:23+0000",
+   "legenda": "Arvoredo (SC): indústria vale 49% da riqueza em cidade pequena #Arvoredo #SantaCatarina #indústria",
+   "link": "https://www.instagram.com/reel/Dgf6ktSPGty/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18120319397020134",
+   "quando": "2026-12-03T19:17:18+0000",
+   "legenda": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Penha #SantaCatarina #turismo",
+   "link": "https://www.instagram.com/reel/Dgf2_TrBxyT/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "17884377210547255",
+   "quando": "2026-12-03T18:45:58+0000",
+   "legenda": "Brunópolis (SC): só 7 pessoas por km² e soja em 65% da lavoura #Brunópolis #SantaCatarina #agro",
+   "link": "https://www.instagram.com/reel/DgfzbU0hL1D/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18114156104266910",
+   "quando": "2026-12-03T18:08:03+0000",
+   "legenda": "Braço do Norte (SC): a população mais que triplicou desde 1970 #BraçoDoNorte #SantaCatarina #cidade",
+   "link": "https://www.instagram.com/reel/DgfvFukJgtZ/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18007930377042892",
+   "quando": "2026-12-03T17:31:58+0000",
+   "legenda": "Santa Helena (SC): a 810 km da capital, com 16 milhões de litros de leite #SantaHelena #SantaCatarina #agro",
+   "link": "https://www.instagram.com/reel/Dgfq9tVvhJn/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18119749289033219",
    "quando": "2026-12-03T16:53:05+0000",
    "legenda": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Pomerode #SantaCatarina #turismo",
    "link": "https://www.instagram.com/reel/Dgfmg2LhQLb/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 7,
+   "comentarios": 3,
+   "comentarios_top": [
+    "Criciúma",
+    "Antônio  carlosss",
+    "Passo de Torres"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18133760251798235",
@@ -17,7 +78,7 @@
    "legenda": "Frei Rogério (SC): a cenoura vale 36% da lavoura em 2.446 moradores #FreiRogerio #SantaCatarina #agro",
    "link": "https://www.instagram.com/reel/DgfiIsnhgh_/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -26,8 +87,14 @@
    "legenda": "Campos Novos (SC): o Celeiro Catarinense com 74% da lavoura em soja #CamposNovos #SantaCatarina #agro",
    "link": "https://www.instagram.com/reel/DgfdFpehgVt/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 7,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Ibirama",
+    "Iraceminha"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17899850577427468",
@@ -35,7 +102,7 @@
    "legenda": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #RioNegrinho #SantaCatarina #turismo",
    "link": "https://www.instagram.com/reel/DgfUqMPh5mt/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 1,
    "comentarios_top": [
     "Cadê São Joaquim!"
@@ -49,7 +116,7 @@
    "legenda": "Tigrinhos: a cidade que ganhou o nome de dois filhotes de tigre #CatarinenseNoMapa #Tigrinhos #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgfC1GZC4pU/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -137,7 +204,12 @@
    "link": "https://www.instagram.com/reel/DgUWz2FxIxt/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz ipumirim"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17910458061603098",
@@ -145,7 +217,7 @@
    "legenda": "Joinville: a maior cidade de SC nasceu de um presente de casamento #CatarinenseNoMapa #Joinville #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgUJYr1CuR1/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -436,83 +508,6 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 1
-  },
-  {
-   "id": "18131473135881959",
-   "quando": "2026-11-27T18:47:12+0000",
-   "legenda": "Irati: o nome da cidade significa mel em quantidade #CatarinenseNoMapa #Irati #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgQWuYMhoj2/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 2,
-   "comentarios_top": [],
-   "comentarios_lidos": 0,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18398844865166766",
-   "quando": "2026-11-27T15:41:07+0000",
-   "legenda": "Itapema_ a roda-gigante e o m² mais caro do Brasil #CatarinenseNoMapa #Itapema #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgQBeC7jmiB/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17959930626274707",
-   "quando": "2026-11-27T15:23:57+0000",
-   "legenda": "Canoinhas: a cidade que já se chamou Ouro Verde por causa da erva-mate #CatarinenseNoMapa #Canoinhas #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgP_bwcOmGW/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18206626510379379",
-   "quando": "2026-11-27T13:46:41+0000",
-   "legenda": "Coronel Martins: a cidade que nasceu de uma fazenda de pedra branca #CatarinenseNoMapa #CoronelMartins #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgP0TvBhW0B/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 35,
-   "comentarios_top": [
-    "ANGELINA",
-    "Guatambu",
-    "Guatambu",
-    "Jupiá",
-    "Jupiá",
-    "Formosa do sul",
-    "Ascurrraaaaa",
-    "Galvão"
-   ],
-   "comentarios_lidos": 35,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18021227765962644",
-   "quando": "2026-11-27T11:58:27+0000",
-   "legenda": "Mafra: onde Santa Catarina encosta no Paraná #CatarinenseNoMapa #Mafra #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgPn_vZSL-P/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18090630413704794",
-   "quando": "2026-11-27T10:09:02+0000",
-   "legenda": "Ibiam: a cidade que mudou de nome #CatarinenseNoMapa #Ibiam #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgPbewShU57/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 4,
-   "comentarios_top": [
-    "São Joaquim",
-    "Timbó",
-    "Timbó",
-    "Timbó"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
   }
  ]
 }

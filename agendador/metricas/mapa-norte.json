@@ -1,15 +1,49 @@
 {
- "conferido": "2026-12-03T17:27:52+00:00",
+ "conferido": "2026-12-03T20:30:43+00:00",
  "reels": [
+  {
+   "id": "18156743563539963",
+   "quando": "2026-12-03T20:10:58+0000",
+   "legenda": "Pugmil (TO): a cidade que ganhou o nome de uma máquina de moer cascalho #Pugmil #Tocantins #história",
+   "link": "https://www.instagram.com/reel/Dgf9KC7hj8R/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18123427834992349",
+   "quando": "2026-12-03T18:38:10+0000",
+   "legenda": "Pimenteiras do Oeste (RO): a menor cidade de Rondônia, só 2.308 moradores #PimenteirasDoOeste #Rondônia #Guaporé",
+   "link": "https://www.instagram.com/reel/DgfyiSBTahv/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18151989655574954",
+   "quando": "2026-12-03T17:49:04+0000",
+   "legenda": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Itaituba #Pará #Tapajós",
+   "link": "https://www.instagram.com/reel/Dgfs63OvgIG/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18132493564910957",
    "quando": "2026-12-03T17:04:48+0000",
    "legenda": "Centenário (TO): a cidade que nasceu por causa de uma professora #Centenário #Tocantins #história",
    "link": "https://www.instagram.com/reel/Dgfn3QdzV5V/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 3,
+   "comentarios_top": [
+    "Faz de sao bento do tocantins",
+    "Faz de sao bento",
+    "Faz de Itaituba"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17918559597557584",
@@ -35,7 +69,7 @@
    "legenda": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Altamira #Pará #turismo",
    "link": "https://www.instagram.com/reel/DgfP9o5hAt9/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -364,33 +398,6 @@
    "link": "https://www.instagram.com/reel/DgKPd4iRtW1/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "17994496089091469",
-   "quando": "2026-11-24T23:09:32+0000",
-   "legenda": "Senador Guiomard: o povo ainda chama a cidade de Quinari #AcreanoNoMapa #SenadorGuiomard #AC",
-   "link": "https://www.instagram.com/reel/DgJFWwiOMdr/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18121581478991723",
-   "quando": "2026-11-24T09:17:03+0000",
-   "legenda": "Brasiléia nasceu com outro nome e vive de frente pra Bolívia #AcreanoNoMapa #Brasiléia #acre",
-   "link": "https://www.instagram.com/reel/DgHnIxXxlM-/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18158197306550552",
-   "quando": "2026-11-23T22:30:16+0000",
-   "legenda": "Sena Madureira foi capital do Acre e hoje é a Capital da Castanha #AcreanoNoMapa #SenaMadureira #AC",
-   "link": "https://www.instagram.com/reel/DgGc1UROh6D/",
-   "tipo": "REELS",
-   "curtidas": 5,
    "comentarios": 0
   }
  ]

@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-03T17:27:52+00:00",
+ "conferido": "2026-12-03T20:30:43+00:00",
  "reels": [
+  {
+   "id": "18078041012766186",
+   "quando": "2026-12-03T19:26:07+0000",
+   "legenda": "João Pessoa (PB): a capital onde o sol nasce primeiro nas Américas #JoãoPessoa #Paraíba #turismo",
+   "link": "https://www.instagram.com/reel/Dgf4CDOhY-I/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18178710559406949",
+   "quando": "2026-12-03T18:49:29+0000",
+   "legenda": "Tupanci do Sul (RS): 11 toneladas de mel e 10 milhões de litros de leite #TupanciDoSul #RS",
+   "link": "https://www.instagram.com/reel/DgfzzqquVC3/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18124823822065050",
    "quando": "2026-12-03T17:15:51+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DgfpFofBAK9/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18039123956903389",
@@ -17,7 +35,7 @@
    "legenda": "São Gonçalo (RJ): a 2ª maior cidade do estado e a 'Cidade do Trabalho' #SãoGonçalo #RiodeJaneiro",
    "link": "https://www.instagram.com/reel/DgfkxI1JBvq/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 11,
    "comentarios": 0
   },
   {
@@ -397,24 +415,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18108302174567805",
-   "quando": "2026-11-24T09:12:54+0000",
-   "legenda": "Serra da Saudade: a menor cidade do Brasil #BrasilNoMapa #SerraDaSaudade #ᴍɪɴᴀsɢᴇʀᴀɪs",
-   "link": "https://www.instagram.com/reel/DgHkqWOB6V4/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "17968282920035720",
-   "quando": "2026-11-24T05:43:05+0000",
-   "legenda": "São Paulo: a maior cidade do Brasil tem um bairro só de balsa #BrasilNoMapa #SãoPaulo #brasil🇧🇷",
-   "link": "https://www.instagram.com/reel/DgHOhiEBouS/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ]
 }

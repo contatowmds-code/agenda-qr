@@ -1,15 +1,52 @@
 {
- "conferido": "2026-12-03T17:27:52+00:00",
+ "conferido": "2026-12-03T20:30:43+00:00",
  "reels": [
+  {
+   "id": "18123978862971644",
+   "quando": "2026-12-03T20:00:08+0000",
+   "legenda": "Farroupilha: a Capital Nacional do Moscatel #GaúchoNoMapa #Farroupilha #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dgf71rkPiWF/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18137015038682627",
+   "quando": "2026-12-03T18:53:45+0000",
+   "legenda": "Novo Xingu: a cidade gaúcha com nome de rio de Mato Grosso #GaúchoNoMapa #NovoXingu #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dgf0SkAt4ml/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Eu São Borja"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18117676607160915",
+   "quando": "2026-12-03T17:54:18+0000",
+   "legenda": "Alegrete: a maior cidade do RS e terra de Mário Quintana #GaúchoNoMapa #Alegrete #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgftdIuBJZu/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18116517748886378",
    "quando": "2026-12-03T16:46:44+0000",
    "legenda": "Giruá: a Terra do Butiá, com palmeiras de 300 anos #GaúchoNoMapa #Giruá #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgflwhPhRkm/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 11,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz santa rosa , do lado de girua"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18061044818576412",
@@ -63,7 +100,7 @@
    "legenda": "Cruzaltense: a cidade que a Justiça derrubou #GaúchoNoMapa #Cruzaltense #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfFlL1In_0/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -432,49 +469,6 @@
    "comentarios": 1,
    "comentarios_top": [
     "Jacutinga"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18141369982727011",
-   "quando": "2026-11-26T21:30:01+0000",
-   "legenda": "Guabiju, a 7ª menor do RS_ 22 mil porcos e uma capital! #GaúchoNoMapa #Guabiju #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgOEoiiyxSn/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 7,
-   "comentarios_top": [
-    "Tapejara RS Tapejara RS Tapejara RS Tapejara RS Tapejara",
-    "Cerro grande do Sul por favor e a 3º vez que pesso",
-    "Jacutinga jacutinga",
-    "Jacutinga",
-    "Jacutinga",
-    "Jacutinga",
-    "Jacutinga"
-   ],
-   "comentarios_lidos": 7,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18130607527895426",
-   "quando": "2026-11-26T15:28:52+0000",
-   "legenda": "Montauri_ IDH alto com só 1.530 moradores #GaúchoNoMapa #Montauri #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgNbTS8zhYE/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "17957172813329226",
-   "quando": "2026-11-26T09:26:38+0000",
-   "legenda": "Guaíba faz 100 anos_ a fábrica da CMPC e Lula por 220 votos! #GaúchoNoMapa #Guaíba #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgMx3aySL6r/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Gravataí"
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
