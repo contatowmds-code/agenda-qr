@@ -469,9 +469,16 @@ def buffer_confirma(pid):
     k = dict(_bchaves()).get(int(n))
     if not k: return None
     q = "query($o: OrganizationId!, $c: [ChannelId!], $s: [PostStatus!]) { posts(first: 30, input: {organizationId: $o, filter: {status: $s, channelIds: $c}}) { edges { node { id status } } } }"
+    # MENOS CONSULTAS (04/12/2026): o Buffer respondia "Too many requests" e, com isso, o TikTok dos vídeos novos era pulado. A lista de cada canal
+    # (enviados / com erro) é pedida 1 vez a cada 5 min e serve para todos os posts daquele canal, em vez de 2 consultas por post.
+    listas = c.setdefault("listas", {})
     for st in ("sent", "error"):
-        for e in (((_bq(k, q, {"o": org, "c": [canal], "s": [st]}).get("posts") or {}).get("edges")) or []):
-            if (e.get("node") or {}).get("id") == post:
+        ch_ = f"{canal}:{st}"; g = listas.get(ch_) or [0, []]
+        if time.time() - g[0] >= 290:
+            g = [time.time(), [(e.get("node") or {}).get("id") for e in (((_bq(k, q, {"o": org, "c": [canal], "s": [st]}).get("posts") or {}).get("edges")) or [])]]
+            listas[ch_] = g; _bcache(c)
+        for _id in g[1]:
+            if _id == post:
                 if st == "sent": return "tiktok:buffer:" + post
                 print("  tiktok (Buffer) deu ERRO neste post; veja no painel do Buffer"); _buffer_diag(k, org, canal, post); return None
     return None
