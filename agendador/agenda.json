@@ -2171,7 +2171,10 @@
   "drive_id": "1ffSn01loLG0JYxJ11DgNNIeycj4fyfOb",
   "tamanho": 175993471,
   "ia": true,
-  "sha256": "d37810c80454373b162cf062b8665417a692e45e1b75535ffa655fad7bfc7b8d"
+  "sha256": "d37810c80454373b162cf062b8665417a692e45e1b75535ffa655fad7bfc7b8d",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3503109.mp4",
+  "gh_asset": 833719215,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1300904 Canutama (AM): maior que Alagoas e com só",
