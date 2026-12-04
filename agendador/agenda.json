@@ -2241,6 +2241,9 @@
   "drive_id": "1CSBdhisg1E3fPLAMZwI4KAgSx_ZA0kNZ",
   "tamanho": 289415503,
   "ia": true,
-  "sha256": "5dbc3f088e15308b94f31b186c2c0f4aa1af304bc2a0b2be7273008364596bc3"
+  "sha256": "5dbc3f088e15308b94f31b186c2c0f4aa1af304bc2a0b2be7273008364596bc3",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4119905-v4.mp4",
+  "gh_asset": 830919630,
+  "drive_apagado": true
  }
 ]
