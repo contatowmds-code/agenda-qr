@@ -1501,7 +1501,10 @@
   "drive_id": "15u5kPN8nCc2RK2AEBduPlsNDiMovbv9i",
   "tamanho": 206684395,
   "ia": true,
-  "sha256": "23ae85e1a49c623f7ebbb50f03d3e4590d87df0a19fc3be1c446d162c81d6a63"
+  "sha256": "23ae85e1a49c623f7ebbb50f03d3e4590d87df0a19fc3be1c446d162c81d6a63",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3548906.mp4",
+  "gh_asset": 830314583,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4301925 Barra do Rio Azul já foi o centro mais impor",
