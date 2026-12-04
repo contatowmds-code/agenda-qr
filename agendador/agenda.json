@@ -2121,5 +2121,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 04:30 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-sc 4202602 Bom Retiro (SC): a cidade produz 450 tonelad",
+  "arquivo": "videos/mapa-sc-4202602.mp4",
+  "legenda": "Bom Retiro (SC): a cidade produz 450 toneladas de mel por ano #BomRetiro #SantaCatarina #curiosidades",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T03:34:23-03:00",
+  "drive_id": "15WiYzEtnb-9CmUGyXYclGpptSZC6qJtj",
+  "tamanho": 195908840,
+  "ia": true,
+  "sha256": "e6cc7215a5dabb95472208ac7d0b86a14d10a028e8ebedeeb01b9d4f7abf3605"
  }
 ]
