@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-04T09:58:59+00:00",
+ "conferido": "2026-12-04T12:59:17+00:00",
  "reels": [
+  {
+   "id": "18650048290053049",
+   "quando": "2026-12-04T10:47:40+0000",
+   "legenda": "Bujari (AC): em 1978, um governador comprou terra pra dar casa a quem perdeu a sua #BrasilNoMapa #Bujari #Acre",
+   "link": "https://www.instagram.com/reel/DghhfqaTfME/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17973739992206159",
    "quando": "2026-12-04T09:49:21+0000",
    "legenda": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #BrasilNoMapa #Itapipoca #Ceará",
    "link": "https://www.instagram.com/reel/DghazLhsw1y/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Uruburetama tem mais banana do que Itapipoca"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18096098087200884",
@@ -17,8 +31,11 @@
    "legenda": "Bonfinópolis (GO): a cidade que já se chamou só 36 #BrasilNoMapa #Bonfinópolis #Goiás",
    "link": "https://www.instagram.com/reel/DghaLVvzs-6/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 12,
+   "comentarios": 1,
+   "comentarios_top": [],
+   "comentarios_lidos": 0,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17919076092519970",
@@ -26,7 +43,7 @@
    "legenda": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #BrasilNoMapa #Tucuruí #Pará",
    "link": "https://www.instagram.com/reel/DghPxh2SIC-/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 6,
    "comentarios_top": [
     "Primeiro fixa",
@@ -45,8 +62,13 @@
    "legenda": "Pracuúba (AP): a menor cidade do Amapá tem mais de 9 mil búfalos #BrasilNoMapa #Pracuúba #Amapá",
    "link": "https://www.instagram.com/reel/DghIw5byRBk/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 10,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Tartarugalzinho"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17915632947572247",
@@ -54,7 +76,7 @@
    "legenda": "Bujari (AC): a cidade com mais de 377 mil cabeças de boi #BrasilNoMapa #Bujari #Acre",
    "link": "https://www.instagram.com/reel/DghDvaEoVy2/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -64,12 +86,13 @@
    "link": "https://www.instagram.com/reel/Dgg-bU6BhVx/",
    "tipo": "REELS",
    "curtidas": 9,
-   "comentarios": 2,
+   "comentarios": 3,
    "comentarios_top": [
+    "Sobral",
     "Cuiabá",
     "Eu sou de Fortaleza 😄"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -107,7 +130,7 @@
    "legenda": "Anhanguera (GO): a menor cidade de Goiás nasceu por causa de um trem #BrasilNoMapa #Anhanguera #Goiás",
    "link": "https://www.instagram.com/reel/DggwdL1h7DY/",
    "tipo": "REELS",
-   "curtidas": 72,
+   "curtidas": 74,
    "comentarios": 6,
    "comentarios_top": [
     "faz silvânia goias",
@@ -208,7 +231,7 @@
    "legenda": "Jardim Olinda (PR): nasceu de um loteamento de 8 alqueires #JardimOlinda #Paraná #curiosidades",
    "link": "https://www.instagram.com/reel/DgfhmJdB1LT/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -421,15 +444,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18126740506934140",
-   "quando": "2026-11-27T16:32:04+0000",
-   "legenda": "Porto Alegre: a capital que se levantou depois da água #BrasilNoMapa #PortoAlegre #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgQHRoBJ6SN/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -1015,7 +1029,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 74,
-  "media_count": 55
+  "followers_count": 83,
+  "media_count": 56
  }
 }

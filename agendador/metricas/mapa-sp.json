@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-04T09:58:59+00:00",
+ "conferido": "2026-12-04T12:59:17+00:00",
  "reels": [
   {
    "id": "18113474960214046",
@@ -7,9 +7,14 @@
    "legenda": "Jacareí (SP): o nome pode ser rio dos jacarés! #PaulistaNoMapa #Jacareí #SãoPaulo",
    "link": "https://www.instagram.com/reel/DghbOkOgSu3/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Quero Jaú no próximo video"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18133694149698170",
@@ -17,7 +22,7 @@
    "legenda": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #PaulistaNoMapa #TorreDePedra #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dghae9VI3Vp/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -26,8 +31,13 @@
    "legenda": "Araraquara (SP): o nome quer dizer morada do dia! #PaulistaNoMapa #Araraquara #SãoPaulo",
    "link": "https://www.instagram.com/reel/DghR8XWOBRr/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Descalvado por favor já pedi três vezes😢"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18101812292677679",
@@ -35,7 +45,7 @@
    "legenda": "Nova Canaã Paulista (SP): o nome dela mudou! #PaulistaNoMapa #NovaCanaãPaulista #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dgg_wIQSreV/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -113,7 +123,12 @@
    "link": "https://www.instagram.com/reel/DgfVVjpBabA/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "Tropa de sao carlos"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18129086977904896",
@@ -464,7 +479,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 439,
+   "views": 440,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -496,7 +511,7 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 42,
+   "views": 45,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Cp-Cnh90H-k"
@@ -504,7 +519,7 @@
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
@@ -520,7 +535,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -799,21 +814,21 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 628,
+   "views": 3444,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
   {
    "titulo": "Mesópolis (SP): já teve 7.500 moradores e hoje não chega a 2 mil #PaulistaNoMapa #Mesópolis #SãoPaulo",
    "quando": "2026-12-03T23:55:00+0000",
-   "views": 246,
+   "views": 247,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/28553372614336750/"
   },
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Marinópolis #SãoPaulo #PaulistaNoMapa",
    "quando": "2026-12-03T14:24:51+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1157933783287809/"
   },
@@ -1058,12 +1073,12 @@
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 9,
-  "fan_count": 9
+  "followers_count": 13,
+  "fan_count": 13
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 114,
+  "followers_count": 117,
   "media_count": 61
  }
 }
