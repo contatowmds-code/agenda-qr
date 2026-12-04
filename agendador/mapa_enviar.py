@@ -102,6 +102,22 @@ if cmd == "reservar":
             else: print(f"placar de hoje (meta: no mínimo {META} por perfil, todos no mesmo ritmo; esteira de 2 cidades, references/RITMO_SC.md): {placar}")
     except SystemExit: raise
     except Exception as e_: print("aviso: não consegui conferir o placar do dia:", e_)
+    # TEMPORADA NOVA (dono, 03/12/2026): depois da linha === ZERO === o episódio recomeça do 1. Reserva com número da contagem antiga quer dizer fila.py antigo na sessão:
+    # recusa na hora (antes de qualquer trabalho) e diz como pegar o motor atual. Não mexe em vídeo que já está em produção.
+    try:
+        _fr0 = AQUI / "feitas" / (c_ + ".reservas.txt"); _t0 = _fr0.read_text(encoding="utf-8") if _fr0.exists() else ""
+        if "=== ZERO" in _t0:
+            _dep = [l for l in _t0.split("=== ZERO", 1)[1].splitlines()[1:] if re.search(r"\|\s*\d{7}", l)]
+            _me = re.match(r"\s*[A-Z]{2}\s*\|\s*(\d+)\s*\|", linha)
+            if _me and not (1 <= int(_me.group(1)) <= len(_dep) + 3):
+                _p = c_.replace("mapa-", ""); _u = contas[c_]["sigla"] if c_ in contas else _p.upper()
+                print(f"RESERVA RECUSADA: o episódio {int(_me.group(1))} é da contagem antiga. A temporada nova já começou (todas as cidades do zero, episódio 1 em diante) e o próximo episódio deste perfil é o {len(_dep) + 1}. "
+                      f"O fila.py desta pasta está desatualizado. Faça: git -C ~/mapa-motores pull ; python3 ~/mapa-motores/mapa-{_p}/diorama/postar.py feitas {_u} > feitas.txt ; "
+                      f"python3 ~/mapa-motores/mapa-{_p}/diorama/fila.py proxima {_u} 3 feitas.txt ; reserve a 1ª cidade dessa lista com o episódio e o código que aparecem nela (cidade repetida vem com código -vN) "
+                      f"e crie o projeto com bash ~/mapa-motores/mapa-{_p}/diorama/setup.sh <pasta nova>, para o vídeo sair com o motor atual (capa de 0,6 s, regras novas). Vídeo que já está em produção termina normalmente.")
+                sys.exit(6)
+    except SystemExit: raise
+    except Exception: pass
     for tent in range(6):
         (AQUI / "feitas").mkdir(exist_ok=True); fr = AQUI / "feitas" / (c_ + ".reservas.txt"); ant = fr.read_text(encoding="utf-8") if fr.exists() else ""
         chave_ = "|".join(p.strip() for p in linha.split("|")[2:3])
