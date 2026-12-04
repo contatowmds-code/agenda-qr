@@ -443,6 +443,23 @@ def buffer_tiktok(it):
     if not po.get("id"): raise RuntimeError(f"buffer post: {str(d)[:300]}")
     print(f"  tiktok (Buffer {ch['n']}): agendado para já em {ch.get('nome')}, post {po['id']}")
     return f"b:{ch['n']}:{po['id']}:{ch['org']}:{ch['id']}:{int(time.time())}"
+def _buffer_diag(k, org, canal, post):
+    """DIAGNÓSTICO (04/12/2026): vários posts do TikTok ficaram com estado 'error' no Buffer e o robô não sabia o motivo. Guarda em agendador/amostras/buffer_erros.txt
+    (só leitura no Buffer, no máximo 1 vez por hora) os campos que o Buffer oferece e o que ele diz de cada post com erro. Nunca grava chave."""
+    try:
+        c = _bcache()
+        if time.time() - c.get("diag", 0) < 3600: return
+        c["diag"] = time.time(); _bcache(c); L = [time.strftime("%d/%m %H:%M UTC", time.gmtime()) + " | canal " + str(canal) + " | post " + str(post)]
+        try: L.append("CAMPOS Post: " + ", ".join(f["name"] for f in (_bq(k, '{ __type(name: "Post") { fields { name } } }').get("__type") or {}).get("fields", [])))
+        except Exception as e: L.append("campos: " + str(e)[:300])
+        for campos in ("id status error { message }", "id status statusMessage", "id status errorMessage", "id status dueAt sentAt"):
+            try:
+                q = "query($o: OrganizationId!, $c: [ChannelId!], $s: [PostStatus!]) { posts(first: 10, input: {organizationId: $o, filter: {status: $s, channelIds: $c}}) { edges { node { " + campos + " } } } }"
+                ed = ((_bq(k, q, {"o": org, "c": [canal], "s": ["error"]}).get("posts") or {}).get("edges")) or []
+                L.append("[" + campos + "] " + " || ".join(str(e.get("node"))[:300] for e in ed)); 
+            except Exception as e: L.append("[" + campos + "] falhou: " + str(e)[:300])
+        pa = Path(__file__).parent / "amostras"; pa.mkdir(exist_ok=True); (pa / "buffer_erros.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
+    except Exception as e: print("  diag buffer:", str(e)[:100])
 def buffer_confirma(pid):
     """'tiktok:buffer:<id>' quando o Buffer marca o post como enviado; None enquanto espera ou se deu erro. Consulta no máximo a cada 5 min."""
     _, n, post, org, canal, t0 = (str(pid).split(":") + ["", "", "", "0"])[:6]
@@ -456,7 +473,7 @@ def buffer_confirma(pid):
         for e in (((_bq(k, q, {"o": org, "c": [canal], "s": [st]}).get("posts") or {}).get("edges")) or []):
             if (e.get("node") or {}).get("id") == post:
                 if st == "sent": return "tiktok:buffer:" + post
-                print("  tiktok (Buffer) deu ERRO neste post; veja no painel do Buffer"); return None
+                print("  tiktok (Buffer) deu ERRO neste post; veja no painel do Buffer"); _buffer_diag(k, org, canal, post); return None
     return None
 
 
