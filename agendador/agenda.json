@@ -2261,5 +2261,22 @@
   "tamanho": 224112678,
   "ia": true,
   "sha256": "3924f511db382fcb508e8363829d872abe144322d175af67d0f00a1f16450f96"
+ },
+ {
+  "id": "mapa-mg 3143500 Morada Nova de Minas (MG): ilha só de cienti",
+  "arquivo": "videos/mapa-mg-3143500.mp4",
+  "legenda": "Morada Nova de Minas (MG): ilha só de cientistas #MineiroNoMapa #MoradaNovaDeMinas #MinasGerais",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T09:11:00-03:00",
+  "drive_id": "1H1tL1KIIEhfVqH8aPYJaYjZiIWn0sYNh",
+  "tamanho": 220121056,
+  "ia": true,
+  "sha256": "a68f28719bc60bc991a152519fbf2a88737c8c1c8e67b7e796723963699a9094"
  }
 ]
