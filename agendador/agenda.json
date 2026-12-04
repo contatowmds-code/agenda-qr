@@ -2071,6 +2071,9 @@
   "sha256": "5d5fc3ded21d1977b7650f55c6cd833caf5ffba7afc5f65c1daf58c10b2fe326",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107776.mp4",
   "gh_asset": 830798958,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 03:28 (cota de envios do app; tenta de novo nessa hora)"
+  }
  }
 ]
