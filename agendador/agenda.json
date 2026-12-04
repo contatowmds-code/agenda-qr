@@ -2624,7 +2624,10 @@
   "drive_id": "1ewnpiSPd7n3lWOWbeKS3V7cf022K0kOp",
   "tamanho": 181769476,
   "ia": true,
-  "sha256": "21f86086787408a44f08934dcc3cf760797a978ce0969ee0db20d5745cae92e5"
+  "sha256": "21f86086787408a44f08934dcc3cf760797a978ce0969ee0db20d5745cae92e5",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1715507-v2.mp4",
+  "gh_asset": 834317827,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4119905-v5 Ponta Grossa (PR): nasceu onde um casal d",
