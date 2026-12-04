@@ -1597,7 +1597,10 @@
   "sha256": "dd75b3d18fa57fd171ab41412fcaf17f39d6283d58e808ecaf46784a5b0a96fd",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3515004.mp4",
   "gh_asset": 830422824,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 02:27 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sc 4211108 Monte Castelo (SC): a cidade tem o nome de u",
