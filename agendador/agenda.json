@@ -2297,6 +2297,9 @@
   "sha256": "e3aa477572c18bbed75ffd754733848358c8a14197373bb4dabbd6bf2e6c768f",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1200138-v2.mp4",
   "gh_asset": 831057905,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 05:32 (cota de envios do app; tenta de novo nessa hora)"
+  }
  }
 ]
