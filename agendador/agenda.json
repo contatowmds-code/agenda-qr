@@ -2482,7 +2482,10 @@
   "drive_id": "1cNVW62hCXsLNGs9w8R6iy4_zKvcLpsk1",
   "tamanho": 153380587,
   "ia": true,
-  "sha256": "e426438ce64396a19ed6de871ae02a6205ba629605492c6b3f6229e73ea944c5"
+  "sha256": "e426438ce64396a19ed6de871ae02a6205ba629605492c6b3f6229e73ea944c5",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1501402-v2.mp4",
+  "gh_asset": 834018462,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3519055 Holambra (SP): o nome dela esconde três país",
