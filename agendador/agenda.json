@@ -1767,5 +1767,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 02:27 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-br 1508100 Tucuruí (PA): a cidade da usina com mais de ",
+  "arquivo": "videos/mapa-br-1508100.mp4",
+  "legenda": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #BrasilNoMapa #Tucuruí #Pará",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T02:09:26-03:00",
+  "drive_id": "1OB_XhWm5Z5qvp10klg3ySAZH4paRJtap",
+  "tamanho": 205239222,
+  "ia": true,
+  "sha256": "2a369f6685848406dc73bf07916a039584ed4229cccced976fdeee70f868b8a9"
  }
 ]
