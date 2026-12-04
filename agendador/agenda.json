@@ -1760,6 +1760,9 @@
   "sha256": "8e6795d98590b23e2d4541e0445b77cbbb2f86262d0b1f78e452d36af249f75f",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4205407-v3.mp4",
   "gh_asset": 830553455,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 02:27 (cota de envios do app; tenta de novo nessa hora)"
+  }
  }
 ]
