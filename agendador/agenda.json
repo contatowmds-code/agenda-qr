@@ -1448,6 +1448,9 @@
   "sha256": "8575830240c618fb0df7f58c03e73ed85c5609ea9aa79a3d8e7da9dac6ce6476",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4304630.mp4",
   "gh_asset": 830230882,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 01:14 (cota de envios do app; tenta de novo nessa hora)"
+  }
  }
 ]
