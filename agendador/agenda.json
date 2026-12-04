@@ -2377,5 +2377,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4314464.mp4",
   "gh_asset": 833859987,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4116505-v2 Nova Aliança do Ivaí (PR): a menor cidade",
+  "arquivo": "videos/mapa-pr-4116505-v2.mp4",
+  "legenda": "Nova Aliança do Ivaí (PR): a menor cidade do Paraná, só 1316 moradores! #ParanaenseNoMapa #NovaAliancaDoIvai #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T06:36:00-03:00",
+  "drive_id": "13TppxnCh084k7gJ4i1ctj-GZ0D0v7R9K",
+  "tamanho": 233356608,
+  "ia": true,
+  "sha256": "e6246cd1184f20c6b51c21407c655f299558822a54c7093693d9762bed612d79"
  }
 ]
