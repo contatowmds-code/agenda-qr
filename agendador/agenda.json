@@ -2433,5 +2433,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107602-v2.mp4",
   "gh_asset": 833885773,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 3166600-v2 Serra da Saudade (MG): a menor cidade de ",
+  "arquivo": "videos/mapa-br-3166600-v2.mp4",
+  "legenda": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #BrasilNoMapa #SerraDaSaudade #MinasGerais",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T06:51:00-03:00",
+  "drive_id": "1XGzvj3Wicw96dGx_4QaiEnHzbaj7iGW_",
+  "tamanho": 234413678,
+  "ia": true,
+  "sha256": "cf1f6dca1b7bceb5ecb8d037d441cf22f86992f65f3c4ed26c3a49f08c9e9417"
  }
 ]
