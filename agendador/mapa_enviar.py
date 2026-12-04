@@ -55,9 +55,10 @@ if cmd == "reservar":
     # LIMITE DE 6 POR DIA (ordem do dono, 04/12/2026, 02h53): com 6 vídeos deste perfil já publicados ou marcados para hoje, não se reserva mais cidade hoje.
     try:
         sys.path.insert(0, str(AQUI)); import horarios as _h
-        _n = _h.hoje(c_ if c_.startswith("mapa-") else "mapa-" + c_.lower(), ler("agenda.json") + ler("publicados.json"))
+        # conta o que saiu hoje MAIS o que já está na fila dos próximos dias: com 6 ou mais, produzir outro só empilha vídeo para depois (04/12: o Mineiro tinha 11 esperando)
+        _n = _h.de_hoje_em_diante(c_ if c_.startswith("mapa-") else "mapa-" + c_.lower(), ler("agenda.json") + ler("publicados.json"))
         if _n >= _h.MAX_DIA:
-            print(f"LIMITE DO DIA: este perfil já tem {_n} vídeos hoje e o dono mandou fazer e postar NO MÁXIMO 6 por dia em cada perfil. Não reserve nem produza mais cidade deste perfil hoje; volte amanhã. (Vídeo que chegar além do limite sai amanhã.)"); sys.exit(7)
+            print(f"LIMITE DO DIA: este perfil já tem {_n} vídeos entre os de hoje e os que estão na fila dos próximos dias, e o dono mandou fazer e postar NO MÁXIMO 6 por dia em cada perfil. Não reserve nem produza mais cidade deste perfil hoje; volte amanhã. (Vídeo que chegar além do limite sai amanhã.)"); sys.exit(7)
     except SystemExit: raise
     except Exception as _e: print("aviso: não consegui conferir o limite do dia:", _e)
     # LIMPEZA (04/12/2026): a sessão às vezes passa a saída inteira do fila.py (várias linhas, com o bloco de regras entre parênteses). Fica só a linha da cidade.
@@ -187,7 +188,7 @@ redes = [r for r in REDES if (st.get(conta, {}).get(r) or {}).get("ok")]
 if not redes:
     print(f"NÃO CONECTADO: o perfil {conta} ainda não tem nenhuma rede conectada; nada foi agendado (o vídeo fica só no Drive)."); sys.exit(3)
 def horario(conta):
-    """HORÁRIOS ESPALHADOS (27/11/2026): ver agendador/horarios.py. Janela 05h-23h, máximo 10 por dia por perfil, espalhados pelo dia inteiro."""
+    """HORÁRIOS ESPALHADOS (27/11/2026): ver agendador/horarios.py. Janela 05h-23h, máximo 6 por dia por perfil (ordem do dono, 04/12/2026), espalhados pelo dia inteiro."""
     sys.path.insert(0, str(AQUI)); import horarios
     return horarios.horario(conta, ler("agenda.json") + ler("publicados.json"))
 for tent in range(6):

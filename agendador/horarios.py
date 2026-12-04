@@ -43,6 +43,9 @@ def _dias(conta, itens):
             try: out.append(dt.datetime.fromisoformat(x["quando"]).astimezone(TZ))
             except Exception: pass
     return out
+def de_hoje_em_diante(conta, itens, agora=None):
+    """Vídeos deste perfil que saíram hoje MAIS os que já estão marcados para os próximos dias (a fila que ainda vai sair)."""
+    d = (agora or dt.datetime.now(TZ)).astimezone(TZ).date(); return sum(1 for q in _dias(conta, itens) if q.date() >= d)
 def hoje(conta, itens, agora=None):
     """Quantos vídeos deste perfil já saíram ou estão marcados para HOJE (dia de Brasília)."""
     d = (agora or dt.datetime.now(TZ)).astimezone(TZ).date(); return sum(1 for q in _dias(conta, itens) if q.date() == d)
