@@ -2350,7 +2350,10 @@
   "drive_id": "1vWJMewAX-nAVRcklnYyxrb4fxoeajMk2",
   "tamanho": 180261697,
   "ia": true,
-  "sha256": "c40876a3e21757af14c055953f3462ae21ff1f9c895ffd7d934aab85a715323c"
+  "sha256": "c40876a3e21757af14c055953f3462ae21ff1f9c895ffd7d934aab85a715323c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-5107909-v2.mp4",
+  "gh_asset": 833858148,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4314464 Pinhal da Serra (RS): de onde vieram tantos ",
