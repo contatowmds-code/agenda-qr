@@ -1690,5 +1690,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5102686-v2.mp4",
   "gh_asset": 830529377,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4117503 Paiçandu (PR): nome vem de fortaleza da Guer",
+  "arquivo": "videos/mapa-pr-4117503.mp4",
+  "legenda": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Paiçandu #Paraná #História",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T01:55:27-03:00",
+  "drive_id": "1eZHCrvDMRlpYmiTDTTRy5BkijktzQood",
+  "tamanho": 270723971,
+  "ia": true,
+  "sha256": "c3ef07f5c6a77867b6abe90564e7e2a841ee05f759646c5e6a5283626e18817d"
  }
 ]
