@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-04T01:45:38+00:00",
+ "conferido": "2026-12-04T04:27:39+00:00",
  "reels": [
+  {
+   "id": "18102269246668349",
+   "quando": "2026-12-04T02:47:34+0000",
+   "legenda": "Linha Nova (RS): a cidade que faz 10 toneladas de mel #LinhaNova #RioGrandeDoSul #mel",
+   "link": "https://www.instagram.com/reel/Dggqi7rBEpz/",
+   "tipo": "REELS",
+   "curtidas": 12,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17913331092605418",
+   "quando": "2026-12-04T01:51:34+0000",
+   "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
+   "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
+   "tipo": "REELS",
+   "curtidas": 11,
+   "comentarios": 0
+  },
   {
    "id": "18119040647590790",
    "quando": "2026-12-04T00:13:36+0000",
    "legenda": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #SantaCeciliaDoSul #RioGrandeDoSul #RS",
    "link": "https://www.instagram.com/reel/DggY7GDhyoi/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Lajeado 🙌",
     "Faz são Lourenço do Sul"
@@ -23,7 +41,7 @@
    "legenda": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
    "link": "https://www.instagram.com/reel/DggVxMQB_Aj/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 25,
    "comentarios": 5,
    "comentarios_top": [
     "Serafina Corrêa",
@@ -81,7 +99,7 @@
    "legenda": "Novo Xingu: a cidade gaúcha com nome de rio de Mato Grosso #GaúchoNoMapa #NovoXingu #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dgf0SkAt4ml/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Eu São Borja"
@@ -95,7 +113,7 @@
    "legenda": "Alegrete: a maior cidade do RS e terra de Mário Quintana #GaúchoNoMapa #Alegrete #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgftdIuBJZu/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -164,8 +182,13 @@
    "legenda": "Cruzaltense: a cidade que a Justiça derrubou #GaúchoNoMapa #Cruzaltense #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfFlL1In_0/",
    "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
+   "curtidas": 15,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Taquara RS"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17920232604493768",
@@ -331,7 +354,7 @@
    "legenda": "Engenho Velho, a 4ª menor do RS_ o nome vem de uma serraria! #GaúchoNoMapa #EngenhoVelho #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgSjnYvoZ4u/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 6,
    "comentarios": 5,
    "comentarios_top": [
     "Pinhal da Serra",
@@ -364,12 +387,7 @@
    "link": "https://www.instagram.com/reel/DgR6Pr5B0Eh/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "São Borja 🔥"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17889220020502608",
@@ -377,7 +395,7 @@
    "legenda": "Ponte Preta: a cidade que tem nome de ponte pintada de preto #GaúchoNoMapa #PontePreta #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgR1EDWAZgY/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -466,31 +484,29 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18656536837053391",
-   "quando": "2026-11-27T02:39:55+0000",
-   "legenda": "Porto Vera Cruz tem 16 porcos por morador! #GaúchoNoMapa #PortoVeraCruz #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgOoCx_t4zU/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18187369879430489",
-   "quando": "2026-11-27T02:02:55+0000",
-   "legenda": "Montauri, 9ª menor do RS, tem 163 galinhas por morador! #GaúchoNoMapa #Montauri #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgOjy4QBErE/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Linha Nova (RS): a cidade que faz 10 toneladas de mel #Shorts",
+   "quando": "2026-12-04T02:45:26Z",
+   "views": 14,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/rEMK67RhRVA"
+  },
+  {
+   "titulo": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Shorts",
+   "quando": "2026-12-04T01:49:10Z",
+   "views": 60,
+   "curtidas": 3,
+   "comentarios": 0,
+   "link": "https://youtu.be/6_iaR3hxOoc"
+  },
+  {
    "titulo": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #Shorts",
    "quando": "2026-12-04T00:11:39Z",
-   "views": 8,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ViWua6w-45I"
@@ -506,7 +522,7 @@
   {
    "titulo": "Tavares: onde pousam aves do Hemisfério Norte e há um farol de 1849 #Shorts",
    "quando": "2026-12-03T21:55:54Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ns1H2dFo2c0"
@@ -522,7 +538,7 @@
   {
    "titulo": "Farroupilha: a Capital Nacional do Moscatel #Shorts",
    "quando": "2026-12-03T19:57:54Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/u6e-BP1RomY"
@@ -530,7 +546,7 @@
   {
    "titulo": "Novo Xingu: a cidade gaúcha com nome de rio de Mato Grosso #Shorts",
    "quando": "2026-12-03T18:51:54Z",
-   "views": 4,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_1u9qHEBh3c"
@@ -546,7 +562,7 @@
   {
    "titulo": "Giruá: a Terra do Butiá, com palmeiras de 300 anos #Shorts",
    "quando": "2026-12-03T16:44:53Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Wy2sVzOMePw"
@@ -562,7 +578,7 @@
   {
    "titulo": "Planalto: daqui nasceu Ametista do Sul #Shorts",
    "quando": "2026-12-03T14:30:57Z",
-   "views": 21,
+   "views": 26,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Lk0Kvtz7MQY"
@@ -578,7 +594,7 @@
   {
    "titulo": "Cruzaltense: a cidade que a Justiça derrubou #Shorts",
    "quando": "2026-12-03T12:03:35Z",
-   "views": 20,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hn5Ry0hqr_A"
@@ -650,7 +666,7 @@
   {
    "titulo": "Esteio: casa da Expointer, com parque de 141 hectares #Shorts",
    "quando": "2026-11-29T07:42:27Z",
-   "views": 110,
+   "views": 113,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/Ox8U_cR5VFY"
@@ -698,7 +714,7 @@
   {
    "titulo": "Bagé  a barragem do Exército e o Forte de 1773! #GaúchoNoMapa #Bagé #RioGrandeDoSul",
    "quando": "2026-11-28T15:00:02Z",
-   "views": 112,
+   "views": 113,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/uSTLuxaer6U"
@@ -738,7 +754,7 @@
   {
    "titulo": "Uruguaiana  cheia do rio Uruguai e a ponte de 79 anos! #GaúchoNoMapa #Uruguaiana #RioGrandeDoSul",
    "quando": "2026-11-27T23:00:31Z",
-   "views": 63,
+   "views": 65,
    "curtidas": 2,
    "comentarios": 4,
    "link": "https://youtu.be/DwTGeuh4lJ4"
@@ -790,25 +806,23 @@
    "curtidas": 10,
    "comentarios": 5,
    "link": "https://youtu.be/C5v0Ucs4C3U"
-  },
-  {
-   "titulo": "Montauri, 9ª menor do RS, tem 163 galinhas por morador! #Shorts",
-   "quando": "2026-11-27T08:59:30Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/0eggEkJrAWo"
-  },
-  {
-   "titulo": "Porto Vera Cruz tem 16 porcos por morador! #Shorts",
-   "quando": "2026-11-27T08:59:10Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/tyjTNPtIcjQ"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Linha Nova (RS): a cidade que faz 10 toneladas de mel #LinhaNova #RioGrandeDoSul #mel",
+   "quando": "2026-12-04T03:11:42+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/984068214487525/"
+  },
+  {
+   "titulo": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
+   "quando": "2026-12-04T02:12:21+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1858565318745414/"
+  },
   {
    "titulo": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #SantaCeciliaDoSul #RioGrandeDoSul #RS",
    "quando": "2026-12-04T00:35:33+0000",
@@ -819,14 +833,14 @@
   {
    "titulo": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
    "quando": "2026-12-04T00:06:15+0000",
-   "views": 47,
+   "views": 107,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1836782764110966/"
   },
   {
    "titulo": "Tavares: onde pousam aves do Hemisfério Norte e há um farol de 1849 #GaúchoNoMapa #Tavares #RioGrandeDoSul",
    "quando": "2026-12-03T22:00:07+0000",
-   "views": 79,
+   "views": 87,
    "segundos": 198,
    "link": "https://www.facebook.com/reel/1687104526473858/"
   },
@@ -1074,20 +1088,6 @@
    "views": 204,
    "segundos": 197,
    "link": "https://www.facebook.com/reel/2336353010479994/"
-  },
-  {
-   "titulo": "Guabiju, a 7ª menor do RS_ 22 mil porcos e uma capital! #GaúchoNoMapa #Guabiju #RioGrandeDoSul",
-   "quando": "2026-11-26T21:28:55+0000",
-   "views": 4,
-   "segundos": 136,
-   "link": "https://www.facebook.com/reel/2020176422709624/"
-  },
-  {
-   "titulo": "Montauri_ IDH alto com só 1.530 moradores #GaúchoNoMapa #Montauri #RioGrandeDoSul",
-   "quando": "2026-11-26T15:27:49+0000",
-   "views": 5,
-   "segundos": 123,
-   "link": "https://www.facebook.com/reel/4370354549941398/"
   }
  ],
  "pagina": {
@@ -1097,7 +1097,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 168,
-  "media_count": 71
+  "followers_count": 186,
+  "media_count": 73
  }
 }

@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-04T01:45:38+00:00",
+ "conferido": "2026-12-04T04:27:39+00:00",
  "reels": [
+  {
+   "id": "17976761859177385",
+   "quando": "2026-12-04T03:08:36+0000",
+   "legenda": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #BarraDoJacaré #Paraná #Galináceos",
+   "link": "https://www.instagram.com/reel/Dggs9rRh0kS/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17982773013153653",
+   "quando": "2026-12-04T02:19:09+0000",
+   "legenda": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Palmas #Paraná #EnergiaEólica",
+   "link": "https://www.instagram.com/reel/DggnS8rBJmQ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18098353958677156",
    "quando": "2026-12-04T01:40:27+0000",
    "legenda": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Manfrinópolis #Paraná #História",
    "link": "https://www.instagram.com/reel/Dggi1bVRfj_/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18139671604670176",
@@ -17,8 +35,13 @@
    "legenda": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Prudentópolis #Paraná #Cachoeira",
    "link": "https://www.instagram.com/reel/DggeYENs425/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "União da Vitória"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18050199698833529",
@@ -81,7 +104,7 @@
    "legenda": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #AriranhadoIvaí #Paraná #curiosidade",
    "link": "https://www.instagram.com/reel/Dgf7PCBR9ZL/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -113,13 +136,14 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 4,
+   "curtidas": 12,
+   "comentarios": 6,
    "comentarios_top": [
-    "Faz Moreira Sales"
+    "Faz Moreira Sales",
+    "Mapa"
    ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18095309393241631",
@@ -127,7 +151,7 @@
    "legenda": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfpxGFKnel/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -437,61 +461,45 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18122568052760762",
-   "quando": "2026-11-27T15:01:50+0000",
-   "legenda": "Esperança Nova_ a 4ª menor cidade do Paraná #ParanaenseNoMapa #EsperançaNova #Paraná",
-   "link": "https://www.instagram.com/reel/DgP8-4PlIBi/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Telêmaco Borba",
-    "Telemaco Borba por favor",
-    "Para paraupebas",
-    "Bituruna pr",
-    "Vai em Apucarana, faz a história do aeroporto ou do lago Jaboti"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17914178256307474",
-   "quando": "2026-11-27T10:00:25+0000",
-   "legenda": "Piraquara_ as águas que abastecem Curitiba #ParanaenseNoMapa #Piraquara #Paraná",
-   "link": "https://www.instagram.com/reel/DgPafvTFPkc/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Andirá por favor"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Shorts",
-   "quando": "2026-12-04T01:38:04Z",
+   "titulo": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #Shorts",
+   "quando": "2026-12-04T03:06:18Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TCoC_zCyGVE"
+  },
+  {
+   "titulo": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Shorts",
+   "quando": "2026-12-04T02:16:03Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/AnLq0W3-JTU"
+  },
+  {
+   "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Shorts",
+   "quando": "2026-12-04T01:38:04Z",
+   "views": 22,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vvlOGUPAzMk"
   },
   {
    "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
    "quando": "2026-12-04T00:57:44Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 61,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/V0YtGSGEyVE"
   },
   {
    "titulo": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #Shorts",
    "quando": "2026-12-04T00:16:29Z",
-   "views": 4,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/-u07sAqGTdQ"
@@ -499,23 +507,23 @@
   {
    "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #Shorts",
    "quando": "2026-12-03T23:35:56Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 2,
    "link": "https://youtu.be/JILsJ2WehaI"
   },
   {
    "titulo": "Medianeira (PR): 19 milhões de litros de leite por ano #Shorts",
    "quando": "2026-12-03T21:44:00Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/uJD5mBrGAWI"
   },
   {
    "titulo": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #Shorts",
    "quando": "2026-12-03T21:02:19Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/oMOtBjgf658"
@@ -523,17 +531,17 @@
   {
    "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #Shorts",
    "quando": "2026-12-03T20:25:04Z",
-   "views": 4,
+   "views": 8,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/TM4A2lfB328"
   },
   {
    "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #Shorts",
    "quando": "2026-12-03T19:52:44Z",
-   "views": 6,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 13,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/ZlMBiGetqLw"
   },
   {
@@ -547,7 +555,7 @@
   {
    "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Shorts",
    "quando": "2026-12-03T18:33:49Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NWVMJAd7c2I"
@@ -555,7 +563,7 @@
   {
    "titulo": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Shorts",
    "quando": "2026-12-03T18:00:43Z",
-   "views": 181,
+   "views": 188,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/JtvCW2pPDJ4"
@@ -563,17 +571,17 @@
   {
    "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #Shorts",
    "quando": "2026-12-03T17:20:03Z",
-   "views": 10,
+   "views": 16,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/5dyKzJFEIcc"
   },
   {
    "titulo": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Shorts",
    "quando": "2026-12-03T16:40:29Z",
-   "views": 13,
+   "views": 17,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/8a9iFnYtXnY"
   },
   {
@@ -587,7 +595,7 @@
   {
    "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #Shorts",
    "quando": "2026-12-03T11:44:06Z",
-   "views": 78,
+   "views": 96,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/ruC7eITtEdQ"
@@ -603,7 +611,7 @@
   {
    "titulo": "Rancho Alegre D'Oeste: ranchos alegres e causos de onça! #Shorts",
    "quando": "2026-11-29T13:50:17Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/zL6ctmFIYVc"
@@ -635,7 +643,7 @@
   {
    "titulo": "Nova Aliança do Ivaí  a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
    "quando": "2026-11-28T23:00:04Z",
-   "views": 41,
+   "views": 42,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/QMv3D90pq5o"
@@ -643,7 +651,7 @@
   {
    "titulo": "Pinhais  a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
    "quando": "2026-11-28T21:00:20Z",
-   "views": 67,
+   "views": 69,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BKF-zcU16Mk"
@@ -651,7 +659,7 @@
   {
    "titulo": "Andirá, em tupi, quer dizer morcego! #Shorts",
    "quando": "2026-11-28T17:31:13Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/IkwmZxQyhxs"
@@ -675,7 +683,7 @@
   {
    "titulo": "Almirante Tamandaré  cresceu 8 vezes #ParanaenseNoMapa #AlmiranteTamandaré #Paraná",
    "quando": "2026-11-28T09:00:02Z",
-   "views": 581,
+   "views": 582,
    "curtidas": 21,
    "comentarios": 3,
    "link": "https://youtu.be/0sP3UzJtNkY"
@@ -707,7 +715,7 @@
   {
    "titulo": "Santa Inês  a 3ª menor cidade do Paraná em gente #ParanaenseNoMapa #SantaInês #Paraná",
    "quando": "2026-11-27T23:00:05Z",
-   "views": 150,
+   "views": 153,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/ngCsDc4TB4Q"
@@ -723,7 +731,7 @@
   {
    "titulo": "Arapongas  Capital Moveleira Nacional #ParanaenseNoMapa #Arapongas #Paraná",
    "quando": "2026-11-27T21:00:20Z",
-   "views": 459,
+   "views": 461,
    "curtidas": 17,
    "comentarios": 9,
    "link": "https://youtu.be/hQF25fMBMgM"
@@ -763,7 +771,7 @@
   {
    "titulo": "Esperança Nova  a 4ª menor cidade do Paraná #ParanaenseNoMapa #EsperançaNova #Paraná",
    "quando": "2026-11-27T15:00:27Z",
-   "views": 61,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/bbxHa7eXzqI"
@@ -775,25 +783,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3GfIRSc19Wc"
-  },
-  {
-   "titulo": "Piraquara  as águas que abastecem Curitiba #ParanaenseNoMapa #Piraquara #Paraná",
-   "quando": "2026-11-27T09:00:19Z",
-   "views": 140,
-   "curtidas": 5,
-   "comentarios": 1,
-   "link": "https://youtu.be/D4KdI78zFfA"
-  },
-  {
-   "titulo": "Paranavaí: a cidade da poesia tem festival desde 1966 #Shorts",
-   "quando": "2026-11-27T08:57:05Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/P6xBUvUvVA4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #BarraDoJacaré #Paraná #Galináceos",
+   "quando": "2026-12-04T03:08:41+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1420629600144569/"
+  },
+  {
+   "titulo": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Palmas #Paraná #EnergiaEólica",
+   "quando": "2026-12-04T02:19:15+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1735359581351533/"
+  },
   {
    "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Manfrinópolis #Paraná #História",
    "quando": "2026-12-04T01:40:34+0000",
@@ -818,7 +824,7 @@
   {
    "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #PontaGrossa #Paraná #Lenda",
    "quando": "2026-12-03T23:38:55+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1711287530704884/"
   },
@@ -860,7 +866,7 @@
   {
    "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Iguatu #Paraná #curiosidade",
    "quando": "2026-12-03T18:35:20+0000",
-   "views": 91,
+   "views": 93,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/994705796631525/"
   },
@@ -874,7 +880,7 @@
   {
    "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
    "quando": "2026-12-03T17:21:34+0000",
-   "views": 175,
+   "views": 198,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/4543434245985012/"
   },
@@ -895,7 +901,7 @@
   {
    "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #ParanaenseNoMapa #Cafeara #Paraná",
    "quando": "2026-12-03T11:47:02+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/2425224914891579/"
   },
@@ -1059,20 +1065,6 @@
    "views": 0,
    "segundos": 216,
    "link": "https://www.facebook.com/reel/1941801147185635/"
-  },
-  {
-   "titulo": "Esperança Nova_ a 4ª menor cidade do Paraná #ParanaenseNoMapa #EsperançaNova #Paraná",
-   "quando": "2026-11-27T15:00:33+0000",
-   "views": 3,
-   "segundos": 132,
-   "link": "https://www.facebook.com/reel/1860820518291698/"
-  },
-  {
-   "titulo": "Piraquara_ as águas que abastecem Curitiba #ParanaenseNoMapa #Piraquara #Paraná",
-   "quando": "2026-11-27T09:59:16+0000",
-   "views": 10,
-   "segundos": 139,
-   "link": "https://www.facebook.com/reel/1173058528740605/"
   }
  ],
  "pagina": {
@@ -1082,7 +1074,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 127,
-  "media_count": 70
+  "followers_count": 131,
+  "media_count": 72
  }
 }

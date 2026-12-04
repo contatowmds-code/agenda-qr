@@ -1,15 +1,61 @@
 {
- "conferido": "2026-12-04T01:45:38+00:00",
+ "conferido": "2026-12-04T04:27:39+00:00",
  "reels": [
+  {
+   "id": "17982908928153652",
+   "quando": "2026-12-04T04:12:50+0000",
+   "legenda": "Brasília (DF): a capital desenhada em forma de avião #BrasilNoMapa #Brasília #DistritoFederal",
+   "link": "https://www.instagram.com/reel/Dgg0SsAiyCs/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Goianapolis🔥"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18235671148332245",
+   "quando": "2026-12-04T03:39:12+0000",
+   "legenda": "Anhanguera (GO): a menor cidade de Goiás nasceu por causa de um trem #BrasilNoMapa #Anhanguera #Goiás",
+   "link": "https://www.instagram.com/reel/DggwdL1h7DY/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Goianapolis🔥"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "17906261910608151",
+   "quando": "2026-12-04T02:59:51+0000",
+   "legenda": "Nova Iguaçu (RJ): a cidade com 24 mil hectares de Mata Atlântica #BrasilNoMapa #NovaIguaçu #RioDeJaneiro",
+   "link": "https://www.instagram.com/reel/Dggr8Q-oyph/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18498068275129030",
+   "quando": "2026-12-04T02:24:01+0000",
+   "legenda": "Grupiara, Minas Gerais: a cidade do diamante #BrasilNoMapa #Grupiara #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dggn2C_O2s8/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17945545596400029",
    "quando": "2026-12-04T00:45:17+0000",
    "legenda": "São Bernardo do Campo (SP): a cidade da 1ª fábrica da VW fora da Alemanha #SãoBernardo #ABC",
    "link": "https://www.instagram.com/reel/DggcjkMhYye/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 7,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Uberaba MG"
    ],
@@ -22,7 +68,7 @@
    "legenda": "Uru (SP): a cidade com nome de ave, cercada de canavial #Uru #SãoPaulo #curiosidades",
    "link": "https://www.instagram.com/reel/DggRO_gpUjV/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -379,47 +425,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17985367701129463",
-   "quando": "2026-11-26T15:10:39+0000",
-   "legenda": "Belo Horizonte_ a 6ª maior cidade do Brasil #BrasilNoMapa #BeloHorizonte #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgNZM1MjNzT/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18106058705561153",
-   "quando": "2026-11-26T09:09:14+0000",
-   "legenda": "Manaus_ o Teatro Amazonas virou Patrimônio Mundial da Unesco #BrasilNoMapa #Manaus #Amazonas",
-   "link": "https://www.instagram.com/reel/DgMv0Mgjylq/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz de Ararendá CE"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17993665223868100",
-   "quando": "2026-11-25T21:08:43+0000",
-   "legenda": "Brasília_ a 3ª maior cidade do Brasil #BrasilNoMapa #Brasília #DistritoFederal",
-   "link": "https://www.instagram.com/reel/DgLdYrGjj65/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "17905241178418559",
-   "quando": "2026-11-25T15:06:29+0000",
-   "legenda": "Borá: a 2ª menor cidade do Brasil #BrasilNoMapa #Borá #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgKz6auD0et/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -450,7 +455,7 @@
   {
    "titulo": "São Gonçalo (RJ): a 2ª maior cidade do estado e a 'Cidade do Trabalho' #Shorts",
    "quando": "2026-12-03T16:36:29Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SdiYuUt3960"
@@ -482,7 +487,7 @@
   {
    "titulo": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Shorts",
    "quando": "2026-12-03T13:41:47Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/R97trosSyOc"
@@ -490,7 +495,7 @@
   {
    "titulo": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #Shorts",
    "quando": "2026-12-03T13:01:03Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cyg6DXI7r4M"
@@ -498,7 +503,7 @@
   {
    "titulo": "Engenho Velho: a pequena cidade gaúcha onde mais da metade é terra indígena #Shorts",
    "quando": "2026-12-03T11:52:32Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZpLIQ9jdxNI"
@@ -530,7 +535,7 @@
   {
    "titulo": "Coqueiro Baixo: a 3ª menor cidade do RS, onde tropeiros descansavam #Shorts",
    "quando": "2026-11-29T13:07:50Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Q4lIdfqSQjc"
@@ -748,7 +753,7 @@
   {
    "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do estado e as 140 mil galinhas #NovaAliança #Paraná #turismo",
    "quando": "2026-12-03T14:42:10+0000",
-   "views": 3,
+   "views": 5,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/29288984474103701/"
   },
@@ -1005,7 +1010,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 68,
-  "media_count": 44
+  "followers_count": 69,
+  "media_count": 48
  }
 }
