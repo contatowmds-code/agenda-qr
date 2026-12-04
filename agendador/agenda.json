@@ -2273,5 +2273,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4128534.mp4",
   "gh_asset": 832238086,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3165537 Sarzedo (MG): 63% das lavouras são só de chu",
+  "arquivo": "videos/mapa-mg-3165537.mp4",
+  "legenda": "Sarzedo (MG): 63% das lavouras são só de chuchu #MineiroNoMapa #Sarzedo #MinasGerais",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-06T09:41:00-03:00",
+  "drive_id": "1S1q7E_fZGsl0ANzBOXoEmxAh5k5JOnGE",
+  "tamanho": 211352293,
+  "ia": true,
+  "sha256": "e63ea7979336c2b0db64a9e0eafe95a2fcb23e95498b4a5da0057cb39ba3a745"
  }
 ]
