@@ -402,6 +402,11 @@ def confirmado(plat, it, pid):
                 if u and (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(u[0]["created_time"].replace("+0000", "+00:00"))).total_seconds() < 1200:
                     print("  facebook (via Instagram): a Página recebeu Reel há menos de 20 min; mando este na próxima volta"); return None
             except Exception: pass
+            try:   # marca gravada na agenda: vale entre uma volta e outra do robô (o Reel recém-enviado demora a aparecer na lista da Página)
+                _ult = max([str(x.get("fb_direto_em") or "") for x in json.loads(AGENDA.read_text(encoding="utf-8")) if conta_id(x) == conta_id(it)] or [""])
+                if _ult and (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(_ult)).total_seconds() < 1200: print("  facebook (via Instagram): mandei outro direto há menos de 20 min; este vai na próxima"); return None
+            except Exception: pass
+            it["fb_direto_em"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
             print("  facebook (via Instagram): NÃO apareceu na Página em 25 min; mando o Reel direto na Página (sem duplicar)")
             try:
                 novo = mapa.facebook(it, d, arquivo(it), direto=True)
