@@ -2401,5 +2401,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3105608-v2.mp4",
   "gh_asset": 831639345,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3105004 Baldim (MG): fábrica com 93 teares movidos a",
+  "arquivo": "videos/mapa-mg-3105004.mp4",
+  "legenda": "Baldim (MG): fábrica com 93 teares movidos a água #MineiroNoMapa #Baldim #MinasGerais",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T10:41:00-03:00",
+  "drive_id": "1XHLGYc_6EYNR7v99D3G3WQ621M5HW7k3",
+  "tamanho": 196092467,
+  "ia": true,
+  "sha256": "ceccbad5e5f943cdce4add3d003488c9fa805595fa966e84f9e72867cd496d18"
  }
 ]
