@@ -410,7 +410,7 @@ def confirmado(plat, it, pid):
             print("  facebook (via Instagram): NÃO apareceu na Página em 25 min; mando o Reel direto na Página (sem duplicar)")
             try:
                 novo = mapa.facebook(it, d, arquivo(it), direto=True)
-                it.setdefault("feito", {})["facebook"] = novo; persistir(it, "facebook", valor=novo)
+                it.setdefault("feito", {})["facebook"] = novo; persistir(it, "facebook", valor=novo); persistir(it, "cofre", valor={"fb_direto_em": it["fb_direto_em"]})
                 r = requests.get(f"{GRAPH}/{novo}", params={"fields": "permalink_url", "access_token": d["fb_token"]}, timeout=60).json()
                 return ("https://www.facebook.com" + r["permalink_url"]) if r.get("permalink_url") else f"facebook:{novo} (enviado direto: o do Instagram não chegou)"
             except Exception as e:
