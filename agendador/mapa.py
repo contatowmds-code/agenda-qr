@@ -404,11 +404,26 @@ def zernio_confirma(pid):
 BUFFER = "https://api.buffer.com"
 _BCACHE = Path(tempfile.gettempdir()) / "buffer_cache.json"
 def _bchaves(): return [(n, os.environ.get(f"BUFFER_API_KEY_{n}")) for n in range(1, 6) if os.environ.get(f"BUFFER_API_KEY_{n}")]
+def _bpausa(seg=None):
+    """Pausa nas chamadas ao Buffer (guardada no cache da rodada). O Buffer bloqueia por 'Too many requests' e, se o robô insiste a cada minuto, o bloqueio nunca acaba
+    (04/12/2026: 975 recusas numa rodada e o TikTok de 5 perfis ficou sem sair a tarde toda). Depois de uma recusa: 30 min sem chamar; repetiu: 60 min."""
+    try: c = json.loads(_BCACHE.read_text())
+    except Exception: c = {}
+    if seg is None: return c.get("pausa", 0) > time.time()
+    n = c.get("pausa_n", 0) + 1 if seg else 0; c["pausa_n"] = n; c["pausa"] = time.time() + (min(3600, 1800 * n) if seg else 0)
+    try: _BCACHE.write_text(json.dumps(c))
+    except Exception: pass
 def _bq(chave, query, variaveis=None):
+    if _bpausa(): raise RuntimeError("buffer: em pausa depois de Too many requests (volta sozinho)")
     r = requests.post(BUFFER, headers={"Authorization": "Bearer " + chave, "Content-Type": "application/json"}, json={"query": query, "variables": variaveis or {}}, timeout=120)
     try: j = r.json()
     except Exception: raise RuntimeError(f"buffer: resposta {r.status_code} {r.text[:200]}")
-    if j.get("errors"): raise RuntimeError("buffer: " + str(j["errors"])[:300])
+    if j.get("errors"):
+        if "Too many requests" in str(j["errors"]): _bpausa(1); print("  Buffer: Too many requests; paro de chamar o Buffer por um tempo")
+        raise RuntimeError("buffer: " + str(j["errors"])[:300])
+    try:
+        if json.loads(_BCACHE.read_text()).get("pausa_n"): _bpausa(0)
+    except Exception: pass
     return j.get("data") or {}
 def _bcache(gravar=None):
     if gravar is not None: _BCACHE.write_text(json.dumps(gravar)); return gravar
@@ -418,6 +433,7 @@ def buffer_canais():
     """Canais de TikTok de todas as contas do Buffer: [{n, org, id, nome}]. Guarda por 6 h para gastar pouca cota."""
     c = _bcache()
     if c.get("canais") is not None and c.get("ate", 0) > time.time(): return c["canais"]
+    if c.get("canais") and _bpausa(): return c["canais"]   # Buffer em pausa: segue com a lista que já tinha
     canais = []
     for n, k in _bchaves():
         for o in ((_bq(k, "query { account { organizations { id name } } }").get("account") or {}).get("organizations") or []):
@@ -474,7 +490,7 @@ def buffer_confirma(pid):
     listas = c.setdefault("listas", {})
     for st in ("sent", "error"):
         ch_ = f"{canal}:{st}"; g = listas.get(ch_) or [0, []]
-        if time.time() - g[0] >= 290:
+        if time.time() - g[0] >= 890:
             g = [time.time(), [(e.get("node") or {}).get("id") for e in (((_bq(k, q, {"o": org, "c": [canal], "s": [st]}).get("posts") or {}).get("edges")) or [])]]
             listas[ch_] = g; _bcache(c)
         for _id in g[1]:

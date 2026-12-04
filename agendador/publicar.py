@@ -653,7 +653,7 @@ def main():
         # limite do canal), as outras redes também esperam, para o vídeo sair em todas na mesma hora. Trava de segurança: passou de 3 h do horário
         # marcado, publica nas outras assim mesmo (o perfil não pode ficar o dia sem postar por causa do YouTube).
         plats = list(it.get("plataformas", ["instagram"]))
-        junto = mapa.eh(conta_id(it)) and "youtube" in plats and not any((it.get("feito") or {}).values()) and (agora() - q) < dt.timedelta(hours=3)
+        junto = mapa.eh(conta_id(it)) and "youtube" in plats and not any((it.get("feito") or {}).values()) and (agora() - q) < dt.timedelta(minutes=20)   # ESPERA CURTA (dono, 04/12/2026, 19h03: "não foram mais postados vídeos"): o YouTube em espera segurava Instagram, Facebook e TikTok por até 3 h e o vídeo perdia o horário de pico; agora segura no máximo 20 min
         if junto: plats = ["youtube"] + [p for p in plats if p != "youtube"]
         for plat in plats:
             if it.setdefault("feito", {}).get(plat): continue
