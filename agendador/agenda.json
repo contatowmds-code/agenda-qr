@@ -2181,5 +2181,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3534708.mp4",
   "gh_asset": 833693770,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3503109 Arandu (SP): a cidade com nome de barulho de",
+  "arquivo": "videos/mapa-sp-3503109.mp4",
+  "legenda": "Arandu (SP): a cidade com nome de barulho de papagaios! #PaulistaNoMapa #Arandu #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T21:15:00-03:00",
+  "drive_id": "1ffSn01loLG0JYxJ11DgNNIeycj4fyfOb",
+  "tamanho": 175993471,
+  "ia": true,
+  "sha256": "d37810c80454373b162cf062b8665417a692e45e1b75535ffa655fad7bfc7b8d"
  }
 ]
