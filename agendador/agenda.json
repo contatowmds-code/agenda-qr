@@ -1295,5 +1295,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3552809.mp4",
   "gh_asset": 830035874,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4117602 Palmas (PR): o primeiro parque eólico do Sul",
+  "arquivo": "videos/mapa-pr-4117602.mp4",
+  "legenda": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Palmas #Paraná #EnergiaEólica",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-03T23:12:29-03:00",
+  "drive_id": "1a0Y9v2AsvF0BhdNay5lFSirVISHYF_NV",
+  "tamanho": 241671316,
+  "ia": true,
+  "sha256": "8051f1629c3036387e08636f7633aa6f93c246134a377138f1bc158b32524aea"
  }
 ]
