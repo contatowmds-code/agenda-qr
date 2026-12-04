@@ -1563,7 +1563,8 @@
   "drive_apagado": true,
   "erros": {
    "youtube": "youtube em espera até 04/12 04:30 (cota de envios do app; tenta de novo nessa hora)",
-   "instagram": "RECUSADO 1080/CAPA: o vídeo NÃO abre com a capa (o quadro 0 já é o 3D). Não foi postado; a sessão tem de dar git pull no motor, criar a pasta de novo com setup.sh e renderizar com a capa no quadro 0."
+   "instagram": "RECUSADO 1080/CAPA: o vídeo NÃO abre com a capa (o quadro 0 já é o 3D). Não foi postado; a sessão tem de dar git pull no motor, criar a pasta de novo com setup.sh e renderizar com a capa no quadro 0.",
+   "facebook": "RECUSADO 1080/CAPA: o vídeo NÃO abre com a capa (o quadro 0 já é o 3D). Não foi postado; a sessão tem de dar git pull no motor, criar a pasta de novo com setup.sh e renderizar com a capa no quadro 0."
   }
  },
  {
