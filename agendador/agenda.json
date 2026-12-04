@@ -2160,5 +2160,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4305108-v2.mp4",
   "gh_asset": 833650916,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3534708 Ourinhos (SP): o nome dela veio de um riacho",
+  "arquivo": "videos/mapa-sp-3534708.mp4",
+  "legenda": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Ourinhos #SãoPaulo #turismo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T19:35:00-03:00",
+  "drive_id": "1lsp6GYDB3qj0Ej2VQCp34J_rxy3guPy0",
+  "tamanho": 182110626,
+  "ia": true,
+  "sha256": "23805f6ccc257d6e88a70f4c9d172f8326bfbfffc314fcee8b6325398e0a86ba"
  }
 ]
