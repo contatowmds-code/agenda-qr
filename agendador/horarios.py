@@ -32,6 +32,9 @@ ESPECIAL = {
     ("mapa-sp", "2026-12-06"): (["09:00", "13:30", "18:30"], False),            # domingo: manhã, meio-dia/tarde e noite
     ("mapa-pr", "2026-12-04"): (["21:48", "22:28"], True),   # ordem do dono (04/12/2026, 21h): +4 hoje; com 40 min de intervalo e janela até 23h só cabem 2 depois do último já marcado (21:06); os outros 2 vão para sábado
     ("mapa-pr", "2026-12-05"): (["08:00", "13:45", "17:05", "22:15", "22:55"], True),   # 6 de pico + 5 extras (os 2 que não couberam hoje, mais os 3 que o dono quis a mais)
+    ("mapa-norte", "2026-12-04"): (["18:45", "20:18", "21:58", "22:38"], True),   # ordem do dono (04/12/2026, 18h): +4 hoje, com 40 min de intervalo dos 4 já marcados (17:58, 19:38, 21:18)
+    ("mapa-norte", "2026-12-05"): (["07:30", "10:30", "13:30", "16:30", "19:30", "21:30"], False),   # sábado: o resto, espalhado manhã, meio-dia, tarde e noite
+    ("mapa-norte", "2026-12-06"): (["07:30", "10:30", "13:30", "16:30", "19:30", "21:30"], False),   # domingo: idem
 }
 # AJUSTE SÓ DO PERFIL mapa-br (pedido do dono, 04/12/2026, 18h): horários fixos extras em dias escolhidos. Valem no lugar dos de pico, sem deslocamento de perfil.
 # Formato: conta -> dia -> (lista de horários, intervalo mínimo em minutos entre vídeos do mesmo perfil). Os outros perfis NÃO são afetados.
