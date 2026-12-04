@@ -1221,7 +1221,10 @@
   "sha256": "1e299e6dd56fcb341c60d6d1fcae510e8c7f75f00b30a2b70070ab8339bcfb0e",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3552809.mp4",
   "gh_asset": 830035874,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+  }
  },
  {
   "id": "mapa-pr 4117602 Palmas (PR): o primeiro parque eólico do Sul",
