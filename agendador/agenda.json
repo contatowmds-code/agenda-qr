@@ -2334,7 +2334,10 @@
   "drive_id": "1hmFQ8waJfMCAFtHhNmTchv2ywT9SbaRR",
   "tamanho": 214422554,
   "ia": true,
-  "sha256": "ec591e4166a5eef2b89c07d686324cd3eb018dffadea4ab7a962dcc611d3a29e"
+  "sha256": "ec591e4166a5eef2b89c07d686324cd3eb018dffadea4ab7a962dcc611d3a29e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3125507.mp4",
+  "gh_asset": 831531203,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4106407 Cornélio Procópio (PR): coronel deu 5 mil al",
