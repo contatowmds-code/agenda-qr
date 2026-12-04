@@ -1670,5 +1670,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 02:27 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-mt 5102686-v2 Campos de Júlio (MT): a terra da soja e d",
+  "arquivo": "videos/mapa-mt-5102686-v2.mp4",
+  "legenda": "Campos de Júlio (MT): a terra da soja e do algodão #CamposdeJulio #MatoGrosso #MatoGrossoNoMapa",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T02:03:46-03:00",
+  "drive_id": "1cZ2XT3ACYK6Nk6JeC4SYZUhJlgDpO_pC",
+  "tamanho": 195859684,
+  "ia": true,
+  "sha256": "88fe75c52413a6d649b76baabd39b292347783ad9daa3f2ae6833cb1d007dd72"
  }
 ]
