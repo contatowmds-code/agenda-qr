@@ -2296,5 +2296,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5102686-v3.mp4",
   "gh_asset": 833789472,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4120150 Porto Barreiro (PR): o nome junta o barro e ",
+  "arquivo": "videos/mapa-pr-4120150.mp4",
+  "legenda": "Porto Barreiro (PR): o nome junta o barro e o porto de dois lugares #PortoBarreiro #Paraná #História",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T21:06:00-03:00",
+  "drive_id": "1_Q3LFUG9d-D8SzK2wrgEViX9lY3Epehx",
+  "tamanho": 279715710,
+  "ia": true,
+  "sha256": "d4771f2056a0525ed9bbf0d98479f8bad511cb4a4a7d398e56376ff70104ff6a"
  }
 ]
