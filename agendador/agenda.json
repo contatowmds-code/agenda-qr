@@ -1504,5 +1504,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 01:14 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-br 1600550 Pracuúba (AP): a menor cidade do Amapá tem m",
+  "arquivo": "videos/mapa-br-1600550.mp4",
+  "legenda": "Pracuúba (AP): a menor cidade do Amapá tem mais de 9 mil búfalos #BrasilNoMapa #Pracuúba #Amapá",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T01:08:45-03:00",
+  "drive_id": "1bSqfVQX55MABsahqI6RRKru5NHCA2D34",
+  "tamanho": 191138576,
+  "ia": true,
+  "sha256": "0aa20ecc56e783ad5cb50244ded674aa1461245324bf181b3b3ba1e6beb799d4"
  }
 ]
