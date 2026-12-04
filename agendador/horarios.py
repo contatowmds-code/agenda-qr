@@ -21,12 +21,25 @@ def limite(dia): return LIMITE_DO_DIA.get(dia.isoformat(), MAX_DIA)
 def _pico(dia, hhmm, conta):
     h, m = map(int, hhmm.split(":")); desl = (ORDEM.index(conta) if conta in ORDEM else 0) * 3
     return dt.datetime(dia.year, dia.month, dia.day, h, m, tzinfo=TZ) + dt.timedelta(minutes=desl)
+# PROGRAMAÇÃO ESPECIAL DE UM PERFIL (dono, 04/12/2026, 18h: "programa mais 4 pra hoje e distribui o resto pra sábado e domingo; tu escolhes os horários").
+# (conta, dia) -> (horários EFETIVOS, somar). somar=True: vale além dos horários normais do dia e o limite do dia sobe pela quantidade; False: só estes horários e o limite é a quantidade.
+ESPECIAL = {
+    ("mapa-mg", "2026-12-04"): (["18:45", "20:15", "21:45"], True),            # 4º extra de hoje não cabe: sobra 1 vídeo com 40 min de intervalo; vai para sábado
+    ("mapa-mg", "2026-12-05"): (["08:00", "13:45", "17:00", "22:15"], True),   # 6 de pico já marcados + 4 extras
+    ("mapa-mg", "2026-12-06"): (["09:00", "14:00", "19:00"], False),  # domingo: só estes 3
+}
 def vagas(conta, itens, dia, agora):
     """Horários de pico ainda livres deste perfil no dia (só os que ainda não passaram), em ordem."""
-    do_dia = [q for q in _dias(conta, itens) if q.date() == dia]; falta = limite(dia) - len(do_dia); out = []
-    for hhmm in HORARIOS_DO_DIA.get(dia.isoformat(), PICO):
-        s = _pico(dia, hhmm, conta)
-        if len(out) < falta and s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= INTERVALO * 60 for q in do_dia): out.append(s)
+    do_dia = [q for q in _dias(conta, itens) if q.date() == dia]
+    esp = ESPECIAL.get((conta, dia.isoformat()))
+    cand = [] if (esp and not esp[1]) else [_pico(dia, hhmm, conta) for hhmm in HORARIOS_DO_DIA.get(dia.isoformat(), PICO)]
+    lim = 0 if (esp and not esp[1]) else limite(dia)
+    if esp:
+        for hhmm in esp[0]:
+            h, m = map(int, hhmm.split(":")); cand.append(dt.datetime(dia.year, dia.month, dia.day, h, m, tzinfo=TZ)); lim += 1
+    falta = lim - len(do_dia); out = []
+    for s in sorted(cand):
+        if len(out) < falta and s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= INTERVALO * 60 for q in do_dia + out): out.append(s)
     return out
 def horario(conta, itens, agora=None, folga=0):
     """REGRA ATUAL DO DONO (04/12/2026, 14h16): no máximo 6 vídeos por dia por perfil, cada um num HORÁRIO DE PICO (lista PICO), espalhados entre manhã,
