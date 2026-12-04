@@ -2397,5 +2397,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4116505-v2.mp4",
   "gh_asset": 833873286,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5107602-v2 Rondonópolis: a capital do agro que só te",
+  "arquivo": "videos/mapa-mt-5107602-v2.mp4",
+  "legenda": "Rondonópolis: a capital do agro que só tem 4% da riqueza no campo #Rondonópolis #MatoGrosso #MatoGrossoNoMapa",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T21:12:00-03:00",
+  "drive_id": "1kCNbIaiqkm4-UNyc3yAhGyZjRd-fNDQI",
+  "tamanho": 194898808,
+  "ia": true,
+  "sha256": "e6d5661ccf3e981587337bb2327af2f8765a6e5baaec070f082663df895d5961"
  }
 ]
