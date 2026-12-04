@@ -2102,5 +2102,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4306924-v2.mp4",
   "gh_asset": 833450133,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3526506 Lavínia (SP): a cidade que tem o nome da mul",
+  "arquivo": "videos/mapa-sp-3526506.mp4",
+  "legenda": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #PaulistaNoMapa #Lavínia #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T17:55:00-03:00",
+  "drive_id": "1zAJbMIlFy2uN_Va_i1Rn3EiFy1PJxANt",
+  "tamanho": 183326058,
+  "ia": true,
+  "sha256": "14f8557d2cafc283dc5ae4e634bbbff6154af4e37ac526112d8e9b869043de12"
  }
 ]
