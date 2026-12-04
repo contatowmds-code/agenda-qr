@@ -2710,5 +2710,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3556503-v2.mp4",
   "gh_asset": 834427429,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5100508 Alto Paraguai (MT): a cidade onde nasce o Ri",
+  "arquivo": "videos/mapa-mt-5100508.mp4",
+  "legenda": "Alto Paraguai (MT): a cidade onde nasce o Rio Paraguai #MatoGrossoNoMapa #AltoParaguai #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T22:00:00-03:00",
+  "drive_id": "1Ll3W4mgK1MH_BODm0NK7QFigqB9VLPqr",
+  "tamanho": 145577665,
+  "ia": true,
+  "sha256": "fad90e5a4105515bb161f2ca5f5bbab415b11c122fd19c9521f1204e7f0adee0"
  }
 ]
