@@ -2732,5 +2732,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5100508.mp4",
   "gh_asset": 834442803,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4313037 Nova Esperança do Sul (RS): o nome que veio ",
+  "arquivo": "videos/mapa-rs-4313037.mp4",
+  "legenda": "Nova Esperança do Sul (RS): o nome que veio de Milão #NovaEsperançaDoSul #RioGrandeDoSul #GaúchoNoMapa",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T18:33:00-03:00",
+  "drive_id": "1RvqgTGouQHd5qDCSw_JKaM0a7XsGbPmK",
+  "tamanho": 128891471,
+  "ia": true,
+  "sha256": "dd0e726e619cea62ff2949f395a254a61000697a0e3d201e937c521c6f9684ae"
  }
 ]
