@@ -508,7 +508,8 @@ def main():
     if not DRY and os.environ.get("GITHUB_ACTIONS") and os.environ.get("SO_PREFIXO"):
         try:
             _ff = Path(tempfile.gettempdir()) / "feitas_ok.txt"
-            if not _ff.exists() or time.time() - _ff.stat().st_mtime > 3 * 3600:
+            _agora = AQUI / "metricas" / "agora.txt"   # pedido de medição imediata (a conferência cria este arquivo; o robô mede e apaga)
+            if not _ff.exists() or time.time() - _ff.stat().st_mtime > 3 * 3600 or _agora.exists():
                 _ff.write_text("x"); novo = {}
                 for c in mapa.CONTAS:
                     yt = None
@@ -538,6 +539,8 @@ def main():
                     if mt:
                         _git("fetch", "-q", "origin", "main"); _git("reset", "-q", "--hard", "origin/main"); mapa.METRICAS.mkdir(exist_ok=True)
                         for c, L in mt.items(): (mapa.METRICAS / f"{c}.json").write_text(json.dumps({"conferido": agora().isoformat(timespec="seconds"), "reels": L, **(globals().get("_MX", {}).get(c) or {})}, ensure_ascii=False, indent=1), encoding="utf-8")
+                        try: (mapa.METRICAS / "agora.txt").unlink()
+                        except Exception: pass
                         _git("add", "-A", "agendador/metricas"); _git("commit", "-q", "-m", "métricas dos Reels"); _git("push", "-q", "origin", "HEAD:main")
                         print("métricas:", {c: len(L) for c, L in mt.items()})
                 except Exception as e: print("métricas:", str(e)[:120])
