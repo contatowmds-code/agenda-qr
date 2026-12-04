@@ -2253,5 +2253,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3143302-v2.mp4",
   "gh_asset": 832123990,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4128534 Ventania (PR): o nome vem de um tufão que de",
+  "arquivo": "videos/mapa-pr-4128534.mp4",
+  "legenda": "Ventania (PR): o nome vem de um tufão que devastou a região #Ventania #Paraná #História",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T08:34:00-03:00",
+  "drive_id": "1fadEMalj0mi94aYubRkoTpWP6h9BBfEo",
+  "tamanho": 283357382,
+  "ia": true,
+  "sha256": "8e302610a93be4f9f25303a9f3c88f390bdbb4de5d6757460ad427dc78693d74"
  }
 ]
