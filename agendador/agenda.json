@@ -1319,7 +1319,10 @@
   "drive_id": "1N-HlXKMRLFb3vskeNNluhjPxSsMp-S4u",
   "tamanho": 190226406,
   "ia": true,
-  "sha256": "caa41888fd0d7ee305b3e1013e2997488ee00c40a4943762de47bc47091d5997"
+  "sha256": "caa41888fd0d7ee305b3e1013e2997488ee00c40a4943762de47bc47091d5997",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107008.mp4",
+  "gh_asset": 830131273,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4311643 Linha Nova (RS): a cidade que faz 10 tonelad",
