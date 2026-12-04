@@ -2465,7 +2465,10 @@
   "drive_id": "1XGzvj3Wicw96dGx_4QaiEnHzbaj7iGW_",
   "tamanho": 234413678,
   "ia": true,
-  "sha256": "cf1f6dca1b7bceb5ecb8d037d441cf22f86992f65f3c4ed26c3a49f08c9e9417"
+  "sha256": "cf1f6dca1b7bceb5ecb8d037d441cf22f86992f65f3c4ed26c3a49f08c9e9417",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3166600-v2.mp4",
+  "gh_asset": 834019957,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1501402-v2 Belém (PA): o Theatro da Paz virou Pat",
