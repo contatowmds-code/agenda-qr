@@ -27,6 +27,8 @@ ESPECIAL = {
     ("mapa-mg", "2026-12-04"): (["18:45", "20:15", "21:45"], True),            # 4º extra de hoje não cabe: sobra 1 vídeo com 40 min de intervalo; vai para sábado
     ("mapa-mg", "2026-12-05"): (["08:00", "13:45", "17:00", "22:15"], True),   # 6 de pico já marcados + 4 extras
     ("mapa-mg", "2026-12-06"): (["09:00", "14:00", "19:00"], False),  # domingo: só estes 3
+    ("mapa-pr", "2026-12-04"): (["21:48", "22:28"], True),   # ordem do dono (04/12/2026, 21h): +4 hoje; com 40 min de intervalo e janela até 23h só cabem 2 depois do último já marcado (21:06); os outros 2 vão para sábado
+    ("mapa-pr", "2026-12-05"): (["08:00", "13:45", "17:05", "22:15", "22:55"], True),   # 6 de pico + 5 extras (os 2 que não couberam hoje, mais os 3 que o dono quis a mais)
 }
 def vagas(conta, itens, dia, agora):
     """Horários de pico ainda livres deste perfil no dia (só os que ainda não passaram), em ordem."""
