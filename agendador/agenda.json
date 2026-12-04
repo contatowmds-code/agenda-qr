@@ -2314,7 +2314,10 @@
   "drive_id": "1L6ij7WWCWXGLPul5TEgfm8Zap2sW5uI8",
   "tamanho": 278099185,
   "ia": true,
-  "sha256": "6940bfcc585b80216725e8065502703a1346cf27572a23efb03e1047debb0df3"
+  "sha256": "6940bfcc585b80216725e8065502703a1346cf27572a23efb03e1047debb0df3",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4104303-v2.mp4",
+  "gh_asset": 831530079,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3125507 São Gonçalo do Rio Preto (MG): praia de arei",
