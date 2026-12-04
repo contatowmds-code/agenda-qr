@@ -1147,7 +1147,10 @@
   "sha256": "321fff81f1028d5123ccad7740159b288afaabfaf6ebaa710c1aac970ed3d382",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-5201207.mp4",
   "gh_asset": 829779741,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 03/12 22:57 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-sc 4211876 Paial (SC): a cidade de 2 mil moradores que ",
