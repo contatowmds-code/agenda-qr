@@ -1714,7 +1714,10 @@
   "sha256": "c3ef07f5c6a77867b6abe90564e7e2a841ee05f759646c5e6a5283626e18817d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4117503.mp4",
   "gh_asset": 830544897,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 02:27 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mg 3100708 Água Comprida (MG): a terra da cana tem só 2",
