@@ -1966,5 +1966,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 03:28 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-sp 3554656 Torre de Pedra (SP): o nome vem de uma serra",
+  "arquivo": "videos/mapa-sp-3554656.mp4",
+  "legenda": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #PaulistaNoMapa #TorreDePedra #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T02:58:53-03:00",
+  "drive_id": "1q1nghYqnr2_va3FMdDiGj-BE4B8jr-2E",
+  "tamanho": 203337975,
+  "ia": true,
+  "sha256": "1811b443126ec37b9d06fecad4c66b9a7e26d30b4e3c78b031984c4132c44976"
  }
 ]
