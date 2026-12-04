@@ -2117,6 +2117,9 @@
   "sha256": "0a08ca881c86f947ae2f937dee3b9a43e469cd05f3af80ec73e8185fcdd8743d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3524402.mp4",
   "gh_asset": 830831391,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 04:30 (cota de envios do app; tenta de novo nessa hora)"
+  }
  }
 ]
