@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-04T18:32:56+00:00",
+ "conferido": "2026-12-04T21:02:33+00:00",
  "reels": [
+  {
+   "id": "18155732752538464",
+   "quando": "2026-12-04T19:13:32+0000",
+   "legenda": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Muriaé #MinasGerais #Mineiro",
+   "link": "https://www.instagram.com/reel/DgibYyLT2WA/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18150998656571786",
    "quando": "2026-12-04T09:16:28+0000",
    "legenda": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Ituiutaba #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DghXD5gB_Tx/",
    "tipo": "REELS",
-   "curtidas": 26,
+   "curtidas": 29,
    "comentarios": 8,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Lagoa santa mg pf nunca fui escolhido 🙌🙌❤️",
     "Sao jose dos salgados",
@@ -38,7 +47,7 @@
    "legenda": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Ubá #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DghTgqAs08K/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -65,20 +74,20 @@
    "legenda": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #CoronelFabriciano #MinasGerais",
    "link": "https://www.instagram.com/reel/DggrX5duPkc/",
    "tipo": "REELS",
-   "curtidas": 120,
-   "comentarios": 13,
+   "curtidas": 122,
+   "comentarios": 14,
    "comentarios_top": [
     "Eu moro em fabriciano",
     "Ipaba",
+    "Mapa",
+    "Ameii, o nome da cidade antes de Melo Viana, chamava Calado.",
     "Iapu",
     "Mapa",
     "❤️❤️❤️❤️",
-    "Ipanema mg",
-    "Ipaba",
-    "Ipatinga"
+    "Ipanema mg"
    ],
-   "comentarios_lidos": 13,
-   "mapa_nos_comentarios": 2
+   "comentarios_lidos": 15,
+   "mapa_nos_comentarios": 3
   },
   {
    "id": "18080251628583542",
@@ -119,7 +128,7 @@
    "legenda": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Serranos #MinasGerais #turismo",
    "link": "https://www.instagram.com/reel/DggSC9yBqrY/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 2,
    "comentarios_top": [
     "👏👏👏",
@@ -194,7 +203,13 @@
    "link": "https://www.instagram.com/reel/DgfejtgKKcL/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "Ainda espero Felixlândia viu",
+    "Campo do meio"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18251668351311412",
@@ -533,65 +548,53 @@
    ],
    "comentarios_lidos": 43,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17984565045122889",
-   "quando": "2026-11-26T15:14:34+0000",
-   "legenda": "São Sebastião do Rio Preto_ mais bois que gente #MineiroNoMapa #SãoSebastiãoDoRioPreto #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgNZpebF9JM/",
-   "tipo": "REELS",
-   "curtidas": 18,
-   "comentarios": 7,
-   "comentarios_top": [
-    "Gonzaga Mg",
-    "Maravilhosa cidade ! Povo hospitaleiro ❤️😍 amo de mais",
-    "Leandro Ferreira",
-    "Jaboticatubassss pfvrrr",
-    "Bom demais! Deve ser a picanha mais barata do Brasil também.",
-    "Faz ipaba",
-    "São João do Oriente"
-   ],
-   "comentarios_lidos": 7,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Shorts",
+   "quando": "2026-12-04T19:11:20Z",
+   "views": 62,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/h901jPeuBQE"
+  },
+  {
    "titulo": "Água Comprida (MG): a terra da cana tem só 2 mil moradores e uma fazenda tombada #Shorts",
    "quando": "2026-12-04T09:38:06Z",
-   "views": 207,
-   "curtidas": 6,
-   "comentarios": 5,
+   "views": 215,
+   "curtidas": 8,
+   "comentarios": 6,
    "link": "https://youtu.be/k--tv24tsyQ"
   },
   {
    "titulo": "Senador José Bento (MG): a terra do café arábica tem só 2 mil moradores e um senador no no #Shorts",
    "quando": "2026-12-04T09:25:20Z",
-   "views": 37,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 48,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/o1FuvXyR9Ls"
   },
   {
    "titulo": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Shorts",
    "quando": "2026-12-04T09:14:13Z",
-   "views": 106,
-   "curtidas": 5,
+   "views": 112,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/1HKsiPaQvCA"
   },
   {
    "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #Shorts",
    "quando": "2026-12-04T09:05:38Z",
-   "views": 58,
-   "curtidas": 3,
-   "comentarios": 2,
+   "views": 62,
+   "curtidas": 4,
+   "comentarios": 3,
    "link": "https://youtu.be/zG-Ggl2I4nU"
   },
   {
    "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Shorts",
    "quando": "2026-12-04T08:43:13Z",
-   "views": 196,
+   "views": 243,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/D9kc5B5dMfY"
@@ -599,7 +602,7 @@
   {
    "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #Shorts",
    "quando": "2026-12-04T02:52:34Z",
-   "views": 117,
+   "views": 149,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/lVDw5IkvLQI"
@@ -607,15 +610,15 @@
   {
    "titulo": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Shorts",
    "quando": "2026-12-04T02:33:12Z",
-   "views": 84,
-   "curtidas": 4,
+   "views": 97,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/3HOZtVspD5g"
   },
   {
    "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Shorts",
    "quando": "2026-12-04T00:37:33Z",
-   "views": 213,
+   "views": 228,
    "curtidas": 8,
    "comentarios": 4,
    "link": "https://youtu.be/EripSFfhvyA"
@@ -623,7 +626,7 @@
   {
    "titulo": "Oliveira Fortes (MG): a cidadezinha que colhe banana e pêssego e produz leite #Shorts",
    "quando": "2026-12-04T00:02:15Z",
-   "views": 244,
+   "views": 249,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/HnG-FA6AtUk"
@@ -631,7 +634,7 @@
   {
    "titulo": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Shorts",
    "quando": "2026-12-03T23:11:50Z",
-   "views": 201,
+   "views": 204,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/HEXTMPTiheA"
@@ -639,7 +642,7 @@
   {
    "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
    "quando": "2026-12-03T21:32:56Z",
-   "views": 1008,
+   "views": 1019,
    "curtidas": 21,
    "comentarios": 9,
    "link": "https://youtu.be/SkS2k2PV-cM"
@@ -647,23 +650,23 @@
   {
    "titulo": "Olaria (MG): uma das 16 menores cidades de Minas tem 1.985 moradores e vive do morango #Shorts",
    "quando": "2026-12-03T20:33:01Z",
-   "views": 472,
-   "curtidas": 11,
+   "views": 525,
+   "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/X-dnsJ5g-8k"
   },
   {
    "titulo": "Araxá (MG): a gruta de água radioativa e o castelo das termas #Shorts",
    "quando": "2026-12-03T19:40:42Z",
-   "views": 581,
-   "curtidas": 13,
-   "comentarios": 8,
+   "views": 686,
+   "curtidas": 15,
+   "comentarios": 10,
    "link": "https://youtu.be/fQzBlFAyhsc"
   },
   {
    "titulo": "Douradoquara: o Rio Dourados e a cidade do Triângulo Mineiro #Shorts",
    "quando": "2026-12-03T16:55:49Z",
-   "views": 210,
+   "views": 225,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/bo5kFVtV3bE"
@@ -671,7 +674,7 @@
   {
    "titulo": "Nova Lima: a cidade do ouro com PIB de 12 bilhões #Shorts",
    "quando": "2026-12-03T15:41:18Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/roYx2ZLZUGw"
@@ -679,7 +682,7 @@
   {
    "titulo": "Seritinga: o nome quer dizer morro branco #Shorts",
    "quando": "2026-12-03T13:58:20Z",
-   "views": 228,
+   "views": 237,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/pfCMH-Dme_M"
@@ -695,7 +698,7 @@
   {
    "titulo": "Pedro Teixeira: a laranja é a maior lavoura da cidade #Shorts",
    "quando": "2026-11-29T21:59:09Z",
-   "views": 1043,
+   "views": 1049,
    "curtidas": 17,
    "comentarios": 10,
    "link": "https://youtu.be/WnXMlKf9OfY"
@@ -719,7 +722,7 @@
   {
    "titulo": "Belo Horizonte: a Pampulha é Patrimônio Mundial desde 2016 #Shorts",
    "quando": "2026-11-29T06:47:09Z",
-   "views": 1512,
+   "views": 1516,
    "curtidas": 50,
    "comentarios": 23,
    "link": "https://youtu.be/PxikCSYNO4w"
@@ -735,7 +738,7 @@
   {
    "titulo": "Queluzito: a tangerina vale quase tanto quanto a soja #Shorts",
    "quando": "2026-11-28T21:57:31Z",
-   "views": 1209,
+   "views": 1213,
    "curtidas": 36,
    "comentarios": 20,
    "link": "https://youtu.be/3fz1O8r3nNA"
@@ -855,7 +858,7 @@
   {
    "titulo": "Cedro do Abaeté tem mais de 9 bois para cada morador #MineiroNoMapa #CedroDoAbaeté #MinasGerais",
    "quando": "2026-11-26T23:00:40Z",
-   "views": 1428,
+   "views": 1432,
    "curtidas": 50,
    "comentarios": 27,
    "link": "https://youtu.be/XIBmizO6z8E"
@@ -863,21 +866,20 @@
   {
    "titulo": "Patos de Minas é a casa da Festa Nacional do Milho #MineiroNoMapa #PatosDeMinas #MinasGerais",
    "quando": "2026-11-26T21:00:19Z",
-   "views": 1437,
+   "views": 1442,
    "curtidas": 43,
    "comentarios": 20,
    "link": "https://youtu.be/g2-BES3K2Ac"
-  },
-  {
-   "titulo": "São Sebastião do Rio Preto  mais bois que gente #MineiroNoMapa #SãoSebastiãoDoRioPreto #MinasGerais",
-   "quando": "2026-11-26T15:00:30Z",
-   "views": 1386,
-   "curtidas": 52,
-   "comentarios": 33,
-   "link": "https://youtu.be/24aotJAiuQo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Muriaé #MinasGerais #Mineiro",
+   "quando": "2026-12-04T19:34:53+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/4486962381565200/"
+  },
   {
    "titulo": "Água Comprida (MG): a terra da cana tem só 2 mil moradores e uma fazenda tombada #ÁguaComprida #MinasGerais #Mineiro",
    "quando": "2026-12-04T09:38:32+0000",
@@ -888,7 +890,7 @@
   {
    "titulo": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Ituiutaba #MinasGerais #Mineiro",
    "quando": "2026-12-04T09:17:19+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/29450527727934667/"
   },
@@ -1000,7 +1002,7 @@
   {
    "titulo": "Queluzito: a tangerina vale quase tanto quanto a soja #MineiroNoMapa #Queluzito #MinasGerais",
    "quando": "2026-11-28T22:01:01+0000",
-   "views": 0,
+   "views": 3,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1918030689196658/"
   },
@@ -1150,13 +1152,6 @@
    "views": 250,
    "segundos": 155,
    "link": "https://www.facebook.com/reel/1169356182207467/"
-  },
-  {
-   "titulo": "Santa Luzia tem Centro Histórico tombado e rua de 2 km #MineiroNoMapa #SantaLuzia #ᴍɪɴᴀsɢᴇʀᴀɪs",
-   "quando": "2026-11-24T22:35:43+0000",
-   "views": 57,
-   "segundos": 140,
-   "link": "https://www.facebook.com/reel/2388122615289767/"
   }
  ],
  "pagina": {
@@ -1166,7 +1161,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 2753,
-  "media_count": 62
+  "followers_count": 2755,
+  "media_count": 63
  }
 }

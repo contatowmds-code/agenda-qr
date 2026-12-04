@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-04T18:32:56+00:00",
+ "conferido": "2026-12-04T21:02:33+00:00",
  "reels": [
   {
    "id": "18650048290053049",
@@ -22,7 +22,7 @@
    "legenda": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #BrasilNoMapa #Itapipoca #Ceará",
    "link": "https://www.instagram.com/reel/DghazLhsw1y/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1,
    "comentarios_top": [
     "Uruburetama tem mais banana do que Itapipoca"
@@ -36,7 +36,7 @@
    "legenda": "Bonfinópolis (GO): a cidade que já se chamou só 36 #BrasilNoMapa #Bonfinópolis #Goiás",
    "link": "https://www.instagram.com/reel/DghaLVvzs-6/",
    "tipo": "REELS",
-   "curtidas": 32,
+   "curtidas": 34,
    "comentarios": 7,
    "comentarios_top": [
     "Pontalina-Goiás",
@@ -74,7 +74,7 @@
    "legenda": "Pracuúba (AP): a menor cidade do Amapá tem mais de 9 mil búfalos #BrasilNoMapa #Pracuúba #Amapá",
    "link": "https://www.instagram.com/reel/DghIw5byRBk/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 14,
    "comentarios": 1,
    "comentarios_top": [
     "Tartarugalzinho"
@@ -494,7 +494,7 @@
   {
    "titulo": "Brasília (DF): a capital desenhada em forma de avião #Shorts",
    "quando": "2026-12-04T13:03:25Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZRKAIykNcLQ"
@@ -526,7 +526,7 @@
   {
    "titulo": "São Bernardo do Campo (SP): a cidade da 1ª fábrica da VW fora da Alemanha #Shorts",
    "quando": "2026-12-04T13:02:38Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/na0gAhKe-iw"
@@ -582,7 +582,7 @@
   {
    "titulo": "Campo Grande (MS): o maior aquário de água doce do mundo e de graça #Shorts",
    "quando": "2026-12-03T15:18:28Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0iOf648gVjg"
@@ -598,7 +598,7 @@
   {
    "titulo": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Shorts",
    "quando": "2026-12-03T13:41:47Z",
-   "views": 11,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/R97trosSyOc"
@@ -606,7 +606,7 @@
   {
    "titulo": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #Shorts",
    "quando": "2026-12-03T13:01:03Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cyg6DXI7r4M"
@@ -781,6 +781,48 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Bonfinópolis (GO): a cidade que já se chamou só 36 #BrasilNoMapa #Bonfinópolis #Goiás",
+   "quando": "2026-12-04T20:31:25+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1667990031538737/"
+  },
+  {
+   "titulo": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #BrasilNoMapa #Tucuruí #Pará",
+   "quando": "2026-12-04T20:11:05+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/2034448247234074/"
+  },
+  {
+   "titulo": "Pracuúba (AP): a menor cidade do Amapá tem mais de 9 mil búfalos #BrasilNoMapa #Pracuúba #Amapá",
+   "quando": "2026-12-04T19:50:41+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1723828132597095/"
+  },
+  {
+   "titulo": "Bujari (AC): em 1978, um governador comprou terra pra dar casa a quem perdeu a sua #BrasilNoMapa #Bujari #Acre",
+   "quando": "2026-12-04T19:30:15+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1885540442441306/"
+  },
+  {
+   "titulo": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #BrasilNoMapa #Itapipoca #Ceará",
+   "quando": "2026-12-04T19:09:28+0000",
+   "views": 7,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/4504133146470221/"
+  },
+  {
+   "titulo": "Bujari (AC): a cidade com mais de 377 mil cabeças de boi #BrasilNoMapa #Bujari #Acre",
+   "quando": "2026-12-04T18:46:37+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1475373567276023/"
+  },
   {
    "titulo": "Fortaleza (CE): a capital que tem quase 28% de toda a população do Ceará #BrasilNoMapa #Fortaleza #Ceará",
    "quando": "2026-12-04T18:25:35+0000",
@@ -1018,41 +1060,6 @@
    "views": 0,
    "segundos": 154,
    "link": "https://www.facebook.com/reel/30086371037653946/"
-  },
-  {
-   "titulo": "Borá: a 2ª menor cidade do Brasil #BrasilNoMapa #Borá #SãoPaulo",
-   "quando": "2026-11-25T15:05:09+0000",
-   "views": 0,
-   "segundos": 150,
-   "link": "https://www.facebook.com/reel/1781936952896280/"
-  },
-  {
-   "titulo": "Rio de Janeiro: a 2ª maior cidade do Brasil #BrasilNoMapa #RioDeJaneiro #Brasil",
-   "quando": "2026-11-25T09:03:31+0000",
-   "views": 0,
-   "segundos": 148,
-   "link": "https://www.facebook.com/reel/30632360253030830/"
-  },
-  {
-   "titulo": "Anhanguera: a 2ª menor cidade do Brasil #BrasilNoMapa #Anhanguera #goiás",
-   "quando": "2026-11-24T21:24:25+0000",
-   "views": 0,
-   "segundos": 159,
-   "link": "https://www.facebook.com/reel/1139889671986185/"
-  },
-  {
-   "titulo": "Serra da Saudade: a menor cidade do Brasil #BrasilNoMapa #SerraDaSaudade #ᴍɪɴᴀsɢᴇʀᴀɪs",
-   "quando": "2026-11-24T09:12:56+0000",
-   "views": 1,
-   "segundos": 131,
-   "link": "https://www.facebook.com/reel/2420384755412208/"
-  },
-  {
-   "titulo": "São Paulo: a maior cidade do Brasil tem um bairro só de balsa #BrasilNoMapa #SãoPaulo #brasil🇧🇷",
-   "quando": "2026-11-24T05:43:07+0000",
-   "views": 1,
-   "segundos": 150,
-   "link": "https://www.facebook.com/reel/29395186886775611/"
   }
  ],
  "pagina": {

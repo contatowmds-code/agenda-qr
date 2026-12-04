@@ -1,26 +1,49 @@
 {
- "conferido": "2026-12-04T18:32:56+00:00",
+ "conferido": "2026-12-04T21:02:33+00:00",
  "reels": [
+  {
+   "id": "18144170557551366",
+   "quando": "2026-12-04T20:47:04+0000",
+   "legenda": "André da Rocha (RS): a menor cidade do Rio Grande do Sul! #gauchonomapa #andredarocha #riograndedosul",
+   "link": "https://www.instagram.com/reel/DgimGe3Bpw0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18432597031146400",
+   "quando": "2026-12-04T19:08:03+0000",
+   "legenda": "Sertão Santana (RS): nome de sertão, mas pertinho de Porto Alegre! #gauchonomapa #sertaosantana #riograndedosul",
+   "link": "https://www.instagram.com/reel/DgiawCbp3C_/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Torres"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18061501409571735",
    "quando": "2026-12-04T08:36:35+0000",
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 110,
-   "comentarios": 16,
-   "insights_erro": "(#10) Application does not have permission for this action",
+   "curtidas": 154,
+   "comentarios": 17,
    "comentarios_top": [
     "Daleee",
     "Santana do Livramento",
     "Flores da Cunha",
     "FELIZ RS",
+    "Montenegroooo",
     "Minha cidade ❤️❤️",
     "Mapa",
-    "Faz de esmeralda rs",
-    "Encruzilhada do Sul"
+    "Faz de esmeralda rs"
    ],
-   "comentarios_lidos": 14,
+   "comentarios_lidos": 15,
    "mapa_nos_comentarios": 2
   },
   {
@@ -29,16 +52,19 @@
    "legenda": "Mato Leitão (RS): uma das dez menores cidades do Rio Grande do Sul! #gauchonomapa #matoleitao #riograndedosul",
    "link": "https://www.instagram.com/reel/DghQkxIBdcT/",
    "tipo": "REELS",
-   "curtidas": 40,
-   "comentarios": 5,
+   "curtidas": 48,
+   "comentarios": 8,
    "comentarios_top": [
     "Barão do triunfo rs",
     "FELIZ",
+    "Três de Maio meu amigo!!",
+    "Ajuricaba",
+    "Uruguaiana",
     "Dilermando de Aguiar",
     "Três palmeiras",
     "Marau"
    ],
-   "comentarios_lidos": 5,
+   "comentarios_lidos": 8,
    "mapa_nos_comentarios": 0
   },
   {
@@ -65,8 +91,8 @@
    "legenda": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
    "link": "https://www.instagram.com/reel/DghJNKlxsXp/",
    "tipo": "REELS",
-   "curtidas": 218,
-   "comentarios": 19,
+   "curtidas": 310,
+   "comentarios": 25,
    "comentarios_top": [
     "Oxiiiii minha cidade kkk",
     "Oxxx minha City",
@@ -77,8 +103,8 @@
     "Minha Campo ‘ muito’ Bom . 🥰",
     "É a gurizada de CB"
    ],
-   "comentarios_lidos": 17,
-   "mapa_nos_comentarios": 1
+   "comentarios_lidos": 21,
+   "mapa_nos_comentarios": 2
   },
   {
    "id": "18381534229211033",
@@ -109,7 +135,7 @@
    "legenda": "Linha Nova (RS): a cidade que faz 10 toneladas de mel #LinhaNova #RioGrandeDoSul #mel",
    "link": "https://www.instagram.com/reel/Dggqi7rBEpz/",
    "tipo": "REELS",
-   "curtidas": 37,
+   "curtidas": 38,
    "comentarios": 2,
    "comentarios_top": [
     "Feliz minha cidade",
@@ -124,18 +150,19 @@
    "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
    "tipo": "REELS",
-   "curtidas": 137,
-   "comentarios": 7,
+   "curtidas": 184,
+   "comentarios": 8,
    "comentarios_top": [
     "Bah a cidade dos guri kkkkk",
-    "Faz muitos capões",
     "Minha cidade aí rapaiz",
+    "Faz muitos capões",
+    "@ferpurgazs",
     "Esmeralda né!",
     "😍",
     "Sou de bom jesus faz de bom jesus",
     "Faz de marques de Souza ae meu bruxo"
    ],
-   "comentarios_lidos": 7,
+   "comentarios_lidos": 8,
    "mapa_nos_comentarios": 0
   },
   {
@@ -144,7 +171,7 @@
    "legenda": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #SantaCeciliaDoSul #RioGrandeDoSul #RS",
    "link": "https://www.instagram.com/reel/DggY7GDhyoi/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 22,
    "comentarios": 9,
    "comentarios_top": [
     "Frederico Westphalen",
@@ -165,19 +192,19 @@
    "legenda": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
    "link": "https://www.instagram.com/reel/DggVxMQB_Aj/",
    "tipo": "REELS",
-   "curtidas": 50,
-   "comentarios": 18,
+   "curtidas": 56,
+   "comentarios": 19,
    "comentarios_top": [
     "Candelária",
+    "Xangri-la",
     "Santa Cruz do Sul",
     "Porto Alegre",
+    "Vera Cruz",
     "Serafina Corrêa",
     "Faz Serafina Corrêa",
-    "Porto Alegre",
-    "Porto Alegre",
     "Porto Alegre"
    ],
-   "comentarios_lidos": 18,
+   "comentarios_lidos": 19,
    "mapa_nos_comentarios": 0
   },
   {
@@ -240,7 +267,7 @@
    "legenda": "Alegrete: a maior cidade do RS e terra de Mário Quintana #GaúchoNoMapa #Alegrete #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgftdIuBJZu/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -295,13 +322,8 @@
    "legenda": "Ametista do Sul: a única igreja do mundo de ametista #GaúchoNoMapa #AmetistaDoSul #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfPOKVqh6T/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Obrigado"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1
   },
   {
    "id": "17962695696014249",
@@ -318,7 +340,7 @@
    "legenda": "Sapiranga: a Cidade das Rosas e do calçado #GaúchoNoMapa #Sapiranga #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfB9OyIaLy/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 10,
    "comentarios": 1
   },
   {
@@ -499,27 +521,25 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18096704975185404",
-   "quando": "2026-11-28T02:48:24+0000",
-   "legenda": "Sant'Ana do Livramento: uma rua separa Brasil e Uruguai #GaúchoNoMapa #Livramento #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgRN0RZhxUJ/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18420959800083835",
-   "quando": "2026-11-27T23:14:53+0000",
-   "legenda": "Carlos Gomes, 5ª menor do RS_ o nome vem de uma banda! #GaúchoNoMapa #CarlosGomes #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgQ1ck-R9iv/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "André da Rocha (RS): a menor cidade do Rio Grande do Sul! #Shorts",
+   "quando": "2026-12-04T20:44:58Z",
+   "views": 1,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/dggbyS9jsIE"
+  },
+  {
+   "titulo": "Sertão Santana (RS): nome de sertão, mas pertinho de Porto Alegre! #Shorts",
+   "quando": "2026-12-04T19:04:55Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/KiJ-CZTFF9s"
+  },
   {
    "titulo": "Mato Leitão (RS): uma das dez menores cidades do Rio Grande do Sul! #Shorts",
    "quando": "2026-12-04T09:40:47Z",
@@ -579,16 +599,16 @@
   {
    "titulo": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Shorts",
    "quando": "2026-12-04T01:49:10Z",
-   "views": 597,
-   "curtidas": 31,
+   "views": 818,
+   "curtidas": 32,
    "comentarios": 5,
    "link": "https://youtu.be/6_iaR3hxOoc"
   },
   {
    "titulo": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #Shorts",
    "quando": "2026-12-04T00:11:39Z",
-   "views": 243,
-   "curtidas": 9,
+   "views": 562,
+   "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/ViWua6w-45I"
   },
@@ -823,25 +843,16 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/UnEXhQtTJT8"
-  },
-  {
-   "titulo": "Sant'Ana do Livramento: uma rua separa Brasil e Uruguai #Shorts",
-   "quando": "2026-11-28T02:46:33Z",
-   "views": 2,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Q-2qHem4-Mc"
-  },
-  {
-   "titulo": "Uruguaiana  cheia do rio Uruguai e a ponte de 79 anos! #GaúchoNoMapa #Uruguaiana #RioGrandeDoSul",
-   "quando": "2026-11-27T23:00:31Z",
-   "views": 71,
-   "curtidas": 3,
-   "comentarios": 5,
-   "link": "https://youtu.be/DwTGeuh4lJ4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Sertão Santana (RS): nome de sertão, mas pertinho de Porto Alegre! #gauchonomapa #sertaosantana #riograndedosul",
+   "quando": "2026-12-04T19:29:14+0000",
+   "views": 49,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/2062041984506103/"
+  },
   {
    "titulo": "Mato Leitão (RS): uma das dez menores cidades do Rio Grande do Sul! #gauchonomapa #matoleitao #riograndedosul",
    "quando": "2026-12-04T09:41:17+0000",
@@ -859,182 +870,182 @@
   {
    "titulo": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
    "quando": "2026-12-04T09:29:33+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1704260571326742/"
   },
   {
    "titulo": "Barra do Rio Azul já foi o centro mais importante da região! Por que perdeu o posto? #gauchonomapa #riograndedosul #barr",
    "quando": "2026-12-04T09:28:04+0000",
-   "views": 29,
+   "views": 30,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1796233664800161/"
   },
   {
    "titulo": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "quando": "2026-12-04T08:37:43+0000",
-   "views": 0,
+   "views": 2,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1168677712410571/"
   },
   {
    "titulo": "Linha Nova (RS): a cidade que faz 10 toneladas de mel #LinhaNova #RioGrandeDoSul #mel",
    "quando": "2026-12-04T03:11:42+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/984068214487525/"
   },
   {
    "titulo": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "quando": "2026-12-04T02:12:21+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1858565318745414/"
   },
   {
    "titulo": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #SantaCeciliaDoSul #RioGrandeDoSul #RS",
    "quando": "2026-12-04T00:35:33+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1188463116848602/"
   },
   {
    "titulo": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
    "quando": "2026-12-04T00:06:15+0000",
-   "views": 170,
+   "views": 171,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1836782764110966/"
   },
   {
    "titulo": "Tavares: onde pousam aves do Hemisfério Norte e há um farol de 1849 #GaúchoNoMapa #Tavares #RioGrandeDoSul",
    "quando": "2026-12-03T22:00:07+0000",
-   "views": 140,
+   "views": 141,
    "segundos": 198,
    "link": "https://www.facebook.com/reel/1687104526473858/"
   },
   {
    "titulo": "Planalto: daqui nasceu Ametista do Sul #GaúchoNoMapa #Planalto #RioGrandeDoSul",
    "quando": "2026-12-03T14:34:32+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/1638093753993124/"
   },
   {
    "titulo": "Ametista do Sul: a única igreja do mundo de ametista #GaúchoNoMapa #AmetistaDoSul #RioGrandeDoSul",
    "quando": "2026-12-03T13:31:04+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 200,
    "link": "https://www.facebook.com/reel/1185891953815446/"
   },
   {
    "titulo": "Cruzaltense: a cidade que a Justiça derrubou #GaúchoNoMapa #Cruzaltense #RioGrandeDoSul",
    "quando": "2026-12-03T12:08:10+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1683774653411308/"
   },
   {
    "titulo": "Sapiranga: a Cidade das Rosas e do calçado #GaúchoNoMapa #Sapiranga #RioGrandeDoSul",
    "quando": "2026-12-03T11:35:11+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 204,
    "link": "https://www.facebook.com/reel/1851269052665223/"
   },
   {
    "titulo": "Progresso - Gaúcho no Mapa - #progresso #gauchonomapa #cidade",
    "quando": "2026-12-02T22:44:17+0000",
-   "views": 31,
+   "views": 32,
    "segundos": 197,
    "link": "https://www.facebook.com/reel/1812477259970941/"
   },
   {
    "titulo": "André da Rocha, a menor cidade do RS, ganha ponte nova! #GaúchoNoMapa #AndréDaRocha #RioGrandeDoSul",
    "quando": "2026-11-29T23:22:32+0000",
-   "views": 9,
+   "views": 10,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1505516554834554/"
   },
   {
    "titulo": "Sapucaia do Sul_ zoo reaberto e a 6ª mais densa do RS! #GaúchoNoMapa #SapucaiaDoSul #RioGrandeDoSul",
    "quando": "2026-11-29T21:21:43+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1741953490689136/"
   },
   {
    "titulo": "Canguçu: a Capital Nacional da Agricultura Familiar #GaúchoNoMapa #Canguçu #RioGrandeDoSul",
    "quando": "2026-11-29T16:55:41+0000",
-   "views": 3,
+   "views": 6,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1198594032994439/"
   },
   {
    "titulo": "União da Serra, a 2ª menor do RS, e a lenda do Pulador! #GaúchoNoMapa #UniãoDaSerra #RioGrandeDoSul",
    "quando": "2026-11-29T15:20:39+0000",
-   "views": 13,
+   "views": 14,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1663330662197005/"
   },
   {
    "titulo": "Coronel Pilar: 90% da lavoura é uva #GaúchoNoMapa #CoronelPilar #RioGrandeDoSul",
    "quando": "2026-11-29T14:30:48+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 204,
    "link": "https://www.facebook.com/reel/1017411631412387/"
   },
   {
    "titulo": "Bento Gonçalves, capital do vinho_ granizo nas uvas! #GaúchoNoMapa #BentoGonçalves #RioGrandeDoSul",
    "quando": "2026-11-29T09:19:35+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 152,
    "link": "https://www.facebook.com/reel/1433435588775151/"
   },
   {
    "titulo": "Esteio: casa da Expointer, com parque de 141 hectares #GaúchoNoMapa #Esteio #RioGrandeDoSul",
    "quando": "2026-11-29T07:46:30+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1137461815928244/"
   },
   {
    "titulo": "Vista Alegre do Prata: povo que cantava #GaúchoNoMapa #VistaAlegreDoPrata #RioGrandeDoSul",
    "quando": "2026-11-29T04:38:53+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 204,
    "link": "https://www.facebook.com/reel/1027395543747655/"
   },
   {
    "titulo": "Coqueiro Baixo, a cidade mais envelhecida do Brasil! #GaúchoNoMapa #CoqueiroBaixo #RioGrandeDoSul",
    "quando": "2026-11-28T23:18:36+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 155,
    "link": "https://www.facebook.com/reel/1466132685706834/"
   },
   {
    "titulo": "Porto Alegre: lago, mercado de 1869 e a Redenção #GaúchoNoMapa #PortoAlegre #RioGrandeDoSul",
    "quando": "2026-11-28T22:52:19+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1152098583850798/"
   },
   {
    "titulo": "Bagé_ a barragem do Exército e o Forte de 1773! #GaúchoNoMapa #Bagé #RioGrandeDoSul",
    "quando": "2026-11-28T21:17:46+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1746747547098680/"
   },
   {
    "titulo": "São Borja: terra de dois presidentes e ponte pra Argentina #GaúchoNoMapa #SãoBorja #RioGrandeDoSul",
    "quando": "2026-11-28T20:00:19+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 207,
    "link": "https://www.facebook.com/reel/1373327454759722/"
   },
   {
    "titulo": "Engenho Velho, a 4ª menor do RS_ o nome vem de uma serraria! #GaúchoNoMapa #EngenhoVelho #RioGrandeDoSul",
    "quando": "2026-11-28T15:16:37+0000",
-   "views": 6,
+   "views": 7,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/3780404752100196/"
   },
@@ -1114,23 +1125,16 @@
    "views": 2,
    "segundos": 159,
    "link": "https://www.facebook.com/reel/1153732180960130/"
-  },
-  {
-   "titulo": "Porto Vera Cruz tem 16 porcos por morador! #GaúchoNoMapa #PortoVeraCruz #RioGrandeDoSul",
-   "quando": "2026-11-27T02:40:03+0000",
-   "views": 0,
-   "segundos": 262,
-   "link": "https://www.facebook.com/reel/1031954633276124/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 16,
-  "fan_count": 16
+  "followers_count": 17,
+  "fan_count": 17
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 344,
-  "media_count": 79
+  "followers_count": 387,
+  "media_count": 81
  }
 }

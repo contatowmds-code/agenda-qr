@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-04T18:32:56+00:00",
+ "conferido": "2026-12-04T21:02:33+00:00",
  "reels": [
+  {
+   "id": "18157730089529451",
+   "quando": "2026-12-04T20:52:51+0000",
+   "legenda": "Ventania (PR): o nome vem de um tufão que devastou a região #Ventania #Paraná #História",
+   "link": "https://www.instagram.com/reel/DgimvJuqnYl/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18124928917963558",
+   "quando": "2026-12-04T19:18:53+0000",
+   "legenda": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Cornélio #Paraná #História",
+   "link": "https://www.instagram.com/reel/Dgib89xgzEG/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18033788171690992",
    "quando": "2026-12-04T10:09:46+0000",
    "legenda": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #CampoMourão #Paraná #História",
    "link": "https://www.instagram.com/reel/DghdHNPBnDY/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 9,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Eu sou moroense",
     "Faz Moreira Sales logoooo"
@@ -196,8 +214,8 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 36,
-   "comentarios": 12,
+   "curtidas": 42,
+   "comentarios": 14,
    "comentarios_top": [
     "Paranavai",
     "Eu souuu de Umuarama",
@@ -205,10 +223,11 @@
     "Umuarama é mesmo linda! Moro nela há 14 anos ! E nunca vou sair dessa cidade maravilhosa!!",
     "O apelido dela é capital da amizade",
     "Mapa",
-    "Faz Moreira Sales"
+    "Faz Moreira Sales",
+    "Mapa"
    ],
-   "comentarios_lidos": 7,
-   "mapa_nos_comentarios": 1
+   "comentarios_lidos": 8,
+   "mapa_nos_comentarios": 2
   },
   {
    "id": "18095309393241631",
@@ -464,27 +483,25 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "17941645479122778",
-   "quando": "2026-11-27T21:02:44+0000",
-   "legenda": "Arapongas_ Capital Moveleira Nacional #ParanaenseNoMapa #Arapongas #Paraná",
-   "link": "https://www.instagram.com/reel/DgQmSzYEm9M/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1
-  },
-  {
-   "id": "18140855653645305",
-   "quando": "2026-11-27T20:35:07+0000",
-   "legenda": "Mirador: a ponte que falta e o rio que ganhou 220 mil peixes #ParanaenseNoMapa #Mirador #Paraná",
-   "link": "https://www.instagram.com/reel/DgQjDofP2cq/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Ventania (PR): o nome vem de um tufão que devastou a região #Shorts",
+   "quando": "2026-12-04T20:50:10Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/tqusRJDJ0wQ"
+  },
+  {
+   "titulo": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Shorts",
+   "quando": "2026-12-04T19:15:39Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/t6adZ_5U9Oc"
+  },
   {
    "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #Shorts",
    "quando": "2026-12-04T10:06:49Z",
@@ -504,8 +521,8 @@
   {
    "titulo": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #Shorts",
    "quando": "2026-12-04T09:26:42Z",
-   "views": 372,
-   "curtidas": 13,
+   "views": 577,
+   "curtidas": 14,
    "comentarios": 4,
    "link": "https://youtu.be/ofdq1XLrdlI"
   },
@@ -552,8 +569,8 @@
   {
    "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
    "quando": "2026-12-04T00:57:44Z",
-   "views": 213,
-   "curtidas": 4,
+   "views": 284,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/V0YtGSGEyVE"
   },
@@ -592,7 +609,7 @@
   {
    "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #Shorts",
    "quando": "2026-12-03T20:25:04Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TM4A2lfB328"
@@ -608,7 +625,7 @@
   {
    "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Shorts",
    "quando": "2026-12-03T19:10:57Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/h2Y5fIYwDk8"
@@ -788,50 +805,48 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mWgfQKWW1B0"
-  },
-  {
-   "titulo": "Arapongas  Capital Moveleira Nacional #ParanaenseNoMapa #Arapongas #Paraná",
-   "quando": "2026-11-27T21:00:20Z",
-   "views": 466,
-   "curtidas": 17,
-   "comentarios": 9,
-   "link": "https://youtu.be/hQF25fMBMgM"
-  },
-  {
-   "titulo": "Mirador: a ponte que falta e o rio que ganhou 220 mil peixes #Shorts",
-   "quando": "2026-11-27T20:32:43Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/q4fcw38eyLs"
   }
  ],
  "facebook": [
   {
+   "titulo": "Ventania (PR): o nome vem de um tufão que devastou a região #Ventania #Paraná #História",
+   "quando": "2026-12-04T20:52:59+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/2052582268730448/"
+  },
+  {
+   "titulo": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Cornélio #Paraná #História",
+   "quando": "2026-12-04T19:18:43+0000",
+   "views": 22,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/2737831730002383/"
+  },
+  {
    "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #CampoMourão #Paraná #História",
    "quando": "2026-12-04T10:09:36+0000",
-   "views": 23,
+   "views": 24,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1145521224938382/"
   },
   {
    "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #PontaGrossa #Paraná #História",
    "quando": "2026-12-04T09:12:51+0000",
-   "views": 150,
+   "views": 174,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1887327955780833/"
   },
   {
    "titulo": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Paiçandu #Paraná #História",
    "quando": "2026-12-04T07:59:18+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1814910779796037/"
   },
   {
    "titulo": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #CampinaGrandeDoSul #Paraná #PicoP",
    "quando": "2026-12-04T06:36:18+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2275621812994834/"
   },
@@ -873,7 +888,7 @@
   {
    "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #PontaGrossa #Paraná #Lenda",
    "quando": "2026-12-03T23:38:55+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1711287530704884/"
   },
@@ -929,7 +944,7 @@
   {
    "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
    "quando": "2026-12-03T17:21:34+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/4543434245985012/"
   },
@@ -943,7 +958,7 @@
   {
    "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #UniãoDaVitória #Paraná #história",
    "quando": "2026-12-03T16:04:23+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2844655689326922/"
   },
@@ -1072,30 +1087,16 @@
    "views": 0,
    "segundos": 205,
    "link": "https://www.facebook.com/reel/1163142482794139/"
-  },
-  {
-   "titulo": "Arapongas_ Capital Moveleira Nacional #ParanaenseNoMapa #Arapongas #Paraná",
-   "quando": "2026-11-27T21:01:31+0000",
-   "views": 1,
-   "segundos": 145,
-   "link": "https://www.facebook.com/reel/1139840968666275/"
-  },
-  {
-   "titulo": "Mirador: a ponte que falta e o rio que ganhou 220 mil peixes #ParanaenseNoMapa #Mirador #Paraná",
-   "quando": "2026-11-27T20:35:17+0000",
-   "views": 0,
-   "segundos": 223,
-   "link": "https://www.facebook.com/reel/1137827825697847/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 13,
-  "fan_count": 13
+  "followers_count": 14,
+  "fan_count": 14
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 147,
-  "media_count": 76
+  "followers_count": 151,
+  "media_count": 78
  }
 }

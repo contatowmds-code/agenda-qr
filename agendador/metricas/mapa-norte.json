@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-04T18:32:56+00:00",
+ "conferido": "2026-12-04T21:02:33+00:00",
  "reels": [
+  {
+   "id": "17872961055663452",
+   "quando": "2026-12-04T19:26:39+0000",
+   "legenda": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #NorteNoMapa #RioBranco #Acre",
+   "link": "https://www.instagram.com/reel/Dgic4fdRVXg/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17954649453054447",
    "quando": "2026-12-03T22:06:36+0000",
    "legenda": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Carmolândia #Tocantins #história",
    "link": "https://www.instagram.com/reel/DggKZwkpIuM/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Babaçulãndia Tocantins"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18400705918207628",
@@ -390,18 +404,17 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "17978421858174034",
-   "quando": "2026-11-25T21:51:32+0000",
-   "legenda": "Mâncio Lima_ o município mais a oeste do Brasil #AcreanoNoMapa #MâncioLima #AC",
-   "link": "https://www.instagram.com/reel/DgLiWPgN_qv/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
+   "quando": "2026-12-04T19:24:27Z",
+   "views": 23,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/LnNtHLR3foQ"
+  },
   {
    "titulo": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Shorts",
    "quando": "2026-12-03T22:04:50Z",
@@ -469,8 +482,8 @@
   {
    "titulo": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Shorts",
    "quando": "2026-12-03T13:34:30Z",
-   "views": 662,
-   "curtidas": 22,
+   "views": 777,
+   "curtidas": 25,
    "comentarios": 10,
    "link": "https://youtu.be/fslzT7L8aJQ"
   },
@@ -501,7 +514,7 @@
   {
    "titulo": "Ananindeua, a segunda maior cidade do Pará! #Shorts",
    "quando": "2026-11-29T15:55:33Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/l0Dtz6YL3gI"
@@ -713,17 +726,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QytuWqw0YKU"
-  },
-  {
-   "titulo": "Mâncio Lima  o município mais a oeste do Brasil #AcreanoNoMapa #MâncioLima #AC",
-   "quando": "2026-11-25T21:00:23Z",
-   "views": 104,
-   "curtidas": 6,
-   "comentarios": 0,
-   "link": "https://youtu.be/LtZLIkT0Dsc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #NorteNoMapa #RioBranco #Acre",
+   "quando": "2026-12-04T19:43:29+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/2995302850813502/"
+  },
   {
    "titulo": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Carmolândia #Tocantins #história",
    "quando": "2026-12-03T22:08:42+0000",
@@ -996,13 +1008,6 @@
    "views": 1,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1789694268995792/"
-  },
-  {
-   "titulo": "Brasiléia nasceu com outro nome e vive de frente pra Bolívia #AcreanoNoMapa #Brasiléia #acre",
-   "quando": "2026-11-24T09:17:05+0000",
-   "views": 4,
-   "segundos": 156,
-   "link": "https://www.facebook.com/reel/29196949276664773/"
   }
  ],
  "pagina": {
@@ -1013,6 +1018,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 16,
-  "media_count": 53
+  "media_count": 54
  }
 }
