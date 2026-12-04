@@ -1909,5 +1909,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103403-v4.mp4",
   "gh_asset": 830692329,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3169901 Ubá (MG): a capital dos móveis da Zona da Ma",
+  "arquivo": "videos/mapa-mg-3169901.mp4",
+  "legenda": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Ubá #MinasGerais #Mineiro",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T02:47:59-03:00",
+  "drive_id": "1bLo7KdCg6Kr4SncgtH00quyQXCEekLYD",
+  "tamanho": 203760227,
+  "ia": true,
+  "sha256": "5dd81eb01d7013ed301d902352fdfd3da266c05a09901f0d3d0a46be5bf5173d"
  }
 ]
