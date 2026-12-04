@@ -1481,5 +1481,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 01:14 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-sp 3503356 Arco-Íris (SP): o nome dela já foi outro!",
+  "arquivo": "videos/mapa-sp-3503356.mp4",
+  "legenda": "Arco-Íris (SP): o nome dela já foi outro! #PaulistaNoMapa #ArcoÍris #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T01:06:45-03:00",
+  "drive_id": "1oUfAXZZYly7pjNPuYs4fX3qjTPN2lK4D",
+  "tamanho": 201751288,
+  "ia": true,
+  "sha256": "82c37d32dbf0b5bade5214808e7d2c524752c01e2608ee911f1b601951fbfd14"
  }
 ]
