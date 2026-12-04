@@ -2601,7 +2601,10 @@
   "sha256": "7190ef2babf61c2c81dee74633db3a6316866b48c290f640e1753b5088bd0660",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1200435.mp4",
   "gh_asset": 834215557,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 21:02 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mt 5101837-v2 Boa Esperança do Norte (MT): a cidade mai",
