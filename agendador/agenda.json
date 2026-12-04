@@ -2560,5 +2560,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1400100-v2.mp4",
   "gh_asset": 834124444,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 1200435 Santa Rosa do Purus, a cidade gigante do Acr",
+  "arquivo": "videos/mapa-br-1200435.mp4",
+  "legenda": "Santa Rosa do Purus, a cidade gigante do Acre com menos gente do estado #BrasilNoMapa #SantaRosaDoPurus #Acre",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T20:31:00-03:00",
+  "drive_id": "1BWEB7gdo95RYMmRCnXFSbGLpQDL-Nhry",
+  "tamanho": 170688954,
+  "ia": true,
+  "sha256": "7190ef2babf61c2c81dee74633db3a6316866b48c290f640e1753b5088bd0660"
  }
 ]
