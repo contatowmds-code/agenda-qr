@@ -2042,5 +2042,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4320552.mp4",
   "gh_asset": 830794464,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5107776 Santa Terezinha (MT): a cidade que fugiu do ",
+  "arquivo": "videos/mapa-mt-5107776.mp4",
+  "legenda": "Santa Terezinha (MT): a cidade que fugiu do rio Araguaia #SantaTerezinha #MatoGrosso #MatoGrossoNoMapa",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T03:21:32-03:00",
+  "drive_id": "1Ni6hGHd02aoO49i9FSeHLJz1eE34ObvO",
+  "tamanho": 172413860,
+  "ia": true,
+  "sha256": "5d5fc3ded21d1977b7650f55c6cd833caf5ffba7afc5f65c1daf58c10b2fe326"
  }
 ]
