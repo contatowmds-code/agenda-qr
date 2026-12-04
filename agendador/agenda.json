@@ -2667,5 +2667,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4119905-v5.mp4",
   "gh_asset": 834318638,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3127909-v2 Grupiara (MG): 4ª menor cidade de Minas n",
+  "arquivo": "videos/mapa-mg-3127909-v2.mp4",
+  "legenda": "Grupiara (MG): 4ª menor cidade de Minas nasceu de chão de diamante #Grupiara #MinasGerais #diamante",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T21:45:00-03:00",
+  "drive_id": "1bSSPD1YHSaEGD69J3j68lp22TAJuALE1",
+  "tamanho": 142395430,
+  "ia": true,
+  "sha256": "fec37cb35281425832a42f060d24d837d8e1b37eb7fbcfa358ffa5bf62986336"
  }
 ]
