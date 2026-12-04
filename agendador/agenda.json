@@ -2278,5 +2278,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 05:32 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-br 1200138-v2 Bujari (AC): em 1978, um governador compr",
+  "arquivo": "videos/mapa-br-1200138-v2.mp4",
+  "legenda": "Bujari (AC): em 1978, um governador comprou terra pra dar casa a quem perdeu a sua #BrasilNoMapa #Bujari #Acre",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T04:44:24-03:00",
+  "drive_id": "1O_nWlU2tLZRT4WBS8GqH8-dtDVrS97nX",
+  "tamanho": 190067594,
+  "ia": true,
+  "sha256": "e3aa477572c18bbed75ffd754733848358c8a14197373bb4dabbd6bf2e6c768f"
  }
 ]
