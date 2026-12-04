@@ -1,15 +1,31 @@
 {
- "conferido": "2026-12-04T04:27:39+00:00",
+ "conferido": "2026-12-04T07:27:49+00:00",
  "reels": [
+  {
+   "id": "18107846309645841",
+   "quando": "2026-12-04T06:25:02+0000",
+   "legenda": "Senador José Bento (MG): a terra do café arábica tem só 2 mil moradores e um senador no nome #SenadorJoséBento #MinasGer",
+   "link": "https://www.instagram.com/reel/DghDcNFIyWH/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18103213358389100",
    "quando": "2026-12-04T02:54:44+0000",
    "legenda": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #CoronelFabriciano #MinasGerais",
    "link": "https://www.instagram.com/reel/DggrX5duPkc/",
    "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 31,
+   "comentarios": 3,
+   "comentarios_top": [
+    "Ipaba",
+    "Uma das três prostitutas de Minas Gerais 😂😂😂",
+    "Minha cidade"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18080251628583542",
@@ -17,7 +33,7 @@
    "legenda": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Aracitaba #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DggpOGPvYuG/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 9,
    "comentarios": 0
   },
   {
@@ -493,14 +509,14 @@
    "curtidas": 1327,
    "comentarios": 320,
    "comentarios_top": [
+    "Quando nasceu Sarzedo,nasceu também Mário Campos. Ambas as cidades eram território de Ibirité.",
     "Ibirité",
     "Ibirité é abençoada 🙌",
     "Pesquisa muito mal feita. Alguns dados foram insuficientes para completar a notícia....",
     "MANGA MG",
     "Ibirité",
     "Bocaiúva norte de minas",
-    "Caeté",
-    "Moro em Ibirité"
+    "Caeté"
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 1
@@ -532,7 +548,7 @@
    "legenda": "Poços de Caldas fica dentro de um vulcão extinto #MineiroNoMapa #PoçosDeCaldas #MinasGerais",
    "link": "https://www.instagram.com/reel/DgKMxcOBf7q/",
    "tipo": "REELS",
-   "curtidas": 563,
+   "curtidas": 564,
    "comentarios": 73,
    "comentarios_top": [
     "Poços tem muito mais em população, essa conversa de 173 mil habitantes ja faz mais de 20 anos essa história, kkk, cresceu muito mais e agora a cidade está um caótica, sem estrutura, sem planejamento.",
@@ -546,50 +562,29 @@
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17919068412546025",
-   "quando": "2026-11-24T22:35:41+0000",
-   "legenda": "Santa Luzia tem Centro Histórico tombado e rua de 2 km #MineiroNoMapa #SantaLuzia #ᴍɪɴᴀsɢᴇʀᴀɪs",
-   "link": "https://www.instagram.com/reel/DgJCZqCS6xe/",
-   "tipo": "REELS",
-   "curtidas": 845,
-   "comentarios": 138,
-   "comentarios_top": [
-    "Santa Luzia são Benedito Minas Gerais 😍😍😍😍😍",
-    "Amo minha cidade Santa Luzia, rica em história e de um povo trabalhador!",
-    "Eu vi essa cidade crescer... não é uma cidade aglomerada... precisa percorrer quase o território inteiro pra ir de um bairro a outro com lugares ainda desabitados. E vendo hoje, so tende a crescer... ",
-    "Estou em Portugal por amar santa luzia , meu lar , são Benedito 😍",
-    "Santa Luzia Palmital",
-    "Oxe, minha cidade",
-    "Só não tem asfalto, o centro histórico principalmente! As ruas parecem colchas de retalhos misturados com crateras! 😢",
-    "Santa Luzia baronesa"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 4
   }
  ],
  "youtube": [
   {
    "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #Shorts",
    "quando": "2026-12-04T02:52:34Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 58,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/lVDw5IkvLQI"
   },
   {
    "titulo": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Shorts",
    "quando": "2026-12-04T02:33:12Z",
-   "views": 15,
-   "curtidas": 1,
+   "views": 22,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3HOZtVspD5g"
   },
   {
    "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Shorts",
    "quando": "2026-12-04T00:37:33Z",
-   "views": 144,
+   "views": 167,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/EripSFfhvyA"
@@ -597,7 +592,7 @@
   {
    "titulo": "Oliveira Fortes (MG): a cidadezinha que colhe banana e pêssego e produz leite #Shorts",
    "quando": "2026-12-04T00:02:15Z",
-   "views": 185,
+   "views": 204,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/HnG-FA6AtUk"
@@ -605,7 +600,7 @@
   {
    "titulo": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Shorts",
    "quando": "2026-12-03T23:11:50Z",
-   "views": 143,
+   "views": 186,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/HEXTMPTiheA"
@@ -613,7 +608,7 @@
   {
    "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
    "quando": "2026-12-03T21:32:56Z",
-   "views": 615,
+   "views": 990,
    "curtidas": 19,
    "comentarios": 9,
    "link": "https://youtu.be/SkS2k2PV-cM"
@@ -621,7 +616,7 @@
   {
    "titulo": "Olaria (MG): uma das 16 menores cidades de Minas tem 1.985 moradores e vive do morango #Shorts",
    "quando": "2026-12-03T20:33:01Z",
-   "views": 317,
+   "views": 415,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/X-dnsJ5g-8k"
@@ -629,15 +624,15 @@
   {
    "titulo": "Araxá (MG): a gruta de água radioativa e o castelo das termas #Shorts",
    "quando": "2026-12-03T19:40:42Z",
-   "views": 399,
-   "curtidas": 10,
+   "views": 545,
+   "curtidas": 11,
    "comentarios": 8,
    "link": "https://youtu.be/fQzBlFAyhsc"
   },
   {
    "titulo": "Douradoquara: o Rio Dourados e a cidade do Triângulo Mineiro #Shorts",
    "quando": "2026-12-03T16:55:49Z",
-   "views": 180,
+   "views": 195,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/bo5kFVtV3bE"
@@ -661,7 +656,7 @@
   {
    "titulo": "Passos: a cidade que produz quase 90 milhões de litros de leite #Shorts",
    "quando": "2026-12-03T12:33:08Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2-ZzlK-3Qso"
@@ -669,7 +664,7 @@
   {
    "titulo": "Pedro Teixeira: a laranja é a maior lavoura da cidade #Shorts",
    "quando": "2026-11-29T21:59:09Z",
-   "views": 1037,
+   "views": 1038,
    "curtidas": 17,
    "comentarios": 10,
    "link": "https://youtu.be/WnXMlKf9OfY"
@@ -693,7 +688,7 @@
   {
    "titulo": "Belo Horizonte: a Pampulha é Patrimônio Mundial desde 2016 #Shorts",
    "quando": "2026-11-29T06:47:09Z",
-   "views": 1494,
+   "views": 1509,
    "curtidas": 50,
    "comentarios": 23,
    "link": "https://youtu.be/PxikCSYNO4w"
@@ -709,7 +704,7 @@
   {
    "titulo": "Queluzito: a tangerina vale quase tanto quanto a soja #Shorts",
    "quando": "2026-11-28T21:57:31Z",
-   "views": 1205,
+   "views": 1206,
    "curtidas": 36,
    "comentarios": 20,
    "link": "https://youtu.be/3fz1O8r3nNA"
@@ -813,7 +808,7 @@
   {
    "titulo": "Pouso Alegre: a capital mineira do morango #Shorts",
    "quando": "2026-11-27T00:38:38Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/tZ2tRqEGICM"
@@ -821,7 +816,7 @@
   {
    "titulo": "Teófilo Otoni virou capital de Minas e das pedras #Shorts",
    "quando": "2026-11-27T00:09:29Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Kux0Jb7_Dt0"
@@ -837,7 +832,7 @@
   {
    "titulo": "Patos de Minas é a casa da Festa Nacional do Milho #MineiroNoMapa #PatosDeMinas #MinasGerais",
    "quando": "2026-11-26T21:00:19Z",
-   "views": 1430,
+   "views": 1433,
    "curtidas": 43,
    "comentarios": 20,
    "link": "https://youtu.be/g2-BES3K2Ac"
@@ -845,7 +840,7 @@
   {
    "titulo": "São Sebastião do Rio Preto  mais bois que gente #MineiroNoMapa #SãoSebastiãoDoRioPreto #MinasGerais",
    "quando": "2026-11-26T15:00:30Z",
-   "views": 1376,
+   "views": 1380,
    "curtidas": 52,
    "comentarios": 33,
    "link": "https://youtu.be/24aotJAiuQo"
@@ -861,7 +856,7 @@
   {
    "titulo": "Ibirité tem parte do Parque Estadual Serra do Rola Moça #MineiroNoMapa #Ibirité #MinasGerais",
    "quando": "2026-11-25T21:00:18Z",
-   "views": 239,
+   "views": 240,
    "curtidas": 7,
    "comentarios": 8,
    "link": "https://youtu.be/-cX-OWmbGqI"
@@ -869,7 +864,7 @@
   {
    "titulo": "Serra da Saudade é a menor cidade do Brasil #MineiroNoMapa #SerraDaSaudade #MinasGerais",
    "quando": "2026-11-25T15:00:26Z",
-   "views": 844,
+   "views": 845,
    "curtidas": 21,
    "comentarios": 20,
    "link": "https://youtu.be/9k73vIkcVu0"
@@ -877,7 +872,7 @@
   {
    "titulo": "Poços de Caldas fica dentro de um vulcão extinto #MineiroNoMapa #PoçosDeCaldas #MinasGerais",
    "quando": "2026-11-25T09:00:03Z",
-   "views": 1408,
+   "views": 1409,
    "curtidas": 50,
    "comentarios": 13,
    "link": "https://youtu.be/-bgyolDZ4l0"
@@ -885,7 +880,7 @@
   {
    "titulo": "Santa Luzia tem Centro Histórico tombado e rua de 2 km #MineiroNoMapa #SantaLuzia #MinasGerais",
    "quando": "2026-11-24T22:34:28Z",
-   "views": 1359,
+   "views": 1360,
    "curtidas": 43,
    "comentarios": 13,
    "link": "https://youtu.be/1GTi_0rY55w"
@@ -909,7 +904,7 @@
   {
    "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Lavras #MinasGerais #Mineiro",
    "quando": "2026-12-04T00:56:20+0000",
-   "views": 29,
+   "views": 32,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1768275637593594/"
   },
@@ -1180,7 +1175,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 2709,
-  "media_count": 57
+  "followers_count": 2718,
+  "media_count": 58
  }
 }

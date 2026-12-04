@@ -1,15 +1,42 @@
 {
- "conferido": "2026-12-04T04:27:39+00:00",
+ "conferido": "2026-12-04T07:27:49+00:00",
  "reels": [
+  {
+   "id": "18153426814561419",
+   "quando": "2026-12-04T07:15:28+0000",
+   "legenda": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
+   "link": "https://www.instagram.com/reel/DghJNKlxsXp/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18381534229211033",
+   "quando": "2026-12-04T06:44:50+0000",
+   "legenda": "Barra do Rio Azul já foi o centro mais importante da região! Por que perdeu o posto? #gauchonomapa #riograndedosul #barr",
+   "link": "https://www.instagram.com/reel/DghFs5QgKWs/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17919811740286695",
+   "quando": "2026-12-04T06:15:14+0000",
+   "legenda": "Capão da Canoa (RS): da vila de pescadores à praia cheia #CapaoDaCanoa #RioGrandeDoSul #praia",
+   "link": "https://www.instagram.com/reel/DghCUBxPjjV/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18102269246668349",
    "quando": "2026-12-04T02:47:34+0000",
    "legenda": "Linha Nova (RS): a cidade que faz 10 toneladas de mel #LinhaNova #RioGrandeDoSul #mel",
    "link": "https://www.instagram.com/reel/Dggqi7rBEpz/",
    "tipo": "REELS",
-   "curtidas": 12,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 16,
+   "comentarios": 0
   },
   {
    "id": "17913331092605418",
@@ -17,7 +44,7 @@
    "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 16,
    "comentarios": 0
   },
   {
@@ -41,16 +68,17 @@
    "legenda": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
    "link": "https://www.instagram.com/reel/DggVxMQB_Aj/",
    "tipo": "REELS",
-   "curtidas": 25,
-   "comentarios": 5,
+   "curtidas": 32,
+   "comentarios": 6,
    "comentarios_top": [
+    "Candelária",
     "Serafina Corrêa",
     "Faz Serafina Corrêa",
+    "A fenachim não é todo anos, é ano sim e ano não, Venâncio Aires RS",
     "Vera Cruz",
-    "Candelária",
     "Faz são Lourenço do Sul"
    ],
-   "comentarios_lidos": 5,
+   "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
   },
   {
@@ -182,7 +210,7 @@
    "legenda": "Cruzaltense: a cidade que a Justiça derrubou #GaúchoNoMapa #Cruzaltense #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfFlL1In_0/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 18,
    "comentarios": 1,
    "comentarios_top": [
     "Taquara RS"
@@ -387,7 +415,12 @@
    "link": "https://www.instagram.com/reel/DgR6Pr5B0Eh/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "São Borja 🔥"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17889220020502608",
@@ -451,62 +484,29 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18095175254703244",
-   "quando": "2026-11-27T18:51:11+0000",
-   "legenda": "Santo Ângelo: da missão de 1706 ao arco e à catedral #GaúchoNoMapa #SantoÂngelo #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgQXMscNyXT/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18102784820559777",
-   "quando": "2026-11-27T15:12:38+0000",
-   "legenda": "Tupanci do Sul, 6ª menor do RS, tem soja de sobra! #GaúchoNoMapa #TupanciDoSul #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgP-QS6JZos/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1
-  },
-  {
-   "id": "18123066703992304",
-   "quando": "2026-11-27T09:11:29+0000",
-   "legenda": "Lajeado_ obra de R$ 22,5 mi, Fruki e o atleta Marcel Stürmer! #GaúchoNoMapa #Lajeado #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgPU6RYM-PR/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Caxias do Sul RS",
-    "Lagoa vermelha"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Linha Nova (RS): a cidade que faz 10 toneladas de mel #Shorts",
    "quando": "2026-12-04T02:45:26Z",
-   "views": 14,
-   "curtidas": 1,
+   "views": 136,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/rEMK67RhRVA"
   },
   {
    "titulo": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Shorts",
    "quando": "2026-12-04T01:49:10Z",
-   "views": 60,
-   "curtidas": 3,
-   "comentarios": 0,
+   "views": 118,
+   "curtidas": 4,
+   "comentarios": 1,
    "link": "https://youtu.be/6_iaR3hxOoc"
   },
   {
    "titulo": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #Shorts",
    "quando": "2026-12-04T00:11:39Z",
-   "views": 12,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ViWua6w-45I"
@@ -514,7 +514,7 @@
   {
    "titulo": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #Shorts",
    "quando": "2026-12-03T23:43:22Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ULjQjCjGu9A"
@@ -530,7 +530,7 @@
   {
    "titulo": "Três Forquilhas: cascata de mais de 100 metros #Shorts",
    "quando": "2026-12-03T20:40:54Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TSAvaHJ4uag"
@@ -546,7 +546,7 @@
   {
    "titulo": "Novo Xingu: a cidade gaúcha com nome de rio de Mato Grosso #Shorts",
    "quando": "2026-12-03T18:51:54Z",
-   "views": 8,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_1u9qHEBh3c"
@@ -562,7 +562,7 @@
   {
    "titulo": "Giruá: a Terra do Butiá, com palmeiras de 300 anos #Shorts",
    "quando": "2026-12-03T16:44:53Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Wy2sVzOMePw"
@@ -578,7 +578,7 @@
   {
    "titulo": "Planalto: daqui nasceu Ametista do Sul #Shorts",
    "quando": "2026-12-03T14:30:57Z",
-   "views": 26,
+   "views": 35,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Lk0Kvtz7MQY"
@@ -594,7 +594,7 @@
   {
    "titulo": "Cruzaltense: a cidade que a Justiça derrubou #Shorts",
    "quando": "2026-12-03T12:03:35Z",
-   "views": 24,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hn5Ry0hqr_A"
@@ -626,7 +626,7 @@
   {
    "titulo": "André da Rocha, a menor cidade do RS, ganha ponte nova! #GaúchoNoMapa #AndréDaRocha #RioGrandeDoSul",
    "quando": "2026-11-29T21:00:36Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/6JXkP2jKAWY"
@@ -634,7 +634,7 @@
   {
    "titulo": "Canguçu: a Capital Nacional da Agricultura Familiar #Shorts",
    "quando": "2026-11-29T16:51:06Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/QmFZme0eu8g"
@@ -642,7 +642,7 @@
   {
    "titulo": "Sapucaia do Sul  zoo reaberto e a 6ª mais densa do RS! #GaúchoNoMapa #SapucaiaDoSul #RioGrandeDoSul",
    "quando": "2026-11-29T15:00:07Z",
-   "views": 224,
+   "views": 227,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/OdG-0o6NN9A"
@@ -658,7 +658,7 @@
   {
    "titulo": "União da Serra, a 2ª menor do RS, e a lenda do Pulador! #GaúchoNoMapa #UniãoDaSerra #RioGrandeDoSul",
    "quando": "2026-11-29T09:00:39Z",
-   "views": 381,
+   "views": 384,
    "curtidas": 17,
    "comentarios": 7,
    "link": "https://youtu.be/lAo4qrmR-mg"
@@ -682,7 +682,7 @@
   {
    "titulo": "Bento Gonçalves, capital do vinho  granizo nas uvas! #GaúchoNoMapa #BentoGonçalves #RioGrandeDoSul",
    "quando": "2026-11-28T23:00:04Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/oFZJ0IedCtM"
@@ -690,7 +690,7 @@
   {
    "titulo": "Porto Alegre: lago, mercado de 1869 e a Redenção #Shorts",
    "quando": "2026-11-28T22:49:16Z",
-   "views": 32,
+   "views": 34,
    "curtidas": 2,
    "comentarios": 5,
    "link": "https://youtu.be/TQVww7Io-ok"
@@ -698,7 +698,7 @@
   {
    "titulo": "Coqueiro Baixo, a cidade mais envelhecida do Brasil! #GaúchoNoMapa #CoqueiroBaixo #RioGrandeDoSul",
    "quando": "2026-11-28T21:00:03Z",
-   "views": 115,
+   "views": 117,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/7_NqHBjUh-Q"
@@ -714,7 +714,7 @@
   {
    "titulo": "Bagé  a barragem do Exército e o Forte de 1773! #GaúchoNoMapa #Bagé #RioGrandeDoSul",
    "quando": "2026-11-28T15:00:02Z",
-   "views": 113,
+   "views": 114,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/uSTLuxaer6U"
@@ -730,7 +730,7 @@
   {
    "titulo": "Engenho Velho, a 4ª menor do RS  o nome vem de uma serraria! #GaúchoNoMapa #EngenhoVelho #RioGrandeD",
    "quando": "2026-11-28T09:00:09Z",
-   "views": 139,
+   "views": 140,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/KKGeCJXO5YE"
@@ -770,7 +770,7 @@
   {
    "titulo": "Carlos Gomes, 5ª menor do RS  o nome vem de uma banda! #GaúchoNoMapa #CarlosGomes #RioGrandeDoSul",
    "quando": "2026-11-27T21:00:28Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/Im-8OrKYcYg"
@@ -786,7 +786,7 @@
   {
    "titulo": "Erechim  granizo, Comil e o atacante Rafael Sóbis! #GaúchoNoMapa #Erechim #RioGrandeDoSul",
    "quando": "2026-11-27T15:00:05Z",
-   "views": 1046,
+   "views": 1049,
    "curtidas": 11,
    "comentarios": 14,
    "link": "https://youtu.be/m5hoEJ_PmAA"
@@ -833,14 +833,14 @@
   {
    "titulo": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
    "quando": "2026-12-04T00:06:15+0000",
-   "views": 107,
+   "views": 113,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1836782764110966/"
   },
   {
    "titulo": "Tavares: onde pousam aves do Hemisfério Norte e há um farol de 1849 #GaúchoNoMapa #Tavares #RioGrandeDoSul",
    "quando": "2026-12-03T22:00:07+0000",
-   "views": 87,
+   "views": 124,
    "segundos": 198,
    "link": "https://www.facebook.com/reel/1687104526473858/"
   },
@@ -1097,7 +1097,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 186,
-  "media_count": 73
+  "followers_count": 193,
+  "media_count": 76
  }
 }

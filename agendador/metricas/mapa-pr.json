@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-04T04:27:39+00:00",
+ "conferido": "2026-12-04T07:27:49+00:00",
  "reels": [
+  {
+   "id": "17918413083519765",
+   "quando": "2026-12-04T06:36:13+0000",
+   "legenda": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #CampinaGrandeDoSul #Paraná #PicoP",
+   "link": "https://www.instagram.com/reel/DghEuhGv0Pd/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17976761859177385",
    "quando": "2026-12-04T03:08:36+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dggs9rRh0kS/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17982773013153653",
@@ -26,7 +35,7 @@
    "legenda": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Manfrinópolis #Paraná #História",
    "link": "https://www.instagram.com/reel/Dggi1bVRfj_/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -136,7 +145,7 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 12,
+   "curtidas": 14,
    "comentarios": 6,
    "comentarios_top": [
     "Faz Moreira Sales",
@@ -452,38 +461,29 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18027367580714479",
-   "quando": "2026-11-27T15:57:33+0000",
-   "legenda": "Iracema do Oeste quer dizer lábios de mel! #ParanaenseNoMapa #IracemaDoOeste #Paraná",
-   "link": "https://www.instagram.com/reel/DgQDSqpKu9P/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #Shorts",
    "quando": "2026-12-04T03:06:18Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 28,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/TCoC_zCyGVE"
   },
   {
    "titulo": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Shorts",
    "quando": "2026-12-04T02:16:03Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 2,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/AnLq0W3-JTU"
   },
   {
    "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Shorts",
    "quando": "2026-12-04T01:38:04Z",
-   "views": 22,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vvlOGUPAzMk"
@@ -491,7 +491,7 @@
   {
    "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
    "quando": "2026-12-04T00:57:44Z",
-   "views": 61,
+   "views": 26,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/V0YtGSGEyVE"
@@ -499,7 +499,7 @@
   {
    "titulo": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #Shorts",
    "quando": "2026-12-04T00:16:29Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/-u07sAqGTdQ"
@@ -515,7 +515,7 @@
   {
    "titulo": "Medianeira (PR): 19 milhões de litros de leite por ano #Shorts",
    "quando": "2026-12-03T21:44:00Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/uJD5mBrGAWI"
@@ -523,7 +523,7 @@
   {
    "titulo": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #Shorts",
    "quando": "2026-12-03T21:02:19Z",
-   "views": 8,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/oMOtBjgf658"
@@ -531,7 +531,7 @@
   {
    "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #Shorts",
    "quando": "2026-12-03T20:25:04Z",
-   "views": 8,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TM4A2lfB328"
@@ -539,7 +539,7 @@
   {
    "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #Shorts",
    "quando": "2026-12-03T19:52:44Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/ZlMBiGetqLw"
@@ -547,7 +547,7 @@
   {
    "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Shorts",
    "quando": "2026-12-03T19:10:57Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/h2Y5fIYwDk8"
@@ -555,7 +555,7 @@
   {
    "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Shorts",
    "quando": "2026-12-03T18:33:49Z",
-   "views": 17,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NWVMJAd7c2I"
@@ -563,7 +563,7 @@
   {
    "titulo": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Shorts",
    "quando": "2026-12-03T18:00:43Z",
-   "views": 188,
+   "views": 242,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/JtvCW2pPDJ4"
@@ -571,7 +571,7 @@
   {
    "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #Shorts",
    "quando": "2026-12-03T17:20:03Z",
-   "views": 16,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/5dyKzJFEIcc"
@@ -579,7 +579,7 @@
   {
    "titulo": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Shorts",
    "quando": "2026-12-03T16:40:29Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/8a9iFnYtXnY"
@@ -587,7 +587,7 @@
   {
    "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #Shorts",
    "quando": "2026-12-03T16:02:36Z",
-   "views": 114,
+   "views": 140,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/GipQNO4JP8s"
@@ -595,7 +595,7 @@
   {
    "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #Shorts",
    "quando": "2026-12-03T11:44:06Z",
-   "views": 96,
+   "views": 99,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/ruC7eITtEdQ"
@@ -651,7 +651,7 @@
   {
    "titulo": "Pinhais  a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
    "quando": "2026-11-28T21:00:20Z",
-   "views": 69,
+   "views": 72,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BKF-zcU16Mk"
@@ -731,7 +731,7 @@
   {
    "titulo": "Arapongas  Capital Moveleira Nacional #ParanaenseNoMapa #Arapongas #Paraná",
    "quando": "2026-11-27T21:00:20Z",
-   "views": 461,
+   "views": 462,
    "curtidas": 17,
    "comentarios": 9,
    "link": "https://youtu.be/hQF25fMBMgM"
@@ -786,6 +786,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #CampinaGrandeDoSul #Paraná #PicoP",
+   "quando": "2026-12-04T06:36:18+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/2275621812994834/"
+  },
   {
    "titulo": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #BarraDoJacaré #Paraná #Galináceos",
    "quando": "2026-12-04T03:08:41+0000",
@@ -866,7 +873,7 @@
   {
    "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Iguatu #Paraná #curiosidade",
    "quando": "2026-12-03T18:35:20+0000",
-   "views": 93,
+   "views": 94,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/994705796631525/"
   },
@@ -880,7 +887,7 @@
   {
    "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
    "quando": "2026-12-03T17:21:34+0000",
-   "views": 198,
+   "views": 199,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/4543434245985012/"
   },
@@ -1058,13 +1065,6 @@
    "views": 1,
    "segundos": 205,
    "link": "https://www.facebook.com/reel/2068314670537886/"
-  },
-  {
-   "titulo": "Iracema do Oeste quer dizer lábios de mel! #ParanaenseNoMapa #IracemaDoOeste #Paraná",
-   "quando": "2026-11-27T15:57:45+0000",
-   "views": 0,
-   "segundos": 216,
-   "link": "https://www.facebook.com/reel/1941801147185635/"
   }
  ],
  "pagina": {
@@ -1075,6 +1075,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 131,
-  "media_count": 72
+  "media_count": 73
  }
 }

@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-04T04:27:39+00:00",
+ "conferido": "2026-12-04T07:27:49+00:00",
  "reels": [
+  {
+   "id": "18101812292677679",
+   "quando": "2026-12-04T05:52:48+0000",
+   "legenda": "Nova Canaã Paulista (SP): o nome dela mudou! #PaulistaNoMapa #NovaCanaãPaulista #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dgg_wIQSreV/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18107554640638722",
+   "quando": "2026-12-04T05:20:44+0000",
+   "legenda": "Taboão da Serra (SP): 280 mil moradores em só 20 km² #PaulistaNoMapa #TaboãoDaSerra #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dgg8FMKBeFK/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17967100695248620",
    "quando": "2026-12-04T01:58:16+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dggk52KJOuz/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18084157343772847",
@@ -76,7 +94,7 @@
    "legenda": "Suzano: do trem ao papel de eucalipto, a cidade que escreve com Z #PaulistaNoMapa #Suzano #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgfRvitt51V/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -438,38 +456,14 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18133755713510791",
-   "quando": "2026-11-27T01:40:30+0000",
-   "legenda": "Turmalina: uma pedra deu nome à 7ª menor cidade de SP #PaulistaNoMapa #Turmalina #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgOhO3VIabn/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18139897198634360",
-   "quando": "2026-11-27T01:10:26+0000",
-   "legenda": "Santos: o maior porto da América Latina e o jardim de praia #PaulistaNoMapa #Santos #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgOd11YBP1R/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Orlândia",
-    "São paulo"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Ribeirão dos Índios (SP): 60 anos pra virar cidade #Shorts",
    "quando": "2026-12-04T01:56:08Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 2,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1qOqRql-TPE"
   },
@@ -484,7 +478,7 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 344,
+   "views": 477,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/-LbY_WUh7Uo"
@@ -508,16 +502,16 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 16,
-   "curtidas": 0,
+   "views": 36,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Cp-Cnh90H-k"
   },
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 16,
-   "curtidas": 0,
+   "views": 20,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
   },
@@ -532,15 +526,15 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 54,
-   "curtidas": 4,
+   "views": 62,
+   "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/4AOKW_YIwLg"
   },
   {
    "titulo": "Diadema: de 4 bairros ligados por caminhos a uma das cidades mais densas #Shorts",
    "quando": "2026-12-03T12:23:43Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KzOjFIqGccI"
@@ -644,7 +638,7 @@
   {
    "titulo": "União Paulista  a cidade fundada para unir as pessoas #PaulistaNoMapa #UniãoPaulista #SãoPaulo",
    "quando": "2026-11-28T09:00:12Z",
-   "views": 278,
+   "views": 279,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/TcbiUzuWlao"
@@ -811,7 +805,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 252,
+   "views": 310,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
@@ -1070,12 +1064,12 @@
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 6,
-  "fan_count": 6
+  "followers_count": 7,
+  "fan_count": 7
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 114,
-  "media_count": 56
+  "media_count": 58
  }
 }
