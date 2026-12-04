@@ -30,7 +30,7 @@ if cmd == "status":
 if cmd == "feitas":
     # CIDADES JÁ FEITAS (27/11/2026: a pasta FEITAS-MAPA do Drive não existe mais). Uso: feitas <conta>  -> uma linha por cidade já feita ou reservada (serve de feitas.txt para o fila.py)
     c_ = sys.argv[2]; L = []
-    for n in (c_ + ".txt", c_ + ".reservas.txt"):
+    for n in (c_ + ".txt",):
         try: L += (AQUI / "feitas" / n).read_text(encoding="utf-8").splitlines()
         except Exception: pass
     for arqj in ("publicados.json", "agenda.json"):
@@ -41,6 +41,9 @@ if cmd == "feitas":
                 if mm: L.append(f"{contas[c_]['sigla']} | 000 | {mm.group(1)} | " + x.get("legenda", "").split("\n")[0][:80])
                 else: L.append(x.get("legenda", "").split("\n")[0])
         except Exception: pass
+    # TEMPORADA NOVA (dono, 03/12/2026): as reservas vêm POR ÚLTIMO, porque o arquivo de reservas tem a linha === ZERO === e o fila.py conta como temporada nova só o que vem depois dela
+    try: L += (AQUI / "feitas" / (c_ + ".reservas.txt")).read_text(encoding="utf-8").splitlines()
+    except Exception: pass
     vis = set()
     for l in L:
         l = l.strip()
