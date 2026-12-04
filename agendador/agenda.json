@@ -1737,7 +1737,10 @@
   "sha256": "4552f3da0aed6617e7153d30454fc5aae79472b1ee46f8b510550fa63869da38",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3100708.mp4",
   "gh_asset": 830549052,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 02:27 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sc 4205407-v3 Florianópolis (SC): a ilha ficou quase 4 ",
