@@ -1528,7 +1528,10 @@
   "sha256": "0aa20ecc56e783ad5cb50244ded674aa1461245324bf181b3b3ba1e6beb799d4",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1600550.mp4",
   "gh_asset": 830396257,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 01:14 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-rs 4303905 Campo Bom (RS): tem a ciclovia pioneira da A",
