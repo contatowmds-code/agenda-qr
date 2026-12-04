@@ -1270,7 +1270,10 @@
   "sha256": "659983b88cc185ff67a0c0a3ef78476af388ed0c8b4cd3d7051f823d061ab47d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4215687.mp4",
   "gh_asset": 830093305,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "fKqlmSDiwMg"
+  }
  },
  {
   "id": "mapa-mg 3103306 Aracitaba (MG): a Morada da Lua tem só 2 mil",
