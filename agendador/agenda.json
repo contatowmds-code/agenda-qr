@@ -2266,5 +2266,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3165537.mp4",
   "gh_asset": 832269980,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3121209 Delfinópolis (MG): mais de 150 cachoeiras",
+  "arquivo": "videos/mapa-mg-3121209.mp4",
+  "legenda": "Delfinópolis (MG): mais de 150 cachoeiras #MineiroNoMapa #Delfinópolis #MinasGerais",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-06T10:11:00-03:00",
+  "drive_id": "16cmfxQtNlaxpx23299lPDLUgcVSy3vH6",
+  "tamanho": 207617624,
+  "ia": true,
+  "sha256": "0955401a39c0ef0d5070220a3d82b8ad68b77583ead6ee69aa5a961211db5b19"
  }
 ]
