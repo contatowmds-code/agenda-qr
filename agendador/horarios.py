@@ -30,7 +30,20 @@ ESPECIAL = {
     ("mapa-pr", "2026-12-04"): (["21:48", "22:28"], True),   # ordem do dono (04/12/2026, 21h): +4 hoje; com 40 min de intervalo e janela até 23h só cabem 2 depois do último já marcado (21:06); os outros 2 vão para sábado
     ("mapa-pr", "2026-12-05"): (["08:00", "13:45", "17:05", "22:15", "22:55"], True),   # 6 de pico + 5 extras (os 2 que não couberam hoje, mais os 3 que o dono quis a mais)
 }
+# AJUSTE SÓ DO PERFIL mapa-br (pedido do dono, 04/12/2026, 18h): horários fixos extras em dias escolhidos. Valem no lugar dos de pico, sem deslocamento de perfil.
+# Formato: conta -> dia -> (lista de horários, intervalo mínimo em minutos entre vídeos do mesmo perfil). Os outros perfis NÃO são afetados.
+EXTRA_CONTA = {"mapa-br": {
+    "2026-12-04": (["19:06", "20:31", "22:01", "22:41"], 30),
+    "2026-12-05": (["10:00", "15:30", "20:00"], 40),
+    "2026-12-06": (["10:00", "15:30", "20:00"], 40)}}
+def _extra(conta, dia, itens, agora):
+    horas, iv = EXTRA_CONTA[conta][dia.isoformat()]; do_dia = [q for q in _dias(conta, itens) if q.date() == dia]; out = []
+    for hhmm in horas:
+        h, m = map(int, hhmm.split(":")); s = dt.datetime(dia.year, dia.month, dia.day, h, m, tzinfo=TZ)
+        if s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= iv * 60 for q in do_dia + out): out.append(s)
+    return out
 def vagas(conta, itens, dia, agora):
+    if conta in EXTRA_CONTA and dia.isoformat() in EXTRA_CONTA[conta]: return _extra(conta, dia, itens, agora)
     """Horários de pico ainda livres deste perfil no dia (só os que ainda não passaram), em ordem."""
     do_dia = [q for q in _dias(conta, itens) if q.date() == dia]
     esp = ESPECIAL.get((conta, dia.isoformat()))
