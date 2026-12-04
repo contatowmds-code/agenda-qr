@@ -2388,5 +2388,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3106309.mp4",
   "gh_asset": 831876358,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3170479 Uruana de Minas (MG): cidade nascida da faze",
+  "arquivo": "videos/mapa-mg-3170479.mp4",
+  "legenda": "Uruana de Minas (MG): cidade nascida da fazenda Pasto dos Bois #MineiroNoMapa #UruanaDeMinas #MinasGerais",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-06T08:41:00-03:00",
+  "drive_id": "11ldI5moack1RU0f_7nIbvPuOBelmTMMl",
+  "tamanho": 202075836,
+  "ia": true,
+  "sha256": "e19a09d5e5f8a9f60952ffd35ce5cdefe440c24ebe06f5bffd2941f3dd827d29"
  }
 ]
