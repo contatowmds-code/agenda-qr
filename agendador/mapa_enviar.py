@@ -52,6 +52,14 @@ if cmd == "feitas":
 if cmd == "reservar":
     # Uso: reservar <conta> "<UF | ep | cod | Cidade>"  -> grava a reserva (EM PRODUÇÃO) para outra sessão não pegar a mesma cidade
     c_, linha = sys.argv[2], sys.argv[3].replace(".txt", "").strip()
+    # LIMITE DE 6 POR DIA (ordem do dono, 04/12/2026, 02h53): com 6 vídeos deste perfil já publicados ou marcados para hoje, não se reserva mais cidade hoje.
+    try:
+        sys.path.insert(0, str(AQUI)); import horarios as _h
+        _n = _h.hoje(c_ if c_.startswith("mapa-") else "mapa-" + c_.lower(), ler("agenda.json") + ler("publicados.json"))
+        if _n >= _h.MAX_DIA:
+            print(f"LIMITE DO DIA: este perfil já tem {_n} vídeos hoje e o dono mandou fazer e postar NO MÁXIMO 6 por dia em cada perfil. Não reserve nem produza mais cidade deste perfil hoje; volte amanhã. (Vídeo que chegar além do limite sai amanhã.)"); sys.exit(7)
+    except SystemExit: raise
+    except Exception as _e: print("aviso: não consegui conferir o limite do dia:", _e)
     # LIMPEZA (04/12/2026): a sessão às vezes passa a saída inteira do fila.py (várias linhas, com o bloco de regras entre parênteses). Fica só a linha da cidade.
     _ls = [l.strip() for l in linha.splitlines() if l.strip() and not l.strip().startswith("(")]
     _ok = [l for l in _ls if re.search(r"\d{7}", l)]

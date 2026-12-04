@@ -26,4 +26,23 @@ def horario(conta, itens, agora=None, folga=0):
                 q = dt.datetime.fromisoformat(x["quando"]).astimezone(TZ)
                 if q > agora - dt.timedelta(minutes=INTERVALO): fut.append(q)
             except Exception: pass
-    return max([agora] + [q + dt.timedelta(minutes=INTERVALO) for q in fut])
+    c = max([agora] + [q + dt.timedelta(minutes=INTERVALO) for q in fut])
+    # LIMITE DE 6 POR DIA (ordem do dono, 04/12/2026, 02h53: "faça e poste no máximo 6 vídeos por dia em cada perfil/plataforma"): se o dia já tem 6 vídeos deste perfil
+    # (publicados ou agendados), o vídeo novo vai para o dia seguinte que tiver vaga, a partir das 07h50, com os mesmos 30 minutos de folga.
+    for _ in range(30):
+        do_dia = sorted(q for q in _dias(conta, itens) if q.date() == c.date())
+        if len(do_dia) < MAX_DIA: break
+        d2 = c.date() + dt.timedelta(days=1); prox = sorted(q for q in _dias(conta, itens) if q.date() == d2)
+        c = max([_slot(d2, "07:50", conta)] + [q + dt.timedelta(minutes=INTERVALO) for q in prox])
+    return c
+MAX_DIA = 6
+def _dias(conta, itens):
+    out = []
+    for x in itens:
+        if x.get("conta") == conta and x.get("quando") and not str(x.get("arquivo", "")).endswith("-tt.mp4"):
+            try: out.append(dt.datetime.fromisoformat(x["quando"]).astimezone(TZ))
+            except Exception: pass
+    return out
+def hoje(conta, itens, agora=None):
+    """Quantos vídeos deste perfil já saíram ou estão marcados para HOJE (dia de Brasília)."""
+    d = (agora or dt.datetime.now(TZ)).astimezone(TZ).date(); return sum(1 for q in _dias(conta, itens) if q.date() == d)
