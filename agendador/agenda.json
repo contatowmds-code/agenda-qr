@@ -2022,5 +2022,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 03:28 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-rs 4320552 Sertão Santana (RS): nome de sertão, mas per",
+  "arquivo": "videos/mapa-rs-4320552.mp4",
+  "legenda": "Sertão Santana (RS): nome de sertão, mas pertinho de Porto Alegre! #gauchonomapa #sertaosantana #riograndedosul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T07:57:00-03:00",
+  "drive_id": "1N7GiKafGK09aih7K6bZroTZPYyk9xRZk",
+  "tamanho": 122709533,
+  "ia": true,
+  "sha256": "f826373bcccba7d00f82d1613ecbb68ce2a3acc15c969998f57f50c16930b38c"
  }
 ]
