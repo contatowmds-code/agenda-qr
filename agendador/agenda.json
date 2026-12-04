@@ -1242,7 +1242,10 @@
   "drive_id": "1AKXsWXH0XU1cFGjh4OHtDBTgnkeKqvT-",
   "tamanho": 198843795,
   "ia": true,
-  "sha256": "856e3daf623361ea1330f97687d46f0f5c168cb8c4cf007d9dccf2970a50bdfa"
+  "sha256": "856e3daf623361ea1330f97687d46f0f5c168cb8c4cf007d9dccf2970a50bdfa",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3543238.mp4",
+  "gh_asset": 829995625,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5103957 Glória D'Oeste (MT): trocou de nome porque j",
