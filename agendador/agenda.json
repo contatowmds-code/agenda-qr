@@ -1402,7 +1402,10 @@
   "sha256": "cbb574e14626418b2000b2b77bb1207b30063f872f62c203e164c0fec3f7d44d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3532843.mp4",
   "gh_asset": 830181681,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 02:25 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-sc 4204756 Cunhataí (SC): o nome da cidade quer dizer m",
