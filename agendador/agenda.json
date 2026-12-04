@@ -1480,5 +1480,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 01:14 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-sp 3548906 São Carlos (SP): já se chamou São Carlos do ",
+  "arquivo": "videos/mapa-sp-3548906.mp4",
+  "legenda": "São Carlos (SP): já se chamou São Carlos do Pinhal! #PaulistaNoMapa #SãoCarlos #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T00:36:45-03:00",
+  "drive_id": "15u5kPN8nCc2RK2AEBduPlsNDiMovbv9i",
+  "tamanho": 206684395,
+  "ia": true,
+  "sha256": "23ae85e1a49c623f7ebbb50f03d3e4590d87df0a19fc3be1c446d162c81d6a63"
  }
 ]
