@@ -2137,5 +2137,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4314407-v2.mp4",
   "gh_asset": 833633634,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4305108-v2 Caxias do Sul (RS): a gigante que nasceu ",
+  "arquivo": "videos/mapa-rs-4305108-v2.mp4",
+  "legenda": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #gauchonomapa #caxiasdosul #riograndedosul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T09:33:00-03:00",
+  "drive_id": "1cYBGQFGWszJivSb1X1bI-c78Ld61Onfs",
+  "tamanho": 123555302,
+  "ia": true,
+  "sha256": "5b3ba5c63ae606b0d878f3add32884b4bcf9327b78bb15b96bc2c7c8f486efe8"
  }
 ]
