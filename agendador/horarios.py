@@ -38,7 +38,11 @@ ESPECIAL = {
 }
 # AJUSTE SÓ DO PERFIL mapa-br (pedido do dono, 04/12/2026, 18h): horários fixos extras em dias escolhidos. Valem no lugar dos de pico, sem deslocamento de perfil.
 # Formato: conta -> dia -> (lista de horários, intervalo mínimo em minutos entre vídeos do mesmo perfil). Os outros perfis NÃO são afetados.
-EXTRA_CONTA = {"mapa-br": {
+EXTRA_CONTA = {"mapa-mt": {   # dono, 04/12/2026, 18h: "programa mais 4 pra hoje e distribui o resto pra sábado e domingo; tu escolhes os horários"
+    "2026-12-04": (["19:00", "20:20", "22:00", "22:40"], 30),
+    "2026-12-05": (["07:30", "10:30", "13:00", "16:00", "19:00", "21:30"], 40),
+    "2026-12-06": (["08:30", "11:30", "15:00", "18:30", "21:00"], 40)},
+ "mapa-br": {
     "2026-12-04": (["19:06", "20:31", "22:01", "22:41"], 30),
     "2026-12-05": (["10:00", "15:30", "20:00"], 40),
     "2026-12-06": (["10:00", "15:30", "20:00"], 40)}}
