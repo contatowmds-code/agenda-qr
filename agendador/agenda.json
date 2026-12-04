@@ -1398,5 +1398,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 02:00 (limite de envios do canal)"
   }
+ },
+ {
+  "id": "mapa-sp 3532843 Nova Canaã Paulista (SP): o nome dela mudou!",
+  "arquivo": "videos/mapa-sp-3532843.mp4",
+  "legenda": "Nova Canaã Paulista (SP): o nome dela mudou! #PaulistaNoMapa #NovaCanaãPaulista #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-03T23:50:57-03:00",
+  "drive_id": "13fZywk_mqbmzQIO0W1rwnm6lUfC-PyCB",
+  "tamanho": 198750113,
+  "ia": true,
+  "sha256": "cbb574e14626418b2000b2b77bb1207b30063f872f62c203e164c0fec3f7d44d"
  }
 ]
