@@ -1790,5 +1790,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 02:27 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-rs 4312153 Mato Leitão (RS): uma das dez menores cidade",
+  "arquivo": "videos/mapa-rs-4312153.mp4",
+  "legenda": "Mato Leitão (RS): uma das dez menores cidades do Rio Grande do Sul! #gauchonomapa #matoleitao #riograndedosul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T02:17:39-03:00",
+  "drive_id": "1r9UaSfz0jzzSnRAblwp1rnkvIFu3_XAP",
+  "tamanho": 121258255,
+  "ia": true,
+  "sha256": "b33de933b7adaab1387dc8177d587df5fe48ae82b65e72bfa9f3a0cf7ac632de"
  }
 ]
