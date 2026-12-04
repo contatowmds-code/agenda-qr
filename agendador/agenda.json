@@ -2086,5 +2086,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4321352-v2.mp4",
   "gh_asset": 833363202,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3548906-v2 São Carlos (SP): a cidade que a lei chama",
+  "arquivo": "videos/mapa-sp-3548906-v2.mp4",
+  "legenda": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #PaulistaNoMapa #SãoCarlos #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T16:15:00-03:00",
+  "drive_id": "1n1viBugH4zO1bRV0rvgF2X3NomfMCZ7C",
+  "tamanho": 200924522,
+  "ia": true,
+  "sha256": "7540a86fb35b12d87e2a074d8cda3a6ef26232c571cd03e491422e9bc95f74af"
  }
 ]
