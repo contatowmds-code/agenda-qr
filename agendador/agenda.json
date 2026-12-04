@@ -2255,5 +2255,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-4127858.mp4",
   "gh_asset": 833739161,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3507209-v2 Borá (SP): a menor cidade do estado intei",
+  "arquivo": "videos/mapa-sp-3507209-v2.mp4",
+  "legenda": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T06:45:00-03:00",
+  "drive_id": "1RpkKgCZ3rhdafKB2feNJmJKxQhQaQQGQ",
+  "tamanho": 177127480,
+  "ia": true,
+  "sha256": "6c98bbe46adf14ae3f4ea090f7d0fe1defc24a1c4d9ddb80e870c76fbad7feb5"
  }
 ]
