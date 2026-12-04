@@ -2094,7 +2094,10 @@
   "sha256": "0c16c3b468463612c436fe8e0e7fea02ba5e844f5011a02f1add5542f0cb34b8",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2306405-v2.mp4",
   "gh_asset": 830830431,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 04:30 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 3524402 Jacareí (SP): o nome pode ser rio dos jacaré",
