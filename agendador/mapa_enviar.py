@@ -55,10 +55,10 @@ if cmd == "reservar":
     # LIMITE DE 6 POR DIA (ordem do dono, 04/12/2026, 02h53): com 6 vídeos deste perfil já publicados ou marcados para hoje, não se reserva mais cidade hoje.
     try:
         sys.path.insert(0, str(AQUI)); import horarios as _h
-        # conta o que saiu hoje MAIS o que já está na fila dos próximos dias: com 6 ou mais, produzir outro só empilha vídeo para depois (04/12: o Mineiro tinha 11 esperando)
-        _n = _h.de_hoje_em_diante(c_ if c_.startswith("mapa-") else "mapa-" + c_.lower(), ler("agenda.json") + ler("publicados.json"))
-        if _n >= _h.MAX_DIA:
-            print(f"LIMITE DO DIA: este perfil já tem {_n} vídeos entre os de hoje e os que estão na fila dos próximos dias, e o dono mandou fazer e postar NO MÁXIMO 6 por dia em cada perfil. Não reserve nem produza mais cidade deste perfil hoje; volte amanhã. (Vídeo que chegar além do limite sai amanhã.)"); sys.exit(7)
+        # HORÁRIOS DE PICO (dono, 04/12/2026, 14h16): só se produz se ainda houver horário livre hoje ou amanhã; além disso o vídeo só ficaria parado na fila.
+        _n = _h.vagas_ate_amanha(c_ if c_.startswith("mapa-") else "mapa-" + c_.lower(), ler("agenda.json") + ler("publicados.json"))
+        if _n <= 0:
+            print("LIMITE DO DIA: este perfil já tem vídeo marcado em todos os horários de hoje e de amanhã, e o dono mandou postar NO MÁXIMO 6 por dia em cada perfil, nos horários de pico. Não reserve nem produza mais cidade deste perfil agora; volte mais tarde. (Cada vídeo novo sai no próximo horário de pico livre.)"); sys.exit(7)
     except SystemExit: raise
     except Exception as _e: print("aviso: não consegui conferir o limite do dia:", _e)
     # LIMPEZA (04/12/2026): a sessão às vezes passa a saída inteira do fila.py (várias linhas, com o bloco de regras entre parênteses). Fica só a linha da cidade.

@@ -1,10 +1,5 @@
-"""HORÁRIOS ESPALHADOS (pedido do dono, 27/11/2026): os vídeos de cada perfil de mapa saem ao longo do dia inteiro, não tudo de manhã.
-Cada perfil tem 10 horários fixos por dia, entre 05h e 23h. Um vídeo novo NÃO pega o próximo horário livre: pega o horário livre que
-melhor ESPALHA o dia (almoço, noite, manhã, fim de tarde...), na ordem de PRIORIDADE abaixo. Assim, com 5 vídeos no dia eles caem em
-manhã, almoço, tarde, começo e fim da noite; do 6º ao 10º vão preenchendo os intervalos. Cada perfil tem alguns minutos de diferença
-dos outros, para os 8 não postarem no mesmo minuto.
-MÍNIMO DE 5 POR DIA: antes de passar de 5 num dia, o agendador garante 5 em hoje, amanhã e depois de amanhã (reserva), para nenhum dia ficar abaixo de 5
-quando a produção atrasar. Os 5 primeiros horários de cada dia são: 07:50 (manhã), 12:40 (almoço), 16:00 (tarde), 19:20 e 21:00 (noite)."""
+"""HORÁRIOS DE PICO (ordem do dono, 04/12/2026): máximo de 6 vídeos por dia por perfil, cada um num horário fixo de pico (lista PICO, mais abaixo),
+espalhados entre manhã, meio-dia, tarde e noite; todos os perfis nos mesmos horários, com 3 min de diferença. SLOTS e PRIORIDADE abaixo são só histórico."""
 import datetime as dt
 from zoneinfo import ZoneInfo
 TZ = ZoneInfo("America/Sao_Paulo")
@@ -14,27 +9,37 @@ ORDEM = ["mapa-sc", "mapa-rs", "mapa-pr", "mapa-mg", "mapa-mt", "mapa-sp", "mapa
 def _slot(dia, hhmm, conta):
     h, m = map(int, hhmm.split(":")); desl = (ORDEM.index(conta) if conta in ORDEM else 0) * 7
     return dt.datetime(dia.year, dia.month, dia.day, h, m, tzinfo=TZ) + dt.timedelta(minutes=desl)
-INTERVALO = 30   # minutos entre dois vídeos do MESMO perfil
+INTERVALO = 40   # minutos: um horário só vale se não houver outro vídeo do MESMO perfil a menos disso
+# HORÁRIOS DE PICO (ordem do dono, 04/12/2026, 14h16: "intercale mais entre os horários, entre as 5 da manhã e as 11 da noite... não fique tudo de manhã...
+# todos os perfis mais ou menos no mesmo horário: manhã, meio-dia, tarde, noite"). São 6 horários fixos por dia, um para cada vídeo do limite de 6.
+# Todos os perfis usam os MESMOS horários, com 3 minutos de diferença entre um perfil e outro (o último sai 24 min depois do primeiro).
+PICO = ["06:30", "09:30", "12:00", "15:30", "18:30", "20:30"]
+# Só no dia 04/12/2026 o dono pediu 10 (os 6 saíram todos de manhã): os 4 a mais saem à tarde e à noite. Dia 05/12 volta ao normal (6).
+LIMITE_DO_DIA = {"2026-12-04": 10}
+HORARIOS_DO_DIA = {"2026-12-04": ["16:00", "17:40", "19:20", "21:00"]}
+def limite(dia): return LIMITE_DO_DIA.get(dia.isoformat(), MAX_DIA)
+def _pico(dia, hhmm, conta):
+    h, m = map(int, hhmm.split(":")); desl = (ORDEM.index(conta) if conta in ORDEM else 0) * 3
+    return dt.datetime(dia.year, dia.month, dia.day, h, m, tzinfo=TZ) + dt.timedelta(minutes=desl)
+def vagas(conta, itens, dia, agora):
+    """Horários de pico ainda livres deste perfil no dia (só os que ainda não passaram), em ordem."""
+    do_dia = [q for q in _dias(conta, itens) if q.date() == dia]; falta = limite(dia) - len(do_dia); out = []
+    for hhmm in HORARIOS_DO_DIA.get(dia.isoformat(), PICO):
+        s = _pico(dia, hhmm, conta)
+        if len(out) < falta and s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= INTERVALO * 60 for q in do_dia): out.append(s)
+    return out
 def horario(conta, itens, agora=None, folga=0):
-    """REGRA ATUAL DO DONO (27/11/2026, 15:43): esquecer a janela das 05h às 23h e os horários fixos. O vídeo é publicado ASSIM QUE FICA PRONTO,
-    a qualquer hora do dia ou da noite. Única folga: 30 minutos entre dois vídeos do mesmo perfil, para dois que ficaram prontos juntos não saírem colados.
-    (Os horários fixos acima ficaram só como histórico; não são mais usados.)"""
-    agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0); fut = []
-    for x in itens:
-        if x.get("conta") == conta and x.get("quando") and not str(x.get("arquivo", "")).endswith("-tt.mp4"):
-            try:
-                q = dt.datetime.fromisoformat(x["quando"]).astimezone(TZ)
-                if q > agora - dt.timedelta(minutes=INTERVALO): fut.append(q)
-            except Exception: pass
-    c = max([agora] + [q + dt.timedelta(minutes=INTERVALO) for q in fut])
-    # LIMITE DE 6 POR DIA (ordem do dono, 04/12/2026, 02h53: "faça e poste no máximo 6 vídeos por dia em cada perfil/plataforma"): se o dia já tem 6 vídeos deste perfil
-    # (publicados ou agendados), o vídeo novo vai para o dia seguinte que tiver vaga, a partir das 07h50, com os mesmos 30 minutos de folga.
-    for _ in range(30):
-        do_dia = sorted(q for q in _dias(conta, itens) if q.date() == c.date())
-        if len(do_dia) < MAX_DIA: break
-        d2 = c.date() + dt.timedelta(days=1); prox = sorted(q for q in _dias(conta, itens) if q.date() == d2)
-        c = max([_slot(d2, "07:50", conta)] + [q + dt.timedelta(minutes=INTERVALO) for q in prox])
-    return c
+    """REGRA ATUAL DO DONO (04/12/2026, 14h16): no máximo 6 vídeos por dia por perfil, cada um num HORÁRIO DE PICO (lista PICO), espalhados entre manhã,
+    meio-dia, tarde e noite, todos os perfis juntos. O vídeo novo pega o próximo horário de pico livre; se hoje não tem mais, vai para o primeiro livre de amanhã."""
+    agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0)
+    for n in range(40):
+        v = vagas(conta, itens, agora.date() + dt.timedelta(days=n), agora)
+        if v: return v[0]
+    return agora
+def vagas_ate_amanha(conta, itens, agora=None):
+    """Quantos vídeos este perfil ainda pode produzir agora: horários livres de hoje + de amanhã (o que passar disso só ficaria parado na fila)."""
+    agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0)
+    return len(vagas(conta, itens, agora.date(), agora)) + len(vagas(conta, itens, agora.date() + dt.timedelta(days=1), agora))
 MAX_DIA = 6
 def _dias(conta, itens):
     out = []
