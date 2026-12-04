@@ -238,7 +238,7 @@ def instagram(it, d, arq):
     uid, tok = d["ig_user_id"], d.get("ig_token") or d["fb_token"]
     arq = _audio_ig(arq)
     j = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "upload_type": "resumable", "caption": it["legenda"], "share_to_feed": "true",
-                      "thumb_offset": "0", "is_ai_generated": "true", "access_token": tok}, timeout=120).json()
+                      "thumb_offset": "200", "is_ai_generated": "true", "access_token": tok}, timeout=120).json()
     if "id" not in j: raise RuntimeError(f"criar: {j}")
     cid = j["id"]; n = arq.stat().st_size
     with open(arq, "rb") as f:
@@ -247,7 +247,7 @@ def instagram(it, d, arq):
     if not u.get("success"):
         # plano B: o Instagram busca o vídeo direto do link do Drive (arquivo compartilhado por link)
         print(f"  instagram: envio direto recusado ({str(u)[:160]}); tentando pelo link do Drive"); 
-        j = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "caption": it["legenda"], "share_to_feed": "true", "thumb_offset": "0", "is_ai_generated": "true",
+        j = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "caption": it["legenda"], "share_to_feed": "true", "thumb_offset": "200", "is_ai_generated": "true",
                           "video_url": url_video(it), "access_token": tok}, timeout=120).json()
         if "id" not in j: raise RuntimeError(f"enviar: {u} | link: {j}")
         cid = j["id"]
@@ -346,7 +346,7 @@ def _zlista(r, *chaves):
     return []
 # CAPA DO TIKTOK (regra do dono, 29/11/2026): sem este campo a Zernio usa o quadro de 1 s (meio da roleta: todas as capas saíam iguais, com cidade errada).
 # 33 ms = dentro da capa do vídeo (quadros 0 e 1, que mostram a cidade do episódio); 0 pode ser lido como "não informado".
-CAPA_MS = 33
+CAPA_MS = 200   # capa segura (03/12/2026): a capa fica 0,6 s no começo do vídeo; 0,2 s cai no meio dela
 def zernio_conta(conta):
     """Conta do TikTok deste perfil dentro da Zernio (ou None). Nunca devolve conta de outro perfil."""
     if not os.environ.get("ZERNIO_API_KEY"): return None
