@@ -2202,5 +2202,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4300661-v2.mp4",
   "gh_asset": 830899196,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3158706 Santana do Garambéu (MG): o nome vem do tupi",
+  "arquivo": "videos/mapa-mg-3158706.mp4",
+  "legenda": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #SantanaDoGarambéu #MinasGerais #Mineiro",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T03:54:12-03:00",
+  "drive_id": "1ix7sk9kL4nw1ks6PKWyU6ACiXdSJcCCv",
+  "tamanho": 192181979,
+  "ia": true,
+  "sha256": "f53ae0f24b4c02f03b4512c8189df8f0ab366697a393e08c1a5262b70a19865a"
  }
 ]
