@@ -179,7 +179,7 @@ def capa_ms(arq):
         a0, a2 = q("0"), q("0.2")
         if not a0 or not a2: return 0
         dif = sum(abs(x - y) for x, y in zip(a0, a2)) / len(a0)
-        return 200 if dif < 9 else 0
+        return 200 if dif < 1.5 else 0   # 04/12/2026: era 9 e pegava a capa JÁ ESCURECENDO (Mineiro, Mato Grosso, Paulista, Brasil: diferença de 5 a 9). Só usa 0,2 s se o quadro for IGUAL ao quadro 0.
     except Exception: return 0
 
 
@@ -487,7 +487,22 @@ def _amostra(arq):
         d = pathlib.Path(__file__).resolve().parent / "amostras"; d.mkdir(exist_ok=True)
         subprocess.run([_ffmpeg(), "-y", "-v", "error", "-t", "8.2", "-i", str(arq), "-vf", "fps=3/4,scale=150:-1,tile=6x1", "-frames:v", "1", "-q:v", "9", str(d / (m.group(1) + ".jpg"))], capture_output=True, timeout=120)
     except Exception: pass
+def exige_capa(arq):
+    """CAPA NO QUADRO 0 (regra do dono; 04/12/2026: um vídeo do Paranaense subiu começando direto no 3D, sem capa). A capa de todo perfil tem fundo preto:
+    se a borda do quadro 0 está clara, o vídeo não abre com a capa e NÃO é postado. Em erro de leitura, deixa passar (nunca trava por dúvida)."""
+    import subprocess
+    try:
+        r = subprocess.run([_ffmpeg(), "-v", "error", "-ss", "0", "-i", str(arq), "-frames:v", "1", "-vf", "scale=54:96,format=gray", "-f", "rawvideo", "-"], capture_output=True, timeout=120)
+        a = r.stdout
+        if r.returncode != 0 or len(a) != 54 * 96: return
+        L = [a[y * 54:(y + 1) * 54] for y in range(96)]; b = b"".join(L[:6] + L[-8:]) + b"".join(l[:3] + l[-3:] for l in L)
+        if sum(b) / len(b) > 80: raise RuntimeError("RECUSADO 1080/CAPA: o vídeo NÃO abre com a capa (o quadro 0 já é o 3D). Não foi postado; a sessão tem de dar git pull no motor, criar a pasta de novo com setup.sh e renderizar com a capa no quadro 0.")
+    except RuntimeError: raise
+    except Exception: return
+
+
 def exige_1080(arq):
+    exige_capa(arq)
     _amostra(arq)
     r = resolucao(arq)
     if r is not None and (r[0] < 1080 or r[1] < 1920): raise RuntimeError(f"RECUSADO 1080: o vídeo está em {r[0]}x{r[1]} e a regra do dono é no mínimo 1080x1920. Não foi postado; a sessão tem de renderizar de novo em 1080x1920.")
