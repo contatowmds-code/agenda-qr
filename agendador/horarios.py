@@ -24,8 +24,8 @@ def _pico(dia, hhmm, conta):
 # PROGRAMAÇÃO ESPECIAL DE UM PERFIL (dono, 04/12/2026, 18h: "programa mais 4 pra hoje e distribui o resto pra sábado e domingo; tu escolhes os horários").
 # (conta, dia) -> (horários EFETIVOS, somar). somar=True: vale além dos horários normais do dia e o limite do dia sobe pela quantidade; False: só estes horários e o limite é a quantidade.
 ESPECIAL = {
-    ("mapa-mg", "2026-12-04"): (["18:45", "20:15", "21:45"], True),            # 4º extra de hoje não cabe: sobra 1 vídeo com 40 min de intervalo; vai para sábado
-    ("mapa-mg", "2026-12-05"): (["08:00", "13:45", "17:00", "22:15"], True),   # 6 de pico já marcados + 4 extras
+    ("mapa-mg", "2026-12-04"): (["18:45", "20:15", "21:45", "23:10"], True),  # 4 extras hoje (23:10 é o único que respeita os 40 min de intervalo; passa 10 min da janela de 23h)
+    ("mapa-mg", "2026-12-05"): (["08:00", "13:45", "17:00"], True),   # sábado: 6 de pico já marcados + 3 extras
     ("mapa-mg", "2026-12-06"): (["09:00", "14:00", "19:00"], False),  # domingo: só estes 3
     ("mapa-sp", "2026-12-04"): (["18:45", "20:25", "21:55", "22:35"], True),   # ordem do dono (04/12/2026, 18h): +4 hoje, com 40 min de intervalo entre os já marcados (17:55, 19:35, 21:15)
     ("mapa-sp", "2026-12-05"): (["06:45", "09:45", "14:00", "19:00"], False),  # sábado: os 2 já marcados (06:45 e 09:45) + 14h e 19h
