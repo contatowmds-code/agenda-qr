@@ -1,15 +1,58 @@
 {
- "conferido": "2026-12-04T07:27:49+00:00",
+ "conferido": "2026-12-04T09:58:59+00:00",
  "reels": [
+  {
+   "id": "18150998656571786",
+   "quando": "2026-12-04T09:16:28+0000",
+   "legenda": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Ituiutaba #MinasGerais #Mineiro",
+   "link": "https://www.instagram.com/reel/DghXD5gB_Tx/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 3,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Araporã MG na divisa com Itumbiara GO tem um das maiores represas de usina hidroelétrica do Brasil",
+    "Eloi mendessss",
+    "Sao jose dos salgados"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "17931164367434195",
+   "quando": "2026-12-04T09:07:53+0000",
+   "legenda": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #SantanaDoGarambéu #MinasGerai",
+   "link": "https://www.instagram.com/reel/DghWFEzzJnX/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1
+  },
+  {
+   "id": "18135089248770613",
+   "quando": "2026-12-04T08:45:49+0000",
+   "legenda": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Ubá #MinasGerais #Mineiro",
+   "link": "https://www.instagram.com/reel/DghTgqAs08K/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "17961075261278379",
+   "quando": "2026-12-04T08:02:16+0000",
+   "legenda": "Água Comprida (MG): a terra da cana tem só 2 mil moradores e uma fazenda tombada #ÁguaComprida #MinasGerais #Mineiro",
+   "link": "https://www.instagram.com/reel/DghOkC7xSF7/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18107846309645841",
    "quando": "2026-12-04T06:25:02+0000",
    "legenda": "Senador José Bento (MG): a terra do café arábica tem só 2 mil moradores e um senador no nome #SenadorJoséBento #MinasGer",
    "link": "https://www.instagram.com/reel/DghDcNFIyWH/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18103213358389100",
@@ -17,15 +60,20 @@
    "legenda": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #CoronelFabriciano #MinasGerais",
    "link": "https://www.instagram.com/reel/DggrX5duPkc/",
    "tipo": "REELS",
-   "curtidas": 31,
-   "comentarios": 3,
+   "curtidas": 69,
+   "comentarios": 9,
    "comentarios_top": [
     "Ipaba",
-    "Uma das três prostitutas de Minas Gerais 😂😂😂",
-    "Minha cidade"
+    "Ipanema mg",
+    "Ipaba",
+    "Ipatinga",
+    "Eu",
+    "Joanesia",
+    "MAPA",
+    "Uma das três prostitutas de Minas Gerais 😂😂😂"
    ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
+   "comentarios_lidos": 9,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18080251628583542",
@@ -33,7 +81,7 @@
    "legenda": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Aracitaba #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DggpOGPvYuG/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 11,
    "comentarios": 0
   },
   {
@@ -52,7 +100,13 @@
    "link": "https://www.instagram.com/reel/DggX12ahO29/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "Guanhães🔥",
+    "Juiz de fora"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18117110849579979",
@@ -61,7 +115,13 @@
    "link": "https://www.instagram.com/reel/DggSC9yBqrY/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "👏👏👏",
+    "Belo oriente primeira faixa eu"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18118839308175408",
@@ -381,7 +441,13 @@
    "link": "https://www.instagram.com/reel/DgOe-SEoaQ0/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 3
+   "comentarios": 3,
+   "comentarios_top": [
+    "São João del rei",
+    "Conceição do rio verde por favor"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17907772155606577",
@@ -482,111 +548,71 @@
    ],
    "comentarios_lidos": 7,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18033657050693205",
-   "quando": "2026-11-26T09:13:52+0000",
-   "legenda": "Grupiara tem 7 bois para cada morador #MineiroNoMapa #Grupiara #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgMwV2slZ4d/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 5,
-   "comentarios_top": [
-    "SÃO JOÃO DEL REI",
-    "Faltou muita coisa aí hein do lado d três ranchos um dos maiores carnaval d Goiás é uma cidade do lado de um belo lago turismo etc👏👏👏👏👏",
-    "São João do Oriente",
-    "Matosinhos😢"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18131958190831480",
-   "quando": "2026-11-25T21:26:59+0000",
-   "legenda": "Ibirité tem parte do Parque Estadual Serra do Rola-Moça #MineiroNoMapa #Ibirité #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgLfiRITSc1/",
-   "tipo": "REELS",
-   "curtidas": 1327,
-   "comentarios": 320,
-   "comentarios_top": [
-    "Quando nasceu Sarzedo,nasceu também Mário Campos. Ambas as cidades eram território de Ibirité.",
-    "Ibirité",
-    "Ibirité é abençoada 🙌",
-    "Pesquisa muito mal feita. Alguns dados foram insuficientes para completar a notícia....",
-    "MANGA MG",
-    "Ibirité",
-    "Bocaiúva norte de minas",
-    "Caeté"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18119560264835833",
-   "quando": "2026-11-25T15:26:22+0000",
-   "legenda": "Serra da Saudade é a menor cidade do Brasil #MineiroNoMapa #SerraDaSaudade #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgK2NSWBWEk/",
-   "tipo": "REELS",
-   "curtidas": 39,
-   "comentarios": 307,
-   "comentarios_top": [
-    "João Monlevade por favor 😢😢",
-    "Caraí Mg",
-    "Mariana",
-    "São gotardo",
-    "Jaboticatubas",
-    "Campestre 😂",
-    "Viçosa,viçosa,viçosa,viçosa,viçosa",
-    "ITABIRA"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17897235237434923",
-   "quando": "2026-11-25T09:24:06+0000",
-   "legenda": "Poços de Caldas fica dentro de um vulcão extinto #MineiroNoMapa #PoçosDeCaldas #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgKMxcOBf7q/",
-   "tipo": "REELS",
-   "curtidas": 564,
-   "comentarios": 73,
-   "comentarios_top": [
-    "Poços tem muito mais em população, essa conversa de 173 mil habitantes ja faz mais de 20 anos essa história, kkk, cresceu muito mais e agora a cidade está um caótica, sem estrutura, sem planejamento.",
-    "Poços deve ter no mínimo uns 250 mil habitantes",
-    "Machado",
-    "Sobre o clima, ta chovendo um tanto nesse exato momento 😂😂😂",
-    "Sim, o melhor  clima do país. 👏👏👏",
-    "Cidade sem segurança 😢😢",
-    "Eu moro em Poços de Caldas de eu fui no museu daqui e isso é mentira poços não tá dentro de um 🌋",
-    "Minha cidade é poços de Caldas"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Água Comprida (MG): a terra da cana tem só 2 mil moradores e uma fazenda tombada #Shorts",
+   "quando": "2026-12-04T09:38:06Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/k--tv24tsyQ"
+  },
+  {
+   "titulo": "Senador José Bento (MG): a terra do café arábica tem só 2 mil moradores e um senador no no #Shorts",
+   "quando": "2026-12-04T09:25:20Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/o1FuvXyR9Ls"
+  },
+  {
+   "titulo": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Shorts",
+   "quando": "2026-12-04T09:14:13Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/1HKsiPaQvCA"
+  },
+  {
+   "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #Shorts",
+   "quando": "2026-12-04T09:05:38Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/zG-Ggl2I4nU"
+  },
+  {
+   "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Shorts",
+   "quando": "2026-12-04T08:43:13Z",
+   "views": 19,
+   "curtidas": 4,
+   "comentarios": 2,
+   "link": "https://youtu.be/D9kc5B5dMfY"
+  },
+  {
    "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #Shorts",
    "quando": "2026-12-04T02:52:34Z",
-   "views": 58,
-   "curtidas": 1,
-   "comentarios": 1,
+   "views": 73,
+   "curtidas": 3,
+   "comentarios": 2,
    "link": "https://youtu.be/lVDw5IkvLQI"
   },
   {
    "titulo": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Shorts",
    "quando": "2026-12-04T02:33:12Z",
-   "views": 22,
-   "curtidas": 2,
+   "views": 44,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/3HOZtVspD5g"
   },
   {
    "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Shorts",
    "quando": "2026-12-04T00:37:33Z",
-   "views": 167,
-   "curtidas": 6,
-   "comentarios": 3,
+   "views": 186,
+   "curtidas": 7,
+   "comentarios": 4,
    "link": "https://youtu.be/EripSFfhvyA"
   },
   {
@@ -624,7 +650,7 @@
   {
    "titulo": "Araxá (MG): a gruta de água radioativa e o castelo das termas #Shorts",
    "quando": "2026-12-03T19:40:42Z",
-   "views": 545,
+   "views": 547,
    "curtidas": 11,
    "comentarios": 8,
    "link": "https://youtu.be/fQzBlFAyhsc"
@@ -640,7 +666,7 @@
   {
    "titulo": "Nova Lima: a cidade do ouro com PIB de 12 bilhões #Shorts",
    "quando": "2026-12-03T15:41:18Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/roYx2ZLZUGw"
@@ -648,7 +674,7 @@
   {
    "titulo": "Seritinga: o nome quer dizer morro branco #Shorts",
    "quando": "2026-12-03T13:58:20Z",
-   "views": 208,
+   "views": 221,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/pfCMH-Dme_M"
@@ -844,49 +870,37 @@
    "curtidas": 52,
    "comentarios": 33,
    "link": "https://youtu.be/24aotJAiuQo"
-  },
-  {
-   "titulo": "Grupiara tem 7 bois para cada morador #MineiroNoMapa #Grupiara #MinasGerais",
-   "quando": "2026-11-26T09:00:05Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/7Pt6l4bVvC0"
-  },
-  {
-   "titulo": "Ibirité tem parte do Parque Estadual Serra do Rola Moça #MineiroNoMapa #Ibirité #MinasGerais",
-   "quando": "2026-11-25T21:00:18Z",
-   "views": 240,
-   "curtidas": 7,
-   "comentarios": 8,
-   "link": "https://youtu.be/-cX-OWmbGqI"
-  },
-  {
-   "titulo": "Serra da Saudade é a menor cidade do Brasil #MineiroNoMapa #SerraDaSaudade #MinasGerais",
-   "quando": "2026-11-25T15:00:26Z",
-   "views": 845,
-   "curtidas": 21,
-   "comentarios": 20,
-   "link": "https://youtu.be/9k73vIkcVu0"
-  },
-  {
-   "titulo": "Poços de Caldas fica dentro de um vulcão extinto #MineiroNoMapa #PoçosDeCaldas #MinasGerais",
-   "quando": "2026-11-25T09:00:03Z",
-   "views": 1409,
-   "curtidas": 50,
-   "comentarios": 13,
-   "link": "https://youtu.be/-bgyolDZ4l0"
-  },
-  {
-   "titulo": "Santa Luzia tem Centro Histórico tombado e rua de 2 km #MineiroNoMapa #SantaLuzia #MinasGerais",
-   "quando": "2026-11-24T22:34:28Z",
-   "views": 1360,
-   "curtidas": 43,
-   "comentarios": 13,
-   "link": "https://youtu.be/1GTi_0rY55w"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Água Comprida (MG): a terra da cana tem só 2 mil moradores e uma fazenda tombada #ÁguaComprida #MinasGerais #Mineiro",
+   "quando": "2026-12-04T09:38:32+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/2193447584582457/"
+  },
+  {
+   "titulo": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Ituiutaba #MinasGerais #Mineiro",
+   "quando": "2026-12-04T09:17:19+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/29450527727934667/"
+  },
+  {
+   "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #SantanaDoGarambéu #MinasGerai",
+   "quando": "2026-12-04T09:08:48+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1902864141046944/"
+  },
+  {
+   "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Ubá #MinasGerais #Mineiro",
+   "quando": "2026-12-04T08:46:43+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1562463345671470/"
+  },
   {
    "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #CoronelFabriciano #MinasGerais",
    "quando": "2026-12-04T03:17:49+0000",
@@ -1138,34 +1152,6 @@
    "views": 56,
    "segundos": 140,
    "link": "https://www.facebook.com/reel/2388122615289767/"
-  },
-  {
-   "titulo": "Sete Lagoas abriga o maior complexo da Iveco no mundo #MineiroNoMapa #SeteLagoas #ᴍɪɴᴀsɢᴇʀᴀɪs",
-   "quando": "2026-11-24T10:41:08+0000",
-   "views": 17,
-   "segundos": 150,
-   "link": "https://www.facebook.com/reel/1133479162921537/"
-  },
-  {
-   "titulo": "Ribeirão das Neves tem mais moradores que 2 capitais #MineiroNoMapa #RibeirãoDasNeves #mg",
-   "quando": "2026-11-23T22:49:50+0000",
-   "views": 4,
-   "segundos": 127,
-   "link": "https://www.facebook.com/reel/1337891871750187/"
-  },
-  {
-   "titulo": "Uberaba: onde acharam um dos maiores dinossauros do Brasil #MineiroNoMapa #Uberaba #mg",
-   "quando": "2026-11-22T20:48:52+0000",
-   "views": 4,
-   "segundos": 136,
-   "link": "https://www.facebook.com/reel/1302240685390502/"
-  },
-  {
-   "titulo": "Governador Valadares é considerada capital do voo livre #MineiroNoMapa #GovernadorValadares #mg",
-   "quando": "2026-11-22T08:49:57+0000",
-   "views": 6,
-   "segundos": 132,
-   "link": "https://www.facebook.com/reel/1133517626127396/"
   }
  ],
  "pagina": {
@@ -1175,7 +1161,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 2718,
-  "media_count": 58
+  "followers_count": 2729,
+  "media_count": 62
  }
 }

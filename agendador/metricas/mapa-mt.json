@@ -1,6 +1,52 @@
 {
- "conferido": "2026-12-04T07:27:49+00:00",
+ "conferido": "2026-12-04T09:58:59+00:00",
  "reels": [
+  {
+   "id": "18256105042309676",
+   "quando": "2026-12-04T09:03:38+0000",
+   "legenda": "Santo Afonso (MT): a cidade que nasceu do telégrafo #SantoAfonso #MatoGrosso #MatoGrossoNoMapa",
+   "link": "https://www.instagram.com/reel/DghVlpQIJEO/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17954355816056129",
+   "quando": "2026-12-04T08:54:20+0000",
+   "legenda": "Santa Terezinha (MT): a cidade que fugiu do rio Araguaia #SantaTerezinha #MatoGrosso #MatoGrossoNoMapa",
+   "link": "https://www.instagram.com/reel/DghUhoDoJOm/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18091989752307983",
+   "quando": "2026-12-04T08:41:06+0000",
+   "legenda": "Cuiabá (MT): a pedra que marca o meio da América do Sul #Cuiaba #MatoGrosso #MatoGrossoNoMapa",
+   "link": "https://www.instagram.com/reel/DghTAgpISrP/",
+   "tipo": "REELS",
+   "curtidas": 11,
+   "comentarios": 0
+  },
+  {
+   "id": "18091380128313532",
+   "quando": "2026-12-04T08:09:07+0000",
+   "legenda": "Campos de Júlio (MT): a terra da soja e do algodão #CamposdeJulio #MatoGrosso #MatoGrossoNoMapa",
+   "link": "https://www.instagram.com/reel/DghPWS1x1zJ/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0
+  },
+  {
+   "id": "17924542497530659",
+   "quando": "2026-12-04T07:38:14+0000",
+   "legenda": "Cuiabá (MT): a capital que nasceu de ouro, e ninguém lembra #Cuiaba #MatoGrosso #MatoGrossoNoMapa",
+   "link": "https://www.instagram.com/reel/DghL0PTBLGb/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18197732548403778",
    "quando": "2026-12-04T06:12:47+0000",
@@ -8,8 +54,7 @@
    "link": "https://www.instagram.com/reel/DghCCt9zjBi/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18070346525787808",
@@ -17,7 +62,7 @@
    "legenda": "Poxoréu (MT): nasceu atrás de diamante em 1924 e hoje a soja manda #Poxoreu #MatoGrosso #MatoGrossoNoMapa",
    "link": "https://www.instagram.com/reel/DggqHtwB7vk/",
    "tipo": "REELS",
-   "curtidas": 28,
+   "curtidas": 38,
    "comentarios": 4
   },
   {
@@ -47,12 +92,12 @@
    "legenda": "Nova Xavantina (MT): nasceu de uma expedição em 1944 e hoje a soja manda #NovaXavantina #MatoGrosso #MatoGrossoNoMapa",
    "link": "https://www.instagram.com/reel/DggaCjPheKc/",
    "tipo": "REELS",
-   "curtidas": 35,
-   "comentarios": 26,
+   "curtidas": 39,
+   "comentarios": 27,
    "comentarios_top": [
+    "Juina",
     "Sao jose do rio claro mt",
     "Santa Terezinha",
-    "Juina",
     "Os vídeos tão ficando mais curtos, os primeiros contavam mais da cidade",
     "Itanhangá",
     "Jauru",
@@ -69,7 +114,19 @@
    "link": "https://www.instagram.com/reel/DggWcjFhzN3/",
    "tipo": "REELS",
    "curtidas": 8,
-   "comentarios": 9
+   "comentarios": 9,
+   "comentarios_top": [
+    "Figueiropolis d Oeste",
+    "Canarana",
+    "Canarana",
+    "Canarana Canarana",
+    "Canarana",
+    "Canarana",
+    "Canarana",
+    "Canarana"
+   ],
+   "comentarios_lidos": 8,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18027537317712593",
@@ -77,8 +134,8 @@
    "legenda": "Colniza (MT): maior que Sergipe e com menos de 1 morador por km² #Colniza #MatoGrosso #curiosidades",
    "link": "https://www.instagram.com/reel/DggD57Ji0IH/",
    "tipo": "REELS",
-   "curtidas": 280,
-   "comentarios": 61,
+   "curtidas": 302,
+   "comentarios": 63,
    "comentarios_top": [
     "Faz de Aripuanã-MT",
     "Juína",
@@ -86,8 +143,8 @@
     "Nova xavantina",
     "Porto Esperidião MT",
     "Castanheira Mt",
-    "Minha cidade dkkdkdkd",
-    "comodoro"
+    "Euuu sou❤️❤️❤️❤️",
+    "Matupá"
    ],
    "comentarios_lidos": 49,
    "mapa_nos_comentarios": 4
@@ -150,7 +207,19 @@
    "link": "https://www.instagram.com/reel/DgTebfQhG05/",
    "tipo": "REELS",
    "curtidas": 20,
-   "comentarios": 14
+   "comentarios": 14,
+   "comentarios_top": [
+    "São Félix do Araguaia",
+    "Jaciara MT",
+    "Nova Nazaré",
+    "ARENAPOLIS",
+    "Ribeirão Cascalheira",
+    "Sonora",
+    "Cadê araputanga?",
+    "Faz de porto alegre do norte mais um seguidor!"
+   ],
+   "comentarios_lidos": 14,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18146175766717149",
@@ -159,7 +228,19 @@
    "link": "https://www.instagram.com/reel/DgTcYHHxzHV/",
    "tipo": "REELS",
    "curtidas": 92,
-   "comentarios": 9
+   "comentarios": 9,
+   "comentarios_top": [
+    "Várzea grande 🫡",
+    "Euuu, em Cuiabá",
+    "Diamantino",
+    "Mirassol D'Oeste",
+    "DIAMANTINO",
+    "Rodonopolis",
+    "Mapa",
+    "PONTES E LACERDA"
+   ],
+   "comentarios_lidos": 8,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18148017811581950",
@@ -273,7 +354,19 @@
    "link": "https://www.instagram.com/reel/DgQ5KKmlJVs/",
    "tipo": "REELS",
    "curtidas": 21,
-   "comentarios": 10
+   "comentarios": 10,
+   "comentarios_top": [
+    "Faz de São José do Rio Claro, senão vai aparecer um negão debaixo da sua cama e vou te usar",
+    "Matupá",
+    "Mirassol D Oeste",
+    "Campo novo do parecis 🙌",
+    "campos de julio",
+    "Vera já pediiii kkk",
+    "Brasnorteee",
+    "Dom Aquino 🔥"
+   ],
+   "comentarios_lidos": 10,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18668567641061518",
@@ -342,7 +435,19 @@
    "link": "https://www.instagram.com/reel/DgPiV-fiHHf/",
    "tipo": "REELS",
    "curtidas": 16,
-   "comentarios": 11
+   "comentarios": 11,
+   "comentarios_top": [
+    "Finalmente Querência minha cidadezinha querida",
+    "Aeeeeee",
+    "Canabrava do Norte",
+    "Vera😢",
+    "Eu já disse Itanhangá? 😂",
+    "São pedro da cipa perto de jaciara",
+    "Favor",
+    "Sou seu fan"
+   ],
+   "comentarios_lidos": 11,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17920582281259783",
@@ -496,126 +601,69 @@
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18059489636583548",
-   "quando": "2026-11-26T09:40:38+0000",
-   "legenda": "Poconé é a porta do Pantanal e tem batalha de cavaleiros! #MatoGrossoNoMapa #Poconé #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgMzbBNH5Y8/",
-   "tipo": "REELS",
-   "curtidas": 18,
-   "comentarios": 33,
-   "comentarios_top": [
-    "Juaraaaaaaaa capital do gado",
-    "Itiquira MT",
-    "Itiquira MT",
-    "Campos de julio",
-    "Campos de julio",
-    "Campos de julio",
-    "Campos de julio",
-    "Campos de julio"
-   ],
-   "comentarios_lidos": 33,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17979979734151317",
-   "quando": "2026-11-25T21:39:32+0000",
-   "legenda": "Campo Novo do Parecis foi confundida com um telégrafo! #MatoGrossoNoMapa #CampoNovoDoParecis #MT",
-   "link": "https://www.instagram.com/reel/DgLg-OWoqI2/",
-   "tipo": "REELS",
-   "curtidas": 180,
-   "comentarios": 27,
-   "comentarios_top": [
-    "Juscimeira.. faz aniversário dia 10/12",
-    "Itiquira pfvv",
-    "Itiquira",
-    "Itiquira",
-    "Itiquira",
-    "Colniza  pfvr😂",
-    "Sapezal",
-    "marcelândia"
-   ],
-   "comentarios_lidos": 25,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17891075832487020",
-   "quando": "2026-11-25T15:38:14+0000",
-   "legenda": "Juína_ só 30 habitantes a menos que a cidade na frente! #MatoGrossoNoMapa #Juína #MT",
-   "link": "https://www.instagram.com/reel/DgK3nzIHfwD/",
-   "tipo": "REELS",
-   "curtidas": 1664,
-   "comentarios": 174,
-   "comentarios_top": [
-    "Cotriguacu",
-    "Já morei em juina, hoje moro em Toledo Paraná",
-    "Castanhera",
-    "😍",
-    "Conizal",
-    "Castanheira",
-    "O meu é Juína",
-    "👏👏👏👏"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18006488676007119",
-   "quando": "2026-11-25T09:37:55+0000",
-   "legenda": "Campo Verde nasceu de um posto e é 4ª do Brasil em algodão #MatoGrossoNoMapa #CampoVerde #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgKOWCqhhIQ/",
-   "tipo": "REELS",
-   "curtidas": 999,
-   "comentarios": 75,
-   "comentarios_top": [
-    "😍",
-    "A ferrovia não passa por campo verde, o terminal dá Rumo fica no município de Dom Aquino, próximo a cidade de Primavera do Leste.",
-    "Maravilha eu acompanhei este desenvolvimento muito especial",
-    "Nova Brasilândia MT",
-    "E no final do ano de 1890 chegou a minha família Camillo Fernandes e Pereira Borges.  Chefe dos Pereira Borges meu tetra avô Diogo Pareira Borges e meu triavô Antônio Camillo Fernandes.  E dono da Est",
-    "Eu moro em campo Verde",
-    "Nós paulistas chegamos em 1973",
-    "Na verdade foi em 1960 nao em 1970mas mesmo assim, parabens pelo trabalho"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18132045865844841",
-   "quando": "2026-11-24T22:49:31+0000",
-   "legenda": "Campo Novo do Parecis foi confundida com um telégrafo! #MatoGrossoNoMapa #CampoNovoDoParecis #MT",
-   "link": "https://www.instagram.com/reel/DgJEEeMs3xu/",
-   "tipo": "REELS",
-   "curtidas": 271,
-   "comentarios": 247,
-   "comentarios_top": [
-    "😍😍😍",
-    "Tangara da Serra-MT",
-    "Mirassol d'Oeste",
-    "Porto dos gaúchos ADM",
-    "Porto dos gaúchos",
-    "🙌😍😍😍❤️",
-    "@eton.rodrigues  onde nasceu, e tem a mesma idade kkkkk😂😂",
-    "Sapezal"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Campos de Júlio (MT): a terra da soja e do algodão #Shorts",
+   "quando": "2026-12-04T09:35:21Z",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NjuVZ34TG9w"
+  },
+  {
+   "titulo": "Cuiabá (MT): a capital que nasceu de ouro, e ninguém lembra #Shorts",
+   "quando": "2026-12-04T09:31:43Z",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/-fIgaN52uZA"
+  },
+  {
+   "titulo": "Santo Afonso (MT): a cidade que nasceu do telégrafo #Shorts",
+   "quando": "2026-12-04T09:00:25Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/cyZoW7sS_4M"
+  },
+  {
+   "titulo": "Santa Terezinha (MT): a cidade que fugiu do rio Araguaia #Shorts",
+   "quando": "2026-12-04T08:52:18Z",
+   "views": 17,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/8Bbf4eUo24k"
+  },
+  {
+   "titulo": "Cuiabá (MT): a pedra que marca o meio da América do Sul #Shorts",
+   "quando": "2026-12-04T08:38:52Z",
+   "views": 107,
+   "curtidas": 5,
+   "comentarios": 0,
+   "link": "https://youtu.be/unzYfzRhluY"
+  },
+  {
+   "titulo": "Tesouro (MT): nasceu de seringueiros que viraram garimpeiros em 1909 #Shorts",
+   "quando": "2026-12-04T07:31:42Z",
+   "views": 186,
+   "curtidas": 9,
+   "comentarios": 0,
+   "link": "https://youtu.be/S47ZaxfgofI"
+  },
+  {
    "titulo": "Poxoréu (MT): nasceu atrás de diamante em 1924 e hoje a soja manda #Shorts",
    "quando": "2026-12-04T02:41:33Z",
-   "views": 541,
-   "curtidas": 22,
-   "comentarios": 2,
+   "views": 557,
+   "curtidas": 23,
+   "comentarios": 3,
    "link": "https://youtu.be/50N73XgR5qA"
   },
   {
    "titulo": "Glória D'Oeste (MT): trocou de nome porque já existia outra no Paraná #Shorts",
    "quando": "2026-12-04T02:01:58Z",
-   "views": 125,
+   "views": 148,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/dhQF1RleSWA"
@@ -631,7 +679,7 @@
   {
    "titulo": "Vale de São Domingos (MT): a cidade que precisou de 2 tentativas pra existir #Shorts",
    "quando": "2026-12-03T23:49:22Z",
-   "views": 206,
+   "views": 247,
    "curtidas": 11,
    "comentarios": 5,
    "link": "https://youtu.be/3OGH9OvjVmI"
@@ -639,7 +687,7 @@
   {
    "titulo": "Colniza (MT): maior que Sergipe e com menos de 1 morador por km² #Shorts",
    "quando": "2026-12-03T21:07:55Z",
-   "views": 128,
+   "views": 163,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/n3qbmEAZnjE"
@@ -647,7 +695,7 @@
   {
    "titulo": "Santo Afonso (MT): onde passou a Coluna Prestes em 1927 #Shorts",
    "quando": "2026-12-03T15:33:56Z",
-   "views": 56,
+   "views": 68,
    "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/sY-KIvhTwCg"
@@ -655,7 +703,7 @@
   {
    "titulo": "Jaciara: mirante de vidro a 30 metros, o primeiro de MT! #Shorts",
    "quando": "2026-11-29T21:52:41Z",
-   "views": 1347,
+   "views": 1355,
    "curtidas": 39,
    "comentarios": 15,
    "link": "https://youtu.be/cxJOrAINykc"
@@ -663,7 +711,7 @@
   {
    "titulo": "Canarana: R$ 2 bilhões só de soja num ano! #Shorts",
    "quando": "2026-11-29T17:37:00Z",
-   "views": 14,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QZ7vbh_IlOQ"
@@ -671,7 +719,7 @@
   {
    "titulo": "Cuiabá: 44 graus e 2 décimos, o maior calor já medido! #Shorts",
    "quando": "2026-11-28T23:32:20Z",
-   "views": 1530,
+   "views": 1537,
    "curtidas": 52,
    "comentarios": 9,
    "link": "https://youtu.be/IBJ4acxeLO4"
@@ -875,82 +923,76 @@
    "curtidas": 7,
    "comentarios": 6,
    "link": "https://youtu.be/TNNih4sZPnk"
-  },
-  {
-   "titulo": "Juína  só 30 habitantes a menos que a cidade na frente! #MatoGrossoNoMapa #Juína #MT",
-   "quando": "2026-11-25T15:00:05Z",
-   "views": 632,
-   "curtidas": 32,
-   "comentarios": 10,
-   "link": "https://youtu.be/pwJgMOxWEf4"
-  },
-  {
-   "titulo": "Campo Verde nasceu de um posto e é 4ª do Brasil em algodão #MatoGrossoNoMapa #CampoVerde #MatoGrosso",
-   "quando": "2026-11-25T09:00:19Z",
-   "views": 1228,
-   "curtidas": 68,
-   "comentarios": 13,
-   "link": "https://youtu.be/ZZs4uzav1rc"
-  },
-  {
-   "titulo": "Campo Novo do Parecis foi confundida com um telégrafo! #MatoGrossoNoMapa #CampoNovoDoParecis #MT",
-   "quando": "2026-11-24T22:51:17Z",
-   "views": 1319,
-   "curtidas": 30,
-   "comentarios": 20,
-   "link": "https://youtu.be/W47npPxxF8I"
-  },
-  {
-   "titulo": "Pontes e Lacerda tem nome de cartógrafos de 1784! #MatoGrossoNoMapa #PontesELacerda #MT",
-   "quando": "2026-11-24T10:11:29Z",
-   "views": 933,
-   "curtidas": 24,
-   "comentarios": 10,
-   "link": "https://youtu.be/4a_vUb-OtCI"
-  },
-  {
-   "titulo": "Primavera do Leste nasceu de uma placa e quase virou Oeste! #MatoGrossoNoMapa #PrimaveraDoLeste #MT",
-   "quando": "2026-11-23T22:36:47Z",
-   "views": 968,
-   "curtidas": 45,
-   "comentarios": 12,
-   "link": "https://youtu.be/aUL7mEklSLc"
-  },
-  {
-   "titulo": "Lucas do Rio Verde nasceu de um acampamento de famílias! #MatoGrossoNoMapa #LucasDoRioVerde #MT",
-   "quando": "2026-11-22T20:38:19Z",
-   "views": 648,
-   "curtidas": 17,
-   "comentarios": 11,
-   "link": "https://youtu.be/d-mTcGXh9rY"
   }
  ],
  "facebook": [
   {
+   "titulo": "Campos de Júlio (MT): a terra da soja e do algodão #CamposdeJulio #MatoGrosso #MatoGrossoNoMapa",
+   "quando": "2026-12-04T09:35:46+0000",
+   "views": 2,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1062539240207405/"
+  },
+  {
+   "titulo": "Cuiabá (MT): a capital que nasceu de ouro, e ninguém lembra #Cuiaba #MatoGrosso #MatoGrossoNoMapa",
+   "quando": "2026-12-04T09:32:21+0000",
+   "views": 3,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/2140414743314127/"
+  },
+  {
+   "titulo": "Santo Afonso (MT): a cidade que nasceu do telégrafo #SantoAfonso #MatoGrosso #MatoGrossoNoMapa",
+   "quando": "2026-12-04T09:04:34+0000",
+   "views": 4,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1135126895959172/"
+  },
+  {
+   "titulo": "Santa Terezinha (MT): a cidade que fugiu do rio Araguaia #SantaTerezinha #MatoGrosso #MatoGrossoNoMapa",
+   "quando": "2026-12-04T08:55:15+0000",
+   "views": 208,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1835327784458261/"
+  },
+  {
+   "titulo": "Cuiabá (MT): a pedra que marca o meio da América do Sul #Cuiaba #MatoGrosso #MatoGrossoNoMapa",
+   "quando": "2026-12-04T08:42:03+0000",
+   "views": 238,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1183692284112453/"
+  },
+  {
+   "titulo": "Tesouro (MT): nasceu de seringueiros que viraram garimpeiros em 1909 #Tesouro #MatoGrosso #MatoGrossoNoMapa",
+   "quando": "2026-12-04T07:32:08+0000",
+   "views": 11,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/2358052611658199/"
+  },
+  {
    "titulo": "Poxoréu (MT): nasceu atrás de diamante em 1924 e hoje a soja manda #Poxoreu #MatoGrosso #MatoGrossoNoMapa",
    "quando": "2026-12-04T03:10:56+0000",
-   "views": 7,
+   "views": 12,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/2944092129308316/"
   },
   {
    "titulo": "Glória D'Oeste (MT): trocou de nome porque já existia outra no Paraná #GloriaDOeste #MatoGrosso #MatoGrossoNoMapa",
    "quando": "2026-12-04T02:25:08+0000",
-   "views": 15,
+   "views": 18,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1010115868285477/"
   },
   {
    "titulo": "Nova Xavantina (MT): nasceu de uma expedição em 1944 e hoje a soja manda #NovaXavantina #MatoGrosso #MatoGrossoNoMapa",
    "quando": "2026-12-04T00:36:13+0000",
-   "views": 65,
+   "views": 94,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1173437718591714/"
   },
   {
    "titulo": "Vale de São Domingos (MT): a cidade que precisou de 2 tentativas pra existir #ValeDeSãoDomingos #MatoGrosso #MatoGrossoN",
    "quando": "2026-12-04T00:06:53+0000",
-   "views": 75,
+   "views": 102,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1174340171728166/"
   },
@@ -985,14 +1027,14 @@
   {
    "titulo": "Confresa tem quase 10 bois por morador! #MatoGrossoNoMapa #Confresa #MatoGrosso",
    "quando": "2026-11-28T21:49:28+0000",
-   "views": 2103,
+   "views": 2106,
    "segundos": 131,
    "link": "https://www.facebook.com/reel/1458229489178741/"
   },
   {
    "titulo": "Apiacás: cidade com área quase do tamanho de Sergipe #MatoGrossoNoMapa #Apiacás #MatoGrosso",
    "quando": "2026-11-28T20:28:55+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 190,
    "link": "https://www.facebook.com/reel/2484856101920159/"
   },
@@ -1020,7 +1062,7 @@
   {
    "titulo": "Juara tem 26 bois por morador e é maior que Sergipe #MatoGrossoNoMapa #Juara #MatoGrosso",
    "quando": "2026-11-28T09:47:26+0000",
-   "views": 14302,
+   "views": 14326,
    "segundos": 141,
    "link": "https://www.facebook.com/reel/2196214944311533/"
   },
@@ -1048,14 +1090,14 @@
   {
    "titulo": "Peixoto de Azevedo nasceu do ouro #MatoGrossoNoMapa #PeixotoDeAzevedo #MatoGrosso",
    "quando": "2026-11-27T23:46:28+0000",
-   "views": 23017,
+   "views": 23051,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/948753888174175/"
   },
   {
    "titulo": "Ponte Branca, a 3ª menor cidade de MT #MatoGrossoNoMapa #PonteBranca #MatoGrosso",
    "quando": "2026-11-27T21:45:35+0000",
-   "views": 1602,
+   "views": 1603,
    "segundos": 134,
    "link": "https://www.facebook.com/reel/1153899517122087/"
   },
@@ -1069,7 +1111,7 @@
   {
    "titulo": "Colíder nasceu de uma empresa e deu origem a 3 cidades #MatoGrossoNoMapa #Colíder #MatoGrosso",
    "quando": "2026-11-27T15:44:19+0000",
-   "views": 16633,
+   "views": 16638,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1844788559900871/"
   },
@@ -1125,14 +1167,14 @@
   {
    "titulo": "Barra do Bugres nasceu da caça a uma raiz valiosa! #MatoGrossoNoMapa #BarraDoBugres #MatoGrosso",
    "quando": "2026-11-27T00:44:29+0000",
-   "views": 4,
+   "views": 6,
    "segundos": 221,
    "link": "https://www.facebook.com/reel/1819487669273012/"
   },
   {
    "titulo": "Guarantã do Norte nasceu de um plano do governo! #MatoGrossoNoMapa #GuarantãDoNorte #MatoGrosso",
    "quando": "2026-11-26T23:46:38+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 220,
    "link": "https://www.facebook.com/reel/30477465145186736/"
   },
@@ -1163,58 +1205,16 @@
    "views": 11344,
    "segundos": 131,
    "link": "https://www.facebook.com/reel/1466220974887770/"
-  },
-  {
-   "titulo": "Juína_ só 30 habitantes a menos que a cidade na frente! #MatoGrossoNoMapa #Juína #MT",
-   "quando": "2026-11-25T15:37:39+0000",
-   "views": 64941,
-   "segundos": 133,
-   "link": "https://www.facebook.com/reel/1834234637780718/"
-  },
-  {
-   "titulo": "Campo Verde nasceu de um posto e é 4ª do Brasil em algodão #MatoGrossoNoMapa #CampoVerde #MatoGrosso",
-   "quando": "2026-11-25T09:36:46+0000",
-   "views": 1448,
-   "segundos": 155,
-   "link": "https://www.facebook.com/reel/1700230088556573/"
-  },
-  {
-   "titulo": "Campo Novo do Parecis foi confundida com um telégrafo! #MatoGrossoNoMapa #CampoNovoDoParecis #MT",
-   "quando": "2026-11-24T22:49:32+0000",
-   "views": 482,
-   "segundos": 131,
-   "link": "https://www.facebook.com/reel/1177058394751140/"
-  },
-  {
-   "titulo": "Pontes e Lacerda tem nome de cartógrafos de 1784! #MatoGrossoNoMapa #PontesELacerda #MT",
-   "quando": "2026-11-24T10:12:06+0000",
-   "views": 496,
-   "segundos": 130,
-   "link": "https://www.facebook.com/reel/983517214837867/"
-  },
-  {
-   "titulo": "Primavera do Leste nasceu de uma placa e quase virou Oeste! #MatoGrossoNoMapa #PrimaveraDoLeste #MT",
-   "quando": "2026-11-23T22:35:45+0000",
-   "views": 412,
-   "segundos": 150,
-   "link": "https://www.facebook.com/reel/1489133566460136/"
-  },
-  {
-   "titulo": "Lucas do Rio Verde nasceu de um acampamento de famílias! #MatoGrossoNoMapa #LucasDoRioVerde #mt",
-   "quando": "2026-11-22T20:39:30+0000",
-   "views": 585,
-   "segundos": 137,
-   "link": "https://www.facebook.com/reel/1980987762877666/"
   }
  ],
  "pagina": {
   "name": "Mato Grosso No Mapa",
-  "followers_count": 1017,
-  "fan_count": 1017
+  "followers_count": 1019,
+  "fan_count": 1019
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 2550,
-  "media_count": 55
+  "followers_count": 2564,
+  "media_count": 60
  }
 }

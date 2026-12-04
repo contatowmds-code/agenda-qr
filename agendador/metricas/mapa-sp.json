@@ -1,6 +1,34 @@
 {
- "conferido": "2026-12-04T07:27:49+00:00",
+ "conferido": "2026-12-04T09:58:59+00:00",
  "reels": [
+  {
+   "id": "18113474960214046",
+   "quando": "2026-12-04T09:52:56+0000",
+   "legenda": "Jacareí (SP): o nome pode ser rio dos jacarés! #PaulistaNoMapa #Jacareí #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DghbOkOgSu3/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18133694149698170",
+   "quando": "2026-12-04T09:46:24+0000",
+   "legenda": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #PaulistaNoMapa #TorreDePedra #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dghae9VI3Vp/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18354435316265901",
+   "quando": "2026-12-04T08:31:52+0000",
+   "legenda": "Araraquara (SP): o nome quer dizer morada do dia! #PaulistaNoMapa #Araraquara #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DghR8XWOBRr/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18101812292677679",
    "quando": "2026-12-04T05:52:48+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/Dgg_wIQSreV/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18107554640638722",
@@ -17,7 +44,7 @@
    "legenda": "Taboão da Serra (SP): 280 mil moradores em só 20 km² #PaulistaNoMapa #TaboãoDaSerra #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dgg8FMKBeFK/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -423,39 +450,6 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17964943994998676",
-   "quando": "2026-11-27T12:05:00+0000",
-   "legenda": "Santana da Ponte Pensa nasceu na rota da boiada #PaulistaNoMapa #SantanaDaPontePensa #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgPoqiTBcMe/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18115404386182484",
-   "quando": "2026-11-27T09:31:41+0000",
-   "legenda": "Diadema_ da serraria a vapor a 13 mil pessoas por km² #PaulistaNoMapa #Diadema #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgPXNijlNHi/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
-  },
-  {
-   "id": "18046138604650587",
-   "quando": "2026-11-27T02:20:04+0000",
-   "legenda": "Itaquaquecetuba quer dizer abundância de taquaras #PaulistaNoMapa #Itaquaquecetuba #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgOlvr4JHar/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Moro bem do lado do Jardim das Oliveiras",
-    "Eu moro no lado"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -470,7 +464,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 342,
+   "views": 439,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -478,8 +472,8 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 477,
-   "curtidas": 3,
+   "views": 482,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/-LbY_WUh7Uo"
   },
@@ -502,7 +496,7 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 36,
+   "views": 42,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Cp-Cnh90H-k"
@@ -510,7 +504,7 @@
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 20,
+   "views": 24,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
@@ -526,7 +520,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -805,7 +799,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 310,
+   "views": 628,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
@@ -1064,12 +1058,12 @@
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 7,
-  "fan_count": 7
+  "followers_count": 9,
+  "fan_count": 9
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 114,
-  "media_count": 58
+  "media_count": 61
  }
 }

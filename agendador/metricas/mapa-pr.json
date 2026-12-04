@@ -1,15 +1,39 @@
 {
- "conferido": "2026-12-04T07:27:49+00:00",
+ "conferido": "2026-12-04T09:58:59+00:00",
  "reels": [
+  {
+   "id": "18132381125126362",
+   "quando": "2026-12-04T09:12:45+0000",
+   "legenda": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #PontaGrossa #Paraná #História",
+   "link": "https://www.instagram.com/reel/DghWn7FCBJb/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18150121009584697",
+   "quando": "2026-12-04T07:59:13+0000",
+   "legenda": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Paiçandu #Paraná #História",
+   "link": "https://www.instagram.com/reel/DghOJJIBocc/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17918413083519765",
    "quando": "2026-12-04T06:36:13+0000",
    "legenda": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #CampinaGrandeDoSul #Paraná #PicoP",
    "link": "https://www.instagram.com/reel/DghEuhGv0Pd/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 7,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Santa Isabel do oeste PR",
+    "Cruz machado"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17976761859177385",
@@ -145,7 +169,7 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 14,
+   "curtidas": 16,
    "comentarios": 6,
    "comentarios_top": [
     "Faz Moreira Sales",
@@ -160,7 +184,7 @@
    "legenda": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfpxGFKnel/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -183,8 +207,11 @@
    "legenda": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #UniãoDaVitória #Paraná #história",
    "link": "https://www.instagram.com/reel/Dgfg7HpBekZ/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [],
+   "comentarios_lidos": 0,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18120592850094932",
@@ -443,39 +470,53 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18164037808503457",
-   "quando": "2026-11-27T20:11:47+0000",
-   "legenda": "Pato Branco tem nome de rio, não de bicho! #ParanaenseNoMapa #PatoBranco #Paraná",
-   "link": "https://www.instagram.com/reel/DgQgZpRhQag/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18190496656410937",
-   "quando": "2026-11-27T18:55:04+0000",
-   "legenda": "Paranapoema: o nome junta três rios! #ParanaenseNoMapa #Paranapoema #Paraná",
-   "link": "https://www.instagram.com/reel/DgQXo2jutfZ/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Shorts",
+   "quando": "2026-12-04T09:37:12Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0kQAN_MI9_0"
+  },
+  {
+   "titulo": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #Shorts",
+   "quando": "2026-12-04T09:26:42Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ofdq1XLrdlI"
+  },
+  {
+   "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #Shorts",
+   "quando": "2026-12-04T09:10:02Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/9wyj3Uj0v94"
+  },
+  {
+   "titulo": "Anahy (PR): o primeiro nome da cidade foi Pingo de Ouro #Shorts",
+   "quando": "2026-12-04T08:32:50Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/nqXr4CXFW_s"
+  },
+  {
    "titulo": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #Shorts",
    "quando": "2026-12-04T03:06:18Z",
-   "views": 28,
-   "curtidas": 2,
+   "views": 52,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/TCoC_zCyGVE"
   },
   {
    "titulo": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Shorts",
    "quando": "2026-12-04T02:16:03Z",
-   "views": 2,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/AnLq0W3-JTU"
@@ -483,7 +524,7 @@
   {
    "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Shorts",
    "quando": "2026-12-04T01:38:04Z",
-   "views": 21,
+   "views": 26,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vvlOGUPAzMk"
@@ -491,7 +532,7 @@
   {
    "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
    "quando": "2026-12-04T00:57:44Z",
-   "views": 26,
+   "views": 71,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/V0YtGSGEyVE"
@@ -523,7 +564,7 @@
   {
    "titulo": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #Shorts",
    "quando": "2026-12-03T21:02:19Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/oMOtBjgf658"
@@ -531,7 +572,7 @@
   {
    "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #Shorts",
    "quando": "2026-12-03T20:25:04Z",
-   "views": 5,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TM4A2lfB328"
@@ -539,7 +580,7 @@
   {
    "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #Shorts",
    "quando": "2026-12-03T19:52:44Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/ZlMBiGetqLw"
@@ -547,7 +588,7 @@
   {
    "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Shorts",
    "quando": "2026-12-03T19:10:57Z",
-   "views": 22,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/h2Y5fIYwDk8"
@@ -579,7 +620,7 @@
   {
    "titulo": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Shorts",
    "quando": "2026-12-03T16:40:29Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/8a9iFnYtXnY"
@@ -587,7 +628,7 @@
   {
    "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #Shorts",
    "quando": "2026-12-03T16:02:36Z",
-   "views": 140,
+   "views": 143,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/GipQNO4JP8s"
@@ -611,7 +652,7 @@
   {
    "titulo": "Rancho Alegre D'Oeste: ranchos alegres e causos de onça! #Shorts",
    "quando": "2026-11-29T13:50:17Z",
-   "views": 41,
+   "views": 44,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/zL6ctmFIYVc"
@@ -627,7 +668,7 @@
   {
    "titulo": "Inajá tem nome de palmeira! #Shorts",
    "quando": "2026-11-29T02:39:51Z",
-   "views": 53,
+   "views": 56,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/hqL1hxeHq7I"
@@ -643,7 +684,7 @@
   {
    "titulo": "Nova Aliança do Ivaí  a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
    "quando": "2026-11-28T23:00:04Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/QMv3D90pq5o"
@@ -651,7 +692,7 @@
   {
    "titulo": "Pinhais  a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
    "quando": "2026-11-28T21:00:20Z",
-   "views": 72,
+   "views": 74,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BKF-zcU16Mk"
@@ -683,7 +724,7 @@
   {
    "titulo": "Almirante Tamandaré  cresceu 8 vezes #ParanaenseNoMapa #AlmiranteTamandaré #Paraná",
    "quando": "2026-11-28T09:00:02Z",
-   "views": 582,
+   "views": 585,
    "curtidas": 21,
    "comentarios": 3,
    "link": "https://youtu.be/0sP3UzJtNkY"
@@ -715,7 +756,7 @@
   {
    "titulo": "Santa Inês  a 3ª menor cidade do Paraná em gente #ParanaenseNoMapa #SantaInês #Paraná",
    "quando": "2026-11-27T23:00:05Z",
-   "views": 153,
+   "views": 154,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/ngCsDc4TB4Q"
@@ -731,7 +772,7 @@
   {
    "titulo": "Arapongas  Capital Moveleira Nacional #ParanaenseNoMapa #Arapongas #Paraná",
    "quando": "2026-11-27T21:00:20Z",
-   "views": 462,
+   "views": 463,
    "curtidas": 17,
    "comentarios": 9,
    "link": "https://youtu.be/hQF25fMBMgM"
@@ -751,41 +792,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YXllrq1wZ-M"
-  },
-  {
-   "titulo": "Paranapoema: o nome junta três rios! #Shorts",
-   "quando": "2026-11-27T18:52:41Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/BJmMJOSU1RY"
-  },
-  {
-   "titulo": "Iracema do Oeste quer dizer lábios de mel! #Shorts",
-   "quando": "2026-11-27T15:55:19Z",
-   "views": 2,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/jPxL_k8ym2Y"
-  },
-  {
-   "titulo": "Esperança Nova  a 4ª menor cidade do Paraná #ParanaenseNoMapa #EsperançaNova #Paraná",
-   "quando": "2026-11-27T15:00:27Z",
-   "views": 63,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/bbxHa7eXzqI"
-  },
-  {
-   "titulo": "Cianorte: o café quebrou, e ela virou a Capital do Vestuário #Shorts",
-   "quando": "2026-11-27T11:55:32Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/3GfIRSc19Wc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #PontaGrossa #Paraná #História",
+   "quando": "2026-12-04T09:12:51+0000",
+   "views": 2,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1887327955780833/"
+  },
+  {
+   "titulo": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Paiçandu #Paraná #História",
+   "quando": "2026-12-04T07:59:18+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1814910779796037/"
+  },
   {
    "titulo": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #CampinaGrandeDoSul #Paraná #PicoP",
    "quando": "2026-12-04T06:36:18+0000",
@@ -1051,20 +1074,6 @@
    "views": 0,
    "segundos": 219,
    "link": "https://www.facebook.com/reel/1719684999811109/"
-  },
-  {
-   "titulo": "Pato Branco tem nome de rio, não de bicho! #ParanaenseNoMapa #PatoBranco #Paraná",
-   "quando": "2026-11-27T20:11:56+0000",
-   "views": 0,
-   "segundos": 223,
-   "link": "https://www.facebook.com/reel/3435745696814073/"
-  },
-  {
-   "titulo": "Paranapoema: o nome junta três rios! #ParanaenseNoMapa #Paranapoema #Paraná",
-   "quando": "2026-11-27T18:55:14+0000",
-   "views": 1,
-   "segundos": 205,
-   "link": "https://www.facebook.com/reel/2068314670537886/"
   }
  ],
  "pagina": {
@@ -1074,7 +1083,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 131,
-  "media_count": 73
+  "followers_count": 134,
+  "media_count": 75
  }
 }

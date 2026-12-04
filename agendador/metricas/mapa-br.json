@@ -1,6 +1,44 @@
 {
- "conferido": "2026-12-04T07:27:49+00:00",
+ "conferido": "2026-12-04T09:58:59+00:00",
  "reels": [
+  {
+   "id": "17973739992206159",
+   "quando": "2026-12-04T09:49:21+0000",
+   "legenda": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #BrasilNoMapa #Itapipoca #Ceará",
+   "link": "https://www.instagram.com/reel/DghazLhsw1y/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18096098087200884",
+   "quando": "2026-12-04T09:43:43+0000",
+   "legenda": "Bonfinópolis (GO): a cidade que já se chamou só 36 #BrasilNoMapa #Bonfinópolis #Goiás",
+   "link": "https://www.instagram.com/reel/DghaLVvzs-6/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17919076092519970",
+   "quando": "2026-12-04T08:12:54+0000",
+   "legenda": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #BrasilNoMapa #Tucuruí #Pará",
+   "link": "https://www.instagram.com/reel/DghPxh2SIC-/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 6,
+   "comentarios_top": [
+    "Primeiro fixa",
+    "Ao lado de Tucuruí",
+    "Por favor",
+    "Breu branco",
+    "😍😍😍",
+    "Cadê moju do pará?????"
+   ],
+   "comentarios_lidos": 6,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18029164298943811",
    "quando": "2026-12-04T07:11:32+0000",
@@ -8,8 +46,7 @@
    "link": "https://www.instagram.com/reel/DghIw5byRBk/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17915632947572247",
@@ -17,7 +54,7 @@
    "legenda": "Bujari (AC): a cidade com mais de 377 mil cabeças de boi #BrasilNoMapa #Bujari #Acre",
    "link": "https://www.instagram.com/reel/DghDvaEoVy2/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -70,16 +107,17 @@
    "legenda": "Anhanguera (GO): a menor cidade de Goiás nasceu por causa de um trem #BrasilNoMapa #Anhanguera #Goiás",
    "link": "https://www.instagram.com/reel/DggwdL1h7DY/",
    "tipo": "REELS",
-   "curtidas": 33,
-   "comentarios": 5,
+   "curtidas": 72,
+   "comentarios": 6,
    "comentarios_top": [
     "faz silvânia goias",
     "CUMARIII",
+    "Agua limpa",
     "Mapa",
     "Maoa",
     "Goianapolis🔥"
    ],
-   "comentarios_lidos": 5,
+   "comentarios_lidos": 6,
    "mapa_nos_comentarios": 1
   },
   {
@@ -170,7 +208,7 @@
    "legenda": "Jardim Olinda (PR): nasceu de um loteamento de 8 alqueires #JardimOlinda #Paraná #curiosidades",
    "link": "https://www.instagram.com/reel/DgfhmJdB1LT/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -392,38 +430,6 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18656098012030800",
-   "quando": "2026-11-27T02:23:23+0000",
-   "legenda": "União da Serra tem salto onde cavaleiros pularam o rio #BrasilNoMapa #UniãoDaSerra #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgOmJKEvOcQ/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18144012604628680",
-   "quando": "2026-11-27T01:43:45+0000",
-   "legenda": "Recife nasceu onde dois rios encontram o mar #BrasilNoMapa #Recife #Pernambuco",
-   "link": "https://www.instagram.com/reel/DgOhmXNS-Ed/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "17866894836696918",
-   "quando": "2026-11-27T01:13:59+0000",
-   "legenda": "Oliveira de Fátima é a menor cidade do Tocantins #BrasilNoMapa #OliveiraDeFátima #Tocantins",
-   "link": "https://www.instagram.com/reel/DgOeLCAO_h9/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Tucurui/PA"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -486,7 +492,7 @@
   {
    "titulo": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Shorts",
    "quando": "2026-12-03T13:41:47Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/R97trosSyOc"
@@ -718,7 +724,7 @@
   {
    "titulo": "Borá  a 2ª menor cidade do Brasil #BrasilNoMapa #Borá #SãoPaulo",
    "quando": "2026-11-25T21:00:33Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SDJafwsNRzM"
@@ -1009,7 +1015,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 71,
-  "media_count": 52
+  "followers_count": 74,
+  "media_count": 55
  }
 }
