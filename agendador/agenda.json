@@ -1911,7 +1911,10 @@
   "sha256": "5a92b36ec93bb44125b11d7c4b608f6e2e4b06da622489776a5e7a4679ba8d69",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103403-v4.mp4",
   "gh_asset": 830692329,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 03:28 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mg 3169901 Ubá (MG): a capital dos móveis da Zona da Ma",
