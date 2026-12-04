@@ -1647,7 +1647,10 @@
   "sha256": "ff486c879f3923977476a72762730d8b70f8b9510985738bd89fe7a851f28efe",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3201803.mp4",
   "gh_asset": 831210449,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 21:02 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mg 3149705 Perdigão (MG): quase triplicou de moradores ",
