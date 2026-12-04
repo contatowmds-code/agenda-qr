@@ -1738,5 +1738,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3100708.mp4",
   "gh_asset": 830549052,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4205407-v3 Florianópolis (SC): a ilha ficou quase 4 ",
+  "arquivo": "videos/mapa-sc-4205407-v3.mp4",
+  "legenda": "Florianópolis (SC): a ilha ficou quase 4 vezes maior em 50 anos #Florianópolis #SantaCatarina #curiosidades",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T02:02:27-03:00",
+  "drive_id": "1s7RNuTQvSZuAhqEz2xY6r6tr65wJ-CJZ",
+  "tamanho": 158951132,
+  "ia": true,
+  "sha256": "8e6795d98590b23e2d4541e0445b77cbbb2f86262d0b1f78e452d36af249f75f"
  }
 ]
