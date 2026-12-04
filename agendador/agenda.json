@@ -1336,7 +1336,10 @@
   "drive_id": "11yyOmfjTdJSxvG_VtaTW-LsC3uj-tlYA",
   "tamanho": 125579755,
   "ia": true,
-  "sha256": "d39b5aa2b78e46e00b52218497d226b603690b40b188cb1e36879ead19d836c3"
+  "sha256": "d39b5aa2b78e46e00b52218497d226b603690b40b188cb1e36879ead19d836c3",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4311643.mp4",
+  "gh_asset": 830130556,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3119401 Coronel Fabriciano (MG): a cidade-mãe do Val",
