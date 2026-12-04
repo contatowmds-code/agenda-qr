@@ -1934,6 +1934,9 @@
   "sha256": "5dd81eb01d7013ed301d902352fdfd3da266c05a09901f0d3d0a46be5bf5173d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3169901.mp4",
   "gh_asset": 830697513,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 03:28 (cota de envios do app; tenta de novo nessa hora)"
+  }
  }
 ]
