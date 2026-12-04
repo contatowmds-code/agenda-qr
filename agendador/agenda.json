@@ -1694,7 +1694,10 @@
   "sha256": "88fe75c52413a6d649b76baabd39b292347783ad9daa3f2ae6833cb1d007dd72",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5102686-v2.mp4",
   "gh_asset": 830529377,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 02:27 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr 4117503 Paiçandu (PR): nome vem de fortaleza da Guer",
