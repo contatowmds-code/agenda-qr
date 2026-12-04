@@ -168,6 +168,21 @@ def _ffmpeg():
     if ff: return ff
     subprocess.run([_sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], capture_output=True, timeout=300)
     import imageio_ffmpeg; return imageio_ffmpeg.get_ffmpeg_exe()
+def capa_ms(arq):
+    """Instante (ms) de onde as redes devem tirar a capa. Vídeo do motor novo (capa parada 0,6 s no começo): 200 ms. Vídeo antigo (capa só no 1º quadro): 0.
+    Decide olhando o próprio vídeo: se o quadro de 0,2 s é quase igual ao quadro 0, a capa ainda está na tela. Em dúvida ou erro: 0 (o 1º quadro é sempre a capa)."""
+    import subprocess
+    try:
+        def q(ss):
+            r = subprocess.run([_ffmpeg(), "-v", "error", "-ss", ss, "-i", str(arq), "-frames:v", "1", "-vf", "scale=54:96,format=gray", "-f", "rawvideo", "-"], capture_output=True, timeout=120)
+            return r.stdout if r.returncode == 0 and len(r.stdout) == 54 * 96 else None
+        a0, a2 = q("0"), q("0.2")
+        if not a0 or not a2: return 0
+        dif = sum(abs(x - y) for x, y in zip(a0, a2)) / len(a0)
+        return 200 if dif < 9 else 0
+    except Exception: return 0
+
+
 def capa(arq):
     """REGRA DO DONO: a capa de toda postagem é SEMPRE o primeiro quadro do vídeo. Devolve o JPG do quadro 0 (ou None se falhar)."""
     import subprocess
@@ -238,7 +253,7 @@ def instagram(it, d, arq):
     uid, tok = d["ig_user_id"], d.get("ig_token") or d["fb_token"]
     arq = _audio_ig(arq)
     j = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "upload_type": "resumable", "caption": it["legenda"], "share_to_feed": "true",
-                      "thumb_offset": "200", "is_ai_generated": "true", "access_token": tok}, timeout=120).json()
+                      "thumb_offset": str(capa_ms(arq)), "is_ai_generated": "true", "access_token": tok}, timeout=120).json()
     if "id" not in j: raise RuntimeError(f"criar: {j}")
     cid = j["id"]; n = arq.stat().st_size
     with open(arq, "rb") as f:
@@ -247,7 +262,7 @@ def instagram(it, d, arq):
     if not u.get("success"):
         # plano B: o Instagram busca o vídeo direto do link do Drive (arquivo compartilhado por link)
         print(f"  instagram: envio direto recusado ({str(u)[:160]}); tentando pelo link do Drive"); 
-        j = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "caption": it["legenda"], "share_to_feed": "true", "thumb_offset": "200", "is_ai_generated": "true",
+        j = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "caption": it["legenda"], "share_to_feed": "true", "thumb_offset": str(capa_ms(arq)), "is_ai_generated": "true",
                           "video_url": url_video(it), "access_token": tok}, timeout=120).json()
         if "id" not in j: raise RuntimeError(f"enviar: {u} | link: {j}")
         cid = j["id"]
@@ -346,7 +361,7 @@ def _zlista(r, *chaves):
     return []
 # CAPA DO TIKTOK (regra do dono, 29/11/2026): sem este campo a Zernio usa o quadro de 1 s (meio da roleta: todas as capas saíam iguais, com cidade errada).
 # 33 ms = dentro da capa do vídeo (quadros 0 e 1, que mostram a cidade do episódio); 0 pode ser lido como "não informado".
-CAPA_MS = 200   # capa segura (03/12/2026): a capa fica 0,6 s no começo do vídeo; 0,2 s cai no meio dela
+CAPA_MS = 33   # padrão antigo; o instante certo de cada vídeo vem de capa_ms(arq)
 def zernio_conta(conta):
     """Conta do TikTok deste perfil dentro da Zernio (ou None). Nunca devolve conta de outro perfil."""
     if not os.environ.get("ZERNIO_API_KEY"): return None
@@ -367,7 +382,7 @@ def zernio_tiktok(it, arq):
              "platforms": [{"platform": "tiktok", "accountId": a.get("_id") or a.get("id")}], "publishNow": True,
              "tiktokSettings": {"privacy_level": "PUBLIC_TO_EVERYONE", "allow_comment": True, "allow_duet": True, "allow_stitch": True,
                                 "commercial_content_type": "none", "content_preview_confirmed": True, "express_consent_given": True,
-                                "media_type": "video", "auto_add_music": False, "video_made_with_ai": True, "video_cover_timestamp_ms": CAPA_MS}}
+                                "media_type": "video", "auto_add_music": False, "video_made_with_ai": True, "video_cover_timestamp_ms": (capa_ms(arq) or 33)}}
     if a.get("profileId"): corpo["profileId"] = a["profileId"] if isinstance(a["profileId"], str) else (a["profileId"].get("_id") or a["profileId"].get("id"))
     j = requests.post(f"{ZERNIO}/posts", headers=_zh(), json=corpo, timeout=180).json()
     po = j.get("post") or j; pid = po.get("_id") or po.get("id")
