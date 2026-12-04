@@ -684,6 +684,36 @@ def metricas(conta, n=40):
     except Exception as e: print(f"  comentários {conta}: {str(e)[:100]}")
     return out
 
+def metricas_extra(conta, yt_token=None, n=40):
+    """VIEWS DE VERDADE (dono, 03/12/2026: achar os vídeos que mais bombam): YouTube (views, curtidas, comentários) e Reels da Página do Facebook (views),
+    mais os seguidores da Página. Só leitura; cada parte falha sozinha sem derrubar as outras."""
+    out = {"youtube": [], "facebook": [], "pagina": {}}
+    try:
+        if yt_token:
+            _, pl = guarda_youtube(conta, yt_token); h = {"Authorization": "Bearer " + yt_token}
+            r = requests.get("https://www.googleapis.com/youtube/v3/playlistItems", params={"part": "contentDetails", "playlistId": pl, "maxResults": n}, headers=h, timeout=60).json()
+            ids = [x["contentDetails"]["videoId"] for x in r.get("items", []) if x.get("contentDetails")]
+            if ids:
+                v = requests.get("https://www.googleapis.com/youtube/v3/videos", params={"part": "snippet,statistics", "id": ",".join(ids[:50])}, headers=h, timeout=60).json()
+                for x in v.get("items", []):
+                    st = x.get("statistics") or {}; sn = x.get("snippet") or {}
+                    out["youtube"].append({"titulo": (sn.get("title") or "")[:120], "quando": sn.get("publishedAt"), "views": int(st.get("viewCount") or 0), "curtidas": int(st.get("likeCount") or 0),
+                                           "comentarios": int(st.get("commentCount") or 0), "link": "https://youtu.be/" + x["id"]})
+    except Exception as e: out["youtube_erro"] = str(e)[:140]
+    try:
+        m = meta(conta)
+        r = requests.get(f"{GRAPH}/{m['fb_page_id']}/video_reels", params={"fields": "id,created_time,length,views,description,permalink_url", "limit": n, "access_token": m["fb_token"]}, timeout=60).json()
+        for x in r.get("data", []):
+            out["facebook"].append({"titulo": (x.get("description") or "").split("\n")[0][:120], "quando": x.get("created_time"), "views": x.get("views"), "segundos": int(float(x.get("length") or 0)),
+                                    "link": ("https://www.facebook.com" + x["permalink_url"]) if x.get("permalink_url") else x.get("id")})
+        if "error" in r: out["facebook_erro"] = str(r["error"].get("message", ""))[:140]
+        pg = requests.get(f"{GRAPH}/{m['fb_page_id']}", params={"fields": "name,followers_count,fan_count", "access_token": m["fb_token"]}, timeout=60).json()
+        out["pagina"] = {k: pg.get(k) for k in ("name", "followers_count", "fan_count")}
+        ig = requests.get(f"{GRAPH}/{m['ig_user_id']}", params={"fields": "username,followers_count,media_count", "access_token": m.get("ig_token") or m["fb_token"]}, timeout=60).json()
+        out["instagram_conta"] = {k: ig.get(k) for k in ("username", "followers_count", "media_count")}
+    except Exception as e: out["facebook_erro"] = str(e)[:140]
+    return out
+
 def drive_faxina(ag):
     """Mantém o Drive com espaço: apaga da pasta do robô o que não pertence a nenhum item da agenda (sobras de envio interrompido ou de item removido,
     com mais de 6 h) e o que já está no cofre. Devolve o texto do espaço usado. Só enxerga arquivos criados pelo próprio robô."""

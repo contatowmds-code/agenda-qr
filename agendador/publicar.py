@@ -516,6 +516,7 @@ def main():
                         fake = {"conta": c, "id": c}
                         if env("YT_REFRESH_TOKEN", fake): yt = requests.post("https://oauth2.googleapis.com/token", data={"client_id": env("YT_CLIENT_ID", fake), "client_secret": env("YT_CLIENT_SECRET", fake), "refresh_token": env("YT_REFRESH_TOKEN", fake), "grant_type": "refresh_token"}, timeout=60).json().get("access_token")
                     except Exception: pass
+                    globals().setdefault('_YTK', {})[c] = yt
                     L = mapa.feitas_reais(c, yt)
                     if L: novo[c] = L
                 _git("config", "user.name", "agendador"); _git("config", "user.email", "agendador@users.noreply.github.com")
@@ -532,9 +533,11 @@ def main():
                     for c in mapa.CONTAS:
                         try: mt[c] = mapa.metricas(c)
                         except Exception as e: print(f"  métricas {c}: {str(e)[:100]}")
+                        try: globals().setdefault('_MX', {})[c] = mapa.metricas_extra(c, globals().get('_YTK', {}).get(c))
+                        except Exception as e: print(f"  métricas extra {c}: {str(e)[:100]}")
                     if mt:
                         _git("fetch", "-q", "origin", "main"); _git("reset", "-q", "--hard", "origin/main"); mapa.METRICAS.mkdir(exist_ok=True)
-                        for c, L in mt.items(): (mapa.METRICAS / f"{c}.json").write_text(json.dumps({"conferido": agora().isoformat(timespec="seconds"), "reels": L}, ensure_ascii=False, indent=1), encoding="utf-8")
+                        for c, L in mt.items(): (mapa.METRICAS / f"{c}.json").write_text(json.dumps({"conferido": agora().isoformat(timespec="seconds"), "reels": L, **(globals().get("_MX", {}).get(c) or {})}, ensure_ascii=False, indent=1), encoding="utf-8")
                         _git("add", "-A", "agendador/metricas"); _git("commit", "-q", "-m", "métricas dos Reels"); _git("push", "-q", "origin", "HEAD:main")
                         print("métricas:", {c: len(L) for c, L in mt.items()})
                 except Exception as e: print("métricas:", str(e)[:120])
