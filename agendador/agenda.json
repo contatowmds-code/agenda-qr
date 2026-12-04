@@ -1452,5 +1452,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 01:14 (cota de envios do app; tenta de novo nessa hora)"
   }
+ },
+ {
+  "id": "mapa-mg 3165800 Senador José Bento (MG): a terra do café ará",
+  "arquivo": "videos/mapa-mg-3165800.mp4",
+  "legenda": "Senador José Bento (MG): a terra do café arábica tem só 2 mil moradores e um senador no nome #SenadorJoséBento #MinasGerais #Mineiro",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T00:21:48-03:00",
+  "drive_id": "1Ep4Icw9EoI-O1GRBk1MFBGJxiqOOCxpl",
+  "tamanho": 207081720,
+  "ia": true,
+  "sha256": "9b0e59a43281348c9fa030774fa91f2cc7f2a0d1f8fec00686a40c02285e0cb7"
  }
 ]
