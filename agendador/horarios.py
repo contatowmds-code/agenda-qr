@@ -66,10 +66,18 @@ def vagas(conta, itens, dia, agora):
     for s in sorted(cand):
         if len(out) < falta and s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= INTERVALO * 60 for q in do_dia + out): out.append(s)
     return out
+NA_HORA = {"mapa-sc": "2026-12-04"}
 def horario(conta, itens, agora=None, folga=0):
     """REGRA ATUAL DO DONO (04/12/2026, 14h16): no máximo 6 vídeos por dia por perfil, cada um num HORÁRIO DE PICO (lista PICO), espalhados entre manhã,
     meio-dia, tarde e noite, todos os perfis juntos. O vídeo novo pega o próximo horário de pico livre; se hoje não tem mais, vai para o primeiro livre de amanhã."""
     agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0)
+    # NA HORA (dono, 04/12/2026, 19h20: "assim que o Catarinense ficar pronto tu já posta"): só neste perfil e só neste dia, o vídeo sai assim que chega,
+    # com 30 min de folga entre dois que chegarem juntos, até o limite do dia. Amanhã volta aos horários de pico.
+    if NA_HORA.get(conta) == agora.date().isoformat():
+        do_dia = [q for q in _dias(conta, itens) if q.date() == agora.date()]
+        if len(do_dia) < limite(agora.date()):
+            c = max([agora] + [q + dt.timedelta(minutes=30) for q in do_dia if q > agora - dt.timedelta(minutes=30)])
+            if c.date() == agora.date(): return c
     for n in range(40):
         v = vagas(conta, itens, agora.date() + dt.timedelta(days=n), agora)
         if v: return v[0]
