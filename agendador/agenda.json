@@ -1275,5 +1275,22 @@
   "erros": {
    "youtube": "youtube em espera até 04/12 02:00 (limite de envios do canal)"
   }
+ },
+ {
+  "id": "mapa-sp 3552809 Taboão da Serra (SP): 280 mil moradores em s",
+  "arquivo": "videos/mapa-sp-3552809.mp4",
+  "legenda": "Taboão da Serra (SP): 280 mil moradores em só 20 km² #PaulistaNoMapa #TaboãoDaSerra #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-03T23:18:28-03:00",
+  "drive_id": "1V2F-kC7OxD4rgs-C2FSYcY1Q2h-yIPB-",
+  "tamanho": 203810639,
+  "ia": true,
+  "sha256": "1e299e6dd56fcb341c60d6d1fcae510e8c7f75f00b30a2b70070ab8339bcfb0e"
  }
 ]
