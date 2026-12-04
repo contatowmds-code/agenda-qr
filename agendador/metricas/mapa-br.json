@@ -1,15 +1,38 @@
 {
- "conferido": "2026-12-03T22:56:57+00:00",
+ "conferido": "2026-12-04T01:45:38+00:00",
  "reels": [
+  {
+   "id": "17945545596400029",
+   "quando": "2026-12-04T00:45:17+0000",
+   "legenda": "São Bernardo do Campo (SP): a cidade da 1ª fábrica da VW fora da Alemanha #SãoBernardo #ABC",
+   "link": "https://www.instagram.com/reel/DggcjkMhYye/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Uberaba MG"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18196707838400818",
+   "quando": "2026-12-03T23:06:33+0000",
+   "legenda": "Uru (SP): a cidade com nome de ave, cercada de canavial #Uru #SãoPaulo #curiosidades",
+   "link": "https://www.instagram.com/reel/DggRO_gpUjV/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18078041012766186",
    "quando": "2026-12-03T19:26:07+0000",
    "legenda": "João Pessoa (PB): a capital onde o sol nasce primeiro nas Américas #JoãoPessoa #Paraíba #turismo",
    "link": "https://www.instagram.com/reel/Dgf4CDOhY-I/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18178710559406949",
@@ -17,8 +40,13 @@
    "legenda": "Tupanci do Sul (RS): 11 toneladas de mel e 10 milhões de litros de leite #TupanciDoSul #RS",
    "link": "https://www.instagram.com/reel/DgfzzqquVC3/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "pirai do sul"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18124823822065050",
@@ -323,7 +351,7 @@
    "legenda": "Fortaleza_ a 4ª maior cidade do Brasil #BrasilNoMapa #Fortaleza #Ceará",
    "link": "https://www.instagram.com/reel/DgOQYvsEnSn/",
    "tipo": "REELS",
-   "curtidas": 444,
+   "curtidas": 445,
    "comentarios": 20,
    "comentarios_top": [
     "A mais rica do Nordeste",
@@ -392,29 +420,592 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18390153124237408",
-   "quando": "2026-11-25T09:04:41+0000",
-   "legenda": "Rio de Janeiro: a 2ª maior cidade do Brasil #BrasilNoMapa #RioDeJaneiro #Brasil",
-   "link": "https://www.instagram.com/reel/DgKKiBiEvg3/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "17878381458590559",
-   "quando": "2026-11-24T21:24:23+0000",
-   "legenda": "Anhanguera: a 2ª menor cidade do Brasil #BrasilNoMapa #Anhanguera #goiás",
-   "link": "https://www.instagram.com/reel/DgI50a8iT3E/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Pirenópolis go"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
- ]
+ ],
+ "youtube": [
+  {
+   "titulo": "João Pessoa (PB): a capital onde o sol nasce primeiro nas Américas #Shorts",
+   "quando": "2026-12-03T19:23:54Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mV1ZmzeCim8"
+  },
+  {
+   "titulo": "Tupanci do Sul (RS): 11 toneladas de mel e 10 milhões de litros de leite #Shorts",
+   "quando": "2026-12-03T18:47:48Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vtZQn9leE48"
+  },
+  {
+   "titulo": "Carlos Gomes (RS): a cidade de 5 nomes e o atual veio de uma banda #Shorts",
+   "quando": "2026-12-03T17:14:09Z",
+   "views": 2,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/welN5QClYpg"
+  },
+  {
+   "titulo": "São Gonçalo (RJ): a 2ª maior cidade do estado e a 'Cidade do Trabalho' #Shorts",
+   "quando": "2026-12-03T16:36:29Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/SdiYuUt3960"
+  },
+  {
+   "titulo": "Jardim Olinda (PR): nasceu de um loteamento de 8 alqueires #Shorts",
+   "quando": "2026-12-03T16:08:42Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mSdVdvkQg1I"
+  },
+  {
+   "titulo": "Campo Grande (MS): o maior aquário de água doce do mundo e de graça #Shorts",
+   "quando": "2026-12-03T15:18:28Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0iOf648gVjg"
+  },
+  {
+   "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do estado e as 140 mil galinhas #Shorts",
+   "quando": "2026-12-03T14:38:43Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/DjvvSu62iV8"
+  },
+  {
+   "titulo": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Shorts",
+   "quando": "2026-12-03T13:41:47Z",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/R97trosSyOc"
+  },
+  {
+   "titulo": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #Shorts",
+   "quando": "2026-12-03T13:01:03Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/cyg6DXI7r4M"
+  },
+  {
+   "titulo": "Engenho Velho: a pequena cidade gaúcha onde mais da metade é terra indígena #Shorts",
+   "quando": "2026-12-03T11:52:32Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ZpLIQ9jdxNI"
+  },
+  {
+   "titulo": "São Luís: a única capital fundada por franceses e a Jamaica brasileira #Shorts",
+   "quando": "2026-11-29T22:20:18Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/FwKsZpRZwQo"
+  },
+  {
+   "titulo": "São Jerônimo da Serra: a cidade das cachoeiras e cavernas do Paraná #Shorts",
+   "quando": "2026-11-29T19:14:33Z",
+   "views": 18,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/LIqiazYTc_g"
+  },
+  {
+   "titulo": "Campinas: a cidade da catedral de barro e do Vale do Silício brasileiro #Shorts",
+   "quando": "2026-11-29T16:30:49Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/lB548qpfWgc"
+  },
+  {
+   "titulo": "Coqueiro Baixo: a 3ª menor cidade do RS, onde tropeiros descansavam #Shorts",
+   "quando": "2026-11-29T13:07:50Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Q4lIdfqSQjc"
+  },
+  {
+   "titulo": "Guarulhos: a cidade do maior aeroporto da América Latina faz 466 anos #Shorts",
+   "quando": "2026-11-29T09:18:28Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/bAp5RBkPato"
+  },
+  {
+   "titulo": "Sinop: a cidade planejada que nasceu de uma sigla em Mato Grosso #Shorts",
+   "quando": "2026-11-29T06:37:16Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/rKOUbaG8YC8"
+  },
+  {
+   "titulo": "São Sebastião do Rio Preto: a 3ª menor cidade de Minas Gerais já se chamou Cemitério #Shorts",
+   "quando": "2026-11-29T03:52:42Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Hhrg0g5Fj5w"
+  },
+  {
+   "titulo": "São Paulo: Paulista, Ibirapuera e Mercadão na maior cidade do Brasil #Shorts",
+   "quando": "2026-11-29T02:17:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NIOOzTTetLE"
+  },
+  {
+   "titulo": "Bujaru: a cidade paraense onde o açaí vale 82% das lavouras #Shorts",
+   "quando": "2026-11-28T23:02:28Z",
+   "views": 11,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/uRlhxFdp8q8"
+  },
+  {
+   "titulo": "Belém: o portal da Amazônia, o Ver-o-Peso e a comida que só existe no Pará #Shorts",
+   "quando": "2026-11-28T21:21:07Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/rtIxIeqw5Yg"
+  },
+  {
+   "titulo": "Cedro do Abaeté: a 2ª menor cidade de Minas Gerais #Shorts",
+   "quando": "2026-11-28T18:19:51Z",
+   "views": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/BSi_ntrgA18"
+  },
+  {
+   "titulo": "Goiânia: a capital planejada com 22 prédios Art Déco tombados #Shorts",
+   "quando": "2026-11-28T16:33:39Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/7iXGuZpbRso"
+  },
+  {
+   "titulo": "Araguainha: a cidade que vive dentro de uma cratera de meteoro #Shorts",
+   "quando": "2026-11-28T13:30:19Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Vo8Yq5R3T1Y"
+  },
+  {
+   "titulo": "Itapipoca: a praia de dunas gigantes e o museu de fósseis do Ceará #Shorts",
+   "quando": "2026-11-28T11:47:34Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gqzbSxd8qC4"
+  },
+  {
+   "titulo": "Borá: a menor cidade de São Paulo não tem nem semáforo #Shorts",
+   "quando": "2026-11-28T08:02:07Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/cgpH3z5eUK0"
+  },
+  {
+   "titulo": "Salvador: a primeira capital do Brasil tem um elevador de 72 metros #Shorts",
+   "quando": "2026-11-27T23:10:51Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/7Rb8lAdPdio"
+  },
+  {
+   "titulo": "Porto Alegre: a capital que se levantou depois da água #Shorts",
+   "quando": "2026-11-27T16:30:03Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/OSEUQU6JD4M"
+  },
+  {
+   "titulo": "União da Serra tem salto onde cavaleiros pularam o rio #Shorts",
+   "quando": "2026-11-27T08:54:53Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/H5xVVhObm7w"
+  },
+  {
+   "titulo": "Recife nasceu onde dois rios encontram o mar #Shorts",
+   "quando": "2026-11-27T08:54:32Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/bWG7qnkDW2w"
+  },
+  {
+   "titulo": "Oliveira de Fátima é a menor cidade do Tocantins #Shorts",
+   "quando": "2026-11-27T01:15:12Z",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/pew-m5H2fgQ"
+  },
+  {
+   "titulo": "Curitiba: a capital onde o parque foi feito pra alagar #Shorts",
+   "quando": "2026-11-27T00:31:16Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/5gxWU_Snx3w"
+  },
+  {
+   "titulo": "André da Rocha é a menor cidade do RS #Shorts",
+   "quando": "2026-11-27T00:03:38Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/MpxJQrWk9l4"
+  },
+  {
+   "titulo": "Fortaleza  a 4ª maior cidade do Brasil #BrasilNoMapa #Fortaleza #Ceará",
+   "quando": "2026-11-26T23:00:21Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/asqbIm-Kbv4"
+  },
+  {
+   "titulo": "Araguainha  a 4ª menor cidade do Brasil #BrasilNoMapa #Araguainha #MatoGrosso",
+   "quando": "2026-11-26T21:00:36Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/f6381M4QX9U"
+  },
+  {
+   "titulo": "Belo Horizonte  a 6ª maior cidade do Brasil #BrasilNoMapa #BeloHorizonte #MinasGerais",
+   "quando": "2026-11-26T15:00:19Z",
+   "views": 320,
+   "curtidas": 15,
+   "comentarios": 2,
+   "link": "https://youtu.be/Zl3XuwKToC8"
+  },
+  {
+   "titulo": "Manaus  o Teatro Amazonas virou Patrimônio Mundial da Unesco #BrasilNoMapa #Manaus #Amazonas",
+   "quando": "2026-11-26T09:00:27Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/r2xxdEGnz-4"
+  },
+  {
+   "titulo": "Borá  a 2ª menor cidade do Brasil #BrasilNoMapa #Borá #SãoPaulo",
+   "quando": "2026-11-25T21:00:33Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/SDJafwsNRzM"
+  },
+  {
+   "titulo": "Brasília  a 3ª maior cidade do Brasil #BrasilNoMapa #Brasília #DistritoFederal",
+   "quando": "2026-11-25T15:00:27Z",
+   "views": 6,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/n__tAwqXHsc"
+  },
+  {
+   "titulo": "Rio de Janeiro  a 2ª maior cidade do Brasil #BrasilNoMapa #RioDeJaneiro #Brasil",
+   "quando": "2026-11-25T09:00:02Z",
+   "views": 305,
+   "curtidas": 6,
+   "comentarios": 2,
+   "link": "https://youtu.be/fzT1yLnjGOs"
+  },
+  {
+   "titulo": "Anhanguera: a 2ª menor cidade do Brasil #BrasilNoMapa #Anhanguera #Goiás",
+   "quando": "2026-11-24T21:23:33Z",
+   "views": 11,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/1PHrg0uGnYU"
+  }
+ ],
+ "facebook": [
+  {
+   "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do estado e as 140 mil galinhas #NovaAliança #Paraná #turismo",
+   "quando": "2026-12-03T14:42:10+0000",
+   "views": 3,
+   "segundos": 98,
+   "link": "https://www.facebook.com/reel/29288984474103701/"
+  },
+  {
+   "titulo": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Maceió #Alagoas #turismo",
+   "quando": "2026-12-03T13:45:52+0000",
+   "views": 0,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/1828389335016708/"
+  },
+  {
+   "titulo": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #MiguelLeão #Piauí #turismo",
+   "quando": "2026-12-03T13:04:29+0000",
+   "views": 0,
+   "segundos": 99,
+   "link": "https://www.facebook.com/reel/1666789338268970/"
+  },
+  {
+   "titulo": "Engenho Velho: a pequena cidade gaúcha onde mais da metade é terra indígena #BrasilNoMapa #EngenhoVelho #RioGrandeDoSul",
+   "quando": "2026-12-03T11:55:09+0000",
+   "views": 0,
+   "segundos": 119,
+   "link": "https://www.facebook.com/reel/3014045618935163/"
+  },
+  {
+   "titulo": "São Luís: a única capital fundada por franceses e a Jamaica brasileira #BrasilNoMapa #SãoLuís #Maranhão",
+   "quando": "2026-11-29T22:23:20+0000",
+   "views": 1,
+   "segundos": 199,
+   "link": "https://www.facebook.com/reel/1667400978413460/"
+  },
+  {
+   "titulo": "São Jerônimo da Serra: a cidade das cachoeiras e cavernas do Paraná #BrasilNoMapa #SãoJerônimoDaSerra #Paraná",
+   "quando": "2026-11-29T19:17:06+0000",
+   "views": 0,
+   "segundos": 122,
+   "link": "https://www.facebook.com/reel/1468373428006150/"
+  },
+  {
+   "titulo": "Campinas: a cidade da catedral de barro e do Vale do Silício brasileiro #BrasilNoMapa #Campinas #SãoPaulo",
+   "quando": "2026-11-29T16:34:14+0000",
+   "views": 0,
+   "segundos": 204,
+   "link": "https://www.facebook.com/reel/2231166221129156/"
+  },
+  {
+   "titulo": "Coqueiro Baixo: a 3ª menor cidade do RS, onde tropeiros descansavam #BrasilNoMapa #CoqueiroBaixo #RioGrandeDoSul",
+   "quando": "2026-11-29T13:11:56+0000",
+   "views": 0,
+   "segundos": 120,
+   "link": "https://www.facebook.com/reel/1126683409971920/"
+  },
+  {
+   "titulo": "Guarulhos: a cidade do maior aeroporto da América Latina faz 466 anos #BrasilNoMapa #Guarulhos #SãoPaulo",
+   "quando": "2026-11-29T09:22:10+0000",
+   "views": 0,
+   "segundos": 194,
+   "link": "https://www.facebook.com/reel/1450565893902602/"
+  },
+  {
+   "titulo": "Sinop: a cidade planejada que nasceu de uma sigla em Mato Grosso #BrasilNoMapa #Sinop #MatoGrosso",
+   "quando": "2026-11-29T06:41:32+0000",
+   "views": 0,
+   "segundos": 196,
+   "link": "https://www.facebook.com/reel/1127133590193856/"
+  },
+  {
+   "titulo": "São Sebastião do Rio Preto: a 3ª menor cidade de Minas Gerais já se chamou Cemitério #BrasilNoMapa #SãoSebastiãoDoRioPre",
+   "quando": "2026-11-29T03:56:20+0000",
+   "views": 0,
+   "segundos": 124,
+   "link": "https://www.facebook.com/reel/1715131993410011/"
+  },
+  {
+   "titulo": "São Paulo: Paulista, Ibirapuera e Mercadão na maior cidade do Brasil #BrasilNoMapa #SãoPaulo #Brasil",
+   "quando": "2026-11-29T02:21:11+0000",
+   "views": 0,
+   "segundos": 200,
+   "link": "https://www.facebook.com/reel/1145821891565303/"
+  },
+  {
+   "titulo": "Bujaru: a cidade paraense onde o açaí vale 82% das lavouras #BrasilNoMapa #Bujaru #Pará",
+   "quando": "2026-11-28T23:05:11+0000",
+   "views": 1,
+   "segundos": 124,
+   "link": "https://www.facebook.com/reel/2169694583656326/"
+  },
+  {
+   "titulo": "Belém: o portal da Amazônia, o Ver-o-Peso e a comida que só existe no Pará #BrasilNoMapa #Belém #Pará",
+   "quando": "2026-11-28T21:25:15+0000",
+   "views": 0,
+   "segundos": 194,
+   "link": "https://www.facebook.com/reel/2058463334844842/"
+  },
+  {
+   "titulo": "Cedro do Abaeté: a 2ª menor cidade de Minas Gerais #BrasilNoMapa #CedroDoAbaeté #MinasGerais",
+   "quando": "2026-11-28T18:23:37+0000",
+   "views": 0,
+   "segundos": 124,
+   "link": "https://www.facebook.com/reel/2233928677336042/"
+  },
+  {
+   "titulo": "Goiânia: a capital planejada com 22 prédios Art Déco tombados #BrasilNoMapa #Goiânia #Goiás",
+   "quando": "2026-11-28T16:38:59+0000",
+   "views": 0,
+   "segundos": 196,
+   "link": "https://www.facebook.com/reel/1444317401196410/"
+  },
+  {
+   "titulo": "Araguainha: a cidade que vive dentro de uma cratera de meteoro #BrasilNoMapa #Araguainha #MatoGrosso",
+   "quando": "2026-11-28T13:32:56+0000",
+   "views": 0,
+   "segundos": 118,
+   "link": "https://www.facebook.com/reel/1826614915247234/"
+  },
+  {
+   "titulo": "Itapipoca: a praia de dunas gigantes e o museu de fósseis do Ceará #BrasilNoMapa #Itapipoca #Ceará",
+   "quando": "2026-11-28T11:51:57+0000",
+   "views": 0,
+   "segundos": 200,
+   "link": "https://www.facebook.com/reel/1817897762814943/"
+  },
+  {
+   "titulo": "Borá: a menor cidade de São Paulo não tem nem semáforo #BrasilNoMapa #Borá #SãoPaulo",
+   "quando": "2026-11-28T08:05:41+0000",
+   "views": 0,
+   "segundos": 201,
+   "link": "https://www.facebook.com/reel/1849395102767011/"
+  },
+  {
+   "titulo": "Salvador: a primeira capital do Brasil tem um elevador de 72 metros #BrasilNoMapa #Salvador #Bahia",
+   "quando": "2026-11-27T23:13:56+0000",
+   "views": 0,
+   "segundos": 202,
+   "link": "https://www.facebook.com/reel/1850940762885368/"
+  },
+  {
+   "titulo": "Porto Alegre: a capital que se levantou depois da água #BrasilNoMapa #PortoAlegre #RioGrandeDoSul",
+   "quando": "2026-11-27T16:32:13+0000",
+   "views": 0,
+   "segundos": 214,
+   "link": "https://www.facebook.com/reel/1788778382228293/"
+  },
+  {
+   "titulo": "União da Serra tem salto onde cavaleiros pularam o rio #BrasilNoMapa #UniãoDaSerra #RioGrandeDoSul",
+   "quando": "2026-11-27T02:23:32+0000",
+   "views": 0,
+   "segundos": 215,
+   "link": "https://www.facebook.com/reel/1453456979674596/"
+  },
+  {
+   "titulo": "Recife nasceu onde dois rios encontram o mar #BrasilNoMapa #Recife #Pernambuco",
+   "quando": "2026-11-27T01:43:55+0000",
+   "views": 0,
+   "segundos": 230,
+   "link": "https://www.facebook.com/reel/2220363948519843/"
+  },
+  {
+   "titulo": "Oliveira de Fátima é a menor cidade do Tocantins #BrasilNoMapa #OliveiraDeFátima #Tocantins",
+   "quando": "2026-11-27T01:14:08+0000",
+   "views": 0,
+   "segundos": 218,
+   "link": "https://www.facebook.com/reel/1475233231425644/"
+  },
+  {
+   "titulo": "Curitiba: a capital onde o parque foi feito pra alagar #BrasilNoMapa #Curitiba #Paraná",
+   "quando": "2026-11-27T00:29:59+0000",
+   "views": 0,
+   "segundos": 246,
+   "link": "https://www.facebook.com/reel/1728075792248727/"
+  },
+  {
+   "titulo": "André da Rocha é a menor cidade do RS #BrasilNoMapa #AndréDaRocha #RioGrandeDoSul",
+   "quando": "2026-11-26T23:41:29+0000",
+   "views": 0,
+   "segundos": 221,
+   "link": "https://www.facebook.com/reel/1367775878668980/"
+  },
+  {
+   "titulo": "Fortaleza_ a 4ª maior cidade do Brasil #BrasilNoMapa #Fortaleza #Ceará",
+   "quando": "2026-11-26T23:11:36+0000",
+   "views": 2,
+   "segundos": 159,
+   "link": "https://www.facebook.com/reel/1008457608989669/"
+  },
+  {
+   "titulo": "Araguainha_ a 4ª menor cidade do Brasil #BrasilNoMapa #Araguainha #MatoGrosso",
+   "quando": "2026-11-26T21:10:36+0000",
+   "views": 0,
+   "segundos": 158,
+   "link": "https://www.facebook.com/reel/951772807867900/"
+  },
+  {
+   "titulo": "Belo Horizonte_ a 6ª maior cidade do Brasil #BrasilNoMapa #BeloHorizonte #MinasGerais",
+   "quando": "2026-11-26T15:09:27+0000",
+   "views": 0,
+   "segundos": 157,
+   "link": "https://www.facebook.com/reel/1841585700372579/"
+  },
+  {
+   "titulo": "Manaus_ o Teatro Amazonas virou Patrimônio Mundial da Unesco #BrasilNoMapa #Manaus #Amazonas",
+   "quando": "2026-11-26T09:07:43+0000",
+   "views": 221,
+   "segundos": 237,
+   "link": "https://www.facebook.com/reel/1885982559082232/"
+  },
+  {
+   "titulo": "Brasília_ a 3ª maior cidade do Brasil #BrasilNoMapa #Brasília #DistritoFederal",
+   "quando": "2026-11-25T21:07:28+0000",
+   "views": 0,
+   "segundos": 154,
+   "link": "https://www.facebook.com/reel/30086371037653946/"
+  },
+  {
+   "titulo": "Borá: a 2ª menor cidade do Brasil #BrasilNoMapa #Borá #SãoPaulo",
+   "quando": "2026-11-25T15:05:09+0000",
+   "views": 0,
+   "segundos": 150,
+   "link": "https://www.facebook.com/reel/1781936952896280/"
+  },
+  {
+   "titulo": "Rio de Janeiro: a 2ª maior cidade do Brasil #BrasilNoMapa #RioDeJaneiro #Brasil",
+   "quando": "2026-11-25T09:03:31+0000",
+   "views": 0,
+   "segundos": 148,
+   "link": "https://www.facebook.com/reel/30632360253030830/"
+  },
+  {
+   "titulo": "Anhanguera: a 2ª menor cidade do Brasil #BrasilNoMapa #Anhanguera #goiás",
+   "quando": "2026-11-24T21:24:25+0000",
+   "views": 0,
+   "segundos": 159,
+   "link": "https://www.facebook.com/reel/1139889671986185/"
+  },
+  {
+   "titulo": "Serra da Saudade: a menor cidade do Brasil #BrasilNoMapa #SerraDaSaudade #ᴍɪɴᴀsɢᴇʀᴀɪs",
+   "quando": "2026-11-24T09:12:56+0000",
+   "views": 1,
+   "segundos": 131,
+   "link": "https://www.facebook.com/reel/2420384755412208/"
+  },
+  {
+   "titulo": "São Paulo: a maior cidade do Brasil tem um bairro só de balsa #BrasilNoMapa #SãoPaulo #brasil🇧🇷",
+   "quando": "2026-11-24T05:43:07+0000",
+   "views": 1,
+   "segundos": 150,
+   "link": "https://www.facebook.com/reel/29395186886775611/"
+  }
+ ],
+ "pagina": {
+  "name": "Brasil No Mapa",
+  "followers_count": 2,
+  "fan_count": 2
+ },
+ "instagram_conta": {
+  "username": "brasilnomapaofc",
+  "followers_count": 68,
+  "media_count": 44
+ }
 }

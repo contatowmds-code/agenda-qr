@@ -1,15 +1,51 @@
 {
- "conferido": "2026-12-03T22:56:57+00:00",
+ "conferido": "2026-12-04T01:45:38+00:00",
  "reels": [
+  {
+   "id": "18098353958677156",
+   "quando": "2026-12-04T01:40:27+0000",
+   "legenda": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Manfrinópolis #Paraná #História",
+   "link": "https://www.instagram.com/reel/Dggi1bVRfj_/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18139671604670176",
+   "quando": "2026-12-04T01:01:29+0000",
+   "legenda": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Prudentópolis #Paraná #Cachoeira",
+   "link": "https://www.instagram.com/reel/DggeYENs425/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18050199698833529",
+   "quando": "2026-12-04T00:18:57+0000",
+   "legenda": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #PinhalDeSãoBento #Paraná #História",
+   "link": "https://www.instagram.com/reel/DggZh5VhP_l/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
+  {
+   "id": "17894946465456264",
+   "quando": "2026-12-03T23:38:47+0000",
+   "legenda": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #PontaGrossa #Paraná #Lenda",
+   "link": "https://www.instagram.com/reel/DggU9H2swO6/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18031663001700611",
    "quando": "2026-12-03T21:45:55+0000",
    "legenda": "Medianeira (PR): 19 milhões de litros de leite por ano #Medianeira #Paraná #curiosidade",
    "link": "https://www.instagram.com/reel/DggH_KNMRHj/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 7,
+   "comentarios": 0
   },
   {
    "id": "18055415756819090",
@@ -17,8 +53,13 @@
    "legenda": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #SãoPedroDoParaná #Paraná #curiosidade",
    "link": "https://www.instagram.com/reel/DggDMzBqd2k/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Quero para paraupebas"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18419144839085368",
@@ -26,7 +67,7 @@
    "legenda": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #CampoMourão #Paraná #curiosidade",
    "link": "https://www.instagram.com/reel/Dgf-9Gwhl4H/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Faz ampére Paraná"
@@ -50,7 +91,12 @@
    "link": "https://www.instagram.com/reel/Dgf2ciPBNJ5/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "Porque parou de mostrar os municípios vizinhos ?"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18032925884699069",
@@ -67,8 +113,8 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
+   "curtidas": 8,
+   "comentarios": 4,
    "comentarios_top": [
     "Faz Moreira Sales"
    ],
@@ -423,58 +469,620 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18166062118545067",
-   "quando": "2026-11-27T01:56:01+0000",
-   "legenda": "Paranavaí: a cidade da poesia tem festival desde 1966 #ParanaenseNoMapa #Paranavaí #Paraná",
-   "link": "https://www.instagram.com/reel/DgOjAW6PI0h/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Andirá Paraná"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18132714856807059",
-   "quando": "2026-11-27T01:24:13+0000",
-   "legenda": "Guaporema: o nome vem de um índio que remava? Duas versões! #ParanaenseNoMapa #Guaporema #Paraná",
-   "link": "https://www.instagram.com/reel/DgOfYB1z2Hr/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Cruzmaltina",
-    "Andirá"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18487832947119940",
-   "quando": "2026-11-27T00:40:57+0000",
-   "legenda": "São Manoel: 265 mil galinhas criadas em cidade pequena! #ParanaenseNoMapa #SãoManoelDoParaná #Paraná",
-   "link": "https://www.instagram.com/reel/DgOaYOcB-t-/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Andirá"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18430886899159367",
-   "quando": "2026-11-27T00:12:33+0000",
-   "legenda": "Francisco Beltrão: posseiros tomaram a cidade em 1957! #ParanaenseNoMapa #FranciscoBeltrão #Paraná",
-   "link": "https://www.instagram.com/reel/DgOXKkxByuB/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1
   }
- ]
+ ],
+ "youtube": [
+  {
+   "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Shorts",
+   "quando": "2026-12-04T01:38:04Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vvlOGUPAzMk"
+  },
+  {
+   "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
+   "quando": "2026-12-04T00:57:44Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/V0YtGSGEyVE"
+  },
+  {
+   "titulo": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #Shorts",
+   "quando": "2026-12-04T00:16:29Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/-u07sAqGTdQ"
+  },
+  {
+   "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #Shorts",
+   "quando": "2026-12-03T23:35:56Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JILsJ2WehaI"
+  },
+  {
+   "titulo": "Medianeira (PR): 19 milhões de litros de leite por ano #Shorts",
+   "quando": "2026-12-03T21:44:00Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/uJD5mBrGAWI"
+  },
+  {
+   "titulo": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #Shorts",
+   "quando": "2026-12-03T21:02:19Z",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/oMOtBjgf658"
+  },
+  {
+   "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #Shorts",
+   "quando": "2026-12-03T20:25:04Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TM4A2lfB328"
+  },
+  {
+   "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #Shorts",
+   "quando": "2026-12-03T19:52:44Z",
+   "views": 6,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/ZlMBiGetqLw"
+  },
+  {
+   "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Shorts",
+   "quando": "2026-12-03T19:10:57Z",
+   "views": 21,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/h2Y5fIYwDk8"
+  },
+  {
+   "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Shorts",
+   "quando": "2026-12-03T18:33:49Z",
+   "views": 16,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/NWVMJAd7c2I"
+  },
+  {
+   "titulo": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Shorts",
+   "quando": "2026-12-03T18:00:43Z",
+   "views": 181,
+   "curtidas": 0,
+   "comentarios": 3,
+   "link": "https://youtu.be/JtvCW2pPDJ4"
+  },
+  {
+   "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #Shorts",
+   "quando": "2026-12-03T17:20:03Z",
+   "views": 10,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/5dyKzJFEIcc"
+  },
+  {
+   "titulo": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Shorts",
+   "quando": "2026-12-03T16:40:29Z",
+   "views": 13,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/8a9iFnYtXnY"
+  },
+  {
+   "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #Shorts",
+   "quando": "2026-12-03T16:02:36Z",
+   "views": 114,
+   "curtidas": 3,
+   "comentarios": 3,
+   "link": "https://youtu.be/GipQNO4JP8s"
+  },
+  {
+   "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #Shorts",
+   "quando": "2026-12-03T11:44:06Z",
+   "views": 78,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/ruC7eITtEdQ"
+  },
+  {
+   "titulo": "Marechal Cândido Rondon: uma cidade típica germânica! #Shorts",
+   "quando": "2026-11-29T20:09:35Z",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/QQk2L-qVafM"
+  },
+  {
+   "titulo": "Rancho Alegre D'Oeste: ranchos alegres e causos de onça! #Shorts",
+   "quando": "2026-11-29T13:50:17Z",
+   "views": 40,
+   "curtidas": 5,
+   "comentarios": 1,
+   "link": "https://youtu.be/zL6ctmFIYVc"
+  },
+  {
+   "titulo": "Irati: a cidade nasceu da fuga da guerra! #Shorts",
+   "quando": "2026-11-29T08:42:27Z",
+   "views": 10,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/suFLBnfT6rY"
+  },
+  {
+   "titulo": "Inajá tem nome de palmeira! #Shorts",
+   "quando": "2026-11-29T02:39:51Z",
+   "views": 53,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/hqL1hxeHq7I"
+  },
+  {
+   "titulo": "Rolândia: o nome vem de um herói medieval! #Shorts",
+   "quando": "2026-11-28T23:09:02Z",
+   "views": 9,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/XdixwGhZ7QM"
+  },
+  {
+   "titulo": "Nova Aliança do Ivaí  a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
+   "quando": "2026-11-28T23:00:04Z",
+   "views": 41,
+   "curtidas": 2,
+   "comentarios": 1,
+   "link": "https://youtu.be/QMv3D90pq5o"
+  },
+  {
+   "titulo": "Pinhais  a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
+   "quando": "2026-11-28T21:00:20Z",
+   "views": 67,
+   "curtidas": 2,
+   "comentarios": 1,
+   "link": "https://youtu.be/BKF-zcU16Mk"
+  },
+  {
+   "titulo": "Andirá, em tupi, quer dizer morcego! #Shorts",
+   "quando": "2026-11-28T17:31:13Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/IkwmZxQyhxs"
+  },
+  {
+   "titulo": "Marilândia do Sul tem um castelo escondido na mata! #Shorts",
+   "quando": "2026-11-28T13:56:39Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/iVYzFrB-Duk"
+  },
+  {
+   "titulo": "Terra Boa honra o nome: a terra fértil batizou a cidade! #Shorts",
+   "quando": "2026-11-28T10:22:02Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/esWNXw_swNY"
+  },
+  {
+   "titulo": "Almirante Tamandaré  cresceu 8 vezes #ParanaenseNoMapa #AlmiranteTamandaré #Paraná",
+   "quando": "2026-11-28T09:00:02Z",
+   "views": 581,
+   "curtidas": 21,
+   "comentarios": 3,
+   "link": "https://youtu.be/0sP3UzJtNkY"
+  },
+  {
+   "titulo": "Santo Antônio do Caiuá nasceu no meio da mata! #Shorts",
+   "quando": "2026-11-28T07:05:05Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vfcHvYplsdo"
+  },
+  {
+   "titulo": "Castro: Capital Nacional do Leite e já foi capital do Paraná! #Shorts",
+   "quando": "2026-11-28T03:36:43Z",
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/zND0CqwmXLM"
+  },
+  {
+   "titulo": "Boa Esperança do Iguaçu já foi Lajeado dos Micos! #Shorts",
+   "quando": "2026-11-28T00:18:30Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/65Lk99GXqzU"
+  },
+  {
+   "titulo": "Santa Inês  a 3ª menor cidade do Paraná em gente #ParanaenseNoMapa #SantaInês #Paraná",
+   "quando": "2026-11-27T23:00:05Z",
+   "views": 150,
+   "curtidas": 5,
+   "comentarios": 2,
+   "link": "https://youtu.be/ngCsDc4TB4Q"
+  },
+  {
+   "titulo": "Telêmaco Borba: a Capital do Papel tem bonde aéreo! #Shorts",
+   "quando": "2026-11-27T21:03:12Z",
+   "views": 10,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mWgfQKWW1B0"
+  },
+  {
+   "titulo": "Arapongas  Capital Moveleira Nacional #ParanaenseNoMapa #Arapongas #Paraná",
+   "quando": "2026-11-27T21:00:20Z",
+   "views": 459,
+   "curtidas": 17,
+   "comentarios": 9,
+   "link": "https://youtu.be/hQF25fMBMgM"
+  },
+  {
+   "titulo": "Mirador: a ponte que falta e o rio que ganhou 220 mil peixes #Shorts",
+   "quando": "2026-11-27T20:32:43Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/q4fcw38eyLs"
+  },
+  {
+   "titulo": "Pato Branco tem nome de rio, não de bicho! #Shorts",
+   "quando": "2026-11-27T20:08:54Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/YXllrq1wZ-M"
+  },
+  {
+   "titulo": "Paranapoema: o nome junta três rios! #Shorts",
+   "quando": "2026-11-27T18:52:41Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/BJmMJOSU1RY"
+  },
+  {
+   "titulo": "Iracema do Oeste quer dizer lábios de mel! #Shorts",
+   "quando": "2026-11-27T15:55:19Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/jPxL_k8ym2Y"
+  },
+  {
+   "titulo": "Esperança Nova  a 4ª menor cidade do Paraná #ParanaenseNoMapa #EsperançaNova #Paraná",
+   "quando": "2026-11-27T15:00:27Z",
+   "views": 61,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/bbxHa7eXzqI"
+  },
+  {
+   "titulo": "Cianorte: o café quebrou, e ela virou a Capital do Vestuário #Shorts",
+   "quando": "2026-11-27T11:55:32Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3GfIRSc19Wc"
+  },
+  {
+   "titulo": "Piraquara  as águas que abastecem Curitiba #ParanaenseNoMapa #Piraquara #Paraná",
+   "quando": "2026-11-27T09:00:19Z",
+   "views": 140,
+   "curtidas": 5,
+   "comentarios": 1,
+   "link": "https://youtu.be/D4KdI78zFfA"
+  },
+  {
+   "titulo": "Paranavaí: a cidade da poesia tem festival desde 1966 #Shorts",
+   "quando": "2026-11-27T08:57:05Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/P6xBUvUvVA4"
+  }
+ ],
+ "facebook": [
+  {
+   "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Manfrinópolis #Paraná #História",
+   "quando": "2026-12-04T01:40:34+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1517151413622308/"
+  },
+  {
+   "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Prudentópolis #Paraná #Cachoeira",
+   "quando": "2026-12-04T01:01:20+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1673662707540867/"
+  },
+  {
+   "titulo": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #PinhalDeSãoBento #Paraná #História",
+   "quando": "2026-12-04T00:19:05+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1452969956475318/"
+  },
+  {
+   "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #PontaGrossa #Paraná #Lenda",
+   "quando": "2026-12-03T23:38:55+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1711287530704884/"
+  },
+  {
+   "titulo": "Medianeira (PR): 19 milhões de litros de leite por ano #Medianeira #Paraná #curiosidade",
+   "quando": "2026-12-03T21:46:03+0000",
+   "views": 1,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/30271780415756799/"
+  },
+  {
+   "titulo": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #SãoPedroDoParaná #Paraná #curiosidade",
+   "quando": "2026-12-03T21:03:59+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1703029247879229/"
+  },
+  {
+   "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #CampoMourão #Paraná #curiosidade",
+   "quando": "2026-12-03T20:26:43+0000",
+   "views": 1,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/2188053228475856/"
+  },
+  {
+   "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #AriranhadoIvaí #Paraná #curiosidade",
+   "quando": "2026-12-03T19:54:14+0000",
+   "views": 1,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1181420907942314/"
+  },
+  {
+   "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Cambé #Paraná #história",
+   "quando": "2026-12-03T19:12:22+0000",
+   "views": 2,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1207916028462844/"
+  },
+  {
+   "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Iguatu #Paraná #curiosidade",
+   "quando": "2026-12-03T18:35:20+0000",
+   "views": 91,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/994705796631525/"
+  },
+  {
+   "titulo": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
+   "quando": "2026-12-03T18:02:09+0000",
+   "views": 201,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1246015007787194/"
+  },
+  {
+   "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
+   "quando": "2026-12-03T17:21:34+0000",
+   "views": 175,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/4543434245985012/"
+  },
+  {
+   "titulo": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Flórida #Paraná #história",
+   "quando": "2026-12-03T16:42:21+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1148116918026761/"
+  },
+  {
+   "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #UniãoDaVitória #Paraná #história",
+   "quando": "2026-12-03T16:04:23+0000",
+   "views": 1,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/2844655689326922/"
+  },
+  {
+   "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #ParanaenseNoMapa #Cafeara #Paraná",
+   "quando": "2026-12-03T11:47:02+0000",
+   "views": 1,
+   "segundos": 118,
+   "link": "https://www.facebook.com/reel/2425224914891579/"
+  },
+  {
+   "titulo": "Marechal Cândido Rondon: uma cidade típica germânica! #ParanaenseNoMapa #MarechalCândidoRondon #Paraná",
+   "quando": "2026-11-29T20:12:43+0000",
+   "views": 1,
+   "segundos": 191,
+   "link": "https://www.facebook.com/reel/1683943543462568/"
+  },
+  {
+   "titulo": "Rancho Alegre D'Oeste: ranchos alegres e causos de onça! #ParanaenseNoMapa #RanchoAlegreDOeste #Paraná",
+   "quando": "2026-11-29T13:53:26+0000",
+   "views": 1,
+   "segundos": 124,
+   "link": "https://www.facebook.com/reel/1252601427729465/"
+  },
+  {
+   "titulo": "Irati: a cidade nasceu da fuga da guerra! #ParanaenseNoMapa #Irati #Paraná",
+   "quando": "2026-11-29T08:45:03+0000",
+   "views": 2,
+   "segundos": 192,
+   "link": "https://www.facebook.com/reel/1174884945070657/"
+  },
+  {
+   "titulo": "Inajá tem nome de palmeira! #ParanaenseNoMapa #Inajá #Paraná",
+   "quando": "2026-11-29T02:42:45+0000",
+   "views": 1,
+   "segundos": 120,
+   "link": "https://www.facebook.com/reel/2181242262784059/"
+  },
+  {
+   "titulo": "Rolândia: o nome vem de um herói medieval! #ParanaenseNoMapa #Rolândia #Paraná",
+   "quando": "2026-11-28T23:14:08+0000",
+   "views": 1,
+   "segundos": 193,
+   "link": "https://www.facebook.com/reel/4854973808163455/"
+  },
+  {
+   "titulo": "Nova Aliança do Ivaí_ a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
+   "quando": "2026-11-28T23:06:38+0000",
+   "views": 1,
+   "segundos": 131,
+   "link": "https://www.facebook.com/reel/1109971592040756/"
+  },
+  {
+   "titulo": "Pinhais_ a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
+   "quando": "2026-11-28T21:05:57+0000",
+   "views": 2,
+   "segundos": 127,
+   "link": "https://www.facebook.com/reel/1396934265664959/"
+  },
+  {
+   "titulo": "Andirá, em tupi, quer dizer morcego! #ParanaenseNoMapa #Andirá #Paraná",
+   "quando": "2026-11-28T17:35:02+0000",
+   "views": 1,
+   "segundos": 209,
+   "link": "https://www.facebook.com/reel/2203235500262848/"
+  },
+  {
+   "titulo": "Jardim Olinda_ a 2ª menor cidade do Paraná em gente #ParanaenseNoMapa #JardimOlinda #Paraná",
+   "quando": "2026-11-28T15:05:03+0000",
+   "views": 201,
+   "segundos": 125,
+   "link": "https://www.facebook.com/reel/1148562691241854/"
+  },
+  {
+   "titulo": "Marilândia do Sul tem um castelo escondido na mata! #ParanaenseNoMapa #MarilândiaDoSul #Paraná",
+   "quando": "2026-11-28T14:01:28+0000",
+   "views": 0,
+   "segundos": 206,
+   "link": "https://www.facebook.com/reel/1560861196092625/"
+  },
+  {
+   "titulo": "Terra Boa honra o nome: a terra fértil batizou a cidade! #ParanaenseNoMapa #TerraBoa #Paraná",
+   "quando": "2026-11-28T10:25:04+0000",
+   "views": 0,
+   "segundos": 209,
+   "link": "https://www.facebook.com/reel/1376489577783483/"
+  },
+  {
+   "titulo": "Almirante Tamandaré_ cresceu 8 vezes #ParanaenseNoMapa #AlmiranteTamandaré #Paraná",
+   "quando": "2026-11-28T09:04:12+0000",
+   "views": 2,
+   "segundos": 134,
+   "link": "https://www.facebook.com/reel/1609340297621972/"
+  },
+  {
+   "titulo": "Santo Antônio do Caiuá nasceu no meio da mata! #ParanaenseNoMapa #SantoAntônioDoCaiuá #Paraná",
+   "quando": "2026-11-28T07:08:28+0000",
+   "views": 1,
+   "segundos": 207,
+   "link": "https://www.facebook.com/reel/1873767230533051/"
+  },
+  {
+   "titulo": "Castro: Capital Nacional do Leite e já foi capital do Paraná! #ParanaenseNoMapa #Castro #Paraná",
+   "quando": "2026-11-28T03:40:02+0000",
+   "views": 0,
+   "segundos": 206,
+   "link": "https://www.facebook.com/reel/4707351142923584/"
+  },
+  {
+   "titulo": "Boa Esperança do Iguaçu já foi Lajeado dos Micos! #ParanaenseNoMapa #BoaEsperançaDoIguaçu #Paraná",
+   "quando": "2026-11-28T00:22:47+0000",
+   "views": 0,
+   "segundos": 200,
+   "link": "https://www.facebook.com/reel/3952868524855419/"
+  },
+  {
+   "titulo": "Santa Inês_ a 3ª menor cidade do Paraná em gente #ParanaenseNoMapa #SantaInês #Paraná",
+   "quando": "2026-11-27T23:02:18+0000",
+   "views": 2,
+   "segundos": 131,
+   "link": "https://www.facebook.com/reel/2665095767250403/"
+  },
+  {
+   "titulo": "Telêmaco Borba: a Capital do Papel tem bonde aéreo! #ParanaenseNoMapa #TelêmacoBorba #Paraná",
+   "quando": "2026-11-27T21:05:03+0000",
+   "views": 0,
+   "segundos": 205,
+   "link": "https://www.facebook.com/reel/1163142482794139/"
+  },
+  {
+   "titulo": "Arapongas_ Capital Moveleira Nacional #ParanaenseNoMapa #Arapongas #Paraná",
+   "quando": "2026-11-27T21:01:31+0000",
+   "views": 1,
+   "segundos": 145,
+   "link": "https://www.facebook.com/reel/1139840968666275/"
+  },
+  {
+   "titulo": "Mirador: a ponte que falta e o rio que ganhou 220 mil peixes #ParanaenseNoMapa #Mirador #Paraná",
+   "quando": "2026-11-27T20:35:17+0000",
+   "views": 0,
+   "segundos": 223,
+   "link": "https://www.facebook.com/reel/1137827825697847/"
+  },
+  {
+   "titulo": "Cianorte: o café quebrou, e ela virou a Capital do Vestuário #ParanaenseNoMapa #Cianorte #Paraná",
+   "quando": "2026-11-27T20:17:34+0000",
+   "views": 0,
+   "segundos": 219,
+   "link": "https://www.facebook.com/reel/1719684999811109/"
+  },
+  {
+   "titulo": "Pato Branco tem nome de rio, não de bicho! #ParanaenseNoMapa #PatoBranco #Paraná",
+   "quando": "2026-11-27T20:11:56+0000",
+   "views": 0,
+   "segundos": 223,
+   "link": "https://www.facebook.com/reel/3435745696814073/"
+  },
+  {
+   "titulo": "Paranapoema: o nome junta três rios! #ParanaenseNoMapa #Paranapoema #Paraná",
+   "quando": "2026-11-27T18:55:14+0000",
+   "views": 1,
+   "segundos": 205,
+   "link": "https://www.facebook.com/reel/2068314670537886/"
+  },
+  {
+   "titulo": "Iracema do Oeste quer dizer lábios de mel! #ParanaenseNoMapa #IracemaDoOeste #Paraná",
+   "quando": "2026-11-27T15:57:45+0000",
+   "views": 0,
+   "segundos": 216,
+   "link": "https://www.facebook.com/reel/1941801147185635/"
+  },
+  {
+   "titulo": "Esperança Nova_ a 4ª menor cidade do Paraná #ParanaenseNoMapa #EsperançaNova #Paraná",
+   "quando": "2026-11-27T15:00:33+0000",
+   "views": 3,
+   "segundos": 132,
+   "link": "https://www.facebook.com/reel/1860820518291698/"
+  },
+  {
+   "titulo": "Piraquara_ as águas que abastecem Curitiba #ParanaenseNoMapa #Piraquara #Paraná",
+   "quando": "2026-11-27T09:59:16+0000",
+   "views": 10,
+   "segundos": 139,
+   "link": "https://www.facebook.com/reel/1173058528740605/"
+  }
+ ],
+ "pagina": {
+  "name": "Paranaense No Mapa",
+  "followers_count": 12,
+  "fan_count": 12
+ },
+ "instagram_conta": {
+  "username": "paranaensenomapa",
+  "followers_count": 127,
+  "media_count": 70
+ }
 }
