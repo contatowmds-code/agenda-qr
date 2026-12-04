@@ -2244,6 +2244,9 @@
   "sha256": "5dbc3f088e15308b94f31b186c2c0f4aa1af304bc2a0b2be7273008364596bc3",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4119905-v4.mp4",
   "gh_asset": 830919630,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 04:30 (cota de envios do app; tenta de novo nessa hora)"
+  }
  }
 ]
