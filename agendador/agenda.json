@@ -1425,7 +1425,10 @@
   "sha256": "fa53cda4b981544c223d024a1b481cd63a75f3f94d4d5e7439caad39e5865f9a",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5108105.mp4",
   "gh_asset": 830230068,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:23695398237'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Vid"
+  }
  },
  {
   "id": "mapa-rs 4304630 Capão da Canoa (RS): da vila de pescadores à",
