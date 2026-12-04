@@ -2634,5 +2634,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5101837-v2.mp4",
   "gh_asset": 834221186,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1715507-v2 Oliveira de Fátima (TO): só 1164 morad",
+  "arquivo": "videos/mapa-norte-1715507-v2.mp4",
+  "legenda": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #NorteNoMapa #OliveiraDeFátima #Tocantins",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T21:58:00-03:00",
+  "drive_id": "1ewnpiSPd7n3lWOWbeKS3V7cf022K0kOp",
+  "tamanho": 181769476,
+  "ia": true,
+  "sha256": "21f86086787408a44f08934dcc3cf760797a978ce0969ee0db20d5745cae92e5"
  }
 ]
