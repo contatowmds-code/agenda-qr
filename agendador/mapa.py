@@ -480,7 +480,7 @@ def buffer_confirma(pid):
     """'tiktok:buffer:<id>' quando o Buffer marca o post como enviado; None enquanto espera ou se deu erro. Consulta no máximo a cada 5 min."""
     _, n, post, org, canal, t0 = (str(pid).split(":") + ["", "", "", "0"])[:6]
     c = _bcache(); visto = c.setdefault("visto", {})
-    if time.time() - int(t0 or 0) < 240 or time.time() - visto.get(post, 0) < 300: return None
+    if time.time() - int(t0 or 0) < 600 or time.time() - visto.get(post, 0) < 300: return None
     visto[post] = time.time(); _bcache(c)
     k = dict(_bchaves()).get(int(n))
     if not k: return None
@@ -488,9 +488,13 @@ def buffer_confirma(pid):
     # MENOS CONSULTAS (04/12/2026): o Buffer respondia "Too many requests" e, com isso, o TikTok dos vídeos novos era pulado. A lista de cada canal
     # (enviados / com erro) é pedida 1 vez a cada 5 min e serve para todos os posts daquele canal, em vez de 2 consultas por post.
     listas = c.setdefault("listas", {})
+    # COTA DO BUFFER GRÁTIS (conferido em 04/12/2026 na ajuda do Buffer): cada chave tem 100 chamadas a cada 15 min, perto de 100 a 250 por dia
+    # e 3.000 a cada 30 dias. Cada vídeo postado já gasta 1. Por isso a conferência é por CANAL e rara: a lista de enviados a cada 3 h, e a lista
+    # de erros só quando um post tem mais de 2 h e ainda não apareceu como enviado. Assim cada chave fica perto de 70 chamadas por dia.
     for st in ("sent", "error"):
+        if st == "error" and time.time() - int(t0 or 0) < 7200: continue
         ch_ = f"{canal}:{st}"; g = listas.get(ch_) or [0, []]
-        if time.time() - g[0] >= 890:
+        if time.time() - g[0] >= (10800 if st == "sent" else 21600):
             g = [time.time(), [(e.get("node") or {}).get("id") for e in (((_bq(k, q, {"o": org, "c": [canal], "s": [st]}).get("posts") or {}).get("edges")) or [])]]
             listas[ch_] = g; _bcache(c)
         for _id in g[1]:
