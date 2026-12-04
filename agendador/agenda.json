@@ -1888,7 +1888,10 @@
   "sha256": "819dcf6eab878143473445545df60e83f759ec7533cdf3d47b7b83eb3d310dae",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4315305.mp4",
   "gh_asset": 830687077,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 04/12 03:28 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mt 5103403-v4 Cuiabá (MT): a pedra que marca o meio da ",
