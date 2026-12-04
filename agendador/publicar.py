@@ -395,7 +395,13 @@ def confirmado(plat, it, pid):
             if idade < 25: print("  facebook (via Instagram): ainda não apareceu na Página; confiro de novo na próxima volta"); return None
             # RESERVA (dono, 03/12/2026): o Reel do Instagram não chegou à Página em 25 min -> o robô manda o Reel direto na Página, para o Facebook nunca ficar sem o vídeo.
             # Antes de mandar confere de novo pela legenda (ja_postado), para NÃO DUPLICAR. Depois de 6 h não manda mais (vídeo velho): só registra.
-            if idade > 360: print("  facebook (via Instagram): não chegou e o vídeo já tem mais de 6 h; só registro"); return "via-instagram: NAO CHEGOU na Pagina"
+            if idade > 2880: print("  facebook (via Instagram): não chegou e o vídeo já tem mais de 2 dias; só registro"); return "via-instagram: NAO CHEGOU na Pagina"
+            # UM DE CADA VEZ (04/12/2026): se a Página recebeu Reel há menos de 20 min, espera a próxima volta, para os atrasados não saírem todos colados.
+            try:
+                u = requests.get(f"{GRAPH}/{d['fb_page_id']}/video_reels", params={"fields": "created_time", "limit": 1, "access_token": d["fb_token"]}, timeout=60).json().get("data", [])
+                if u and (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(u[0]["created_time"].replace("+0000", "+00:00"))).total_seconds() < 1200:
+                    print("  facebook (via Instagram): a Página recebeu Reel há menos de 20 min; mando este na próxima volta"); return None
+            except Exception: pass
             print("  facebook (via Instagram): NÃO apareceu na Página em 25 min; mando o Reel direto na Página (sem duplicar)")
             try:
                 novo = mapa.facebook(it, d, arquivo(it), direto=True)
@@ -484,6 +490,17 @@ def limpar_videos(it):
             if g("push", "-q", "origin", "HEAD:videos").returncode == 0: print("  arquivos do vídeo apagados da branch videos"); return
             time.sleep(1.5 + random.random() * 2)
     except Exception as e: print("  (aviso: não consegui apagar da branch videos:", str(e)[:80] + ")")
+
+_FB_CEDO = {}
+def fb_cruzado_cedo(it):
+    """FACEBOOK NÃO ESPERA O YOUTUBE (dono, 04/12/2026: "Brasil não postou no Facebook", "Paulista também"). Antes, a conferência de que o Reel do Instagram chegou
+    à Página só rodava quando o vídeo estava completo nas 4 redes; com o YouTube em espera isso passava de 6 h e o Reel direto nunca era mandado.
+    Agora, 25 min depois do horário, o robô confere e, se não chegou, manda direto na Página, mesmo com outra rede pendente."""
+    try:
+        if (it.get("feito") or {}).get("facebook") != "via-instagram" or completo(it): return
+        if time.time() - _FB_CEDO.get(it["id"], 0) < 600: return
+        _FB_CEDO[it["id"]] = time.time(); confirmado("facebook", it, "via-instagram")
+    except Exception as e: print("  facebook cedo:", str(e)[:120])
 
 def conferir_e_arquivar(it):
     """Se todas as redes do item têm post, CONFIRMA cada uma e então arquiva. Devolve True se arquivou."""
@@ -650,6 +667,7 @@ def main():
                 if junto and plat == "youtube": print("  seguro as outras redes: este vídeo sai nas 4 juntas quando o YouTube liberar"); mudou = True; break
             mudou = True
         if not DRY and completo(it): conferir_e_arquivar(it)
+        elif not DRY: fb_cruzado_cedo(it)
     if mudou and not DRY and not os.environ.get("GITHUB_ACTIONS"): AGENDA.write_text(json.dumps(ag, ensure_ascii=False, indent=1), encoding="utf-8")
     print("pronto.")
 
