@@ -2922,7 +2922,10 @@
   "sha256": "18c0219911093ca6ba864f17de853ada387fb5552abe97fbd2f786e35fa49110",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3517604.mp4",
   "gh_asset": 834694842,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+  }
  },
  {
   "id": "mapa-br 2707008 Pindoba (AL): a menor das 102 cidades de Ala",
