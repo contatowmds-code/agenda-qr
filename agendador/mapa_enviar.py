@@ -57,8 +57,9 @@ if cmd == "reservar":
         sys.path.insert(0, str(AQUI)); import horarios as _h
         # HORÁRIOS DE PICO (dono, 04/12/2026, 14h16): só se produz se ainda houver horário livre hoje ou amanhã; além disso o vídeo só ficaria parado na fila.
         _n = _h.vagas_ate_amanha(c_ if c_.startswith("mapa-") else "mapa-" + c_.lower(), ler("agenda.json") + ler("publicados.json"))
-        if _n <= 0:
-            print("LIMITE DO DIA: este perfil já tem vídeo marcado em todos os horários de hoje e de amanhã, e o dono mandou postar NO MÁXIMO 6 por dia em cada perfil, nos horários de pico. Não reserve nem produza mais cidade deste perfil agora; volte mais tarde. (Cada vídeo novo sai no próximo horário de pico livre.)"); sys.exit(7)
+        # TRAVA REMOVIDA (dono, 04/12/2026, 23h44: "remover isso"): a reserva nunca mais é recusada por limite do dia. A produção segue;
+        # a postagem continua em no máximo 6 por dia por perfil, e o vídeo que não couber sai no primeiro horário de pico livre dos dias seguintes.
+        if _n <= 0: print("AVISO: hoje e amanhã já estão cheios neste perfil (6 por dia). Pode reservar e produzir: o vídeo sai no primeiro horário de pico livre dos dias seguintes.")
     except SystemExit: raise
     except Exception as _e: print("aviso: não consegui conferir o limite do dia:", _e)
     # LIMPEZA (04/12/2026): a sessão às vezes passa a saída inteira do fila.py (várias linhas, com o bloco de regras entre parênteses). Fica só a linha da cidade.
