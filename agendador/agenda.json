@@ -3070,7 +3070,10 @@
   "drive_id": "10YmeeAXGo4J0XSDJ6cW7AGe7HfgDYn48",
   "tamanho": 138659120,
   "ia": true,
-  "sha256": "f67b46ee48ac2b405ad8106737a94ca8381270c531dfdfd73d757307f506c1cc"
+  "sha256": "f67b46ee48ac2b405ad8106737a94ca8381270c531dfdfd73d757307f506c1cc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4202008.mp4",
+  "gh_asset": 834812475,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4310900 Jacutinga (RS): a casa que virou cenário de ",
