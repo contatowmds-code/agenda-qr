@@ -2858,5 +2858,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1302553.mp4",
   "gh_asset": 834614290,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3517604 Guapiara (SP): de cada 2 reais da lavoura, 1",
+  "arquivo": "videos/mapa-sp-3517604.mp4",
+  "legenda": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Guapiara #SãoPaulo #tomate",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-04T22:35:00-03:00",
+  "drive_id": "1KAS48zTb609kkIDBQSOyLhnWCmd7yORT",
+  "tamanho": 199754441,
+  "ia": true,
+  "sha256": "18c0219911093ca6ba864f17de853ada387fb5552abe97fbd2f786e35fa49110"
  }
 ]
