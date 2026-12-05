@@ -3034,5 +3034,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5101258.mp4",
   "gh_asset": 834746963,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1709500 Gurupi (TO): nasceu de garimpo de cristal",
+  "arquivo": "videos/mapa-norte-1709500.mp4",
+  "legenda": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T13:30:00-03:00",
+  "drive_id": "1dkS9I9OOT0n7mfVXSKg45jgT_F7-Qy4H",
+  "tamanho": 202537465,
+  "ia": true,
+  "sha256": "92136bbefb3a4033e1529925984e8f4d5fb48c4a311ae3299bb2ebb5dafd0f49"
  }
 ]
