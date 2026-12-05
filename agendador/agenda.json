@@ -2910,7 +2910,10 @@
   "drive_id": "1a--sQCJpwQCYZWcMHOs3e6eySePuX3T-",
   "tamanho": 134692747,
   "ia": true,
-  "sha256": "6746c03138a9ba16288c1eeabf68733d608b41bade0e6e033cfc5a17e106ee41"
+  "sha256": "6746c03138a9ba16288c1eeabf68733d608b41bade0e6e033cfc5a17e106ee41",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2707008.mp4",
+  "gh_asset": 834695457,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3162922 São Joaquim de Bicas (MG): mulheres armadas ",
