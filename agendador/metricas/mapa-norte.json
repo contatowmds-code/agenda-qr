@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-05T11:13:01+00:00",
+ "conferido": "2026-12-05T13:43:58+00:00",
  "reels": [
+  {
+   "id": "18132668048315337",
+   "quando": "2026-12-05T13:32:21+0000",
+   "legenda": "Cutias (AP): o 3º maior rebanho de búfalos do país #NorteNoMapa #Cutias #Amapá",
+   "link": "https://www.instagram.com/reel/DgkZF9GhQRT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17958904266275921",
    "quando": "2026-12-05T10:33:19+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgkEpbdNmJB/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18035928326912573",
@@ -71,7 +80,7 @@
    "legenda": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
    "link": "https://www.instagram.com/reel/DgipnaGzxLY/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -89,7 +98,7 @@
    "legenda": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Carmolândia #Tocantins #história",
    "link": "https://www.instagram.com/reel/DggKZwkpIuM/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1,
    "comentarios_top": [
     "Babaçulãndia Tocantins"
@@ -395,18 +404,17 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17916776958561490",
-   "quando": "2026-11-27T02:36:55+0000",
-   "legenda": "Ipueiras tem 18 bois pra cada morador e já mudou de lugar #NorteNoMapa #Ipueiras #Tocantins",
-   "link": "https://www.instagram.com/reel/DgOnqd-NlVA/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #Shorts",
+   "quando": "2026-12-05T13:30:40Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Sl7yumpcAg0"
+  },
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #Shorts",
    "quando": "2026-12-05T10:31:03Z",
@@ -426,7 +434,7 @@
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 85,
+   "views": 132,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/vFPrUXOvnMI"
@@ -442,7 +450,7 @@
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #Shorts",
    "quando": "2026-12-04T23:20:54Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cSuSUyPNSK0"
@@ -466,8 +474,8 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 202,
-   "curtidas": 3,
+   "views": 203,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
   },
@@ -546,8 +554,8 @@
   {
    "titulo": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Shorts",
    "quando": "2026-12-03T13:34:30Z",
-   "views": 948,
-   "curtidas": 24,
+   "views": 961,
+   "curtidas": 26,
    "comentarios": 11,
    "link": "https://youtu.be/fslzT7L8aJQ"
   },
@@ -718,21 +726,13 @@
    "curtidas": 34,
    "comentarios": 12,
    "link": "https://youtu.be/dAW24hkBMkc"
-  },
-  {
-   "titulo": "Ipueiras tem 18 bois pra cada morador e já mudou de lugar #Shorts",
-   "quando": "2026-11-27T08:58:31Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/RaKj0cpNQWI"
   }
  ],
  "facebook": [
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
    "quando": "2026-12-05T10:56:47+0000",
-   "views": 9,
+   "views": 227,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1867086898222453/"
   },
@@ -1012,12 +1012,12 @@
  ],
  "pagina": {
   "name": "Norte No Mapa",
-  "followers_count": 6,
-  "fan_count": 6
+  "followers_count": 7,
+  "fan_count": 7
  },
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 18,
-  "media_count": 62
+  "media_count": 63
  }
 }

@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-05T11:13:01+00:00",
+ "conferido": "2026-12-05T13:43:58+00:00",
  "reels": [
+  {
+   "id": "18125391034948334",
+   "quando": "2026-12-05T13:08:22+0000",
+   "legenda": "Holambra (SP): o nome dela esconde três países! #Holambra #SãoPaulo #flores",
+   "link": "https://www.instagram.com/reel/DgkWY8MPi1U/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18049789178819537",
    "quando": "2026-12-05T10:06:59+0000",
    "legenda": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgkBomuirlg/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 6,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "O cara mais pede indicação e sugestão do que explica o vídeo 😂"
    ],
@@ -101,7 +110,7 @@
    "legenda": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #PaulistaNoMapa #TorreDePedra #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dghae9VI3Vp/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -436,20 +445,6 @@
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18107634128625072",
-   "quando": "2026-11-27T23:34:49+0000",
-   "legenda": "União Paulista_ a cidade fundada para unir as pessoas #PaulistaNoMapa #UniãoPaulista #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQ3s_NEpGO/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Primeiro comentário do vídeo pedindo Indaiatuba"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -464,15 +459,15 @@
   {
    "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #Shorts",
    "quando": "2026-12-05T00:25:25Z",
-   "views": 493,
-   "curtidas": 9,
+   "views": 507,
+   "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Ui5wEhq4l7c"
   },
   {
    "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Shorts",
    "quando": "2026-12-04T22:41:52Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/83EINHXYtXg"
@@ -496,7 +491,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 27,
+   "views": 28,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -504,7 +499,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #Shorts",
    "quando": "2026-12-04T13:05:59Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/nkh6QkArSVg"
@@ -536,7 +531,7 @@
   {
    "titulo": "Ribeirão dos Índios (SP): 60 anos pra virar cidade #Shorts",
    "quando": "2026-12-04T01:56:08Z",
-   "views": 381,
+   "views": 382,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1qOqRql-TPE"
@@ -552,7 +547,7 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 579,
+   "views": 599,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
@@ -568,7 +563,7 @@
   {
    "titulo": "Mesópolis (SP): já teve 7.500 moradores e hoje não chega a 2 mil #Shorts",
    "quando": "2026-12-03T23:28:56Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MX8zkiFeAzM"
@@ -576,7 +571,7 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 113,
+   "views": 118,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/Cp-Cnh90H-k"
@@ -584,7 +579,7 @@
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 50,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
@@ -600,9 +595,9 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 132,
+   "views": 138,
    "curtidas": 5,
-   "comentarios": 3,
+   "comentarios": 4,
    "link": "https://youtu.be/4AOKW_YIwLg"
   },
   {
@@ -760,7 +755,7 @@
   {
    "titulo": "Mauá  do Barão de Mauá à cidade das fábricas e do trem #PaulistaNoMapa #Mauá #SãoPaulo",
    "quando": "2026-11-27T23:00:07Z",
-   "views": 65,
+   "views": 66,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/js9oL_YY1Bg"
@@ -776,9 +771,16 @@
  ],
  "facebook": [
   {
+   "titulo": "Holambra (SP): o nome dela esconde três países! #Holambra #SãoPaulo #flores",
+   "quando": "2026-12-05T13:10:49+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1627054205839310/"
+  },
+  {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
    "quando": "2026-12-05T10:10:17+0000",
-   "views": 152,
+   "views": 221,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1170565392349487/"
   },
@@ -834,7 +836,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #PaulistaNoMapa #TorreDePedra #SãoPaulo",
    "quando": "2026-12-04T18:07:33+0000",
-   "views": 202,
+   "views": 203,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/4603227076611733/"
   },
@@ -869,7 +871,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 5259,
+   "views": 5261,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
@@ -1047,13 +1049,6 @@
    "views": 0,
    "segundos": 149,
    "link": "https://www.facebook.com/reel/2168008177123747/"
-  },
-  {
-   "titulo": "Mauá_ do Barão de Mauá à cidade das fábricas e do trem #PaulistaNoMapa #Mauá #SãoPaulo",
-   "quando": "2026-11-27T21:32:29+0000",
-   "views": 4,
-   "segundos": 156,
-   "link": "https://www.facebook.com/reel/1460515702940276/"
   }
  ],
  "pagina": {
@@ -1064,6 +1059,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 123,
-  "media_count": 68
+  "media_count": 69
  }
 }
