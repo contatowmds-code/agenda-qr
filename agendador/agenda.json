@@ -3228,5 +3228,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4201000.mp4",
   "gh_asset": 835299588,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4203006-v2 Caçador (SC): menos 14 graus em 1952 e a ",
+  "arquivo": "videos/mapa-sc-4203006-v2.mp4",
+  "legenda": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #CatarinenseNoMapa #Caçador #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T15:30:00-03:00",
+  "drive_id": "1iZ7lneCPFR9UJxKHlOF-9a_6TBoViyJc",
+  "tamanho": 135848865,
+  "ia": true,
+  "sha256": "f2ceb3880a0f53a9f6c1c7e0aa912664685cdd54c6458164b0846a34e958615e"
  }
 ]
