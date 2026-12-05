@@ -1,0 +1,26 @@
+AUDIO_MEDIDAS - Brasilia (DF) 5300108 - audio/mix_final.wav
+TODAS AS MEDIDAS ABAIXO: medido, NAO ouvido (nenhum trecho foi escutado; so analise automatica).
+
+Geracao: sfx_pro -> /home/user/arquivo-viral/mapa-mestre/sfx_pro; marca_sons.py (main.js falso com as 45 linhas '{ at:' de cenas.js; nums doce:6 doce:13 gosto:14 comeco:3 cresce:5 cresce:12 tombo:13; placas lago:1 comeco:7 tombo:1);
+python3 mix.py (audio/mix_v7.wav); sons.json (279 linhas, 719 efeitos, todos achados); sons.py -> audio/mix_pre.wav; guarda_fx.py -> audio/mix_final.wav.
+Densidade nas faixas 2D (so sons.json, sem contar os 94 automaticos do motor): 0-6,2 s = 7,7/s; 11-17,7 s = 9,9/s; 31,1-81 s = 12,1/s (alvo >= 4/s).
+
+(1) TRANSCRICAO x ROTEIRO (faster-whisper small, pt, no mix_final): roteiro 273 palavras, transcricao 248 (numeros saem em algarismos), similaridade 0,88.
+   Faltando/cortada/repetida: NENHUMA frase. Todas as 12 falas aparecem em ordem, uma vez cada.
+   Numeros conferem (48, 38, 28, 1959, 21, 1960, 140 mil, 2 milhoes 800 mil, 1987, 420): ok.
+   Diferencas so de reconhecimento/estilo (nao da voz): "Planaltina"->"Planautina", "Luziania" sem acento, "Claude"->"Cloud", "skill"->"as Q", "uns 140"->"um 140", "escolhe"->"escolha", "Central Park"->"Parque", "comenta MAPA"->"comenta a mapa", "e comenta"->"comenta". Marcar para conferir de ouvido: Claude e skill (nome proprio em ingles) e Planaltina.
+   Resultado: PASSA (medido, nao ouvido).
+
+(2) SILENCIO DA VOZ: voz.wav sem nenhum silencio > 0,4 s (analise a 20 ms, limiar -45 dB); maior intervalo palavra a palavra dentro de um bloco = 0,28 s. Nenhum > 1,0 s. A voz comeca em 0,02 s (primeira janela de 20 ms ja a -17 dB), <= 0,15 s.
+   Resultado: PASSA (medido, nao ouvido).
+
+(3) PICO E MISTURA: pico verdadeiro (ebur128 true peak) = -2,0 dBTP (pico de amostra -2,1 dBFS), limite -1 dBTP. Loudness integrada -20,1 LUFS, LRA 1,7 LU.
+   Trilha sozinha (stem) vs voz nos trechos com fala: 14,6 dB abaixo (>= 12). Efeitos (motor + sons.json) vs voz nos trechos com fala: 14,4 dB abaixo.
+   Janelas isoladas: em 100 ms o efeito passa de -6 dB da voz em 19 de 1450 janelas e o pior fica a -1,3 dB da voz (nunca acima na janela de 100/300 ms; em 50 ms o pior chega a +0,1 dB, em bordas de palavra onde a propria voz cai). Pontos para ouvir: ~6,05; 10,75; 39,15; 63,2; 67,5 s.
+   Resultado: PASSA (pico e 12 dB); efeito-vs-voz com ressalva nas bordas de palavra (medido, nao ouvido).
+
+(4) DURACAO: audio 88,099 s (ffprobe) x video 2643/30 = 88,100 s; diferenca 0,001 s (tol. 0,1 s).
+   Resultado: PASSA.
+
+FALHOU E FOI CORRIGIDO: o mix.py gerava 88,399 s (+0,3 s de cauda; diferenca 0,299 s, FALHAVA a medida 4). Corrigido no mix.py: corta em TOTAL (88,099 s) com fade de 0,15 s no fim; medida de novo = 88,099 s. O mix.py agora tambem grava audio/stem_voz.wav, stem_trilha.wav, stem_fx_motor.wav (usados nas medidas). Backup do mix.py antigo no scratchpad (mix.py.bak).
+Tambem corrigido: efeitos acima da voz em janelas curtas (pior +5,5 dB em 300 ms antes) -> guarda_fx.py limita os efeitos (motor + novos) a 9 dB abaixo da voz em janelas de 100 ms; depois disso o pior em 300 ms e -1,9 dB.
