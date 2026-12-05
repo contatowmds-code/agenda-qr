@@ -1,0 +1,16 @@
+PEIXE (TO) ep16 — conferência visual honesta (coordenadora NO). Olhei compara_cenas.jpg, compara_bc.jpg (novo em cima, BC embaixo) e folha do vídeo. Áudio MEDIDO, NÃO OUVIDO.
+Vídeo: 1080x1920, 30 fps, 89,10 s (2673 quadros), 134 MB. Capa no quadro 0 (1 quadro, motor do mapa), voz começa em 0,00 s com o absurdo do peixe das 4 lavadeiras. confere_estilo.py: ESTILO OK (estrutura).
+Cenas 2D: 53 (+7 do CTA do mapa), ~90% urbanas (cidade do alto, praça com igreja sem cruz, orla com quiosques, porto/balsa, usina Peixe Angical, frigorífico, avenida), 0 cenas de pasto; antes/depois: forte/porto 1776 x avenida atual; rua de terra 1895 x avenida/aéreo. Closes de rosto: 3.
+Retoques do diretor (a)-(e) aplicados e re-renderizados.
+ESTILO BC:
+(a) motor do mapa só em capa/hook/segue/divisa/cta: sim
+(b) CTA do mapa sobre o mundo 2D do vídeo: sim
+(c) todo quadro 2D cheio e com textura: sim (algumas cenas de usina e do peixe ainda mais lisas que o paredão do BC)
+(d) gente em ação dando vida, boneco-assunto ≤1 em cada 3: sim
+(e) luz quente: sim
+(f) pílula/placa inteiras, sem legenda em cima: sim (legenda do motor sobre a pílula "salva o vídeo" em 1 quadro; é o padrão do BC)
+(g) cenário explica cada frase e é tão rico quanto o do BC: sim, com ressalva: cidade menos densa que o paredão do BC; usina e forte genéricos (sem fonte de fachada)
+Defeitos que sobraram: usina:3 simétrica com muito céu; usina:6 reflexo laranja forte na água; construções genéricas (matriz sem cruz, prefeitura, forte, quiosques) por falta de fonte; passarela de vidro e ponte NÃO desenhadas (não confirmadas).
+ÁUDIO (medido, não ouvido; conf_audio.txt): (1) transcrição do MP4 x roteiro: similaridade 0,918; divergências são números ditos em dígito (366, 1776, 1895, 25, 500, 280), "jau do"→"jaudo" e 2 palavras SUSPEITAS na voz: "alferes"→"alperich" e "guarda"→"gada" (pode ser erro da transcrição ou da voz; sem ouvir não dá para afirmar); (2) voz começa em 0,00 s, nenhum silêncio >1,0 s; (3) true peak -1,8 dBTP, trilha ~18 dB abaixo da voz; (4) duração áudio = vídeo = 89,100 s.
+Fatos (tabela fato → fonte → ano): lenda do peixe com 4 lavadeiras → IBGE Histórico (biblioteca.ibge.gov.br/.../tocantins/peixe.pdf) tradição; 366 ilhas no Tropeço → Conexão Tocantins 2014 / Portal Amazônia (fonte única do ranking, dito "considerado"); forte c. 1776 com 25 praças → IBGE Histórico / Conexão Tocantins; cidade em 1895 → IBGE Formação Administrativa; Araguaçu, Figueirópolis e Jaú do Tocantins desmembrados → IBGE; usina de quase 500 MW → EDP/Power Technology (Voith diz 452 MW: fonte divergente); mais de 280 mil bovinos 2023 → IBGE PPM (SIDRA).
+POTENCIAL: 80 | gancho forte (peixe gigante, 4 lavadeiras, 366 ilhas), cenário urbano rico e 53 cenas; fraquezas: densidade abaixo do BC, usina chapada, 2 palavras de voz suspeitas
