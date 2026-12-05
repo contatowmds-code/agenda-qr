@@ -1830,7 +1830,10 @@
   "sha256": "96c699d3465a2f4feb41371d4a954d15e14f44e43f53498352bcd3ac3820b132",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3105608-v2.mp4",
   "gh_asset": 831639345,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "tb8CAWm6po4"
+  }
  },
  {
   "id": "mapa-mg 3105004 Baldim (MG): fábrica com 93 teares movidos a",
