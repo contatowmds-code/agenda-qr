@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-05T19:15:10+00:00",
+ "conferido": "2026-12-05T22:15:48+00:00",
  "reels": [
+  {
+   "id": "18126185749820067",
+   "quando": "2026-12-05T21:38:32+0000",
+   "legenda": "Nova Esperança do Sul (RS): o nome que veio de Milão #NovaEsperançaDoSul #RioGrandeDoSul #GaúchoNoMapa",
+   "link": "https://www.instagram.com/reel/DglQu9rIQcR/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18199468690397960",
    "quando": "2026-12-05T18:38:26+0000",
    "legenda": "Pinhal da Serra (RS): de onde vieram tantos tocos? #gauchonomapa #pinhaldaserra #riograndedosul",
    "link": "https://www.instagram.com/reel/Dgk8He4vSoy/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 7,
+   "comentarios": 5,
+   "comentarios_top": [
+    "Dia 2 pedindo viamao rs",
+    "Dom pedrito rs",
+    "Dom pedrito",
+    "@ferasdalamapinhaldaserra",
+    "FAZ ENCRUZILHADA DO SUL PFV"
+   ],
+   "comentarios_lidos": 5,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18116592293616235",
@@ -17,7 +35,7 @@
    "legenda": "Giruá (RS): a cidade com nome de palmeira e russos e suecos no meio do RS! #gauchonomapa #girua #riograndedosul",
    "link": "https://www.instagram.com/reel/DgkkM-7y5rb/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 25,
    "comentarios": 13,
    "comentarios_top": [
     "Palmares do sul",
@@ -38,14 +56,15 @@
    "legenda": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #gauchonomapa #caxiasdosul #riograndedosul",
    "link": "https://www.instagram.com/reel/DgkS2__Bagt/",
    "tipo": "REELS",
-   "curtidas": 97,
-   "comentarios": 3,
+   "curtidas": 102,
+   "comentarios": 4,
    "comentarios_top": [
     "Eu sou de Caxias...",
     "Cachoeirinha",
+    "Ivoti",
     "Faz de condor"
    ],
-   "comentarios_lidos": 3,
+   "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
   },
   {
@@ -54,17 +73,17 @@
    "legenda": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #gauchonomapa #pelotas #riograndedos",
    "link": "https://www.instagram.com/reel/Dgj-Om8Bvrq/",
    "tipo": "REELS",
-   "curtidas": 176,
-   "comentarios": 56,
+   "curtidas": 200,
+   "comentarios": 57,
    "comentarios_top": [
     "ficou faltando informação aí! dentro de pelotas tem o municipio Arroio do Padre, que é enclave. Também faltou dizer os municípios que fazem limite com Turuçu e Sao lourenço do sul.",
     "Sapiranga RS sobre jacobina e os muckers",
     "Minha cidade neh",
+    "Pelotas é uma cidade linda, o problema é quem mora nela kkkkkkkk",
     "Eu moro em Cerrito",
     "Capão do Leão RS =========>",
     "A expansão territorial de Canguçu sendo maior que Pelotas e as pessoas insistem em dizer que Pelotas é maior em território",
-    "Moro em pelotas avv fernando osorio",
-    "Orgulho da minha cidade 🔥👏😍"
+    "Moro em pelotas avv fernando osorio"
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
@@ -75,7 +94,7 @@
    "legenda": "Santa Margarida do Sul (RS): a cidade que só existe porque o povo votou #GaúchoNoMapa #SantaMargaridaDoSul #RioGrandeDoS",
    "link": "https://www.instagram.com/reel/Dgjz_aphg-Z/",
    "tipo": "REELS",
-   "curtidas": 33,
+   "curtidas": 34,
    "comentarios": 3,
    "comentarios_top": [
     "Dia 2 pedindo Entre-Ijuís, lá temos as ruínas de São João Batista",
@@ -117,16 +136,17 @@
    "link": "https://www.instagram.com/reel/DgimGe3Bpw0/",
    "tipo": "REELS",
    "curtidas": 18,
-   "comentarios": 7,
+   "comentarios": 8,
    "comentarios_top": [
     "A próxima poderia ser Entre-Ijuís, ficaria joia porque já temos Santo Ângelo",
     "Lagoão",
     "Aratiba, é bem pequena tmb",
+    "Itati",
     "A minha cidade é tão pequena q acho q nn existe no mapa é do rio Grande do Sul o nome da cidade é nova hartz kkkkkk",
     "Roque Gonzales, é pequena tbm",
     "Frederico westphalen pff"
    ],
-   "comentarios_lidos": 6,
+   "comentarios_lidos": 7,
    "mapa_nos_comentarios": 1
   },
   {
@@ -150,8 +170,8 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 570,
-   "comentarios": 30,
+   "curtidas": 613,
+   "comentarios": 32,
    "comentarios_top": [
     "Santana do Livramento",
     "Santana do livramento",
@@ -162,7 +182,7 @@
     "Que legal nossa Quaraí",
     "Barra do Quarai"
    ],
-   "comentarios_lidos": 25,
+   "comentarios_lidos": 27,
    "mapa_nos_comentarios": 2
   },
   {
@@ -210,20 +230,20 @@
    "legenda": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
    "link": "https://www.instagram.com/reel/DghJNKlxsXp/",
    "tipo": "REELS",
-   "curtidas": 845,
-   "comentarios": 61,
+   "curtidas": 877,
+   "comentarios": 66,
    "comentarios_top": [
     "Melhor cidade do Mundo",
     "É a gurizada de CB",
     "do nada good campo city",
-    "Oxxx minha City",
     "Sou de Campo Bom ,e uma cidade muito bonita",
     "É os guri de cb",
     "Me marca collab👏👏👏👏",
-    "Taquara"
+    "Taquara",
+    "Sapiranga"
    ],
    "comentarios_lidos": 49,
-   "mapa_nos_comentarios": 3
+   "mapa_nos_comentarios": 4
   },
   {
    "id": "18381534229211033",
@@ -264,8 +284,8 @@
    "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
    "tipo": "REELS",
-   "curtidas": 582,
-   "comentarios": 29,
+   "curtidas": 604,
+   "comentarios": 30,
    "comentarios_top": [
     "Bah a cidade dos guri kkkkk",
     "Sou de bom jesus faz de bom jesus",
@@ -276,7 +296,7 @@
     "Eu sou de vacaria❤️❤️❤️",
     "Vacaria ❤️"
    ],
-   "comentarios_lidos": 28,
+   "comentarios_lidos": 29,
    "mapa_nos_comentarios": 1
   },
   {
@@ -416,7 +436,7 @@
    "legenda": "Ametista do Sul: a única igreja do mundo de ametista #GaúchoNoMapa #AmetistaDoSul #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgfPOKVqh6T/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1
   },
   {
@@ -474,13 +494,7 @@
    "link": "https://www.instagram.com/reel/DgVyMfICJgQ/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Faz  IRAÍ",
-    "Caxias do sul rs"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "17914863414481145",
@@ -506,7 +520,7 @@
    "legenda": "Coronel Pilar: 90% da lavoura é uva #GaúchoNoMapa #CoronelPilar #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgVCu41BgDn/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -535,22 +549,21 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18026515784946447",
-   "quando": "2026-11-28T23:19:14+0000",
-   "legenda": "Coqueiro Baixo, a cidade mais envelhecida do Brasil! #GaúchoNoMapa #CoqueiroBaixo #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgTaxC3tM02/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Nova Esperança do Sul (RS): o nome que veio de Milão #Shorts",
+   "quando": "2026-12-05T21:35:59Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/9dp0ChtPE0g"
+  },
+  {
    "titulo": "Pinhal da Serra (RS): de onde vieram tantos tocos? #Shorts",
    "quando": "2026-12-05T18:35:44Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/nX2KJjAn4P4"
@@ -558,7 +571,7 @@
   {
    "titulo": "Giruá (RS): a cidade com nome de palmeira e russos e suecos no meio do RS! #Shorts",
    "quando": "2026-12-05T15:06:45Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t3v1gH0oaQo"
@@ -566,7 +579,7 @@
   {
    "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #Shorts",
    "quando": "2026-12-05T12:35:43Z",
-   "views": 9,
+   "views": 16,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/d7Xafjpiaf8"
@@ -574,7 +587,7 @@
   {
    "titulo": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #Shorts",
    "quando": "2026-12-05T09:35:05Z",
-   "views": 10,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/XCmQhaR_K70"
@@ -582,15 +595,15 @@
   {
    "titulo": "Santa Margarida do Sul (RS): a cidade que só existe porque o povo votou #Shorts",
    "quando": "2026-12-05T08:05:33Z",
-   "views": 727,
-   "curtidas": 17,
+   "views": 1019,
+   "curtidas": 20,
    "comentarios": 7,
    "link": "https://youtu.be/_xPTiBnRzlM"
   },
   {
    "titulo": "Engenho Velho (RS): a cidade onde 53% da terra virou reserva indígena! #Shorts",
    "quando": "2026-12-05T00:06:42Z",
-   "views": 766,
+   "views": 948,
    "curtidas": 24,
    "comentarios": 3,
    "link": "https://youtu.be/NN3CyQ7wEvo"
@@ -598,7 +611,7 @@
   {
    "titulo": "Tavares (RS): a ave que voa 8.300 km sem parar e a cidade do camarão e da cebola! #Shorts",
    "quando": "2026-12-04T22:25:18Z",
-   "views": 12,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4PzVVc8Pjmc"
@@ -606,7 +619,7 @@
   {
    "titulo": "André da Rocha (RS): a menor cidade do Rio Grande do Sul! #Shorts",
    "quando": "2026-12-04T20:44:58Z",
-   "views": 15,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/dggbyS9jsIE"
@@ -614,7 +627,7 @@
   {
    "titulo": "Sertão Santana (RS): nome de sertão, mas pertinho de Porto Alegre! #Shorts",
    "quando": "2026-12-04T19:04:55Z",
-   "views": 9,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KiJ-CZTFF9s"
@@ -622,7 +635,7 @@
   {
    "titulo": "Mato Leitão (RS): uma das dez menores cidades do Rio Grande do Sul! #Shorts",
    "quando": "2026-12-04T09:40:47Z",
-   "views": 16,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/apCZS8n3Y2Q"
@@ -630,7 +643,7 @@
   {
    "titulo": "Santa Maria (RS): aqui foi achado um dos dinossauros mais antigos do mundo! #Shorts",
    "quando": "2026-12-04T09:33:44Z",
-   "views": 12,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/eP0_2khT3Zk"
@@ -654,7 +667,7 @@
   {
    "titulo": "Capão da Canoa (RS): da vila de pescadores à praia cheia #Shorts",
    "quando": "2026-12-04T09:24:18Z",
-   "views": 22,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/cfvfYHYUITM"
@@ -678,7 +691,7 @@
   {
    "titulo": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Shorts",
    "quando": "2026-12-04T01:49:10Z",
-   "views": 1152,
+   "views": 1157,
    "curtidas": 33,
    "comentarios": 6,
    "link": "https://youtu.be/6_iaR3hxOoc"
@@ -686,17 +699,17 @@
   {
    "titulo": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #Shorts",
    "quando": "2026-12-04T00:11:39Z",
-   "views": 1012,
-   "curtidas": 18,
+   "views": 1017,
+   "curtidas": 19,
    "comentarios": 1,
    "link": "https://youtu.be/ViWua6w-45I"
   },
   {
    "titulo": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #Shorts",
    "quando": "2026-12-03T23:43:22Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/ULjQjCjGu9A"
   },
   {
@@ -742,7 +755,7 @@
   {
    "titulo": "Giruá: a Terra do Butiá, com palmeiras de 300 anos #Shorts",
    "quando": "2026-12-03T16:44:53Z",
-   "views": 206,
+   "views": 210,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/Wy2sVzOMePw"
@@ -822,7 +835,7 @@
   {
    "titulo": "Sapucaia do Sul  zoo reaberto e a 6ª mais densa do RS! #GaúchoNoMapa #SapucaiaDoSul #RioGrandeDoSul",
    "quando": "2026-11-29T15:00:07Z",
-   "views": 245,
+   "views": 248,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/OdG-0o6NN9A"
@@ -858,17 +871,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TD3YDlcfQSQ"
-  },
-  {
-   "titulo": "Bento Gonçalves, capital do vinho  granizo nas uvas! #GaúchoNoMapa #BentoGonçalves #RioGrandeDoSul",
-   "quando": "2026-11-28T23:00:04Z",
-   "views": 45,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/oFZJ0IedCtM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Nova Esperança do Sul (RS): o nome que veio de Milão #NovaEsperançaDoSul #RioGrandeDoSul #GaúchoNoMapa",
+   "quando": "2026-12-05T21:59:08+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/2083062955728955/"
+  },
   {
    "titulo": "Pinhal da Serra (RS): de onde vieram tantos tocos? #gauchonomapa #pinhaldaserra #riograndedosul",
    "quando": "2026-12-05T18:58:47+0000",
@@ -879,14 +891,14 @@
   {
    "titulo": "Giruá (RS): a cidade com nome de palmeira e russos e suecos no meio do RS! #gauchonomapa #girua #riograndedosul",
    "quando": "2026-12-05T15:28:03+0000",
-   "views": 145,
+   "views": 161,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1913222746332616/"
   },
   {
    "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #gauchonomapa #caxiasdosul #riograndedosul",
    "quando": "2026-12-05T12:59:44+0000",
-   "views": 70,
+   "views": 120,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1165760272526916/"
   },
@@ -900,7 +912,7 @@
   {
    "titulo": "Santa Margarida do Sul (RS): a cidade que só existe porque o povo votou #GaúchoNoMapa #SantaMargaridaDoSul #RioGrandeDoS",
    "quando": "2026-12-05T08:28:32+0000",
-   "views": 116,
+   "views": 119,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/2657300004733674/"
   },
@@ -1141,13 +1153,6 @@
    "views": 4,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1681251133388933/"
-  },
-  {
-   "titulo": "Ponte Preta: a cidade que tem nome de ponte pintada de preto #GaúchoNoMapa #PontePreta #RioGrandeDoSul",
-   "quando": "2026-11-28T08:33:10+0000",
-   "views": 0,
-   "segundos": 204,
-   "link": "https://www.facebook.com/reel/1899316794402322/"
   }
  ],
  "pagina": {
@@ -1157,7 +1162,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 874,
-  "media_count": 88
+  "followers_count": 925,
+  "media_count": 89
  }
 }

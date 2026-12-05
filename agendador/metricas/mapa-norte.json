@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-05T19:15:10+00:00",
+ "conferido": "2026-12-05T22:15:48+00:00",
  "reels": [
+  {
+   "id": "18136144747758462",
+   "quando": "2026-12-05T19:53:37+0000",
+   "legenda": "Ananindeua (PA): 478 mil moradores em 190 km², a 3ª maior cidade do Norte #NorteNoMapa #Ananindeua #Pará",
+   "link": "https://www.instagram.com/reel/DglEwocJfUd/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18136010686705467",
    "quando": "2026-12-05T16:52:57+0000",
    "legenda": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
    "link": "https://www.instagram.com/reel/DgkwD01hNeb/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18132668048315337",
@@ -385,27 +394,13 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "17917183527285801",
-   "quando": "2026-11-27T16:00:01+0000",
-   "legenda": "Oliveira de Fátima é a menor cidade do Tocantins #NorteNoMapa #OliveiraDeFátima #Tocantins",
-   "link": "https://www.instagram.com/reel/DgQDrw3xcCA/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Peixe Tocantins"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #Shorts",
    "quando": "2026-12-05T13:30:40Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Sl7yumpcAg0"
@@ -413,7 +408,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #Shorts",
    "quando": "2026-12-05T10:31:03Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/USaBqCj7Yt4"
@@ -421,7 +416,7 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 143,
+   "views": 145,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
@@ -437,8 +432,8 @@
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
    "quando": "2026-12-05T00:20:48Z",
-   "views": 223,
-   "curtidas": 7,
+   "views": 272,
+   "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/4A7V9urXXkA"
   },
@@ -461,7 +456,7 @@
   {
    "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #Shorts",
    "quando": "2026-12-04T21:45:35Z",
-   "views": 185,
+   "views": 189,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4NaDTjQ5xZA"
@@ -469,16 +464,16 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 250,
-   "curtidas": 4,
+   "views": 269,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
   },
   {
    "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
    "quando": "2026-12-04T19:24:27Z",
-   "views": 471,
-   "curtidas": 6,
+   "views": 506,
+   "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/LnNtHLR3foQ"
   },
@@ -517,8 +512,8 @@
   {
    "titulo": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Shorts",
    "quando": "2026-12-03T17:47:50Z",
-   "views": 14,
-   "curtidas": 0,
+   "views": 15,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TDdB75XtNO4"
   },
@@ -549,7 +544,7 @@
   {
    "titulo": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Shorts",
    "quando": "2026-12-03T13:34:30Z",
-   "views": 1000,
+   "views": 1002,
    "curtidas": 25,
    "comentarios": 11,
    "link": "https://youtu.be/fslzT7L8aJQ"
@@ -621,7 +616,7 @@
   {
    "titulo": "Tupiratins: a cidade que já se chamou Panela de Ferro! #Shorts",
    "quando": "2026-11-28T17:40:58Z",
-   "views": 142,
+   "views": 143,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/H3EwEhEEjFM"
@@ -725,23 +720,30 @@
  ],
  "facebook": [
   {
+   "titulo": "Ananindeua (PA): 478 mil moradores em 190 km², a 3ª maior cidade do Norte #NorteNoMapa #Ananindeua #Pará",
+   "quando": "2026-12-05T19:55:35+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1694438882260433/"
+  },
+  {
    "titulo": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
    "quando": "2026-12-05T16:55:41+0000",
-   "views": 243,
+   "views": 246,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1932142677948950/"
   },
   {
    "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #NorteNoMapa #Cutias #Amapá",
    "quando": "2026-12-05T13:55:46+0000",
-   "views": 180,
+   "views": 182,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1474934698173155/"
   },
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
    "quando": "2026-12-05T10:56:47+0000",
-   "views": 238,
+   "views": 241,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1867086898222453/"
   },
@@ -996,13 +998,6 @@
    "views": 0,
    "segundos": 269,
    "link": "https://www.facebook.com/reel/2266359960972726/"
-  },
-  {
-   "titulo": "Lavandeira: a cidade que nasceu de lavadeiras no rio Palmas #NorteNoMapa #Lavandeira #Tocantins",
-   "quando": "2026-11-27T01:04:10+0000",
-   "views": 0,
-   "segundos": 257,
-   "link": "https://www.facebook.com/reel/1640338834229076/"
   }
  ],
  "pagina": {
@@ -1013,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 18,
-  "media_count": 64
+  "media_count": 65
  }
 }
