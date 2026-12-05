@@ -1,0 +1,14 @@
+MARAPANIM (PA) ep19 — conferência visual honesta (coordenadora NO). Olhei compara_bc.jpg (novo em cima, BC embaixo) e o quadro 0. Áudio MEDIDO, NÃO OUVIDO.
+Vídeo: 1080x1920, 30 fps, 89,40 s. Capa no quadro 0 (motor do mapa), voz começa em 0,00 s com o gancho "Em 1930, uma cidade foi apagada do mapa por decreto!". confere_estilo.py: ESTILO OK (estrutura): 52 cenas 2D, 7 no CTA do mapa.
+Cenas 2D urbanas (praça, igreja, orla/trapiche, decreto/lei, mapa do município, manguezal). Aviso do script: só 6% das cenas com câmera perto (BC 12%).
+ESTILO BC:
+(a) motor do mapa só em capa/hook/segue/divisa/cta: sim
+(b) CTA do mapa sobre o mundo 2D do vídeo: sim
+(c) todo quadro 2D cheio e com textura: sim (mapa do município e manguezal mais lisos que o paredão do BC)
+(d) gente em ação dando vida, boneco-assunto ≤1 em cada 3: sim
+(e) luz quente: sim
+(f) pílula/placa inteiras, sem legenda em cima: sim
+(g) cenário explica cada frase e é tão rico quanto o do BC: sim, com ressalva: menos denso que o BC; poucos closes (6%)
+ÁUDIO (medido, não ouvido): (1) similaridade 0,864; divergências = números em dígito e "Marapanim"→"marapanin" na transcrição, "Curuçá/Igarapé-Açu" mal transcritos (pode ser da transcrição); (2) voz em 0,00 s, sem silêncio >1,0 s; (3) true peak -2,3 dBTP; trilha 18,2 dB abaixo da voz; (4) áudio = vídeo = 89,400 s.
+Fatos: fontes na pesquisa /home/user/mapa/pesquisa/1504406.md (IBGE histórico: município extinto em 1930 e anexado a Curuçá, restaurado depois; pedido público citado no vídeo).
+POTENCIAL: 75 | gancho forte (cidade apagada por decreto), cenário urbano coerente; fraquezas: poucos closes, mapa/manguezal lisos
