@@ -2307,7 +2307,10 @@
   "sha256": "6c98bbe46adf14ae3f4ea090f7d0fe1defc24a1c4d9ddb80e870c76fbad7feb5",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3507209-v2.mp4",
   "gh_asset": 833757701,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 05/12 08:04 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mt 5102686-v3 Campos de Júlio, MT: a cidade que cresceu",
