@@ -1,4 +1,4 @@
-"""HORÁRIOS DE PICO (ordem do dono, 04/12/2026): máximo de 6 vídeos por dia por perfil, cada um num horário fixo de pico (lista PICO, mais abaixo),
+"""DESDE 04/12/2026, 23h46 (ordem do dono): NÃO há mais teto por dia. Os 6 horários de pico são os preferidos; cheios, o vídeo sai no mesmo dia em horário livre entre 05h e 23h (função _entre). Texto antigo: HORÁRIOS DE PICO (ordem do dono, 04/12/2026): máximo de 6 vídeos por dia por perfil, cada um num horário fixo de pico (lista PICO, mais abaixo),
 espalhados entre manhã, meio-dia, tarde e noite; todos os perfis nos mesmos horários, com 3 min de diferença. SLOTS e PRIORIDADE abaixo são só histórico."""
 import datetime as dt
 from zoneinfo import ZoneInfo
@@ -79,9 +79,22 @@ def horario(conta, itens, agora=None, folga=0):
             c = max([agora] + [q + dt.timedelta(minutes=30) for q in do_dia if q > agora - dt.timedelta(minutes=30)])
             if c.date() == agora.date(): return c
     for n in range(40):
-        v = vagas(conta, itens, agora.date() + dt.timedelta(days=n), agora)
+        d = agora.date() + dt.timedelta(days=n)
+        v = vagas(conta, itens, d, agora)
         if v: return v[0]
+        e = _entre(conta, itens, d, agora)
+        if e: return e
     return agora
+def _entre(conta, itens, dia, agora):
+    """SEM TETO POR DIA (dono, 04/12/2026, 23h46: "pode tirar essa regra também"): quando os horários de pico do dia já estão ocupados, o vídeo novo
+    NÃO espera outro dia: sai no mesmo dia, no primeiro horário livre entre 05h e 23h com pelo menos INTERVALO minutos de qualquer outro vídeo do perfil."""
+    do_dia = [q for q in _dias(conta, itens) if q.date() == dia]
+    s = dt.datetime(dia.year, dia.month, dia.day, 5, 0, tzinfo=TZ) + dt.timedelta(minutes=(ORDEM.index(conta) if conta in ORDEM else 0) * 3)
+    fim = dt.datetime(dia.year, dia.month, dia.day, 23, 0, tzinfo=TZ)
+    while s <= fim:
+        if s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= INTERVALO * 60 for q in do_dia): return s
+        s += dt.timedelta(minutes=5)
+    return None
 def vagas_ate_amanha(conta, itens, agora=None):
     """Quantos vídeos este perfil ainda pode produzir agora: horários livres de hoje + de amanhã (o que passar disso só ficaria parado na fila)."""
     agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0)
