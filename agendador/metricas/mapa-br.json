@@ -1,6 +1,44 @@
 {
- "conferido": "2026-12-04T21:02:33+00:00",
+ "conferido": "2026-12-05T00:02:23+00:00",
  "reels": [
+  {
+   "id": "18112514350958844",
+   "quando": "2026-12-04T23:52:53+0000",
+   "legenda": "Santa Rosa do Purus, a cidade gigante do Acre com menos gente do estado #BrasilNoMapa #SantaRosaDoPurus #Acre",
+   "link": "https://www.instagram.com/reel/Dgi7WeHu1Vj/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18150824146570631",
+   "quando": "2026-12-04T23:03:07+0000",
+   "legenda": "Três Barras do Paraná (PR): a cidade com 2,4 milhões de galinhas #BrasilNoMapa #TrêsBarrasDoParaná #Paraná",
+   "link": "https://www.instagram.com/reel/Dgi1qMttX4W/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Pindamonhangaba"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18137932567781226",
+   "quando": "2026-12-04T22:15:51+0000",
+   "legenda": "Divino de São Lourenço (ES): a menor cidade do Espírito Santo vive do café #BrasilNoMapa #DivinoDeSãoLourenço #EspíritoS",
+   "link": "https://www.instagram.com/reel/DgiwP-VhaVI/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Pindamonhangaba"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18650048290053049",
    "quando": "2026-12-04T10:47:40+0000",
@@ -9,7 +47,6 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "GOIANÉSIA 👏"
    ],
@@ -36,7 +73,7 @@
    "legenda": "Bonfinópolis (GO): a cidade que já se chamou só 36 #BrasilNoMapa #Bonfinópolis #Goiás",
    "link": "https://www.instagram.com/reel/DghaLVvzs-6/",
    "tipo": "REELS",
-   "curtidas": 34,
+   "curtidas": 35,
    "comentarios": 7,
    "comentarios_top": [
     "Pontalina-Goiás",
@@ -74,7 +111,7 @@
    "legenda": "Pracuúba (AP): a menor cidade do Amapá tem mais de 9 mil búfalos #BrasilNoMapa #Pracuúba #Amapá",
    "link": "https://www.instagram.com/reel/DghIw5byRBk/",
    "tipo": "REELS",
-   "curtidas": 14,
+   "curtidas": 15,
    "comentarios": 1,
    "comentarios_top": [
     "Tartarugalzinho"
@@ -413,49 +450,6 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18062668049589118",
-   "quando": "2026-11-28T11:50:08+0000",
-   "legenda": "Itapipoca: a praia de dunas gigantes e o museu de fósseis do Ceará #BrasilNoMapa #Itapipoca #Ceará",
-   "link": "https://www.instagram.com/reel/DgSLwIRiq0A/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Mapa",
-    "@lanciane_oliver 👏"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18120908840603299",
-   "quando": "2026-11-28T08:04:04+0000",
-   "legenda": "Borá: a menor cidade de São Paulo não tem nem semáforo #BrasilNoMapa #Borá #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgRx703hXVX/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Itapipoca Ceará"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18149879632585438",
-   "quando": "2026-11-27T23:13:16+0000",
-   "legenda": "Salvador: a primeira capital do Brasil tem um elevador de 72 metros #BrasilNoMapa #Salvador #Bahia",
-   "link": "https://www.instagram.com/reel/DgQ1Msrq_co/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Itapipoca Ceará"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -478,7 +472,7 @@
   {
    "titulo": "Fortaleza (CE): a capital que tem quase 28% de toda a população do Ceará #Shorts",
    "quando": "2026-12-04T13:04:07Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/LQ_TtvPsYfI"
@@ -494,7 +488,7 @@
   {
    "titulo": "Brasília (DF): a capital desenhada em forma de avião #Shorts",
    "quando": "2026-12-04T13:03:25Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZRKAIykNcLQ"
@@ -510,7 +504,7 @@
   {
    "titulo": "Nova Iguaçu (RJ): a cidade com 24 mil hectares de Mata Atlântica #Shorts",
    "quando": "2026-12-04T13:02:59Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DFkuVnFVfn8"
@@ -566,7 +560,7 @@
   {
    "titulo": "São Gonçalo (RJ): a 2ª maior cidade do estado e a 'Cidade do Trabalho' #Shorts",
    "quando": "2026-12-03T16:36:29Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SdiYuUt3960"
@@ -582,7 +576,7 @@
   {
    "titulo": "Campo Grande (MS): o maior aquário de água doce do mundo e de graça #Shorts",
    "quando": "2026-12-03T15:18:28Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0iOf648gVjg"
@@ -599,7 +593,7 @@
    "titulo": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Shorts",
    "quando": "2026-12-03T13:41:47Z",
    "views": 14,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/R97trosSyOc"
   },
@@ -614,7 +608,7 @@
   {
    "titulo": "Engenho Velho: a pequena cidade gaúcha onde mais da metade é terra indígena #Shorts",
    "quando": "2026-12-03T11:52:32Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZpLIQ9jdxNI"
@@ -782,6 +776,27 @@
  ],
  "facebook": [
   {
+   "titulo": "Santa Rosa do Purus, a cidade gigante do Acre com menos gente do estado #BrasilNoMapa #SantaRosaDoPurus #Acre",
+   "quando": "2026-12-04T23:57:25+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1513292340686171/"
+  },
+  {
+   "titulo": "Três Barras do Paraná (PR): a cidade com 2,4 milhões de galinhas #BrasilNoMapa #TrêsBarrasDoParaná #Paraná",
+   "quando": "2026-12-04T23:06:15+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/2201689504102155/"
+  },
+  {
+   "titulo": "Divino de São Lourenço (ES): a menor cidade do Espírito Santo vive do café #BrasilNoMapa #DivinoDeSãoLourenço #EspíritoS",
+   "quando": "2026-12-04T22:17:49+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1137646369148943/"
+  },
+  {
    "titulo": "Bonfinópolis (GO): a cidade que já se chamou só 36 #BrasilNoMapa #Bonfinópolis #Goiás",
    "quando": "2026-12-04T20:31:25+0000",
    "views": 0,
@@ -812,7 +827,7 @@
   {
    "titulo": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #BrasilNoMapa #Itapipoca #Ceará",
    "quando": "2026-12-04T19:09:28+0000",
-   "views": 7,
+   "views": 74,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/4504133146470221/"
   },
@@ -1039,27 +1054,6 @@
    "views": 0,
    "segundos": 158,
    "link": "https://www.facebook.com/reel/951772807867900/"
-  },
-  {
-   "titulo": "Belo Horizonte_ a 6ª maior cidade do Brasil #BrasilNoMapa #BeloHorizonte #MinasGerais",
-   "quando": "2026-11-26T15:09:27+0000",
-   "views": 0,
-   "segundos": 157,
-   "link": "https://www.facebook.com/reel/1841585700372579/"
-  },
-  {
-   "titulo": "Manaus_ o Teatro Amazonas virou Patrimônio Mundial da Unesco #BrasilNoMapa #Manaus #Amazonas",
-   "quando": "2026-11-26T09:07:43+0000",
-   "views": 221,
-   "segundos": 237,
-   "link": "https://www.facebook.com/reel/1885982559082232/"
-  },
-  {
-   "titulo": "Brasília_ a 3ª maior cidade do Brasil #BrasilNoMapa #Brasília #DistritoFederal",
-   "quando": "2026-11-25T21:07:28+0000",
-   "views": 0,
-   "segundos": 154,
-   "link": "https://www.facebook.com/reel/30086371037653946/"
   }
  ],
  "pagina": {
@@ -1069,7 +1063,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 86,
-  "media_count": 56
+  "followers_count": 88,
+  "media_count": 59
  }
 }

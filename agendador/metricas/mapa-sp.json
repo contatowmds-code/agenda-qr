@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-04T21:02:33+00:00",
+ "conferido": "2026-12-05T00:02:23+00:00",
  "reels": [
+  {
+   "id": "18111133274348725",
+   "quando": "2026-12-04T22:43:48+0000",
+   "legenda": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Ourinhos #SãoPaulo #turismo",
+   "link": "https://www.instagram.com/reel/DgizcN-y4We/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18042187487851682",
+   "quando": "2026-12-04T21:12:11+0000",
+   "legenda": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #PaulistaNoMapa #Lavínia #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dgio9oNpQan/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18121495972814382",
    "quando": "2026-12-04T19:22:41+0000",
@@ -9,7 +28,6 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz sao joao da boa vista por favorr❤️"
    ],
@@ -68,7 +86,7 @@
    "legenda": "Taboão da Serra (SP): 280 mil moradores em só 20 km² #PaulistaNoMapa #TaboãoDaSerra #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dgg8FMKBeFK/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -100,7 +118,7 @@
    "legenda": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #PaulistaNoMapa #GuaraniDOeste #SãoPaulo",
    "link": "https://www.instagram.com/reel/DggbDBozX5Q/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -452,31 +470,29 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18103373420650016",
-   "quando": "2026-11-27T19:33:03+0000",
-   "legenda": "Franca: a capital nacional do basquete, no interior de SP #PaulistaNoMapa #Franca #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQb-3oTDaz/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18222190612358652",
-   "quando": "2026-11-27T19:28:09+0000",
-   "legenda": "Bauru: do sanduíche famoso ao primeiro astronauta brasileiro #PaulistaNoMapa #Bauru #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQbWtctk-v/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Shorts",
+   "quando": "2026-12-04T22:41:52Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/83EINHXYtXg"
+  },
+  {
+   "titulo": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #Shorts",
+   "quando": "2026-12-04T21:10:01Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/LQStzXFwmbk"
+  },
+  {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 6,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -485,14 +501,14 @@
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
    "views": 16,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
   },
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #Shorts",
    "quando": "2026-12-04T13:05:59Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/nkh6QkArSVg"
@@ -500,7 +516,7 @@
   {
    "titulo": "Araraquara (SP): o nome quer dizer morada do dia! #Shorts",
    "quando": "2026-12-04T13:05:02Z",
-   "views": 8,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/gkj88PhUh2c"
@@ -524,7 +540,7 @@
   {
    "titulo": "Ribeirão dos Índios (SP): 60 anos pra virar cidade #Shorts",
    "quando": "2026-12-04T01:56:08Z",
-   "views": 321,
+   "views": 328,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1qOqRql-TPE"
@@ -532,7 +548,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 446,
+   "views": 451,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -540,15 +556,15 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 521,
-   "curtidas": 4,
+   "views": 533,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
   },
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #Shorts",
    "quando": "2026-12-03T23:58:37Z",
-   "views": 5,
+   "views": 7,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0Wap1To8xhw"
@@ -556,7 +572,7 @@
   {
    "titulo": "Mesópolis (SP): já teve 7.500 moradores e hoje não chega a 2 mil #Shorts",
    "quando": "2026-12-03T23:28:56Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MX8zkiFeAzM"
@@ -564,15 +580,15 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 71,
+   "views": 64,
    "curtidas": 4,
-   "comentarios": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/Cp-Cnh90H-k"
   },
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 31,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
@@ -588,7 +604,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 78,
+   "views": 89,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -700,7 +716,7 @@
   {
    "titulo": "União Paulista  a cidade fundada para unir as pessoas #PaulistaNoMapa #UniãoPaulista #SãoPaulo",
    "quando": "2026-11-28T09:00:12Z",
-   "views": 283,
+   "views": 285,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/TcbiUzuWlao"
@@ -748,7 +764,7 @@
   {
    "titulo": "Mauá  do Barão de Mauá à cidade das fábricas e do trem #PaulistaNoMapa #Mauá #SãoPaulo",
    "quando": "2026-11-27T23:00:07Z",
-   "views": 61,
+   "views": 62,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/js9oL_YY1Bg"
@@ -776,25 +792,23 @@
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/NM-yQrj8mkA"
-  },
-  {
-   "titulo": "Mogi das Cruzes é conhecida como a Terra do Caqui! #Shorts",
-   "quando": "2026-11-27T13:22:22Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/MFaQ1OaM2fc"
-  },
-  {
-   "titulo": "Franca: a capital nacional do basquete, no interior de SP #Shorts",
-   "quando": "2026-11-27T11:33:50Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/wC7ElK9n1ic"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Ourinhos #SãoPaulo #turismo",
+   "quando": "2026-12-04T23:00:30+0000",
+   "views": 25,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1150738861001215/"
+  },
+  {
+   "titulo": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #PaulistaNoMapa #Lavínia #SãoPaulo",
+   "quando": "2026-12-04T21:25:08+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1546843803937151/"
+  },
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #PaulistaNoMapa #SãoCarlos #SãoPaulo",
    "quando": "2026-12-04T19:40:54+0000",
@@ -812,7 +826,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #PaulistaNoMapa #TorreDePedra #SãoPaulo",
    "quando": "2026-12-04T18:07:33+0000",
-   "views": 125,
+   "views": 201,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/4603227076611733/"
   },
@@ -847,7 +861,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 5237,
+   "views": 5250,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
@@ -1060,30 +1074,16 @@
    "views": 0,
    "segundos": 221,
    "link": "https://www.facebook.com/reel/1627020278651206/"
-  },
-  {
-   "titulo": "Dirce Reis_ o povoado que nasceu da divisão de uma fazenda #PaulistaNoMapa #DirceReis #SãoPaulo",
-   "quando": "2026-11-27T15:31:32+0000",
-   "views": 1,
-   "segundos": 138,
-   "link": "https://www.facebook.com/reel/29319378904389320/"
-  },
-  {
-   "titulo": "Santana da Ponte Pensa nasceu na rota da boiada #PaulistaNoMapa #SantanaDaPontePensa #SãoPaulo",
-   "quando": "2026-11-27T10:34:26+0000",
-   "views": 0,
-   "segundos": 249,
-   "link": "https://www.facebook.com/reel/1895807514743187/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 17,
-  "fan_count": 17
+  "followers_count": 18,
+  "fan_count": 18
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 118,
-  "media_count": 62
+  "followers_count": 121,
+  "media_count": 64
  }
 }

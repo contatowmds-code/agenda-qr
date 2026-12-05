@@ -1,15 +1,51 @@
 {
- "conferido": "2026-12-04T21:02:33+00:00",
+ "conferido": "2026-12-05T00:02:23+00:00",
  "reels": [
+  {
+   "id": "18136857229832021",
+   "quando": "2026-12-04T23:22:04+0000",
+   "legenda": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
+   "link": "https://www.instagram.com/reel/Dgi305os3G7/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17920137957510025",
+   "quando": "2026-12-04T22:50:29+0000",
+   "legenda": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #NorteNoMapa #Pracuúba #Amapá",
+   "link": "https://www.instagram.com/reel/Dgi0NWhNsAA/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18144413278624643",
+   "quando": "2026-12-04T21:47:06+0000",
+   "legenda": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #NorteNoMapa #Cujubim #Rondônia",
+   "link": "https://www.instagram.com/reel/Dgis9Z1hkv4/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "17980241784177491",
+   "quando": "2026-12-04T21:17:59+0000",
+   "legenda": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
+   "link": "https://www.instagram.com/reel/DgipnaGzxLY/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17872961055663452",
    "quando": "2026-12-04T19:26:39+0000",
    "legenda": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #NorteNoMapa #RioBranco #Acre",
    "link": "https://www.instagram.com/reel/Dgic4fdRVXg/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "17954649453054447",
@@ -368,57 +404,53 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18035477891855558",
-   "quando": "2026-11-26T23:54:07+0000",
-   "legenda": "Santarém: os rios Tapajós e Amazonas correm lado a lado #NorteNoMapa #Santarém #Pará",
-   "link": "https://www.instagram.com/reel/DgOVFBitudt/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18193968268411356",
-   "quando": "2026-11-26T21:57:16+0000",
-   "legenda": "Macapá é a única capital brasileira cortada pela linha do Equador #NorteNoMapa #Macapá #Amapá",
-   "link": "https://www.instagram.com/reel/DgOHw_SBxl-/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18190117435420001",
-   "quando": "2026-11-26T15:57:17+0000",
-   "legenda": "Chapada de Areia tem 31 bois por morador #NorteNoMapa #ChapadaDeAreia #Tocantins",
-   "link": "https://www.instagram.com/reel/DgNeebVBru5/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18133470427828050",
-   "quando": "2026-11-26T09:55:18+0000",
-   "legenda": "Boa Vista é a única capital brasileira inteira acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
-   "link": "https://www.instagram.com/reel/DgM1G-Mw7yg/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
-   "quando": "2026-12-04T19:24:27Z",
-   "views": 23,
+   "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #Shorts",
+   "quando": "2026-12-04T23:20:54Z",
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/cSuSUyPNSK0"
+  },
+  {
+   "titulo": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #Shorts",
+   "quando": "2026-12-04T22:49:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/o6SChijcEnI"
+  },
+  {
+   "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #Shorts",
+   "quando": "2026-12-04T21:45:35Z",
+   "views": 90,
+   "curtidas": 2,
+   "comentarios": 1,
+   "link": "https://youtu.be/4NaDTjQ5xZA"
+  },
+  {
+   "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
+   "quando": "2026-12-04T21:15:08Z",
+   "views": 109,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/KeW-COvwWKk"
+  },
+  {
+   "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
+   "quando": "2026-12-04T19:24:27Z",
+   "views": 156,
+   "curtidas": 2,
+   "comentarios": 2,
    "link": "https://youtu.be/LnNtHLR3foQ"
   },
   {
    "titulo": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Shorts",
    "quando": "2026-12-03T22:04:50Z",
-   "views": 1,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_De49Ty_f8s"
@@ -426,7 +458,7 @@
   {
    "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Shorts",
    "quando": "2026-12-03T21:37:16Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vEjftFZf2I8"
@@ -434,7 +466,7 @@
   {
    "titulo": "Pugmil (TO): a cidade que ganhou o nome de uma máquina de moer cascalho #Shorts",
    "quando": "2026-12-03T20:09:37Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hVkvVE7JJKM"
@@ -442,7 +474,7 @@
   {
    "titulo": "Pimenteiras do Oeste (RO): a menor cidade de Rondônia, só 2.308 moradores #Shorts",
    "quando": "2026-12-03T18:37:01Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RtZ1yPZcJ7M"
@@ -450,7 +482,7 @@
   {
    "titulo": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Shorts",
    "quando": "2026-12-03T17:47:50Z",
-   "views": 4,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TDdB75XtNO4"
@@ -458,7 +490,7 @@
   {
    "titulo": "Centenário (TO): a cidade que nasceu por causa de uma professora #Shorts",
    "quando": "2026-12-03T17:02:53Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8WFsOf7Inbs"
@@ -466,7 +498,7 @@
   {
    "titulo": "Ji-Paraná (RO): 3º lugar no Brasil em qualidade das contas públicas #Shorts",
    "quando": "2026-12-03T14:53:47Z",
-   "views": 5,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/DDW5vbhDJ6w"
@@ -474,7 +506,7 @@
   {
    "titulo": "Taipas do Tocantins (TO): asfalto de R$ 68 milhões depois de 35 anos #Shorts",
    "quando": "2026-12-03T14:02:21Z",
-   "views": 71,
+   "views": 81,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/4_7ezq9ZqYA"
@@ -490,7 +522,7 @@
   {
    "titulo": "Brasilândia do Tocantins, a cidade que cresceu com a Belém-Brasília! #Shorts",
    "quando": "2026-12-03T11:59:09Z",
-   "views": 183,
+   "views": 201,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/6YlKaebYqNc"
@@ -538,7 +570,7 @@
   {
    "titulo": "Tupirama, a cidade que já se chamou Trindade! #Shorts",
    "quando": "2026-11-29T01:33:40Z",
-   "views": 77,
+   "views": 78,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sqALJDRvnXY"
@@ -594,7 +626,7 @@
   {
    "titulo": "Acrelândia  a cidade dos geoglifos, desenhos gigantes no chão #AcreanoNoMapa #Acrelândia #AC",
    "quando": "2026-11-27T23:00:11Z",
-   "views": 28,
+   "views": 36,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/_ktFRS1Qt7s"
@@ -642,7 +674,7 @@
   {
    "titulo": "Oliveira de Fátima é a menor cidade do Tocantins #NorteNoMapa #OliveiraDeFátima #Tocantins",
    "quando": "2026-11-27T15:00:25Z",
-   "views": 41,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yQK32tqBo3A"
@@ -650,7 +682,7 @@
   {
    "titulo": "O Theatro da Paz, em Belém, virou Patrimônio Mundial #NorteNoMapa #Belém #Pará",
    "quando": "2026-11-27T09:00:13Z",
-   "views": 1289,
+   "views": 1291,
    "curtidas": 34,
    "comentarios": 12,
    "link": "https://youtu.be/dAW24hkBMkc"
@@ -694,41 +726,37 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lx4iUlR-hyg"
-  },
-  {
-   "titulo": "Porto Velho nasceu de uma ferrovia chamada Ferrovia do Diabo #NorteNoMapa #PortoVelho #Rondônia",
-   "quando": "2026-11-26T23:00:04Z",
-   "views": 233,
-   "curtidas": 6,
-   "comentarios": 1,
-   "link": "https://youtu.be/hnnzDNsxa78"
-  },
-  {
-   "titulo": "Macapá é a única capital brasileira cortada pela linha do Equador #NorteNoMapa #Macapá #Amapá",
-   "quando": "2026-11-26T21:00:06Z",
-   "views": 235,
-   "curtidas": 12,
-   "comentarios": 2,
-   "link": "https://youtu.be/BXHdXtApdmg"
-  },
-  {
-   "titulo": "Chapada de Areia tem 31 bois por morador #NorteNoMapa #ChapadaDeAreia #Tocantins",
-   "quando": "2026-11-26T15:00:11Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/s0Q9JBzNbMs"
-  },
-  {
-   "titulo": "Boa Vista é a única capital brasileira inteira acima da linha do Equador #NorteNoMapa #BoaVista #Ror",
-   "quando": "2026-11-26T09:00:36Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/QytuWqw0YKU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
+   "quando": "2026-12-04T23:44:29+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1474314554092952/"
+  },
+  {
+   "titulo": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #NorteNoMapa #Pracuúba #Amapá",
+   "quando": "2026-12-04T23:04:04+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1140576158978880/"
+  },
+  {
+   "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #NorteNoMapa #Cujubim #Rondônia",
+   "quando": "2026-12-04T22:18:51+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1140736488874502/"
+  },
+  {
+   "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
+   "quando": "2026-12-04T21:25:53+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1146643018154970/"
+  },
   {
    "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #NorteNoMapa #RioBranco #Acre",
    "quando": "2026-12-04T19:43:29+0000",
@@ -746,7 +774,7 @@
   {
    "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Bragança #Pará #história",
    "quando": "2026-12-03T21:39:24+0000",
-   "views": 331,
+   "views": 333,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1000955586416400/"
   },
@@ -980,34 +1008,6 @@
    "views": 0,
    "segundos": 211,
    "link": "https://www.facebook.com/reel/1048182024961817/"
-  },
-  {
-   "titulo": "Mâncio Lima_ o município mais a oeste do Brasil #AcreanoNoMapa #MâncioLima #AC",
-   "quando": "2026-11-25T21:50:58+0000",
-   "views": 0,
-   "segundos": 148,
-   "link": "https://www.facebook.com/reel/1463913098466576/"
-  },
-  {
-   "titulo": "Plácido de Castro_ a cidade que já se chamou Pacatuba #AcreanoNoMapa #PlácidoDeCastro #AC",
-   "quando": "2026-11-25T15:49:35+0000",
-   "views": 3,
-   "segundos": 125,
-   "link": "https://www.facebook.com/reel/1528057300383785/"
-  },
-  {
-   "titulo": "Rodrigues Alves nasceu de uma colônia agrícola no vale do Juruá #AcreanoNoMapa #RodriguesAlves #AC",
-   "quando": "2026-11-25T09:46:39+0000",
-   "views": 7,
-   "segundos": 130,
-   "link": "https://www.facebook.com/reel/29214168184870394/"
-  },
-  {
-   "titulo": "Senador Guiomard: o povo ainda chama a cidade de Quinari #AcreanoNoMapa #SenadorGuiomard #AC",
-   "quando": "2026-11-24T23:09:33+0000",
-   "views": 1,
-   "segundos": 139,
-   "link": "https://www.facebook.com/reel/1789694268995792/"
   }
  ],
  "pagina": {
@@ -1017,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 16,
-  "media_count": 54
+  "followers_count": 17,
+  "media_count": 58
  }
 }

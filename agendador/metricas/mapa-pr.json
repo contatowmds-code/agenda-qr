@@ -1,15 +1,36 @@
 {
- "conferido": "2026-12-04T21:02:33+00:00",
+ "conferido": "2026-12-05T00:02:23+00:00",
  "reels": [
+  {
+   "id": "18148576507591778",
+   "quando": "2026-12-04T22:40:07+0000",
+   "legenda": "Andirá (PR): a cidade trocou de nome porque já existia outra igual #Andirá #Paraná #História",
+   "link": "https://www.instagram.com/reel/DgizBj2hdOC/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18157730089529451",
    "quando": "2026-12-04T20:52:51+0000",
    "legenda": "Ventania (PR): o nome vem de um tufão que devastou a região #Ventania #Paraná #História",
    "link": "https://www.instagram.com/reel/DgimvJuqnYl/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 11,
+   "comentarios": 13,
+   "comentarios_top": [
+    "Faz Moreira Sales",
+    "Paranavaí pr",
+    "Plisss",
+    "🙌",
+    "Porto barreiro",
+    "CAPANEMA PR",
+    "CAPANEMA PR",
+    "Capanema PR"
+   ],
+   "comentarios_lidos": 13,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18124928917963558",
@@ -214,19 +235,19 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 42,
-   "comentarios": 14,
+   "curtidas": 43,
+   "comentarios": 15,
    "comentarios_top": [
     "Paranavai",
+    "Mapa",
     "Eu souuu de Umuarama",
     "Santo Inácio PR",
     "Umuarama é mesmo linda! Moro nela há 14 anos ! E nunca vou sair dessa cidade maravilhosa!!",
     "O apelido dela é capital da amizade",
     "Mapa",
-    "Faz Moreira Sales",
-    "Mapa"
+    "Faz Moreira Sales"
    ],
-   "comentarios_lidos": 8,
+   "comentarios_lidos": 9,
    "mapa_nos_comentarios": 2
   },
   {
@@ -300,12 +321,7 @@
    "link": "https://www.instagram.com/reel/DgU-jZJu9dz/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Guapirama"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18131548351868553",
@@ -474,22 +490,21 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18361037404175592",
-   "quando": "2026-11-27T21:04:54+0000",
-   "legenda": "Telêmaco Borba: a Capital do Papel tem bonde aéreo! #ParanaenseNoMapa #TelêmacoBorba #Paraná",
-   "link": "https://www.instagram.com/reel/DgQmhOiBCiw/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Andirá (PR): a cidade trocou de nome porque já existia outra igual #Shorts",
+   "quando": "2026-12-04T22:37:02Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gOfWxyxJA0w"
+  },
+  {
    "titulo": "Ventania (PR): o nome vem de um tufão que devastou a região #Shorts",
    "quando": "2026-12-04T20:50:10Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/tqusRJDJ0wQ"
@@ -497,7 +512,7 @@
   {
    "titulo": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Shorts",
    "quando": "2026-12-04T19:15:39Z",
-   "views": 0,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6adZ_5U9Oc"
@@ -505,33 +520,33 @@
   {
    "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #Shorts",
    "quando": "2026-12-04T10:06:49Z",
-   "views": 37,
+   "views": 48,
    "curtidas": 2,
-   "comentarios": 2,
+   "comentarios": 3,
    "link": "https://youtu.be/1bemy687NTc"
   },
   {
    "titulo": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Shorts",
    "quando": "2026-12-04T09:37:12Z",
-   "views": 43,
-   "curtidas": 1,
+   "views": 56,
+   "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/0kQAN_MI9_0"
   },
   {
    "titulo": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #Shorts",
    "quando": "2026-12-04T09:26:42Z",
-   "views": 577,
-   "curtidas": 14,
-   "comentarios": 4,
+   "views": 676,
+   "curtidas": 15,
+   "comentarios": 6,
    "link": "https://youtu.be/ofdq1XLrdlI"
   },
   {
    "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #Shorts",
    "quando": "2026-12-04T09:10:02Z",
-   "views": 65,
+   "views": 87,
    "curtidas": 4,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/9wyj3Uj0v94"
   },
   {
@@ -545,7 +560,7 @@
   {
    "titulo": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #Shorts",
    "quando": "2026-12-04T03:06:18Z",
-   "views": 76,
+   "views": 88,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/TCoC_zCyGVE"
@@ -553,7 +568,7 @@
   {
    "titulo": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Shorts",
    "quando": "2026-12-04T02:16:03Z",
-   "views": 12,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/AnLq0W3-JTU"
@@ -561,7 +576,7 @@
   {
    "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Shorts",
    "quando": "2026-12-04T01:38:04Z",
-   "views": 35,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/vvlOGUPAzMk"
@@ -569,15 +584,15 @@
   {
    "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
    "quando": "2026-12-04T00:57:44Z",
-   "views": 284,
-   "curtidas": 6,
+   "views": 369,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/V0YtGSGEyVE"
   },
   {
    "titulo": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #Shorts",
    "quando": "2026-12-04T00:16:29Z",
-   "views": 19,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/-u07sAqGTdQ"
@@ -585,7 +600,7 @@
   {
    "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #Shorts",
    "quando": "2026-12-03T23:35:56Z",
-   "views": 6,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/JILsJ2WehaI"
@@ -593,7 +608,7 @@
   {
    "titulo": "Medianeira (PR): 19 milhões de litros de leite por ano #Shorts",
    "quando": "2026-12-03T21:44:00Z",
-   "views": 6,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/uJD5mBrGAWI"
@@ -609,7 +624,7 @@
   {
    "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #Shorts",
    "quando": "2026-12-03T20:25:04Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TM4A2lfB328"
@@ -617,7 +632,7 @@
   {
    "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #Shorts",
    "quando": "2026-12-03T19:52:44Z",
-   "views": 18,
+   "views": 24,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/ZlMBiGetqLw"
@@ -641,7 +656,7 @@
   {
    "titulo": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Shorts",
    "quando": "2026-12-03T18:00:43Z",
-   "views": 249,
+   "views": 255,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/JtvCW2pPDJ4"
@@ -649,7 +664,7 @@
   {
    "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #Shorts",
    "quando": "2026-12-03T17:20:03Z",
-   "views": 24,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/5dyKzJFEIcc"
@@ -665,7 +680,7 @@
   {
    "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #Shorts",
    "quando": "2026-12-03T16:02:36Z",
-   "views": 150,
+   "views": 153,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/GipQNO4JP8s"
@@ -673,7 +688,7 @@
   {
    "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #Shorts",
    "quando": "2026-12-03T11:44:06Z",
-   "views": 103,
+   "views": 105,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/ruC7eITtEdQ"
@@ -681,7 +696,7 @@
   {
    "titulo": "Marechal Cândido Rondon: uma cidade típica germânica! #Shorts",
    "quando": "2026-11-29T20:09:35Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QQk2L-qVafM"
@@ -797,49 +812,48 @@
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/ngCsDc4TB4Q"
-  },
-  {
-   "titulo": "Telêmaco Borba: a Capital do Papel tem bonde aéreo! #Shorts",
-   "quando": "2026-11-27T21:03:12Z",
-   "views": 10,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/mWgfQKWW1B0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Andirá (PR): a cidade trocou de nome porque já existia outra igual #Andirá #Paraná #História",
+   "quando": "2026-12-04T22:40:13+0000",
+   "views": 1,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/2215970322365956/"
+  },
+  {
    "titulo": "Ventania (PR): o nome vem de um tufão que devastou a região #Ventania #Paraná #História",
    "quando": "2026-12-04T20:52:59+0000",
-   "views": 0,
+   "views": 46,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2052582268730448/"
   },
   {
    "titulo": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Cornélio #Paraná #História",
    "quando": "2026-12-04T19:18:43+0000",
-   "views": 22,
+   "views": 124,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2737831730002383/"
   },
   {
    "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #CampoMourão #Paraná #História",
    "quando": "2026-12-04T10:09:36+0000",
-   "views": 24,
+   "views": 25,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1145521224938382/"
   },
   {
    "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #PontaGrossa #Paraná #História",
    "quando": "2026-12-04T09:12:51+0000",
-   "views": 174,
+   "views": 183,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1887327955780833/"
   },
   {
    "titulo": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Paiçandu #Paraná #História",
    "quando": "2026-12-04T07:59:18+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1814910779796037/"
   },
@@ -916,7 +930,7 @@
   {
    "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #AriranhadoIvaí #Paraná #curiosidade",
    "quando": "2026-12-03T19:54:14+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1181420907942314/"
   },
@@ -1080,13 +1094,6 @@
    "views": 2,
    "segundos": 131,
    "link": "https://www.facebook.com/reel/2665095767250403/"
-  },
-  {
-   "titulo": "Telêmaco Borba: a Capital do Papel tem bonde aéreo! #ParanaenseNoMapa #TelêmacoBorba #Paraná",
-   "quando": "2026-11-27T21:05:03+0000",
-   "views": 0,
-   "segundos": 205,
-   "link": "https://www.facebook.com/reel/1163142482794139/"
   }
  ],
  "pagina": {
@@ -1096,7 +1103,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 151,
-  "media_count": 78
+  "followers_count": 155,
+  "media_count": 79
  }
 }
