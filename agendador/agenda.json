@@ -2579,7 +2579,10 @@
   "sha256": "e606091caeb3807bffa0f62ffa79663ea1933d6a4e26314f7b8c60087767c0af",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3519055.mp4",
   "gh_asset": 834019160,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 05/12 11:13 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mt 5104609-v2 Itiquira (MT): a cidade onde só a soja va",
