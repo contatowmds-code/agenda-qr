@@ -419,7 +419,11 @@ def _bq(chave, query, variaveis=None):
     try: j = r.json()
     except Exception: raise RuntimeError(f"buffer: resposta {r.status_code} {r.text[:200]}")
     if j.get("errors"):
-        if "Too many requests" in str(j["errors"]): _bpausa(1); print("  Buffer: Too many requests; paro de chamar o Buffer por um tempo")
+        if "Too many requests" in str(j["errors"]):
+            _bpausa(1); print("  Buffer: Too many requests; paro de chamar o Buffer por um tempo")
+            # DIAGNÓSTICO (05/12/2026): o bloqueio passou de 10 h; mostra o erro inteiro e os cabeçalhos de limite (nunca a chave) para saber quando libera.
+            try: print("  Buffer limite:", json.dumps(j["errors"], ensure_ascii=False)[:700], "|", {k: v for k, v in r.headers.items() if any(p in k.lower() for p in ("rate", "retry", "limit", "reset"))})
+            except Exception: pass
         raise RuntimeError("buffer: " + str(j["errors"])[:300])
     try:
         if json.loads(_BCACHE.read_text()).get("pausa_n"): _bpausa(0)
