@@ -3127,5 +3127,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3168606-v2.mp4",
   "gh_asset": 834850248,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5107040 Primavera do Leste (MT): a soja que rende bi",
+  "arquivo": "videos/mapa-mt-5107040.mp4",
+  "legenda": "Primavera do Leste (MT): a soja que rende bilhões #MatoGrossoNoMapa #PrimaveraDoLeste #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T10:30:00-03:00",
+  "drive_id": "1kUFDv_hZYNuYGeDGmRgjFQC5wgd4BmbG",
+  "tamanho": 149897741,
+  "ia": true,
+  "sha256": "b203f263d766e07b80696b8907dca50e598a68cd98d7f21b684b3f811307fcc1"
  }
 ]
