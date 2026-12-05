@@ -3168,5 +3168,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1500800-v2.mp4",
   "gh_asset": 834893117,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4210308 Major Vieira (SC): 7 mil moradores, 53 mil t",
+  "arquivo": "videos/mapa-sc-4210308.mp4",
+  "legenda": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #CatarinenseNoMapa #MajorVieira #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T06:30:00-03:00",
+  "drive_id": "1h_3R8mqL9xiwObZjm_9EL-VDTgiG5owI",
+  "tamanho": 138429470,
+  "ia": true,
+  "sha256": "e0178b644acbf78425cad1c0968e57f22422b4e9a0e9be12dc196ce0d1a8434b"
  }
 ]
