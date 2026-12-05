@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-05T13:43:58+00:00",
+ "conferido": "2026-12-05T16:45:08+00:00",
  "reels": [
   {
    "id": "18132668048315337",
@@ -7,7 +7,7 @@
    "legenda": "Cutias (AP): o 3º maior rebanho de búfalos do país #NorteNoMapa #Cutias #Amapá",
    "link": "https://www.instagram.com/reel/DgkZF9GhQRT/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -17,7 +17,7 @@
    "legenda": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
    "link": "https://www.instagram.com/reel/DgkEpbdNmJB/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -26,7 +26,7 @@
    "legenda": "Porto Nacional (TO): a cidade que deu origem a oito municípios #NorteNoMapa #PortoNacional #Tocantins",
    "link": "https://www.instagram.com/reel/DgjH6qRh9_n/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -44,7 +44,7 @@
    "legenda": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #NorteNoMapa #Belém #Pará",
    "link": "https://www.instagram.com/reel/Dgi-sZHSqDz/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -62,7 +62,7 @@
    "legenda": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #NorteNoMapa #Pracuúba #Amapá",
    "link": "https://www.instagram.com/reel/Dgi0NWhNsAA/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -71,7 +71,7 @@
    "legenda": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #NorteNoMapa #Cujubim #Rondônia",
    "link": "https://www.instagram.com/reel/Dgis9Z1hkv4/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -410,7 +410,7 @@
   {
    "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #Shorts",
    "quando": "2026-12-05T13:30:40Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Sl7yumpcAg0"
@@ -426,31 +426,31 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 108,
-   "curtidas": 2,
+   "views": 128,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
   },
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 132,
+   "views": 163,
    "curtidas": 4,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/vFPrUXOvnMI"
   },
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
    "quando": "2026-12-05T00:20:48Z",
-   "views": 195,
-   "curtidas": 5,
+   "views": 217,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/4A7V9urXXkA"
   },
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #Shorts",
    "quando": "2026-12-04T23:20:54Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cSuSUyPNSK0"
@@ -466,7 +466,7 @@
   {
    "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #Shorts",
    "quando": "2026-12-04T21:45:35Z",
-   "views": 167,
+   "views": 178,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4NaDTjQ5xZA"
@@ -474,7 +474,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 203,
+   "views": 221,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
@@ -482,7 +482,7 @@
   {
    "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
    "quando": "2026-12-04T19:24:27Z",
-   "views": 297,
+   "views": 320,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/LnNtHLR3foQ"
@@ -490,7 +490,7 @@
   {
    "titulo": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Shorts",
    "quando": "2026-12-03T22:04:50Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_De49Ty_f8s"
@@ -498,7 +498,7 @@
   {
    "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Shorts",
    "quando": "2026-12-03T21:37:16Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vEjftFZf2I8"
@@ -522,7 +522,7 @@
   {
    "titulo": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Shorts",
    "quando": "2026-12-03T17:47:50Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TDdB75XtNO4"
@@ -538,7 +538,7 @@
   {
    "titulo": "Ji-Paraná (RO): 3º lugar no Brasil em qualidade das contas públicas #Shorts",
    "quando": "2026-12-03T14:53:47Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/DDW5vbhDJ6w"
@@ -546,7 +546,7 @@
   {
    "titulo": "Taipas do Tocantins (TO): asfalto de R$ 68 milhões depois de 35 anos #Shorts",
    "quando": "2026-12-03T14:02:21Z",
-   "views": 85,
+   "views": 87,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/4_7ezq9ZqYA"
@@ -554,15 +554,15 @@
   {
    "titulo": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Shorts",
    "quando": "2026-12-03T13:34:30Z",
-   "views": 961,
-   "curtidas": 26,
+   "views": 997,
+   "curtidas": 25,
    "comentarios": 11,
    "link": "https://youtu.be/fslzT7L8aJQ"
   },
   {
    "titulo": "Brasilândia do Tocantins, a cidade que cresceu com a Belém-Brasília! #Shorts",
    "quando": "2026-12-03T11:59:09Z",
-   "views": 213,
+   "views": 215,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/6YlKaebYqNc"
@@ -578,7 +578,7 @@
   {
    "titulo": "Crixás do Tocantins, a cidade nascida com a Belém-Brasília! #Shorts",
    "quando": "2026-11-29T19:05:29Z",
-   "views": 167,
+   "views": 168,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/rBBNjHhGRcU"
@@ -730,9 +730,16 @@
  ],
  "facebook": [
   {
+   "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #NorteNoMapa #Cutias #Amapá",
+   "quando": "2026-12-05T13:55:46+0000",
+   "views": 180,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1474934698173155/"
+  },
+  {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
    "quando": "2026-12-05T10:56:47+0000",
-   "views": 227,
+   "views": 234,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1867086898222453/"
   },
@@ -753,14 +760,14 @@
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #NorteNoMapa #Belém #Pará",
    "quando": "2026-12-05T00:44:38+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2193282794629178/"
   },
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
    "quando": "2026-12-04T23:44:29+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1474314554092952/"
   },
@@ -795,7 +802,7 @@
   {
    "titulo": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Carmolândia #Tocantins #história",
    "quando": "2026-12-03T22:08:42+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1019929713875542/"
   },
@@ -1001,13 +1008,6 @@
    "views": 0,
    "segundos": 262,
    "link": "https://www.facebook.com/reel/1152372691036136/"
-  },
-  {
-   "titulo": "Porto Velho nasceu de uma ferrovia chamada Ferrovia do Diabo #NorteNoMapa #PortoVelho #Rondônia",
-   "quando": "2026-11-26T23:57:20+0000",
-   "views": 1,
-   "segundos": 150,
-   "link": "https://www.facebook.com/reel/4583084315292892/"
   }
  ],
  "pagina": {

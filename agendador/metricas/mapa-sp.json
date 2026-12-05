@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-05T13:43:58+00:00",
+ "conferido": "2026-12-05T16:45:08+00:00",
  "reels": [
   {
    "id": "18125391034948334",
@@ -7,7 +7,7 @@
    "legenda": "Holambra (SP): o nome dela esconde três países! #Holambra #SãoPaulo #flores",
    "link": "https://www.instagram.com/reel/DgkWY8MPi1U/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -82,7 +82,7 @@
    "legenda": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #PaulistaNoMapa #SãoCarlos #SãoPaulo",
    "link": "https://www.instagram.com/reel/DgicbtNs-MC/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1,
    "comentarios_top": [
     "Faz sao joao da boa vista por favorr❤️"
@@ -160,7 +160,7 @@
    "legenda": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #PaulistaNoMapa #Sumaré #SãoPaulo",
    "link": "https://www.instagram.com/reel/DggfKySPSFK/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "comentarios_top": [
     "Guarujá"
@@ -449,17 +449,41 @@
  ],
  "youtube": [
   {
+   "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Shorts",
+   "quando": "2026-12-05T13:50:51Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JJIH6oMioVM"
+  },
+  {
+   "titulo": "Holambra (SP): o nome dela esconde três países! #Shorts",
+   "quando": "2026-12-05T13:50:23Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UtgzGM7Osy8"
+  },
+  {
+   "titulo": "Borá (SP): a menor cidade do estado inteiro! #Shorts",
+   "quando": "2026-12-05T13:48:47Z",
+   "views": 382,
+   "curtidas": 9,
+   "comentarios": 1,
+   "link": "https://youtu.be/sVIhqZqLTPo"
+  },
+  {
    "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #Shorts",
    "quando": "2026-12-05T01:00:24Z",
-   "views": 483,
-   "curtidas": 4,
+   "views": 470,
+   "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/xRWekClYMWM"
   },
   {
    "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #Shorts",
    "quando": "2026-12-05T00:25:25Z",
-   "views": 507,
+   "views": 585,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Ui5wEhq4l7c"
@@ -467,15 +491,15 @@
   {
    "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Shorts",
    "quando": "2026-12-04T22:41:52Z",
-   "views": 12,
-   "curtidas": 0,
+   "views": 16,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/83EINHXYtXg"
   },
   {
    "titulo": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #Shorts",
    "quando": "2026-12-04T21:10:01Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/LQStzXFwmbk"
@@ -483,7 +507,7 @@
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 24,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -491,7 +515,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -499,7 +523,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #Shorts",
    "quando": "2026-12-04T13:05:59Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/nkh6QkArSVg"
@@ -507,7 +531,7 @@
   {
    "titulo": "Araraquara (SP): o nome quer dizer morada do dia! #Shorts",
    "quando": "2026-12-04T13:05:02Z",
-   "views": 19,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/gkj88PhUh2c"
@@ -539,7 +563,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 459,
+   "views": 460,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -547,7 +571,7 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 599,
+   "views": 682,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
@@ -555,7 +579,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #Shorts",
    "quando": "2026-12-03T23:58:37Z",
-   "views": 20,
+   "views": 23,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0Wap1To8xhw"
@@ -563,7 +587,7 @@
   {
    "titulo": "Mesópolis (SP): já teve 7.500 moradores e hoje não chega a 2 mil #Shorts",
    "quando": "2026-12-03T23:28:56Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MX8zkiFeAzM"
@@ -571,7 +595,7 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 118,
+   "views": 119,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/Cp-Cnh90H-k"
@@ -579,7 +603,7 @@
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 51,
+   "views": 52,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
@@ -595,7 +619,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 138,
+   "views": 144,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -611,7 +635,7 @@
   {
    "titulo": "Fernão: nasceu do primeiro café no sertão e hoje vive da laranja #Shorts",
    "quando": "2026-11-29T23:06:55Z",
-   "views": 301,
+   "views": 303,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/16o_NBPIZvU"
@@ -619,7 +643,7 @@
   {
    "titulo": "Indaiatuba: do bairro rural de Itu ao Parque Ecológico e à uva #Shorts",
    "quando": "2026-11-29T20:44:23Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p3GVUNLTATA"
@@ -627,7 +651,7 @@
   {
    "titulo": "Cotia já teve a maior cooperativa agrícola do Brasil #Shorts",
    "quando": "2026-11-29T16:08:46Z",
-   "views": 181,
+   "views": 183,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/rVv7pTPqzKQ"
@@ -643,7 +667,7 @@
   {
    "titulo": "Várzea Paulista: a cidade das orquídeas que nasceu por causa de um trem #Shorts",
    "quando": "2026-11-29T11:01:05Z",
-   "views": 212,
+   "views": 214,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/K_j6-G0SqCU"
@@ -707,7 +731,7 @@
   {
    "titulo": "União Paulista  a cidade fundada para unir as pessoas #PaulistaNoMapa #UniãoPaulista #SãoPaulo",
    "quando": "2026-11-28T09:00:12Z",
-   "views": 289,
+   "views": 291,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/TcbiUzuWlao"
@@ -743,30 +767,6 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/700fZsSCRkc"
-  },
-  {
-   "titulo": "Nova Castilho só virou município em dezembro de 1995! #Shorts",
-   "quando": "2026-11-28T02:31:26Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/O-Qm-c_bvII"
-  },
-  {
-   "titulo": "Mauá  do Barão de Mauá à cidade das fábricas e do trem #PaulistaNoMapa #Mauá #SãoPaulo",
-   "quando": "2026-11-27T23:00:07Z",
-   "views": 66,
-   "curtidas": 4,
-   "comentarios": 1,
-   "link": "https://youtu.be/js9oL_YY1Bg"
-  },
-  {
-   "titulo": "Dirce Reis  o povoado que nasceu da divisão de uma fazenda #PaulistaNoMapa #DirceReis #SãoPaulo",
-   "quando": "2026-11-27T21:00:20Z",
-   "views": 32,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/YBB0hNNolW0"
   }
  ],
  "facebook": [
@@ -780,7 +780,7 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
    "quando": "2026-12-05T10:10:17+0000",
-   "views": 221,
+   "views": 223,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1170565392349487/"
   },
@@ -871,7 +871,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 5261,
+   "views": 5264,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
