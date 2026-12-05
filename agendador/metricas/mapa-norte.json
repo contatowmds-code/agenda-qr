@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-05T02:33:34+00:00",
+ "conferido": "2026-12-05T05:34:49+00:00",
  "reels": [
   {
    "id": "18035928326912573",
@@ -7,7 +7,7 @@
    "legenda": "Porto Nacional (TO): a cidade que deu origem a oito municípios #NorteNoMapa #PortoNacional #Tocantins",
    "link": "https://www.instagram.com/reel/DgjH6qRh9_n/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 5,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -62,7 +62,7 @@
    "legenda": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
    "link": "https://www.instagram.com/reel/DgipnaGzxLY/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -200,7 +200,7 @@
    "legenda": "Ananindeua, a segunda maior cidade do Pará! #NorteNoMapa #Ananindeua #Pará",
    "link": "https://www.instagram.com/reel/DgVM7YQADrV/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -333,7 +333,7 @@
    "legenda": "Parauapebas: a cidade que nasceu da maior reserva de minério do mundo #NorteNoMapa #Parauapebas #Pará",
    "link": "https://www.instagram.com/reel/DgQh6LigYwk/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 1,
    "comentarios_top": [
     "😍😍😍"
@@ -410,31 +410,31 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 95,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
   },
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 35,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 68,
+   "curtidas": 4,
+   "comentarios": 1,
    "link": "https://youtu.be/vFPrUXOvnMI"
   },
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
    "quando": "2026-12-05T00:20:48Z",
-   "views": 129,
-   "curtidas": 3,
+   "views": 170,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/4A7V9urXXkA"
   },
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #Shorts",
    "quando": "2026-12-04T23:20:54Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cSuSUyPNSK0"
@@ -450,7 +450,7 @@
   {
    "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #Shorts",
    "quando": "2026-12-04T21:45:35Z",
-   "views": 128,
+   "views": 161,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4NaDTjQ5xZA"
@@ -458,7 +458,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 152,
+   "views": 198,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
@@ -466,15 +466,15 @@
   {
    "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
    "quando": "2026-12-04T19:24:27Z",
-   "views": 229,
-   "curtidas": 2,
+   "views": 273,
+   "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/LnNtHLR3foQ"
   },
   {
    "titulo": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Shorts",
    "quando": "2026-12-03T22:04:50Z",
-   "views": 6,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_De49Ty_f8s"
@@ -506,7 +506,7 @@
   {
    "titulo": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Shorts",
    "quando": "2026-12-03T17:47:50Z",
-   "views": 9,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TDdB75XtNO4"
@@ -514,7 +514,7 @@
   {
    "titulo": "Centenário (TO): a cidade que nasceu por causa de uma professora #Shorts",
    "quando": "2026-12-03T17:02:53Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8WFsOf7Inbs"
@@ -530,7 +530,7 @@
   {
    "titulo": "Taipas do Tocantins (TO): asfalto de R$ 68 milhões depois de 35 anos #Shorts",
    "quando": "2026-12-03T14:02:21Z",
-   "views": 81,
+   "views": 84,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/4_7ezq9ZqYA"
@@ -538,7 +538,7 @@
   {
    "titulo": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Shorts",
    "quando": "2026-12-03T13:34:30Z",
-   "views": 885,
+   "views": 896,
    "curtidas": 24,
    "comentarios": 11,
    "link": "https://youtu.be/fslzT7L8aJQ"
@@ -546,7 +546,7 @@
   {
    "titulo": "Brasilândia do Tocantins, a cidade que cresceu com a Belém-Brasília! #Shorts",
    "quando": "2026-12-03T11:59:09Z",
-   "views": 201,
+   "views": 212,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/6YlKaebYqNc"
@@ -554,7 +554,7 @@
   {
    "titulo": "Barcarena, a cidade do porto de Vila do Conde! #Shorts",
    "quando": "2026-11-29T22:57:16Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UVf6KtZunTs"
@@ -650,7 +650,7 @@
   {
    "titulo": "Acrelândia  a cidade dos geoglifos, desenhos gigantes no chão #AcreanoNoMapa #Acrelândia #AC",
    "quando": "2026-11-27T23:00:11Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/_ktFRS1Qt7s"
@@ -666,7 +666,7 @@
   {
    "titulo": "Manaus tem o primeiro patrimônio cultural do Norte #NorteNoMapa #Manaus #Amazonas",
    "quando": "2026-11-27T21:00:06Z",
-   "views": 1233,
+   "views": 1234,
    "curtidas": 38,
    "comentarios": 17,
    "link": "https://youtu.be/mXIPwHxXbZY"
@@ -698,7 +698,7 @@
   {
    "titulo": "Oliveira de Fátima é a menor cidade do Tocantins #NorteNoMapa #OliveiraDeFátima #Tocantins",
    "quando": "2026-11-27T15:00:25Z",
-   "views": 44,
+   "views": 46,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yQK32tqBo3A"
@@ -706,7 +706,7 @@
   {
    "titulo": "O Theatro da Paz, em Belém, virou Patrimônio Mundial #NorteNoMapa #Belém #Pará",
    "quando": "2026-11-27T09:00:13Z",
-   "views": 1291,
+   "views": 1292,
    "curtidas": 34,
    "comentarios": 12,
    "link": "https://youtu.be/dAW24hkBMkc"
@@ -1017,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 17,
+  "followers_count": 18,
   "media_count": 61
  }
 }

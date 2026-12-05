@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-05T02:33:34+00:00",
+ "conferido": "2026-12-05T05:34:49+00:00",
  "reels": [
   {
    "id": "18083313854737091",
@@ -7,9 +7,14 @@
    "legenda": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #CatarinenseNoMapa #BalnearioCamboriu #SantaCat",
    "link": "https://www.instagram.com/reel/DgjJYo3hNJ0/",
    "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Mapa"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18100984670439039",
@@ -34,12 +39,12 @@
    "curtidas": 3,
    "comentarios": 6,
    "comentarios_top": [
+    "correia pinto",
     "São Miguel da boa vista SC",
     "Joinville",
     "Joinville",
     "🔥",
-    "Rio Fortuna",
-    "correia pinto"
+    "Rio Fortuna"
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
@@ -54,8 +59,8 @@
    "comentarios": 3,
    "comentarios_top": [
     "Maravilha SC curte aí",
-    "Angelina pfvr 😢",
-    "correia pinto"
+    "correia pinto",
+    "Angelina pfvr 😢"
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
@@ -104,12 +109,7 @@
    "link": "https://www.instagram.com/reel/DghLeKjMZ1O/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Benedito Novo"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17916619008480237",
@@ -160,10 +160,10 @@
    "curtidas": 17,
    "comentarios": 5,
    "comentarios_top": [
+    "👏🏻👏🏻👏🏻",
     "👏👏👏nossa Forquilhinha",
     "Nossa querida e amada Forquilhinha 👏🏻❤️",
-    "Faz de taiópolis",
-    "👏🏻👏🏻👏🏻"
+    "Faz de taiópolis"
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
@@ -507,7 +507,7 @@
   {
    "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #Shorts",
    "quando": "2026-12-05T01:53:14Z",
-   "views": 1,
+   "views": 59,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qhX_ZQxX2nw"
@@ -515,15 +515,15 @@
   {
    "titulo": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #Shorts",
    "quando": "2026-12-05T00:32:41Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 47,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/BMqSM4cC7HY"
   },
   {
    "titulo": "Antônio Carlos (SC): mais da metade da lavoura é alface #Shorts",
    "quando": "2026-12-04T10:01:46Z",
-   "views": 28,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qAKLyabdzZI"
@@ -531,7 +531,7 @@
   {
    "titulo": "Florianópolis (SC): a ilha ficou quase 4 vezes maior em 50 anos #Shorts",
    "quando": "2026-12-04T09:39:46Z",
-   "views": 153,
+   "views": 170,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/Lrv3Tp-tRa8"
@@ -539,7 +539,7 @@
   {
    "titulo": "Monte Castelo (SC): a cidade tem o nome de uma batalha da Segunda Guerra #Shorts",
    "quando": "2026-12-04T09:30:54Z",
-   "views": 39,
+   "views": 52,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/zNIiR2dLXfg"
@@ -555,7 +555,7 @@
   {
    "titulo": "Bom Retiro (SC): a cidade produz 450 toneladas de mel por ano #Shorts",
    "quando": "2026-12-04T08:56:25Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ed_y4Rj08MI"
@@ -563,7 +563,7 @@
   {
    "titulo": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Shorts",
    "quando": "2026-12-04T08:48:11Z",
-   "views": 76,
+   "views": 77,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Qb9XIREoeRo"
@@ -571,7 +571,7 @@
   {
    "titulo": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Shorts",
    "quando": "2026-12-04T03:02:16Z",
-   "views": 93,
+   "views": 94,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/wvt8E58Yu8M"
@@ -587,7 +587,7 @@
   {
    "titulo": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Shorts",
    "quando": "2026-12-04T01:15:14Z",
-   "views": 45,
+   "views": 48,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/tv_uZct4J0k"
@@ -611,7 +611,7 @@
   {
    "titulo": "Jupiá (SC): soja vale 72% da lavoura de cidade com 2.744 pessoas #Shorts",
    "quando": "2026-12-03T22:09:45Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Iq0j3ALZpxY"
@@ -635,7 +635,7 @@
   {
    "titulo": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #Shorts",
    "quando": "2026-12-03T20:17:23Z",
-   "views": 22,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/PF2vS7ZHzTo"
@@ -651,7 +651,7 @@
   {
    "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Shorts",
    "quando": "2026-12-03T19:14:39Z",
-   "views": 225,
+   "views": 228,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/145a3VErFHc"
@@ -667,7 +667,7 @@
   {
    "titulo": "Braço do Norte (SC): a população mais que triplicou desde 1970 #Shorts",
    "quando": "2026-12-03T18:06:50Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/bKsOV3E8-Y0"
@@ -675,7 +675,7 @@
   {
    "titulo": "Santa Helena (SC): a 810 km da capital, com 16 milhões de litros de leite #Shorts",
    "quando": "2026-12-03T17:30:33Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-DDPkLaP-uI"
@@ -683,7 +683,7 @@
   {
    "titulo": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Shorts",
    "quando": "2026-12-03T16:51:40Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/7DpbEelMSTk"
@@ -707,7 +707,7 @@
   {
    "titulo": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #Shorts",
    "quando": "2026-12-03T14:15:38Z",
-   "views": 168,
+   "views": 177,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/wi95XoXeQD4"
@@ -763,7 +763,7 @@
   {
    "titulo": "Araquari: a cidade da BMW que nasceu como Paraty #Shorts",
    "quando": "2026-11-29T08:02:35Z",
-   "views": 143,
+   "views": 145,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/QNlyJWF2uXQ"
@@ -836,7 +836,7 @@
   {
    "titulo": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #CatarinenseNoMapa #Tangará #SantaCatarina",
    "quando": "2026-12-05T00:34:46+0000",
-   "views": 121,
+   "views": 205,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1167151782726735/"
   },
@@ -1018,7 +1018,7 @@
   {
    "titulo": "Araquari: a cidade da BMW que nasceu como Paraty #CatarinenseNoMapa #Araquari #SantaCatarina",
    "quando": "2026-12-01T22:24:30+0000",
-   "views": 123,
+   "views": 127,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1487646516882904/"
   },
@@ -1114,7 +1114,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13620,
+  "followers_count": 13621,
   "media_count": 88
  }
 }
