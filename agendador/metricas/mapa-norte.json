@@ -1,15 +1,42 @@
 {
- "conferido": "2026-12-05T00:02:23+00:00",
+ "conferido": "2026-12-05T02:33:34+00:00",
  "reels": [
+  {
+   "id": "18035928326912573",
+   "quando": "2026-12-05T01:42:38+0000",
+   "legenda": "Porto Nacional (TO): a cidade que deu origem a oito municípios #NorteNoMapa #PortoNacional #Tocantins",
+   "link": "https://www.instagram.com/reel/DgjH6qRh9_n/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18661363276000025",
+   "quando": "2026-12-05T01:10:52+0000",
+   "legenda": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #NorteNoMapa #OliveiraDeFátima #Tocantins",
+   "link": "https://www.instagram.com/reel/DgjERciisz9/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18171121213465699",
+   "quando": "2026-12-05T00:22:03+0000",
+   "legenda": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #NorteNoMapa #Belém #Pará",
+   "link": "https://www.instagram.com/reel/Dgi-sZHSqDz/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18136857229832021",
    "quando": "2026-12-04T23:22:04+0000",
    "legenda": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
    "link": "https://www.instagram.com/reel/Dgi305os3G7/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "17920137957510025",
@@ -26,7 +53,7 @@
    "legenda": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #NorteNoMapa #Cujubim #Rondônia",
    "link": "https://www.instagram.com/reel/Dgis9Z1hkv4/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -35,7 +62,7 @@
    "legenda": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
    "link": "https://www.instagram.com/reel/DgipnaGzxLY/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -377,40 +404,37 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18089466101713484",
-   "quando": "2026-11-27T01:03:58+0000",
-   "legenda": "Lavandeira: a cidade que nasceu de lavadeiras no rio Palmas #NorteNoMapa #Lavandeira #Tocantins",
-   "link": "https://www.instagram.com/reel/DgOdDGVoag4/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "17965282728214875",
-   "quando": "2026-11-27T00:20:05+0000",
-   "legenda": "Palmas: a capital desenhada do zero que nasceu em 1989 #NorteNoMapa #Palmas #Tocantins",
-   "link": "https://www.instagram.com/reel/DgOYBhRIU48/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18075910679786881",
-   "quando": "2026-11-26T23:58:23+0000",
-   "legenda": "Porto Velho nasceu de uma ferrovia chamada Ferrovia do Diabo #NorteNoMapa #PortoVelho #Rondônia",
-   "link": "https://www.instagram.com/reel/DgOVncfz30v/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
+   "quando": "2026-12-05T01:41:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/hCHTOsrFhCk"
+  },
+  {
+   "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
+   "quando": "2026-12-05T01:09:21Z",
+   "views": 35,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/vFPrUXOvnMI"
+  },
+  {
+   "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
+   "quando": "2026-12-05T00:20:48Z",
+   "views": 129,
+   "curtidas": 3,
+   "comentarios": 1,
+   "link": "https://youtu.be/4A7V9urXXkA"
+  },
+  {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #Shorts",
    "quando": "2026-12-04T23:20:54Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cSuSUyPNSK0"
@@ -418,7 +442,7 @@
   {
    "titulo": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #Shorts",
    "quando": "2026-12-04T22:49:11Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/o6SChijcEnI"
@@ -426,23 +450,23 @@
   {
    "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #Shorts",
    "quando": "2026-12-04T21:45:35Z",
-   "views": 90,
-   "curtidas": 2,
+   "views": 128,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4NaDTjQ5xZA"
   },
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 109,
-   "curtidas": 2,
+   "views": 152,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
   },
   {
    "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
    "quando": "2026-12-04T19:24:27Z",
-   "views": 156,
+   "views": 229,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/LnNtHLR3foQ"
@@ -450,7 +474,7 @@
   {
    "titulo": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Shorts",
    "quando": "2026-12-03T22:04:50Z",
-   "views": 8,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_De49Ty_f8s"
@@ -458,7 +482,7 @@
   {
    "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Shorts",
    "quando": "2026-12-03T21:37:16Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vEjftFZf2I8"
@@ -507,16 +531,16 @@
    "titulo": "Taipas do Tocantins (TO): asfalto de R$ 68 milhões depois de 35 anos #Shorts",
    "quando": "2026-12-03T14:02:21Z",
    "views": 81,
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/4_7ezq9ZqYA"
   },
   {
    "titulo": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Shorts",
    "quando": "2026-12-03T13:34:30Z",
-   "views": 777,
-   "curtidas": 25,
-   "comentarios": 10,
+   "views": 885,
+   "curtidas": 24,
+   "comentarios": 11,
    "link": "https://youtu.be/fslzT7L8aJQ"
   },
   {
@@ -627,7 +651,7 @@
    "titulo": "Acrelândia  a cidade dos geoglifos, desenhos gigantes no chão #AcreanoNoMapa #Acrelândia #AC",
    "quando": "2026-11-27T23:00:11Z",
    "views": 36,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/_ktFRS1Qt7s"
   },
@@ -674,7 +698,7 @@
   {
    "titulo": "Oliveira de Fátima é a menor cidade do Tocantins #NorteNoMapa #OliveiraDeFátima #Tocantins",
    "quando": "2026-11-27T15:00:25Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yQK32tqBo3A"
@@ -702,33 +726,30 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/k0qOeFqj0gI"
-  },
-  {
-   "titulo": "Lavandeira: a cidade que nasceu de lavadeiras no rio Palmas #Shorts",
-   "quando": "2026-11-27T03:40:18Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/oO9ZcmLF8Ng"
-  },
-  {
-   "titulo": "Palmas: a capital desenhada do zero que nasceu em 1989 #Shorts",
-   "quando": "2026-11-27T03:40:07Z",
-   "views": 2,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/NYfGktnJ9y0"
-  },
-  {
-   "titulo": "Santarém: os rios Tapajós e Amazonas correm lado a lado #Shorts",
-   "quando": "2026-11-26T23:55:01Z",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/lx4iUlR-hyg"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #NorteNoMapa #PortoNacional #Tocantins",
+   "quando": "2026-12-05T02:06:49+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1706408877618132/"
+  },
+  {
+   "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #NorteNoMapa #OliveiraDeFátima #Tocantins",
+   "quando": "2026-12-05T01:27:27+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1507384431266945/"
+  },
+  {
+   "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #NorteNoMapa #Belém #Pará",
+   "quando": "2026-12-05T00:44:38+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/2193282794629178/"
+  },
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
    "quando": "2026-12-04T23:44:29+0000",
@@ -753,7 +774,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
    "quando": "2026-12-04T21:25:53+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1146643018154970/"
   },
@@ -987,27 +1008,6 @@
    "views": 0,
    "segundos": 223,
    "link": "https://www.facebook.com/reel/4639638186363480/"
-  },
-  {
-   "titulo": "Macapá é a única capital brasileira cortada pela linha do Equador #NorteNoMapa #Macapá #Amapá",
-   "quando": "2026-11-26T21:56:20+0000",
-   "views": 0,
-   "segundos": 138,
-   "link": "https://www.facebook.com/reel/2410121686483714/"
-  },
-  {
-   "titulo": "Chapada de Areia tem 31 bois por morador #NorteNoMapa #ChapadaDeAreia #Tocantins",
-   "quando": "2026-11-26T15:55:24+0000",
-   "views": 0,
-   "segundos": 230,
-   "link": "https://www.facebook.com/reel/1502870811747038/"
-  },
-  {
-   "titulo": "Boa Vista é a única capital brasileira inteira acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
-   "quando": "2026-11-26T09:54:04+0000",
-   "views": 0,
-   "segundos": 211,
-   "link": "https://www.facebook.com/reel/1048182024961817/"
   }
  ],
  "pagina": {
@@ -1018,6 +1018,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 17,
-  "media_count": 58
+  "media_count": 61
  }
 }

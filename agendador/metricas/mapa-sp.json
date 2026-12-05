@@ -1,6 +1,34 @@
 {
- "conferido": "2026-12-05T00:02:23+00:00",
+ "conferido": "2026-12-05T02:33:34+00:00",
  "reels": [
+  {
+   "id": "18109819730365643",
+   "quando": "2026-12-05T02:02:03+0000",
+   "legenda": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Guapiara #SãoPaulo #tomate",
+   "link": "https://www.instagram.com/reel/DgjKI0OozwR/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17914957470304935",
+   "quando": "2026-12-05T01:01:45+0000",
+   "legenda": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #VárzeaPaulista #SãoPaulo #orquíde",
+   "link": "https://www.instagram.com/reel/DgjDQS2R3x6/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18110195372565305",
+   "quando": "2026-12-05T00:26:55+0000",
+   "legenda": "Arandu (SP): a cidade com nome de barulho de papagaios! #PaulistaNoMapa #Arandu #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dgi_QBCvwY7/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18111133274348725",
    "quando": "2026-12-04T22:43:48+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/DgizcN-y4We/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18042187487851682",
@@ -417,68 +444,31 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18342540334275219",
-   "quando": "2026-11-27T23:01:52+0000",
-   "legenda": "Uru, uma das menores cidades de SP, tem nome de rio e de pássaro! #PaulistaNoMapa #Uru #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQz8PmBh0M/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Indaiatuba",
-    "Indaiatuba",
-    "Indaiatuba"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17957861661295394",
-   "quando": "2026-11-27T21:33:48+0000",
-   "legenda": "Mauá_ do Barão de Mauá à cidade das fábricas e do trem #PaulistaNoMapa #Mauá #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQp1icgtIW/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 11,
-   "comentarios_top": [
-    "Arandu",
-    "Arandu",
-    "Arandu",
-    "Arandu",
-    "Arandu",
-    "Arandu",
-    "Arandu",
-    "Arandu"
-   ],
-   "comentarios_lidos": 11,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18427608595153196",
-   "quando": "2026-11-27T20:03:58+0000",
-   "legenda": "Mogi das Cruzes é conhecida como a Terra do Caqui! #PaulistaNoMapa #MogiDasCruzes #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQflNrJdqg/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Cidade Grande do Alto Tietê 🔥🔥🔥",
-    "Por favor",
-    "Jardim das Oliveiras Itaim Paulista"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #Shorts",
+   "quando": "2026-12-05T01:00:24Z",
+   "views": 387,
+   "curtidas": 4,
+   "comentarios": 3,
+   "link": "https://youtu.be/xRWekClYMWM"
+  },
+  {
+   "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #Shorts",
+   "quando": "2026-12-05T00:25:25Z",
+   "views": 353,
+   "curtidas": 9,
+   "comentarios": 1,
+   "link": "https://youtu.be/Ui5wEhq4l7c"
+  },
+  {
    "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Shorts",
    "quando": "2026-12-04T22:41:52Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/83EINHXYtXg"
   },
   {
@@ -500,7 +490,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 16,
+   "views": 21,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -508,7 +498,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #Shorts",
    "quando": "2026-12-04T13:05:59Z",
-   "views": 8,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/nkh6QkArSVg"
@@ -516,7 +506,7 @@
   {
    "titulo": "Araraquara (SP): o nome quer dizer morada do dia! #Shorts",
    "quando": "2026-12-04T13:05:02Z",
-   "views": 12,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/gkj88PhUh2c"
@@ -540,7 +530,7 @@
   {
    "titulo": "Ribeirão dos Índios (SP): 60 anos pra virar cidade #Shorts",
    "quando": "2026-12-04T01:56:08Z",
-   "views": 328,
+   "views": 372,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1qOqRql-TPE"
@@ -548,7 +538,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 451,
+   "views": 452,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -556,15 +546,15 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 533,
-   "curtidas": 5,
+   "views": 556,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
   },
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #Shorts",
    "quando": "2026-12-03T23:58:37Z",
-   "views": 7,
+   "views": 15,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0Wap1To8xhw"
@@ -572,7 +562,7 @@
   {
    "titulo": "Mesópolis (SP): já teve 7.500 moradores e hoje não chega a 2 mil #Shorts",
    "quando": "2026-12-03T23:28:56Z",
-   "views": 6,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MX8zkiFeAzM"
@@ -580,15 +570,15 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 64,
+   "views": 88,
    "curtidas": 4,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/Cp-Cnh90H-k"
   },
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 37,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
@@ -604,7 +594,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 89,
+   "views": 112,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -684,7 +674,7 @@
   {
    "titulo": "Turiúba tem nome tupi de planta dourada e nasceu entre dois ribeirões #Shorts",
    "quando": "2026-11-28T23:49:51Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/EOAYpYgnwgw"
@@ -772,33 +762,38 @@
   {
    "titulo": "Dirce Reis  o povoado que nasceu da divisão de uma fazenda #PaulistaNoMapa #DirceReis #SãoPaulo",
    "quando": "2026-11-27T21:00:20Z",
-   "views": 26,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YBB0hNNolW0"
-  },
-  {
-   "titulo": "Trabiju nasceu de um trilho de trem e só virou cidade em 1995 #Shorts",
-   "quando": "2026-11-27T19:04:15Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/i0R5GJ9x4qI"
-  },
-  {
-   "titulo": "Diadema  da serraria a vapor a 13 mil pessoas por km² #PaulistaNoMapa #Diadema #SãoPaulo",
-   "quando": "2026-11-27T15:00:17Z",
-   "views": 133,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/NM-yQrj8mkA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Guapiara #SãoPaulo #tomate",
+   "quando": "2026-12-05T02:03:57+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1654239373115704/"
+  },
+  {
+   "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #VárzeaPaulista #SãoPaulo #orquíde",
+   "quando": "2026-12-05T01:20:44+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1872200847531880/"
+  },
+  {
+   "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #PaulistaNoMapa #Arandu #SãoPaulo",
+   "quando": "2026-12-05T00:41:10+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/2907242169660899/"
+  },
+  {
    "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Ourinhos #SãoPaulo #turismo",
    "quando": "2026-12-04T23:00:30+0000",
-   "views": 25,
+   "views": 232,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1150738861001215/"
   },
@@ -826,7 +821,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #PaulistaNoMapa #TorreDePedra #SãoPaulo",
    "quando": "2026-12-04T18:07:33+0000",
-   "views": 201,
+   "views": 202,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/4603227076611733/"
   },
@@ -861,7 +856,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 5250,
+   "views": 5257,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
@@ -1053,27 +1048,6 @@
    "views": 0,
    "segundos": 153,
    "link": "https://www.facebook.com/reel/1585110313334034/"
-  },
-  {
-   "titulo": "Franca: a capital nacional do basquete, no interior de SP #PaulistaNoMapa #Franca #SãoPaulo",
-   "quando": "2026-11-27T19:33:11+0000",
-   "views": 0,
-   "segundos": 239,
-   "link": "https://www.facebook.com/reel/1148170551402434/"
-  },
-  {
-   "titulo": "Bauru: do sanduíche famoso ao primeiro astronauta brasileiro #PaulistaNoMapa #Bauru #SãoPaulo",
-   "quando": "2026-11-27T19:28:18+0000",
-   "views": 0,
-   "segundos": 233,
-   "link": "https://www.facebook.com/reel/2326011544909988/"
-  },
-  {
-   "titulo": "Trabiju nasceu de um trilho de trem e só virou cidade em 1995 #PaulistaNoMapa #Trabiju #SãoPaulo",
-   "quando": "2026-11-27T19:06:57+0000",
-   "views": 0,
-   "segundos": 221,
-   "link": "https://www.facebook.com/reel/1627020278651206/"
   }
  ],
  "pagina": {
@@ -1083,7 +1057,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 121,
-  "media_count": 64
+  "followers_count": 123,
+  "media_count": 67
  }
 }

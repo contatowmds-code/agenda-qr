@@ -1,6 +1,49 @@
 {
- "conferido": "2026-12-05T00:02:23+00:00",
+ "conferido": "2026-12-05T02:33:34+00:00",
  "reels": [
+  {
+   "id": "17979432738159990",
+   "quando": "2026-12-05T02:12:28+0000",
+   "legenda": "São Joaquim de Bicas (MG): mulheres armadas defenderam uma pedra #SaoJoaquimdeBicas #MinasGerais #historia",
+   "link": "https://www.instagram.com/reel/DgjLU13BvrO/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18002655950828937",
+   "quando": "2026-12-05T01:39:21+0000",
+   "legenda": "Delfinópolis (MG): mais de 150 cachoeiras #MineiroNoMapa #Delfinópolis #MinasGerais",
+   "link": "https://www.instagram.com/reel/DgjHij0Bx_1/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18134246330488833",
+   "quando": "2026-12-05T00:51:30+0000",
+   "legenda": "Grupiara (MG): 4ª menor cidade de Minas nasceu de chão de diamante #Grupiara #MinasGerais #diamante",
+   "link": "https://www.instagram.com/reel/DgjCBOlB29d/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1
+  },
+  {
+   "id": "17995630410118127",
+   "quando": "2026-12-05T00:05:10+0000",
+   "legenda": "São Gonçalo do Rio Preto (MG): praia de areia branca no meio do rio #MineiroNoMapa #SãoGonçaloDoRioPreto #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dgi8xBOIHN1/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Faz de itanhomi por favor",
+    "Florestal"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18108874937640082",
    "quando": "2026-12-04T22:34:18+0000",
@@ -9,7 +52,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 3,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Florestal",
     "Florestal",
@@ -24,17 +66,18 @@
    "legenda": "Perdigão (MG): quase triplicou de moradores desde 1970 #MineiroNoMapa #Perdigão #MinasGerais",
    "link": "https://www.instagram.com/reel/DgioXRVOI8J/",
    "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 6,
+   "curtidas": 11,
+   "comentarios": 7,
    "comentarios_top": [
     "Florestal",
     "Florestal",
     "Florestal",
     "Faz Florestal",
+    "LAGOA DOURADA",
     "Faz da cidade de Lima Duarte Nao zona da mata mineira",
     "Faz nova era"
    ],
-   "comentarios_lidos": 6,
+   "comentarios_lidos": 7,
    "mapa_nos_comentarios": 0
   },
   {
@@ -43,7 +86,7 @@
    "legenda": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Muriaé #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DgibYyLT2WA/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -52,19 +95,19 @@
    "legenda": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Ituiutaba #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DghXD5gB_Tx/",
    "tipo": "REELS",
-   "curtidas": 32,
-   "comentarios": 8,
+   "curtidas": 37,
+   "comentarios": 9,
    "comentarios_top": [
     "Lagoa santa mg pf nunca fui escolhido 🙌🙌❤️",
     "Sao jose dos salgados",
+    "Minha cidade.",
     "Iapu",
     "Ituiutaba uai",
     "Santa vitória mg",
     "👏👏👏👏👏👏👏",
-    "Araporã MG na divisa com Itumbiara GO tem um das maiores represas de usina hidroelétrica do Brasil",
-    "Eloi mendessss"
+    "Araporã MG na divisa com Itumbiara GO tem um das maiores represas de usina hidroelétrica do Brasil"
    ],
-   "comentarios_lidos": 8,
+   "comentarios_lidos": 9,
    "mapa_nos_comentarios": 0
   },
   {
@@ -109,17 +152,17 @@
    "legenda": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #CoronelFabriciano #MinasGerais",
    "link": "https://www.instagram.com/reel/DggrX5duPkc/",
    "tipo": "REELS",
-   "curtidas": 133,
+   "curtidas": 152,
    "comentarios": 22,
    "comentarios_top": [
     "Eu moro em fabriciano",
+    "Belo oriente",
     "Ipaba",
     "São José do goiabal",
     "😍😍",
     "Minha cidade",
     "@kv__midia",
-    "@)",
-    "Mapa"
+    "@)"
    ],
    "comentarios_lidos": 22,
    "mapa_nos_comentarios": 4
@@ -238,7 +281,13 @@
    "link": "https://www.instagram.com/reel/DgfejtgKKcL/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "Ainda espero Felixlândia viu",
+    "Campo do meio"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18251668351311412",
@@ -246,7 +295,7 @@
    "legenda": "Seritinga: o nome quer dizer morro branco #MineiroNoMapa #Seritinga #MinasGerais",
    "link": "https://www.instagram.com/reel/DgfSqi0ukrl/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -256,7 +305,13 @@
    "link": "https://www.instagram.com/reel/DgfI5lfTefC/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "BIAS FORTES POR FAVOR 🔥🔥🔥🔥🔥",
+    "Felixlândiaaaa sou seguidor já"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18634385218065384",
@@ -407,7 +462,13 @@
    "link": "https://www.instagram.com/reel/DgQeq5RBPSP/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "Alfenas Minas gerais",
+    "Ipaba"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18001848689843263",
@@ -442,7 +503,7 @@
    "legenda": "Passabém: a 9ª menor cidade de Minas e seu Pastel de Angu #MineiroNoMapa #Passabém #MinasGerais",
    "link": "https://www.instagram.com/reel/DgQEFZFOZ-8/",
    "tipo": "REELS",
-   "curtidas": 211,
+   "curtidas": 212,
    "comentarios": 115,
    "comentarios_top": [
     "Desisto de itanhomi",
@@ -472,95 +533,53 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18117995015122377",
-   "quando": "2026-11-27T01:50:04+0000",
-   "legenda": "Conselheiro Lafaiete: a cidade que já foi Queluz #MineiroNoMapa #ConselheiroLafaiete #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgOiU4Rvig6/",
-   "tipo": "REELS",
-   "curtidas": 39,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Conseguimos",
-    "Cristiano Otoni",
-    "Queluzito",
-    "👏🔥"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17896718535683690",
-   "quando": "2026-11-27T01:20:44+0000",
-   "legenda": "Varginha: o café do Brasil e o ET de Minas #MineiroNoMapa #Varginha #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgOe-SEoaQ0/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "São João del rei",
-    "Conceição do rio verde por favor"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17907772155606577",
-   "quando": "2026-11-27T00:37:14+0000",
-   "legenda": "Pouso Alegre: a capital mineira do morango #MineiroNoMapa #PousoAlegre #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgOZ-txzhRp/",
-   "tipo": "REELS",
-   "curtidas": 13,
-   "comentarios": 35,
-   "comentarios_top": [
-    "Alfenas Minas gerais",
-    "Por favor itanhomi Por favor itanhomi",
-    "Por favor itanhomi",
-    "Sarzedo",
-    "Cade Felixlândiaaaa",
-    "Santa Luzia👏👏👏",
-    "Por favor itanhomi Por favor itanhomi",
-    "Por favor itanhomi"
-   ],
-   "comentarios_lidos": 35,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17966154309211254",
-   "quando": "2026-11-27T00:08:44+0000",
-   "legenda": "Teófilo Otoni virou capital de Minas e das pedras #MineiroNoMapa #TeófiloOtoni #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgOWuprMTY0/",
-   "tipo": "REELS",
-   "curtidas": 15,
-   "comentarios": 239,
-   "comentarios_top": [
-    "Por favor itanhomi",
-    "Resplendor mg",
-    "Sarzedo",
-    "São João del rei",
-    "Conselheiro Pena Minas Gerais",
-    "Sarzedo",
-    "Por favor itanhomi",
-    "Por favor itanhomi Por favor itanhomi"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São Joaquim de Bicas (MG): mulheres armadas defenderam uma pedra #Shorts",
+   "quando": "2026-12-05T02:10:31Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/YKX4ZuPTzxI"
+  },
+  {
+   "titulo": "Delfinópolis (MG): mais de 150 cachoeiras #Shorts",
+   "quando": "2026-12-05T01:37:03Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/CDyRHoYXTs4"
+  },
+  {
+   "titulo": "Grupiara (MG): 4ª menor cidade de Minas nasceu de chão de diamante #Shorts",
+   "quando": "2026-12-05T00:45:54Z",
+   "views": 207,
+   "curtidas": 4,
+   "comentarios": 0,
+   "link": "https://youtu.be/rIkCiUBOEQ4"
+  },
+  {
+   "titulo": "São Gonçalo do Rio Preto (MG): praia de areia branca no meio do rio #Shorts",
+   "quando": "2026-12-05T00:03:14Z",
+   "views": 152,
+   "curtidas": 6,
+   "comentarios": 0,
+   "link": "https://youtu.be/diGeEct0z8Y"
+  },
+  {
    "titulo": "Morada Nova de Minas (MG): ilha só de cientistas #Shorts",
    "quando": "2026-12-04T22:32:11Z",
-   "views": 3,
-   "curtidas": 1,
+   "views": 7,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/-xMQOnDvtLI"
   },
   {
    "titulo": "Perdigão (MG): quase triplicou de moradores desde 1970 #Shorts",
    "quando": "2026-12-04T21:04:17Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/uYjDIY8i8jg"
@@ -568,15 +587,15 @@
   {
    "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Shorts",
    "quando": "2026-12-04T19:11:20Z",
-   "views": 115,
-   "curtidas": 2,
+   "views": 160,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/h901jPeuBQE"
   },
   {
    "titulo": "Água Comprida (MG): a terra da cana tem só 2 mil moradores e uma fazenda tombada #Shorts",
    "quando": "2026-12-04T09:38:06Z",
-   "views": 292,
+   "views": 312,
    "curtidas": 10,
    "comentarios": 6,
    "link": "https://youtu.be/k--tv24tsyQ"
@@ -584,7 +603,7 @@
   {
    "titulo": "Senador José Bento (MG): a terra do café arábica tem só 2 mil moradores e um senador no no #Shorts",
    "quando": "2026-12-04T09:25:20Z",
-   "views": 63,
+   "views": 67,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/o1FuvXyR9Ls"
@@ -592,7 +611,7 @@
   {
    "titulo": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Shorts",
    "quando": "2026-12-04T09:14:13Z",
-   "views": 148,
+   "views": 162,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/1HKsiPaQvCA"
@@ -600,7 +619,7 @@
   {
    "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #Shorts",
    "quando": "2026-12-04T09:05:38Z",
-   "views": 72,
+   "views": 95,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/zG-Ggl2I4nU"
@@ -608,7 +627,7 @@
   {
    "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Shorts",
    "quando": "2026-12-04T08:43:13Z",
-   "views": 254,
+   "views": 262,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/D9kc5B5dMfY"
@@ -616,15 +635,15 @@
   {
    "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #Shorts",
    "quando": "2026-12-04T02:52:34Z",
-   "views": 149,
-   "curtidas": 4,
+   "views": 176,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/lVDw5IkvLQI"
   },
   {
    "titulo": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Shorts",
    "quando": "2026-12-04T02:33:12Z",
-   "views": 114,
+   "views": 131,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/3HOZtVspD5g"
@@ -632,7 +651,7 @@
   {
    "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Shorts",
    "quando": "2026-12-04T00:37:33Z",
-   "views": 245,
+   "views": 265,
    "curtidas": 8,
    "comentarios": 4,
    "link": "https://youtu.be/EripSFfhvyA"
@@ -640,7 +659,7 @@
   {
    "titulo": "Oliveira Fortes (MG): a cidadezinha que colhe banana e pêssego e produz leite #Shorts",
    "quando": "2026-12-04T00:02:15Z",
-   "views": 258,
+   "views": 271,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/HnG-FA6AtUk"
@@ -648,7 +667,7 @@
   {
    "titulo": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Shorts",
    "quando": "2026-12-03T23:11:50Z",
-   "views": 211,
+   "views": 215,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/HEXTMPTiheA"
@@ -656,7 +675,7 @@
   {
    "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
    "quando": "2026-12-03T21:32:56Z",
-   "views": 1019,
+   "views": 1031,
    "curtidas": 21,
    "comentarios": 9,
    "link": "https://youtu.be/SkS2k2PV-cM"
@@ -664,7 +683,7 @@
   {
    "titulo": "Olaria (MG): uma das 16 menores cidades de Minas tem 1.985 moradores e vive do morango #Shorts",
    "quando": "2026-12-03T20:33:01Z",
-   "views": 580,
+   "views": 577,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/X-dnsJ5g-8k"
@@ -672,7 +691,7 @@
   {
    "titulo": "Araxá (MG): a gruta de água radioativa e o castelo das termas #Shorts",
    "quando": "2026-12-03T19:40:42Z",
-   "views": 775,
+   "views": 799,
    "curtidas": 17,
    "comentarios": 10,
    "link": "https://youtu.be/fQzBlFAyhsc"
@@ -680,7 +699,7 @@
   {
    "titulo": "Douradoquara: o Rio Dourados e a cidade do Triângulo Mineiro #Shorts",
    "quando": "2026-12-03T16:55:49Z",
-   "views": 225,
+   "views": 234,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/bo5kFVtV3bE"
@@ -688,7 +707,7 @@
   {
    "titulo": "Nova Lima: a cidade do ouro com PIB de 12 bilhões #Shorts",
    "quando": "2026-12-03T15:41:18Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/roYx2ZLZUGw"
@@ -696,7 +715,7 @@
   {
    "titulo": "Seritinga: o nome quer dizer morro branco #Shorts",
    "quando": "2026-12-03T13:58:20Z",
-   "views": 238,
+   "views": 240,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/pfCMH-Dme_M"
@@ -704,7 +723,7 @@
   {
    "titulo": "Passos: a cidade que produz quase 90 milhões de litros de leite #Shorts",
    "quando": "2026-12-03T12:33:08Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2-ZzlK-3Qso"
@@ -712,7 +731,7 @@
   {
    "titulo": "Pedro Teixeira: a laranja é a maior lavoura da cidade #Shorts",
    "quando": "2026-11-29T21:59:09Z",
-   "views": 1049,
+   "views": 1050,
    "curtidas": 17,
    "comentarios": 10,
    "link": "https://youtu.be/WnXMlKf9OfY"
@@ -736,7 +755,7 @@
   {
    "titulo": "Belo Horizonte: a Pampulha é Patrimônio Mundial desde 2016 #Shorts",
    "quando": "2026-11-29T06:47:09Z",
-   "views": 1516,
+   "views": 1517,
    "curtidas": 50,
    "comentarios": 23,
    "link": "https://youtu.be/PxikCSYNO4w"
@@ -752,7 +771,7 @@
   {
    "titulo": "Queluzito: a tangerina vale quase tanto quanto a soja #Shorts",
    "quando": "2026-11-28T21:57:31Z",
-   "views": 1213,
+   "views": 1214,
    "curtidas": 36,
    "comentarios": 20,
    "link": "https://youtu.be/3fz1O8r3nNA"
@@ -836,59 +855,48 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3O5iQ5qRcig"
-  },
-  {
-   "titulo": "Conselheiro Lafaiete: a cidade que já foi Queluz #Shorts",
-   "quando": "2026-11-27T08:55:58Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/xzfTtDOduxk"
-  },
-  {
-   "titulo": "Varginha: o café do Brasil e o ET de Minas #Shorts",
-   "quando": "2026-11-27T01:22:05Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/So1WqQgivvs"
-  },
-  {
-   "titulo": "Pouso Alegre: a capital mineira do morango #Shorts",
-   "quando": "2026-11-27T00:38:38Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/tZ2tRqEGICM"
-  },
-  {
-   "titulo": "Teófilo Otoni virou capital de Minas e das pedras #Shorts",
-   "quando": "2026-11-27T00:09:29Z",
-   "views": 8,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/Kux0Jb7_Dt0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Delfinópolis (MG): mais de 150 cachoeiras #MineiroNoMapa #Delfinópolis #MinasGerais",
+   "quando": "2026-12-05T01:59:12+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1630653478863566/"
+  },
+  {
+   "titulo": "Grupiara (MG): 4ª menor cidade de Minas nasceu de chão de diamante #Grupiara #MinasGerais #diamante",
+   "quando": "2026-12-05T01:11:49+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1465996651790705/"
+  },
+  {
+   "titulo": "São Gonçalo do Rio Preto (MG): praia de areia branca no meio do rio #MineiroNoMapa #SãoGonçaloDoRioPreto #MinasGerais",
+   "quando": "2026-12-05T00:30:12+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1870212423983619/"
+  },
+  {
    "titulo": "Morada Nova de Minas (MG): ilha só de cientistas #MineiroNoMapa #MoradaNovaDeMinas #MinasGerais",
    "quando": "2026-12-04T22:55:42+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2034997977085753/"
   },
   {
    "titulo": "Perdigão (MG): quase triplicou de moradores desde 1970 #MineiroNoMapa #Perdigão #MinasGerais",
    "quando": "2026-12-04T21:27:53+0000",
-   "views": 106,
+   "views": 214,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1513443114058517/"
   },
   {
    "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Muriaé #MinasGerais #Mineiro",
    "quando": "2026-12-04T19:34:53+0000",
-   "views": 18,
+   "views": 47,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/4486962381565200/"
   },
@@ -1129,27 +1137,6 @@
    "views": 6,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1837375583809676/"
-  },
-  {
-   "titulo": "São Sebastião do Rio Preto_ mais bois que gente #MineiroNoMapa #SãoSebastiãoDoRioPreto #MinasGerais",
-   "quando": "2026-11-26T15:13:24+0000",
-   "views": 1,
-   "segundos": 131,
-   "link": "https://www.facebook.com/reel/1130747463262900/"
-  },
-  {
-   "titulo": "Grupiara tem 7 bois para cada morador #MineiroNoMapa #Grupiara #MinasGerais",
-   "quando": "2026-11-26T09:12:25+0000",
-   "views": 2,
-   "segundos": 229,
-   "link": "https://www.facebook.com/reel/1895864601863581/"
-  },
-  {
-   "titulo": "Ibirité tem parte do Parque Estadual Serra do Rola-Moça #MineiroNoMapa #Ibirité #MinasGerais",
-   "quando": "2026-11-25T21:26:22+0000",
-   "views": 6,
-   "segundos": 137,
-   "link": "https://www.facebook.com/reel/2566948710480779/"
   }
  ],
  "pagina": {
@@ -1159,7 +1146,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 2767,
-  "media_count": 65
+  "followers_count": 2776,
+  "media_count": 69
  }
 }
