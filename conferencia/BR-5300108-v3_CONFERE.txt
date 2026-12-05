@@ -1,0 +1,14 @@
+BRASÍLIA (DF) ep 14, cod 5300108-v2 | 88,07 s, 1080x1920, 30 fps | conferido por folha de contato (60 quadros) + compara_cenas + compara_bc.
+Capa só no quadro 0; voz começa no quadro 0 (0,02 s); doce com 5 cenas, 3 cortes até 3 s, 1ª cena 'freio'. Sorteio para em Brasília; segue, divisas (Planaltina de Goiás, Formosa, Luziânia + Minas Gerais), CTA do mapa sobre 9 cenas do mundo 2D, final: conferidos.
+ESTILO BC:
+(a) motor do mapa só nos 5 trechos: sim
+(b) CTA do mapa sobre o mundo do vídeo: sim
+(c) todo quadro 2D cheio e com textura: PARCIAL — melhorou na RODADA 2 (Plano Piloto com árvores/caminhos/carros, cerrado com estrada e gente), mas no compara_bc ainda há 1 cena de terra lisa com pouca coisa (linha 2, col. 2) e cenas de água/rio vazias
+(d) gente em ação em toda cena, plano de personagem ≤ 1 em 3: PARCIAL — RODADA 2 pôs 5 closes com gente em escala (superquadra, Alvorada, Torre de TV, estádio, Congresso); confere_estilo mede 4% perto (BC 12%); o close do estádio tem fachada lisa; muita gente ainda é formiguinha
+(e) luz quente: sim
+(f) pílula/placa inteiras e sem legenda em cima: sim (a pílula "salva o vídeo" fica sobre água lisa)
+(g) cenário explica cada frase e é rico: sim na maior parte; mais pobre que o BC em densidade
+(h) 80%+ urbano, roça ≤ 3 cenas: sim
+Pontos fracos: carros de brinquedo, canteiro "de arame", planos de perto ainda poucos (4% x 12%), água lisa.
+RODADA 2: FEITA de verdade em 05/12 (12 cenas re-renderizadas: névoa menor nos aéreos, 5 closes, gramados/cerrado preenchidos; lista em /home/user/bsb_2d/RODADA2.txt); confere_estilo com o MP4 novo: ESTILO OK; áudio inalterado (mesma duração; medidas em AUDIO_MEDIDAS.txt, medido, NÃO ouvido).
+POTENCIAL: 79 | lago absurdo na abertura prende; cenas urbanas reconhecíveis (Congresso, ponte JK, canteiro 1959); fracos: poucos planos de perto, água/terra lisa em algumas cenas
