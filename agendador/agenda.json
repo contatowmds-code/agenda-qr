@@ -2943,5 +2943,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3162922.mp4",
   "gh_asset": 834710608,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1600212 Cutias (AP): o 3º maior rebanho de búfalo",
+  "arquivo": "videos/mapa-norte-1600212.mp4",
+  "legenda": "Cutias (AP): o 3º maior rebanho de búfalos do país #NorteNoMapa #Cutias #Amapá",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T10:30:00-03:00",
+  "drive_id": "1nXROg1xbFn-sqDH48Kj1l3Lspze0NrZy",
+  "tamanho": 178407013,
+  "ia": true,
+  "sha256": "118a3f1dd5d76a2e4ca6a618707b076e455352a3cd5dd3f1c5e2f8284633e9ab"
  }
 ]
