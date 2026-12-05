@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-05T08:04:06+00:00",
+ "conferido": "2026-12-05T11:13:01+00:00",
  "reels": [
+  {
+   "id": "18129273868810221",
+   "quando": "2026-12-05T09:51:08+0000",
+   "legenda": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #CatarinenseNoMapa #MajorVieira #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dgj_0N1BmvR/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Timbo"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18083313854737091",
    "quando": "2026-12-05T01:55:31+0000",
@@ -9,7 +24,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Mapa"
    ],
@@ -486,36 +500,29 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18167439940501473",
-   "quando": "2026-11-28T19:08:24+0000",
-   "legenda": "Timbó: da carta de Blumenau ao Morro Azul, a cidade dos dois rios #CatarinenseNoMapa #Timbó #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgS98xFhiQQ/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Rio negrinho",
-    "São Joaquim"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
+   "quando": "2026-12-05T09:49:05Z",
+   "views": 30,
+   "curtidas": 2,
+   "comentarios": 2,
+   "link": "https://youtu.be/kT9U2jdmM5E"
+  },
+  {
    "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #Shorts",
    "quando": "2026-12-05T01:53:14Z",
-   "views": 63,
-   "curtidas": 1,
+   "views": 80,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/qhX_ZQxX2nw"
   },
   {
    "titulo": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #Shorts",
    "quando": "2026-12-05T00:32:41Z",
-   "views": 49,
+   "views": 54,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/BMqSM4cC7HY"
@@ -523,7 +530,7 @@
   {
    "titulo": "Antônio Carlos (SC): mais da metade da lavoura é alface #Shorts",
    "quando": "2026-12-04T10:01:46Z",
-   "views": 30,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qAKLyabdzZI"
@@ -539,8 +546,8 @@
   {
    "titulo": "Monte Castelo (SC): a cidade tem o nome de uma batalha da Segunda Guerra #Shorts",
    "quando": "2026-12-04T09:30:54Z",
-   "views": 44,
-   "curtidas": 2,
+   "views": 53,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/zNIiR2dLXfg"
   },
@@ -579,7 +586,7 @@
   {
    "titulo": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #Shorts",
    "quando": "2026-12-04T02:28:35Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fKqlmSDiwMg"
@@ -595,7 +602,7 @@
   {
    "titulo": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Shorts",
    "quando": "2026-12-04T00:49:32Z",
-   "views": 36,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4xphnayGId4"
@@ -603,7 +610,7 @@
   {
    "titulo": "Florianópolis (SC): a capital com mais de 40 praias numa ilha #Shorts",
    "quando": "2026-12-03T23:17:54Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/95_-1C7eK4U"
@@ -683,7 +690,7 @@
   {
    "titulo": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Shorts",
    "quando": "2026-12-03T16:51:40Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/7DpbEelMSTk"
@@ -707,7 +714,7 @@
   {
    "titulo": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #Shorts",
    "quando": "2026-12-03T14:15:38Z",
-   "views": 177,
+   "views": 182,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/wi95XoXeQD4"
@@ -815,17 +822,16 @@
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/H_8NU1PllN8"
-  },
-  {
-   "titulo": "Timbó: da carta de Blumenau ao Morro Azul, a cidade dos dois rios #Shorts",
-   "quando": "2026-11-28T19:05:23Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/YWtHIKwWG1E"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #CatarinenseNoMapa #MajorVieira #SantaCatarina",
+   "quando": "2026-12-05T09:51:15+0000",
+   "views": 8,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1569635211639683/"
+  },
   {
    "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #CatarinenseNoMapa #BalnearioCamboriu #SantaCat",
    "quando": "2026-12-05T01:55:39+0000",
@@ -1032,7 +1038,7 @@
   {
    "titulo": "São Miguel do Oeste: a cidade mãe que nasceu de uma serraria de pinho #CatarinenseNoMapa #SãoMiguelDoOeste #SantaCatarin",
    "quando": "2026-12-01T22:24:12+0000",
-   "views": 211,
+   "views": 212,
    "segundos": 177,
    "link": "https://www.facebook.com/reel/1165674322640689/"
   },
@@ -1098,13 +1104,6 @@
    "views": 0,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1140415718748629/"
-  },
-  {
-   "titulo": "Joinville: a maior cidade de SC nasceu de um presente de casamento #CatarinenseNoMapa #Joinville #SantaCatarina",
-   "quando": "2026-11-29T06:09:21+0000",
-   "views": 0,
-   "segundos": 182,
-   "link": "https://www.facebook.com/reel/1816691422718900/"
   }
  ],
  "pagina": {
@@ -1114,7 +1113,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13621,
-  "media_count": 88
+  "followers_count": 13622,
+  "media_count": 89
  }
 }

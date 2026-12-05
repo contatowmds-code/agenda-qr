@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-05T08:04:06+00:00",
+ "conferido": "2026-12-05T11:13:01+00:00",
  "reels": [
+  {
+   "id": "18457874647192270",
+   "quando": "2026-12-05T10:14:42+0000",
+   "legenda": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #BrasilNoMapa #SerraDaSaudade #MinasGerais",
+   "link": "https://www.instagram.com/reel/DgkCgj4iOOl/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18142909516652201",
    "quando": "2026-12-05T01:23:19+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgjFs2NN4av/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17877014676646168",
@@ -415,7 +424,7 @@
    "legenda": "São Paulo: Paulista, Ibirapuera e Mercadão na maior cidade do Brasil #BrasilNoMapa #SãoPaulo #Brasil",
    "link": "https://www.instagram.com/reel/DgTvbhMRauo/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -433,16 +442,7 @@
    "legenda": "Belém: o portal da Amazônia, o Ver-o-Peso e a comida que só existe no Pará #BrasilNoMapa #Belém #Pará",
    "link": "https://www.instagram.com/reel/DgTNb-hA8By/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18232048558327644",
-   "quando": "2026-11-28T18:21:58+0000",
-   "legenda": "Cedro do Abaeté: a 2ª menor cidade de Minas Gerais #BrasilNoMapa #CedroDoAbaeté #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgS4o-AS5PR/",
-   "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  ],
@@ -482,7 +482,7 @@
   {
    "titulo": "Brasília (DF): a capital desenhada em forma de avião #Shorts",
    "quando": "2026-12-04T13:03:25Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZRKAIykNcLQ"
@@ -514,7 +514,7 @@
   {
    "titulo": "São Bernardo do Campo (SP): a cidade da 1ª fábrica da VW fora da Alemanha #Shorts",
    "quando": "2026-12-04T13:02:38Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/na0gAhKe-iw"
@@ -530,7 +530,7 @@
   {
    "titulo": "João Pessoa (PB): a capital onde o sol nasce primeiro nas Américas #Shorts",
    "quando": "2026-12-03T19:23:54Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mV1ZmzeCim8"
@@ -674,7 +674,7 @@
   {
    "titulo": "Bujaru: a cidade paraense onde o açaí vale 82% das lavouras #Shorts",
    "quando": "2026-11-28T23:02:28Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/uRlhxFdp8q8"
@@ -769,6 +769,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #BrasilNoMapa #SerraDaSaudade #MinasGerais",
+   "quando": "2026-12-05T10:17:27+0000",
+   "views": 13,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1166858695760186/"
+  },
   {
    "titulo": "Pindoba (AL): a menor das 102 cidades de Alagoas #BrasilNoMapa #Pindoba #Alagoas",
    "quando": "2026-12-05T01:34:28+0000",
@@ -1041,23 +1048,16 @@
    "views": 0,
    "segundos": 246,
    "link": "https://www.facebook.com/reel/1728075792248727/"
-  },
-  {
-   "titulo": "André da Rocha é a menor cidade do RS #BrasilNoMapa #AndréDaRocha #RioGrandeDoSul",
-   "quando": "2026-11-26T23:41:29+0000",
-   "views": 0,
-   "segundos": 221,
-   "link": "https://www.facebook.com/reel/1367775878668980/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 2,
-  "fan_count": 2
+  "followers_count": 3,
+  "fan_count": 3
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 90,
-  "media_count": 61
+  "media_count": 62
  }
 }

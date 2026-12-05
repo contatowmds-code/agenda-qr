@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-05T08:04:06+00:00",
+ "conferido": "2026-12-05T11:13:01+00:00",
  "reels": [
+  {
+   "id": "18049789178819537",
+   "quando": "2026-12-05T10:06:59+0000",
+   "legenda": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DgkBomuirlg/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "O cara mais pede indicação e sugestão do que explica o vídeo 😂"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18109819730365643",
    "quando": "2026-12-05T02:02:03+0000",
@@ -9,7 +24,6 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Jambeiro SP pfvr",
     "Pedreira"
@@ -436,20 +450,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18017012627764722",
-   "quando": "2026-11-27T23:31:52+0000",
-   "legenda": "Nova Castilho só virou município em dezembro de 1995! #PaulistaNoMapa #NovaCastilho #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQ3YJDN7sF/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "BERTIOGA"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -552,7 +552,7 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 576,
+   "views": 579,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
@@ -776,6 +776,13 @@
  ],
  "facebook": [
   {
+   "titulo": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
+   "quando": "2026-12-05T10:10:17+0000",
+   "views": 152,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1170565392349487/"
+  },
+  {
    "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Guapiara #SãoPaulo #tomate",
    "quando": "2026-12-05T02:03:57+0000",
    "views": 0,
@@ -862,7 +869,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 5257,
+   "views": 5259,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
@@ -1047,13 +1054,6 @@
    "views": 4,
    "segundos": 156,
    "link": "https://www.facebook.com/reel/1460515702940276/"
-  },
-  {
-   "titulo": "Mogi das Cruzes é conhecida como a Terra do Caqui! #PaulistaNoMapa #MogiDasCruzes #SãoPaulo",
-   "quando": "2026-11-27T20:04:07+0000",
-   "views": 0,
-   "segundos": 153,
-   "link": "https://www.facebook.com/reel/1585110313334034/"
   }
  ],
  "pagina": {
@@ -1064,6 +1064,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 123,
-  "media_count": 67
+  "media_count": 68
  }
 }
