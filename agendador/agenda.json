@@ -1823,7 +1823,10 @@
   "sha256": "92136bbefb3a4033e1529925984e8f4d5fb48c4a311ae3299bb2ebb5dafd0f49",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1709500.mp4",
   "gh_asset": 834811830,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+  }
  },
  {
   "id": "mapa-rs 4310900 Jacutinga (RS): a casa que virou cenário de ",
