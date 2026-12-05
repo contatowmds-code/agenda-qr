@@ -3268,5 +3268,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4316972.mp4",
   "gh_asset": 835361575,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4216602-v2 São José (SC): a cidade que perdeu 4 cida",
+  "arquivo": "videos/mapa-sc-4216602-v2.mp4",
+  "legenda": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #CatarinenseNoMapa #SãoJosé #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T18:30:00-03:00",
+  "drive_id": "1hIc3q8nILt6QEnYqdGiGu6rwHBjjlHe6",
+  "tamanho": 135856734,
+  "ia": true,
+  "sha256": "f4d2a1b899d21e2fd838542aee13fb77514280bee4f8fd61242dff887a2c35dc"
  }
 ]
