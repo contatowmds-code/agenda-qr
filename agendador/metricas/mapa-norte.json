@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-05T16:45:08+00:00",
+ "conferido": "2026-12-05T19:15:10+00:00",
  "reels": [
+  {
+   "id": "18136010686705467",
+   "quando": "2026-12-05T16:52:57+0000",
+   "legenda": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
+   "link": "https://www.instagram.com/reel/DgkwD01hNeb/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18132668048315337",
    "quando": "2026-12-05T13:32:21+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgkZF9GhQRT/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17958904266275921",
@@ -17,7 +26,7 @@
    "legenda": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
    "link": "https://www.instagram.com/reel/DgkEpbdNmJB/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -35,7 +44,7 @@
    "legenda": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #NorteNoMapa #OliveiraDeFátima #Tocantins",
    "link": "https://www.instagram.com/reel/DgjERciisz9/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -390,20 +399,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17997791322027928",
-   "quando": "2026-11-27T09:59:26+0000",
-   "legenda": "O Theatro da Paz, em Belém, virou Patrimônio Mundial #NorteNoMapa #Belém #Pará",
-   "link": "https://www.instagram.com/reel/DgPaZ6RxnLh/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Marapanim"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -426,7 +421,7 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 128,
+   "views": 143,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
@@ -434,23 +429,23 @@
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 163,
-   "curtidas": 4,
+   "views": 168,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/vFPrUXOvnMI"
   },
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
    "quando": "2026-12-05T00:20:48Z",
-   "views": 217,
-   "curtidas": 6,
+   "views": 223,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/4A7V9urXXkA"
   },
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #Shorts",
    "quando": "2026-12-04T23:20:54Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cSuSUyPNSK0"
@@ -466,7 +461,7 @@
   {
    "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #Shorts",
    "quando": "2026-12-04T21:45:35Z",
-   "views": 178,
+   "views": 185,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4NaDTjQ5xZA"
@@ -474,7 +469,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 221,
+   "views": 250,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
@@ -482,8 +477,8 @@
   {
    "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
    "quando": "2026-12-04T19:24:27Z",
-   "views": 320,
-   "curtidas": 4,
+   "views": 471,
+   "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/LnNtHLR3foQ"
   },
@@ -514,7 +509,7 @@
   {
    "titulo": "Pimenteiras do Oeste (RO): a menor cidade de Rondônia, só 2.308 moradores #Shorts",
    "quando": "2026-12-03T18:37:01Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RtZ1yPZcJ7M"
@@ -538,7 +533,7 @@
   {
    "titulo": "Ji-Paraná (RO): 3º lugar no Brasil em qualidade das contas públicas #Shorts",
    "quando": "2026-12-03T14:53:47Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/DDW5vbhDJ6w"
@@ -554,7 +549,7 @@
   {
    "titulo": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Shorts",
    "quando": "2026-12-03T13:34:30Z",
-   "views": 997,
+   "views": 1000,
    "curtidas": 25,
    "comentarios": 11,
    "link": "https://youtu.be/fslzT7L8aJQ"
@@ -586,7 +581,7 @@
   {
    "titulo": "Ananindeua, a segunda maior cidade do Pará! #Shorts",
    "quando": "2026-11-29T15:55:33Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/l0Dtz6YL3gI"
@@ -610,7 +605,7 @@
   {
    "titulo": "Tupirama, a cidade que já se chamou Trindade! #Shorts",
    "quando": "2026-11-29T01:33:40Z",
-   "views": 78,
+   "views": 79,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sqALJDRvnXY"
@@ -722,13 +717,20 @@
   {
    "titulo": "O Theatro da Paz, em Belém, virou Patrimônio Mundial #NorteNoMapa #Belém #Pará",
    "quando": "2026-11-27T09:00:13Z",
-   "views": 1292,
+   "views": 1293,
    "curtidas": 34,
    "comentarios": 12,
    "link": "https://youtu.be/dAW24hkBMkc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
+   "quando": "2026-12-05T16:55:41+0000",
+   "views": 243,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1932142677948950/"
+  },
   {
    "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #NorteNoMapa #Cutias #Amapá",
    "quando": "2026-12-05T13:55:46+0000",
@@ -739,7 +741,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
    "quando": "2026-12-05T10:56:47+0000",
-   "views": 234,
+   "views": 238,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1867086898222453/"
   },
@@ -767,7 +769,7 @@
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
    "quando": "2026-12-04T23:44:29+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1474314554092952/"
   },
@@ -788,7 +790,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
    "quando": "2026-12-04T21:25:53+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1146643018154970/"
   },
@@ -1001,13 +1003,6 @@
    "views": 0,
    "segundos": 257,
    "link": "https://www.facebook.com/reel/1640338834229076/"
-  },
-  {
-   "titulo": "Palmas: a capital desenhada do zero que nasceu em 1989 #NorteNoMapa #Palmas #Tocantins",
-   "quando": "2026-11-27T00:20:13+0000",
-   "views": 0,
-   "segundos": 262,
-   "link": "https://www.facebook.com/reel/1152372691036136/"
   }
  ],
  "pagina": {
@@ -1018,6 +1013,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 18,
-  "media_count": 63
+  "media_count": 64
  }
 }

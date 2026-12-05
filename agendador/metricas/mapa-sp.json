@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-05T16:45:08+00:00",
+ "conferido": "2026-12-05T19:15:10+00:00",
  "reels": [
+  {
+   "id": "18134654863700507",
+   "quando": "2026-12-05T17:04:07+0000",
+   "legenda": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #BarraDoTurvo #SãoPaulo #búfalos",
+   "link": "https://www.instagram.com/reel/DgkxW8zTzRU/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18125391034948334",
    "quando": "2026-12-05T13:08:22+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgkWY8MPi1U/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18049789178819537",
@@ -428,32 +437,23 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18126946063728984",
-   "quando": "2026-11-28T00:01:21+0000",
-   "legenda": "Jundiaí: a cidade da uva, do vinho e da Serra do Japi! #PaulistaNoMapa #Jundiaí #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQ6v4pBYBI/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Varzea Paulista",
-    "Minha cidade Jundiai ❤️❤️",
-    "Várzea Paulista",
-    "Faz cotia"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #Shorts",
+   "quando": "2026-12-05T17:01:59Z",
+   "views": 0,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/gnN9hFN4p9k"
+  },
+  {
    "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Shorts",
    "quando": "2026-12-05T13:50:51Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/JJIH6oMioVM"
   },
   {
@@ -467,15 +467,15 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #Shorts",
    "quando": "2026-12-05T13:48:47Z",
-   "views": 382,
-   "curtidas": 9,
+   "views": 624,
+   "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/sVIhqZqLTPo"
   },
   {
    "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #Shorts",
    "quando": "2026-12-05T01:00:24Z",
-   "views": 470,
+   "views": 483,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/xRWekClYMWM"
@@ -483,7 +483,7 @@
   {
    "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #Shorts",
    "quando": "2026-12-05T00:25:25Z",
-   "views": 585,
+   "views": 604,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Ui5wEhq4l7c"
@@ -491,7 +491,7 @@
   {
    "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Shorts",
    "quando": "2026-12-04T22:41:52Z",
-   "views": 16,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/83EINHXYtXg"
@@ -499,7 +499,7 @@
   {
    "titulo": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #Shorts",
    "quando": "2026-12-04T21:10:01Z",
-   "views": 15,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/LQStzXFwmbk"
@@ -523,7 +523,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #Shorts",
    "quando": "2026-12-04T13:05:59Z",
-   "views": 22,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/nkh6QkArSVg"
@@ -531,7 +531,7 @@
   {
    "titulo": "Araraquara (SP): o nome quer dizer morada do dia! #Shorts",
    "quando": "2026-12-04T13:05:02Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/gkj88PhUh2c"
@@ -555,7 +555,7 @@
   {
    "titulo": "Ribeirão dos Índios (SP): 60 anos pra virar cidade #Shorts",
    "quando": "2026-12-04T01:56:08Z",
-   "views": 382,
+   "views": 395,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1qOqRql-TPE"
@@ -563,7 +563,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 460,
+   "views": 461,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -571,7 +571,7 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 682,
+   "views": 744,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
@@ -579,7 +579,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #Shorts",
    "quando": "2026-12-03T23:58:37Z",
-   "views": 23,
+   "views": 27,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0Wap1To8xhw"
@@ -587,7 +587,7 @@
   {
    "titulo": "Mesópolis (SP): já teve 7.500 moradores e hoje não chega a 2 mil #Shorts",
    "quando": "2026-12-03T23:28:56Z",
-   "views": 14,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MX8zkiFeAzM"
@@ -595,7 +595,7 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 119,
+   "views": 122,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/Cp-Cnh90H-k"
@@ -603,7 +603,7 @@
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 52,
+   "views": 54,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
@@ -619,7 +619,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 144,
+   "views": 138,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -651,7 +651,7 @@
   {
    "titulo": "Cotia já teve a maior cooperativa agrícola do Brasil #Shorts",
    "quando": "2026-11-29T16:08:46Z",
-   "views": 183,
+   "views": 184,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/rVv7pTPqzKQ"
@@ -667,7 +667,7 @@
   {
    "titulo": "Várzea Paulista: a cidade das orquídeas que nasceu por causa de um trem #Shorts",
    "quando": "2026-11-29T11:01:05Z",
-   "views": 214,
+   "views": 215,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/K_j6-G0SqCU"
@@ -759,17 +759,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QIYZrZah55c"
-  },
-  {
-   "titulo": "Jundiaí: a cidade da uva, do vinho e da Serra do Japi! #Shorts",
-   "quando": "2026-11-28T02:31:30Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/700fZsSCRkc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #BarraDoTurvo #SãoPaulo #búfalos",
+   "quando": "2026-12-05T17:26:25+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1120239677730762/"
+  },
   {
    "titulo": "Holambra (SP): o nome dela esconde três países! #Holambra #SãoPaulo #flores",
    "quando": "2026-12-05T13:10:49+0000",
@@ -780,7 +779,7 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
    "quando": "2026-12-05T10:10:17+0000",
-   "views": 223,
+   "views": 229,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1170565392349487/"
   },
@@ -1042,13 +1041,6 @@
    "views": 0,
    "segundos": 140,
    "link": "https://www.facebook.com/reel/41374060922192594/"
-  },
-  {
-   "titulo": "Uru, uma das menores cidades de SP, tem nome de rio e de pássaro! #PaulistaNoMapa #Uru #SãoPaulo",
-   "quando": "2026-11-27T23:02:28+0000",
-   "views": 0,
-   "segundos": 149,
-   "link": "https://www.facebook.com/reel/2168008177123747/"
   }
  ],
  "pagina": {
@@ -1059,6 +1051,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 123,
-  "media_count": 69
+  "media_count": 70
  }
 }
