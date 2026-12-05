@@ -3100,5 +3100,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4310900.mp4",
   "gh_asset": 834813089,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3505401 Barra do Turvo (SP): a cidade com mais búfal",
+  "arquivo": "videos/mapa-sp-3505401.mp4",
+  "legenda": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #BarraDoTurvo #SãoPaulo #búfalos",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T14:00:00-03:00",
+  "drive_id": "1gLI9VpNz79Wsh-kOILihEkgXlAFiaeZf",
+  "tamanho": 195796426,
+  "ia": true,
+  "sha256": "eba88999aac90d0fd66cda586baa5ac00f6b6718357917514eeab2712eea1bff"
  }
 ]
