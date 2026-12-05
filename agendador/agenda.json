@@ -2284,7 +2284,7 @@
   "gh_asset": 833757701,
   "drive_apagado": true,
   "erros": {
-   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+   "youtube": "youtube em espera até 05/12 11:13 (limite de envios do canal)"
   },
   "feito": {
    "instagram": "18049789178819537",
