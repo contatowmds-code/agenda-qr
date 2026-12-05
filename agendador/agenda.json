@@ -2963,5 +2963,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1600212.mp4",
   "gh_asset": 834716236,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4102505 Barbosa Ferraz, Paraná: a cidade do bicho-da",
+  "arquivo": "videos/mapa-pr-4102505.mp4",
+  "legenda": "Barbosa Ferraz, Paraná: a cidade do bicho-da-seda e do mel! #barbosaferraz #paraná #campomourao #paranaensenomapa #cidadesdoparana",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-05T08:00:00-03:00",
+  "drive_id": "1AWi5ANGbM2DUDmwsYXaXaMIzkRcgwPU2",
+  "tamanho": 153215426,
+  "ia": true,
+  "sha256": "e9b468d64c4b2c2cf34522b10113fa9368ac7c385e2fab51d3b14ff038670c05"
  }
 ]
