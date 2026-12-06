@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-06T09:16:53+00:00",
+ "conferido": "2026-12-06T11:47:21+00:00",
  "reels": [
   {
    "id": "17906303670608883",
@@ -7,7 +7,7 @@
    "legenda": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #NorteNoMapa #Peixe #Tocantins",
    "link": "https://www.instagram.com/reel/DglXB4eNhqD/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 18,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -26,8 +26,14 @@
    "legenda": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
    "link": "https://www.instagram.com/reel/DgkwD01hNeb/",
    "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 0
+   "curtidas": 17,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Arapoema",
+    "Caseara-To"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18132668048315337",
@@ -148,7 +154,7 @@
    "legenda": "Pugmil (TO): a cidade que ganhou o nome de uma máquina de moer cascalho #Pugmil #Tocantins #história",
    "link": "https://www.instagram.com/reel/Dgf9KC7hj8R/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -424,7 +430,7 @@
   {
    "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #Shorts",
    "quando": "2026-12-05T13:30:40Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Sl7yumpcAg0"
@@ -440,15 +446,15 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 213,
-   "curtidas": 4,
+   "views": 215,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
   },
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 334,
+   "views": 335,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/vFPrUXOvnMI"
@@ -480,7 +486,7 @@
   {
    "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #Shorts",
    "quando": "2026-12-04T21:45:35Z",
-   "views": 221,
+   "views": 222,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4NaDTjQ5xZA"
@@ -722,7 +728,7 @@
   {
    "titulo": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #NorteNoMapa #Peixe #Tocantins",
    "quando": "2026-12-05T22:55:54+0000",
-   "views": 223,
+   "views": 224,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1918829362625663/"
   },
@@ -1007,7 +1013,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 20,
+  "followers_count": 23,
   "media_count": 66
  }
 }
