@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-05T22:15:48+00:00",
+ "conferido": "2026-12-06T00:45:03+00:00",
  "reels": [
   {
    "id": "18039038180887785",
@@ -7,9 +7,15 @@
    "legenda": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #CatarinenseNoMapa #SãoJosé #SantaCatarina",
    "link": "https://www.instagram.com/reel/DglRTGrKDHo/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Ibirama",
+    "Ibirama"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17921598336538898",
@@ -26,14 +32,15 @@
    "legenda": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #CatarinenseNoMapa #AnitaGaribaldi #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dgkk1F7zYzF/",
    "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 3,
+   "curtidas": 12,
+   "comentarios": 4,
    "comentarios_top": [
     "Chapecó",
     "Faz de Rio Fortuna",
+    "Blumenau",
     "Faz itaiopolis"
    ],
-   "comentarios_lidos": 3,
+   "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
   },
   {
@@ -42,17 +49,18 @@
    "legenda": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #CatarinenseNoMapa #Timbo #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgkTqGGuTGv/",
    "tipo": "REELS",
-   "curtidas": 54,
-   "comentarios": 6,
+   "curtidas": 59,
+   "comentarios": 7,
    "comentarios_top": [
     "GAROPABA POR FAVORRR",
     "Bombinhas por favor",
     "Apiúna por favorrr",
+    "schroeder por favor",
     "Witmarsum @kau.azin57 @sofias.pvd_ @pv_do_spancerski @vitor_1812_ @davitillmann @sandner_gustavo @gustazz_047",
     "Rio dos cedros",
     "Ibirama pvr"
    ],
-   "comentarios_lidos": 6,
+   "comentarios_lidos": 7,
    "mapa_nos_comentarios": 0
   },
   {
@@ -61,7 +69,7 @@
    "legenda": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #CatarinenseNoMapa #MajorVieira #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dgj_0N1BmvR/",
    "tipo": "REELS",
-   "curtidas": 14,
+   "curtidas": 15,
    "comentarios": 5,
    "comentarios_top": [
     "Macieira",
@@ -224,7 +232,7 @@
    "legenda": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Forquilhinha #SantaCatarina #arroz",
    "link": "https://www.instagram.com/reel/DgggPIePZWc/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 20,
    "comentarios": 5,
    "comentarios_top": [
     "👏🏻👏🏻👏🏻",
@@ -323,7 +331,7 @@
    "legenda": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Penha #SantaCatarina #turismo",
    "link": "https://www.instagram.com/reel/Dgf2_TrBxyT/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 11,
    "comentarios": 0
   },
   {
@@ -476,13 +484,7 @@
    "link": "https://www.instagram.com/reel/DgUm1TLuAbs/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 2,
-   "comentarios_top": [
-    "São João Batista",
-    "Faz schroeder meu nego"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "18133757641627506",
@@ -516,16 +518,16 @@
   {
    "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #Shorts",
    "quando": "2026-12-05T21:41:17Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 24,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/8biFQw0VeXE"
   },
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 32,
-   "curtidas": 1,
+   "views": 71,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/xs0uWLbWsR8"
   },
@@ -540,7 +542,7 @@
   {
    "titulo": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #Shorts",
    "quando": "2026-12-05T12:42:21Z",
-   "views": 172,
+   "views": 231,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/MkWckdtt1Mw"
@@ -548,16 +550,16 @@
   {
    "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
    "quando": "2026-12-05T09:49:05Z",
-   "views": 456,
-   "curtidas": 10,
+   "views": 482,
+   "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/kT9U2jdmM5E"
   },
   {
    "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #Shorts",
    "quando": "2026-12-05T01:53:14Z",
-   "views": 249,
-   "curtidas": 7,
+   "views": 278,
+   "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/qhX_ZQxX2nw"
   },
@@ -572,7 +574,7 @@
   {
    "titulo": "Antônio Carlos (SC): mais da metade da lavoura é alface #Shorts",
    "quando": "2026-12-04T10:01:46Z",
-   "views": 53,
+   "views": 54,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qAKLyabdzZI"
@@ -580,7 +582,7 @@
   {
    "titulo": "Florianópolis (SC): a ilha ficou quase 4 vezes maior em 50 anos #Shorts",
    "quando": "2026-12-04T09:39:46Z",
-   "views": 187,
+   "views": 188,
    "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/Lrv3Tp-tRa8"
@@ -588,7 +590,7 @@
   {
    "titulo": "Monte Castelo (SC): a cidade tem o nome de uma batalha da Segunda Guerra #Shorts",
    "quando": "2026-12-04T09:30:54Z",
-   "views": 65,
+   "views": 67,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/zNIiR2dLXfg"
@@ -596,7 +598,7 @@
   {
    "titulo": "Santa Rosa de Lima (SC): a Capital Nacional das abelhas sem ferrão #Shorts",
    "quando": "2026-12-04T09:18:36Z",
-   "views": 47,
+   "views": 49,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/4T4MVIJv7WY"
@@ -604,7 +606,7 @@
   {
    "titulo": "Bom Retiro (SC): a cidade produz 450 toneladas de mel por ano #Shorts",
    "quando": "2026-12-04T08:56:25Z",
-   "views": 40,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ed_y4Rj08MI"
@@ -612,7 +614,7 @@
   {
    "titulo": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Shorts",
    "quando": "2026-12-04T08:48:11Z",
-   "views": 90,
+   "views": 91,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Qb9XIREoeRo"
@@ -620,7 +622,7 @@
   {
    "titulo": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Shorts",
    "quando": "2026-12-04T03:02:16Z",
-   "views": 104,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/wvt8E58Yu8M"
@@ -628,7 +630,7 @@
   {
    "titulo": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #Shorts",
    "quando": "2026-12-04T02:28:35Z",
-   "views": 27,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fKqlmSDiwMg"
@@ -636,7 +638,7 @@
   {
    "titulo": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Shorts",
    "quando": "2026-12-04T01:15:14Z",
-   "views": 56,
+   "views": 57,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/tv_uZct4J0k"
@@ -644,7 +646,7 @@
   {
    "titulo": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Shorts",
    "quando": "2026-12-04T00:49:32Z",
-   "views": 46,
+   "views": 47,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/4xphnayGId4"
@@ -660,7 +662,7 @@
   {
    "titulo": "Jupiá (SC): soja vale 72% da lavoura de cidade com 2.744 pessoas #Shorts",
    "quando": "2026-12-03T22:09:45Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Iq0j3ALZpxY"
@@ -668,7 +670,7 @@
   {
    "titulo": "São João Batista (SC): população cresceu 77% em 10 anos #Shorts",
    "quando": "2026-12-03T21:25:52Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/nAXJb6sNk9s"
@@ -676,7 +678,7 @@
   {
    "titulo": "Mirim Doce (SC): arroz vale 93% da lavoura em cidade de 2.546 #Shorts",
    "quando": "2026-12-03T20:51:35Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/lD2HTJEHVCQ"
@@ -684,7 +686,7 @@
   {
    "titulo": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #Shorts",
    "quando": "2026-12-03T20:17:23Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/PF2vS7ZHzTo"
@@ -692,7 +694,7 @@
   {
    "titulo": "Arvoredo (SC): indústria vale 49% da riqueza em cidade pequena #Shorts",
    "quando": "2026-12-03T19:47:11Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/bUQjbz2WfeQ"
@@ -700,15 +702,15 @@
   {
    "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Shorts",
    "quando": "2026-12-03T19:14:39Z",
-   "views": 240,
+   "views": 241,
    "curtidas": 6,
-   "comentarios": 2,
+   "comentarios": 3,
    "link": "https://youtu.be/145a3VErFHc"
   },
   {
    "titulo": "Brunópolis (SC): só 7 pessoas por km² e soja em 65% da lavoura #Shorts",
    "quando": "2026-12-03T18:44:14Z",
-   "views": 102,
+   "views": 104,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/grPyzpJwhcs"
@@ -716,7 +718,7 @@
   {
    "titulo": "Braço do Norte (SC): a população mais que triplicou desde 1970 #Shorts",
    "quando": "2026-12-03T18:06:50Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/bKsOV3E8-Y0"
@@ -724,7 +726,7 @@
   {
    "titulo": "Santa Helena (SC): a 810 km da capital, com 16 milhões de litros de leite #Shorts",
    "quando": "2026-12-03T17:30:33Z",
-   "views": 41,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/-DDPkLaP-uI"
@@ -748,7 +750,7 @@
   {
    "titulo": "Campos Novos (SC): o Celeiro Catarinense com 74% da lavoura em soja #Shorts",
    "quando": "2026-12-03T15:29:03Z",
-   "views": 60,
+   "views": 61,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nmF7EIa-bAQ"
@@ -756,7 +758,7 @@
   {
    "titulo": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #Shorts",
    "quando": "2026-12-03T14:15:38Z",
-   "views": 210,
+   "views": 213,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/wi95XoXeQD4"
@@ -772,7 +774,7 @@
   {
    "titulo": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #Shorts",
    "quando": "2026-11-29T22:48:57Z",
-   "views": 878,
+   "views": 879,
    "curtidas": 23,
    "comentarios": 7,
    "link": "https://youtu.be/n5Qny9CdfqE"
@@ -820,7 +822,7 @@
   {
    "titulo": "Joinville: a maior cidade de SC nasceu de um presente de casamento #Shorts",
    "quando": "2026-11-29T06:04:22Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/H57Q7W67G6E"
@@ -1062,7 +1064,7 @@
   {
    "titulo": "Araquari: a cidade da BMW que nasceu como Paraty #CatarinenseNoMapa #Araquari #SantaCatarina",
    "quando": "2026-12-01T22:24:30+0000",
-   "views": 198,
+   "views": 199,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1487646516882904/"
   },
@@ -1123,7 +1125,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13633,
+  "followers_count": 13635,
   "media_count": 93
  }
 }
