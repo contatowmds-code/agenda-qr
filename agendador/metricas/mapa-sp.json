@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-06T17:17:39+00:00",
+ "conferido": "2026-12-06T20:17:50+00:00",
  "reels": [
   {
    "id": "18134654863700507",
@@ -8,8 +8,13 @@
    "link": "https://www.instagram.com/reel/DgkxW8zTzRU/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Descalvado eu já pedi mil vezes por favor😢"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18125391034948334",
@@ -443,7 +448,7 @@
   {
    "titulo": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #Shorts",
    "quando": "2026-12-05T17:01:59Z",
-   "views": 12,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/gnN9hFN4p9k"
@@ -451,7 +456,7 @@
   {
    "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Shorts",
    "quando": "2026-12-05T13:50:51Z",
-   "views": 18,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/JJIH6oMioVM"
@@ -459,7 +464,7 @@
   {
    "titulo": "Holambra (SP): o nome dela esconde três países! #Shorts",
    "quando": "2026-12-05T13:50:23Z",
-   "views": 22,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UtgzGM7Osy8"
@@ -467,7 +472,7 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #Shorts",
    "quando": "2026-12-05T13:48:47Z",
-   "views": 754,
+   "views": 757,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/sVIhqZqLTPo"
@@ -515,7 +520,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 34,
+   "views": 37,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -555,7 +560,7 @@
   {
    "titulo": "Ribeirão dos Índios (SP): 60 anos pra virar cidade #Shorts",
    "quando": "2026-12-04T01:56:08Z",
-   "views": 445,
+   "views": 452,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/1qOqRql-TPE"
@@ -571,7 +576,7 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 774,
+   "views": 775,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
@@ -619,7 +624,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 168,
+   "views": 173,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -659,7 +664,7 @@
   {
    "titulo": "Franco da Rocha: de parada de tropeiros ao Parque Estadual do Juquery #Shorts",
    "quando": "2026-11-29T14:06:15Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/9vR7fw-gi9A"
@@ -667,7 +672,7 @@
   {
    "titulo": "Várzea Paulista: a cidade das orquídeas que nasceu por causa de um trem #Shorts",
    "quando": "2026-11-29T11:01:05Z",
-   "views": 216,
+   "views": 218,
    "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/K_j6-G0SqCU"
@@ -870,7 +875,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #PaulistaNoMapa #Guarujá #SãoPaulo",
    "quando": "2026-12-04T00:25:40+0000",
-   "views": 5270,
+   "views": 5272,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2108284739824430/"
   },
@@ -891,7 +896,7 @@
   {
    "titulo": "Suzano: do trem ao papel de eucalipto, a cidade que escreve com Z #PaulistaNoMapa #Suzano #SãoPaulo",
    "quando": "2026-12-03T13:54:15+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 205,
    "link": "https://www.facebook.com/reel/1182687304482785/"
   },
