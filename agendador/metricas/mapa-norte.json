@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-06T11:47:21+00:00",
+ "conferido": "2026-12-06T14:49:37+00:00",
  "reels": [
   {
    "id": "17906303670608883",
@@ -7,9 +7,15 @@
    "legenda": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #NorteNoMapa #Peixe #Tocantins",
    "link": "https://www.instagram.com/reel/DglXB4eNhqD/",
    "tipo": "REELS",
-   "curtidas": 18,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 43,
+   "comentarios": 3,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Horrível o vídeo, muita propagando e pouco conteúdo… teve até que acelerar no final.\nSe vai usar IA para produzir conteúdo, utiliza para a qualidade e informação",
+    "Paraíso"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18136144747758462",
@@ -17,7 +23,7 @@
    "legenda": "Ananindeua (PA): 478 mil moradores em 190 km², a 3ª maior cidade do Norte #NorteNoMapa #Ananindeua #Pará",
    "link": "https://www.instagram.com/reel/DglEwocJfUd/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -26,13 +32,17 @@
    "legenda": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
    "link": "https://www.instagram.com/reel/DgkwD01hNeb/",
    "tipo": "REELS",
-   "curtidas": 17,
-   "comentarios": 2,
+   "curtidas": 44,
+   "comentarios": 6,
    "comentarios_top": [
     "Arapoema",
+    "Eu sou de gurupi 😂 a origem não procede 100% não",
+    "Gurupi - TO",
+    "Palmeirópolis TO",
+    "Palmeirópolis TO",
     "Caseara-To"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
   },
   {
@@ -321,7 +331,7 @@
    "legenda": "Araguaína: a cidade que já se chamou Livra-nos Deus! #NorteNoMapa #Araguaína #Tocantins",
    "link": "https://www.instagram.com/reel/DgSbcD9Tayp/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -398,7 +408,7 @@
    "legenda": "Marabá: a praia que some no meio do rio Tocantins! #NorteNoMapa #Marabá #Pará",
    "link": "https://www.instagram.com/reel/DgQYBZGhCll/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   }
  ],
@@ -430,7 +440,7 @@
   {
    "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #Shorts",
    "quando": "2026-12-05T13:30:40Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Sl7yumpcAg0"
@@ -446,23 +456,23 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 215,
-   "curtidas": 5,
+   "views": 223,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
   },
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 335,
-   "curtidas": 5,
+   "views": 336,
+   "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/vFPrUXOvnMI"
   },
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
    "quando": "2026-12-05T00:20:48Z",
-   "views": 317,
+   "views": 318,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/4A7V9urXXkA"
@@ -494,7 +504,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 312,
+   "views": 316,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
@@ -502,7 +512,7 @@
   {
    "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
    "quando": "2026-12-04T19:24:27Z",
-   "views": 607,
+   "views": 613,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/LnNtHLR3foQ"
@@ -756,7 +766,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
    "quando": "2026-12-05T10:56:47+0000",
-   "views": 243,
+   "views": 244,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1867086898222453/"
   },
@@ -1013,7 +1023,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 23,
+  "followers_count": 30,
   "media_count": 66
  }
 }

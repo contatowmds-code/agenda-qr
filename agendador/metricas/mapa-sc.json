@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-06T11:47:21+00:00",
+ "conferido": "2026-12-06T14:49:37+00:00",
  "reels": [
   {
    "id": "18039038180887785",
@@ -33,12 +33,12 @@
    "legenda": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #CatarinenseNoMapa #AnitaGaribaldi #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dgkk1F7zYzF/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 23,
    "comentarios": 4,
    "comentarios_top": [
     "Chapecó",
-    "Faz de Rio Fortuna",
     "Blumenau",
+    "Faz de Rio Fortuna",
     "Faz itaiopolis"
    ],
    "comentarios_lidos": 4,
@@ -50,7 +50,7 @@
    "legenda": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #CatarinenseNoMapa #Timbo #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgkTqGGuTGv/",
    "tipo": "REELS",
-   "curtidas": 68,
+   "curtidas": 70,
    "comentarios": 8,
    "comentarios_top": [
     "GAROPABA POR FAVORRR",
@@ -528,16 +528,16 @@
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 121,
-   "curtidas": 5,
+   "views": 127,
+   "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/xs0uWLbWsR8"
   },
   {
    "titulo": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #Shorts",
    "quando": "2026-12-05T15:12:08Z",
-   "views": 82,
-   "curtidas": 4,
+   "views": 91,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/LBL253ayTCQ"
   },
@@ -552,7 +552,7 @@
   {
    "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
    "quando": "2026-12-05T09:49:05Z",
-   "views": 527,
+   "views": 545,
    "curtidas": 13,
    "comentarios": 3,
    "link": "https://youtu.be/kT9U2jdmM5E"
@@ -577,7 +577,7 @@
    "titulo": "Antônio Carlos (SC): mais da metade da lavoura é alface #Shorts",
    "quando": "2026-12-04T10:01:46Z",
    "views": 56,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/qAKLyabdzZI"
   },
@@ -704,7 +704,7 @@
   {
    "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Shorts",
    "quando": "2026-12-03T19:14:39Z",
-   "views": 249,
+   "views": 252,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/145a3VErFHc"
@@ -728,7 +728,7 @@
   {
    "titulo": "Santa Helena (SC): a 810 km da capital, com 16 milhões de litros de leite #Shorts",
    "quando": "2026-12-03T17:30:33Z",
-   "views": 49,
+   "views": 50,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/-DDPkLaP-uI"
@@ -736,7 +736,7 @@
   {
    "titulo": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Shorts",
    "quando": "2026-12-03T16:51:40Z",
-   "views": 53,
+   "views": 54,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/7DpbEelMSTk"
@@ -768,7 +768,7 @@
   {
    "titulo": "Tigrinhos: a cidade que ganhou o nome de dois filhotes de tigre #Shorts",
    "quando": "2026-12-03T11:39:51Z",
-   "views": 40,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/F6NRQWnxn0w"
@@ -800,7 +800,7 @@
   {
    "titulo": "São Miguel do Oeste: a cidade mãe que nasceu de uma serraria de pinho #Shorts",
    "quando": "2026-11-29T13:41:21Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/GDXTBHoVJPA"
@@ -816,7 +816,7 @@
   {
    "titulo": "Araquari: a cidade da BMW que nasceu como Paraty #Shorts",
    "quando": "2026-11-29T08:02:35Z",
-   "views": 160,
+   "views": 161,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/QNlyJWF2uXQ"
@@ -856,7 +856,7 @@
   {
    "titulo": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #CatarinenseNoMapa #AnitaGaribaldi #SantaCatarina",
    "quando": "2026-12-05T15:15:01+0000",
-   "views": 7,
+   "views": 8,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1855971802410686/"
   },
@@ -1127,7 +1127,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13632,
+  "followers_count": 13630,
   "media_count": 93
  }
 }
