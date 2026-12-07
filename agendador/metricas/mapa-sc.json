@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-07T20:52:12+00:00",
+ "conferido": "2026-12-07T23:53:26+00:00",
  "reels": [
+  {
+   "id": "18290559988293566",
+   "quando": "2026-12-07T22:36:08+0000",
+   "legenda": "Blumenau: A Oktoberfest do Brasil! #CatarinenseNoMapa #blumenau #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dgqg-J5RavI/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18114971129462532",
+   "quando": "2026-12-07T21:42:11+0000",
+   "legenda": "Itapema: 58 km² e o metro quadrado mais caro do Brasil! #CatarinenseNoMapa #Itapema #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
+   "link": "https://www.instagram.com/reel/DgqapUGu-x9/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18113824565264972",
    "quando": "2026-12-07T02:10:44+0000",
    "legenda": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgoUE_JM5tz/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 1
   },
   {
    "id": "18039038180887785",
@@ -43,7 +61,7 @@
    "legenda": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #CatarinenseNoMapa #AnitaGaribaldi #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dgkk1F7zYzF/",
    "tipo": "REELS",
-   "curtidas": 23,
+   "curtidas": 24,
    "comentarios": 4,
    "comentarios_top": [
     "Chapecó",
@@ -500,31 +518,13 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 2
-  },
-  {
-   "id": "18133757641627506",
-   "quando": "2026-11-29T08:04:34+0000",
-   "legenda": "Araquari: a cidade da BMW que nasceu como Paraty #CatarinenseNoMapa #Araquari #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgUWz2FxIxt/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 1
-  },
-  {
-   "id": "17910458061603098",
-   "quando": "2026-11-29T06:07:27+0000",
-   "legenda": "Joinville: a maior cidade de SC nasceu de um presente de casamento #CatarinenseNoMapa #Joinville #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgUJYr1CuR1/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
    "quando": "2026-12-07T02:08:54Z",
-   "views": 3,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/354WL2IRA44"
@@ -532,7 +532,7 @@
   {
    "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #Shorts",
    "quando": "2026-12-05T21:41:17Z",
-   "views": 157,
+   "views": 166,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/8biFQw0VeXE"
@@ -540,7 +540,7 @@
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 196,
+   "views": 201,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/xs0uWLbWsR8"
@@ -556,7 +556,7 @@
   {
    "titulo": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #Shorts",
    "quando": "2026-12-05T12:42:21Z",
-   "views": 427,
+   "views": 430,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/MkWckdtt1Mw"
@@ -564,7 +564,7 @@
   {
    "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
    "quando": "2026-12-05T09:49:05Z",
-   "views": 584,
+   "views": 586,
    "curtidas": 15,
    "comentarios": 3,
    "link": "https://youtu.be/kT9U2jdmM5E"
@@ -572,7 +572,7 @@
   {
    "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #Shorts",
    "quando": "2026-12-05T01:53:14Z",
-   "views": 357,
+   "views": 358,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/qhX_ZQxX2nw"
@@ -580,7 +580,7 @@
   {
    "titulo": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #Shorts",
    "quando": "2026-12-05T00:32:41Z",
-   "views": 109,
+   "views": 110,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/BMqSM4cC7HY"
@@ -628,7 +628,7 @@
   {
    "titulo": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Shorts",
    "quando": "2026-12-04T08:48:11Z",
-   "views": 102,
+   "views": 103,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Qb9XIREoeRo"
@@ -636,7 +636,7 @@
   {
    "titulo": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Shorts",
    "quando": "2026-12-04T03:02:16Z",
-   "views": 111,
+   "views": 112,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/wvt8E58Yu8M"
@@ -660,7 +660,7 @@
   {
    "titulo": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Shorts",
    "quando": "2026-12-04T00:49:32Z",
-   "views": 52,
+   "views": 53,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/4xphnayGId4"
@@ -764,7 +764,7 @@
   {
    "titulo": "Campos Novos (SC): o Celeiro Catarinense com 74% da lavoura em soja #Shorts",
    "quando": "2026-12-03T15:29:03Z",
-   "views": 74,
+   "views": 75,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nmF7EIa-bAQ"
@@ -772,7 +772,7 @@
   {
    "titulo": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #Shorts",
    "quando": "2026-12-03T14:15:38Z",
-   "views": 237,
+   "views": 238,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/wi95XoXeQD4"
@@ -789,7 +789,7 @@
    "titulo": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #Shorts",
    "quando": "2026-11-29T22:48:57Z",
    "views": 888,
-   "curtidas": 23,
+   "curtidas": 24,
    "comentarios": 7,
    "link": "https://youtu.be/n5Qny9CdfqE"
   },
@@ -828,7 +828,7 @@
   {
    "titulo": "Araquari: a cidade da BMW que nasceu como Paraty #Shorts",
    "quando": "2026-11-29T08:02:35Z",
-   "views": 178,
+   "views": 179,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/QNlyJWF2uXQ"
@@ -843,6 +843,20 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Blumenau: A Oktoberfest do Brasil! #CatarinenseNoMapa #blumenau #SantaCatarina",
+   "quando": "2026-12-07T22:36:10+0000",
+   "views": 3,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/2106176153409902/"
+  },
+  {
+   "titulo": "Itapema: 58 km² e o metro quadrado mais caro do Brasil! #CatarinenseNoMapa #Itapema #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
+   "quando": "2026-12-07T21:42:13+0000",
+   "views": 50,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/1740629580825019/"
+  },
   {
    "titulo": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
    "quando": "2026-12-07T02:10:46+0000",
@@ -1108,20 +1122,6 @@
    "views": 208,
    "segundos": 178,
    "link": "https://www.facebook.com/reel/4616114161978087/"
-  },
-  {
-   "titulo": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #CatarinenseNoMapa #Curitibanos #SantaCatarina",
-   "quando": "2026-12-01T22:23:53+0000",
-   "views": 31,
-   "segundos": 166,
-   "link": "https://www.facebook.com/reel/1139801792285712/"
-  },
-  {
-   "titulo": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #CatarinenseNoMapa #Curitibanos #SantaCatarina",
-   "quando": "2026-11-29T22:51:28+0000",
-   "views": 3,
-   "segundos": 166,
-   "link": "https://www.facebook.com/reel/1624988078807801/"
   }
  ],
  "pagina": {
@@ -1131,7 +1131,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13627,
-  "media_count": 94
+  "followers_count": 13625,
+  "media_count": 96
  }
 }
