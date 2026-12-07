@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-07T01:49:36+00:00",
+ "conferido": "2026-12-07T04:18:30+00:00",
  "reels": [
+  {
+   "id": "18113824565264972",
+   "quando": "2026-12-07T02:10:44+0000",
+   "legenda": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgoUE_JM5tz/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18039038180887785",
    "quando": "2026-12-05T21:43:08+0000",
    "legenda": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #CatarinenseNoMapa #SãoJosé #SantaCatarina",
    "link": "https://www.instagram.com/reel/DglRTGrKDHo/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 4,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Campos novos🔥",
     "Ibirama",
@@ -235,7 +244,7 @@
    "legenda": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Forquilhinha #SantaCatarina #arroz",
    "link": "https://www.instagram.com/reel/DgggPIePZWc/",
    "tipo": "REELS",
-   "curtidas": 21,
+   "curtidas": 22,
    "comentarios": 5,
    "comentarios_top": [
     "👏🏻👏🏻👏🏻",
@@ -295,11 +304,11 @@
    "curtidas": 8,
    "comentarios": 5,
    "comentarios_top": [
-    "Nova Trento",
-    "Nova trento",
     "Se fizer ibirama avisa",
     "Ibirama",
-    "Ibirama"
+    "Ibirama",
+    "Nova Trento",
+    "Nova trento"
    ],
    "comentarios_lidos": 5,
    "mapa_nos_comentarios": 0
@@ -509,22 +518,21 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18080283914586926",
-   "quando": "2026-11-29T02:47:26+0000",
-   "legenda": "Lacerdópolis: de Barra Fria à capital do milho, nascida da ferrovia #CatarinenseNoMapa #Lacerdópolis #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgTygrKySBT/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
+   "quando": "2026-12-07T02:08:54Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/354WL2IRA44"
+  },
+  {
    "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #Shorts",
    "quando": "2026-12-05T21:41:17Z",
-   "views": 142,
+   "views": 134,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/8biFQw0VeXE"
@@ -532,7 +540,7 @@
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 174,
+   "views": 173,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/xs0uWLbWsR8"
@@ -620,7 +628,7 @@
   {
    "titulo": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Shorts",
    "quando": "2026-12-04T08:48:11Z",
-   "views": 99,
+   "views": 101,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Qb9XIREoeRo"
@@ -628,7 +636,7 @@
   {
    "titulo": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Shorts",
    "quando": "2026-12-04T03:02:16Z",
-   "views": 109,
+   "views": 110,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/wvt8E58Yu8M"
@@ -644,7 +652,7 @@
   {
    "titulo": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Shorts",
    "quando": "2026-12-04T01:15:14Z",
-   "views": 60,
+   "views": 62,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/tv_uZct4J0k"
@@ -652,7 +660,7 @@
   {
    "titulo": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Shorts",
    "quando": "2026-12-04T00:49:32Z",
-   "views": 50,
+   "views": 51,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/4xphnayGId4"
@@ -660,7 +668,7 @@
   {
    "titulo": "Florianópolis (SC): a capital com mais de 40 praias numa ilha #Shorts",
    "quando": "2026-12-03T23:17:54Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/95_-1C7eK4U"
@@ -764,7 +772,7 @@
   {
    "titulo": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #Shorts",
    "quando": "2026-12-03T14:15:38Z",
-   "views": 236,
+   "views": 233,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/wi95XoXeQD4"
@@ -804,7 +812,7 @@
   {
    "titulo": "São Miguel do Oeste: a cidade mãe que nasceu de uma serraria de pinho #Shorts",
    "quando": "2026-11-29T13:41:21Z",
-   "views": 93,
+   "views": 92,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/GDXTBHoVJPA"
@@ -820,7 +828,7 @@
   {
    "titulo": "Araquari: a cidade da BMW que nasceu como Paraty #Shorts",
    "quando": "2026-11-29T08:02:35Z",
-   "views": 176,
+   "views": 174,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/QNlyJWF2uXQ"
@@ -832,17 +840,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/H57Q7W67G6E"
-  },
-  {
-   "titulo": "Lacerdópolis: de Barra Fria à capital do milho, nascida da ferrovia #Shorts",
-   "quando": "2026-11-29T02:45:31Z",
-   "views": 72,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/BrCMOKpjLVo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
+   "quando": "2026-12-07T02:10:46+0000",
+   "views": 0,
+   "segundos": 208,
+   "link": "https://www.facebook.com/reel/1876770426842748/"
+  },
   {
    "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #CatarinenseNoMapa #SãoJosé #SantaCatarina",
    "quando": "2026-12-05T21:43:16+0000",
@@ -1115,13 +1122,6 @@
    "views": 3,
    "segundos": 166,
    "link": "https://www.facebook.com/reel/1624988078807801/"
-  },
-  {
-   "titulo": "Laguna: berço de Anita Garibaldi e da República Juliana #CatarinenseNoMapa #Laguna #SantaCatarina",
-   "quando": "2026-11-29T19:33:51+0000",
-   "views": 2,
-   "segundos": 178,
-   "link": "https://www.facebook.com/reel/2152372742045373/"
   }
  ],
  "pagina": {
@@ -1131,7 +1131,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13623,
-  "media_count": 93
+  "followers_count": 13622,
+  "media_count": 94
  }
 }
