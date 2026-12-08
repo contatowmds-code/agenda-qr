@@ -1,15 +1,65 @@
 {
- "conferido": "2026-12-08T16:26:06+00:00",
+ "conferido": "2026-12-08T18:55:34+00:00",
  "reels": [
+  {
+   "id": "18128439649929585",
+   "quando": "2026-12-08T18:43:17+0000",
+   "legenda": "Como construir um prédio? #predio #arranhacéu",
+   "link": "https://www.instagram.com/reel/DgsrIUKONkj/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18028311512947247",
+   "quando": "2026-12-08T18:14:44+0000",
+   "legenda": "Como o elevador é feito? #elevador",
+   "link": "https://www.instagram.com/reel/Dgsn2lNOcN8/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18080228363478608",
+   "quando": "2026-12-08T17:51:01+0000",
+   "legenda": "Como construir um navio? #navio",
+   "link": "https://www.instagram.com/reel/DgslI9LOQEv/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
+  {
+   "id": "18009551318972443",
+   "quando": "2026-12-08T16:39:55+0000",
+   "legenda": "Presidente Castello Branco: só 1.700 moradores! #CatarinenseNoMapa #CastelloBranco #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
+   "link": "https://www.instagram.com/reel/Dgsc-okRn9V/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18103502642407803",
+   "quando": "2026-12-08T16:30:52+0000",
+   "legenda": "Florianópolis — Calor de 40 °C e ventilação cruzada (74,3 s):",
+   "link": "https://www.instagram.com/reel/Dgsb7ZBx0Y7/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 1,
+   "comentarios_top": [
+    "faz correia pint"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18112375706265388",
    "quando": "2026-12-08T03:53:00+0000",
    "legenda": "Ituporanga: barragem sul #CatarinenseNoMapa #ituporanga  #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
    "link": "https://www.instagram.com/reel/DgrFGb8xuHs/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 15,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Sombrio sc",
     "O primeiro ent curti"
@@ -33,7 +83,12 @@
    "link": "https://www.instagram.com/reel/DgqqTFmRPKA/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "faz correia pinto"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18290559988293566",
@@ -60,7 +115,12 @@
    "link": "https://www.instagram.com/reel/DgoUE_JM5tz/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "GAROPABAAAAA"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18039038180887785",
@@ -261,11 +321,10 @@
     "Jaraguá 🔥",
     "Pr",
     "Lunardelli",
-    "Bonito",
     "Blumenal",
     "correia pinto"
    ],
-   "comentarios_lidos": 7,
+   "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
   },
   {
@@ -451,74 +510,33 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17872776126658691",
-   "quando": "2026-12-03T15:30:46+0000",
-   "legenda": "Campos Novos (SC): o Celeiro Catarinense com 74% da lavoura em soja #CamposNovos #SantaCatarina #agro",
-   "link": "https://www.instagram.com/reel/DgfdFpehgVt/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Ibirama",
-    "Iraceminha"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17899850577427468",
-   "quando": "2026-12-03T14:17:25+0000",
-   "legenda": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #RioNegrinho #SantaCatarina #turismo",
-   "link": "https://www.instagram.com/reel/DgfUqMPh5mt/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Cadê São Joaquim!",
-    "E Itaiópolis sc"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18661228273004182",
-   "quando": "2026-12-03T11:41:41+0000",
-   "legenda": "Tigrinhos: a cidade que ganhou o nome de dois filhotes de tigre #CatarinenseNoMapa #Tigrinhos #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgfC1GZC4pU/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18419792650093307",
-   "quando": "2026-11-29T22:50:38+0000",
-   "legenda": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #CatarinenseNoMapa #Curitibanos #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgV8ONltYi2/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Imaruí",
-    "Oiii fui ver agora que vc já fez Timbó",
-    "Timbó faz o próximo",
-    "Timbó por favor vc nunca faz"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18125096012516883",
-   "quando": "2026-11-29T19:32:11+0000",
-   "legenda": "Laguna: berço de Anita Garibaldi e da República Juliana #CatarinenseNoMapa #Laguna #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgVlgWrPRiT/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como construir um prédio? #predio #arranhacéu",
+   "quando": "2026-12-08T18:46:47Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UL-dUmJlJBI"
+  },
+  {
+   "titulo": "Como o elevador é feito? #elevador",
+   "quando": "2026-12-08T18:17:48Z",
+   "views": 232,
+   "curtidas": 5,
+   "comentarios": 0,
+   "link": "https://youtu.be/7uPDN6I7l54"
+  },
+  {
+   "titulo": "Como construir um navio? #navio",
+   "quando": "2026-12-08T17:49:49Z",
+   "views": 523,
+   "curtidas": 12,
+   "comentarios": 0,
+   "link": "https://youtu.be/0jUb8PsHlb0"
+  },
   {
    "titulo": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
    "quando": "2026-12-07T02:08:54Z",
@@ -562,7 +580,7 @@
   {
    "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
    "quando": "2026-12-05T09:49:05Z",
-   "views": 591,
+   "views": 595,
    "curtidas": 15,
    "comentarios": 3,
    "link": "https://youtu.be/kT9U2jdmM5E"
@@ -642,7 +660,7 @@
   {
    "titulo": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #Shorts",
    "quando": "2026-12-04T02:28:35Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fKqlmSDiwMg"
@@ -770,7 +788,7 @@
   {
    "titulo": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #Shorts",
    "quando": "2026-12-03T14:15:38Z",
-   "views": 239,
+   "views": 240,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/wi95XoXeQD4"
@@ -814,37 +832,48 @@
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/GDXTBHoVJPA"
-  },
-  {
-   "titulo": "Ermo: o primeiro plebiscito computadorizado da América do Sul #Shorts",
-   "quando": "2026-11-29T10:23:09Z",
-   "views": 122,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/NeR4yvJDYr0"
-  },
-  {
-   "titulo": "Araquari: a cidade da BMW que nasceu como Paraty #Shorts",
-   "quando": "2026-11-29T08:02:35Z",
-   "views": 183,
-   "curtidas": 6,
-   "comentarios": 2,
-   "link": "https://youtu.be/QNlyJWF2uXQ"
-  },
-  {
-   "titulo": "Joinville: a maior cidade de SC nasceu de um presente de casamento #Shorts",
-   "quando": "2026-11-29T06:04:22Z",
-   "views": 12,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/H57Q7W67G6E"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como construir um prédio? #predio #arranhacéu",
+   "quando": "2026-12-08T18:43:19+0000",
+   "views": 0,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/1175183678696452/"
+  },
+  {
+   "titulo": "Como o elevador é feito? #elevador",
+   "quando": "2026-12-08T18:14:46+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/1817742906163838/"
+  },
+  {
+   "titulo": "Como construir um navio? #navio",
+   "quando": "2026-12-08T17:51:03+0000",
+   "views": 4,
+   "segundos": 94,
+   "link": "https://www.facebook.com/reel/1496912895936022/"
+  },
+  {
+   "titulo": "Presidente Castello Branco: só 1.700 moradores! #CatarinenseNoMapa #CastelloBranco #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
+   "quando": "2026-12-08T16:39:57+0000",
+   "views": 20,
+   "segundos": 94,
+   "link": "https://www.facebook.com/reel/1683022833356396/"
+  },
+  {
+   "titulo": "Florianópolis — Calor de 40 °C e ventilação cruzada (74,3 s):",
+   "quando": "2026-12-08T16:30:54+0000",
+   "views": 146,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1734553094678028/"
+  },
+  {
    "titulo": "Ituporanga: barragem sul #CatarinenseNoMapa #ituporanga  #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
    "quando": "2026-12-08T03:53:01+0000",
-   "views": 220,
+   "views": 223,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1687540736091718/"
   },
@@ -1085,51 +1114,16 @@
    "views": 4,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1671306711395996/"
-  },
-  {
-   "titulo": "Campos Novos (SC): o Celeiro Catarinense com 74% da lavoura em soja #CamposNovos #SantaCatarina #agro",
-   "quando": "2026-12-03T15:30:52+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1180888294897620/"
-  },
-  {
-   "titulo": "Rio Negrinho (SC): a Maria Fumaça de 60 km entre túneis e pontes #RioNegrinho #SantaCatarina #turismo",
-   "quando": "2026-12-03T14:17:34+0000",
-   "views": 0,
-   "segundos": 92,
-   "link": "https://www.facebook.com/reel/1857325882272101/"
-  },
-  {
-   "titulo": "Tigrinhos: a cidade que ganhou o nome de dois filhotes de tigre #CatarinenseNoMapa #Tigrinhos #SantaCatarina",
-   "quando": "2026-12-03T11:42:29+0000",
-   "views": 1,
-   "segundos": 119,
-   "link": "https://www.facebook.com/reel/1954420005586027/"
-  },
-  {
-   "titulo": "Araquari: a cidade da BMW que nasceu como Paraty #CatarinenseNoMapa #Araquari #SantaCatarina",
-   "quando": "2026-12-01T22:24:30+0000",
-   "views": 203,
-   "segundos": 115,
-   "link": "https://www.facebook.com/reel/1487646516882904/"
-  },
-  {
-   "titulo": "Ermo: o primeiro plebiscito computadorizado da América do Sul #CatarinenseNoMapa #Ermo #SantaCatarina",
-   "quando": "2026-12-01T22:24:19+0000",
-   "views": 2,
-   "segundos": 117,
-   "link": "https://www.facebook.com/reel/1677735717414164/"
   }
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 39,
-  "fan_count": 39
+  "followers_count": 40,
+  "fan_count": 40
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13624,
-  "media_count": 99
+  "followers_count": 13625,
+  "media_count": 104
  }
 }
