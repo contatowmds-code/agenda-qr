@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-09T05:58:15+00:00",
+ "conferido": "2026-12-09T08:58:31+00:00",
  "reels": [
+  {
+   "id": "17912258157329683",
+   "quando": "2026-12-09T07:35:12+0000",
+   "legenda": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
+   "link": "https://www.instagram.com/reel/DguDcmdx6ZQ/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18138517657828772",
+   "quando": "2026-12-09T06:20:39+0000",
+   "legenda": "Ponte Hercílio luz, Floripa #florianopólis",
+   "link": "https://www.instagram.com/reel/Dgt67gCxwnn/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0
+  },
   {
    "id": "18182944423445464",
    "quando": "2026-12-09T05:03:21+0000",
    "legenda": "Como funciona um elevador? #elevador",
    "link": "https://www.instagram.com/reel/DgtyBCFRpG2/",
    "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 14,
+   "comentarios": 0
   },
   {
    "id": "18131128132923336",
@@ -35,7 +53,7 @@
    "legenda": "Como construir um prédio? #predio #arranhacéu",
    "link": "https://www.instagram.com/reel/DgsrIUKONkj/",
    "tipo": "REELS",
-   "curtidas": 51,
+   "curtidas": 55,
    "comentarios": 0
   },
   {
@@ -71,7 +89,7 @@
    "legenda": "Florianópolis — Calor de 40 °C e ventilação cruzada (74,3 s):",
    "link": "https://www.instagram.com/reel/Dgsb7ZBx0Y7/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 20,
    "comentarios": 3,
    "comentarios_top": [
     "Pescaria brava",
@@ -493,31 +511,29 @@
    "tipo": "REELS",
    "curtidas": 11,
    "comentarios": 0
-  },
-  {
-   "id": "17884377210547255",
-   "quando": "2026-12-03T18:45:58+0000",
-   "legenda": "Brunópolis (SC): só 7 pessoas por km² e soja em 65% da lavoura #Brunópolis #SantaCatarina #agro",
-   "link": "https://www.instagram.com/reel/DgfzbU0hL1D/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
-  },
-  {
-   "id": "18114156104266910",
-   "quando": "2026-12-03T18:08:03+0000",
-   "legenda": "Braço do Norte (SC): a população mais que triplicou desde 1970 #BraçoDoNorte #SantaCatarina #cidade",
-   "link": "https://www.instagram.com/reel/DgfvFukJgtZ/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
+   "quando": "2026-12-09T07:36:39Z",
+   "views": 6,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/_naYuXf6A1o"
+  },
+  {
+   "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
+   "quando": "2026-12-09T06:28:10Z",
+   "views": 17,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JRvK1OUQ8XI"
+  },
+  {
    "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:11:56Z",
-   "views": 730,
+   "views": 951,
    "curtidas": 20,
    "comentarios": 5,
    "link": "https://youtu.be/yjJMWKJrhxw"
@@ -525,7 +541,7 @@
   {
    "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:03:13Z",
-   "views": 88,
+   "views": 110,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/s9alA3FG_Ew"
@@ -533,15 +549,15 @@
   {
    "titulo": "Como construir um prédio? #predio #arranhacéu",
    "quando": "2026-12-08T18:46:47Z",
-   "views": 744,
-   "curtidas": 22,
+   "views": 934,
+   "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/UL-dUmJlJBI"
   },
   {
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:17:48Z",
-   "views": 770,
+   "views": 779,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/7uPDN6I7l54"
@@ -549,7 +565,7 @@
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:49:49Z",
-   "views": 1087,
+   "views": 1162,
    "curtidas": 26,
    "comentarios": 0,
    "link": "https://youtu.be/0jUb8PsHlb0"
@@ -565,7 +581,7 @@
   {
    "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #Shorts",
    "quando": "2026-12-05T21:41:17Z",
-   "views": 171,
+   "views": 177,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/8biFQw0VeXE"
@@ -573,7 +589,7 @@
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 208,
+   "views": 212,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/xs0uWLbWsR8"
@@ -581,7 +597,7 @@
   {
    "titulo": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #Shorts",
    "quando": "2026-12-05T15:12:08Z",
-   "views": 131,
+   "views": 137,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/LBL253ayTCQ"
@@ -589,7 +605,7 @@
   {
    "titulo": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #Shorts",
    "quando": "2026-12-05T12:42:21Z",
-   "views": 436,
+   "views": 438,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/MkWckdtt1Mw"
@@ -597,7 +613,7 @@
   {
    "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
    "quando": "2026-12-05T09:49:05Z",
-   "views": 598,
+   "views": 604,
    "curtidas": 15,
    "comentarios": 3,
    "link": "https://youtu.be/kT9U2jdmM5E"
@@ -605,7 +621,7 @@
   {
    "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #Shorts",
    "quando": "2026-12-05T01:53:14Z",
-   "views": 362,
+   "views": 363,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/qhX_ZQxX2nw"
@@ -613,7 +629,7 @@
   {
    "titulo": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #Shorts",
    "quando": "2026-12-05T00:32:41Z",
-   "views": 110,
+   "views": 113,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/BMqSM4cC7HY"
@@ -621,7 +637,7 @@
   {
    "titulo": "Antônio Carlos (SC): mais da metade da lavoura é alface #Shorts",
    "quando": "2026-12-04T10:01:46Z",
-   "views": 66,
+   "views": 69,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/qAKLyabdzZI"
@@ -629,7 +645,7 @@
   {
    "titulo": "Florianópolis (SC): a ilha ficou quase 4 vezes maior em 50 anos #Shorts",
    "quando": "2026-12-04T09:39:46Z",
-   "views": 197,
+   "views": 199,
    "curtidas": 12,
    "comentarios": 2,
    "link": "https://youtu.be/Lrv3Tp-tRa8"
@@ -637,7 +653,7 @@
   {
    "titulo": "Monte Castelo (SC): a cidade tem o nome de uma batalha da Segunda Guerra #Shorts",
    "quando": "2026-12-04T09:30:54Z",
-   "views": 75,
+   "views": 76,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/zNIiR2dLXfg"
@@ -645,7 +661,7 @@
   {
    "titulo": "Santa Rosa de Lima (SC): a Capital Nacional das abelhas sem ferrão #Shorts",
    "quando": "2026-12-04T09:18:36Z",
-   "views": 58,
+   "views": 59,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/4T4MVIJv7WY"
@@ -653,7 +669,7 @@
   {
    "titulo": "Bom Retiro (SC): a cidade produz 450 toneladas de mel por ano #Shorts",
    "quando": "2026-12-04T08:56:25Z",
-   "views": 57,
+   "views": 58,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ed_y4Rj08MI"
@@ -661,7 +677,7 @@
   {
    "titulo": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Shorts",
    "quando": "2026-12-04T08:48:11Z",
-   "views": 104,
+   "views": 106,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Qb9XIREoeRo"
@@ -669,7 +685,7 @@
   {
    "titulo": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Shorts",
    "quando": "2026-12-04T03:02:16Z",
-   "views": 113,
+   "views": 115,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/wvt8E58Yu8M"
@@ -677,7 +693,7 @@
   {
    "titulo": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #Shorts",
    "quando": "2026-12-04T02:28:35Z",
-   "views": 36,
+   "views": 38,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fKqlmSDiwMg"
@@ -685,7 +701,7 @@
   {
    "titulo": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Shorts",
    "quando": "2026-12-04T01:15:14Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/tv_uZct4J0k"
@@ -693,7 +709,7 @@
   {
    "titulo": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Shorts",
    "quando": "2026-12-04T00:49:32Z",
-   "views": 53,
+   "views": 54,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/4xphnayGId4"
@@ -725,7 +741,7 @@
   {
    "titulo": "Mirim Doce (SC): arroz vale 93% da lavoura em cidade de 2.546 #Shorts",
    "quando": "2026-12-03T20:51:35Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/lD2HTJEHVCQ"
@@ -749,7 +765,7 @@
   {
    "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Shorts",
    "quando": "2026-12-03T19:14:39Z",
-   "views": 266,
+   "views": 267,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/145a3VErFHc"
@@ -757,7 +773,7 @@
   {
    "titulo": "Brunópolis (SC): só 7 pessoas por km² e soja em 65% da lavoura #Shorts",
    "quando": "2026-12-03T18:44:14Z",
-   "views": 113,
+   "views": 114,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/grPyzpJwhcs"
@@ -765,7 +781,7 @@
   {
    "titulo": "Braço do Norte (SC): a população mais que triplicou desde 1970 #Shorts",
    "quando": "2026-12-03T18:06:50Z",
-   "views": 60,
+   "views": 61,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/bKsOV3E8-Y0"
@@ -781,7 +797,7 @@
   {
    "titulo": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Shorts",
    "quando": "2026-12-03T16:51:40Z",
-   "views": 66,
+   "views": 68,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/7DpbEelMSTk"
@@ -817,25 +833,23 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/F6NRQWnxn0w"
-  },
-  {
-   "titulo": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #Shorts",
-   "quando": "2026-11-29T22:48:57Z",
-   "views": 891,
-   "curtidas": 24,
-   "comentarios": 7,
-   "link": "https://youtu.be/n5Qny9CdfqE"
-  },
-  {
-   "titulo": "Laguna: berço de Anita Garibaldi e da República Juliana #Shorts",
-   "quando": "2026-11-29T19:30:42Z",
-   "views": 107,
-   "curtidas": 8,
-   "comentarios": 0,
-   "link": "https://youtu.be/jp-ssL10OIU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
+   "quando": "2026-12-09T07:35:17+0000",
+   "views": 0,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1650188113050878/"
+  },
+  {
+   "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
+   "quando": "2026-12-09T06:20:40+0000",
+   "views": 0,
+   "segundos": 58,
+   "link": "https://www.facebook.com/reel/1889823088680718/"
+  },
   {
    "titulo": "Como funciona um elevador? #elevador",
    "quando": "2026-12-09T05:03:23+0000",
@@ -867,7 +881,7 @@
   {
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:14:46+0000",
-   "views": 800,
+   "views": 813,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1817742906163838/"
   },
@@ -1101,20 +1115,6 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2656384004787570/"
-  },
-  {
-   "titulo": "Brunópolis (SC): só 7 pessoas por km² e soja em 65% da lavoura #Brunópolis #SantaCatarina #agro",
-   "quando": "2026-12-03T18:46:07+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1135384732617478/"
-  },
-  {
-   "titulo": "Braço do Norte (SC): a população mais que triplicou desde 1970 #BraçoDoNorte #SantaCatarina #cidade",
-   "quando": "2026-12-03T18:08:10+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/2636451123522977/"
   }
  ],
  "pagina": {
@@ -1125,6 +1125,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13625,
-  "media_count": 107
+  "media_count": 109
  }
 }
