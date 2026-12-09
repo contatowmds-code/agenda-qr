@@ -1695,5 +1695,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4209102.mp4",
   "gh_asset": 853698953
+ },
+ {
+  "id": "mapa-sc 4202404 Blumenau (SC): A cidade que originou 38 muni",
+  "arquivo": "videos/mapa-sc-4202404.mp4",
+  "legenda": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas (Ep. 04/295) #catarinensenomapa #blumenau #santacatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-09T09:30:00-03:00",
+  "drive_id": "1CIi-k7G5aEKIxBrYGSDH2DR75P1dnr87",
+  "tamanho": 52149665,
+  "ia": true
  }
 ]
