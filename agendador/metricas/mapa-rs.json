@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-09T17:01:14+00:00",
+ "conferido": "2026-12-09T20:02:01+00:00",
  "reels": [
   {
    "id": "17912564220599728",
@@ -7,8 +7,8 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 247,
-   "comentarios": 38,
+   "curtidas": 285,
+   "comentarios": 39,
    "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Sou de Santana do livramento",
@@ -16,11 +16,11 @@
     "Novo Hamburgo",
     "Chapada",
     "Quero ver torres",
+    "Pelotas",
     "Quero monte alegre dos campos",
-    "Mas a do te não foi feita no mesmo ano em que inaugurou a praça internacional.",
-    "Santana. Do livramento kkkk"
+    "Mas a do te não foi feita no mesmo ano em que inaugurou a praça internacional."
    ],
-   "comentarios_lidos": 38,
+   "comentarios_lidos": 39,
    "mapa_nos_comentarios": 0
   },
   {
@@ -121,7 +121,7 @@
    "legenda": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #gauchonomapa #pelotas #riograndedos",
    "link": "https://www.instagram.com/reel/Dgj-Om8Bvrq/",
    "tipo": "REELS",
-   "curtidas": 332,
+   "curtidas": 333,
    "comentarios": 68,
    "comentarios_top": [
     "ficou faltando informação aí! dentro de pelotas tem o municipio Arroio do Padre, que é enclave. Também faltou dizer os municípios que fazem limite com Turuçu e Sao lourenço do sul.",
@@ -218,17 +218,17 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1338,
-   "comentarios": 64,
+   "curtidas": 1345,
+   "comentarios": 65,
    "comentarios_top": [
     "Santana do Livramento",
     "Santana do livramento",
     "Quaraí Querência Querida 😍",
-    "Show o vídeo! 580 km? Mas não eram 600 km? A IA encurtou o caminho até Porto Alegre.",
     "Não mostrou nem contou quase nada da cidade... que pena…",
+    "Show o vídeo! 580 km? Mas não eram 600 km? A IA encurtou o caminho até Porto Alegre.",
     "Quaraí  começou através  de João Batista de Castilho  onde formou seu primeiro povoado  passo do Batista!",
-    "Mapa",
-    "Minha Quaraí Querência Querida!"
+    "Santana do Livramento",
+    "Mapa"
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 6
@@ -278,7 +278,7 @@
    "legenda": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
    "link": "https://www.instagram.com/reel/DghJNKlxsXp/",
    "tipo": "REELS",
-   "curtidas": 1445,
+   "curtidas": 1454,
    "comentarios": 109,
    "comentarios_top": [
     "Amo!!! Mas o vídeo foi fraco, Campo Bom tem muita coisa legal e é linda",
@@ -573,7 +573,7 @@
   {
    "titulo": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #RioGrandeDoSul",
    "quando": "2026-12-09T01:57:16Z",
-   "views": 55,
+   "views": 75,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/X3K_iybaxsQ"
@@ -613,7 +613,7 @@
   {
    "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #Shorts",
    "quando": "2026-12-05T12:35:43Z",
-   "views": 310,
+   "views": 311,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/d7Xafjpiaf8"
@@ -677,7 +677,7 @@
   {
    "titulo": "Santa Maria (RS): aqui foi achado um dos dinossauros mais antigos do mundo! #Shorts",
    "quando": "2026-12-04T09:33:44Z",
-   "views": 57,
+   "views": 56,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/eP0_2khT3Zk"
@@ -895,7 +895,7 @@
   {
    "titulo": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "quando": "2026-12-09T01:49:52+0000",
-   "views": 194,
+   "views": 202,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1111033641917333/"
   },
@@ -1180,7 +1180,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1598,
+  "followers_count": 1610,
   "media_count": 91
  }
 }

@@ -1,20 +1,46 @@
 {
- "conferido": "2026-12-09T17:01:14+00:00",
+ "conferido": "2026-12-09T20:02:01+00:00",
  "reels": [
+  {
+   "id": "18134599309693700",
+   "quando": "2026-12-09T17:44:05+0000",
+   "legenda": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
+   "link": "https://www.instagram.com/reel/DgvJAV8ucbg/",
+   "tipo": "REELS",
+   "curtidas": 11,
+   "comentarios": 3,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Guaramiri",
+    "itajai",
+    "Rio do sul"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "17945055990402338",
+   "quando": "2026-12-09T17:34:33+0000",
+   "legenda": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
+   "link": "https://www.instagram.com/reel/DgvIDSNORZP/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "17906951037375882",
    "quando": "2026-12-09T12:33:09+0000",
    "legenda": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas (Ep. 04/295) #catarinensenomap",
    "link": "https://www.instagram.com/reel/DgulhswhCCZ/",
    "tipo": "REELS",
-   "curtidas": 25,
-   "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
+   "curtidas": 37,
+   "comentarios": 3,
    "comentarios_top": [
+    "Penha SC",
     "Passo de Torres kk",
     "Faz de Anitápolis, conflito da garganta"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -32,7 +58,7 @@
    "legenda": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "link": "https://www.instagram.com/reel/DguDcmdx6ZQ/",
    "tipo": "REELS",
-   "curtidas": 20,
+   "curtidas": 21,
    "comentarios": 2,
    "comentarios_top": [
     "Faz com a de Taió",
@@ -47,7 +73,7 @@
    "legenda": "Ponte Hercílio luz, Floripa #florianopólis",
    "link": "https://www.instagram.com/reel/Dgt67gCxwnn/",
    "tipo": "REELS",
-   "curtidas": 40,
+   "curtidas": 41,
    "comentarios": 2,
    "comentarios_top": [
     "Florianópolis",
@@ -62,7 +88,7 @@
    "legenda": "Como funciona um elevador? #elevador",
    "link": "https://www.instagram.com/reel/DgtyBCFRpG2/",
    "tipo": "REELS",
-   "curtidas": 29,
+   "curtidas": 33,
    "comentarios": 0
   },
   {
@@ -445,7 +471,7 @@
    "legenda": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Paial #SantaCatarina #agro",
    "link": "https://www.instagram.com/reel/DggdaP5BC0J/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -471,13 +497,7 @@
    "link": "https://www.instagram.com/reel/DggK5_poDM9/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Garuva",
-    "Armazém Santa Catarina"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "18377914342301398",
@@ -496,39 +516,37 @@
    ],
    "comentarios_lidos": 5,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18024197933956721",
-   "quando": "2026-12-03T20:53:21+0000",
-   "legenda": "Mirim Doce (SC): arroz vale 93% da lavoura em cidade de 2.546 #MirimDoce #SantaCatarina #arroz",
-   "link": "https://www.instagram.com/reel/DggCAwNBg1S/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 1
-  },
-  {
-   "id": "18047227355837125",
-   "quando": "2026-12-03T20:18:38+0000",
-   "legenda": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #PortoUnião #SantaCatarina #história",
-   "link": "https://www.instagram.com/reel/Dgf-CW6BnxK/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
+   "quando": "2026-12-09T17:45:07Z",
+   "views": 229,
+   "curtidas": 4,
+   "comentarios": 0,
+   "link": "https://youtu.be/Czu11DXZrWY"
+  },
+  {
+   "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
+   "quando": "2026-12-09T17:38:32Z",
+   "views": 236,
+   "curtidas": 3,
+   "comentarios": 2,
+   "link": "https://youtu.be/iyFacldKXn0"
+  },
+  {
    "titulo": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas  #Shorts",
    "quando": "2026-12-09T12:30:52Z",
-   "views": 220,
-   "curtidas": 9,
-   "comentarios": 3,
+   "views": 353,
+   "curtidas": 13,
+   "comentarios": 4,
    "link": "https://youtu.be/FpSm3KA6VWo"
   },
   {
    "titulo": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #Shorts",
    "quando": "2026-12-09T09:31:38Z",
-   "views": 129,
+   "views": 182,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/l-SJYkybwhI"
@@ -536,40 +554,40 @@
   {
    "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "quando": "2026-12-09T07:36:39Z",
-   "views": 839,
-   "curtidas": 20,
-   "comentarios": 3,
+   "views": 863,
+   "curtidas": 22,
+   "comentarios": 4,
    "link": "https://youtu.be/_naYuXf6A1o"
   },
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:28:10Z",
-   "views": 191,
-   "curtidas": 2,
-   "comentarios": 2,
+   "views": 222,
+   "curtidas": 5,
+   "comentarios": 3,
    "link": "https://youtu.be/JRvK1OUQ8XI"
   },
   {
    "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:11:56Z",
-   "views": 994,
-   "curtidas": 22,
-   "comentarios": 6,
+   "views": 996,
+   "curtidas": 23,
+   "comentarios": 7,
    "link": "https://youtu.be/yjJMWKJrhxw"
   },
   {
    "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:03:13Z",
-   "views": 188,
-   "curtidas": 5,
+   "views": 227,
+   "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/s9alA3FG_Ew"
   },
   {
    "titulo": "Como construir um prédio? #predio #arranhacéu",
    "quando": "2026-12-08T18:46:47Z",
-   "views": 939,
-   "curtidas": 20,
+   "views": 947,
+   "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/UL-dUmJlJBI"
   },
@@ -584,7 +602,7 @@
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:49:49Z",
-   "views": 1168,
+   "views": 1171,
    "curtidas": 26,
    "comentarios": 0,
    "link": "https://youtu.be/0jUb8PsHlb0"
@@ -600,7 +618,7 @@
   {
    "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #Shorts",
    "quando": "2026-12-05T21:41:17Z",
-   "views": 180,
+   "views": 181,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/8biFQw0VeXE"
@@ -608,7 +626,7 @@
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 215,
+   "views": 214,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/xs0uWLbWsR8"
@@ -616,7 +634,7 @@
   {
    "titulo": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #Shorts",
    "quando": "2026-12-05T15:12:08Z",
-   "views": 141,
+   "views": 143,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/LBL253ayTCQ"
@@ -624,7 +642,7 @@
   {
    "titulo": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #Shorts",
    "quando": "2026-12-05T12:42:21Z",
-   "views": 444,
+   "views": 445,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/MkWckdtt1Mw"
@@ -632,15 +650,15 @@
   {
    "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
    "quando": "2026-12-05T09:49:05Z",
-   "views": 608,
-   "curtidas": 15,
+   "views": 609,
+   "curtidas": 16,
    "comentarios": 3,
    "link": "https://youtu.be/kT9U2jdmM5E"
   },
   {
    "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #Shorts",
    "quando": "2026-12-05T01:53:14Z",
-   "views": 367,
+   "views": 368,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/qhX_ZQxX2nw"
@@ -656,7 +674,7 @@
   {
    "titulo": "Antônio Carlos (SC): mais da metade da lavoura é alface #Shorts",
    "quando": "2026-12-04T10:01:46Z",
-   "views": 72,
+   "views": 73,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/qAKLyabdzZI"
@@ -664,7 +682,7 @@
   {
    "titulo": "Florianópolis (SC): a ilha ficou quase 4 vezes maior em 50 anos #Shorts",
    "quando": "2026-12-04T09:39:46Z",
-   "views": 202,
+   "views": 203,
    "curtidas": 12,
    "comentarios": 2,
    "link": "https://youtu.be/Lrv3Tp-tRa8"
@@ -672,7 +690,7 @@
   {
    "titulo": "Monte Castelo (SC): a cidade tem o nome de uma batalha da Segunda Guerra #Shorts",
    "quando": "2026-12-04T09:30:54Z",
-   "views": 78,
+   "views": 79,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/zNIiR2dLXfg"
@@ -680,7 +698,7 @@
   {
    "titulo": "Santa Rosa de Lima (SC): a Capital Nacional das abelhas sem ferrão #Shorts",
    "quando": "2026-12-04T09:18:36Z",
-   "views": 61,
+   "views": 62,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/4T4MVIJv7WY"
@@ -696,7 +714,7 @@
   {
    "titulo": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Shorts",
    "quando": "2026-12-04T08:48:11Z",
-   "views": 112,
+   "views": 113,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Qb9XIREoeRo"
@@ -704,7 +722,7 @@
   {
    "titulo": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Shorts",
    "quando": "2026-12-04T03:02:16Z",
-   "views": 120,
+   "views": 121,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/wvt8E58Yu8M"
@@ -712,7 +730,7 @@
   {
    "titulo": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #Shorts",
    "quando": "2026-12-04T02:28:35Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fKqlmSDiwMg"
@@ -720,7 +738,7 @@
   {
    "titulo": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Shorts",
    "quando": "2026-12-04T01:15:14Z",
-   "views": 66,
+   "views": 67,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/tv_uZct4J0k"
@@ -728,7 +746,7 @@
   {
    "titulo": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Shorts",
    "quando": "2026-12-04T00:49:32Z",
-   "views": 56,
+   "views": 57,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/4xphnayGId4"
@@ -736,7 +754,7 @@
   {
    "titulo": "Florianópolis (SC): a capital com mais de 40 praias numa ilha #Shorts",
    "quando": "2026-12-03T23:17:54Z",
-   "views": 48,
+   "views": 49,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/95_-1C7eK4U"
@@ -744,7 +762,7 @@
   {
    "titulo": "Jupiá (SC): soja vale 72% da lavoura de cidade com 2.744 pessoas #Shorts",
    "quando": "2026-12-03T22:09:45Z",
-   "views": 36,
+   "views": 38,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Iq0j3ALZpxY"
@@ -752,7 +770,7 @@
   {
    "titulo": "São João Batista (SC): população cresceu 77% em 10 anos #Shorts",
    "quando": "2026-12-03T21:25:52Z",
-   "views": 37,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/nAXJb6sNk9s"
@@ -760,7 +778,7 @@
   {
    "titulo": "Mirim Doce (SC): arroz vale 93% da lavoura em cidade de 2.546 #Shorts",
    "quando": "2026-12-03T20:51:35Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/lD2HTJEHVCQ"
@@ -768,7 +786,7 @@
   {
    "titulo": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #Shorts",
    "quando": "2026-12-03T20:17:23Z",
-   "views": 59,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/PF2vS7ZHzTo"
@@ -784,7 +802,7 @@
   {
    "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Shorts",
    "quando": "2026-12-03T19:14:39Z",
-   "views": 268,
+   "views": 269,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/145a3VErFHc"
@@ -800,7 +818,7 @@
   {
    "titulo": "Braço do Norte (SC): a população mais que triplicou desde 1970 #Shorts",
    "quando": "2026-12-03T18:06:50Z",
-   "views": 64,
+   "views": 66,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/bKsOV3E8-Y0"
@@ -816,40 +834,38 @@
   {
    "titulo": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Shorts",
    "quando": "2026-12-03T16:51:40Z",
-   "views": 71,
+   "views": 73,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/7DpbEelMSTk"
-  },
-  {
-   "titulo": "Frei Rogério (SC): a cenoura vale 36% da lavoura em 2.446 moradores #Shorts",
-   "quando": "2026-12-03T16:13:21Z",
-   "views": 40,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/jqjJco_-CEM"
-  },
-  {
-   "titulo": "Campos Novos (SC): o Celeiro Catarinense com 74% da lavoura em soja #Shorts",
-   "quando": "2026-12-03T15:29:03Z",
-   "views": 83,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/nmF7EIa-bAQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
+   "quando": "2026-12-09T17:44:09+0000",
+   "views": 20,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1417755843608057/"
+  },
+  {
+   "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
+   "quando": "2026-12-09T17:34:34+0000",
+   "views": 117,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/1183391407478041/"
+  },
+  {
    "titulo": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas (Ep. 04/295) #catarinensenomap",
    "quando": "2026-12-09T12:33:15+0000",
-   "views": 187,
+   "views": 191,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1191475293338251/"
   },
   {
    "titulo": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #catarinensenomapa #joinville #santacatarina ",
    "quando": "2026-12-09T09:34:13+0000",
-   "views": 153,
+   "views": 155,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/4451411158505509/"
   },
@@ -905,7 +921,7 @@
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:51:03+0000",
-   "views": 202,
+   "views": 203,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1496912895936022/"
   },
@@ -1104,20 +1120,6 @@
    "views": 0,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/29997465773172969/"
-  },
-  {
-   "titulo": "Mirim Doce (SC): arroz vale 93% da lavoura em cidade de 2.546 #MirimDoce #SantaCatarina #arroz",
-   "quando": "2026-12-03T20:53:29+0000",
-   "views": 1,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/3660931627415593/"
-  },
-  {
-   "titulo": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #PortoUnião #SantaCatarina #história",
-   "quando": "2026-12-03T20:18:44+0000",
-   "views": 0,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1150266977409130/"
   }
  ],
  "pagina": {
@@ -1127,7 +1129,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13628,
-  "media_count": 111
+  "followers_count": 13630,
+  "media_count": 113
  }
 }
