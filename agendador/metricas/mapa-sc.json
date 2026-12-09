@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-09T03:27:18+00:00",
+ "conferido": "2026-12-09T05:58:15+00:00",
  "reels": [
+  {
+   "id": "18182944423445464",
+   "quando": "2026-12-09T05:03:21+0000",
+   "legenda": "Como funciona um elevador? #elevador",
+   "link": "https://www.instagram.com/reel/DgtyBCFRpG2/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18131128132923336",
    "quando": "2026-12-09T01:07:41+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgtXDDuxWoB/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18084752372386625",
@@ -26,7 +35,7 @@
    "legenda": "Como construir um prédio? #predio #arranhacéu",
    "link": "https://www.instagram.com/reel/DgsrIUKONkj/",
    "tipo": "REELS",
-   "curtidas": 45,
+   "curtidas": 51,
    "comentarios": 0
   },
   {
@@ -62,12 +71,12 @@
    "legenda": "Florianópolis — Calor de 40 °C e ventilação cruzada (74,3 s):",
    "link": "https://www.instagram.com/reel/Dgsb7ZBx0Y7/",
    "tipo": "REELS",
-   "curtidas": 16,
+   "curtidas": 19,
    "comentarios": 3,
    "comentarios_top": [
     "Pescaria brava",
-    "faz correia pint",
-    "Moju pará brasil"
+    "Moju pará brasil",
+    "faz correia pint"
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
@@ -502,39 +511,30 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18007930377042892",
-   "quando": "2026-12-03T17:31:58+0000",
-   "legenda": "Santa Helena (SC): a 810 km da capital, com 16 milhões de litros de leite #SantaHelena #SantaCatarina #agro",
-   "link": "https://www.instagram.com/reel/Dgfq9tVvhJn/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:11:56Z",
-   "views": 555,
-   "curtidas": 19,
-   "comentarios": 4,
+   "views": 730,
+   "curtidas": 20,
+   "comentarios": 5,
    "link": "https://youtu.be/yjJMWKJrhxw"
   },
   {
    "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:03:13Z",
-   "views": 68,
-   "curtidas": 1,
+   "views": 88,
+   "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/s9alA3FG_Ew"
   },
   {
    "titulo": "Como construir um prédio? #predio #arranhacéu",
    "quando": "2026-12-08T18:46:47Z",
-   "views": 927,
-   "curtidas": 20,
+   "views": 744,
+   "curtidas": 22,
    "comentarios": 0,
    "link": "https://youtu.be/UL-dUmJlJBI"
   },
@@ -565,7 +565,7 @@
   {
    "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #Shorts",
    "quando": "2026-12-05T21:41:17Z",
-   "views": 173,
+   "views": 171,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/8biFQw0VeXE"
@@ -581,7 +581,7 @@
   {
    "titulo": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #Shorts",
    "quando": "2026-12-05T15:12:08Z",
-   "views": 130,
+   "views": 131,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/LBL253ayTCQ"
@@ -597,7 +597,7 @@
   {
    "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
    "quando": "2026-12-05T09:49:05Z",
-   "views": 602,
+   "views": 598,
    "curtidas": 15,
    "comentarios": 3,
    "link": "https://youtu.be/kT9U2jdmM5E"
@@ -749,7 +749,7 @@
   {
    "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Shorts",
    "quando": "2026-12-03T19:14:39Z",
-   "views": 267,
+   "views": 266,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/145a3VErFHc"
@@ -757,7 +757,7 @@
   {
    "titulo": "Brunópolis (SC): só 7 pessoas por km² e soja em 65% da lavoura #Shorts",
    "quando": "2026-12-03T18:44:14Z",
-   "views": 114,
+   "views": 113,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/grPyzpJwhcs"
@@ -765,7 +765,7 @@
   {
    "titulo": "Braço do Norte (SC): a população mais que triplicou desde 1970 #Shorts",
    "quando": "2026-12-03T18:06:50Z",
-   "views": 61,
+   "views": 60,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/bKsOV3E8-Y0"
@@ -781,7 +781,7 @@
   {
    "titulo": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Shorts",
    "quando": "2026-12-03T16:51:40Z",
-   "views": 68,
+   "views": 66,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/7DpbEelMSTk"
@@ -821,7 +821,7 @@
   {
    "titulo": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #Shorts",
    "quando": "2026-11-29T22:48:57Z",
-   "views": 892,
+   "views": 891,
    "curtidas": 24,
    "comentarios": 7,
    "link": "https://youtu.be/n5Qny9CdfqE"
@@ -837,6 +837,13 @@
  ],
  "facebook": [
   {
+   "titulo": "Como funciona um elevador? #elevador",
+   "quando": "2026-12-09T05:03:23+0000",
+   "views": 0,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1183163920734832/"
+  },
+  {
    "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:07:43+0000",
    "views": 0,
@@ -846,7 +853,7 @@
   {
    "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:01:28+0000",
-   "views": 228,
+   "views": 229,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1540042224620259/"
   },
@@ -860,7 +867,7 @@
   {
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:14:46+0000",
-   "views": 629,
+   "views": 800,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1817742906163838/"
   },
@@ -874,7 +881,7 @@
   {
    "titulo": "Presidente Castello Branco: só 1.700 moradores! #CatarinenseNoMapa #CastelloBranco #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
    "quando": "2026-12-08T16:39:57+0000",
-   "views": 200,
+   "views": 202,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1683022833356396/"
   },
@@ -1108,13 +1115,6 @@
    "views": 0,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2636451123522977/"
-  },
-  {
-   "titulo": "Santa Helena (SC): a 810 km da capital, com 16 milhões de litros de leite #SantaHelena #SantaCatarina #agro",
-   "quando": "2026-12-03T17:32:04+0000",
-   "views": 0,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/927977650305116/"
   }
  ],
  "pagina": {
@@ -1125,6 +1125,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13625,
-  "media_count": 106
+  "media_count": 107
  }
 }

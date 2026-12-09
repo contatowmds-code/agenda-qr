@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-09T03:27:18+00:00",
+ "conferido": "2026-12-09T05:58:15+00:00",
  "reels": [
   {
    "id": "17912564220599728",
@@ -7,9 +7,21 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 24,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 94,
+   "comentarios": 9,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Novo Hamburgo",
+    "Novo Hamburgo",
+    "Chapada",
+    "Quero ver torres",
+    "Eu sou de Santana do livramento",
+    "Sou de rosário",
+    "Eu quero ver Eldorado do Sul \nJa sigo",
+    "Sou de Santana do livramento"
+   ],
+   "comentarios_lidos": 9,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18117060503210007",
@@ -109,7 +121,7 @@
    "legenda": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #gauchonomapa #pelotas #riograndedos",
    "link": "https://www.instagram.com/reel/Dgj-Om8Bvrq/",
    "tipo": "REELS",
-   "curtidas": 327,
+   "curtidas": 328,
    "comentarios": 68,
    "comentarios_top": [
     "ficou faltando informação aí! dentro de pelotas tem o municipio Arroio do Padre, que é enclave. Também faltou dizer os municípios que fazem limite com Turuçu e Sao lourenço do sul.",
@@ -206,7 +218,7 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1310,
+   "curtidas": 1314,
    "comentarios": 64,
    "comentarios_top": [
     "Santana do Livramento",
@@ -320,7 +332,7 @@
    "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
    "tipo": "REELS",
-   "curtidas": 776,
+   "curtidas": 781,
    "comentarios": 36,
    "comentarios_top": [
     "Bah a cidade dos guri kkkkk",
@@ -427,7 +439,7 @@
    "legenda": "Alegrete: a maior cidade do RS e terra de Mário Quintana #GaúchoNoMapa #Alegrete #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgftdIuBJZu/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 12,
    "comentarios": 0
   },
   {
@@ -491,13 +503,7 @@
    "link": "https://www.instagram.com/reel/DgfB9OyIaLy/",
    "tipo": "REELS",
    "curtidas": 19,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Parobé",
-    "Euuu"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "18122748016974348",
@@ -567,8 +573,8 @@
   {
    "titulo": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #RioGrandeDoSul",
    "quando": "2026-12-09T01:57:16Z",
-   "views": 12,
-   "curtidas": 0,
+   "views": 24,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/X3K_iybaxsQ"
   },
@@ -583,7 +589,7 @@
   {
    "titulo": "Nova Esperança do Sul (RS): o nome que veio de Milão #Shorts",
    "quando": "2026-12-05T21:35:59Z",
-   "views": 1062,
+   "views": 1064,
    "curtidas": 34,
    "comentarios": 7,
    "link": "https://youtu.be/9dp0ChtPE0g"
@@ -599,7 +605,7 @@
   {
    "titulo": "Giruá (RS): a cidade com nome de palmeira e russos e suecos no meio do RS! #Shorts",
    "quando": "2026-12-05T15:06:45Z",
-   "views": 156,
+   "views": 157,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/t3v1gH0oaQo"
@@ -607,7 +613,7 @@
   {
    "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #Shorts",
    "quando": "2026-12-05T12:35:43Z",
-   "views": 309,
+   "views": 310,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/d7Xafjpiaf8"
@@ -703,7 +709,7 @@
   {
    "titulo": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #Shorts",
    "quando": "2026-12-04T08:33:32Z",
-   "views": 38,
+   "views": 39,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/2bYP_cSe76I"
@@ -711,7 +717,7 @@
   {
    "titulo": "Linha Nova (RS): a cidade que faz 10 toneladas de mel #Shorts",
    "quando": "2026-12-04T02:45:26Z",
-   "views": 1084,
+   "views": 1085,
    "curtidas": 38,
    "comentarios": 1,
    "link": "https://youtu.be/rEMK67RhRVA"
@@ -889,7 +895,7 @@
   {
    "titulo": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "quando": "2026-12-09T01:49:52+0000",
-   "views": 17,
+   "views": 121,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1111033641917333/"
   },
@@ -1174,7 +1180,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1539,
+  "followers_count": 1550,
   "media_count": 91
  }
 }
