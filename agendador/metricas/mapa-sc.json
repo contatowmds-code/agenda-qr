@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-09T08:58:31+00:00",
+ "conferido": "2026-12-09T11:28:17+00:00",
  "reels": [
+  {
+   "id": "18137472418779113",
+   "quando": "2026-12-09T09:34:08+0000",
+   "legenda": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #catarinensenomapa #joinville #santacatarina ",
+   "link": "https://www.instagram.com/reel/DguREGuoPH1/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17912258157329683",
    "quando": "2026-12-09T07:35:12+0000",
    "legenda": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "link": "https://www.instagram.com/reel/DguDcmdx6ZQ/",
    "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 10,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Ituporanga moro bem pertinho da barragem Sul"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18138517657828772",
@@ -17,8 +31,13 @@
    "legenda": "Ponte Hercílio luz, Floripa #florianopólis",
    "link": "https://www.instagram.com/reel/Dgt67gCxwnn/",
    "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
+   "curtidas": 19,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Florianópolis"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18182944423445464",
@@ -26,7 +45,7 @@
    "legenda": "Como funciona um elevador? #elevador",
    "link": "https://www.instagram.com/reel/DgtyBCFRpG2/",
    "tipo": "REELS",
-   "curtidas": 14,
+   "curtidas": 19,
    "comentarios": 0
   },
   {
@@ -89,11 +108,11 @@
    "legenda": "Florianópolis — Calor de 40 °C e ventilação cruzada (74,3 s):",
    "link": "https://www.instagram.com/reel/Dgsb7ZBx0Y7/",
    "tipo": "REELS",
-   "curtidas": 20,
+   "curtidas": 22,
    "comentarios": 3,
    "comentarios_top": [
-    "Pescaria brava",
     "Moju pará brasil",
+    "Pescaria brava",
     "faz correia pint"
    ],
    "comentarios_lidos": 3,
@@ -162,12 +181,7 @@
    "link": "https://www.instagram.com/reel/DgoUE_JM5tz/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "GAROPABAAAAA"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18039038180887785",
@@ -193,12 +207,7 @@
    "link": "https://www.instagram.com/reel/Dgk8yb2BGxI/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Macieira"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17875681899644510",
@@ -502,38 +511,37 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 1
-  },
-  {
-   "id": "18120319397020134",
-   "quando": "2026-12-03T19:17:18+0000",
-   "legenda": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Penha #SantaCatarina #turismo",
-   "link": "https://www.instagram.com/reel/Dgf2_TrBxyT/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #Shorts",
+   "quando": "2026-12-09T09:31:38Z",
+   "views": 24,
+   "curtidas": 2,
+   "comentarios": 1,
+   "link": "https://youtu.be/l-SJYkybwhI"
+  },
+  {
    "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "quando": "2026-12-09T07:36:39Z",
-   "views": 6,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 530,
+   "curtidas": 21,
+   "comentarios": 2,
    "link": "https://youtu.be/_naYuXf6A1o"
   },
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:28:10Z",
-   "views": 17,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 137,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/JRvK1OUQ8XI"
   },
   {
    "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:11:56Z",
-   "views": 951,
+   "views": 955,
    "curtidas": 20,
    "comentarios": 5,
    "link": "https://youtu.be/yjJMWKJrhxw"
@@ -542,7 +550,7 @@
    "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:03:13Z",
    "views": 110,
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/s9alA3FG_Ew"
   },
@@ -825,17 +833,16 @@
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/wi95XoXeQD4"
-  },
-  {
-   "titulo": "Tigrinhos: a cidade que ganhou o nome de dois filhotes de tigre #Shorts",
-   "quando": "2026-12-03T11:39:51Z",
-   "views": 45,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/F6NRQWnxn0w"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #catarinensenomapa #joinville #santacatarina ",
+   "quando": "2026-12-09T09:34:13+0000",
+   "views": 143,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/4451411158505509/"
+  },
   {
    "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "quando": "2026-12-09T07:35:17+0000",
@@ -846,14 +853,14 @@
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:20:40+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 58,
    "link": "https://www.facebook.com/reel/1889823088680718/"
   },
   {
    "titulo": "Como funciona um elevador? #elevador",
    "quando": "2026-12-09T05:03:23+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1183163920734832/"
   },
@@ -881,7 +888,7 @@
   {
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:14:46+0000",
-   "views": 813,
+   "views": 859,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1817742906163838/"
   },
@@ -1108,13 +1115,6 @@
    "views": 0,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1122950290739881/"
-  },
-  {
-   "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Penha #SantaCatarina #turismo",
-   "quando": "2026-12-03T19:17:23+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/2656384004787570/"
   }
  ],
  "pagina": {
@@ -1125,6 +1125,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13625,
-  "media_count": 109
+  "media_count": 110
  }
 }
