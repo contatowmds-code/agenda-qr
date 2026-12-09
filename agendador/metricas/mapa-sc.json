@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-09T00:26:49+00:00",
+ "conferido": "2026-12-09T03:27:18+00:00",
  "reels": [
+  {
+   "id": "18131128132923336",
+   "quando": "2026-12-09T01:07:41+0000",
+   "legenda": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
+   "link": "https://www.instagram.com/reel/DgtXDDuxWoB/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18084752372386625",
+   "quando": "2026-12-09T01:01:26+0000",
+   "legenda": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
+   "link": "https://www.instagram.com/reel/DgtWZJjRZx5/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18128439649929585",
    "quando": "2026-12-08T18:43:17+0000",
    "legenda": "Como construir um prédio? #predio #arranhacéu",
    "link": "https://www.instagram.com/reel/DgsrIUKONkj/",
    "tipo": "REELS",
-   "curtidas": 28,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 45,
+   "comentarios": 0
   },
   {
    "id": "18028311512947247",
@@ -26,7 +44,7 @@
    "legenda": "Como construir um navio? #navio",
    "link": "https://www.instagram.com/reel/DgslI9LOQEv/",
    "tipo": "REELS",
-   "curtidas": 59,
+   "curtidas": 60,
    "comentarios": 0
   },
   {
@@ -44,12 +62,14 @@
    "legenda": "Florianópolis — Calor de 40 °C e ventilação cruzada (74,3 s):",
    "link": "https://www.instagram.com/reel/Dgsb7ZBx0Y7/",
    "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 1,
+   "curtidas": 16,
+   "comentarios": 3,
    "comentarios_top": [
-    "faz correia pint"
+    "Pescaria brava",
+    "faz correia pint",
+    "Moju pará brasil"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -58,7 +78,7 @@
    "legenda": "Ituporanga: barragem sul #CatarinenseNoMapa #ituporanga  #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
    "link": "https://www.instagram.com/reel/DgrFGb8xuHs/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 21,
    "comentarios": 2,
    "comentarios_top": [
     "Sombrio sc",
@@ -82,7 +102,7 @@
    "legenda": "Joinville: maior cidade de SC e único Bolshoi! #CatarinenseNoMapa #Joinville #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgqqTFmRPKA/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 1,
    "comentarios_top": [
     "faz correia pinto"
@@ -146,7 +166,12 @@
    "link": "https://www.instagram.com/reel/Dgk8yb2BGxI/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Macieira"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17875681899644510",
@@ -486,46 +511,37 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18119749289033219",
-   "quando": "2026-12-03T16:53:05+0000",
-   "legenda": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Pomerode #SantaCatarina #turismo",
-   "link": "https://www.instagram.com/reel/Dgfmg2LhQLb/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Criciúma",
-    "Passo de Torres",
-    "Antônio  carlosss"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18133760251798235",
-   "quando": "2026-12-03T16:14:50+0000",
-   "legenda": "Frei Rogério (SC): a cenoura vale 36% da lavoura em 2.446 moradores #FreiRogerio #SantaCatarina #agro",
-   "link": "https://www.instagram.com/reel/DgfiIsnhgh_/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
+   "quando": "2026-12-09T01:11:56Z",
+   "views": 555,
+   "curtidas": 19,
+   "comentarios": 4,
+   "link": "https://youtu.be/yjJMWKJrhxw"
+  },
+  {
+   "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
+   "quando": "2026-12-09T01:03:13Z",
+   "views": 68,
+   "curtidas": 1,
+   "comentarios": 2,
+   "link": "https://youtu.be/s9alA3FG_Ew"
+  },
+  {
    "titulo": "Como construir um prédio? #predio #arranhacéu",
    "quando": "2026-12-08T18:46:47Z",
-   "views": 710,
-   "curtidas": 22,
+   "views": 927,
+   "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/UL-dUmJlJBI"
   },
   {
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:17:48Z",
-   "views": 760,
+   "views": 770,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/7uPDN6I7l54"
@@ -533,8 +549,8 @@
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:49:49Z",
-   "views": 1068,
-   "curtidas": 24,
+   "views": 1087,
+   "curtidas": 26,
    "comentarios": 0,
    "link": "https://youtu.be/0jUb8PsHlb0"
   },
@@ -549,7 +565,7 @@
   {
    "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #Shorts",
    "quando": "2026-12-05T21:41:17Z",
-   "views": 171,
+   "views": 173,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/8biFQw0VeXE"
@@ -557,7 +573,7 @@
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 207,
+   "views": 208,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/xs0uWLbWsR8"
@@ -565,7 +581,7 @@
   {
    "titulo": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #Shorts",
    "quando": "2026-12-05T15:12:08Z",
-   "views": 131,
+   "views": 130,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/LBL253ayTCQ"
@@ -581,7 +597,7 @@
   {
    "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
    "quando": "2026-12-05T09:49:05Z",
-   "views": 599,
+   "views": 602,
    "curtidas": 15,
    "comentarios": 3,
    "link": "https://youtu.be/kT9U2jdmM5E"
@@ -733,7 +749,7 @@
   {
    "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Shorts",
    "quando": "2026-12-03T19:14:39Z",
-   "views": 266,
+   "views": 267,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/145a3VErFHc"
@@ -741,7 +757,7 @@
   {
    "titulo": "Brunópolis (SC): só 7 pessoas por km² e soja em 65% da lavoura #Shorts",
    "quando": "2026-12-03T18:44:14Z",
-   "views": 113,
+   "views": 114,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/grPyzpJwhcs"
@@ -749,7 +765,7 @@
   {
    "titulo": "Braço do Norte (SC): a população mais que triplicou desde 1970 #Shorts",
    "quando": "2026-12-03T18:06:50Z",
-   "views": 60,
+   "views": 61,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/bKsOV3E8-Y0"
@@ -765,7 +781,7 @@
   {
    "titulo": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Shorts",
    "quando": "2026-12-03T16:51:40Z",
-   "views": 66,
+   "views": 68,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/7DpbEelMSTk"
@@ -781,7 +797,7 @@
   {
    "titulo": "Campos Novos (SC): o Celeiro Catarinense com 74% da lavoura em soja #Shorts",
    "quando": "2026-12-03T15:29:03Z",
-   "views": 79,
+   "views": 80,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nmF7EIa-bAQ"
@@ -805,7 +821,7 @@
   {
    "titulo": "Curitibanos: a Capital Nacional do Alho nascida do pouso dos tropeiros #Shorts",
    "quando": "2026-11-29T22:48:57Z",
-   "views": 891,
+   "views": 892,
    "curtidas": 24,
    "comentarios": 7,
    "link": "https://youtu.be/n5Qny9CdfqE"
@@ -817,64 +833,62 @@
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/jp-ssL10OIU"
-  },
-  {
-   "titulo": "Presidente Nereu: a cidade do fumo que já teve cinco nomes #Shorts",
-   "quando": "2026-11-29T16:02:34Z",
-   "views": 100,
-   "curtidas": 10,
-   "comentarios": 1,
-   "link": "https://youtu.be/Uzf32Ncrqco"
-  },
-  {
-   "titulo": "São Miguel do Oeste: a cidade mãe que nasceu de uma serraria de pinho #Shorts",
-   "quando": "2026-11-29T13:41:21Z",
-   "views": 94,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/GDXTBHoVJPA"
   }
  ],
  "facebook": [
   {
+   "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
+   "quando": "2026-12-09T01:07:43+0000",
+   "views": 0,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/1546477630672798/"
+  },
+  {
+   "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
+   "quando": "2026-12-09T01:01:28+0000",
+   "views": 228,
+   "segundos": 94,
+   "link": "https://www.facebook.com/reel/1540042224620259/"
+  },
+  {
    "titulo": "Como construir um prédio? #predio #arranhacéu",
    "quando": "2026-12-08T18:43:19+0000",
-   "views": 201,
+   "views": 204,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/1175183678696452/"
   },
   {
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:14:46+0000",
-   "views": 196,
+   "views": 629,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1817742906163838/"
   },
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:51:03+0000",
-   "views": 200,
+   "views": 202,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1496912895936022/"
   },
   {
    "titulo": "Presidente Castello Branco: só 1.700 moradores! #CatarinenseNoMapa #CastelloBranco #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
    "quando": "2026-12-08T16:39:57+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1683022833356396/"
   },
   {
    "titulo": "Florianópolis — Calor de 40 °C e ventilação cruzada (74,3 s):",
    "quando": "2026-12-08T16:30:54+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1734553094678028/"
   },
   {
    "titulo": "Ituporanga: barragem sul #CatarinenseNoMapa #ituporanga  #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
    "quando": "2026-12-08T03:53:01+0000",
-   "views": 223,
+   "views": 229,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1687540736091718/"
   },
@@ -1101,30 +1115,16 @@
    "views": 0,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/927977650305116/"
-  },
-  {
-   "titulo": "Pomerode (SC): a cidade com 3 idiomas oficiais, e 2 não são português #Pomerode #SantaCatarina #turismo",
-   "quando": "2026-12-03T16:53:10+0000",
-   "views": 1,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1164788622767886/"
-  },
-  {
-   "titulo": "Frei Rogério (SC): a cenoura vale 36% da lavoura em 2.446 moradores #FreiRogerio #SantaCatarina #agro",
-   "quando": "2026-12-03T16:14:56+0000",
-   "views": 4,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1671306711395996/"
   }
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 40,
-  "fan_count": 40
+  "followers_count": 41,
+  "fan_count": 41
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13626,
-  "media_count": 104
+  "followers_count": 13625,
+  "media_count": 106
  }
 }
