@@ -1418,5 +1418,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-4321436.mp4",
   "gh_asset": 862236365,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 3302452 Macuco (RJ): o município com menos gente do ",
+  "arquivo": "videos/mapa-br-3302452.mp4",
+  "legenda": "Macuco (RJ): o município com menos gente do estado #BrasilNoMapa #Macuco #RiodeJaneiro",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T20:51:00-03:00",
+  "drive_id": "1kO3xcUSr19BFhULR71hB7wnJ9OM4lGzT",
+  "tamanho": 117637170,
+  "ia": true,
+  "sha256": "0f59bdec31a773c8369b2629358cb44eb1dc00befa437688df10de7348c2ffe3"
  }
 ]
