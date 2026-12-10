@@ -1574,14 +1574,19 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3524402.mp4",
   "gh_asset": 830831391,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "18113474960214046",
    "facebook": "1497772245653418",
-   "tiktok": "b:1:6b128dacce89b8f0ddc836c2:6b08dfecd593469888bf3bb7:6b08e0918541f09ecbba2093:1796378028",
    "youtube": "GdElnDQe_VY"
   },
-  "fb_direto_em": "2026-12-04T18:28:24+00:00"
+  "fb_direto_em": "2026-12-04T18:28:24+00:00",
+  "tt_falhas": [
+   1796378028
+  ],
+  "tt_canal": "6b08e0918541f09ecbba2093"
  },
  {
   "id": "mapa-mg 3158706 Santana do Garambéu (MG): o nome vem do tupi",
