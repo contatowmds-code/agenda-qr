@@ -1262,14 +1262,19 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1600550.mp4",
   "gh_asset": 830396257,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "18029164298943811",
    "facebook": "1723828132597095",
-   "tiktok": "b:1:6b1267d38bc82fb2c61244fb:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1796368339",
    "youtube": "NjkkKFFMY68"
   },
-  "fb_direto_em": "2026-12-04T19:50:36+00:00"
+  "fb_direto_em": "2026-12-04T19:50:36+00:00",
+  "tt_falhas": [
+   1796368339
+  ],
+  "tt_canal": "6b08e0ff8541f09ecbba2385"
  },
  {
   "id": "mapa-pr 4106852 Cruzmaltina (PR): nome homenageia padres de ",
