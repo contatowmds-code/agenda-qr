@@ -1174,13 +1174,12 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4104006.mp4",
   "gh_asset": 830293002,
   "drive_apagado": true,
-  "erros": {
-   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
-  },
+  "erros": {},
   "feito": {
    "instagram": "17918413083519765",
    "facebook": "2275621812994834",
-   "youtube": "ofdq1XLrdlI"
+   "youtube": "ofdq1XLrdlI",
+   "tiktok": "b:2:6b1ab8ffd24bc3f47c22fb94:6b08de8210b4939633108e3c:6b08dea88541f09ecbba14c2:1796913407"
   },
   "tt_falhas": [
    1796366224
