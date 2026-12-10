@@ -1174,13 +1174,18 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4104006.mp4",
   "gh_asset": 830293002,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "17918413083519765",
    "facebook": "2275621812994834",
-   "tiktok": "b:2:6b125f90d6295805229271c8:6b08de8210b4939633108e3c:6b08dea88541f09ecbba14c2:1796366224",
    "youtube": "ofdq1XLrdlI"
-  }
+  },
+  "tt_falhas": [
+   1796366224
+  ],
+  "tt_canal": "6b08dea88541f09ecbba14c2"
  },
  {
   "id": "mapa-sp 3548906 São Carlos (SP): já se chamou São Carlos do ",
