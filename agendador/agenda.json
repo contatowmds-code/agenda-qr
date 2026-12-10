@@ -961,13 +961,12 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-5204201.mp4",
   "gh_asset": 830014340,
   "drive_apagado": true,
-  "erros": {
-   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
-  },
+  "erros": {},
   "feito": {
    "instagram": "18177269950499282",
    "facebook": "1803404930770305",
-   "youtube": "7-t632Pl-J0"
+   "youtube": "7-t632Pl-J0",
+   "tiktok": "b:1:6b1ab8ea17aca0a2184155e7:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1796913386"
   },
   "tt_falhas": [
    1796360268
