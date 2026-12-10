@@ -309,15 +309,24 @@ def facebook(it, d, arq, direto=False):
         except Exception as e: L.append("ERRO na conferência: " + str(e)[:200])
         pa = Path(__file__).parent / "amostras"; pa.mkdir(exist_ok=True); (pa / f"fb_{it.get('conta','x')}.txt").write_text("\n".join(L) + "\n", encoding="utf-8")
         print("  facebook: perfil com postagem cruzada pelo Instagram; não envio Reel separado"); return "via-instagram"
-    a = requests.post(f"{GRAPH}/{pid}/video_reels", data={"upload_phase": "start", "access_token": tok}, timeout=60).json()
-    if "video_id" not in a: raise RuntimeError(f"iniciar: {a}")
-    n = arq.stat().st_size
-    with open(arq, "rb") as f:
-        u = requests.post(a["upload_url"], headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(n)}, data=f, timeout=1800).json()
-    if not u.get("success"): raise RuntimeError(f"enviar: {u}")
-    f2 = requests.post(f"{GRAPH}/{pid}/video_reels", data={"upload_phase": "finish", "video_id": a["video_id"], "video_state": "PUBLISHED",
-                       "description": it["legenda"], "access_token": tok}, timeout=120).json()
-    if not f2.get("success"): raise RuntimeError(f"publicar: {f2}")
+    try: _du = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(arq)], capture_output=True, text=True, timeout=120).stdout.strip() or 0)
+    except Exception: _du = 0
+    if _du > 90:
+        # VÍDEO DE 90 s A 2 min 40 s (dono, 10/12/2026): a API de Reels do Facebook só aceita 3 a 90 s (conferido na documentação da Meta em 10/12/2026). Acima disso o
+        # robô manda como VÍDEO da Página (/videos, buscando o MP4 pelo link do cofre), que o Facebook trata como Reel (vídeos viraram Reels, sem limite de tamanho).
+        j = requests.post(f"{GRAPH}/{pid}/videos", data={"file_url": url_video(it), "description": it["legenda"], "published": "true", "access_token": tok}, timeout=600).json()
+        if not j.get("id"): raise RuntimeError(f"facebook (vídeo acima de 90 s): {str(j)[:300]}")
+        a = {"video_id": j["id"]}; print(f"  facebook: vídeo de {int(_du)} s (acima de 90 s) enviado como vídeo da Página, id {j['id']}")
+    else:
+        a = requests.post(f"{GRAPH}/{pid}/video_reels", data={"upload_phase": "start", "access_token": tok}, timeout=60).json()
+        if "video_id" not in a: raise RuntimeError(f"iniciar: {a}")
+        n = arq.stat().st_size
+        with open(arq, "rb") as f:
+            u = requests.post(a["upload_url"], headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(n)}, data=f, timeout=1800).json()
+        if not u.get("success"): raise RuntimeError(f"enviar: {u}")
+        f2 = requests.post(f"{GRAPH}/{pid}/video_reels", data={"upload_phase": "finish", "video_id": a["video_id"], "video_state": "PUBLISHED",
+                           "description": it["legenda"], "access_token": tok}, timeout=120).json()
+        if not f2.get("success"): raise RuntimeError(f"publicar: {f2}")
     c = capa(arq)   # capa do Reel = PRIMEIRO QUADRO (se falhar, o vídeo já está publicado; só avisa)
     if c:
         try:
@@ -582,10 +591,10 @@ def exige_1080(arq):
     _amostra(arq)
     r = resolucao(arq)
     if r is not None and (r[0] < 1080 or r[1] < 1920): raise RuntimeError(f"RECUSADO 1080: o vídeo está em {r[0]}x{r[1]} e a regra do dono é no mínimo 1080x1920. Não foi postado; a sessão tem de renderizar de novo em 1080x1920.")
-    try:   # DURAÇÃO (regra do dono, 03/12/2026): 1 min 03 s a 1 min 29 s; o robô barra o que passa de 1 min 30 s ou fica abaixo de 63 s
+    try:   # DURAÇÃO (regra do dono, 10/12/2026): de 1 min 03 s a 2 min 40 s (antes 63 a 89 s). O robô barra o que fica abaixo de 63 s ou passa de 2 min 41 s.
         du = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(arq)], capture_output=True, text=True, timeout=120).stdout.strip() or 0)
     except Exception: du = 0
-    if du and (du > 91 or du < 63): raise RuntimeError(f"RECUSADO 1080/DURAÇÃO: o vídeo tem {int(du)//60} min {int(du)%60:02d} s e a regra do dono é de 1 min 03 s a 1 min 29 s. Não foi postado; a sessão tem de encurtar o roteiro e renderizar de novo.")
+    if du and (du > 161 or du < 63): raise RuntimeError(f"RECUSADO 1080/DURAÇÃO: o vídeo tem {int(du)//60} min {int(du)%60:02d} s e a regra do dono é de 1 min 03 s a 2 min 40 s. Não foi postado; a sessão tem de ajustar o roteiro e renderizar de novo.")
     return r
 COFRE = "cofre-videos"
 def url_video(it): return it.get("gh_url") or f"https://drive.usercontent.google.com/download?id={it['drive_id']}&export=download&confirm=t"
