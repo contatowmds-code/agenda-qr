@@ -1603,13 +1603,18 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3158706.mp4",
   "gh_asset": 830904905,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "youtube": "zG-Ggl2I4nU",
    "instagram": "17931164367434195",
-   "facebook": "1902864141046944",
-   "tiktok": "b:2:6b12831bf7e4c2b6c30604b5:6b08de8210b4939633108e3c:6b08df358541f09ecbba1846:1796375324"
-  }
+   "facebook": "1902864141046944"
+  },
+  "tt_falhas": [
+   1796375324
+  ],
+  "tt_canal": "6b08df358541f09ecbba1846"
  },
  {
   "id": "mapa-pr 4119905-v4 Ponta Grossa (PR): a cidade mudou de nome",
