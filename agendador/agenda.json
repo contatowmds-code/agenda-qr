@@ -956,13 +956,18 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-5204201.mp4",
   "gh_asset": 830014340,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "18177269950499282",
    "facebook": "1803404930770305",
-   "tiktok": "b:1:6b12484c7081b199b50450ee:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1796360268",
    "youtube": "7-t632Pl-J0"
-  }
+  },
+  "tt_falhas": [
+   1796360268
+  ],
+  "tt_canal": "6b08e0ff8541f09ecbba2385"
  },
  {
   "id": "mapa-sp 3552809 Taboão da Serra (SP): 280 mil moradores em s",
