@@ -1398,5 +1398,22 @@
   "erros": {
    "tiktok": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
+ },
+ {
+  "id": "mapa-br 4321436 Terra de Areia (RS): a cidade que faz 82% do",
+  "arquivo": "videos/mapa-br-4321436.mp4",
+  "legenda": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T18:51:00-03:00",
+  "drive_id": "1c9uFumKBbtgAWXZmM_CdxvfF6n3sG5ji",
+  "tamanho": 137559791,
+  "ia": true,
+  "sha256": "8d702b8fdd10ff012f14ad94fdbfa37a6ce36a60a1d6829085b7ffb33a87daa0"
  }
 ]
