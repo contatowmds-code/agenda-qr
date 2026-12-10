@@ -1415,13 +1415,12 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3503208.mp4",
   "gh_asset": 830638652,
   "drive_apagado": true,
-  "erros": {
-   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
-  },
+  "erros": {},
   "feito": {
    "instagram": "18354435316265901",
    "facebook": "1701877068069850",
-   "youtube": "gkj88PhUh2c"
+   "youtube": "gkj88PhUh2c",
+   "tiktok": "b:1:6b1ab905ad261314e4878121:6b08dfecd593469888bf3bb7:6b08e0918541f09ecbba2093:1796913413"
   },
   "tt_falhas": [
    1796373160
