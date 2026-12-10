@@ -1112,8 +1112,14 @@
   "feito": {
    "youtube": "TCoC_zCyGVE",
    "instagram": "17976761859177385",
-   "facebook": "1420629600144569",
-   "tiktok": "b:2:6b122ee92171fcbd6b054200:6b08de8210b4939633108e3c:6b08dea88541f09ecbba14c2:1796353769"
+   "facebook": "1420629600144569"
+  },
+  "tt_falhas": [
+   1796353769
+  ],
+  "tt_canal": "6b08dea88541f09ecbba14c2",
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
   }
  },
  {
