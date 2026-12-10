@@ -1398,5 +1398,22 @@
   "erros": {
    "tiktok": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
+ },
+ {
+  "id": "mapa-mt 5108857 Nova Marilândia (MT): nasceu atrás de diaman",
+  "arquivo": "videos/mapa-mt-5108857.mp4",
+  "legenda": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #MatoGrossoNoMapa #NovaMarilândia #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T15:42:00-03:00",
+  "drive_id": "1kJDnpBgRr1P6P0WAzgv2Hk8chO3WE_d0",
+  "tamanho": 136232842,
+  "ia": true,
+  "sha256": "28b95a6cf4f498d54e277a310a45e2c5cc57a6668b9f6b8b89e7cff83f6e0b0a"
  }
 ]
