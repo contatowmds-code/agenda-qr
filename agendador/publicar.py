@@ -360,6 +360,11 @@ def persistir(it, plat, valor=None, erro=None):
         for x in ag:
             if x.get("id") == it["id"] and x.get("arquivo") == it["arquivo"]:
                 if plat == "cofre" and isinstance(valor, dict): x.update(valor); continue
+                if plat == "tiktok_falhou" and isinstance(valor, dict):   # TikTok recusou o post do Buffer: guarda a tentativa e libera o reenvio (ou desiste na 3ª)
+                    x["tt_falhas"] = valor["falhas"]; x["tt_canal"] = valor["canal"]
+                    if valor.get("final"): x.setdefault("feito", {})["tiktok"] = "falhou:buffer"
+                    else: (x.get("feito") or {}).pop("tiktok", None)
+                    x.setdefault("erros", {})["tiktok"] = "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"; continue
                 if valor: x.setdefault("feito", {})[plat] = valor; (x.get("erros") or {}).pop(plat, None)
                 if erro: x.setdefault("erros", {})[plat] = erro
         AGENDA.write_text(json.dumps(ag, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -376,6 +381,7 @@ PUBLICADOS = AQUI / "publicados.json"
 def confirmado(plat, it, pid):
     """Confere NA REDE (só leitura) que o post existe de verdade; devolve o link ou None. Marcas manuais ('publicado-...') contam como confirmadas."""
     if str(pid).startswith("publicado-"): return "manual"
+    if str(pid).startswith("falhou:"): return "tiktok-nao-saiu (TikTok recusou 3 vezes)"
     if plat.endswith("_story"):
         base = confirmado(plat[:-6], it, pid) if plat.startswith(("instagram", "facebook")) else None
         return base or f"story:{pid}"   # a API devolveu o ID do story; ele some em 24 h, então não exige link
@@ -513,6 +519,14 @@ def conferir_e_arquivar(it):
     links = {}
     for plat in it.get("plataformas", ["instagram"]):
         l = confirmado(plat, it, it["feito"][plat])
+        if not l and plat == "tiktok" and mapa.buffer_erro(it["feito"][plat]):
+            p_ = str(it["feito"][plat]).split(":"); falhas = list(it.get("tt_falhas") or []) + [int(p_[5] or 0)]
+            fim = len(falhas) >= 3
+            print(f"[{it['id']}] tiktok (Buffer): o TikTok recusou o post ({len(falhas)}a vez); " + ("desisto do TikTok deste video" if fim else "reenvio automatico depois de 24 h, respeitando o limite do canal"))
+            it["tt_falhas"] = falhas; it["tt_canal"] = p_[4]
+            if fim: it["feito"]["tiktok"] = "falhou:buffer"
+            else: it["feito"].pop("tiktok", None)
+            persistir(it, "tiktok_falhou", valor={"falhas": falhas, "canal": p_[4], "final": fim}); return False
         if not l: print(f"[{it['id']}] {plat}: não consegui confirmar o post; NÃO arquivo ainda"); return False
         links[plat] = l
     print(f"[{it['id']}] publicado e confirmado em todas as redes: {links}")
@@ -667,6 +681,8 @@ def main():
             if DRY: continue
             try:
                 it["feito"][plat] = FUNCS[plat](it); it.get("erros", {}).pop(plat, None); print(f"  OK {plat}"); persistir(it, plat, valor=it["feito"][plat])
+            except mapa.Espera as e:
+                print(f"  {plat}: {e}"); continue   # só espera a vez; não é erro e não grava nada
             except Exception as e:
                 print(f"  ERRO {plat}: {e}"); it.setdefault("erros", {})[plat] = str(e)[:300]; persistir(it, plat, erro=str(e)[:300])
                 if junto and plat == "youtube": print("  seguro as outras redes: este vídeo sai nas 4 juntas quando o YouTube liberar"); mudou = True; break

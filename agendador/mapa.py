@@ -450,9 +450,37 @@ def buffer_canal(conta):
     for ch in buffer_canais():
         if bate(conta, ch.get("nome"), ch.get("name")): return ch
     return None
+ERROS_BUFFER = set()
+class Espera(RuntimeError):
+    """Não é falha: o vídeo só espera a vez (limite do TikTok por canal). O robô não grava erro nem insiste na hora."""
+def buffer_erro(pid):
+    """True se, nesta rodada, o Buffer mostrou este post (campo 3 do id 'b:n:post:org:canal:t0') na lista de posts com erro."""
+    p = str(pid).split(":")
+    return len(p) > 2 and p[2] in ERROS_BUFFER
+def buffer_vez(it, ch):
+    """REENVIO SEM BLOQUEAR O CANAL (10/12/2026). Os posts do TikTok de 6 perfis ficaram em 'error' no Buffer porque o TikTok recusou: "large number of posts published
+    through the API for this channel. Wait 24 hours". O robô nunca reenviava e o item ficava preso. Agora o reenvio é automático, mas com portão por canal, contado
+    nos registros da agenda (nada em arquivo temporário): (1) recusa nas últimas 24 h neste canal = espera; (2) vídeo novo: no máximo 6 envios por canal a cada 24 h;
+    (3) reenvio de vídeo que falhou: só enquanto o canal tiver menos de 3 envios nas últimas 24 h (sobra vaga para os vídeos novos). Levanta Espera, sem erro gravado."""
+    agora_ = time.time(); canal = ch["id"]; envios = []; falhas = []
+    for nome in ("agenda.json", "publicados.json"):
+        try: L = json.loads((Path(__file__).parent / nome).read_text(encoding="utf-8"))
+        except Exception: continue
+        for x in L:
+            v = str((x.get("feito") or {}).get("tiktok") or ""); p = v.split(":")
+            if v.startswith("b:") and len(p) >= 6 and p[4] == canal:
+                try: envios.append(int(p[5]))
+                except ValueError: pass
+            if x.get("tt_canal") == canal: falhas += [int(t) for t in (x.get("tt_falhas") or [])]
+    if any(agora_ - t < 86400 + 900 for t in falhas):
+        raise Espera("tiktok (Buffer): canal em espera de 24 h depois de recusa do TikTok (limite de posts por API); reenvio automatico depois")
+    ult = [t for t in envios + falhas if agora_ - t < 86400]; lim = 3 if it.get("tt_falhas") else 6
+    if len(ult) >= lim:
+        raise Espera("tiktok (Buffer): canal ja recebeu o maximo de videos nas ultimas 24 h; espero a vez")
 def buffer_tiktok(it):
     ch = buffer_canal(it["conta"])
     if not ch: raise RuntimeError(f"tiktok (Buffer): não achei canal do TikTok do perfil {CONTAS[it['conta']]['nome']} conectado. Não publiquei.")
+    buffer_vez(it, ch)
     k = dict(_bchaves())[ch["n"]]
     quando = (dt_.datetime.now(dt_.timezone.utc) + dt_.timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     url = url_video(it)
@@ -504,7 +532,7 @@ def buffer_confirma(pid):
         for _id in g[1]:
             if _id == post:
                 if st == "sent": return "tiktok:buffer:" + post
-                print("  tiktok (Buffer) deu ERRO neste post; veja no painel do Buffer"); _buffer_diag(k, org, canal, post); return None
+                ERROS_BUFFER.add(post); print("  tiktok (Buffer) deu ERRO neste post; veja no painel do Buffer"); _buffer_diag(k, org, canal, post); return None
     return None
 
 
