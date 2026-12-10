@@ -1141,14 +1141,19 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1200138.mp4",
   "gh_asset": 830262627,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "17915632947572247",
    "facebook": "1475373567276023",
-   "tiktok": "b:1:6b125d8cd3e9383dde520cc0:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1796365708",
    "youtube": "mAZkV_-ID5E"
   },
-  "fb_direto_em": "2026-12-04T18:46:33+00:00"
+  "fb_direto_em": "2026-12-04T18:46:33+00:00",
+  "tt_falhas": [
+   1796365708
+  ],
+  "tt_canal": "6b08e0ff8541f09ecbba2385"
  },
  {
   "id": "mapa-pr 4104006 Campina Grande do Sul (PR): aqui fica o pont",
