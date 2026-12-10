@@ -1418,5 +1418,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3302452.mp4",
   "gh_asset": 862339098,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5108808 Nova Guarita (MT): nasceu em 1978 com gente ",
+  "arquivo": "videos/mapa-mt-5108808.mp4",
+  "legenda": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T20:42:00-03:00",
+  "drive_id": "1S5GKpYBIHwwbVozc57-tyJnlJWBItnFS",
+  "tamanho": 316361308,
+  "ia": true,
+  "sha256": "85c0401f6203f5735c03c8c632881b39647d594251d4b0d41107f80988bc3b7d"
  }
 ]
