@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-10T09:32:12+00:00",
+ "conferido": "2026-12-10T12:33:18+00:00",
  "reels": [
   {
    "id": "17917242735570936",
@@ -8,8 +8,20 @@
    "link": "https://www.instagram.com/reel/DgvkUMKyKGq/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 13,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen"
+   ],
+   "comentarios_lidos": 13,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17912564220599728",
@@ -17,8 +29,8 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 519,
-   "comentarios": 48,
+   "curtidas": 533,
+   "comentarios": 50,
    "comentarios_top": [
     "@sandra_gonsales38 @santialisson_210585 @caren.araujoferreira @marceliamendina @tamarasoares01 @marciamendina",
     "Sou de Santana do livramento",
@@ -26,10 +38,10 @@
     "Yo soy de rivera uruguayo nomas",
     "Quero monte alegre dos campos",
     "Sou de Santana do livramento",
-    "Minha terra, meu pago 😍 que saudades!",
-    "Santana do Livramento"
+    "Santana minha Santana !!!!",
+    "Minha terra, meu pago 😍 que saudades!"
    ],
-   "comentarios_lidos": 48,
+   "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
   },
   {
@@ -130,7 +142,7 @@
    "legenda": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #gauchonomapa #pelotas #riograndedos",
    "link": "https://www.instagram.com/reel/Dgj-Om8Bvrq/",
    "tipo": "REELS",
-   "curtidas": 337,
+   "curtidas": 338,
    "comentarios": 69,
    "comentarios_top": [
     "ficou faltando informação aí! dentro de pelotas tem o municipio Arroio do Padre, que é enclave. Também faltou dizer os municípios que fazem limite com Turuçu e Sao lourenço do sul.",
@@ -227,7 +239,7 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1380,
+   "curtidas": 1391,
    "comentarios": 67,
    "comentarios_top": [
     "Santana do Livramento",
@@ -287,7 +299,7 @@
    "legenda": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
    "link": "https://www.instagram.com/reel/DghJNKlxsXp/",
    "tipo": "REELS",
-   "curtidas": 1474,
+   "curtidas": 1485,
    "comentarios": 111,
    "comentarios_top": [
     "Amo!!! Mas o vídeo foi fraco, Campo Bom tem muita coisa legal e é linda",
@@ -327,13 +339,7 @@
    "link": "https://www.instagram.com/reel/Dggqi7rBEpz/",
    "tipo": "REELS",
    "curtidas": 42,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Feliz minha cidade",
-    "Rolante"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "17913331092605418",
@@ -341,7 +347,7 @@
    "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
    "tipo": "REELS",
-   "curtidas": 809,
+   "curtidas": 812,
    "comentarios": 37,
    "comentarios_top": [
     "Sou de bom jesus faz de bom jesus",
@@ -573,7 +579,7 @@
   {
    "titulo": "Porto Alegre: rio ou lago? A capital gaúcha no mapa! #GaúchoNoMapa #PortoAlegre",
    "quando": "2026-12-09T21:42:37Z",
-   "views": 154,
+   "views": 158,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/Ipp5f8aDXls"
@@ -605,7 +611,7 @@
   {
    "titulo": "Pinhal da Serra (RS): de onde vieram tantos tocos? #Shorts",
    "quando": "2026-12-05T18:35:44Z",
-   "views": 884,
+   "views": 885,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/nX2KJjAn4P4"
@@ -621,7 +627,7 @@
   {
    "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #Shorts",
    "quando": "2026-12-05T12:35:43Z",
-   "views": 315,
+   "views": 317,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/d7Xafjpiaf8"
@@ -1180,7 +1186,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1683,
+  "followers_count": 1692,
   "media_count": 92
  }
 }
