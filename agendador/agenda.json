@@ -929,13 +929,18 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-5300108.mp4",
   "gh_asset": 829850531,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "17982908928153652",
    "facebook": "1470793098602491",
-   "tiktok": "b:1:6b123dfc5d26d3b54c026866:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1796357628",
    "youtube": "ZRKAIykNcLQ"
-  }
+  },
+  "tt_falhas": [
+   1796357628
+  ],
+  "tt_canal": "6b08e0ff8541f09ecbba2385"
  },
  {
   "id": "mapa-br 5204201 Cachoeira de Goiás (GO): a segunda menor cid",
