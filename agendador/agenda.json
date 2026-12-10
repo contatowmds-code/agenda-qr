@@ -1048,14 +1048,19 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2304400.mp4",
   "gh_asset": 830128784,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "18167385610537419",
    "facebook": "2130049580960775",
-   "tiktok": "b:1:6b1252ac2fdb99400be4600f:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1796362924",
    "youtube": "LQ_TtvPsYfI"
   },
-  "fb_direto_em": "2026-12-04T18:25:30+00:00"
+  "fb_direto_em": "2026-12-04T18:25:30+00:00",
+  "tt_falhas": [
+   1796362924
+  ],
+  "tt_canal": "6b08e0ff8541f09ecbba2385"
  },
  {
   "id": "mapa-sp 3532843 Nova Canaã Paulista (SP): o nome dela mudou!",
