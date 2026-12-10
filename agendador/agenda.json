@@ -1470,5 +1470,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1301654.mp4",
   "gh_asset": 862875015,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1100205-v2 Porto Velho: a capital que nasceu de u",
+  "arquivo": "videos/mapa-norte-1100205-v2.mp4",
+  "legenda": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #NorteNoMapa #PortoVelho #Rondônia",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T21:03:00-03:00",
+  "drive_id": "1gzZREDOXkF7jhQj5ToNN8u_qzwU4b13Y",
+  "tamanho": 303019298,
+  "ia": true,
+  "sha256": "9f30129653087f836b291d515d66f890293ce468d4712a95627c96f78ed36bd1"
  }
 ]
