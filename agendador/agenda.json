@@ -1509,13 +1509,18 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3554656.mp4",
   "gh_asset": 830726345,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "18133694149698170",
    "facebook": "4603227076611733",
-   "tiktok": "b:1:6b128c24ce89b8f0ddc7886b:6b08dfecd593469888bf3bb7:6b08e0918541f09ecbba2093:1796377636",
    "youtube": "nkh6QkArSVg"
-  }
+  },
+  "tt_falhas": [
+   1796377636
+  ],
+  "tt_canal": "6b08e0918541f09ecbba2093"
  },
  {
   "id": "mapa-br 2306405-v2 Itapipoca (CE): o nome da cidade quer diz",
