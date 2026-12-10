@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-10T18:04:27+00:00",
+ "conferido": "2026-12-10T20:34:23+00:00",
  "reels": [
+  {
+   "id": "17873473212660602",
+   "quando": "2026-12-10T18:50:17+0000",
+   "legenda": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #PaulistaNoMapa #NovaEuropa #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dgx1fpGPE53/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18134654863700507",
    "quando": "2026-12-05T17:04:07+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Descalvado eu já pedi mil vezes por favor😢"
    ],
@@ -428,23 +437,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18105172937379918",
-   "quando": "2026-11-28T00:32:10+0000",
-   "legenda": "Borá é a menor cidade de São Paulo e tem só 935 moradores #PaulistaNoMapa #Borá #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgQ-NraxDpE/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Franco da Rocha"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #Shorts",
+   "quando": "2026-12-10T18:47:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/PilCH5P82_M"
+  },
   {
    "titulo": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #Shorts",
    "quando": "2026-12-05T17:01:59Z",
@@ -456,7 +459,7 @@
   {
    "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Shorts",
    "quando": "2026-12-05T13:50:51Z",
-   "views": 38,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/JJIH6oMioVM"
@@ -472,7 +475,7 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #Shorts",
    "quando": "2026-12-05T13:48:47Z",
-   "views": 819,
+   "views": 822,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/sVIhqZqLTPo"
@@ -513,7 +516,7 @@
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
    "views": 50,
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
   },
@@ -756,17 +759,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cPpVhwNP9y0"
-  },
-  {
-   "titulo": "Uru, uma das menores cidades de SP, tem nome de rio e de pássaro! #Shorts",
-   "quando": "2026-11-28T02:31:33Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/QIYZrZah55c"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #PaulistaNoMapa #NovaEuropa #SãoPaulo",
+   "quando": "2026-12-10T19:10:44+0000",
+   "views": 0,
+   "segundos": 89,
+   "link": "https://www.facebook.com/reel/1622102653157706/"
+  },
   {
    "titulo": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #BarraDoTurvo #SãoPaulo #búfalos",
    "quando": "2026-12-05T17:26:25+0000",
@@ -1039,13 +1041,6 @@
    "views": 2,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1306450571638472/"
-  },
-  {
-   "titulo": "Nova Castilho só virou município em dezembro de 1995! #PaulistaNoMapa #NovaCastilho #SãoPaulo",
-   "quando": "2026-11-27T23:32:36+0000",
-   "views": 0,
-   "segundos": 140,
-   "link": "https://www.facebook.com/reel/41374060922192594/"
   }
  ],
  "pagina": {
@@ -1056,6 +1051,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 124,
-  "media_count": 70
+  "media_count": 71
  }
 }
