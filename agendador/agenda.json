@@ -1416,13 +1416,18 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3503208.mp4",
   "gh_asset": 830638652,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "18354435316265901",
    "facebook": "1701877068069850",
-   "tiktok": "b:1:6b127aa8d629580522a00de8:6b08dfecd593469888bf3bb7:6b08e0918541f09ecbba2093:1796373160",
    "youtube": "gkj88PhUh2c"
-  }
+  },
+  "tt_falhas": [
+   1796373160
+  ],
+  "tt_canal": "6b08e0918541f09ecbba2093"
  },
  {
   "id": "mapa-pr 4101051 Anahy (PR): o primeiro nome da cidade foi Pi",
