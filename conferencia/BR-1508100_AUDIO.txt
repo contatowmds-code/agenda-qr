@@ -1,0 +1,24 @@
+AUDIO_MEDIDAS - Tucuruí (PA) 1508100 - audio/mix_final.wav
+TODAS AS MEDIDAS ABAIXO: medido, NÃO ouvido (nenhum trecho foi escutado; só análise automática).
+
+Geração: sfx_pro -> mapa-mestre/sfx_pro; marca_sons.py (main.js falso com as 37 linhas '{ at:' de /home/user/tucurui_2d/cenas.js sem reservas; números doce:6 doce:12 lago:16 eclusa:13 hoje:3; placas lago:1 eclusa:2 gosto:6 lago:22) -> scenes.json; mix.py (audio/mix_v7.wav + stems; mix.py ajustado como no Brasília: corta em TOTAL com fade de 0,15 s; backup do antigo no scratchpad mix.py.bak); sons.json (310 linhas, 620 efeitos, todos achados; temas: usina/eclusa = machine, metal-clang, ratchet, lever, splash, bubble; cidade = birds, step-stone, car-horn, pop, hop, tick); mapa-mestre/uniao2d/sons.py -> audio/mix_pre.wav; guarda_fx.py (efeitos >= 14 dB abaixo da voz em janelas de 200 ms) -> audio/mix_final.wav.
+Densidade nas faixas 2D (só sons.json, sem contar os automáticos do motor; conta cada repetição): doce 13,6/s; gosto 13,4/s; promessa 13,1/s; lago 12,4/s; mapa 12,3/s; eclusa 11,3/s; hoje 12,3/s (alvo >= 4/s).
+
+(1) TRANSCRIÇÃO x ROTEIRO (faster-whisper small, pt, no mix_final; audio/transcricao.txt): roteiro 234 palavras, transcrição 242, similaridade 0,92.
+   Frase faltando/cortada/repetida: NENHUMA. Todas as 11 falas aparecem em ordem, uma vez cada.
+   Diferenças só de reconhecimento (confirmei que as mesmas aparecem na voz sozinha, sem efeitos): "Tucuruí"->"Tukuru-I", "Baião"->"baia um", "Breu Branco"->"um breu branco", "Pacajá"->"pacajar", "Claude"->"Clod", "skill"->"kills", "comenta MAPA"->"comenta a mapa", "eclusas"->"exclusas", "escolhe"->"escolha", "1 e 600"->"1.600". No mix, "2010" saiu "dois mil ideias" (na voz sozinha saiu 2010).
+   PONTO PARA OUVIR: "e a orla nova até locomotiva tem" sai como "a Orla Nova a tela o como ativa tem" na transcrição, mesmo na voz sozinha (stem_voz.wav, ~69-71 s): pode ser a dicção da voz nessa frase. Também ouvir Tucuruí, Baião, Pacajá, Claude, skill.
+   Resultado: PASSA (nenhuma frase faltando), com os pontos acima para ouvir (medido, não ouvido).
+
+(2) SILÊNCIO: voz sozinha, janelas de 20 ms, limiar -45 dB: maior silêncio = 0,98 s (entre blocos), nenhum > 1,0 s (margem pequena); maior intervalo palavra a palavra = 0,44 s. mix_final sem nenhum trecho abaixo de -60 dB. A voz começa em 0,02 s (<= 0,15 s).
+   Resultado: PASSA (medido, não ouvido).
+
+(3) PICO E MISTURA: pico verdadeiro (ebur128) = -2,3 dBTP (pico de amostra -2,31 dBFS), limite -1 dBTP. Loudness integrada -20,2 LUFS, LRA 1,3 LU.
+   Trilha vs voz nos trechos com fala: 13,0 dB abaixo (>= 12). Efeitos (motor + sons.json) vs voz nos trechos com fala: 16,0 dB abaixo.
+   RESSALVA (efeito vs voz em janelas curtas): em 300 ms o pior efeito fica a +1,2 dB da voz em 3 de 255 janelas; em 100 ms o pior chega a +7,7 dB em 21 de 708 janelas e em 50 ms a +6,0 dB em 77 de 1341. São janelas onde a própria voz cai (borda/fim de palavra, voz de -30 a -40 dB contra mediana -19 dB). Não zerei isso: o guarda_fx.py deixou os efeitos 14 dB abaixo na média, mas as bordas de palavra seguem; pontos para ouvir: ~4,9; 8,1; 12,1; 30,4; 31,7; 46,1; 67,1; 69,1 s. Quem ouvir decide se aperta.
+   Resultado: pico e trilha PASSAM; efeito-vs-voz PASSA em média e em 300 ms, com ressalva nas bordas de palavra (medido, não ouvido).
+
+(4) DURAÇÃO: áudio 78,998 s (ffprobe) x vídeo 2370/30 = 79,000 s; diferença 0,002 s (tol. 0,1 s). Nota: a voz tem 78,2 s e o resto é a cauda até 79,0 s.
+   Resultado: PASSA.
+
+CORRIGIDO NO CAMINHO: o mix.py desta pasta gerava TOTAL+0,3 s (falharia a medida 4); ajustado para cortar em TOTAL com fade de 0,15 s e gravar stem_voz/stem_trilha/stem_fx_motor.wav. O primeiro guarda_fx deixava o pior efeito a +6 a +8 dB da voz em 100 ms; apertei o limite (ganho .35 -> .2, janela 200 ms) mas o pior em 100 ms não mudou, ver ressalva. Dois nomes de som estavam em pasta errada (metal-clang e splash são world/, não mechanic/ e nature/) e foram corrigidos; agora todos achados. MP4 NÃO codificado (como pedido).
