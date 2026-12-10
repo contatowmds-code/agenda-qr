@@ -1699,14 +1699,19 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1200138-v2.mp4",
   "gh_asset": 831057905,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+  },
   "feito": {
    "instagram": "18650048290053049",
    "facebook": "1885540442441306",
-   "tiktok": "b:1:6b129a80ab1784d88161685c:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1796381312",
    "youtube": "hEq14iVmTQM"
   },
-  "fb_direto_em": "2026-12-04T19:30:09+00:00"
+  "fb_direto_em": "2026-12-04T19:30:09+00:00",
+  "tt_falhas": [
+   1796381312
+  ],
+  "tt_canal": "6b08e0ff8541f09ecbba2385"
  },
  {
   "id": "mapa-pr 4104303-v2 Campo Mourão (PR): já teve 12 distritos q",
