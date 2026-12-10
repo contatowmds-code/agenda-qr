@@ -1398,32 +1398,5 @@
   "erros": {
    "tiktok": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
- },
- {
-  "id": "mapa-sp 3532900 Nova Europa (SP): o IBGE contou 11.519 morad",
-  "arquivo": "videos/mapa-sp-3532900.mp4",
-  "legenda": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #PaulistaNoMapa #NovaEuropa #SãoPaulo",
-  "conta": "mapa-sp",
-  "plataformas": [
-   "instagram",
-   "facebook",
-   "youtube",
-   "tiktok"
-  ],
-  "quando": "2026-12-10T15:45:00-03:00",
-  "drive_id": "18tViOevHnEJFNwBB8AcXd4khFbVeIFBQ",
-  "tamanho": 144513101,
-  "ia": true,
-  "sha256": "53a212442de216801941106e168404b6265e6a5fc309c119f5c277b212ca30e7",
-  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3532900.mp4",
-  "gh_asset": 861179197,
-  "drive_apagado": true,
-  "feito": {
-   "youtube": "PilCH5P82_M",
-   "instagram": "17873473212660602",
-   "facebook": "1622102653157706",
-   "tiktok": "b:1:6b1af4f9852692b83dff5b50:6b08dfecd593469888bf3bb7:6b08e0918541f09ecbba2093:1796928761"
-  },
-  "fb_direto_em": "2026-12-10T19:10:42+00:00"
  }
 ]
