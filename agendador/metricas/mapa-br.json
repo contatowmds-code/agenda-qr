@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-10T20:34:23+00:00",
+ "conferido": "2026-12-10T23:35:03+00:00",
  "reels": [
+  {
+   "id": "17947569909090929",
+   "quando": "2026-12-10T21:55:03+0000",
+   "legenda": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
+   "link": "https://www.instagram.com/reel/DgyKomhA6Ie/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18457874647192270",
    "quando": "2026-12-05T10:14:42+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgkCgj4iOOl/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18142909516652201",
@@ -450,18 +459,17 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18223070143356606",
-   "quando": "2026-11-28T21:23:38+0000",
-   "legenda": "Belém: o portal da Amazônia, o Ver-o-Peso e a comida que só existe no Pará #BrasilNoMapa #Belém #Pará",
-   "link": "https://www.instagram.com/reel/DgTNb-hA8By/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #Shorts",
+   "quando": "2026-12-10T21:51:50Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/PHbjjNoDvh4"
+  },
   {
    "titulo": "Pindoba (AL): a menor das 102 cidades de Alagoas #Shorts",
    "quando": "2026-12-05T13:51:10Z",
@@ -521,7 +529,7 @@
   {
    "titulo": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #Shorts",
    "quando": "2026-12-05T13:46:32Z",
-   "views": 29,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/h-6rpdbmPiM"
@@ -553,7 +561,7 @@
   {
    "titulo": "Bujari (AC): a cidade com mais de 377 mil cabeças de boi #Shorts",
    "quando": "2026-12-04T13:04:23Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mAZkV_-ID5E"
@@ -593,7 +601,7 @@
   {
    "titulo": "Nova Iguaçu (RJ): a cidade com 24 mil hectares de Mata Atlântica #Shorts",
    "quando": "2026-12-04T13:02:59Z",
-   "views": 43,
+   "views": 45,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/DFkuVnFVfn8"
@@ -773,17 +781,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/uRlhxFdp8q8"
-  },
-  {
-   "titulo": "Belém: o portal da Amazônia, o Ver-o-Peso e a comida que só existe no Pará #Shorts",
-   "quando": "2026-11-28T21:21:07Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/rtIxIeqw5Yg"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
+   "quando": "2026-12-10T22:16:31+0000",
+   "views": 5,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1043533821340773/"
+  },
   {
    "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #BrasilNoMapa #SerraDaSaudade #MinasGerais",
    "quando": "2026-12-05T10:17:27+0000",
@@ -927,7 +934,7 @@
   {
    "titulo": "São Jerônimo da Serra: a cidade das cachoeiras e cavernas do Paraná #BrasilNoMapa #SãoJerônimoDaSerra #Paraná",
    "quando": "2026-11-29T19:17:06+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1468373428006150/"
   },
@@ -1056,13 +1063,6 @@
    "views": 0,
    "segundos": 218,
    "link": "https://www.facebook.com/reel/1475233231425644/"
-  },
-  {
-   "titulo": "Curitiba: a capital onde o parque foi feito pra alagar #BrasilNoMapa #Curitiba #Paraná",
-   "quando": "2026-11-27T00:29:59+0000",
-   "views": 0,
-   "segundos": 246,
-   "link": "https://www.facebook.com/reel/1728075792248727/"
   }
  ],
  "pagina": {
@@ -1073,6 +1073,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 90,
-  "media_count": 62
+  "media_count": 63
  }
 }
