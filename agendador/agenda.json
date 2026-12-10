@@ -930,7 +930,7 @@
   "gh_asset": 829850531,
   "drive_apagado": true,
   "erros": {
-   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+   "tiktok": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   "feito": {
    "instagram": "17982908928153652",
