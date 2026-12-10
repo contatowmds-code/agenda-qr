@@ -1396,7 +1396,7 @@
   ],
   "tt_canal": "6b08dea88541f09ecbba14c2",
   "erros": {
-   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+   "tiktok": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
  }
 ]
