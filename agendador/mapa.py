@@ -393,8 +393,25 @@ def zernio_tiktok(it, arq):
                                 "commercial_content_type": "none", "content_preview_confirmed": True, "express_consent_given": True,
                                 "media_type": "video", "auto_add_music": False, "video_made_with_ai": True, "video_cover_timestamp_ms": (capa_ms(arq) or 33)}}
     if a.get("profileId"): corpo["profileId"] = a["profileId"] if isinstance(a["profileId"], str) else (a["profileId"].get("_id") or a["profileId"].get("id"))
+    # CAPA DO TIKTOK (dono, 11/12/2026): a Zernio/TikTok ignorava video_cover_timestamp_ms e usava o quadro de 1 s (cena 3D do meio do gancho). Agora vai também a IMAGEM da capa
+    # (quadro 0 do vídeo): "video_cover_image_url" vale mais que o instante e a Zernio a cola como primeiro quadro. Se não der, segue só com o instante, como antes.
+    corpo_sem_img = json.loads(json.dumps(corpo))
+    try:
+        cj = capa(arq)
+        if cj:
+            pi = requests.post(f"{ZERNIO}/media/presign", headers=_zh(), json={"filename": cj.name, "contentType": "image/jpeg"}, timeout=60).json()
+            if pi.get("uploadUrl") and pi.get("publicUrl"):
+                with open(cj, "rb") as f:
+                    ui = requests.put(pi["uploadUrl"], data=f, headers={"Content-Type": "image/jpeg"}, timeout=300)
+                if ui.status_code in (200, 201, 204): corpo["tiktokSettings"]["video_cover_image_url"] = pi["publicUrl"]; print("  tiktok (Zernio): capa enviada como imagem (quadro 0)")
+                else: print(f"  aviso: capa do TikTok como imagem não subiu ({ui.status_code}); segue só com o instante")
+    except Exception as e: print("  aviso: capa do TikTok como imagem falhou:", str(e)[:160])
     j = requests.post(f"{ZERNIO}/posts", headers=_zh(), json=corpo, timeout=180).json()
     po = j.get("post") or j; pid = po.get("_id") or po.get("id")
+    if not pid and "video_cover_image_url" in corpo["tiktokSettings"]:   # a Zernio recusou com a imagem: repete sem ela (nunca deixa de postar por causa da capa)
+        print("  aviso: Zernio recusou com a imagem da capa, repetindo só com o instante:", str(j)[:200])
+        j = requests.post(f"{ZERNIO}/posts", headers=_zh(), json=corpo_sem_img, timeout=180).json()
+        po = j.get("post") or j; pid = po.get("_id") or po.get("id")
     if not pid: raise RuntimeError(f"zernio post: {str(j)[:300]}")
     print(f"  tiktok (Zernio): enviado para @{a.get('username')}, post {pid}")
     return "z:" + str(pid)
