@@ -1790,5 +1790,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4124301-v2.mp4",
   "gh_asset": 863765913,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4218251 Timbó Grande (SC): a cidade que ganhou nome ",
+  "arquivo": "videos/mapa-sc-4218251.mp4",
+  "legenda": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T12:00:00-03:00",
+  "drive_id": "132kaGL5WR1ScW4tikX4V0lCwJpCF-9I9",
+  "tamanho": 190555002,
+  "ia": true,
+  "sha256": "e0b0699953546b93bba88298e68a7d9f92340516029301b78bad61edc07500e2"
  }
 ]
