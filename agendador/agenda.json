@@ -2128,7 +2128,10 @@
   "sha256": "ddb849a13981a15dac5f1d1cd5a2748bc022e917f019b81343699636f3a54cac",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5106182.mp4",
   "gh_asset": 864974835,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "instagram": "processar: {'id': '17878932435693001', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}"
+  }
  },
  {
   "id": "mapa-sp 3546256 Santa Cruz da Esperança (SP): a cidade que m",
