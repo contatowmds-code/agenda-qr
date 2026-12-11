@@ -2110,5 +2110,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3516606.mp4",
   "gh_asset": 866151862,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5105101-v2 Juara (MT): a gigante do gado, com mais d",
+  "arquivo": "videos/mapa-mt-5105101-v2.mp4",
+  "legenda": "Juara (MT): a gigante do gado, com mais de 900 mil cabeças #MatoGrossoNoMapa #Juara #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T14:12:00-03:00",
+  "drive_id": "1DltJn0rlqe_VDwgOX4TOEiz-rFkUASb8",
+  "tamanho": 321185242,
+  "ia": true,
+  "sha256": "316d7acd64c89fa0b8aa29e4353d593e3a6c957cb21a467962c84c1560805829"
  }
 ]
