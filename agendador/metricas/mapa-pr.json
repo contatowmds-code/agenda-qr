@@ -1,15 +1,37 @@
 {
- "conferido": "2026-12-11T10:42:20+00:00",
+ "conferido": "2026-12-11T13:10:14+00:00",
  "reels": [
+  {
+   "id": "18233504242332542",
+   "quando": "2026-12-11T12:56:57+0000",
+   "legenda": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #ParanaenseNoMapa #SantoAntôniodoParaíso",
+   "link": "https://www.instagram.com/reel/Dgzx0HzBXKo/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz Moreira Sales"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18131271032491867",
    "quando": "2026-12-11T09:58:25+0000",
    "legenda": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "link": "https://www.instagram.com/reel/DgzdVI0CRmx/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 30,
+   "comentarios": 4,
+   "comentarios_top": [
+    "Foz do Iguaçu",
+    "Formosa do oeste",
+    "Faz Moreira Sales",
+    "ITAIPULÂNDIA-PR"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18157670110543542",
@@ -17,8 +39,13 @@
    "legenda": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
    "link": "https://www.instagram.com/reel/Dgymt4KCYK9/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz Moreira Sales"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18040666157909449",
@@ -134,12 +161,7 @@
    "link": "https://www.instagram.com/reel/Dgib89xgzEG/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz Moreira Sales"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18033788171690992",
@@ -230,12 +252,7 @@
    "link": "https://www.instagram.com/reel/DggeYENs425/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "União da Vitória"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18050199698833529",
@@ -315,8 +332,8 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 43,
-   "comentarios": 15,
+   "curtidas": 45,
+   "comentarios": 16,
    "comentarios_top": [
     "Paranavai",
     "Mapa",
@@ -327,7 +344,7 @@
     "Mapa",
     "Faz Moreira Sales"
    ],
-   "comentarios_lidos": 9,
+   "comentarios_lidos": 10,
    "mapa_nos_comentarios": 2
   },
   {
@@ -475,28 +492,21 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18041515844892811",
-   "quando": "2026-11-28T15:05:51+0000",
-   "legenda": "Jardim Olinda_ a 2ª menor cidade do Paraná em gente #ParanaenseNoMapa #JardimOlinda #Paraná",
-   "link": "https://www.instagram.com/reel/DgSiSUgEbRN/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Três Barras do Paranáaaa",
-    "Faz andirá por favor"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
+   "quando": "2026-12-11T12:54:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/id2Wkot5fxQ"
+  },
+  {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
    "quando": "2026-12-11T09:54:33Z",
-   "views": 1,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/jQm_zMAwlJg"
@@ -504,7 +514,7 @@
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #Shorts",
    "quando": "2026-12-11T01:58:11Z",
-   "views": 43,
+   "views": 53,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/MhJ8SQq3aOw"
@@ -736,7 +746,7 @@
   {
    "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #Shorts",
    "quando": "2026-12-03T16:02:36Z",
-   "views": 184,
+   "views": 186,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/GipQNO4JP8s"
@@ -792,7 +802,7 @@
   {
    "titulo": "Nova Aliança do Ivaí  a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
    "quando": "2026-11-28T23:00:04Z",
-   "views": 72,
+   "views": 73,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/QMv3D90pq5o"
@@ -804,28 +814,27 @@
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BKF-zcU16Mk"
-  },
-  {
-   "titulo": "Andirá, em tupi, quer dizer morcego! #Shorts",
-   "quando": "2026-11-28T17:31:13Z",
-   "views": 10,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/IkwmZxQyhxs"
   }
  ],
  "facebook": [
   {
+   "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #ParanaenseNoMapa #SantoAntôniodoParaíso",
+   "quando": "2026-12-11T12:57:03+0000",
+   "views": 0,
+   "segundos": 121,
+   "link": "https://www.facebook.com/reel/1809589430338830/"
+  },
+  {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "quando": "2026-12-11T09:58:15+0000",
-   "views": 0,
+   "views": 149,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/3618533421653056/"
   },
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
    "quando": "2026-12-11T02:00:35+0000",
-   "views": 198,
+   "views": 209,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/2441538253321450/"
   },
@@ -1087,23 +1096,16 @@
    "views": 2,
    "segundos": 209,
    "link": "https://www.facebook.com/reel/2203235500262848/"
-  },
-  {
-   "titulo": "Jardim Olinda_ a 2ª menor cidade do Paraná em gente #ParanaenseNoMapa #JardimOlinda #Paraná",
-   "quando": "2026-11-28T15:05:03+0000",
-   "views": 202,
-   "segundos": 125,
-   "link": "https://www.facebook.com/reel/1148562691241854/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 18,
-  "fan_count": 18
+  "followers_count": 19,
+  "fan_count": 19
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 172,
-  "media_count": 86
+  "followers_count": 177,
+  "media_count": 87
  }
 }

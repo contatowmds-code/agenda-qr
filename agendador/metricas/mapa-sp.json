@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-11T10:42:20+00:00",
+ "conferido": "2026-12-11T13:10:14+00:00",
  "reels": [
+  {
+   "id": "18504077734108775",
+   "quando": "2026-12-11T13:02:03+0000",
+   "legenda": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #PaulistaNoMapa #SãoPaulo #Brasil",
+   "link": "https://www.instagram.com/reel/DgzyZ9avYen/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17993917110073200",
    "quando": "2026-12-11T10:03:29+0000",
    "legenda": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #PaulistaNoMapa #ÁguasDeSãoPedro #São",
    "link": "https://www.instagram.com/reel/Dgzd9unhQ3-/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 25,
+   "comentarios": 1,
+   "comentarios_top": [
+    "MAPA"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18023819054739252",
@@ -423,35 +437,29 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17968807290207729",
-   "quando": "2026-11-28T09:26:25+0000",
-   "legenda": "Fernão tem 3 bois pra cada morador e só 1.695 habitantes #PaulistaNoMapa #Fernão #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgR7XhOCHa9/",
-   "tipo": "REELS",
-   "curtidas": 15,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Gália Sp"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
-   "quando": "2026-12-11T10:00:12Z",
+   "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
+   "quando": "2026-12-11T12:59:50Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/BqKDZkQc7oc"
+  },
+  {
+   "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
+   "quando": "2026-12-11T10:00:12Z",
+   "views": 179,
+   "curtidas": 8,
+   "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
   },
   {
    "titulo": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #Shorts",
    "quando": "2026-12-11T00:52:06Z",
-   "views": 129,
+   "views": 127,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/QrPfnhax9i8"
@@ -628,7 +636,7 @@
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
    "views": 61,
-   "curtidas": 2,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
   },
@@ -751,21 +759,13 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b28I1VlvD2c"
-  },
-  {
-   "titulo": "União Paulista  a cidade fundada para unir as pessoas #PaulistaNoMapa #UniãoPaulista #SãoPaulo",
-   "quando": "2026-11-28T09:00:12Z",
-   "views": 304,
-   "curtidas": 14,
-   "comentarios": 1,
-   "link": "https://youtu.be/TcbiUzuWlao"
   }
  ],
  "facebook": [
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #PaulistaNoMapa #ÁguasDeSãoPedro #São",
    "quando": "2026-12-11T10:15:04+0000",
-   "views": 1,
+   "views": 222,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/4341640656016586/"
   },
@@ -800,7 +800,7 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
    "quando": "2026-12-05T10:10:17+0000",
-   "views": 296,
+   "views": 297,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1170565392349487/"
   },
@@ -905,7 +905,7 @@
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Marinópolis #SãoPaulo #PaulistaNoMapa",
    "quando": "2026-12-03T14:24:51+0000",
-   "views": 7,
+   "views": 8,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1157933783287809/"
   },
@@ -1050,7 +1050,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 124,
-  "media_count": 73
+  "followers_count": 133,
+  "media_count": 74
  }
 }

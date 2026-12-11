@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-11T10:42:20+00:00",
+ "conferido": "2026-12-11T13:10:14+00:00",
  "reels": [
+  {
+   "id": "18147194854520928",
+   "quando": "2026-12-11T12:34:18+0000",
+   "legenda": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgzvPQTMuis/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18138173776705213",
    "quando": "2026-12-11T10:37:14+0000",
    "legenda": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
    "link": "https://www.instagram.com/reel/DgzhytUKVih/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18135286618967786",
@@ -302,7 +311,12 @@
    "link": "https://www.instagram.com/reel/DgoUE_JM5tz/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "GAROPABAAAAA"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18039038180887785",
@@ -487,64 +501,53 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 1
-  },
-  {
-   "id": "17916619008480237",
-   "quando": "2026-12-04T03:04:32+0000",
-   "legenda": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Cunhataí #SantaCatarina #curiosidades",
-   "link": "https://www.instagram.com/reel/DggseR4hNfZ/",
-   "tipo": "REELS",
-   "curtidas": 32,
-   "comentarios": 7,
-   "comentarios_top": [
-    "Barra velha",
-    "Jaraguá 🔥",
-    "Pr",
-    "Lunardelli",
-    "Blumenal",
-    "correia pinto"
-   ],
-   "comentarios_lidos": 6,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #Shorts",
+   "quando": "2026-12-11T12:31:49Z",
+   "views": 1,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/fJJSNWKq2eE"
+  },
+  {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #Shorts",
    "quando": "2026-12-11T10:34:27Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 12,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fwuNkqD5EnQ"
   },
   {
    "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #Shorts",
    "quando": "2026-12-11T09:31:21Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 9,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/lyl6KYdNbR4"
   },
   {
    "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #Shorts",
    "quando": "2026-12-11T02:07:05Z",
-   "views": 20,
-   "curtidas": 1,
-   "comentarios": 1,
+   "views": 23,
+   "curtidas": 2,
+   "comentarios": 2,
    "link": "https://youtu.be/6-OmPrtWSUo"
   },
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
    "quando": "2026-12-11T01:01:05Z",
-   "views": 55,
-   "curtidas": 2,
+   "views": 66,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4YvI9LGvYBQ"
   },
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #Shorts",
    "quando": "2026-12-11T00:10:23Z",
-   "views": 174,
+   "views": 179,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/sseri_0roDw"
@@ -776,7 +779,7 @@
   {
    "titulo": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Shorts",
    "quando": "2026-12-04T01:15:14Z",
-   "views": 67,
+   "views": 68,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/tv_uZct4J0k"
@@ -820,21 +823,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/lD2HTJEHVCQ"
-  },
-  {
-   "titulo": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #Shorts",
-   "quando": "2026-12-03T20:17:23Z",
-   "views": 62,
-   "curtidas": 1,
-   "comentarios": 2,
-   "link": "https://youtu.be/PF2vS7ZHzTo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
+   "quando": "2026-12-11T12:34:24+0000",
+   "views": 0,
+   "segundos": 130,
+   "link": "https://www.facebook.com/reel/1186579650486406/"
+  },
+  {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
    "quando": "2026-12-11T10:37:04+0000",
-   "views": 0,
+   "views": 122,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1792848385135541/"
   },
@@ -855,14 +857,14 @@
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #CatarinenseNoMapa #CampoBeloDoSul #SantaCa",
    "quando": "2026-12-11T01:03:43+0000",
-   "views": 189,
+   "views": 190,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1186080813809433/"
   },
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #CatarinenseNoMapa #Ibirama #SantaCatarina",
    "quando": "2026-12-11T00:13:28+0000",
-   "views": 214,
+   "views": 215,
    "segundos": 156,
    "link": "https://www.facebook.com/reel/1917082986095657/"
   },
@@ -1103,13 +1105,6 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1850632302640512/"
-  },
-  {
-   "titulo": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Cunhataí #SantaCatarina #curiosidades",
-   "quando": "2026-12-04T03:04:36+0000",
-   "views": 3,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1845056889952005/"
   }
  ],
  "pagina": {
@@ -1119,7 +1114,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13618,
-  "media_count": 119
+  "followers_count": 13621,
+  "media_count": 120
  }
 }

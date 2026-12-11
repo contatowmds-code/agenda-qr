@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-11T10:42:20+00:00",
+ "conferido": "2026-12-11T13:10:14+00:00",
  "reels": [
+  {
+   "id": "18244190362319246",
+   "quando": "2026-12-11T12:42:15+0000",
+   "legenda": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de 145 mil galinhas #GaúchoNoMap",
+   "link": "https://www.instagram.com/reel/DgzwIv4wPZi/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18078706052772394",
    "quando": "2026-12-11T10:23:06+0000",
    "legenda": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgzgNpzB8mT/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 9,
+   "comentarios": 1
   },
   {
    "id": "17987100117129463",
@@ -17,8 +26,15 @@
    "legenda": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
    "link": "https://www.instagram.com/reel/DgzbYVZhFyP/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
+   "curtidas": 8,
+   "comentarios": 3,
+   "comentarios_top": [
+    "Por favor",
+    "Rs",
+    "Santana da boa vista"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17897729652653873",
@@ -76,7 +92,7 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 642,
+   "curtidas": 651,
    "comentarios": 52,
    "comentarios_top": [
     "@sandra_gonsales38 @santialisson_210585 @caren.araujoferreira @marceliamendina @tamarasoares01 @marciamendina",
@@ -227,14 +243,7 @@
    "link": "https://www.instagram.com/reel/Dgi9L8UPloY/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Dia 2 pedindo Entre-Ijuís, lá temos as ruínas de São João Batista",
-    "Faz de candelaria pfvrr",
-    "Barracão rs"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
+   "comentarios": 3
   },
   {
    "id": "18000287532102220",
@@ -280,7 +289,7 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1441,
+   "curtidas": 1445,
    "comentarios": 68,
    "comentarios_top": [
     "Santana do Livramento",
@@ -569,22 +578,21 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "17917251261485691",
-   "quando": "2026-11-29T23:23:09+0000",
-   "legenda": "André da Rocha, a menor cidade do RS, ganha ponte nova! #GaúchoNoMapa #AndréDaRocha #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgWAA3kh8zU/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 2
   }
  ],
  "youtube": [
   {
+   "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de #Shorts",
+   "quando": "2026-12-11T12:44:44Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ZgvsoMVOID0"
+  },
+  {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #Shorts",
    "quando": "2026-12-11T10:20:26Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HqgAPPRIxnU"
@@ -592,7 +600,7 @@
   {
    "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #Shorts",
    "quando": "2026-12-11T09:37:48Z",
-   "views": 0,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/A7_Y9OBviVM"
@@ -600,7 +608,7 @@
   {
    "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #Shorts",
    "quando": "2026-12-11T01:27:35Z",
-   "views": 20,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b12ZByVYIUM"
@@ -608,7 +616,7 @@
   {
    "titulo": "São Sepé (RS): 150 anos, 98 mil bois e a história de Sepé Tiaraju #Shorts",
    "quando": "2026-12-11T00:16:15Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/SIxrikqWiYM"
@@ -616,7 +624,7 @@
   {
    "titulo": "Porto Alegre: rio ou lago? A capital gaúcha no mapa! #GaúchoNoMapa #PortoAlegre",
    "quando": "2026-12-09T21:42:37Z",
-   "views": 245,
+   "views": 247,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/Ipp5f8aDXls"
@@ -892,21 +900,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/QbR-Fw9MTG0"
-  },
-  {
-   "titulo": "Guaíba  berço da Revolução Farroupilha e gigante da celulose #GaúchoNoMapa #Guaíba #RioGrandeDoSul",
-   "quando": "2026-11-29T23:00:37Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Q8r6AVHs6m0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de 145 mil galinhas #GaúchoNoMap",
+   "quando": "2026-12-11T12:45:49+0000",
+   "views": 0,
+   "segundos": 158,
+   "link": "https://www.facebook.com/reel/2202389910353483/"
+  },
+  {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "quando": "2026-12-11T10:23:12+0000",
-   "views": 5,
+   "views": 155,
    "segundos": 138,
    "link": "https://www.facebook.com/reel/1726998985445216/"
   },
@@ -1175,13 +1182,6 @@
    "views": 1,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1137461815928244/"
-  },
-  {
-   "titulo": "Vista Alegre do Prata: povo que cantava #GaúchoNoMapa #VistaAlegreDoPrata #RioGrandeDoSul",
-   "quando": "2026-11-29T04:38:53+0000",
-   "views": 1,
-   "segundos": 204,
-   "link": "https://www.facebook.com/reel/1027395543747655/"
   }
  ],
  "pagina": {
@@ -1191,7 +1191,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1737,
-  "media_count": 96
+  "followers_count": 1745,
+  "media_count": 97
  }
 }
