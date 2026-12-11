@@ -1690,5 +1690,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1506807-v2.mp4",
   "gh_asset": 863660002,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5103403-v5 Cuiabá (MT): a capital que nasceu de ouro",
+  "arquivo": "videos/mapa-mt-5103403-v5.mp4",
+  "legenda": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T09:42:00-03:00",
+  "drive_id": "17yvosKpwCloCreo_HZDp-pXJQyVp4xtu",
+  "tamanho": 348016841,
+  "ia": true,
+  "sha256": "485d48506f57c5b5beddc4cf018f10406445f2314515891e94995a5f7c5543ac"
  }
 ]
