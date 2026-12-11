@@ -2186,5 +2186,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3555901-v2.mp4",
   "gh_asset": 866503656,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3126000 Florestal (MG): tomate, galinhas e cristal d",
+  "arquivo": "videos/mapa-mg-3126000.mp4",
+  "legenda": "Florestal (MG): tomate, galinhas e cristal de rocha #Florestal #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T16:19:00-03:00",
+  "drive_id": "1A8Dl4evSU2t2nlOx5qDZBm2uwTEwpY7G",
+  "tamanho": 170676227,
+  "ia": true,
+  "sha256": "16e32a36f8683e4df783eb26f2ac469a1352ef7f4981d3e90c4eb1c51d9995a3"
  }
 ]
