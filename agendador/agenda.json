@@ -2070,5 +2070,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4304853-v2.mp4",
   "gh_asset": 864340669,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4211892-v2 Painel (SC): a cidade que nasceu num port",
+  "arquivo": "videos/mapa-sc-4211892-v2.mp4",
+  "legenda": "Painel (SC): a cidade que nasceu num portão de tropeiros na Serra #CatarinenseNoMapa #Painel #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T18:30:00-03:00",
+  "drive_id": "11K4ZGiJP-ytcojah-EhuFUhmZ_R1aZZu",
+  "tamanho": 194523225,
+  "ia": true,
+  "sha256": "6b01d82afdabd4fb580a206c9ed3ea57da29ad19985d37c6454187e35656f423"
  }
 ]
