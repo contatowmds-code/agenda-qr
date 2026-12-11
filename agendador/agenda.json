@@ -2163,5 +2163,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4311304.mp4",
   "gh_asset": 865063941,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1400407 Normandia (RR): a cidade com nome de regi",
+  "arquivo": "videos/mapa-norte-1400407.mp4",
+  "legenda": "Normandia (RR): a cidade com nome de região da França no lavrado #NorteNoMapa #Normandia #Roraima",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T20:48:00-03:00",
+  "drive_id": "1vwGoYsXssfbF1SBDUjsty2o0s962itKG",
+  "tamanho": 310244141,
+  "ia": true,
+  "sha256": "8e75495e950ecfe601648ae5547d6b90f5e2e140a02fa612dc497bb4d02f9377"
  }
 ]
