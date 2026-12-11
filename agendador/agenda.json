@@ -2143,5 +2143,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3546256.mp4",
   "gh_asset": 864973766,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4311304 Lagoa Vermelha (RS): a antiga capital do pin",
+  "arquivo": "videos/mapa-rs-4311304.mp4",
+  "legenda": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de 145 mil galinhas #GaúchoNoMapa #LagoaVermelha #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T08:23:00-03:00",
+  "drive_id": "1hmpRFxuoHvmViPFKv_cGfr_EOeZewezo",
+  "tamanho": 337076284,
+  "ia": true,
+  "sha256": "f66d162f38bd320374f3b5d0e303645cbf0194c144f16c8f248414fa6de996d4"
  }
 ]
