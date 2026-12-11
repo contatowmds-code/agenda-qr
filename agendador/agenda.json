@@ -2302,7 +2302,10 @@
   "drive_id": "1srdd_gV3ERFAXfC73n6bW2mIoYPLURO6",
   "tamanho": 332849366,
   "ia": true,
-  "sha256": "7ee91e21f62100b505d62c7ecfca1332ca5b2ae139b1b1a629ecd47c0ea7d888"
+  "sha256": "7ee91e21f62100b505d62c7ecfca1332ca5b2ae139b1b1a629ecd47c0ea7d888",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1200500-v2.mp4",
+  "gh_asset": 866153939,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3516606 Gália (SP): a cidade que ganhou o nome da Fr",
