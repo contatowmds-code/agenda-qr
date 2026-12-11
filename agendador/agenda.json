@@ -2443,7 +2443,10 @@
   "drive_id": "1b_gPdcNZruDso9PAlmFEagbfZ0FA5qhc",
   "tamanho": 230180444,
   "ia": true,
-  "sha256": "c64ee343e7884b11cda58292719d93d8a5841c5b20406b95608c2416d6a09803"
+  "sha256": "c64ee343e7884b11cda58292719d93d8a5841c5b20406b95608c2416d6a09803",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4216305-v2.mp4",
+  "gh_asset": 867181982,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4127205-v2 Terra Boa (PR): do café à soja, cana e 4,",
