@@ -2621,5 +2621,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3106804-v2.mp4",
   "gh_asset": 867797549,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4314753 Poço das Antas: a cidade de flores, cascatas",
+  "arquivo": "videos/mapa-rs-4314753.mp4",
+  "legenda": "Poço das Antas: a cidade de flores, cascatas e grutas #GaúchoNoMapa #PoçoDasAntas #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T21:53:00-03:00",
+  "drive_id": "1k3nCJX1rzed6__831PKODw6NOgL9oeW7",
+  "tamanho": 283864413,
+  "ia": true,
+  "sha256": "5e2bf38a88d5f8d099c4f1d708e9dfde45915db4cb2c05f17aa0c57e5a4947f8"
  }
 ]
