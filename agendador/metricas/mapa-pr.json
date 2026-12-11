@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-10T23:35:03+00:00",
+ "conferido": "2026-12-11T02:05:30+00:00",
  "reels": [
+  {
+   "id": "18157670110543542",
+   "quando": "2026-12-11T02:00:30+0000",
+   "legenda": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
+   "link": "https://www.instagram.com/reel/Dgymt4KCYK9/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18040666157909449",
    "quando": "2026-12-05T11:04:45+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz Moreira Sales"
    ],
@@ -482,18 +491,17 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18122855452964854",
-   "quando": "2026-11-28T10:24:05+0000",
-   "legenda": "Terra Boa honra o nome: a terra fértil batizou a cidade! #ParanaenseNoMapa #TerraBoa #Paraná",
-   "link": "https://www.instagram.com/reel/DgSB9ArKs5L/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #Shorts",
+   "quando": "2026-12-11T01:58:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/MhJ8SQq3aOw"
+  },
   {
    "titulo": "Barbosa Ferraz, Paraná: a cidade do bicho-da-seda e do mel! #Shorts",
    "quando": "2026-12-05T11:01:49Z",
@@ -553,7 +561,7 @@
   {
    "titulo": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Shorts",
    "quando": "2026-12-04T19:15:39Z",
-   "views": 65,
+   "views": 66,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/t6adZ_5U9Oc"
@@ -569,7 +577,7 @@
   {
    "titulo": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Shorts",
    "quando": "2026-12-04T09:37:12Z",
-   "views": 109,
+   "views": 110,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/0kQAN_MI9_0"
@@ -585,7 +593,7 @@
   {
    "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #Shorts",
    "quando": "2026-12-04T09:10:02Z",
-   "views": 152,
+   "views": 153,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/9wyj3Uj0v94"
@@ -785,7 +793,7 @@
   {
    "titulo": "Pinhais  a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
    "quando": "2026-11-28T21:00:20Z",
-   "views": 106,
+   "views": 109,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BKF-zcU16Mk"
@@ -805,17 +813,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/iVYzFrB-Duk"
-  },
-  {
-   "titulo": "Terra Boa honra o nome: a terra fértil batizou a cidade! #Shorts",
-   "quando": "2026-11-28T10:22:02Z",
-   "views": 2,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/esWNXw_swNY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
+   "quando": "2026-12-11T02:00:35+0000",
+   "views": 0,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/2441538253321450/"
+  },
   {
    "titulo": "Barbosa Ferraz, Paraná: a cidade do bicho-da-seda e do mel! #barbosaferraz #paraná #campomourao #paranaensenomapa #cidad",
    "quando": "2026-12-05T11:04:43+0000",
@@ -1088,13 +1095,6 @@
    "views": 2,
    "segundos": 206,
    "link": "https://www.facebook.com/reel/1560861196092625/"
-  },
-  {
-   "titulo": "Terra Boa honra o nome: a terra fértil batizou a cidade! #ParanaenseNoMapa #TerraBoa #Paraná",
-   "quando": "2026-11-28T10:25:04+0000",
-   "views": 1,
-   "segundos": 209,
-   "link": "https://www.facebook.com/reel/1376489577783483/"
   }
  ],
  "pagina": {
@@ -1105,6 +1105,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 173,
-  "media_count": 84
+  "media_count": 85
  }
 }

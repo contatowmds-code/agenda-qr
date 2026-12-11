@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-10T23:35:03+00:00",
+ "conferido": "2026-12-11T02:05:30+00:00",
  "reels": [
+  {
+   "id": "18127984819936269",
+   "quando": "2026-12-11T00:32:37+0000",
+   "legenda": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Jaboticatubas #MinasGerais #Cipo",
+   "link": "https://www.instagram.com/reel/Dgycn-thRY8/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18112499786253181",
    "quando": "2026-12-05T23:34:37+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 6,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Mapa",
     "Caratingaaaaaa pfvrrrrr",
@@ -206,7 +215,7 @@
    "legenda": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Ituiutaba #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DghXD5gB_Tx/",
    "tipo": "REELS",
-   "curtidas": 45,
+   "curtidas": 46,
    "comentarios": 11,
    "comentarios_top": [
     "Eu soouuu d Ituiutabaaaaaaahh✨✨🤧☝️ (mas eu moro em Uberlândia!!)",
@@ -531,18 +540,17 @@
    "tipo": "REELS",
    "curtidas": 9,
    "comentarios": 1
-  },
-  {
-   "id": "17909958417603399",
-   "quando": "2026-11-28T02:40:48+0000",
-   "legenda": "Vespasiano: de 12 mil a 140 mil moradores desde 1970 #MineiroNoMapa #Vespasiano #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgRM5BcSxKi/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
+   "quando": "2026-12-11T00:30:13Z",
+   "views": 8,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/R-HG45qPeG8"
+  },
   {
    "titulo": "Sarzedo (MG): 63% das lavouras são só de chuchu #Shorts",
    "quando": "2026-12-05T23:32:01Z",
@@ -610,7 +618,7 @@
   {
    "titulo": "Delfinópolis (MG): mais de 150 cachoeiras #Shorts",
    "quando": "2026-12-05T01:37:03Z",
-   "views": 316,
+   "views": 322,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/CDyRHoYXTs4"
@@ -650,7 +658,7 @@
   {
    "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Shorts",
    "quando": "2026-12-04T19:11:20Z",
-   "views": 288,
+   "views": 289,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/h901jPeuBQE"
@@ -690,7 +698,7 @@
   {
    "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Shorts",
    "quando": "2026-12-04T08:43:13Z",
-   "views": 329,
+   "views": 330,
    "curtidas": 12,
    "comentarios": 5,
    "link": "https://youtu.be/D9kc5B5dMfY"
@@ -738,7 +746,7 @@
   {
    "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
    "quando": "2026-12-03T21:32:56Z",
-   "views": 1166,
+   "views": 1168,
    "curtidas": 23,
    "comentarios": 9,
    "link": "https://youtu.be/SkS2k2PV-cM"
@@ -854,21 +862,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/k6fdIPzF9ts"
-  },
-  {
-   "titulo": "Vespasiano: de 12 mil a 140 mil moradores desde 1970 #Shorts",
-   "quando": "2026-11-28T02:38:05Z",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/s_k82Tgwhyo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Jaboticatubas #MinasGerais #Cipo",
+   "quando": "2026-12-11T00:57:53+0000",
+   "views": 1,
+   "segundos": 142,
+   "link": "https://www.facebook.com/reel/1769029654191978/"
+  },
+  {
    "titulo": "Sarzedo (MG): 63% das lavouras são só de chuchu #MineiroNoMapa #Sarzedo #MinasGerais",
    "quando": "2026-12-05T23:56:17+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1896376534689037/"
   },
@@ -1137,13 +1144,6 @@
    "views": 0,
    "segundos": 211,
    "link": "https://www.facebook.com/reel/1494167919263743/"
-  },
-  {
-   "titulo": "Passabém: a 9ª menor cidade de Minas e seu Pastel de Angu #MineiroNoMapa #Passabém #MinasGerais",
-   "quando": "2026-11-27T16:04:46+0000",
-   "views": 0,
-   "segundos": 228,
-   "link": "https://www.facebook.com/reel/988211950614612/"
   }
  ],
  "pagina": {
@@ -1153,7 +1153,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 2990,
-  "media_count": 76
+  "followers_count": 2991,
+  "media_count": 77
  }
 }

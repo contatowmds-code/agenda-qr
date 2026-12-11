@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-10T23:35:03+00:00",
+ "conferido": "2026-12-11T02:05:30+00:00",
  "reels": [
+  {
+   "id": "18023819054739252",
+   "quando": "2026-12-11T00:54:51+0000",
+   "legenda": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #PaulistaNoMapa #SantaFéDoSul #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DgyfL4vNvR7/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17873473212660602",
    "quando": "2026-12-10T18:50:17+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dgx1fpGPE53/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18134654863700507",
@@ -428,22 +437,21 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18102712967087716",
-   "quando": "2026-11-28T02:34:45+0000",
-   "legenda": "Mauá nasceu de uma ferrovia, tem nome de barão e mais de 429 mil moradores #PaulistaNoMapa #Mauá #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgRMOMSgnHy/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #Shorts",
+   "quando": "2026-12-11T00:52:06Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/QrPfnhax9i8"
+  },
+  {
    "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #Shorts",
    "quando": "2026-12-10T18:47:55Z",
-   "views": 116,
+   "views": 139,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/PilCH5P82_M"
@@ -451,7 +459,7 @@
   {
    "titulo": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #Shorts",
    "quando": "2026-12-05T17:01:59Z",
-   "views": 40,
+   "views": 42,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/gnN9hFN4p9k"
@@ -483,7 +491,7 @@
   {
    "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #Shorts",
    "quando": "2026-12-05T01:00:24Z",
-   "views": 575,
+   "views": 576,
    "curtidas": 8,
    "comentarios": 5,
    "link": "https://youtu.be/xRWekClYMWM"
@@ -499,7 +507,7 @@
   {
    "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Shorts",
    "quando": "2026-12-04T22:41:52Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/83EINHXYtXg"
@@ -515,7 +523,7 @@
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 50,
+   "views": 53,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -523,7 +531,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 47,
+   "views": 48,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -603,7 +611,7 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 133,
+   "views": 134,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/Cp-Cnh90H-k"
@@ -627,7 +635,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 198,
+   "views": 199,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -643,7 +651,7 @@
   {
    "titulo": "Fernão: nasceu do primeiro café no sertão e hoje vive da laranja #Shorts",
    "quando": "2026-11-29T23:06:55Z",
-   "views": 304,
+   "views": 305,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/16o_NBPIZvU"
@@ -751,17 +759,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/G-D9MQT97dU"
-  },
-  {
-   "titulo": "Borá é a menor cidade de São Paulo e tem só 935 moradores #Shorts",
-   "quando": "2026-11-28T02:32:22Z",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/cPpVhwNP9y0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #PaulistaNoMapa #SantaFéDoSul #SãoPaulo",
+   "quando": "2026-12-11T01:16:08+0000",
+   "views": 0,
+   "segundos": 141,
+   "link": "https://www.facebook.com/reel/1883009189375938/"
+  },
   {
    "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #PaulistaNoMapa #NovaEuropa #SãoPaulo",
    "quando": "2026-12-10T19:10:44+0000",
@@ -1034,13 +1041,6 @@
    "views": 0,
    "segundos": 156,
    "link": "https://www.facebook.com/reel/1148727694532281/"
-  },
-  {
-   "titulo": "União Paulista_ a cidade fundada para unir as pessoas #PaulistaNoMapa #UniãoPaulista #SãoPaulo",
-   "quando": "2026-11-27T23:33:41+0000",
-   "views": 2,
-   "segundos": 144,
-   "link": "https://www.facebook.com/reel/1306450571638472/"
   }
  ],
  "pagina": {
@@ -1051,6 +1051,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 124,
-  "media_count": 71
+  "media_count": 72
  }
 }

@@ -1,6 +1,36 @@
 {
- "conferido": "2026-12-10T23:35:03+00:00",
+ "conferido": "2026-12-11T02:05:30+00:00",
  "reels": [
+  {
+   "id": "17897729652653873",
+   "quando": "2026-12-11T01:30:21+0000",
+   "legenda": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #GaúchoNoMapa #Ilópolis #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgyjPtYBDcp/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18027763007712633",
+   "quando": "2026-12-11T00:19:09+0000",
+   "legenda": "São Sepé (RS): 150 anos, 98 mil bois e a história de Sepé Tiaraju #GaúchoNoMapa #SãoSepé #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgybGgwMtqm/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 7,
+   "comentarios_top": [
+    "Frederico Westphalen",
+    "Frederico",
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen",
+    "Frederico Westphalen"
+   ],
+   "comentarios_lidos": 7,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17917242735570936",
    "quando": "2026-12-09T21:44:18+0000",
@@ -9,7 +39,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 13,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Frederico Westphalen",
     "Frederico Westphalen",
@@ -29,8 +58,8 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 596,
-   "comentarios": 51,
+   "curtidas": 617,
+   "comentarios": 52,
    "comentarios_top": [
     "@sandra_gonsales38 @santialisson_210585 @caren.araujoferreira @marceliamendina @tamarasoares01 @marciamendina",
     "Sou de Santana do livramento",
@@ -225,13 +254,7 @@
    "link": "https://www.instagram.com/reel/DgiawCbp3C_/",
    "tipo": "REELS",
    "curtidas": 41,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Conta Sapiranga sobre jacobina e os muckers por favor Deus abençoe 🙏",
-    "Torres"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios": 2
   },
   {
    "id": "18061501409571735",
@@ -239,7 +262,7 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1416,
+   "curtidas": 1427,
    "comentarios": 67,
    "comentarios_top": [
     "Santana do Livramento",
@@ -299,8 +322,8 @@
    "legenda": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
    "link": "https://www.instagram.com/reel/DghJNKlxsXp/",
    "tipo": "REELS",
-   "curtidas": 1520,
-   "comentarios": 111,
+   "curtidas": 1522,
+   "comentarios": 112,
    "comentarios_top": [
     "Amo!!! Mas o vídeo foi fraco, Campo Bom tem muita coisa legal e é linda",
     "Achei que meu país CB era desconhecido",
@@ -347,7 +370,7 @@
    "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
    "tipo": "REELS",
-   "curtidas": 819,
+   "curtidas": 823,
    "comentarios": 37,
    "comentarios_top": [
     "Sou de bom jesus faz de bom jesus",
@@ -555,27 +578,25 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 1
-  },
-  {
-   "id": "17973221726965875",
-   "quando": "2026-11-29T15:21:22+0000",
-   "legenda": "União da Serra, a 2ª menor do RS, e a lenda do Pulador! #GaúchoNoMapa #UniãoDaSerra #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgVI3O2p9Sh/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18110575364262656",
-   "quando": "2026-11-29T14:29:03+0000",
-   "legenda": "Coronel Pilar: 90% da lavoura é uva #GaúchoNoMapa #CoronelPilar #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgVCu41BgDn/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #Shorts",
+   "quando": "2026-12-11T01:27:35Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/b12ZByVYIUM"
+  },
+  {
+   "titulo": "São Sepé (RS): 150 anos, 98 mil bois e a história de Sepé Tiaraju #Shorts",
+   "quando": "2026-12-11T00:16:15Z",
+   "views": 10,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/SIxrikqWiYM"
+  },
   {
    "titulo": "Porto Alegre: rio ou lago? A capital gaúcha no mapa! #GaúchoNoMapa #PortoAlegre",
    "quando": "2026-12-09T21:42:37Z",
@@ -879,25 +900,23 @@
    "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/QmFZme0eu8g"
-  },
-  {
-   "titulo": "Sapucaia do Sul  zoo reaberto e a 6ª mais densa do RS! #GaúchoNoMapa #SapucaiaDoSul #RioGrandeDoSul",
-   "quando": "2026-11-29T15:00:07Z",
-   "views": 264,
-   "curtidas": 4,
-   "comentarios": 2,
-   "link": "https://youtu.be/OdG-0o6NN9A"
-  },
-  {
-   "titulo": "Coronel Pilar: 90% da lavoura é uva #Shorts",
-   "quando": "2026-11-29T14:26:30Z",
-   "views": 2,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/tbHvt_oY4aU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #GaúchoNoMapa #Ilópolis #RioGrandeDoSul",
+   "quando": "2026-12-11T01:48:59+0000",
+   "views": 0,
+   "segundos": 139,
+   "link": "https://www.facebook.com/reel/1177069304875665/"
+  },
+  {
+   "titulo": "São Sepé (RS): 150 anos, 98 mil bois e a história de Sepé Tiaraju #GaúchoNoMapa #SãoSepé #RioGrandeDoSul",
+   "quando": "2026-12-11T00:39:42+0000",
+   "views": 0,
+   "segundos": 156,
+   "link": "https://www.facebook.com/reel/1201904785506719/"
+  },
   {
    "titulo": "Porto Alegre: rio ou lago? A capital gaúcha no mapa! #GaúchoNoMapa #PortoAlegre #RioGrandeDoSul",
    "quando": "2026-12-09T21:44:20+0000",
@@ -1163,20 +1182,6 @@
    "views": 1,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1152098583850798/"
-  },
-  {
-   "titulo": "Bagé_ a barragem do Exército e o Forte de 1773! #GaúchoNoMapa #Bagé #RioGrandeDoSul",
-   "quando": "2026-11-28T21:17:46+0000",
-   "views": 5,
-   "segundos": 137,
-   "link": "https://www.facebook.com/reel/1746747547098680/"
-  },
-  {
-   "titulo": "São Borja: terra de dois presidentes e ponte pra Argentina #GaúchoNoMapa #SãoBorja #RioGrandeDoSul",
-   "quando": "2026-11-28T20:00:19+0000",
-   "views": 2,
-   "segundos": 207,
-   "link": "https://www.facebook.com/reel/1373327454759722/"
   }
  ],
  "pagina": {
@@ -1186,7 +1191,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1719,
-  "media_count": 92
+  "followers_count": 1730,
+  "media_count": 94
  }
 }

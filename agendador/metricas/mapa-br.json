@@ -1,15 +1,56 @@
 {
- "conferido": "2026-12-10T23:35:03+00:00",
+ "conferido": "2026-12-11T02:05:30+00:00",
  "reels": [
+  {
+   "id": "17980335942159842",
+   "quando": "2026-12-11T01:54:48+0000",
+   "legenda": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #BrasilNoMapa #SantiagoDoSul #SantaCatar",
+   "link": "https://www.instagram.com/reel/DgymCmJqrFo/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18153969838566335",
+   "quando": "2026-12-11T01:13:50+0000",
+   "legenda": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #BrasilNoMapa #Paracuru #Ceará",
+   "link": "https://www.instagram.com/reel/DgyhWz9RDOu/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18121638385823705",
+   "quando": "2026-12-11T00:38:39+0000",
+   "legenda": "Guajará (AM): maior que o Distrito Federal e com só 14 mil moradores #BrasilNoMapa #Guajará #Amazonas",
+   "link": "https://www.instagram.com/reel/DgydWSgP80P/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
+  {
+   "id": "18137863762839337",
+   "quando": "2026-12-10T23:53:34+0000",
+   "legenda": "Macuco (RJ): o município com menos gente do estado #BrasilNoMapa #Macuco #RiodeJaneiro",
+   "link": "https://www.instagram.com/reel/DgyYNxhh72-/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Parauapebas - pará"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17947569909090929",
    "quando": "2026-12-10T21:55:03+0000",
    "legenda": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
    "link": "https://www.instagram.com/reel/DgyKomhA6Ie/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "18457874647192270",
@@ -423,45 +464,41 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18119624618178158",
-   "quando": "2026-11-29T06:39:43+0000",
-   "legenda": "Sinop: a cidade planejada que nasceu de uma sigla em Mato Grosso #BrasilNoMapa #Sinop #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgUNE4nJcPk/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18121404776091378",
-   "quando": "2026-11-29T03:55:25+0000",
-   "legenda": "São Sebastião do Rio Preto: a 3ª menor cidade de Minas Gerais já se chamou Cemitério #BrasilNoMapa #SãoSebastiãoDoRioPre",
-   "link": "https://www.instagram.com/reel/DgT6RGKB4Br/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18120834098003929",
-   "quando": "2026-11-29T02:20:26+0000",
-   "legenda": "São Paulo: Paulista, Ibirapuera e Mercadão na maior cidade do Brasil #BrasilNoMapa #SãoPaulo #Brasil",
-   "link": "https://www.instagram.com/reel/DgTvbhMRauo/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18095713793220726",
-   "quando": "2026-11-28T23:04:27+0000",
-   "legenda": "Bujaru: a cidade paraense onde o açaí vale 82% das lavouras #BrasilNoMapa #Bujaru #Pará",
-   "link": "https://www.instagram.com/reel/DgTZB_hziFL/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #Shorts",
+   "quando": "2026-12-11T01:52:03Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/bkwZAKsW55E"
+  },
+  {
+   "titulo": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #Shorts",
+   "quando": "2026-12-11T01:12:08Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/bYqHQgfVXFo"
+  },
+  {
+   "titulo": "Guajará (AM): maior que o Distrito Federal e com só 14 mil moradores #Shorts",
+   "quando": "2026-12-11T00:36:57Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/eWZYsgu1u7U"
+  },
+  {
+   "titulo": "Macuco (RJ): o município com menos gente do estado #Shorts",
+   "quando": "2026-12-10T23:52:05Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/7khRdzKYEwA"
+  },
   {
    "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #Shorts",
    "quando": "2026-12-10T21:51:50Z",
@@ -545,7 +582,7 @@
   {
    "titulo": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #Shorts",
    "quando": "2026-12-05T13:45:13Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5njUs1536Co"
@@ -577,7 +614,7 @@
   {
    "titulo": "Cachoeira de Goiás (GO): a segunda menor cidade do estado nasceu na beira de um córrego #Shorts",
    "quando": "2026-12-04T13:03:48Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7-t632Pl-J0"
@@ -697,7 +734,7 @@
   {
    "titulo": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #Shorts",
    "quando": "2026-12-03T13:01:03Z",
-   "views": 23,
+   "views": 25,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/cyg6DXI7r4M"
@@ -749,52 +786,41 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bAp5RBkPato"
-  },
-  {
-   "titulo": "Sinop: a cidade planejada que nasceu de uma sigla em Mato Grosso #Shorts",
-   "quando": "2026-11-29T06:37:16Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/rKOUbaG8YC8"
-  },
-  {
-   "titulo": "São Sebastião do Rio Preto: a 3ª menor cidade de Minas Gerais já se chamou Cemitério #Shorts",
-   "quando": "2026-11-29T03:52:42Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Hhrg0g5Fj5w"
-  },
-  {
-   "titulo": "São Paulo: Paulista, Ibirapuera e Mercadão na maior cidade do Brasil #Shorts",
-   "quando": "2026-11-29T02:17:55Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/NIOOzTTetLE"
-  },
-  {
-   "titulo": "Bujaru: a cidade paraense onde o açaí vale 82% das lavouras #Shorts",
-   "quando": "2026-11-28T23:02:28Z",
-   "views": 13,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/uRlhxFdp8q8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #BrasilNoMapa #Paracuru #Ceará",
+   "quando": "2026-12-11T01:37:17+0000",
+   "views": 0,
+   "segundos": 147,
+   "link": "https://www.facebook.com/reel/1218690867389512/"
+  },
+  {
+   "titulo": "Guajará (AM): maior que o Distrito Federal e com só 14 mil moradores #BrasilNoMapa #Guajará #Amazonas",
+   "quando": "2026-12-11T00:57:11+0000",
+   "views": 1,
+   "segundos": 135,
+   "link": "https://www.facebook.com/reel/1940229216958954/"
+  },
+  {
+   "titulo": "Macuco (RJ): o município com menos gente do estado #BrasilNoMapa #Macuco #RiodeJaneiro",
+   "quando": "2026-12-11T00:22:04+0000",
+   "views": 7,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/1511944234134098/"
+  },
+  {
    "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
    "quando": "2026-12-10T22:16:31+0000",
-   "views": 5,
+   "views": 175,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1043533821340773/"
   },
   {
    "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #BrasilNoMapa #SerraDaSaudade #MinasGerais",
    "quando": "2026-12-05T10:17:27+0000",
-   "views": 232,
+   "views": 233,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1166858695760186/"
   },
@@ -1042,37 +1068,16 @@
    "views": 0,
    "segundos": 214,
    "link": "https://www.facebook.com/reel/1788778382228293/"
-  },
-  {
-   "titulo": "União da Serra tem salto onde cavaleiros pularam o rio #BrasilNoMapa #UniãoDaSerra #RioGrandeDoSul",
-   "quando": "2026-11-27T02:23:32+0000",
-   "views": 0,
-   "segundos": 215,
-   "link": "https://www.facebook.com/reel/1453456979674596/"
-  },
-  {
-   "titulo": "Recife nasceu onde dois rios encontram o mar #BrasilNoMapa #Recife #Pernambuco",
-   "quando": "2026-11-27T01:43:55+0000",
-   "views": 0,
-   "segundos": 230,
-   "link": "https://www.facebook.com/reel/2220363948519843/"
-  },
-  {
-   "titulo": "Oliveira de Fátima é a menor cidade do Tocantins #BrasilNoMapa #OliveiraDeFátima #Tocantins",
-   "quando": "2026-11-27T01:14:08+0000",
-   "views": 0,
-   "segundos": 218,
-   "link": "https://www.facebook.com/reel/1475233231425644/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 7,
-  "fan_count": 7
+  "followers_count": 8,
+  "fan_count": 8
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 90,
-  "media_count": 63
+  "media_count": 67
  }
 }

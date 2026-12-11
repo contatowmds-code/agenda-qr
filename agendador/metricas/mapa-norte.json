@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-10T23:35:03+00:00",
+ "conferido": "2026-12-11T02:05:30+00:00",
  "reels": [
+  {
+   "id": "18475075351189407",
+   "quando": "2026-12-11T01:25:47+0000",
+   "legenda": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #NorteNoMapa #Amajari #Roraima",
+   "link": "https://www.instagram.com/reel/DgyiuPuSddi/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17918771907287896",
+   "quando": "2026-12-11T00:07:43+0000",
+   "legenda": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #NorteNoMapa #PortoVelho #Rondônia",
+   "link": "https://www.instagram.com/reel/DgyZzi3ssff/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17906303670608883",
    "quando": "2026-12-05T22:33:15+0000",
@@ -9,7 +28,6 @@
    "tipo": "REELS",
    "curtidas": 51,
    "comentarios": 3,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Horrível o vídeo, muita propagando e pouco conteúdo… teve até que acelerar no final.\nSe vai usar IA para produzir conteúdo, utiliza para a qualidade e informação",
     "Paraíso"
@@ -387,32 +405,25 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18115784051227723",
-   "quando": "2026-11-27T20:24:52+0000",
-   "legenda": "Parauapebas: a cidade que nasceu da maior reserva de minério do mundo #NorteNoMapa #Parauapebas #Pará",
-   "link": "https://www.instagram.com/reel/DgQh6LigYwk/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "😍😍😍"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18382209745213639",
-   "quando": "2026-11-27T18:58:28+0000",
-   "legenda": "Marabá: a praia que some no meio do rio Tocantins! #NorteNoMapa #Marabá #Pará",
-   "link": "https://www.instagram.com/reel/DgQYBZGhCll/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
+   "quando": "2026-12-11T01:24:02Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/u9XxrBDLw1k"
+  },
+  {
+   "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
+   "quando": "2026-12-11T00:04:52Z",
+   "views": 16,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/SfhoYd_aTNM"
+  },
   {
    "titulo": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #Shorts",
    "quando": "2026-12-05T22:31:54Z",
@@ -432,7 +443,7 @@
   {
    "titulo": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #Shorts",
    "quando": "2026-12-05T22:16:57Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/OgcXKSt5MaY"
@@ -448,7 +459,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #Shorts",
    "quando": "2026-12-05T10:31:03Z",
-   "views": 9,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/USaBqCj7Yt4"
@@ -472,7 +483,7 @@
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
    "quando": "2026-12-05T00:20:48Z",
-   "views": 368,
+   "views": 369,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/4A7V9urXXkA"
@@ -488,7 +499,7 @@
   {
    "titulo": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #Shorts",
    "quando": "2026-12-04T22:49:11Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/o6SChijcEnI"
@@ -716,25 +727,23 @@
    "curtidas": 38,
    "comentarios": 17,
    "link": "https://youtu.be/mXIPwHxXbZY"
-  },
-  {
-   "titulo": "Parauapebas: a cidade que nasceu da maior reserva de minério do mundo #Shorts",
-   "quando": "2026-11-27T20:22:49Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/lFbH37-aCRU"
-  },
-  {
-   "titulo": "Marabá: a praia que some no meio do rio Tocantins! #Shorts",
-   "quando": "2026-11-27T18:56:28Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/1qvhtlEuH2w"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #NorteNoMapa #Amajari #Roraima",
+   "quando": "2026-12-11T01:48:17+0000",
+   "views": 0,
+   "segundos": 125,
+   "link": "https://www.facebook.com/reel/2256193988634002/"
+  },
+  {
+   "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #NorteNoMapa #PortoVelho #Rondônia",
+   "quando": "2026-12-11T00:28:13+0000",
+   "views": 0,
+   "segundos": 134,
+   "link": "https://www.facebook.com/reel/2190000914939352/"
+  },
   {
    "titulo": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #NorteNoMapa #Peixe #Tocantins",
    "quando": "2026-12-05T22:55:54+0000",
@@ -1000,20 +1009,6 @@
    "views": 0,
    "segundos": 140,
    "link": "https://www.facebook.com/reel/1010981228136226/"
-  },
-  {
-   "titulo": "O Theatro da Paz, em Belém, virou Patrimônio Mundial #NorteNoMapa #Belém #Pará",
-   "quando": "2026-11-27T09:58:27+0000",
-   "views": 0,
-   "segundos": 143,
-   "link": "https://www.facebook.com/reel/1428723695950981/"
-  },
-  {
-   "titulo": "Ipueiras tem 18 bois pra cada morador e já mudou de lugar #NorteNoMapa #Ipueiras #Tocantins",
-   "quando": "2026-11-27T02:37:07+0000",
-   "views": 0,
-   "segundos": 274,
-   "link": "https://www.facebook.com/reel/1117533647938773/"
   }
  ],
  "pagina": {
@@ -1024,6 +1019,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 66
+  "media_count": 68
  }
 }

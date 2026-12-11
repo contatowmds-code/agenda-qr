@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-10T23:35:03+00:00",
+ "conferido": "2026-12-11T02:05:30+00:00",
  "reels": [
+  {
+   "id": "18134840383829010",
+   "quando": "2026-12-10T23:46:26+0000",
+   "legenda": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
+   "link": "https://www.instagram.com/reel/DgyXWvJBcuV/",
+   "tipo": "REELS",
+   "curtidas": 8,
+   "comentarios": 6,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17960321940274123",
    "quando": "2026-12-10T18:45:18+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dgx06-fNH5N/",
    "tipo": "REELS",
    "curtidas": 33,
-   "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 2
   },
   {
    "id": "18053264978632819",
@@ -56,7 +65,7 @@
    "legenda": "Reserva do Cabaçal (MT): a Cidade das Águas #MatoGrossoNoMapa #ReservaDoCabaçal #MatoGrosso",
    "link": "https://www.instagram.com/reel/DgjIVhdiNX_/",
    "tipo": "REELS",
-   "curtidas": 29,
+   "curtidas": 30,
    "comentarios": 7
   },
   {
@@ -113,7 +122,7 @@
    "legenda": "Jauru (MT): a cidade com nome de peixe grande #MatoGrossoNoMapa #Jauru #MatoGrosso",
    "link": "https://www.instagram.com/reel/DginOFcuaku/",
    "tipo": "REELS",
-   "curtidas": 796,
+   "curtidas": 798,
    "comentarios": 67,
    "comentarios_top": [
     "Araputanga",
@@ -410,7 +419,7 @@
    "legenda": "Confresa tem quase 10 bois por morador! #MatoGrossoNoMapa #Confresa #MatoGrosso",
    "link": "https://www.instagram.com/reel/DgTQkrXBuGW/",
    "tipo": "REELS",
-   "curtidas": 1035,
+   "curtidas": 1036,
    "comentarios": 173,
    "comentarios_top": [
     "Porto Alegre do Norte",
@@ -592,22 +601,21 @@
    ],
    "comentarios_lidos": 42,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17922726210478794",
-   "quando": "2026-11-27T12:59:56+0000",
-   "legenda": "Ribeirãozinho nasceu do garimpo de ouro e de diamante! #MatoGrossoNoMapa #Ribeirãozinho #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgPu_P0TXdC/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 2
   }
  ],
  "youtube": [
   {
+   "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #Shorts",
+   "quando": "2026-12-10T23:43:43Z",
+   "views": 48,
+   "curtidas": 4,
+   "comentarios": 2,
+   "link": "https://youtu.be/StPnRdMyIl4"
+  },
+  {
    "titulo": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #Shorts",
    "quando": "2026-12-10T18:42:52Z",
-   "views": 36,
+   "views": 72,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/GY4yLXj3z0A"
@@ -647,7 +655,7 @@
   {
    "titulo": "Alto Paraguai (MT): a cidade onde nasce o Rio Paraguai #Shorts",
    "quando": "2026-12-05T01:03:26Z",
-   "views": 1087,
+   "views": 1089,
    "curtidas": 43,
    "comentarios": 3,
    "link": "https://youtu.be/Kzs_VXeSqcU"
@@ -655,7 +663,7 @@
   {
    "titulo": "Rondonópolis: a capital do agro que só tem 4% da riqueza no campo #Shorts",
    "quando": "2026-12-05T00:17:03Z",
-   "views": 1193,
+   "views": 1194,
    "curtidas": 44,
    "comentarios": 5,
    "link": "https://youtu.be/ykqeF6UsokI"
@@ -671,7 +679,7 @@
   {
    "titulo": "Campos de Júlio, MT: a cidade que cresceu mais de 3 vezes e tem só 1 morador por km² #Shorts",
    "quando": "2026-12-04T22:45:36Z",
-   "views": 58,
+   "views": 59,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/IzII0lMz_M8"
@@ -695,7 +703,7 @@
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro, e ninguém lembra #Shorts",
    "quando": "2026-12-04T09:31:43Z",
-   "views": 1289,
+   "views": 1290,
    "curtidas": 52,
    "comentarios": 9,
    "link": "https://youtu.be/-fIgaN52uZA"
@@ -775,7 +783,7 @@
   {
    "titulo": "Santo Afonso (MT): onde passou a Coluna Prestes em 1927 #Shorts",
    "quando": "2026-12-03T15:33:56Z",
-   "views": 119,
+   "views": 120,
    "curtidas": 4,
    "comentarios": 4,
    "link": "https://youtu.be/sY-KIvhTwCg"
@@ -791,7 +799,7 @@
   {
    "titulo": "Canarana: R$ 2 bilhões só de soja num ano! #Shorts",
    "quando": "2026-11-29T17:37:00Z",
-   "views": 28,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QZ7vbh_IlOQ"
@@ -855,7 +863,7 @@
   {
    "titulo": "Poconé é a porta do Pantanal e tem batalha de cavaleiros! #MatoGrossoNoMapa #Poconé #MatoGrosso",
    "quando": "2026-11-28T09:00:11Z",
-   "views": 13,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/zdZ9nbYPrGs"
@@ -879,7 +887,7 @@
   {
    "titulo": "Serra Nova Dourada, a 2ª menor cidade de MT #MatoGrossoNoMapa #SerraNovaDourada #MatoGrosso",
    "quando": "2026-11-27T21:00:05Z",
-   "views": 960,
+   "views": 963,
    "curtidas": 26,
    "comentarios": 23,
    "link": "https://youtu.be/xeAVIasCbOw"
@@ -915,28 +923,27 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/PqMz3NeHfUQ"
-  },
-  {
-   "titulo": "Peixoto de Azevedo nasceu do ouro #MatoGrossoNoMapa #PeixotoDeAzevedo #MatoGrosso",
-   "quando": "2026-11-27T09:00:17Z",
-   "views": 1354,
-   "curtidas": 40,
-   "comentarios": 26,
-   "link": "https://youtu.be/o2E83j_GMlY"
   }
  ],
  "facebook": [
   {
+   "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
+   "quando": "2026-12-11T00:22:39+0000",
+   "views": 262,
+   "segundos": 144,
+   "link": "https://www.facebook.com/reel/1070509888781496/"
+  },
+  {
    "titulo": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #MatoGrossoNoMapa #NovaMarilândia #MatoGrosso",
    "quando": "2026-12-10T19:07:30+0000",
-   "views": 70,
+   "views": 102,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1874128277346402/"
   },
   {
    "titulo": "Primavera do Leste (MT): a soja que rende bilhões #MatoGrossoNoMapa #PrimaveraDoLeste #MatoGrosso",
    "quando": "2026-12-05T13:57:10+0000",
-   "views": 274,
+   "views": 275,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1486802746254629/"
   },
@@ -950,7 +957,7 @@
   {
    "titulo": "Itiquira (MT): a cidade onde só a soja vale quase R$ 2 bi #MatoGrossoNoMapa #Itiquira #MatoGrosso",
    "quando": "2026-12-05T10:08:02+0000",
-   "views": 178,
+   "views": 180,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1168736319227059/"
   },
@@ -971,14 +978,14 @@
   {
    "titulo": "Rondonópolis: a capital do agro que só tem 4% da riqueza no campo #Rondonópolis #MatoGrosso #MatoGrossoNoMapa",
    "quando": "2026-12-05T00:38:29+0000",
-   "views": 308,
+   "views": 309,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1795680454881984/"
   },
   {
    "titulo": "Boa Esperança do Norte (MT): a cidade mais nova do Brasil #MatoGrossoNoMapa #BoaEsperançaDoNorte #MatoGrosso",
    "quando": "2026-12-04T23:45:13+0000",
-   "views": 2839,
+   "views": 2843,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1141869515126713/"
   },
@@ -1048,14 +1055,14 @@
   {
    "titulo": "Glória D'Oeste (MT): trocou de nome porque já existia outra no Paraná #GloriaDOeste #MatoGrosso #MatoGrossoNoMapa",
    "quando": "2026-12-04T02:25:08+0000",
-   "views": 51,
+   "views": 52,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1010115868285477/"
   },
   {
    "titulo": "Nova Xavantina (MT): nasceu de uma expedição em 1944 e hoje a soja manda #NovaXavantina #MatoGrosso #MatoGrossoNoMapa",
    "quando": "2026-12-04T00:36:13+0000",
-   "views": 405,
+   "views": 406,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1173437718591714/"
   },
@@ -1118,7 +1125,7 @@
   {
    "titulo": "Serra Nova Dourada, a 2ª menor cidade de MT #MatoGrossoNoMapa #SerraNovaDourada #MatoGrosso",
    "quando": "2026-11-28T15:48:24+0000",
-   "views": 4115,
+   "views": 4117,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1510647921127637/"
   },
@@ -1132,7 +1139,7 @@
   {
    "titulo": "Juara tem 26 bois por morador e é maior que Sergipe #MatoGrossoNoMapa #Juara #MatoGrosso",
    "quando": "2026-11-28T09:47:26+0000",
-   "views": 15252,
+   "views": 15253,
    "segundos": 141,
    "link": "https://www.facebook.com/reel/2196214944311533/"
   },
@@ -1160,14 +1167,14 @@
   {
    "titulo": "Peixoto de Azevedo nasceu do ouro #MatoGrossoNoMapa #PeixotoDeAzevedo #MatoGrosso",
    "quando": "2026-11-27T23:46:28+0000",
-   "views": 26262,
+   "views": 26279,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/948753888174175/"
   },
   {
    "titulo": "Ponte Branca, a 3ª menor cidade de MT #MatoGrossoNoMapa #PonteBranca #MatoGrosso",
    "quando": "2026-11-27T21:45:35+0000",
-   "views": 1649,
+   "views": 1651,
    "segundos": 134,
    "link": "https://www.facebook.com/reel/1153899517122087/"
   },
@@ -1181,7 +1188,7 @@
   {
    "titulo": "Colíder nasceu de uma empresa e deu origem a 3 cidades #MatoGrossoNoMapa #Colíder #MatoGrosso",
    "quando": "2026-11-27T15:44:19+0000",
-   "views": 16861,
+   "views": 16864,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1844788559900871/"
   },
@@ -1198,13 +1205,6 @@
    "views": 17,
    "segundos": 207,
    "link": "https://www.facebook.com/reel/988489320611024/"
-  },
-  {
-   "titulo": "Ponte Branca nasceu de uma ponte e tem 2.119 moradores #MatoGrossoNoMapa #PonteBranca #MatoGrosso",
-   "quando": "2026-11-27T09:43:21+0000",
-   "views": 587,
-   "segundos": 255,
-   "link": "https://www.facebook.com/reel/1759586539507384/"
   }
  ],
  "pagina": {
@@ -1214,7 +1214,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3035,
-  "media_count": 70
+  "followers_count": 3038,
+  "media_count": 71
  }
 }

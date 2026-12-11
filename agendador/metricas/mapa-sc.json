@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-10T23:35:03+00:00",
+ "conferido": "2026-12-11T02:05:30+00:00",
  "reels": [
+  {
+   "id": "18138263782742966",
+   "quando": "2026-12-11T01:03:36+0000",
+   "legenda": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #CatarinenseNoMapa #CampoBeloDoSul #SantaCa",
+   "link": "https://www.instagram.com/reel/DgygLYFJ5wG/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18359473513269273",
+   "quando": "2026-12-11T00:13:22+0000",
+   "legenda": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #CatarinenseNoMapa #Ibirama #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgyabyPJTW1/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Bnnn"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17942078166408940",
    "quando": "2026-12-10T00:35:04+0000",
@@ -8,8 +32,7 @@
    "link": "https://www.instagram.com/reel/Dgv4IBKMjtz/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 1
   },
   {
    "id": "18134599309693700",
@@ -222,7 +245,7 @@
    "legenda": "Blumenau: A Oktoberfest do Brasil! #CatarinenseNoMapa #blumenau #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dgqg-J5RavI/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -240,7 +263,7 @@
    "legenda": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgoUE_JM5tz/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 1
   },
   {
@@ -494,39 +517,30 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18435288241149624",
-   "quando": "2026-12-03T23:19:12+0000",
-   "legenda": "Florianópolis (SC): a capital com mais de 40 praias numa ilha #Florianópolis #SantaCatarina #turismo",
-   "link": "https://www.instagram.com/reel/DggStcsT9-_/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 3,
-   "comentarios_top": [
-    "MANO APARECEU QUASE TODAS AS CIDADES MENOS GAROPABA",
-    "GAROPABA -SC",
-    "Presidente Getúlio por favor"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17875829649646527",
-   "quando": "2026-12-03T22:11:03+0000",
-   "legenda": "Jupiá (SC): soja vale 72% da lavoura de cidade com 2.744 pessoas #Jupiá #SantaCatarina #soja",
-   "link": "https://www.instagram.com/reel/DggK5_poDM9/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 2
   }
  ],
  "youtube": [
   {
+   "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
+   "quando": "2026-12-11T01:01:05Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/4YvI9LGvYBQ"
+  },
+  {
+   "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #Shorts",
+   "quando": "2026-12-11T00:10:23Z",
+   "views": 80,
+   "curtidas": 6,
+   "comentarios": 0,
+   "link": "https://youtu.be/sseri_0roDw"
+  },
+  {
    "titulo": "Ponte Joinville atravessa 160 metros sem nenhum pilar! #joinville #pontejoinville #catarinensenomapa",
    "quando": "2026-12-10T00:37:28Z",
-   "views": 1102,
-   "curtidas": 15,
+   "views": 1103,
+   "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/QP88J0PSv2o"
   },
@@ -541,7 +555,7 @@
   {
    "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
    "quando": "2026-12-09T17:38:32Z",
-   "views": 1107,
+   "views": 1109,
    "curtidas": 13,
    "comentarios": 6,
    "link": "https://youtu.be/iyFacldKXn0"
@@ -557,8 +571,8 @@
   {
    "titulo": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #Shorts",
    "quando": "2026-12-09T09:31:38Z",
-   "views": 347,
-   "curtidas": 9,
+   "views": 372,
+   "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/l-SJYkybwhI"
   },
@@ -573,9 +587,9 @@
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:28:10Z",
-   "views": 459,
-   "curtidas": 7,
-   "comentarios": 3,
+   "views": 476,
+   "curtidas": 9,
+   "comentarios": 4,
    "link": "https://youtu.be/JRvK1OUQ8XI"
   },
   {
@@ -825,25 +839,23 @@
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/grPyzpJwhcs"
-  },
-  {
-   "titulo": "Braço do Norte (SC): a população mais que triplicou desde 1970 #Shorts",
-   "quando": "2026-12-03T18:06:50Z",
-   "views": 74,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/bKsOV3E8-Y0"
-  },
-  {
-   "titulo": "Santa Helena (SC): a 810 km da capital, com 16 milhões de litros de leite #Shorts",
-   "quando": "2026-12-03T17:30:33Z",
-   "views": 57,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/-DDPkLaP-uI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #CatarinenseNoMapa #CampoBeloDoSul #SantaCa",
+   "quando": "2026-12-11T01:03:43+0000",
+   "views": 6,
+   "segundos": 132,
+   "link": "https://www.facebook.com/reel/1186080813809433/"
+  },
+  {
+   "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #CatarinenseNoMapa #Ibirama #SantaCatarina",
+   "quando": "2026-12-11T00:13:28+0000",
+   "views": 136,
+   "segundos": 156,
+   "link": "https://www.facebook.com/reel/1917082986095657/"
+  },
   {
    "titulo": "Como a Ponte Joinville atravessa 160 metros sem nenhum pilar no Rio Cachoeira! #joinville #pontejoinville #catarinenseno",
    "quando": "2026-12-10T00:35:06+0000",
@@ -854,7 +866,7 @@
   {
    "titulo": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
    "quando": "2026-12-09T17:44:09+0000",
-   "views": 230,
+   "views": 231,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1417755843608057/"
   },
@@ -889,7 +901,7 @@
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:20:40+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 58,
    "link": "https://www.facebook.com/reel/1889823088680718/"
   },
@@ -924,7 +936,7 @@
   {
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:14:46+0000",
-   "views": 873,
+   "views": 874,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1817742906163838/"
   },
@@ -1109,20 +1121,6 @@
    "views": 0,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1032888072444368/"
-  },
-  {
-   "titulo": "Florianópolis (SC): a capital com mais de 40 praias numa ilha #Florianópolis #SantaCatarina #turismo",
-   "quando": "2026-12-03T23:19:20+0000",
-   "views": 1,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/4158820074411602/"
-  },
-  {
-   "titulo": "Jupiá (SC): soja vale 72% da lavoura de cidade com 2.744 pessoas #Jupiá #SantaCatarina #soja",
-   "quando": "2026-12-03T22:11:11+0000",
-   "views": 1,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1509336807724787/"
   }
  ],
  "pagina": {
@@ -1132,7 +1130,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13618,
-  "media_count": 114
+  "followers_count": 13619,
+  "media_count": 116
  }
 }
