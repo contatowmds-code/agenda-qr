@@ -1,15 +1,42 @@
 {
- "conferido": "2026-12-11T13:10:14+00:00",
+ "conferido": "2026-12-11T16:10:40+00:00",
  "reels": [
+  {
+   "id": "18112512089629758",
+   "quando": "2026-12-11T15:29:54+0000",
+   "legenda": "Envira: a cidade com nome de rio que já teve mais gente #NorteNoMapa #Envira #Amazonas",
+   "link": "https://www.instagram.com/reel/Dg0DVBpycbN/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18129412340315992",
+   "quando": "2026-12-11T14:01:00+0000",
+   "legenda": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #NorteNoMapa #CrixásDoTocantins #Tocantins",
+   "link": "https://www.instagram.com/reel/Dgz5HbnpPav/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18132126953293113",
+   "quando": "2026-12-11T13:18:07+0000",
+   "legenda": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #NorteNoMapa #Santarém #Pará",
+   "link": "https://www.instagram.com/reel/Dgz0Oviyo_q/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18224417416358656",
    "quando": "2026-12-11T10:12:49+0000",
    "legenda": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #NorteNoMapa #SantaRosaDoPurus #Acre",
    "link": "https://www.instagram.com/reel/DgzfCT4N7uF/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18475075351189407",
@@ -31,7 +58,7 @@
    "legenda": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #NorteNoMapa #PortoVelho #Rondônia",
    "link": "https://www.instagram.com/reel/DgyZzi3ssff/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -148,7 +175,7 @@
    "legenda": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #NorteNoMapa #Cujubim #Rondônia",
    "link": "https://www.instagram.com/reel/Dgis9Z1hkv4/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -383,56 +410,53 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18121501634068465",
-   "quando": "2026-11-28T03:13:20+0000",
-   "legenda": "Castanhal: a cidade que cresceu por causa de um trem! #NorteNoMapa #Castanhal #Pará",
-   "link": "https://www.instagram.com/reel/DgRQp-auVvY/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18090218126704179",
-   "quando": "2026-11-27T23:04:23+0000",
-   "legenda": "Acrelândia_ a cidade dos geoglifos, desenhos gigantes no chão #AcreanoNoMapa #Acrelândia #AC",
-   "link": "https://www.instagram.com/reel/DgQ0R2UhezN/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18213516418317081",
-   "quando": "2026-11-27T22:30:19+0000",
-   "legenda": "São Félix do Tocantins: a cidade do ouro dourado no Jalapão! #NorteNoMapa #SãoFélixDoTocantins #Tocantins",
-   "link": "https://www.instagram.com/reel/DgQwSK1ID4r/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
+   "quando": "2026-12-11T15:28:15Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qbjyoeCSv4c"
+  },
+  {
+   "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #Shorts",
+   "quando": "2026-12-11T13:58:53Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/5JPlR89Xg18"
+  },
+  {
+   "titulo": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #Shorts",
+   "quando": "2026-12-11T13:19:34Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/d0xs2ih3gIU"
+  },
+  {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 96,
-   "curtidas": 2,
+   "views": 138,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
   },
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 62,
-   "curtidas": 3,
+   "views": 94,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
   },
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 55,
+   "views": 77,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -448,7 +472,7 @@
   {
    "titulo": "Ananindeua (PA): 478 mil moradores em 190 km², a 3ª maior cidade do Norte #Shorts",
    "quando": "2026-12-05T22:18:03Z",
-   "views": 18,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/f7GPNl8I7qA"
@@ -576,7 +600,7 @@
   {
    "titulo": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Shorts",
    "quando": "2026-12-03T17:47:50Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/TDdB75XtNO4"
@@ -708,33 +732,30 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6iYUrLoVUdA"
-  },
-  {
-   "titulo": "Castanhal: a cidade que cresceu por causa de um trem! #Shorts",
-   "quando": "2026-11-28T03:11:20Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/mmhKMCo5esc"
-  },
-  {
-   "titulo": "Acrelândia  a cidade dos geoglifos, desenhos gigantes no chão #AcreanoNoMapa #Acrelândia #AC",
-   "quando": "2026-11-27T23:00:11Z",
-   "views": 48,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/_ktFRS1Qt7s"
-  },
-  {
-   "titulo": "São Félix do Tocantins: a cidade do ouro dourado no Jalapão! #Shorts",
-   "quando": "2026-11-27T22:28:34Z",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Kq6hfS-qwzM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Envira: a cidade com nome de rio que já teve mais gente #NorteNoMapa #Envira #Amazonas",
+   "quando": "2026-12-11T15:43:26+0000",
+   "views": 0,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/1203988812286746/"
+  },
+  {
+   "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #NorteNoMapa #CrixásDoTocantins #Tocantins",
+   "quando": "2026-12-11T14:23:49+0000",
+   "views": 0,
+   "segundos": 145,
+   "link": "https://www.facebook.com/reel/1980347373320090/"
+  },
+  {
+   "titulo": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #NorteNoMapa #Santarém #Pará",
+   "quando": "2026-12-11T13:20:01+0000",
+   "views": 0,
+   "segundos": 135,
+   "link": "https://www.facebook.com/reel/1936671027294707/"
+  },
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #NorteNoMapa #SantaRosaDoPurus #Acre",
    "quando": "2026-12-11T10:12:56+0000",
@@ -993,27 +1014,6 @@
    "views": 0,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/2677226499398881/"
-  },
-  {
-   "titulo": "Parauapebas: a cidade que nasceu da maior reserva de minério do mundo #NorteNoMapa #Parauapebas #Pará",
-   "quando": "2026-11-27T20:25:07+0000",
-   "views": 0,
-   "segundos": 235,
-   "link": "https://www.facebook.com/reel/1122942217022114/"
-  },
-  {
-   "titulo": "Marabá: a praia que some no meio do rio Tocantins! #NorteNoMapa #Marabá #Pará",
-   "quando": "2026-11-27T18:58:37+0000",
-   "views": 0,
-   "segundos": 203,
-   "link": "https://www.facebook.com/reel/1187559477044489/"
-  },
-  {
-   "titulo": "Rio da Conceição: pequena cidade, porta do Jalapão! #NorteNoMapa #RioDaConceição #Tocantins",
-   "quando": "2026-11-27T16:26:23+0000",
-   "views": 0,
-   "segundos": 234,
-   "link": "https://www.facebook.com/reel/1021750153609948/"
   }
  ],
  "pagina": {
@@ -1023,7 +1023,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 37,
-  "media_count": 69
+  "followers_count": 38,
+  "media_count": 72
  }
 }

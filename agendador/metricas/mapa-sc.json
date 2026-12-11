@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-11T13:10:14+00:00",
+ "conferido": "2026-12-11T16:10:40+00:00",
  "reels": [
+  {
+   "id": "18135249598863319",
+   "quando": "2026-12-11T15:08:55+0000",
+   "legenda": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande",
+   "link": "https://www.instagram.com/reel/Dg0A6b0Bxnf/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18147194854520928",
    "quando": "2026-12-11T12:34:18+0000",
    "legenda": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgzvPQTMuis/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz de campos novos"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18138173776705213",
@@ -17,7 +31,7 @@
    "legenda": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
    "link": "https://www.instagram.com/reel/DgzhytUKVih/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -311,12 +325,7 @@
    "link": "https://www.instagram.com/reel/DgoUE_JM5tz/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "GAROPABAAAAA"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18039038180887785",
@@ -492,22 +501,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 1
-  },
-  {
-   "id": "18123386722995793",
-   "quando": "2026-12-04T07:35:15+0000",
-   "legenda": "Monte Castelo (SC): a cidade tem o nome de uma batalha da Segunda Guerra #MonteCastelo #SantaCatarina #curiosidades",
-   "link": "https://www.instagram.com/reel/DghLeKjMZ1O/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #Shorts",
+   "quando": "2026-12-11T15:06:25Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2FN6uQgP_90"
+  },
+  {
    "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #Shorts",
    "quando": "2026-12-11T12:31:49Z",
-   "views": 1,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/fJJSNWKq2eE"
@@ -515,31 +523,31 @@
   {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #Shorts",
    "quando": "2026-12-11T10:34:27Z",
-   "views": 12,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 28,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/fwuNkqD5EnQ"
   },
   {
    "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #Shorts",
    "quando": "2026-12-11T09:31:21Z",
-   "views": 9,
-   "curtidas": 2,
+   "views": 20,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/lyl6KYdNbR4"
   },
   {
    "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #Shorts",
    "quando": "2026-12-11T02:07:05Z",
-   "views": 23,
-   "curtidas": 2,
+   "views": 35,
+   "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/6-OmPrtWSUo"
   },
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
    "quando": "2026-12-11T01:01:05Z",
-   "views": 66,
+   "views": 85,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4YvI9LGvYBQ"
@@ -547,15 +555,15 @@
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #Shorts",
    "quando": "2026-12-11T00:10:23Z",
-   "views": 179,
-   "curtidas": 7,
+   "views": 196,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/sseri_0roDw"
   },
   {
    "titulo": "Ponte Joinville atravessa 160 metros sem nenhum pilar! #joinville #pontejoinville #catarinensenomapa",
    "quando": "2026-12-10T00:37:28Z",
-   "views": 1113,
+   "views": 1114,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/QP88J0PSv2o"
@@ -563,7 +571,7 @@
   {
    "titulo": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
    "quando": "2026-12-09T17:45:07Z",
-   "views": 1024,
+   "views": 1025,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/Czu11DXZrWY"
@@ -571,7 +579,7 @@
   {
    "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
    "quando": "2026-12-09T17:38:32Z",
-   "views": 1115,
+   "views": 1117,
    "curtidas": 13,
    "comentarios": 6,
    "link": "https://youtu.be/iyFacldKXn0"
@@ -579,7 +587,7 @@
   {
    "titulo": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas  #Shorts",
    "quando": "2026-12-09T12:30:52Z",
-   "views": 850,
+   "views": 855,
    "curtidas": 27,
    "comentarios": 6,
    "link": "https://youtu.be/FpSm3KA6VWo"
@@ -587,7 +595,7 @@
   {
    "titulo": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #Shorts",
    "quando": "2026-12-09T09:31:38Z",
-   "views": 401,
+   "views": 404,
    "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/l-SJYkybwhI"
@@ -595,7 +603,7 @@
   {
    "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "quando": "2026-12-09T07:36:39Z",
-   "views": 968,
+   "views": 969,
    "curtidas": 26,
    "comentarios": 4,
    "link": "https://youtu.be/_naYuXf6A1o"
@@ -603,7 +611,7 @@
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:28:10Z",
-   "views": 502,
+   "views": 503,
    "curtidas": 8,
    "comentarios": 4,
    "link": "https://youtu.be/JRvK1OUQ8XI"
@@ -627,7 +635,7 @@
   {
    "titulo": "Como construir um prédio? #predio #arranhacéu",
    "quando": "2026-12-08T18:46:47Z",
-   "views": 1005,
+   "views": 1007,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/UL-dUmJlJBI"
@@ -643,7 +651,7 @@
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:49:49Z",
-   "views": 1224,
+   "views": 1225,
    "curtidas": 29,
    "comentarios": 0,
    "link": "https://youtu.be/0jUb8PsHlb0"
@@ -683,7 +691,7 @@
   {
    "titulo": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #Shorts",
    "quando": "2026-12-05T12:42:21Z",
-   "views": 447,
+   "views": 448,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/MkWckdtt1Mw"
@@ -771,7 +779,7 @@
   {
    "titulo": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #Shorts",
    "quando": "2026-12-04T02:28:35Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fKqlmSDiwMg"
@@ -815,35 +823,34 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/nAXJb6sNk9s"
-  },
-  {
-   "titulo": "Mirim Doce (SC): arroz vale 93% da lavoura em cidade de 2.546 #Shorts",
-   "quando": "2026-12-03T20:51:35Z",
-   "views": 31,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/lD2HTJEHVCQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande",
+   "quando": "2026-12-11T15:26:53+0000",
+   "views": 0,
+   "segundos": 130,
+   "link": "https://www.facebook.com/reel/1897027634630279/"
+  },
+  {
    "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
    "quando": "2026-12-11T12:34:24+0000",
-   "views": 0,
+   "views": 116,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/1186579650486406/"
   },
   {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
    "quando": "2026-12-11T10:37:04+0000",
-   "views": 122,
+   "views": 129,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1792848385135541/"
   },
   {
    "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #CatarinenseNoMapa #Iraceminha",
    "quando": "2026-12-11T09:34:13+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1669352318027216/"
   },
@@ -857,7 +864,7 @@
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #CatarinenseNoMapa #CampoBeloDoSul #SantaCa",
    "quando": "2026-12-11T01:03:43+0000",
-   "views": 190,
+   "views": 191,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1186080813809433/"
   },
@@ -1098,13 +1105,6 @@
    "views": 210,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1905289823822465/"
-  },
-  {
-   "titulo": "Monte Castelo (SC): a cidade tem o nome de uma batalha da Segunda Guerra #MonteCastelo #SantaCatarina #curiosidades",
-   "quando": "2026-12-04T07:35:21+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1850632302640512/"
   }
  ],
  "pagina": {
@@ -1114,7 +1114,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13621,
-  "media_count": 120
+  "followers_count": 13620,
+  "media_count": 121
  }
 }

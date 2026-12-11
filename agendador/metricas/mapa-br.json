@@ -1,15 +1,43 @@
 {
- "conferido": "2026-12-11T13:10:14+00:00",
+ "conferido": "2026-12-11T16:10:40+00:00",
  "reels": [
+  {
+   "id": "18109690490564413",
+   "quando": "2026-12-11T15:25:55+0000",
+   "legenda": "São Paulo (SP): a maior cidade do Brasil nasceu num colégio de padres #BrasilNoMapa #SãoPaulo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dg0C3vosdKK/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "GOIANÉSIA ❤️❤️"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18130948154515409",
+   "quando": "2026-12-11T13:14:54+0000",
+   "legenda": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #BrasilNoMapa #VitóriaDoJari #Amapá",
+   "link": "https://www.instagram.com/reel/Dgzz1gnT62U/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz parauapebas mano"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17936061087163732",
    "quando": "2026-12-11T10:09:30+0000",
    "legenda": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #BrasilNoMapa #Pirenópolis #Goiás",
    "link": "https://www.instagram.com/reel/DgzeqNWANmz/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "17980335942159842",
@@ -147,8 +175,8 @@
    "curtidas": 3,
    "comentarios": 2,
    "comentarios_top": [
-    "Aracati CE",
-    "GOIANÉSIA 👏"
+    "GOIANÉSIA 👏",
+    "Aracati CE"
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
@@ -159,7 +187,7 @@
    "legenda": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #BrasilNoMapa #Itapipoca #Ceará",
    "link": "https://www.instagram.com/reel/DghazLhsw1y/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 2,
    "comentarios_top": [
     "@itapipoca_ceara_brasil",
@@ -446,27 +474,25 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18070254974788091",
-   "quando": "2026-11-29T16:33:28+0000",
-   "legenda": "Campinas: a cidade da catedral de barro e do Vale do Silício brasileiro #BrasilNoMapa #Campinas #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgVRACIy-Fb/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18189516589421248",
-   "quando": "2026-11-29T13:10:15+0000",
-   "legenda": "Coqueiro Baixo: a 3ª menor cidade do RS, onde tropeiros descansavam #BrasilNoMapa #CoqueiroBaixo #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgU5zUzAb--/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "São Paulo (SP): a maior cidade do Brasil nasceu num colégio de padres #Shorts",
+   "quando": "2026-12-11T15:23:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2Ls6j1bO68k"
+  },
+  {
+   "titulo": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #Shorts",
+   "quando": "2026-12-11T13:11:44Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/9baWGzLmHcs"
+  },
   {
    "titulo": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #Shorts",
    "quando": "2026-12-11T10:06:58Z",
@@ -518,7 +544,7 @@
   {
    "titulo": "Pindoba (AL): a menor das 102 cidades de Alagoas #Shorts",
    "quando": "2026-12-05T13:51:10Z",
-   "views": 17,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RIGVWXobdmI"
@@ -702,7 +728,7 @@
   {
    "titulo": "São Gonçalo (RJ): a 2ª maior cidade do estado e a 'Cidade do Trabalho' #Shorts",
    "quando": "2026-12-03T16:36:29Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SdiYuUt3960"
@@ -770,25 +796,23 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/LIqiazYTc_g"
-  },
-  {
-   "titulo": "Campinas: a cidade da catedral de barro e do Vale do Silício brasileiro #Shorts",
-   "quando": "2026-11-29T16:30:49Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/lB548qpfWgc"
-  },
-  {
-   "titulo": "Coqueiro Baixo: a 3ª menor cidade do RS, onde tropeiros descansavam #Shorts",
-   "quando": "2026-11-29T13:07:50Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Q4lIdfqSQjc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Paulo (SP): a maior cidade do Brasil nasceu num colégio de padres #BrasilNoMapa #SãoPaulo #SãoPaulo",
+   "quando": "2026-12-11T15:47:02+0000",
+   "views": 0,
+   "segundos": 150,
+   "link": "https://www.facebook.com/reel/1800042557775840/"
+  },
+  {
+   "titulo": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #BrasilNoMapa #VitóriaDoJari #Amapá",
+   "quando": "2026-12-11T13:25:20+0000",
+   "views": 8,
+   "segundos": 144,
+   "link": "https://www.facebook.com/reel/1192717037008709/"
+  },
   {
    "titulo": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #BrasilNoMapa #Pirenópolis #Goiás",
    "quando": "2026-12-11T10:18:35+0000",
@@ -1054,20 +1078,6 @@
    "views": 0,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1826614915247234/"
-  },
-  {
-   "titulo": "Itapipoca: a praia de dunas gigantes e o museu de fósseis do Ceará #BrasilNoMapa #Itapipoca #Ceará",
-   "quando": "2026-11-28T11:51:57+0000",
-   "views": 0,
-   "segundos": 200,
-   "link": "https://www.facebook.com/reel/1817897762814943/"
-  },
-  {
-   "titulo": "Borá: a menor cidade de São Paulo não tem nem semáforo #BrasilNoMapa #Borá #SãoPaulo",
-   "quando": "2026-11-28T08:05:41+0000",
-   "views": 1,
-   "segundos": 201,
-   "link": "https://www.facebook.com/reel/1849395102767011/"
   }
  ],
  "pagina": {
@@ -1077,7 +1087,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 91,
-  "media_count": 68
+  "followers_count": 94,
+  "media_count": 70
  }
 }

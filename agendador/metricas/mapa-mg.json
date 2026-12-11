@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-11T13:10:14+00:00",
+ "conferido": "2026-12-11T16:10:40+00:00",
  "reels": [
+  {
+   "id": "17917146474561850",
+   "quando": "2026-12-11T15:00:55+0000",
+   "legenda": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
+   "link": "https://www.instagram.com/reel/Dgz_-PIo3Tu/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18116095940273657",
    "quando": "2026-12-11T12:51:20+0000",
    "legenda": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Glaucilandia #MinasGerais #MineiroNoMapa",
    "link": "https://www.instagram.com/reel/DgzxK8JBPKl/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 1
   },
   {
    "id": "17981331216158842",
@@ -278,7 +287,7 @@
    "legenda": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Ubá #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DghTgqAs08K/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 10,
    "comentarios": 1
   },
   {
@@ -484,7 +493,7 @@
    "legenda": "Itabira: terra de Drummond e das primeiras minas da Vale #MineiroNoMapa #Itabira #MinasGerais",
    "link": "https://www.instagram.com/reel/DgVWHF4R-Jq/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 11,
    "comentarios": 15,
    "comentarios_top": [
     "Campo do meio",
@@ -530,24 +539,23 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18116051000184480",
-   "quando": "2026-11-29T04:46:07+0000",
-   "legenda": "Araguari: o café rende 740 milhões por ano no Triângulo #MineiroNoMapa #Araguari #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgUAEvgB7is/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
+   "quando": "2026-12-11T15:03:09Z",
+   "views": 5,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/a7vfTpL2NkI"
+  },
+  {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 147,
+   "curtidas": 2,
+   "comentarios": 2,
    "link": "https://youtu.be/WyhXO9z_Eng"
   },
   {
@@ -569,8 +577,8 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 104,
-   "curtidas": 4,
+   "views": 125,
+   "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/R-HG45qPeG8"
   },
@@ -601,7 +609,7 @@
   {
    "titulo": "Belo Oriente (MG): a fábrica que fez a cidade crescer #Shorts",
    "quando": "2026-12-05T15:02:03Z",
-   "views": 384,
+   "views": 383,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/MiIlSYULElo"
@@ -617,9 +625,9 @@
   {
    "titulo": "Teófilo Otoni (MG): a cidade que vende pedra preciosa pro mundo #Shorts",
    "quando": "2026-12-05T11:05:58Z",
-   "views": 457,
-   "curtidas": 7,
-   "comentarios": 5,
+   "views": 462,
+   "curtidas": 8,
+   "comentarios": 6,
    "link": "https://youtu.be/6QTwdb8lTqU"
   },
   {
@@ -641,7 +649,7 @@
   {
    "titulo": "Delfinópolis (MG): mais de 150 cachoeiras #Shorts",
    "quando": "2026-12-05T01:37:03Z",
-   "views": 326,
+   "views": 325,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/CDyRHoYXTs4"
@@ -657,7 +665,7 @@
   {
    "titulo": "São Gonçalo do Rio Preto (MG): praia de areia branca no meio do rio #Shorts",
    "quando": "2026-12-05T00:03:14Z",
-   "views": 324,
+   "views": 322,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/diGeEct0z8Y"
@@ -665,7 +673,7 @@
   {
    "titulo": "Morada Nova de Minas (MG): ilha só de cientistas #Shorts",
    "quando": "2026-12-04T22:32:11Z",
-   "views": 52,
+   "views": 51,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/-xMQOnDvtLI"
@@ -713,7 +721,7 @@
   {
    "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #Shorts",
    "quando": "2026-12-04T09:05:38Z",
-   "views": 151,
+   "views": 149,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/zG-Ggl2I4nU"
@@ -729,7 +737,7 @@
   {
    "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #Shorts",
    "quando": "2026-12-04T02:52:34Z",
-   "views": 255,
+   "views": 253,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/lVDw5IkvLQI"
@@ -745,7 +753,7 @@
   {
    "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Shorts",
    "quando": "2026-12-04T00:37:33Z",
-   "views": 340,
+   "views": 339,
    "curtidas": 11,
    "comentarios": 5,
    "link": "https://youtu.be/EripSFfhvyA"
@@ -753,7 +761,7 @@
   {
    "titulo": "Oliveira Fortes (MG): a cidadezinha que colhe banana e pêssego e produz leite #Shorts",
    "quando": "2026-12-04T00:02:15Z",
-   "views": 319,
+   "views": 317,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/HnG-FA6AtUk"
@@ -761,7 +769,7 @@
   {
    "titulo": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Shorts",
    "quando": "2026-12-03T23:11:50Z",
-   "views": 259,
+   "views": 257,
    "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/HEXTMPTiheA"
@@ -769,7 +777,7 @@
   {
    "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
    "quando": "2026-12-03T21:32:56Z",
-   "views": 1171,
+   "views": 1170,
    "curtidas": 23,
    "comentarios": 9,
    "link": "https://youtu.be/SkS2k2PV-cM"
@@ -777,7 +785,7 @@
   {
    "titulo": "Olaria (MG): uma das 16 menores cidades de Minas tem 1.985 moradores e vive do morango #Shorts",
    "quando": "2026-12-03T20:33:01Z",
-   "views": 723,
+   "views": 722,
    "curtidas": 14,
    "comentarios": 3,
    "link": "https://youtu.be/X-dnsJ5g-8k"
@@ -785,7 +793,7 @@
   {
    "titulo": "Araxá (MG): a gruta de água radioativa e o castelo das termas #Shorts",
    "quando": "2026-12-03T19:40:42Z",
-   "views": 1005,
+   "views": 1004,
    "curtidas": 19,
    "comentarios": 14,
    "link": "https://youtu.be/fQzBlFAyhsc"
@@ -793,7 +801,7 @@
   {
    "titulo": "Douradoquara: o Rio Dourados e a cidade do Triângulo Mineiro #Shorts",
    "quando": "2026-12-03T16:55:49Z",
-   "views": 256,
+   "views": 254,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/bo5kFVtV3bE"
@@ -825,7 +833,7 @@
   {
    "titulo": "Pedro Teixeira: a laranja é a maior lavoura da cidade #Shorts",
    "quando": "2026-11-29T21:59:09Z",
-   "views": 1061,
+   "views": 1060,
    "curtidas": 17,
    "comentarios": 10,
    "link": "https://youtu.be/WnXMlKf9OfY"
@@ -853,21 +861,27 @@
    "curtidas": 50,
    "comentarios": 23,
    "link": "https://youtu.be/PxikCSYNO4w"
-  },
-  {
-   "titulo": "Araguari: o café rende 740 milhões por ano no Triângulo #Shorts",
-   "quando": "2026-11-29T04:44:03Z",
-   "views": 6,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/bId2ol1UlTk"
   }
  ],
  "facebook": [
   {
+   "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
+   "quando": "2026-12-11T15:03:46+0000",
+   "views": 0,
+   "segundos": 148,
+   "link": "https://www.facebook.com/reel/1168992962773001/"
+  },
+  {
+   "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Glaucilandia #MinasGerais #MineiroNoMapa",
+   "quando": "2026-12-11T13:20:50+0000",
+   "views": 2,
+   "segundos": 158,
+   "link": "https://www.facebook.com/reel/2660786354376900/"
+  },
+  {
    "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Umburatiba #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-11T12:09:30+0000",
-   "views": 0,
+   "views": 2,
    "segundos": 154,
    "link": "https://www.facebook.com/reel/1713329620128148/"
   },
@@ -1129,20 +1143,6 @@
    "views": 0,
    "segundos": 206,
    "link": "https://www.facebook.com/reel/1964313581207863/"
-  },
-  {
-   "titulo": "São Sebastião do Rio Preto: mais boi que gente #MineiroNoMapa #SãoSebastiãoDoRioPreto #MinasGerais",
-   "quando": "2026-11-27T22:58:09+0000",
-   "views": 0,
-   "segundos": 248,
-   "link": "https://www.facebook.com/reel/1716147706594439/"
-  },
-  {
-   "titulo": "Doresópolis tem 50 galinhas para cada morador #MineiroNoMapa #Doresópolis #MinasGerais",
-   "quando": "2026-11-27T19:56:41+0000",
-   "views": 0,
-   "segundos": 238,
-   "link": "https://www.facebook.com/reel/2627438384349904/"
   }
  ],
  "pagina": {
@@ -1153,6 +1153,6 @@
  "instagram_conta": {
   "username": "mineironomapa",
   "followers_count": 2996,
-  "media_count": 80
+  "media_count": 81
  }
 }

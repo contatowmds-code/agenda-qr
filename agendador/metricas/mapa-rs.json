@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-11T13:10:14+00:00",
+ "conferido": "2026-12-11T16:10:40+00:00",
  "reels": [
+  {
+   "id": "17927067723221768",
+   "quando": "2026-12-11T14:47:56+0000",
+   "legenda": "São Borja (RS): arroz de R$ 512 milhões e as missões jesuíticas #GaúchoNoMapa #SãoBorja #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dgz-fBXsmbG/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18244190362319246",
    "quando": "2026-12-11T12:42:15+0000",
    "legenda": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de 145 mil galinhas #GaúchoNoMap",
    "link": "https://www.instagram.com/reel/DgzwIv4wPZi/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18078706052772394",
@@ -17,8 +26,8 @@
    "legenda": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgzgNpzB8mT/",
    "tipo": "REELS",
-   "curtidas": 9,
-   "comentarios": 1
+   "curtidas": 30,
+   "comentarios": 2
   },
   {
    "id": "17987100117129463",
@@ -26,15 +35,16 @@
    "legenda": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
    "link": "https://www.instagram.com/reel/DgzbYVZhFyP/",
    "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 3,
+   "curtidas": 12,
+   "comentarios": 5,
    "comentarios_top": [
+    "Mapa",
     "Por favor",
     "Rs",
     "Santana da boa vista"
    ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "17897729652653873",
@@ -92,7 +102,7 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 651,
+   "curtidas": 666,
    "comentarios": 52,
    "comentarios_top": [
     "@sandra_gonsales38 @santialisson_210585 @caren.araujoferreira @marceliamendina @tamarasoares01 @marciamendina",
@@ -289,7 +299,7 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1445,
+   "curtidas": 1449,
    "comentarios": 68,
    "comentarios_top": [
     "Santana do Livramento",
@@ -397,7 +407,7 @@
    "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
    "tipo": "REELS",
-   "curtidas": 824,
+   "curtidas": 825,
    "comentarios": 37,
    "comentarios_top": [
     "Sou de bom jesus faz de bom jesus",
@@ -513,8 +523,8 @@
    "legenda": "Giruá: a Terra do Butiá, com palmeiras de 300 anos #GaúchoNoMapa #Giruá #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgflwhPhRkm/",
    "tipo": "REELS",
-   "curtidas": 12,
-   "comentarios": 1
+   "curtidas": 13,
+   "comentarios": 2
   },
   {
    "id": "18061044818576412",
@@ -569,30 +579,29 @@
    "tipo": "REELS",
    "curtidas": 19,
    "comentarios": 2
-  },
-  {
-   "id": "18122748016974348",
-   "quando": "2026-12-02T22:44:16+0000",
-   "legenda": "Progresso - Gaúcho no Mapa - #progresso #gauchonomapa #cidade",
-   "link": "https://www.instagram.com/reel/DgdpsNmNOjp/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de #Shorts",
-   "quando": "2026-12-11T12:44:44Z",
+   "titulo": "São Borja (RS): arroz de R$ 512 milhões e as missões jesuíticas #Shorts",
+   "quando": "2026-12-11T14:50:26Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/r3mLogmGd1o"
+  },
+  {
+   "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de #Shorts",
+   "quando": "2026-12-11T12:44:44Z",
+   "views": 13,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/ZgvsoMVOID0"
   },
   {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #Shorts",
    "quando": "2026-12-11T10:20:26Z",
-   "views": 4,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HqgAPPRIxnU"
@@ -600,7 +609,7 @@
   {
    "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #Shorts",
    "quando": "2026-12-11T09:37:48Z",
-   "views": 13,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/A7_Y9OBviVM"
@@ -608,7 +617,7 @@
   {
    "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #Shorts",
    "quando": "2026-12-11T01:27:35Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b12ZByVYIUM"
@@ -672,7 +681,7 @@
   {
    "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #Shorts",
    "quando": "2026-12-05T12:35:43Z",
-   "views": 317,
+   "views": 318,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/d7Xafjpiaf8"
@@ -712,7 +721,7 @@
   {
    "titulo": "André da Rocha (RS): a menor cidade do Rio Grande do Sul! #Shorts",
    "quando": "2026-12-04T20:44:58Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/dggbyS9jsIE"
@@ -892,17 +901,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/aQTTtGpbdPI"
-  },
-  {
-   "titulo": "Progresso - Gaúcho no Mapa - #progresso #gauchonomapa #cidade ",
-   "quando": "2026-12-02T22:37:11Z",
-   "views": 2,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/QbR-Fw9MTG0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Borja (RS): arroz de R$ 512 milhões e as missões jesuíticas #GaúchoNoMapa #SãoBorja #RioGrandeDoSul",
+   "quando": "2026-12-11T14:51:22+0000",
+   "views": 0,
+   "segundos": 135,
+   "link": "https://www.facebook.com/reel/1567568028490696/"
+  },
   {
    "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de 145 mil galinhas #GaúchoNoMap",
    "quando": "2026-12-11T12:45:49+0000",
@@ -913,7 +921,7 @@
   {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "quando": "2026-12-11T10:23:12+0000",
-   "views": 155,
+   "views": 156,
    "segundos": 138,
    "link": "https://www.facebook.com/reel/1726998985445216/"
   },
@@ -948,7 +956,7 @@
   {
    "titulo": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "quando": "2026-12-09T01:49:52+0000",
-   "views": 214,
+   "views": 219,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1111033641917333/"
   },
@@ -1175,23 +1183,16 @@
    "views": 5,
    "segundos": 152,
    "link": "https://www.facebook.com/reel/1433435588775151/"
-  },
-  {
-   "titulo": "Esteio: casa da Expointer, com parque de 141 hectares #GaúchoNoMapa #Esteio #RioGrandeDoSul",
-   "quando": "2026-11-29T07:46:30+0000",
-   "views": 1,
-   "segundos": 122,
-   "link": "https://www.facebook.com/reel/1137461815928244/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 21,
-  "fan_count": 21
+  "followers_count": 22,
+  "fan_count": 22
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1745,
-  "media_count": 97
+  "followers_count": 1755,
+  "media_count": 98
  }
 }
