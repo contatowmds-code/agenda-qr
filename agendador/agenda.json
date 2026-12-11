@@ -2300,5 +2300,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3109204.mp4",
   "gh_asset": 865708564,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3504404 Avanhandava (SP): a cidade com nome de salto",
+  "arquivo": "videos/mapa-sp-3504404.mp4",
+  "legenda": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte correnteza #PaulistaNoMapa #Avanhandava #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T12:55:00-03:00",
+  "drive_id": "1AmV7pQ0OTyDGXvbRG4C-IYhDLtULVlES",
+  "tamanho": 366467289,
+  "ia": true,
+  "sha256": "89695f600bdff0133bb4a7a2bab272916a423e55753a673efc57e0cf268859bb"
  }
 ]
