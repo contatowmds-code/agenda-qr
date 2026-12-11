@@ -2230,5 +2230,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3544509.mp4",
   "gh_asset": 865203604,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4307104 Herval (RS): a cidade com mais de 147 tonela",
+  "arquivo": "videos/mapa-rs-4307104.mp4",
+  "legenda": "Herval (RS): a cidade com mais de 147 toneladas de lã e nome que vem da erva-mate #GaúchoNoMapa #Herval #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T10:13:00-03:00",
+  "drive_id": "1MF9M7Esqp9skPGWjmxg_LDJR5F6Quy3E",
+  "tamanho": 291977478,
+  "ia": true,
+  "sha256": "7e0cf4f918f8bd632fd2ddb57a4d10ba7e81102057afd25e91161065ea87189b"
  }
 ]
