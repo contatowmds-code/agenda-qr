@@ -2090,5 +2090,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4211892-v2.mp4",
   "gh_asset": 864386647,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5102678-v2 Campo Verde (MT): a potência do algodão e",
+  "arquivo": "videos/mapa-mt-5102678-v2.mp4",
+  "legenda": "Campo Verde (MT): a potência do algodão e da soja #MatoGrossoNoMapa #CampoVerde #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T20:42:00-03:00",
+  "drive_id": "1CiWgenl5m-hFoocwEgSfeOYo4NRk8hme",
+  "tamanho": 265378381,
+  "ia": true,
+  "sha256": "122f0ce208c0de4bda564474ab9d1e504eef8e19034bbe04d2159851d0a9a582"
  }
 ]
