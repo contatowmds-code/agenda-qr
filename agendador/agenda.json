@@ -1497,7 +1497,10 @@
   "sha256": "dde8d6b642b6bfa2d8afa4c724a99e472428718cc7df8ceefe9ff10c7eb92f00",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-4215695.mp4",
   "gh_asset": 863204597,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "bkwZAKsW55E"
+  }
  },
  {
   "id": "mapa-pr 4122206 Rio Branco do Sul (PR): a ponte Dama de Ferr",
