@@ -2130,5 +2130,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3111408.mp4",
   "gh_asset": 864520673,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1100122-v2 Ji-Paraná: a cidade que leva o nome de",
+  "arquivo": "videos/mapa-norte-1100122-v2.mp4",
+  "legenda": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #NorteNoMapa #JiParaná #Rondônia",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T18:48:00-03:00",
+  "drive_id": "1_YQVIc7awAFTqTEHcxuLO52YlW2a00lL",
+  "tamanho": 334770949,
+  "ia": true,
+  "sha256": "e3de3d7c440b665e8a439f4720cd00648a3ce339b916cd4178e86bffab49b9d1"
  }
 ]
