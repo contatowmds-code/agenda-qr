@@ -2146,5 +2146,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5105101-v2.mp4",
   "gh_asset": 866327447,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3144706 Nova Era (MG): alface, café e a estação de t",
+  "arquivo": "videos/mapa-mg-3144706.mp4",
+  "legenda": "Nova Era (MG): alface, café e a estação de trem #NovaEra #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T14:44:00-03:00",
+  "drive_id": "1OULVRmsRAWnek40GuvOoZQGiOMhp4jU7",
+  "tamanho": 167380482,
+  "ia": true,
+  "sha256": "180a50f6ab9446086a4a0556fe32236c57c3e1981ff519a6170fc37848e2cbdd"
  }
 ]
