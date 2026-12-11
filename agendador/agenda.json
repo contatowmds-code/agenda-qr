@@ -2110,5 +2110,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5102678-v2.mp4",
   "gh_asset": 864493477,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3111408 Campo Florido (MG): a cidade onde a cana-de-",
+  "arquivo": "videos/mapa-mg-3111408.mp4",
+  "legenda": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #CampoFlorido #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T18:39:00-03:00",
+  "drive_id": "1dg9Zh7X_Rq1RTBKxmF91RNCIawc4ecJ7",
+  "tamanho": 237067705,
+  "ia": true,
+  "sha256": "6cdc49a2d465ce5ee115fc0be086476cfdc0eae417b3a6bc882e4a17c2d8e977"
  }
 ]
