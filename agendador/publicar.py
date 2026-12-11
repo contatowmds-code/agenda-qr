@@ -621,6 +621,33 @@ def main():
                     time.sleep(2)
             if trocas or lista is not None: ag = json.loads(AGENDA.read_text(encoding="utf-8"))
         except Exception as e: print("mudança:", str(e)[:160])
+    # RITMO IGUAL ENTRE OS PERFIS (dono, 10/12/2026, 22h47: "a quantia de vídeos em cada perfil igual por dia... sem freando os perfis... espalhar ao longo do dia inteiro"):
+    # um vídeo de mapa pronto NÃO sai de imediato se o perfil já está à frente. Três regras (nenhuma segura um perfil que está atrás):
+    #  1) intervalo mínimo de 45 min desde a última postagem do MESMO perfil; 2) curva do dia: de 05h a 23h o perfil só pode ter postado até (horas desde 05h x 8 / 18)+1 vídeos;
+    #  3) nunca mais de 3 vídeos à frente do perfil que menos postou hoje. Passou de 4 h de atraso: sai assim mesmo (nunca perde o vídeo).
+    def ritmo_ok(it):
+        try:
+            c = conta_id(it)
+            if DRY or not mapa.eh(c) or any((it.get("feito") or {}).values()): return True
+            agr = agora().astimezone(ZoneInfo("America/Sao_Paulo")); hoje = agr.date()
+            q0 = dt.datetime.fromisoformat(it["quando"]); q0 = q0 if q0.tzinfo else q0.replace(tzinfo=ZoneInfo("America/Sao_Paulo"))
+            if agora() - q0 > dt.timedelta(hours=4) or agr.hour >= 23: return True
+            reg = json.loads(PUBLICADOS.read_text(encoding="utf-8")); cont = {}; ultimo = {}
+            for x in reg + [y for y in ag if any((y.get("feito") or {}).values())]:
+                a = x.get("conta") or ""
+                if not mapa.eh(a): continue
+                try: q = dt.datetime.fromisoformat(x["quando"]); q = q if q.tzinfo else q.replace(tzinfo=ZoneInfo("America/Sao_Paulo")); q = q.astimezone(ZoneInfo("America/Sao_Paulo"))
+                except Exception: continue
+                if q.date() != hoje or q > agr + dt.timedelta(minutes=5): continue
+                cont[a] = cont.get(a, 0) + 1; ultimo[a] = max(ultimo.get(a, q), q)
+            ativos = ["mapa-sc", "mapa-rs", "mapa-pr", "mapa-mg", "mapa-mt", "mapa-sp", "mapa-norte", "mapa-br"]
+            n = cont.get(c, 0)
+            if c in ultimo and (agr - ultimo[c]) < dt.timedelta(minutes=45): return False
+            if n >= int(max(0, agr.hour + agr.minute / 60 - 5) * 8 / 18) + 1: return False
+            if n > min(cont.get(a, 0) for a in ativos) + 2: return False
+            return True
+        except Exception as e:
+            print("ritmo:", str(e)[:100]); return True
     def q_venc(it):
         try: return dt.datetime.fromisoformat(it["quando"]) < agora() - dt.timedelta(minutes=20)
         except Exception: return False
@@ -663,6 +690,7 @@ def main():
         q = dt.datetime.fromisoformat(it["quando"])
         if q.tzinfo is None: q = q.replace(tzinfo=ZoneInfo("America/Sao_Paulo"))
         if q > agora(): continue
+        if not ritmo_ok(it): print(f"[{it['id']}] segurado pelo ritmo igual entre perfis; sai quando a vez do perfil chegar"); continue
         # AS 4 REDES JUNTAS (pedido do dono, 27/11/2026): nos perfis de mapa o YouTube é tentado PRIMEIRO; se ele estiver em espera (cota do app ou
         # limite do canal), as outras redes também esperam, para o vídeo sair em todas na mesma hora. Trava de segurança: passou de 3 h do horário
         # marcado, publica nas outras assim mesmo (o perfil não pode ficar o dia sem postar por causa do YouTube).
