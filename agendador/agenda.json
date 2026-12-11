@@ -2311,5 +2311,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4315602-v2.mp4",
   "gh_asset": 866925352,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3113404 Caratinga (MG): café, serviços e 18 cidades ",
+  "arquivo": "videos/mapa-mg-3113404.mp4",
+  "legenda": "Caratinga (MG): café, serviços e 18 cidades vizinhas #Caratinga #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T17:39:00-03:00",
+  "drive_id": "1PiPfECnYA80m1qH45GVlObVgHofMsfPk",
+  "tamanho": 190409269,
+  "ia": true,
+  "sha256": "49d79199545ddf12679b959e3b9c8119fb2952ac901a08fdf20d27602608384c"
  }
 ]
