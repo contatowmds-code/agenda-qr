@@ -631,7 +631,7 @@ def main():
             if DRY or not mapa.eh(c) or any((it.get("feito") or {}).values()): return True
             agr = agora().astimezone(ZoneInfo("America/Sao_Paulo")); hoje = agr.date()
             q0 = dt.datetime.fromisoformat(it["quando"]); q0 = q0 if q0.tzinfo else q0.replace(tzinfo=ZoneInfo("America/Sao_Paulo"))
-            if agora() - q0 > dt.timedelta(hours=4) or agr.hour >= 23: return True
+            if agora() - q0 > dt.timedelta(hours=10) or agr.hour >= 23: return True   # IGUAL PARA TODOS (dono, 11/12 18h: "ja falei pra ter o mesmo tanto de video pra todos"): quem esta a frente espera ate 10 h (antes 4 h) e so solta de vez as 23h
             reg = json.loads(PUBLICADOS.read_text(encoding="utf-8")); cont = {}; ultimo = {}
             for x in reg + [y for y in ag if any((y.get("feito") or {}).values())]:
                 a = x.get("conta") or ""
@@ -644,7 +644,7 @@ def main():
             n = cont.get(c, 0)
             if c in ultimo and (agr - ultimo[c]) < dt.timedelta(minutes=45): return False
             if n >= int(max(0, agr.hour + agr.minute / 60 - 5) * 8 / 18) + 1: return False
-            if n > min(cont.get(a, 0) for a in ativos) + 2: return False
+            if n > min(cont.get(a, 0) for a in ativos) + 1: return False   # folga de 1 video (antes 2)
             return True
         except Exception as e:
             print("ritmo:", str(e)[:100]); return True
