@@ -2174,5 +2174,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4208203-v2.mp4",
   "gh_asset": 864649387,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4322202 Tupanciretã (RS): mais de 61 mil cabeças de ",
+  "arquivo": "videos/mapa-rs-4322202.mp4",
+  "legenda": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T07:13:00-03:00",
+  "drive_id": "1lSz5fOyKSNL2gh_N9L3LNKhz_f90NFcO",
+  "tamanho": 311429301,
+  "ia": true,
+  "sha256": "268667b925bc8c2d14603ee720131c239711adf1430edf1ea8f63990645eca13"
  }
 ]
