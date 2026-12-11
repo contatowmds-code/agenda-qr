@@ -1566,7 +1566,10 @@
   "drive_id": "1tjtJRuTtzapm7qD-PxhlBivImYFdmggb",
   "tamanho": 385240644,
   "ia": true,
-  "sha256": "cd04e3ce201442299f41942a6d7579902df84f3fa244d99e6190eb5e5a4534c3"
+  "sha256": "cd04e3ce201442299f41942a6d7579902df84f3fa244d99e6190eb5e5a4534c3",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1600808.mp4",
+  "gh_asset": 863554557,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3137106 Lagamar (MG): a cidade com nome de mar no me",
