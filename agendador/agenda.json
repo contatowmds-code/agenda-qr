@@ -1510,5 +1510,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1200435.mp4",
   "gh_asset": 863380092,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4207759 Iraceminha (SC): mais de 1 milhão de aves e ",
+  "arquivo": "videos/mapa-sc-4207759.mp4",
+  "legenda": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #CatarinenseNoMapa #Iraceminha #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T06:30:00-03:00",
+  "drive_id": "1XIy3_4sRtKk_nvqZZIg2vVDJDE2n4-eH",
+  "tamanho": 186273360,
+  "ia": true,
+  "sha256": "0b5f13b4b3c6c46a6dbbc0bba524baead6c7e0fe6f48169b72452dc9fe49e04e"
  }
 ]
