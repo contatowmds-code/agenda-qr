@@ -2376,5 +2376,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5104203.mp4",
   "gh_asset": 867023899,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1600238 Ferreira Gomes (AP): a cidade das usinas ",
+  "arquivo": "videos/mapa-norte-1600238.mp4",
+  "legenda": "Ferreira Gomes (AP): a cidade das usinas do Rio Araguari #NorteNoMapa #FerreiraGomes #Amapá",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T17:13:00-03:00",
+  "drive_id": "1jtb1q4QBOX0XaJWz4m8qNSUW6HHQFI3Y",
+  "tamanho": 330512723,
+  "ia": true,
+  "sha256": "45326c1e2417c31a2140c71749458cbfef6d7ed820c8339ebbf32adf342bf565"
  }
 ]
