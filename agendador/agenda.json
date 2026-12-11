@@ -2376,5 +2376,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1600238.mp4",
   "gh_asset": 867040448,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3142809 Monte Alegre de Minas (MG): soja, gado e gal",
+  "arquivo": "videos/mapa-mg-3142809.mp4",
+  "legenda": "Monte Alegre de Minas (MG): soja, gado e galinhas #MonteAlegreDeMinas #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T19:19:00-03:00",
+  "drive_id": "1L8a992pXZffP4pNIsXvmFaLH9hk3eLoY",
+  "tamanho": 179075813,
+  "ia": true,
+  "sha256": "b417fe32fd319eb446df97192f592c098ebac639eca65e5294550cd488480226"
  }
 ]
