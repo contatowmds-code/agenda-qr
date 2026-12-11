@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-11T18:43:33+00:00",
+ "conferido": "2026-12-11T21:43:46+00:00",
  "reels": [
+  {
+   "id": "18135542566701514",
+   "quando": "2026-12-11T19:18:26+0000",
+   "legenda": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #CatarinenseNoMapa #Imaruí #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg0dewth-Gz/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz de Ascurra por favor vc vez de todos os vizinhos de Ascurra mas n vez ascurra"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18140656022500704",
    "quando": "2026-12-11T17:55:12+0000",
    "legenda": "Águas Mornas (SC): a cidade das águas termais a 39 graus #CatarinenseNoMapa #ÁguasMornas #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg0T8HshEey/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18135249598863319",
@@ -31,7 +45,7 @@
    "legenda": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgzvPQTMuis/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1,
    "comentarios_top": [
     "Faz de campos novos"
@@ -88,12 +102,7 @@
    "link": "https://www.instagram.com/reel/DgyabyPJTW1/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Bnnn"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17942078166408940",
@@ -452,16 +461,17 @@
    "link": "https://www.instagram.com/reel/DghclcmgzXN/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 6,
+   "comentarios": 7,
    "comentarios_top": [
     "Joinville",
     "Joinville",
+    "@prefeituradeantoniocarlos",
     "correia pinto",
     "São Miguel da boa vista SC",
     "🔥",
     "Rio Fortuna"
    ],
-   "comentarios_lidos": 6,
+   "comentarios_lidos": 7,
    "mapa_nos_comentarios": 0
   },
   {
@@ -492,38 +502,37 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18124377511963867",
-   "quando": "2026-12-04T08:50:21+0000",
-   "legenda": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Fraiburgo #SantaCatarina #curiosidades",
-   "link": "https://www.instagram.com/reel/DghUEOAutUs/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #Shorts",
+   "quando": "2026-12-11T19:21:06Z",
+   "views": 32,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/1sLJPjioEBo"
+  },
+  {
    "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #Shorts",
    "quando": "2026-12-11T17:51:56Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 31,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/CzTGROj_bYo"
   },
   {
    "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #Shorts",
    "quando": "2026-12-11T15:06:25Z",
-   "views": 8,
-   "curtidas": 2,
+   "views": 24,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/2FN6uQgP_90"
   },
   {
    "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #Shorts",
    "quando": "2026-12-11T12:31:49Z",
-   "views": 6,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/fJJSNWKq2eE"
@@ -531,7 +540,7 @@
   {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #Shorts",
    "quando": "2026-12-11T10:34:27Z",
-   "views": 34,
+   "views": 36,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/fwuNkqD5EnQ"
@@ -539,7 +548,7 @@
   {
    "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #Shorts",
    "quando": "2026-12-11T09:31:21Z",
-   "views": 20,
+   "views": 27,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/lyl6KYdNbR4"
@@ -547,7 +556,7 @@
   {
    "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #Shorts",
    "quando": "2026-12-11T02:07:05Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/6-OmPrtWSUo"
@@ -555,7 +564,7 @@
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
    "quando": "2026-12-11T01:01:05Z",
-   "views": 96,
+   "views": 99,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4YvI9LGvYBQ"
@@ -563,7 +572,7 @@
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #Shorts",
    "quando": "2026-12-11T00:10:23Z",
-   "views": 203,
+   "views": 204,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/sseri_0roDw"
@@ -579,7 +588,7 @@
   {
    "titulo": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
    "quando": "2026-12-09T17:45:07Z",
-   "views": 1026,
+   "views": 1028,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/Czu11DXZrWY"
@@ -595,7 +604,7 @@
   {
    "titulo": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas  #Shorts",
    "quando": "2026-12-09T12:30:52Z",
-   "views": 855,
+   "views": 857,
    "curtidas": 27,
    "comentarios": 6,
    "link": "https://youtu.be/FpSm3KA6VWo"
@@ -611,7 +620,7 @@
   {
    "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "quando": "2026-12-09T07:36:39Z",
-   "views": 969,
+   "views": 970,
    "curtidas": 26,
    "comentarios": 4,
    "link": "https://youtu.be/_naYuXf6A1o"
@@ -619,15 +628,15 @@
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:28:10Z",
-   "views": 504,
+   "views": 505,
    "curtidas": 8,
-   "comentarios": 4,
+   "comentarios": 5,
    "link": "https://youtu.be/JRvK1OUQ8XI"
   },
   {
    "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:11:56Z",
-   "views": 1025,
+   "views": 1029,
    "curtidas": 23,
    "comentarios": 7,
    "link": "https://youtu.be/yjJMWKJrhxw"
@@ -815,17 +824,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/95_-1C7eK4U"
-  },
-  {
-   "titulo": "Jupiá (SC): soja vale 72% da lavoura de cidade com 2.744 pessoas #Shorts",
-   "quando": "2026-12-03T22:09:45Z",
-   "views": 40,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/Iq0j3ALZpxY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #CatarinenseNoMapa #Imaruí #SantaCatarina",
+   "quando": "2026-12-11T19:18:33+0000",
+   "views": 64,
+   "segundos": 132,
+   "link": "https://www.facebook.com/reel/986956997553221/"
+  },
   {
    "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #CatarinenseNoMapa #ÁguasMornas #SantaCatarina",
    "quando": "2026-12-11T17:55:21+0000",
@@ -836,7 +844,7 @@
   {
    "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande",
    "quando": "2026-12-11T15:26:53+0000",
-   "views": 106,
+   "views": 108,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/1897027634630279/"
   },
@@ -850,35 +858,35 @@
   {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
    "quando": "2026-12-11T10:37:04+0000",
-   "views": 131,
+   "views": 132,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1792848385135541/"
   },
   {
    "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #CatarinenseNoMapa #Iraceminha",
    "quando": "2026-12-11T09:34:13+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1669352318027216/"
   },
   {
    "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #CatarinenseNoMapa #MajorGercino #SantaCatarina",
    "quando": "2026-12-11T02:09:52+0000",
-   "views": 29,
+   "views": 31,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/2976269879416015/"
   },
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #CatarinenseNoMapa #CampoBeloDoSul #SantaCa",
    "quando": "2026-12-11T01:03:43+0000",
-   "views": 191,
+   "views": 192,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1186080813809433/"
   },
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #CatarinenseNoMapa #Ibirama #SantaCatarina",
    "quando": "2026-12-11T00:13:28+0000",
-   "views": 215,
+   "views": 216,
    "segundos": 156,
    "link": "https://www.facebook.com/reel/1917082986095657/"
   },
@@ -899,7 +907,7 @@
   {
    "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
    "quando": "2026-12-09T17:34:34+0000",
-   "views": 166,
+   "views": 167,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1183391407478041/"
   },
@@ -962,14 +970,14 @@
   {
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:14:46+0000",
-   "views": 875,
+   "views": 877,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1817742906163838/"
   },
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:51:03+0000",
-   "views": 204,
+   "views": 205,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1496912895936022/"
   },
@@ -1098,13 +1106,6 @@
    "views": 201,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1152824494131928/"
-  },
-  {
-   "titulo": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Fraiburgo #SantaCatarina #curiosidades",
-   "quando": "2026-12-04T08:50:29+0000",
-   "views": 1,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1057751284011780/"
   }
  ],
  "pagina": {
@@ -1115,6 +1116,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13619,
-  "media_count": 122
+  "media_count": 123
  }
 }

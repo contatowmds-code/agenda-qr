@@ -1,15 +1,43 @@
 {
- "conferido": "2026-12-11T18:43:33+00:00",
+ "conferido": "2026-12-11T21:43:46+00:00",
  "reels": [
+  {
+   "id": "18181326595443402",
+   "quando": "2026-12-11T21:39:11+0000",
+   "legenda": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
+   "link": "https://www.instagram.com/reel/Dg0tldjBsY5/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz santa cruz de monte castelooo"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18120955229607461",
+   "quando": "2026-12-11T20:54:36+0000",
+   "legenda": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #ParanaenseNoMapa #TerraBoa #Paraná",
+   "link": "https://www.instagram.com/reel/Dg0odq_zDDi/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17921403543552082",
    "quando": "2026-12-11T18:39:22+0000",
    "legenda": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #ParanaenseNoMapa #Guapirama #Paraná",
    "link": "https://www.instagram.com/reel/Dg0ZAEPB3Sc/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Minha cidade guapirama"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18233504242332542",
@@ -32,16 +60,17 @@
    "legenda": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "link": "https://www.instagram.com/reel/DgzdVI0CRmx/",
    "tipo": "REELS",
-   "curtidas": 37,
-   "comentarios": 5,
+   "curtidas": 38,
+   "comentarios": 6,
    "comentarios_top": [
     "Carlópolis",
     "Foz do Iguaçu",
     "ITAIPULÂNDIA-PR",
     "Formosa do oeste",
+    "Terra Boa Paraná",
     "Faz Moreira Sales"
    ],
-   "comentarios_lidos": 5,
+   "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
   },
   {
@@ -172,12 +201,7 @@
    "link": "https://www.instagram.com/reel/Dgib89xgzEG/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz Moreira Sales"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18033788171690992",
@@ -469,45 +493,37 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18140666161635670",
-   "quando": "2026-11-28T23:07:20+0000",
-   "legenda": "Nova Aliança do Ivaí_ a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
-   "link": "https://www.instagram.com/reel/DgTZZTPjTjg/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1
-  },
-  {
-   "id": "17926797888226068",
-   "quando": "2026-11-28T21:06:38+0000",
-   "legenda": "Pinhais_ a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
-   "link": "https://www.instagram.com/reel/DgTLlKcjP8U/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Unifor",
-    "Paraná londrina pr"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #Shorts",
-   "quando": "2026-12-11T18:36:50Z",
+   "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
+   "quando": "2026-12-11T21:36:42Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/WaPD3UwgXrw"
+  },
+  {
+   "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
+   "quando": "2026-12-11T20:51:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Q-dzFN_1X-4"
+  },
+  {
+   "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #Shorts",
+   "quando": "2026-12-11T18:36:50Z",
+   "views": 14,
+   "curtidas": 0,
+   "comentarios": 2,
    "link": "https://youtu.be/-k-T_FspXOs"
   },
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 20,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/id2Wkot5fxQ"
@@ -515,7 +531,7 @@
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
    "quando": "2026-12-11T09:54:33Z",
-   "views": 29,
+   "views": 41,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/jQm_zMAwlJg"
@@ -523,7 +539,7 @@
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #Shorts",
    "quando": "2026-12-11T01:58:11Z",
-   "views": 104,
+   "views": 148,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/MhJ8SQq3aOw"
@@ -611,7 +627,7 @@
   {
    "titulo": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #Shorts",
    "quando": "2026-12-04T09:26:42Z",
-   "views": 775,
+   "views": 776,
    "curtidas": 18,
    "comentarios": 5,
    "link": "https://youtu.be/ofdq1XLrdlI"
@@ -635,7 +651,7 @@
   {
    "titulo": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #Shorts",
    "quando": "2026-12-04T03:06:18Z",
-   "views": 116,
+   "views": 117,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/TCoC_zCyGVE"
@@ -659,7 +675,7 @@
   {
    "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
    "quando": "2026-12-04T00:57:44Z",
-   "views": 520,
+   "views": 526,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/V0YtGSGEyVE"
@@ -675,7 +691,7 @@
   {
    "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #Shorts",
    "quando": "2026-12-03T23:35:56Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/JILsJ2WehaI"
@@ -715,7 +731,7 @@
   {
    "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Shorts",
    "quando": "2026-12-03T19:10:57Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h2Y5fIYwDk8"
@@ -723,7 +739,7 @@
   {
    "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Shorts",
    "quando": "2026-12-03T18:33:49Z",
-   "views": 61,
+   "views": 63,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NWVMJAd7c2I"
@@ -799,50 +815,48 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/hqL1hxeHq7I"
-  },
-  {
-   "titulo": "Rolândia: o nome vem de um herói medieval! #Shorts",
-   "quando": "2026-11-28T23:09:02Z",
-   "views": 12,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/XdixwGhZ7QM"
-  },
-  {
-   "titulo": "Nova Aliança do Ivaí  a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
-   "quando": "2026-11-28T23:00:04Z",
-   "views": 73,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/QMv3D90pq5o"
   }
  ],
  "facebook": [
   {
+   "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
+   "quando": "2026-12-11T21:39:16+0000",
+   "views": 0,
+   "segundos": 127,
+   "link": "https://www.facebook.com/reel/1134442606127512/"
+  },
+  {
+   "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #ParanaenseNoMapa #TerraBoa #Paraná",
+   "quando": "2026-12-11T20:54:27+0000",
+   "views": 0,
+   "segundos": 124,
+   "link": "https://www.facebook.com/reel/2198343034389381/"
+  },
+  {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #ParanaenseNoMapa #Guapirama #Paraná",
    "quando": "2026-12-11T18:39:28+0000",
-   "views": 0,
+   "views": 177,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1027907516411798/"
   },
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #ParanaenseNoMapa #SantoAntôniodoParaíso",
    "quando": "2026-12-11T12:57:03+0000",
-   "views": 70,
+   "views": 71,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1809589430338830/"
   },
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "quando": "2026-12-11T09:58:15+0000",
-   "views": 166,
+   "views": 173,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/3618533421653056/"
   },
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
    "quando": "2026-12-11T02:00:35+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/2441538253321450/"
   },
@@ -1083,30 +1097,16 @@
    "views": 4,
    "segundos": 193,
    "link": "https://www.facebook.com/reel/4854973808163455/"
-  },
-  {
-   "titulo": "Nova Aliança do Ivaí_ a menor cidade do Paraná #ParanaenseNoMapa #NovaAliançaDoIvaí #Paraná",
-   "quando": "2026-11-28T23:06:38+0000",
-   "views": 4,
-   "segundos": 131,
-   "link": "https://www.facebook.com/reel/1109971592040756/"
-  },
-  {
-   "titulo": "Pinhais_ a menor cidade do Paraná em área #ParanaenseNoMapa #Pinhais #Paraná",
-   "quando": "2026-11-28T21:05:57+0000",
-   "views": 3,
-   "segundos": 127,
-   "link": "https://www.facebook.com/reel/1396934265664959/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 19,
-  "fan_count": 19
+  "followers_count": 20,
+  "fan_count": 20
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 179,
-  "media_count": 88
+  "followers_count": 181,
+  "media_count": 90
  }
 }

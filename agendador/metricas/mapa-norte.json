@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-11T18:43:33+00:00",
+ "conferido": "2026-12-11T21:43:46+00:00",
  "reels": [
+  {
+   "id": "18116785637137580",
+   "quando": "2026-12-11T19:24:17+0000",
+   "legenda": "Itaubal: a cidade com mais búfalos que bois #NorteNoMapa #Itaubal #Amapá",
+   "link": "https://www.instagram.com/reel/Dg0eGnUov_Y/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17961685257021769",
    "quando": "2026-12-11T17:38:27+0000",
    "legenda": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #NorteNoMapa #SenaMadureira #Acre",
    "link": "https://www.instagram.com/reel/Dg0SCT5p5pd/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Primeiro, faz Arapoema Tocantins por favor"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18112512089629758",
@@ -401,22 +415,21 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18605569711065926",
-   "quando": "2026-11-28T10:17:56+0000",
-   "legenda": "Novo Alegre: a cidade que nasceu de uma fazenda! #NorteNoMapa #NovoAlegre #Tocantins",
-   "link": "https://www.instagram.com/reel/DgSBSEwhLYc/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Itaubal: a cidade com mais búfalos que bois #Shorts",
+   "quando": "2026-12-11T19:25:52Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/358Mv6TDTH0"
+  },
+  {
    "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #Shorts",
    "quando": "2026-12-11T17:40:03Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eQiyhvKWZBw"
@@ -432,7 +445,7 @@
   {
    "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #Shorts",
    "quando": "2026-12-11T13:58:53Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5JPlR89Xg18"
@@ -448,23 +461,23 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 170,
-   "curtidas": 3,
+   "views": 192,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
   },
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 93,
-   "curtidas": 4,
+   "views": 118,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
   },
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 85,
+   "views": 102,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -472,7 +485,7 @@
   {
    "titulo": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #Shorts",
    "quando": "2026-12-05T22:31:54Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PagcmYxp3jU"
@@ -488,7 +501,7 @@
   {
    "titulo": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #Shorts",
    "quando": "2026-12-05T22:16:57Z",
-   "views": 22,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/OgcXKSt5MaY"
@@ -512,7 +525,7 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 266,
+   "views": 268,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
@@ -536,7 +549,7 @@
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #Shorts",
    "quando": "2026-12-04T23:20:54Z",
-   "views": 16,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cSuSUyPNSK0"
@@ -560,7 +573,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 347,
+   "views": 348,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
@@ -656,7 +669,7 @@
   {
    "titulo": "Barcarena, a cidade do porto de Vila do Conde! #Shorts",
    "quando": "2026-11-29T22:57:16Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UVf6KtZunTs"
@@ -724,17 +737,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Wd7EJ3pZFQE"
-  },
-  {
-   "titulo": "Novo Alegre: a cidade que nasceu de uma fazenda! #Shorts",
-   "quando": "2026-11-28T10:16:20Z",
-   "views": 244,
-   "curtidas": 10,
-   "comentarios": 0,
-   "link": "https://youtu.be/cPcieG35PbI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Itaubal: a cidade com mais búfalos que bois #NorteNoMapa #Itaubal #Amapá",
+   "quando": "2026-12-11T19:24:24+0000",
+   "views": 0,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/3338773502990337/"
+  },
   {
    "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #NorteNoMapa #SenaMadureira #Acre",
    "quando": "2026-12-11T17:39:29+0000",
@@ -1007,13 +1019,6 @@
    "views": 0,
    "segundos": 125,
    "link": "https://www.facebook.com/reel/4700569140218573/"
-  },
-  {
-   "titulo": "São Félix do Tocantins: a cidade do ouro dourado no Jalapão! #NorteNoMapa #SãoFélixDoTocantins #Tocantins",
-   "quando": "2026-11-27T22:31:06+0000",
-   "views": 0,
-   "segundos": 199,
-   "link": "https://www.facebook.com/reel/1451323846605751/"
   }
  ],
  "pagina": {
@@ -1024,6 +1029,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 38,
-  "media_count": 73
+  "media_count": 74
  }
 }

@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-11T18:43:33+00:00",
+ "conferido": "2026-12-11T21:43:46+00:00",
  "reels": [
+  {
+   "id": "18081690902487666",
+   "quando": "2026-12-11T20:25:29+0000",
+   "legenda": "Tupanci do Sul (RS): uma das menores cidades do estado, com mais de 10 milhões de litros de leite por ano #GaúchoNoMapa ",
+   "link": "https://www.instagram.com/reel/Dg0lJKYRT0L/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17971651599210984",
+   "quando": "2026-12-11T19:46:10+0000",
+   "legenda": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da música #GaúchoNoMapa #Harmonia #R",
+   "link": "https://www.instagram.com/reel/Dg0gnqmPKs2/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18118890911171382",
    "quando": "2026-12-11T18:01:10+0000",
    "legenda": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de gado #GaúchoNoMapa #Garruchos #R",
    "link": "https://www.instagram.com/reel/Dg0UoypOE9u/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18118785902134883",
@@ -44,7 +62,7 @@
    "legenda": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de 145 mil galinhas #GaúchoNoMap",
    "link": "https://www.instagram.com/reel/DgzwIv4wPZi/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -53,8 +71,16 @@
    "legenda": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgzgNpzB8mT/",
    "tipo": "REELS",
-   "curtidas": 45,
-   "comentarios": 2
+   "curtidas": 57,
+   "comentarios": 4,
+   "comentarios_top": [
+    "Cachoeirinha",
+    "Ijui-rs",
+    "Boa Vista do Incra",
+    "Crissiumal"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17987100117129463",
@@ -62,7 +88,7 @@
    "legenda": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
    "link": "https://www.instagram.com/reel/DgzbYVZhFyP/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 14,
    "comentarios": 5,
    "comentarios_top": [
     "Mapa",
@@ -129,7 +155,7 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 676,
+   "curtidas": 685,
    "comentarios": 52,
    "comentarios_top": [
     "@sandra_gonsales38 @santialisson_210585 @caren.araujoferreira @marceliamendina @tamarasoares01 @marciamendina",
@@ -326,7 +352,7 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1454,
+   "curtidas": 1460,
    "comentarios": 68,
    "comentarios_top": [
     "Santana do Livramento",
@@ -386,7 +412,7 @@
    "legenda": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
    "link": "https://www.instagram.com/reel/DghJNKlxsXp/",
    "tipo": "REELS",
-   "curtidas": 1524,
+   "curtidas": 1525,
    "comentarios": 112,
    "comentarios_top": [
     "Amo!!! Mas o vídeo foi fraco, Campo Bom tem muita coisa legal e é linda",
@@ -434,7 +460,7 @@
    "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
    "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
    "tipo": "REELS",
-   "curtidas": 825,
+   "curtidas": 826,
    "comentarios": 37,
    "comentarios_top": [
     "Sou de bom jesus faz de bom jesus",
@@ -476,7 +502,7 @@
    "legenda": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
    "link": "https://www.instagram.com/reel/DggVxMQB_Aj/",
    "tipo": "REELS",
-   "curtidas": 124,
+   "curtidas": 125,
    "comentarios": 20,
    "comentarios_top": [
     "Candelária",
@@ -552,40 +578,29 @@
    "tipo": "REELS",
    "curtidas": 13,
    "comentarios": 2
-  },
-  {
-   "id": "18061044818576412",
-   "quando": "2026-12-03T15:52:44+0000",
-   "legenda": "Iraí: água termal a 36 graus e meio #GaúchoNoMapa #Iraí #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgffgtnhBrn/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1
-  },
-  {
-   "id": "18123980707966181",
-   "quando": "2026-12-03T14:32:36+0000",
-   "legenda": "Planalto: daqui nasceu Ametista do Sul #GaúchoNoMapa #Planalto #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgfWaQpNq_i/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Três forquilhas RS vizinha de terra de areia",
-    "Obrigado",
-    "Tavares rs",
-    "Tavares rs",
-    "Soledade rs"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Tupanci do Sul (RS): uma das menores cidades do estado, com mais de 10 milhões de litros d #Shorts",
+   "quando": "2026-12-11T20:27:01Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Xhki_qk-c60"
+  },
+  {
+   "titulo": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da mús #Shorts",
+   "quando": "2026-12-11T19:47:31Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Ac20DpKvWsY"
+  },
+  {
    "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de ga #Shorts",
    "quando": "2026-12-11T18:03:39Z",
-   "views": 0,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UQGdUCHDvjc"
@@ -593,7 +608,7 @@
   {
    "titulo": "Herval (RS): a cidade com mais de 147 toneladas de lã e nome que vem da erva-mate #Shorts",
    "quando": "2026-12-11T17:24:07Z",
-   "views": 0,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Ja34iDlISDI"
@@ -601,8 +616,8 @@
   {
    "titulo": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #Shorts",
    "quando": "2026-12-11T17:05:35Z",
-   "views": 7,
-   "curtidas": 0,
+   "views": 36,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/uSRs9XIM408"
   },
@@ -617,7 +632,7 @@
   {
    "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de #Shorts",
    "quando": "2026-12-11T12:44:44Z",
-   "views": 15,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/ZgvsoMVOID0"
@@ -633,7 +648,7 @@
   {
    "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #Shorts",
    "quando": "2026-12-11T09:37:48Z",
-   "views": 17,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/A7_Y9OBviVM"
@@ -649,7 +664,7 @@
   {
    "titulo": "São Sepé (RS): 150 anos, 98 mil bois e a história de Sepé Tiaraju #Shorts",
    "quando": "2026-12-11T00:16:15Z",
-   "views": 35,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/SIxrikqWiYM"
@@ -657,7 +672,7 @@
   {
    "titulo": "Porto Alegre: rio ou lago? A capital gaúcha no mapa! #GaúchoNoMapa #PortoAlegre",
    "quando": "2026-12-09T21:42:37Z",
-   "views": 247,
+   "views": 248,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/Ipp5f8aDXls"
@@ -793,7 +808,7 @@
   {
    "titulo": "Capão da Canoa (RS): da vila de pescadores à praia cheia #Shorts",
    "quando": "2026-12-04T09:24:18Z",
-   "views": 79,
+   "views": 81,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/cfvfYHYUITM"
@@ -885,25 +900,23 @@
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/Wy2sVzOMePw"
-  },
-  {
-   "titulo": "Iraí: água termal a 36 graus e meio #Shorts",
-   "quando": "2026-12-03T15:50:21Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/6elOpQIBbP4"
-  },
-  {
-   "titulo": "Planalto: daqui nasceu Ametista do Sul #Shorts",
-   "quando": "2026-12-03T14:30:57Z",
-   "views": 97,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/Lk0Kvtz7MQY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Tupanci do Sul (RS): uma das menores cidades do estado, com mais de 10 milhões de litros de leite por ano #GaúchoNoMapa ",
+   "quando": "2026-12-11T20:25:35+0000",
+   "views": 0,
+   "segundos": 132,
+   "link": "https://www.facebook.com/reel/1470226855298084/"
+  },
+  {
+   "titulo": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da música #GaúchoNoMapa #Harmonia #R",
+   "quando": "2026-12-11T19:46:03+0000",
+   "views": 0,
+   "segundos": 140,
+   "link": "https://www.facebook.com/reel/1396261839089864/"
+  },
   {
    "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de gado #GaúchoNoMapa #Garruchos #R",
    "quando": "2026-12-11T18:04:35+0000",
@@ -914,7 +927,7 @@
   {
    "titulo": "Herval (RS): a cidade com mais de 147 toneladas de lã e nome que vem da erva-mate #GaúchoNoMapa #Herval #RioGrandeDoSul",
    "quando": "2026-12-11T17:41:45+0000",
-   "views": 0,
+   "views": 194,
    "segundos": 141,
    "link": "https://www.facebook.com/reel/1915188389787426/"
   },
@@ -928,7 +941,7 @@
   {
    "titulo": "São Borja (RS): arroz de R$ 512 milhões e as missões jesuíticas #GaúchoNoMapa #SãoBorja #RioGrandeDoSul",
    "quando": "2026-12-11T14:51:22+0000",
-   "views": 113,
+   "views": 114,
    "segundos": 135,
    "link": "https://www.facebook.com/reel/1567568028490696/"
   },
@@ -942,14 +955,14 @@
   {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "quando": "2026-12-11T10:23:12+0000",
-   "views": 161,
+   "views": 171,
    "segundos": 138,
    "link": "https://www.facebook.com/reel/1726998985445216/"
   },
   {
    "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
    "quando": "2026-12-11T09:40:46+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1545598647446747/"
   },
@@ -1012,7 +1025,7 @@
   {
    "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #gauchonomapa #caxiasdosul #riograndedosul",
    "quando": "2026-12-05T12:59:44+0000",
-   "views": 219,
+   "views": 220,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1165760272526916/"
   },
@@ -1169,20 +1182,6 @@
    "views": 10,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1505516554834554/"
-  },
-  {
-   "titulo": "Sapucaia do Sul_ zoo reaberto e a 6ª mais densa do RS! #GaúchoNoMapa #SapucaiaDoSul #RioGrandeDoSul",
-   "quando": "2026-11-29T21:21:43+0000",
-   "views": 5,
-   "segundos": 139,
-   "link": "https://www.facebook.com/reel/1741953490689136/"
-  },
-  {
-   "titulo": "Canguçu: a Capital Nacional da Agricultura Familiar #GaúchoNoMapa #Canguçu #RioGrandeDoSul",
-   "quando": "2026-11-29T16:55:41+0000",
-   "views": 6,
-   "segundos": 121,
-   "link": "https://www.facebook.com/reel/1198594032994439/"
   }
  ],
  "pagina": {
@@ -1192,7 +1191,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1763,
-  "media_count": 101
+  "followers_count": 1770,
+  "media_count": 103
  }
 }

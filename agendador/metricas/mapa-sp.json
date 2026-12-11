@@ -1,15 +1,38 @@
 {
- "conferido": "2026-12-11T18:43:33+00:00",
+ "conferido": "2026-12-11T21:43:46+00:00",
  "reels": [
+  {
+   "id": "18118674415845574",
+   "quando": "2026-12-11T20:39:07+0000",
+   "legenda": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #PaulistaNoMapa #Gália #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dg0mrJ0Bwwf/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18067924868670406",
+   "quando": "2026-12-11T19:29:28+0000",
+   "legenda": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópolis #PaulistaNoMapa #TupiPaulis",
+   "link": "https://www.instagram.com/reel/Dg0eve7Bw6C/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18138772810806078",
    "quando": "2026-12-11T17:33:49+0000",
    "legenda": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte correnteza #PaulistaNoMapa #Avanhand",
    "link": "https://www.instagram.com/reel/Dg0RdKNTPoy/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Coloca indiapora"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18122775125051836",
@@ -20,8 +43,8 @@
    "curtidas": 4,
    "comentarios": 2,
    "comentarios_top": [
-    "Descalvado😢",
-    "Nhandeara sp"
+    "Nhandeara sp",
+    "Descalvado😢"
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
@@ -423,27 +446,25 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "17867380764695295",
-   "quando": "2026-11-29T02:27:48+0000",
-   "legenda": "Barueri nasceu como aldeia em 1560 e tem PIB de 71 bilhões #PaulistaNoMapa #Barueri #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgTwPDyBxhj/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18111463436573806",
-   "quando": "2026-11-28T23:51:51+0000",
-   "legenda": "Turiúba tem nome tupi de planta dourada e nasceu entre dois ribeirões #PaulistaNoMapa #Turiúba #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgTeaGEzn9Q/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #Shorts",
+   "quando": "2026-12-11T20:40:35Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/BAdXco1ZR7U"
+  },
+  {
+   "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópol #Shorts",
+   "quando": "2026-12-11T19:31:10Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/s496bK3zPxQ"
+  },
   {
    "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte corren #Shorts",
    "quando": "2026-12-11T17:35:26Z",
@@ -471,15 +492,15 @@
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
    "quando": "2026-12-11T12:59:50Z",
-   "views": 765,
-   "curtidas": 32,
-   "comentarios": 1,
+   "views": 1418,
+   "curtidas": 41,
+   "comentarios": 3,
    "link": "https://youtu.be/BqKDZkQc7oc"
   },
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 551,
+   "views": 624,
    "curtidas": 23,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
@@ -495,8 +516,8 @@
   {
    "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #Shorts",
    "quando": "2026-12-10T18:47:55Z",
-   "views": 361,
-   "curtidas": 4,
+   "views": 368,
+   "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/PilCH5P82_M"
   },
@@ -567,7 +588,7 @@
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 60,
+   "views": 62,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -631,7 +652,7 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 777,
+   "views": 779,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
@@ -747,57 +768,55 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/BoCTPoCRCcE"
-  },
-  {
-   "titulo": "Barueri nasceu como aldeia em 1560 e tem PIB de 71 bilhões #Shorts",
-   "quando": "2026-11-29T02:25:51Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/1kVZJaHmDzU"
-  },
-  {
-   "titulo": "Turiúba tem nome tupi de planta dourada e nasceu entre dois ribeirões #Shorts",
-   "quando": "2026-11-28T23:49:51Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/EOAYpYgnwgw"
   }
  ],
  "facebook": [
   {
+   "titulo": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #PaulistaNoMapa #Gália #SãoPaulo",
+   "quando": "2026-12-11T20:40:13+0000",
+   "views": 1,
+   "segundos": 124,
+   "link": "https://www.facebook.com/reel/4535813579990601/"
+  },
+  {
+   "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópolis #PaulistaNoMapa #TupiPaulis",
+   "quando": "2026-12-11T19:31:26+0000",
+   "views": 116,
+   "segundos": 137,
+   "link": "https://www.facebook.com/reel/1465781255640310/"
+  },
+  {
    "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte correnteza #PaulistaNoMapa #Avanhand",
    "quando": "2026-12-11T17:34:59+0000",
-   "views": 19,
+   "views": 200,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1591907602983662/"
   },
   {
    "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #PaulistaNoMapa #JoséBonifácio #S",
    "quando": "2026-12-11T15:40:46+0000",
-   "views": 177,
+   "views": 204,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1659906932817670/"
   },
   {
    "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório do país #PaulistaNoMapa #SãoJos",
    "quando": "2026-12-11T13:51:22+0000",
-   "views": 182,
+   "views": 198,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/4199652356995076/"
   },
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #PaulistaNoMapa #SãoPaulo #Brasil",
    "quando": "2026-12-11T13:21:47+0000",
-   "views": 177,
+   "views": 189,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/2367073410800685/"
   },
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #PaulistaNoMapa #ÁguasDeSãoPedro #São",
    "quando": "2026-12-11T10:15:04+0000",
-   "views": 224,
+   "views": 225,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/4341640656016586/"
   },
@@ -867,7 +886,7 @@
   {
    "titulo": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #PaulistaNoMapa #Lavínia #SãoPaulo",
    "quando": "2026-12-04T21:25:08+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1546843803937151/"
   },
@@ -986,7 +1005,7 @@
   {
    "titulo": "Franco da Rocha: de parada de tropeiros ao Parque Estadual do Juquery #PaulistaNoMapa #FrancoDaRocha #SãoPaulo",
    "quando": "2026-11-29T14:09:03+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 195,
    "link": "https://www.facebook.com/reel/1616988723063396/"
   },
@@ -1031,30 +1050,16 @@
    "views": 0,
    "segundos": 206,
    "link": "https://www.facebook.com/reel/1606905264455234/"
-  },
-  {
-   "titulo": "Vitória Brasil tem nome de homenagem a pracinhas e vive da laranja #PaulistaNoMapa #VitóriaBrasil #SãoPaulo",
-   "quando": "2026-11-28T15:30:57+0000",
-   "views": 0,
-   "segundos": 208,
-   "link": "https://www.facebook.com/reel/1971829910448712/"
-  },
-  {
-   "titulo": "Santa Salete_ da expedição de 1830 à colonização de 1946 #PaulistaNoMapa #SantaSalete #SãoPaulo",
-   "quando": "2026-11-28T15:25:54+0000",
-   "views": 1,
-   "segundos": 154,
-   "link": "https://www.facebook.com/reel/1698074261904768/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 23,
-  "fan_count": 23
+  "followers_count": 24,
+  "fan_count": 24
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 153,
-  "media_count": 77
+  "followers_count": 155,
+  "media_count": 79
  }
 }
