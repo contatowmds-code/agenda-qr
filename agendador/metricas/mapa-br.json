@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-11T07:35:47+00:00",
+ "conferido": "2026-12-11T10:42:20+00:00",
  "reels": [
+  {
+   "id": "17936061087163732",
+   "quando": "2026-12-11T10:09:30+0000",
+   "legenda": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #BrasilNoMapa #Pirenópolis #Goiás",
+   "link": "https://www.instagram.com/reel/DgzeqNWANmz/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17980335942159842",
    "quando": "2026-12-11T01:54:48+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DgymCmJqrFo/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18153969838566335",
@@ -17,7 +26,7 @@
    "legenda": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #BrasilNoMapa #Paracuru #Ceará",
    "link": "https://www.instagram.com/reel/DgyhWz9RDOu/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -455,18 +464,17 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18114348935629763",
-   "quando": "2026-11-29T09:20:32+0000",
-   "legenda": "Guarulhos: a cidade do maior aeroporto da América Latina faz 466 anos #BrasilNoMapa #Guarulhos #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgUfeBMyyo5/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #Shorts",
+   "quando": "2026-12-11T10:06:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qwjrpc9Chc8"
+  },
   {
    "titulo": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #Shorts",
    "quando": "2026-12-11T01:52:03Z",
@@ -566,7 +574,7 @@
   {
    "titulo": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #Shorts",
    "quando": "2026-12-05T13:46:32Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/h-6rpdbmPiM"
@@ -758,7 +766,7 @@
   {
    "titulo": "São Jerônimo da Serra: a cidade das cachoeiras e cavernas do Paraná #Shorts",
    "quando": "2026-11-29T19:14:33Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/LIqiazYTc_g"
@@ -778,21 +786,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Q4lIdfqSQjc"
-  },
-  {
-   "titulo": "Guarulhos: a cidade do maior aeroporto da América Latina faz 466 anos #Shorts",
-   "quando": "2026-11-29T09:18:28Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/bAp5RBkPato"
   }
  ],
  "facebook": [
   {
+   "titulo": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #BrasilNoMapa #Pirenópolis #Goiás",
+   "quando": "2026-12-11T10:18:35+0000",
+   "views": 0,
+   "segundos": 144,
+   "link": "https://www.facebook.com/reel/2241219916802558/"
+  },
+  {
    "titulo": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #BrasilNoMapa #SantiagoDoSul #SantaCatar",
    "quando": "2026-12-11T02:16:18+0000",
-   "views": 39,
+   "views": 42,
    "segundos": 142,
    "link": "https://www.facebook.com/reel/1202372008886594/"
   },
@@ -820,7 +827,7 @@
   {
    "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
    "quando": "2026-12-10T22:16:31+0000",
-   "views": 207,
+   "views": 210,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1043533821340773/"
   },
@@ -1061,13 +1068,6 @@
    "views": 1,
    "segundos": 201,
    "link": "https://www.facebook.com/reel/1849395102767011/"
-  },
-  {
-   "titulo": "Salvador: a primeira capital do Brasil tem um elevador de 72 metros #BrasilNoMapa #Salvador #Bahia",
-   "quando": "2026-11-27T23:13:56+0000",
-   "views": 0,
-   "segundos": 202,
-   "link": "https://www.facebook.com/reel/1850940762885368/"
   }
  ],
  "pagina": {
@@ -1078,6 +1078,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 90,
-  "media_count": 67
+  "media_count": 68
  }
 }

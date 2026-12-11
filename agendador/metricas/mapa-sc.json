@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-11T07:35:47+00:00",
+ "conferido": "2026-12-11T10:42:20+00:00",
  "reels": [
+  {
+   "id": "18138173776705213",
+   "quando": "2026-12-11T10:37:14+0000",
+   "legenda": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
+   "link": "https://www.instagram.com/reel/DgzhytUKVih/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18135286618967786",
+   "quando": "2026-12-11T09:34:06+0000",
+   "legenda": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #CatarinenseNoMapa #Iraceminha",
+   "link": "https://www.instagram.com/reel/DgzalHKt4lB/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18133131607843186",
    "quando": "2026-12-11T02:09:44+0000",
@@ -9,7 +28,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 3,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Moro na cidade que fica entre Caçador e Videira! Rio das Antas",
     "Mapa e em primeiro 🔥🔥"
@@ -33,7 +51,12 @@
    "link": "https://www.instagram.com/reel/DgyabyPJTW1/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Bnnn"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17942078166408940",
@@ -42,7 +65,12 @@
    "link": "https://www.instagram.com/reel/Dgv4IBKMjtz/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "faz correia pinto mn"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18134599309693700",
@@ -121,7 +149,7 @@
    "legenda": "Ponte Hercílio luz, Floripa #florianopólis",
    "link": "https://www.instagram.com/reel/Dgt67gCxwnn/",
    "tipo": "REELS",
-   "curtidas": 44,
+   "curtidas": 43,
    "comentarios": 3,
    "comentarios_top": [
     "Penha",
@@ -325,7 +353,7 @@
    "legenda": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #CatarinenseNoMapa #Timbo #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgkTqGGuTGv/",
    "tipo": "REELS",
-   "curtidas": 72,
+   "curtidas": 71,
    "comentarios": 8,
    "comentarios_top": [
     "GAROPABA POR FAVORRR",
@@ -410,14 +438,13 @@
    "legenda": "Santa Rosa de Lima (SC): a Capital Nacional das abelhas sem ferrão #SantaRosaDeLima #SantaCatarina #curiosidades",
    "link": "https://www.instagram.com/reel/DghXkyaPLe5/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 3,
    "comentarios": 3,
    "comentarios_top": [
     "Maravilha SC curte aí",
-    "correia pinto",
-    "Angelina pfvr 😢"
+    "correia pinto"
    ],
-   "comentarios_lidos": 3,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -479,52 +506,29 @@
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18121696000791034",
-   "quando": "2026-12-04T02:31:27+0000",
-   "legenda": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #SantaTerezinhaDoProgresso #SantaCatarina #eleição",
-   "link": "https://www.instagram.com/reel/Dggoqcjs1K7/",
-   "tipo": "REELS",
-   "curtidas": 28,
-   "comentarios": 10,
-   "comentarios_top": [
-    "Alfredo wagner",
-    "Florianópolis capital",
-    "Massaranduba",
-    "Minha cidade 🏙️",
-    "A minha família Plata fumo",
-    "Capinzal",
-    "Maracajá SC",
-    "Guaramirim"
-   ],
-   "comentarios_lidos": 8,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18654371788055809",
-   "quando": "2026-12-04T01:17:26+0000",
-   "legenda": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Forquilhinha #SantaCatarina #arroz",
-   "link": "https://www.instagram.com/reel/DgggPIePZWc/",
-   "tipo": "REELS",
-   "curtidas": 23,
-   "comentarios": 6,
-   "comentarios_top": [
-    "Meleiro",
-    "👏🏻👏🏻👏🏻",
-    "👏👏👏nossa Forquilhinha",
-    "Nossa querida e amada Forquilhinha 👏🏻❤️",
-    "Faz de taiópolis"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #Shorts",
+   "quando": "2026-12-11T10:34:27Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/fwuNkqD5EnQ"
+  },
+  {
+   "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #Shorts",
+   "quando": "2026-12-11T09:31:21Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/lyl6KYdNbR4"
+  },
+  {
    "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #Shorts",
    "quando": "2026-12-11T02:07:05Z",
-   "views": 15,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/6-OmPrtWSUo"
@@ -532,15 +536,15 @@
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
    "quando": "2026-12-11T01:01:05Z",
-   "views": 40,
-   "curtidas": 1,
+   "views": 55,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/4YvI9LGvYBQ"
   },
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #Shorts",
    "quando": "2026-12-11T00:10:23Z",
-   "views": 146,
+   "views": 174,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/sseri_0roDw"
@@ -564,7 +568,7 @@
   {
    "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
    "quando": "2026-12-09T17:38:32Z",
-   "views": 1114,
+   "views": 1115,
    "curtidas": 13,
    "comentarios": 6,
    "link": "https://youtu.be/iyFacldKXn0"
@@ -572,7 +576,7 @@
   {
    "titulo": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas  #Shorts",
    "quando": "2026-12-09T12:30:52Z",
-   "views": 843,
+   "views": 850,
    "curtidas": 27,
    "comentarios": 6,
    "link": "https://youtu.be/FpSm3KA6VWo"
@@ -580,7 +584,7 @@
   {
    "titulo": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #Shorts",
    "quando": "2026-12-09T09:31:38Z",
-   "views": 397,
+   "views": 401,
    "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/l-SJYkybwhI"
@@ -588,7 +592,7 @@
   {
    "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "quando": "2026-12-09T07:36:39Z",
-   "views": 967,
+   "views": 968,
    "curtidas": 26,
    "comentarios": 4,
    "link": "https://youtu.be/_naYuXf6A1o"
@@ -824,43 +828,41 @@
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/PF2vS7ZHzTo"
-  },
-  {
-   "titulo": "Arvoredo (SC): indústria vale 49% da riqueza em cidade pequena #Shorts",
-   "quando": "2026-12-03T19:47:11Z",
-   "views": 52,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/bUQjbz2WfeQ"
-  },
-  {
-   "titulo": "Penha (SC): a cidade do Beto Carrero World, aberto em 1991 #Shorts",
-   "quando": "2026-12-03T19:14:39Z",
-   "views": 278,
-   "curtidas": 6,
-   "comentarios": 3,
-   "link": "https://youtu.be/145a3VErFHc"
   }
  ],
  "facebook": [
   {
+   "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
+   "quando": "2026-12-11T10:37:04+0000",
+   "views": 0,
+   "segundos": 144,
+   "link": "https://www.facebook.com/reel/1792848385135541/"
+  },
+  {
+   "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #CatarinenseNoMapa #Iraceminha",
+   "quando": "2026-12-11T09:34:13+0000",
+   "views": 0,
+   "segundos": 127,
+   "link": "https://www.facebook.com/reel/1669352318027216/"
+  },
+  {
    "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #CatarinenseNoMapa #MajorGercino #SantaCatarina",
    "quando": "2026-12-11T02:09:52+0000",
-   "views": 28,
+   "views": 29,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/2976269879416015/"
   },
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #CatarinenseNoMapa #CampoBeloDoSul #SantaCa",
    "quando": "2026-12-11T01:03:43+0000",
-   "views": 188,
+   "views": 189,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1186080813809433/"
   },
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #CatarinenseNoMapa #Ibirama #SantaCatarina",
    "quando": "2026-12-11T00:13:28+0000",
-   "views": 142,
+   "views": 214,
    "segundos": 156,
    "link": "https://www.facebook.com/reel/1917082986095657/"
   },
@@ -1108,30 +1110,16 @@
    "views": 3,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1845056889952005/"
-  },
-  {
-   "titulo": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #SantaTerezinhaDoProgresso #SantaCatarina #eleição",
-   "quando": "2026-12-04T02:31:18+0000",
-   "views": 1,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/2146345146332402/"
-  },
-  {
-   "titulo": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Forquilhinha #SantaCatarina #arroz",
-   "quando": "2026-12-04T01:17:32+0000",
-   "views": 1,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1373258724775432/"
   }
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 42,
-  "fan_count": 42
+  "followers_count": 43,
+  "fan_count": 43
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13619,
-  "media_count": 117
+  "followers_count": 13618,
+  "media_count": 119
  }
 }

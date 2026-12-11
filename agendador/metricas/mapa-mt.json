@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-11T07:35:47+00:00",
+ "conferido": "2026-12-11T10:42:20+00:00",
  "reels": [
+  {
+   "id": "18151654486567410",
+   "quando": "2026-12-11T10:31:03+0000",
+   "legenda": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #MatoGrossoNoMapa #ChapadaDosGuimarães #MatoGrosso",
+   "link": "https://www.instagram.com/reel/DgzhH5ehuK6/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18117385676123152",
+   "quando": "2026-12-11T09:45:58+0000",
+   "legenda": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #MatoGrossoNoMapa #MirassolDOeste #MatoGrosso",
+   "link": "https://www.instagram.com/reel/Dgzb8yQAsPl/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1
+  },
   {
    "id": "18134840383829010",
    "quando": "2026-12-10T23:46:26+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DgyXWvJBcuV/",
    "tipo": "REELS",
    "curtidas": 8,
-   "comentarios": 8,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 8
   },
   {
    "id": "17960321940274123",
@@ -305,7 +323,7 @@
    "legenda": "Colniza (MT): maior que Sergipe e com menos de 1 morador por km² #Colniza #MatoGrosso #curiosidades",
    "link": "https://www.instagram.com/reel/DggD57Ji0IH/",
    "tipo": "REELS",
-   "curtidas": 790,
+   "curtidas": 791,
    "comentarios": 143,
    "comentarios_top": [
     "Aripuana",
@@ -489,7 +507,19 @@
    "link": "https://www.instagram.com/reel/DgR98ZKqSNf/",
    "tipo": "REELS",
    "curtidas": 57,
-   "comentarios": 9
+   "comentarios": 9,
+   "comentarios_top": [
+    "Porto dos gaúchos",
+    "Mirassol D'Oeste",
+    "Nova Bandeirantes",
+    "Poconé",
+    "Primavera do Leste.",
+    "Tapurah",
+    "Faz Acorizal",
+    "Rosario oeste mt"
+   ],
+   "comentarios_lidos": 8,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17974778898193455",
@@ -571,52 +601,38 @@
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18001268072868063",
-   "quando": "2026-11-27T19:01:50+0000",
-   "legenda": "Paranatinga nasceu do diamante e tem balneário com peixe #MatoGrossoNoMapa #Paranatinga #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgQYbexxaUp/",
-   "tipo": "REELS",
-   "curtidas": 26,
-   "comentarios": 8
-  },
-  {
-   "id": "17902044429393879",
-   "quando": "2026-11-27T15:45:36+0000",
-   "legenda": "Colíder nasceu de uma empresa e deu origem a 3 cidades #MatoGrossoNoMapa #Colíder #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgQB_nOCge9/",
-   "tipo": "REELS",
-   "curtidas": 27,
-   "comentarios": 42,
-   "comentarios_top": [
-    "Aeeeeee sou de colider aí que tudooooo",
-    "castanheira",
-    "Mirassol D'Oeste",
-    "Apiacas",
-    "Apiacas",
-    "Faz de São José do Rio Claro",
-    "Entre rios",
-    "Itiquira"
-   ],
-   "comentarios_lidos": 42,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #Shorts",
+   "quando": "2026-12-11T10:28:21Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vhAPHSrAuVk"
+  },
+  {
+   "titulo": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #Shorts",
+   "quando": "2026-12-11T09:43:03Z",
+   "views": 6,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/lvqnmiDOshI"
+  },
+  {
    "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #Shorts",
    "quando": "2026-12-10T23:43:43Z",
-   "views": 239,
-   "curtidas": 9,
-   "comentarios": 3,
+   "views": 516,
+   "curtidas": 26,
+   "comentarios": 4,
    "link": "https://youtu.be/StPnRdMyIl4"
   },
   {
    "titulo": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #Shorts",
    "quando": "2026-12-10T18:42:52Z",
-   "views": 101,
-   "curtidas": 4,
+   "views": 105,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/GY4yLXj3z0A"
   },
@@ -907,36 +923,27 @@
    "curtidas": 45,
    "comentarios": 20,
    "link": "https://youtu.be/pqYrar4Oq2E"
-  },
-  {
-   "titulo": "Ribeirãozinho nasceu do garimpo de ouro e de diamante! #Shorts",
-   "quando": "2026-11-27T12:58:03Z",
-   "views": 17,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/2QPBB5L89nk"
-  },
-  {
-   "titulo": "Querência tem mais de 30 aldeias do Xingu e festa gigante! #Shorts",
-   "quando": "2026-11-27T11:06:32Z",
-   "views": 16,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/PqMz3NeHfUQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #MatoGrossoNoMapa #MirassolDOeste #MatoGrosso",
+   "quando": "2026-12-11T09:46:05+0000",
+   "views": 11,
+   "segundos": 160,
+   "link": "https://www.facebook.com/reel/1902213954332379/"
+  },
+  {
    "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
    "quando": "2026-12-11T00:22:39+0000",
-   "views": 330,
+   "views": 443,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1070509888781496/"
   },
   {
    "titulo": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #MatoGrossoNoMapa #NovaMarilândia #MatoGrosso",
    "quando": "2026-12-10T19:07:30+0000",
-   "views": 113,
+   "views": 129,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1874128277346402/"
   },
@@ -985,7 +992,7 @@
   {
    "titulo": "Boa Esperança do Norte (MT): a cidade mais nova do Brasil #MatoGrossoNoMapa #BoaEsperançaDoNorte #MatoGrosso",
    "quando": "2026-12-04T23:45:13+0000",
-   "views": 2845,
+   "views": 2846,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1141869515126713/"
   },
@@ -1167,7 +1174,7 @@
   {
    "titulo": "Peixoto de Azevedo nasceu do ouro #MatoGrossoNoMapa #PeixotoDeAzevedo #MatoGrosso",
    "quando": "2026-11-27T23:46:28+0000",
-   "views": 26283,
+   "views": 26286,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/948753888174175/"
   },
@@ -1188,7 +1195,7 @@
   {
    "titulo": "Colíder nasceu de uma empresa e deu origem a 3 cidades #MatoGrossoNoMapa #Colíder #MatoGrosso",
    "quando": "2026-11-27T15:44:19+0000",
-   "views": 16865,
+   "views": 16868,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1844788559900871/"
   },
@@ -1198,23 +1205,16 @@
    "views": 14,
    "segundos": 200,
    "link": "https://www.facebook.com/reel/2304806240092193/"
-  },
-  {
-   "titulo": "Querência tem mais de 30 aldeias do Xingu e festa gigante! #MatoGrossoNoMapa #Querência #MatoGrosso",
-   "quando": "2026-11-27T11:09:30+0000",
-   "views": 17,
-   "segundos": 207,
-   "link": "https://www.facebook.com/reel/988489320611024/"
   }
  ],
  "pagina": {
   "name": "Mato Grosso No Mapa",
-  "followers_count": 1088,
-  "fan_count": 1088
+  "followers_count": 1089,
+  "fan_count": 1089
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
   "followers_count": 3040,
-  "media_count": 71
+  "media_count": 73
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-11T07:35:47+00:00",
+ "conferido": "2026-12-11T10:42:20+00:00",
  "reels": [
+  {
+   "id": "18224417416358656",
+   "quando": "2026-12-11T10:12:49+0000",
+   "legenda": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #NorteNoMapa #SantaRosaDoPurus #Acre",
+   "link": "https://www.instagram.com/reel/DgzfCT4N7uF/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18475075351189407",
    "quando": "2026-12-11T01:25:47+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Rorainopolis"
    ],
@@ -401,30 +410,29 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18226714195342552",
-   "quando": "2026-11-27T21:03:47+0000",
-   "legenda": "Manaus tem o primeiro patrimônio cultural do Norte #NorteNoMapa #Manaus #Amazonas",
-   "link": "https://www.instagram.com/reel/DgQmeUqyfd1/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
+   "quando": "2026-12-11T10:14:29Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gSly2fXJCXM"
+  },
+  {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 37,
-   "curtidas": 2,
+   "views": 42,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
   },
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -724,17 +732,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Kq6hfS-qwzM"
-  },
-  {
-   "titulo": "Manaus tem o primeiro patrimônio cultural do Norte #NorteNoMapa #Manaus #Amazonas",
-   "quando": "2026-11-27T21:00:06Z",
-   "views": 1238,
-   "curtidas": 38,
-   "comentarios": 17,
-   "link": "https://youtu.be/mXIPwHxXbZY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #NorteNoMapa #SantaRosaDoPurus #Acre",
+   "quando": "2026-12-11T10:12:56+0000",
+   "views": 0,
+   "segundos": 129,
+   "link": "https://www.facebook.com/reel/1475271604729820/"
+  },
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #NorteNoMapa #Amajari #Roraima",
    "quando": "2026-12-11T01:48:17+0000",
@@ -1007,13 +1014,6 @@
    "views": 0,
    "segundos": 234,
    "link": "https://www.facebook.com/reel/1021750153609948/"
-  },
-  {
-   "titulo": "Oliveira de Fátima é a menor cidade do Tocantins #NorteNoMapa #OliveiraDeFátima #Tocantins",
-   "quando": "2026-11-27T15:59:12+0000",
-   "views": 0,
-   "segundos": 140,
-   "link": "https://www.facebook.com/reel/1010981228136226/"
   }
  ],
  "pagina": {
@@ -1024,6 +1024,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 68
+  "media_count": 69
  }
 }

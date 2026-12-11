@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-11T07:35:47+00:00",
+ "conferido": "2026-12-11T10:42:20+00:00",
  "reels": [
+  {
+   "id": "18078706052772394",
+   "quando": "2026-12-11T10:23:06+0000",
+   "legenda": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DgzgNpzB8mT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17987100117129463",
+   "quando": "2026-12-11T09:40:40+0000",
+   "legenda": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
+   "link": "https://www.instagram.com/reel/DgzbYVZhFyP/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17897729652653873",
    "quando": "2026-12-11T01:30:21+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DgyjPtYBDcp/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18027763007712633",
@@ -58,7 +76,7 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 638,
+   "curtidas": 642,
    "comentarios": 52,
    "comentarios_top": [
     "@sandra_gonsales38 @santialisson_210585 @caren.araujoferreira @marceliamendina @tamarasoares01 @marciamendina",
@@ -171,7 +189,7 @@
    "legenda": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #gauchonomapa #pelotas #riograndedos",
    "link": "https://www.instagram.com/reel/Dgj-Om8Bvrq/",
    "tipo": "REELS",
-   "curtidas": 341,
+   "curtidas": 343,
    "comentarios": 69,
    "comentarios_top": [
     "ficou faltando informação aí! dentro de pelotas tem o municipio Arroio do Padre, que é enclave. Também faltou dizer os municípios que fazem limite com Turuçu e Sao lourenço do sul.",
@@ -262,7 +280,7 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1437,
+   "curtidas": 1441,
    "comentarios": 68,
    "comentarios_top": [
     "Santana do Livramento",
@@ -560,31 +578,29 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 2
-  },
-  {
-   "id": "18653426500029527",
-   "quando": "2026-11-29T21:22:27+0000",
-   "legenda": "Sapucaia do Sul_ zoo reaberto e a 6ª mais densa do RS! #GaúchoNoMapa #SapucaiaDoSul #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgVyMfICJgQ/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 2
-  },
-  {
-   "id": "17914863414481145",
-   "quando": "2026-11-29T16:53:58+0000",
-   "legenda": "Canguçu: a Capital Nacional da Agricultura Familiar #GaúchoNoMapa #Canguçu #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgVTQyAhwFX/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #Shorts",
+   "quando": "2026-12-11T10:20:26Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/HqgAPPRIxnU"
+  },
+  {
+   "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #Shorts",
+   "quando": "2026-12-11T09:37:48Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/A7_Y9OBviVM"
+  },
+  {
    "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #Shorts",
    "quando": "2026-12-11T01:27:35Z",
-   "views": 16,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b12ZByVYIUM"
@@ -592,7 +608,7 @@
   {
    "titulo": "São Sepé (RS): 150 anos, 98 mil bois e a história de Sepé Tiaraju #Shorts",
    "quando": "2026-12-11T00:16:15Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/SIxrikqWiYM"
@@ -712,7 +728,7 @@
   {
    "titulo": "Santa Maria (RS): aqui foi achado um dos dinossauros mais antigos do mundo! #Shorts",
    "quando": "2026-12-04T09:33:44Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/eP0_2khT3Zk"
@@ -884,25 +900,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Q8r6AVHs6m0"
-  },
-  {
-   "titulo": "André da Rocha, a menor cidade do RS, ganha ponte nova! #GaúchoNoMapa #AndréDaRocha #RioGrandeDoSul",
-   "quando": "2026-11-29T21:00:36Z",
-   "views": 61,
-   "curtidas": 0,
-   "comentarios": 3,
-   "link": "https://youtu.be/6JXkP2jKAWY"
-  },
-  {
-   "titulo": "Canguçu: a Capital Nacional da Agricultura Familiar #Shorts",
-   "quando": "2026-11-29T16:51:06Z",
-   "views": 55,
-   "curtidas": 3,
-   "comentarios": 4,
-   "link": "https://youtu.be/QmFZme0eu8g"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
+   "quando": "2026-12-11T10:23:12+0000",
+   "views": 5,
+   "segundos": 138,
+   "link": "https://www.facebook.com/reel/1726998985445216/"
+  },
+  {
+   "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
+   "quando": "2026-12-11T09:40:46+0000",
+   "views": 0,
+   "segundos": 132,
+   "link": "https://www.facebook.com/reel/1545598647446747/"
+  },
   {
    "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #GaúchoNoMapa #Ilópolis #RioGrandeDoSul",
    "quando": "2026-12-11T01:48:59+0000",
@@ -1168,20 +1182,6 @@
    "views": 1,
    "segundos": 204,
    "link": "https://www.facebook.com/reel/1027395543747655/"
-  },
-  {
-   "titulo": "Coqueiro Baixo, a cidade mais envelhecida do Brasil! #GaúchoNoMapa #CoqueiroBaixo #RioGrandeDoSul",
-   "quando": "2026-11-28T23:18:36+0000",
-   "views": 6,
-   "segundos": 155,
-   "link": "https://www.facebook.com/reel/1466132685706834/"
-  },
-  {
-   "titulo": "Porto Alegre: lago, mercado de 1869 e a Redenção #GaúchoNoMapa #PortoAlegre #RioGrandeDoSul",
-   "quando": "2026-11-28T22:52:19+0000",
-   "views": 1,
-   "segundos": 115,
-   "link": "https://www.facebook.com/reel/1152098583850798/"
   }
  ],
  "pagina": {
@@ -1191,7 +1191,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1734,
-  "media_count": 94
+  "followers_count": 1737,
+  "media_count": 96
  }
 }

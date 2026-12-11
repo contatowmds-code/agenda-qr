@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-11T07:35:47+00:00",
+ "conferido": "2026-12-11T10:42:20+00:00",
  "reels": [
+  {
+   "id": "17938272933411787",
+   "quando": "2026-12-11T09:51:47+0000",
+   "legenda": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Lagamar #MinasGerais #MineiroNoMapa",
+   "link": "https://www.instagram.com/reel/DgzcnMcK9Xl/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18127984819936269",
    "quando": "2026-12-11T00:32:37+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dgycn-thRY8/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18112499786253181",
@@ -531,24 +540,23 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "18091730585284835",
-   "quando": "2026-11-28T07:53:25+0000",
-   "legenda": "Tapiraí já se chamou Perdição e 93% da lavoura é café #MineiroNoMapa #Tapiraí #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgRwtf5J-Gt/",
-   "tipo": "REELS",
-   "curtidas": 9,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
+   "quando": "2026-12-11T09:49:01Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/fcf7-u2SvvM"
+  },
+  {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 22,
-   "curtidas": 2,
-   "comentarios": 1,
+   "views": 68,
+   "curtidas": 3,
+   "comentarios": 3,
    "link": "https://youtu.be/R-HG45qPeG8"
   },
   {
@@ -854,17 +862,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/j6wPERBPyBg"
-  },
-  {
-   "titulo": "Tapiraí já se chamou Perdição e 93% da lavoura é café #Shorts",
-   "quando": "2026-11-28T07:51:30Z",
-   "views": 6,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/k6fdIPzF9ts"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Lagamar #MinasGerais #MineiroNoMapa",
+   "quando": "2026-12-11T09:51:56+0000",
+   "views": 2,
+   "segundos": 144,
+   "link": "https://www.facebook.com/reel/1497973549099745/"
+  },
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Jaboticatubas #MinasGerais #Cipo",
    "quando": "2026-12-11T00:57:53+0000",
@@ -1137,13 +1144,6 @@
    "views": 0,
    "segundos": 241,
    "link": "https://www.facebook.com/reel/2405693626921450/"
-  },
-  {
-   "titulo": "Pedras e cachoeiras de Antônio Prado de Minas #MineiroNoMapa #AntonioPradoDeMinas #MinasGerais",
-   "quando": "2026-11-27T19:36:09+0000",
-   "views": 0,
-   "segundos": 211,
-   "link": "https://www.facebook.com/reel/1494167919263743/"
   }
  ],
  "pagina": {
@@ -1154,6 +1154,6 @@
  "instagram_conta": {
   "username": "mineironomapa",
   "followers_count": 2996,
-  "media_count": 77
+  "media_count": 78
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-11T07:35:47+00:00",
+ "conferido": "2026-12-11T10:42:20+00:00",
  "reels": [
+  {
+   "id": "18131271032491867",
+   "quando": "2026-12-11T09:58:25+0000",
+   "legenda": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
+   "link": "https://www.instagram.com/reel/DgzdVI0CRmx/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18157670110543542",
    "quando": "2026-12-11T02:00:30+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dgymt4KCYK9/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18040666157909449",
@@ -221,7 +230,12 @@
    "link": "https://www.instagram.com/reel/DggeYENs425/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "União da Vitória"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18050199698833529",
@@ -476,28 +490,21 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18097727297172801",
-   "quando": "2026-11-28T13:59:18+0000",
-   "legenda": "Marilândia do Sul tem um castelo escondido na mata! #ParanaenseNoMapa #MarilândiaDoSul #Paraná",
-   "link": "https://www.instagram.com/reel/DgSaizzg7rJ/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Andirá",
-    "Andirá"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
+   "quando": "2026-12-11T09:54:33Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/jQm_zMAwlJg"
+  },
+  {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #Shorts",
    "quando": "2026-12-11T01:58:11Z",
-   "views": 38,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/MhJ8SQq3aOw"
@@ -805,21 +812,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/IkwmZxQyhxs"
-  },
-  {
-   "titulo": "Marilândia do Sul tem um castelo escondido na mata! #Shorts",
-   "quando": "2026-11-28T13:56:39Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/iVYzFrB-Duk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
+   "quando": "2026-12-11T09:58:15+0000",
+   "views": 0,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/3618533421653056/"
+  },
+  {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
    "quando": "2026-12-11T02:00:35+0000",
-   "views": 151,
+   "views": 198,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/2441538253321450/"
   },
@@ -1088,13 +1094,6 @@
    "views": 202,
    "segundos": 125,
    "link": "https://www.facebook.com/reel/1148562691241854/"
-  },
-  {
-   "titulo": "Marilândia do Sul tem um castelo escondido na mata! #ParanaenseNoMapa #MarilândiaDoSul #Paraná",
-   "quando": "2026-11-28T14:01:28+0000",
-   "views": 2,
-   "segundos": 206,
-   "link": "https://www.facebook.com/reel/1560861196092625/"
   }
  ],
  "pagina": {
@@ -1104,7 +1103,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 173,
-  "media_count": 85
+  "followers_count": 172,
+  "media_count": 86
  }
 }
