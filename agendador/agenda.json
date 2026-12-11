@@ -1910,5 +1910,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3550308-v2.mp4",
   "gh_asset": 863958513,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3151800-v2 Poços de Caldas (MG): a cidade das águas ",
+  "arquivo": "videos/mapa-mg-3151800-v2.mp4",
+  "legenda": "Poços de Caldas (MG): a cidade das águas quentes #PocosdeCaldas #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T15:39:00-03:00",
+  "drive_id": "1RsLNIqzj-ofFJnJR_KUGRjpH4-LjcJ82",
+  "tamanho": 224173809,
+  "ia": true,
+  "sha256": "8e35a5a00d8eff66d0e52d4592c51e62ab0d5d477f8515d62ddfc9395580a066"
  }
 ]
