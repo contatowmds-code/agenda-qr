@@ -2242,6 +2242,9 @@
   "drive_id": "1xCcLCdcNSE2AhHq_74xxtN26Kgt05aS_",
   "tamanho": 152382229,
   "ia": true,
-  "sha256": "907cdea7b85ee868eaabd2050cc4c6ce724ecb7af5f54a794c0e0d77cbc6adb4"
+  "sha256": "907cdea7b85ee868eaabd2050cc4c6ce724ecb7af5f54a794c0e0d77cbc6adb4",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4215695-v2.mp4",
+  "gh_asset": 866625380,
+  "drive_apagado": true
  }
 ]
