@@ -1726,6 +1726,9 @@
   "drive_id": "1GKjF6G8mAdJkvwrpJBvLmqxE8O5KQEWx",
   "tamanho": 442153066,
   "ia": true,
-  "sha256": "90d8b0220cba8d27de7d501023d15e3e4bebf28485fdd9499a544bc12bf28ab4"
+  "sha256": "90d8b0220cba8d27de7d501023d15e3e4bebf28485fdd9499a544bc12bf28ab4",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3550308-v3.mp4",
+  "gh_asset": 863721124,
+  "drive_apagado": true
  }
 ]
