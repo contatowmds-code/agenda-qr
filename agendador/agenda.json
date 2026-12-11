@@ -2250,7 +2250,10 @@
   "drive_id": "1e9tMfnsr3trF5NUiWHIkZAJ5me-30rFT",
   "tamanho": 320919327,
   "ia": true,
-  "sha256": "55b0666e6167a8f224014d28da5a47ae59d7953ed297dc64a00bc3e2560cc7c1"
+  "sha256": "55b0666e6167a8f224014d28da5a47ae59d7953ed297dc64a00bc3e2560cc7c1",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5106455.mp4",
+  "gh_asset": 865452615,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3549904-v2 São José dos Campos (SP): a cidade que já",
