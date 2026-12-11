@@ -1486,7 +1486,10 @@
   "drive_id": "1WOtU-Mkbb9RZlbgOFd-NLXVF8v7j9Awa",
   "tamanho": 383524880,
   "ia": true,
-  "sha256": "bf81e6e6d437b48a0acae88fd48e7efc25f76c176170bafb0951020683c5583d"
+  "sha256": "bf81e6e6d437b48a0acae88fd48e7efc25f76c176170bafb0951020683c5583d",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-5217302.mp4",
+  "gh_asset": 863378861,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1200435 Santa Rosa do Purus: a menor cidade do Ac",
