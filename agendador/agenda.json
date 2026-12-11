@@ -1520,6 +1520,9 @@
   "drive_id": "1IY4tYsQOFFMCa12bw3VdBLa83ktmID4T",
   "tamanho": 293042364,
   "ia": true,
-  "sha256": "6dc116d6c44bbbdfdab1fbea3c1ff8b4da98e33dc46ba0d49663be9f68c0434c"
+  "sha256": "6dc116d6c44bbbdfdab1fbea3c1ff8b4da98e33dc46ba0d49663be9f68c0434c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1400027.mp4",
+  "gh_asset": 863139680,
+  "drive_apagado": true
  }
 ]
