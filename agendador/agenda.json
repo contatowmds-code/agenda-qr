@@ -2595,5 +2595,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4211058.mp4",
   "gh_asset": 867756902,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3106804-v2 Bias Fortes (MG): já se chamou Quilombo e",
+  "arquivo": "videos/mapa-mg-3106804-v2.mp4",
+  "legenda": "Bias Fortes (MG): já se chamou Quilombo e União #MineiroNoMapa #BiasFortes #MinasGerais",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T21:19:00-03:00",
+  "drive_id": "1u53ZACiJN7ad-e5pRhgfbcX6S_9_yKwW",
+  "tamanho": 294754726,
+  "ia": true,
+  "sha256": "9cbd2115e017939793fee73ecf5bdb492e8d4b81b1f707200dbabaa16aded450"
  }
 ]
