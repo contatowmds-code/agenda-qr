@@ -2260,5 +2260,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3504404.mp4",
   "gh_asset": 865811437,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5103353-v2 Confresa (MT): a cidade que nasceu de um ",
+  "arquivo": "videos/mapa-mt-5103353-v2.mp4",
+  "legenda": "Confresa (MT): a cidade que nasceu de um projeto no papel #MatoGrossoNoMapa #Confresa #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T12:52:00-03:00",
+  "drive_id": "1RHaDBePPKtTU34giXSg1SieeEKO7OTNw",
+  "tamanho": 292600653,
+  "ia": true,
+  "sha256": "d038ca42602785a17888ebddff395d760fb770826225eca0172b37a1c453ca83"
  }
 ]
