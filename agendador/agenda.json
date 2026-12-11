@@ -1490,5 +1490,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1100205-v2.mp4",
   "gh_asset": 862898942,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4206900 Ibirama (SC): nasceu de uma empresa alemã em",
+  "arquivo": "videos/mapa-sc-4206900.mp4",
+  "legenda": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #CatarinenseNoMapa #Ibirama #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T21:05:00-03:00",
+  "drive_id": "1C2y3SdQoEJgDuJ3jTQYa3XEnyN0ISi3x",
+  "tamanho": 229126013,
+  "ia": true,
+  "sha256": "d605573ca08268d590ec2da04a4a57b1d7d8f5a350b8395f098a31e9a32aff98"
  }
 ]
