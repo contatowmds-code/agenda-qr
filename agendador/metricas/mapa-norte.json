@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-11T02:05:30+00:00",
+ "conferido": "2026-12-11T05:06:03+00:00",
  "reels": [
   {
    "id": "18475075351189407",
@@ -7,9 +7,14 @@
    "legenda": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #NorteNoMapa #Amajari #Roraima",
    "link": "https://www.instagram.com/reel/DgyiuPuSddi/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Rorainopolis"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17918771907287896",
@@ -411,17 +416,17 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 28,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
   },
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 16,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 28,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/SfhoYd_aTNM"
   },
   {
@@ -611,7 +616,7 @@
   {
    "titulo": "Barcarena, a cidade do porto de Vila do Conde! #Shorts",
    "quando": "2026-11-29T22:57:16Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UVf6KtZunTs"
@@ -675,7 +680,7 @@
   {
    "titulo": "Araguaína: a cidade que já se chamou Livra-nos Deus! #Shorts",
    "quando": "2026-11-28T14:04:35Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Wd7EJ3pZFQE"
@@ -733,7 +738,7 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #NorteNoMapa #Amajari #Roraima",
    "quando": "2026-12-11T01:48:17+0000",
-   "views": 0,
+   "views": 282,
    "segundos": 125,
    "link": "https://www.facebook.com/reel/2256193988634002/"
   },

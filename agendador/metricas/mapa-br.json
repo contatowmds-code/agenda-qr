@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-11T02:05:30+00:00",
+ "conferido": "2026-12-11T05:06:03+00:00",
  "reels": [
   {
    "id": "17980335942159842",
@@ -7,7 +7,7 @@
    "legenda": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #BrasilNoMapa #SantiagoDoSul #SantaCatar",
    "link": "https://www.instagram.com/reel/DgymCmJqrFo/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -510,7 +510,7 @@
   {
    "titulo": "Pindoba (AL): a menor das 102 cidades de Alagoas #Shorts",
    "quando": "2026-12-05T13:51:10Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RIGVWXobdmI"
@@ -646,7 +646,7 @@
   {
    "titulo": "Grupiara, Minas Gerais: a cidade do diamante #Shorts",
    "quando": "2026-12-04T13:02:49Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/u5iNMHQrAlQ"
@@ -790,6 +790,13 @@
  ],
  "facebook": [
   {
+   "titulo": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #BrasilNoMapa #SantiagoDoSul #SantaCatar",
+   "quando": "2026-12-11T02:16:18+0000",
+   "views": 20,
+   "segundos": 142,
+   "link": "https://www.facebook.com/reel/1202372008886594/"
+  },
+  {
    "titulo": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #BrasilNoMapa #Paracuru #Ceará",
    "quando": "2026-12-11T01:37:17+0000",
    "views": 0,
@@ -799,21 +806,21 @@
   {
    "titulo": "Guajará (AM): maior que o Distrito Federal e com só 14 mil moradores #BrasilNoMapa #Guajará #Amazonas",
    "quando": "2026-12-11T00:57:11+0000",
-   "views": 1,
+   "views": 20,
    "segundos": 135,
    "link": "https://www.facebook.com/reel/1940229216958954/"
   },
   {
    "titulo": "Macuco (RJ): o município com menos gente do estado #BrasilNoMapa #Macuco #RiodeJaneiro",
    "quando": "2026-12-11T00:22:04+0000",
-   "views": 7,
+   "views": 19,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1511944234134098/"
   },
   {
    "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
    "quando": "2026-12-10T22:16:31+0000",
-   "views": 175,
+   "views": 207,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1043533821340773/"
   },
@@ -1061,13 +1068,6 @@
    "views": 0,
    "segundos": 202,
    "link": "https://www.facebook.com/reel/1850940762885368/"
-  },
-  {
-   "titulo": "Porto Alegre: a capital que se levantou depois da água #BrasilNoMapa #PortoAlegre #RioGrandeDoSul",
-   "quando": "2026-11-27T16:32:13+0000",
-   "views": 0,
-   "segundos": 214,
-   "link": "https://www.facebook.com/reel/1788778382228293/"
   }
  ],
  "pagina": {

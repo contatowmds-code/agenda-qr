@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-11T02:05:30+00:00",
+ "conferido": "2026-12-11T05:06:03+00:00",
  "reels": [
   {
    "id": "18127984819936269",
@@ -7,7 +7,7 @@
    "legenda": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Jaboticatubas #MinasGerais #Cipo",
    "link": "https://www.instagram.com/reel/Dgycn-thRY8/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -245,8 +245,8 @@
    "legenda": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Ubá #MinasGerais #Mineiro",
    "link": "https://www.instagram.com/reel/DghTgqAs08K/",
    "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
+   "curtidas": 9,
+   "comentarios": 1
   },
   {
    "id": "17961075261278379",
@@ -276,8 +276,8 @@
    "comentarios": 32,
    "comentarios_top": [
     "Eu moro em fabriciano",
-    "Minha cidade kk",
     "Ipatinga",
+    "Minha cidade kk",
     "Eu morava em fabriciano",
     "Cara Fabriciano e amaldiçoado não se destaca em nada isso e incrível kkkkkkkkkkkkkkk",
     "Belo oriente",
@@ -546,15 +546,15 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 8,
-   "curtidas": 1,
+   "views": 16,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/R-HG45qPeG8"
   },
   {
    "titulo": "Sarzedo (MG): 63% das lavouras são só de chuchu #Shorts",
    "quando": "2026-12-05T23:32:01Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 3,
    "comentarios": 5,
    "link": "https://youtu.be/kxvG-MKrPhw"
@@ -562,7 +562,7 @@
   {
    "titulo": "Montes Claros (MG): a cidade nascida de um arraial de formigas #Shorts",
    "quando": "2026-12-05T21:31:14Z",
-   "views": 751,
+   "views": 752,
    "curtidas": 23,
    "comentarios": 4,
    "link": "https://youtu.be/AGKHRm68frQ"
@@ -578,7 +578,7 @@
   {
    "titulo": "Belo Oriente (MG): a fábrica que fez a cidade crescer #Shorts",
    "quando": "2026-12-05T15:02:03Z",
-   "views": 381,
+   "views": 383,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/MiIlSYULElo"
@@ -586,7 +586,7 @@
   {
    "titulo": "Baldim (MG): fábrica com 93 teares movidos a água #Shorts",
    "quando": "2026-12-05T12:30:55Z",
-   "views": 484,
+   "views": 486,
    "curtidas": 16,
    "comentarios": 6,
    "link": "https://youtu.be/crT3NX4GXpw"
@@ -618,7 +618,7 @@
   {
    "titulo": "Delfinópolis (MG): mais de 150 cachoeiras #Shorts",
    "quando": "2026-12-05T01:37:03Z",
-   "views": 322,
+   "views": 323,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/CDyRHoYXTs4"
@@ -658,7 +658,7 @@
   {
    "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Shorts",
    "quando": "2026-12-04T19:11:20Z",
-   "views": 289,
+   "views": 290,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/h901jPeuBQE"
@@ -682,7 +682,7 @@
   {
    "titulo": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Shorts",
    "quando": "2026-12-04T09:14:13Z",
-   "views": 257,
+   "views": 259,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/1HKsiPaQvCA"
@@ -746,7 +746,7 @@
   {
    "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
    "quando": "2026-12-03T21:32:56Z",
-   "views": 1168,
+   "views": 1170,
    "curtidas": 23,
    "comentarios": 9,
    "link": "https://youtu.be/SkS2k2PV-cM"
@@ -868,7 +868,7 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Jaboticatubas #MinasGerais #Cipo",
    "quando": "2026-12-11T00:57:53+0000",
-   "views": 1,
+   "views": 31,
    "segundos": 142,
    "link": "https://www.facebook.com/reel/1769029654191978/"
   },
@@ -1153,7 +1153,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 2991,
+  "followers_count": 2994,
   "media_count": 77
  }
 }

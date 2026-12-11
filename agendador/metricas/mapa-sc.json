@@ -1,6 +1,22 @@
 {
- "conferido": "2026-12-11T02:05:30+00:00",
+ "conferido": "2026-12-11T05:06:03+00:00",
  "reels": [
+  {
+   "id": "18133131607843186",
+   "quando": "2026-12-11T02:09:44+0000",
+   "legenda": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #CatarinenseNoMapa #MajorGercino #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DgynvZds5dr/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 3,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Moro na cidade que fica entre Caçador e Videira! Rio das Antas",
+    "Mapa e em primeiro 🔥🔥"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 1
+  },
   {
    "id": "18138263782742966",
    "quando": "2026-12-11T01:03:36+0000",
@@ -8,8 +24,7 @@
    "link": "https://www.instagram.com/reel/DgygLYFJ5wG/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18359473513269273",
@@ -18,12 +33,7 @@
    "link": "https://www.instagram.com/reel/DgyabyPJTW1/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Bnnn"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17942078166408940",
@@ -47,10 +57,10 @@
     "Capinzal",
     "Luzerna",
     "Rio do sul",
+    "Blumenau",
+    "Blumenau",
     "José Boiteux",
-    "Penha",
-    "itajai",
-    "Blumenau"
+    "Penha"
    ],
    "comentarios_lidos": 9,
    "mapa_nos_comentarios": 0
@@ -233,8 +243,8 @@
    "curtidas": 8,
    "comentarios": 2,
    "comentarios_top": [
-    "faz correia pinto",
-    "Sou da Bahia mais vir pra SC Joinville 😁"
+    "Sou da Bahia mais vir pra SC Joinville 😁",
+    "faz correia pinto"
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
@@ -508,22 +518,21 @@
    ],
    "comentarios_lidos": 5,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18094778000258149",
-   "quando": "2026-12-04T00:52:52+0000",
-   "legenda": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Paial #SantaCatarina #agro",
-   "link": "https://www.instagram.com/reel/DggdaP5BC0J/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #Shorts",
+   "quando": "2026-12-11T02:07:05Z",
+   "views": 13,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/6-OmPrtWSUo"
+  },
+  {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
    "quando": "2026-12-11T01:01:05Z",
-   "views": 8,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4YvI9LGvYBQ"
@@ -531,15 +540,15 @@
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #Shorts",
    "quando": "2026-12-11T00:10:23Z",
-   "views": 80,
-   "curtidas": 6,
+   "views": 146,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/sseri_0roDw"
   },
   {
    "titulo": "Ponte Joinville atravessa 160 metros sem nenhum pilar! #joinville #pontejoinville #catarinensenomapa",
    "quando": "2026-12-10T00:37:28Z",
-   "views": 1103,
+   "views": 1112,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/QP88J0PSv2o"
@@ -547,7 +556,7 @@
   {
    "titulo": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
    "quando": "2026-12-09T17:45:07Z",
-   "views": 1015,
+   "views": 1024,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/Czu11DXZrWY"
@@ -555,7 +564,7 @@
   {
    "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
    "quando": "2026-12-09T17:38:32Z",
-   "views": 1109,
+   "views": 1113,
    "curtidas": 13,
    "comentarios": 6,
    "link": "https://youtu.be/iyFacldKXn0"
@@ -563,23 +572,23 @@
   {
    "titulo": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas  #Shorts",
    "quando": "2026-12-09T12:30:52Z",
-   "views": 817,
-   "curtidas": 26,
+   "views": 843,
+   "curtidas": 27,
    "comentarios": 6,
    "link": "https://youtu.be/FpSm3KA6VWo"
   },
   {
    "titulo": "Joinville — A maior cidade e maior economia de Santa Catarina (Ep. 03/295) #Shorts",
    "quando": "2026-12-09T09:31:38Z",
-   "views": 372,
-   "curtidas": 10,
+   "views": 397,
+   "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/l-SJYkybwhI"
   },
   {
    "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "quando": "2026-12-09T07:36:39Z",
-   "views": 961,
+   "views": 966,
    "curtidas": 26,
    "comentarios": 4,
    "link": "https://youtu.be/_naYuXf6A1o"
@@ -587,7 +596,7 @@
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:28:10Z",
-   "views": 476,
+   "views": 502,
    "curtidas": 9,
    "comentarios": 4,
    "link": "https://youtu.be/JRvK1OUQ8XI"
@@ -595,7 +604,7 @@
   {
    "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:11:56Z",
-   "views": 1021,
+   "views": 1025,
    "curtidas": 23,
    "comentarios": 7,
    "link": "https://youtu.be/yjJMWKJrhxw"
@@ -603,15 +612,15 @@
   {
    "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:03:13Z",
-   "views": 311,
+   "views": 336,
    "curtidas": 14,
-   "comentarios": 6,
+   "comentarios": 7,
    "link": "https://youtu.be/s9alA3FG_Ew"
   },
   {
    "titulo": "Como construir um prédio? #predio #arranhacéu",
    "quando": "2026-12-08T18:46:47Z",
-   "views": 1002,
+   "views": 1005,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/UL-dUmJlJBI"
@@ -627,7 +636,7 @@
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:49:49Z",
-   "views": 1217,
+   "views": 1218,
    "curtidas": 29,
    "comentarios": 0,
    "link": "https://youtu.be/0jUb8PsHlb0"
@@ -651,7 +660,7 @@
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 223,
+   "views": 226,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/xs0uWLbWsR8"
@@ -811,7 +820,7 @@
   {
    "titulo": "Porto União (SC): trem divide a cidade do Paraná desde 1916 #Shorts",
    "quando": "2026-12-03T20:17:23Z",
-   "views": 61,
+   "views": 62,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/PF2vS7ZHzTo"
@@ -831,35 +840,34 @@
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/145a3VErFHc"
-  },
-  {
-   "titulo": "Brunópolis (SC): só 7 pessoas por km² e soja em 65% da lavoura #Shorts",
-   "quando": "2026-12-03T18:44:14Z",
-   "views": 116,
-   "curtidas": 6,
-   "comentarios": 0,
-   "link": "https://youtu.be/grPyzpJwhcs"
   }
  ],
  "facebook": [
   {
+   "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #CatarinenseNoMapa #MajorGercino #SantaCatarina",
+   "quando": "2026-12-11T02:09:52+0000",
+   "views": 22,
+   "segundos": 129,
+   "link": "https://www.facebook.com/reel/2976269879416015/"
+  },
+  {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #CatarinenseNoMapa #CampoBeloDoSul #SantaCa",
    "quando": "2026-12-11T01:03:43+0000",
-   "views": 6,
+   "views": 171,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1186080813809433/"
   },
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #CatarinenseNoMapa #Ibirama #SantaCatarina",
    "quando": "2026-12-11T00:13:28+0000",
-   "views": 136,
+   "views": 140,
    "segundos": 156,
    "link": "https://www.facebook.com/reel/1917082986095657/"
   },
   {
    "titulo": "Como a Ponte Joinville atravessa 160 metros sem nenhum pilar no Rio Cachoeira! #joinville #pontejoinville #catarinenseno",
    "quando": "2026-12-10T00:35:06+0000",
-   "views": 209,
+   "views": 210,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/1852414556089482/"
   },
@@ -1114,23 +1122,16 @@
    "views": 1,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1373258724775432/"
-  },
-  {
-   "titulo": "Paial (SC): a cidade de 2 mil moradores que cria mais de 300 mil aves #Paial #SantaCatarina #agro",
-   "quando": "2026-12-04T00:53:00+0000",
-   "views": 0,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1032888072444368/"
   }
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 41,
-  "fan_count": 41
+  "followers_count": 42,
+  "fan_count": 42
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13619,
-  "media_count": 116
+  "media_count": 117
  }
 }
