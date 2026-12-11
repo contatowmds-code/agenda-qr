@@ -2530,7 +2530,10 @@
   "drive_id": "1YYIZN9SRitQryBO1xifwEf5TbFG518Ie",
   "tamanho": 247834071,
   "ia": true,
-  "sha256": "2c995c3f17dcc642c998d6e76f5f38b93a4e850ab0c69386d372b5e66c62adfc"
+  "sha256": "2c995c3f17dcc642c998d6e76f5f38b93a4e850ab0c69386d372b5e66c62adfc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1200054.mp4",
+  "gh_asset": 867662527,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 4300661-v2 André da Rocha é a menor cidade do RS",
