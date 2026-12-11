@@ -2454,5 +2454,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4308508.mp4",
   "gh_asset": 867612490,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4216305-v3 São João Batista (SC): mais de 150 fábric",
+  "arquivo": "videos/mapa-sc-4216305-v3.mp4",
+  "legenda": "São João Batista (SC): mais de 150 fábricas de sapato nasceram de uma só em 1913! #CatarinenseNoMapa #SaoJoaoBatista #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T21:10:00-03:00",
+  "drive_id": "1JP4T2ChUomjOkRg9Xpcgbh6sqErV4uTa",
+  "tamanho": 159749475,
+  "ia": true,
+  "sha256": "f3ea66cc1c97f1b6d480f841a349643f0afa2a7f520a6a22fe48ab713d59d41d"
  }
 ]
