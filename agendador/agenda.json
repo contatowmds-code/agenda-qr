@@ -1523,5 +1523,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4122206.mp4",
   "gh_asset": 863249648,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4210209 Major Gercino (SC): a cidade que produz 80 m",
+  "arquivo": "videos/mapa-sc-4210209.mp4",
+  "legenda": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #CatarinenseNoMapa #MajorGercino #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T23:00:00-03:00",
+  "drive_id": "1bLew4X544E8d1ZcCJ4Sv_2fTnSb0czmG",
+  "tamanho": 183188953,
+  "ia": true,
+  "sha256": "6d080ffd9a333bae105c4daa35124e40c2f9ab8aedcc425fef292fa31f1161c0"
  }
 ]
