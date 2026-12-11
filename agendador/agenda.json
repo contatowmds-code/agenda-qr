@@ -2197,7 +2197,10 @@
   "drive_id": "1cssCtEpDvxFZxaYWfPnD5Bm5LjcnUGw1",
   "tamanho": 377656328,
   "ia": true,
-  "sha256": "0a0fadcaaeadee80d2180c48a2ce869d34154e3224c9441d78200921a120e466"
+  "sha256": "0a0fadcaaeadee80d2180c48a2ce869d34154e3224c9441d78200921a120e466",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3555901-v2.mp4",
+  "gh_asset": 866503656,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4200606 Águas Mornas (SC): a cidade das águas termai",
