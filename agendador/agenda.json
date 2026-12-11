@@ -2030,5 +2030,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3525706.mp4",
   "gh_asset": 864221527,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5107883-v2 Serra Nova Dourada (MT): a cidade com nom",
+  "arquivo": "videos/mapa-mt-5107883-v2.mp4",
+  "legenda": "Serra Nova Dourada (MT): a cidade com nome escolhido pela comunidade #MatoGrossoNoMapa #SerraNovaDourada #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T18:42:00-03:00",
+  "drive_id": "1ivm8VL9ToYrSwmrnc7djwgcyL3GXLe6v",
+  "tamanho": 303637171,
+  "ia": true,
+  "sha256": "9bef89017a680a998fc3cb465827638190ede47192b062d87b396995eff3cb1a"
  }
 ]
