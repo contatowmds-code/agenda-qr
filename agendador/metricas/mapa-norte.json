@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-11T16:10:40+00:00",
+ "conferido": "2026-12-11T18:43:33+00:00",
  "reels": [
+  {
+   "id": "17961685257021769",
+   "quando": "2026-12-11T17:38:27+0000",
+   "legenda": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #NorteNoMapa #SenaMadureira #Acre",
+   "link": "https://www.instagram.com/reel/Dg0SCT5p5pd/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18112512089629758",
    "quando": "2026-12-11T15:29:54+0000",
    "legenda": "Envira: a cidade com nome de rio que já teve mais gente #NorteNoMapa #Envira #Amazonas",
    "link": "https://www.instagram.com/reel/Dg0DVBpycbN/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 8,
+   "comentarios": 0
   },
   {
    "id": "18129412340315992",
@@ -58,7 +67,7 @@
    "legenda": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #NorteNoMapa #PortoVelho #Rondônia",
    "link": "https://www.instagram.com/reel/DgyZzi3ssff/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -250,7 +259,7 @@
    "legenda": "Centenário (TO): a cidade que nasceu por causa de uma professora #Centenário #Tocantins #história",
    "link": "https://www.instagram.com/reel/Dgfn3QdzV5V/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 5,
    "comentarios": 3,
    "comentarios_top": [
     "Faz de Itaituba",
@@ -401,22 +410,21 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "17965321275000901",
-   "quando": "2026-11-28T06:43:35+0000",
-   "legenda": "Marapanim: onde nasceu o carimbó e a praia de 5 km! #NorteNoMapa #Marapanim #Pará",
-   "link": "https://www.instagram.com/reel/DgRotm0qfh2/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #Shorts",
+   "quando": "2026-12-11T17:40:03Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/eQiyhvKWZBw"
+  },
+  {
    "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
    "quando": "2026-12-11T15:28:15Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qbjyoeCSv4c"
@@ -432,7 +440,7 @@
   {
    "titulo": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #Shorts",
    "quando": "2026-12-11T13:19:34Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d0xs2ih3gIU"
@@ -440,7 +448,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 138,
+   "views": 170,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -448,7 +456,7 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 94,
+   "views": 93,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
@@ -456,7 +464,7 @@
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 77,
+   "views": 85,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -512,7 +520,7 @@
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 389,
+   "views": 392,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/vFPrUXOvnMI"
@@ -724,17 +732,16 @@
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/cPcieG35PbI"
-  },
-  {
-   "titulo": "Marapanim: onde nasceu o carimbó e a praia de 5 km! #Shorts",
-   "quando": "2026-11-28T06:41:43Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/6iYUrLoVUdA"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #NorteNoMapa #SenaMadureira #Acre",
+   "quando": "2026-12-11T17:39:29+0000",
+   "views": 0,
+   "segundos": 148,
+   "link": "https://www.facebook.com/reel/3012003372511171/"
+  },
   {
    "titulo": "Envira: a cidade com nome de rio que já teve mais gente #NorteNoMapa #Envira #Amazonas",
    "quando": "2026-12-11T15:43:26+0000",
@@ -766,7 +773,7 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #NorteNoMapa #Amajari #Roraima",
    "quando": "2026-12-11T01:48:17+0000",
-   "views": 282,
+   "views": 283,
    "segundos": 125,
    "link": "https://www.facebook.com/reel/2256193988634002/"
   },
@@ -1007,13 +1014,6 @@
    "views": 0,
    "segundos": 199,
    "link": "https://www.facebook.com/reel/1451323846605751/"
-  },
-  {
-   "titulo": "Manaus tem o primeiro patrimônio cultural do Norte #NorteNoMapa #Manaus #Amazonas",
-   "quando": "2026-11-27T21:03:12+0000",
-   "views": 0,
-   "segundos": 145,
-   "link": "https://www.facebook.com/reel/2677226499398881/"
   }
  ],
  "pagina": {
@@ -1024,6 +1024,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 38,
-  "media_count": 72
+  "media_count": 73
  }
 }

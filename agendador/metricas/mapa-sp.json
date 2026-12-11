@@ -1,19 +1,29 @@
 {
- "conferido": "2026-12-11T16:10:40+00:00",
+ "conferido": "2026-12-11T18:43:33+00:00",
  "reels": [
+  {
+   "id": "18138772810806078",
+   "quando": "2026-12-11T17:33:49+0000",
+   "legenda": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte correnteza #PaulistaNoMapa #Avanhand",
+   "link": "https://www.instagram.com/reel/Dg0RdKNTPoy/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18122775125051836",
    "quando": "2026-12-11T15:19:53+0000",
    "legenda": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #PaulistaNoMapa #JoséBonifácio #S",
    "link": "https://www.instagram.com/reel/Dg0CGODB9ck/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
+   "curtidas": 4,
+   "comentarios": 2,
    "comentarios_top": [
-    "Descalvado😢"
+    "Descalvado😢",
+    "Nhandeara sp"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -40,14 +50,16 @@
    "legenda": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #PaulistaNoMapa #ÁguasDeSãoPedro #São",
    "link": "https://www.instagram.com/reel/Dgzd9unhQ3-/",
    "tipo": "REELS",
-   "curtidas": 41,
-   "comentarios": 2,
+   "curtidas": 53,
+   "comentarios": 4,
    "comentarios_top": [
+    "Mapa",
+    "Mapa",
     "Mapa",
     "MAPA"
    ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 2
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 4
   },
   {
    "id": "18023819054739252",
@@ -110,7 +122,7 @@
    "legenda": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Guapiara #SãoPaulo #tomate",
    "link": "https://www.instagram.com/reel/DgjKI0OozwR/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 2,
    "comentarios_top": [
     "Jambeiro SP pfvr",
@@ -198,7 +210,7 @@
    "legenda": "Araraquara (SP): o nome quer dizer morada do dia! #PaulistaNoMapa #Araraquara #SãoPaulo",
    "link": "https://www.instagram.com/reel/DghR8XWOBRr/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1,
    "comentarios_top": [
     "Descalvado por favor já pedi três vezes😢"
@@ -429,54 +441,53 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "17993042937093461",
-   "quando": "2026-11-28T18:29:37+0000",
-   "legenda": "São Vicente: a primeira vila do Brasil tem ponte pênsil e fonte histórica #PaulistaNoMapa #SãoVicente #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgS5g55P1fX/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #Shorts",
-   "quando": "2026-12-11T15:17:17Z",
-   "views": 0,
+   "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte corren #Shorts",
+   "quando": "2026-12-11T17:35:26Z",
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/IyMVsbrAw6A"
+  },
+  {
+   "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #Shorts",
+   "quando": "2026-12-11T15:17:17Z",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/jegxDxEi01E"
   },
   {
    "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório d #Shorts",
    "quando": "2026-12-11T13:31:23Z",
-   "views": 3,
-   "curtidas": 1,
+   "views": 12,
+   "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TSG5Fh9lPzU"
   },
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
    "quando": "2026-12-11T12:59:50Z",
-   "views": 401,
-   "curtidas": 17,
-   "comentarios": 0,
+   "views": 765,
+   "curtidas": 32,
+   "comentarios": 1,
    "link": "https://youtu.be/BqKDZkQc7oc"
   },
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 372,
-   "curtidas": 22,
+   "views": 551,
+   "curtidas": 23,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
   },
   {
    "titulo": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #Shorts",
    "quando": "2026-12-11T00:52:06Z",
-   "views": 180,
+   "views": 201,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/QrPfnhax9i8"
@@ -484,7 +495,7 @@
   {
    "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #Shorts",
    "quando": "2026-12-10T18:47:55Z",
-   "views": 305,
+   "views": 361,
    "curtidas": 4,
    "comentarios": 4,
    "link": "https://youtu.be/PilCH5P82_M"
@@ -492,7 +503,7 @@
   {
    "titulo": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #Shorts",
    "quando": "2026-12-05T17:01:59Z",
-   "views": 45,
+   "views": 47,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/gnN9hFN4p9k"
@@ -500,7 +511,7 @@
   {
    "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Shorts",
    "quando": "2026-12-05T13:50:51Z",
-   "views": 48,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/JJIH6oMioVM"
@@ -508,7 +519,7 @@
   {
    "titulo": "Holambra (SP): o nome dela esconde três países! #Shorts",
    "quando": "2026-12-05T13:50:23Z",
-   "views": 40,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/UtgzGM7Osy8"
@@ -516,7 +527,7 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #Shorts",
    "quando": "2026-12-05T13:48:47Z",
-   "views": 829,
+   "views": 836,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/sVIhqZqLTPo"
@@ -524,7 +535,7 @@
   {
    "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #Shorts",
    "quando": "2026-12-05T01:00:24Z",
-   "views": 577,
+   "views": 579,
    "curtidas": 8,
    "comentarios": 5,
    "link": "https://youtu.be/xRWekClYMWM"
@@ -532,7 +543,7 @@
   {
    "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #Shorts",
    "quando": "2026-12-05T00:25:25Z",
-   "views": 621,
+   "views": 623,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Ui5wEhq4l7c"
@@ -540,7 +551,7 @@
   {
    "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Shorts",
    "quando": "2026-12-04T22:41:52Z",
-   "views": 39,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/83EINHXYtXg"
@@ -548,7 +559,7 @@
   {
    "titulo": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #Shorts",
    "quando": "2026-12-04T21:10:01Z",
-   "views": 37,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/LQStzXFwmbk"
@@ -556,7 +567,7 @@
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 57,
+   "views": 60,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -564,7 +575,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 54,
+   "views": 57,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -572,7 +583,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #Shorts",
    "quando": "2026-12-04T13:05:59Z",
-   "views": 27,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/nkh6QkArSVg"
@@ -580,7 +591,7 @@
   {
    "titulo": "Araraquara (SP): o nome quer dizer morada do dia! #Shorts",
    "quando": "2026-12-04T13:05:02Z",
-   "views": 55,
+   "views": 58,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/gkj88PhUh2c"
@@ -604,7 +615,7 @@
   {
    "titulo": "Ribeirão dos Índios (SP): 60 anos pra virar cidade #Shorts",
    "quando": "2026-12-04T01:56:08Z",
-   "views": 484,
+   "views": 486,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/1qOqRql-TPE"
@@ -612,7 +623,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 483,
+   "views": 484,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -620,7 +631,7 @@
   {
    "titulo": "Guarani d'Oeste (SP): de 8.300 moradores a nem 2 mil #Shorts",
    "quando": "2026-12-04T00:29:41Z",
-   "views": 776,
+   "views": 777,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/-LbY_WUh7Uo"
@@ -628,7 +639,7 @@
   {
    "titulo": "Guarujá (SP): cassino e 46 chalés chegaram desmontados dos EUA #Shorts",
    "quando": "2026-12-03T23:58:37Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0Wap1To8xhw"
@@ -636,7 +647,7 @@
   {
    "titulo": "Mesópolis (SP): já teve 7.500 moradores e hoje não chega a 2 mil #Shorts",
    "quando": "2026-12-03T23:28:56Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MX8zkiFeAzM"
@@ -644,7 +655,7 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 136,
+   "views": 138,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/Cp-Cnh90H-k"
@@ -652,7 +663,7 @@
   {
    "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
    "quando": "2026-12-03T14:21:51Z",
-   "views": 63,
+   "views": 65,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/pbCFHDav1qU"
@@ -668,7 +679,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 201,
+   "views": 203,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -684,7 +695,7 @@
   {
    "titulo": "Fernão: nasceu do primeiro café no sertão e hoje vive da laranja #Shorts",
    "quando": "2026-11-29T23:06:55Z",
-   "views": 306,
+   "views": 310,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/16o_NBPIZvU"
@@ -700,7 +711,7 @@
   {
    "titulo": "Cotia já teve a maior cooperativa agrícola do Brasil #Shorts",
    "quando": "2026-11-29T16:08:46Z",
-   "views": 188,
+   "views": 193,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/rVv7pTPqzKQ"
@@ -716,7 +727,7 @@
   {
    "titulo": "Várzea Paulista: a cidade das orquídeas que nasceu por causa de um trem #Shorts",
    "quando": "2026-11-29T11:01:05Z",
-   "views": 225,
+   "views": 229,
    "curtidas": 12,
    "comentarios": 2,
    "link": "https://youtu.be/K_j6-G0SqCU"
@@ -752,35 +763,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/EOAYpYgnwgw"
-  },
-  {
-   "titulo": "São Vicente: a primeira vila do Brasil tem ponte pênsil e fonte histórica #Shorts",
-   "quando": "2026-11-28T18:27:46Z",
-   "views": 7,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/I2YRnJqHyCk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte correnteza #PaulistaNoMapa #Avanhand",
+   "quando": "2026-12-11T17:34:59+0000",
+   "views": 19,
+   "segundos": 121,
+   "link": "https://www.facebook.com/reel/1591907602983662/"
+  },
+  {
    "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #PaulistaNoMapa #JoséBonifácio #S",
    "quando": "2026-12-11T15:40:46+0000",
-   "views": 3,
+   "views": 177,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1659906932817670/"
   },
   {
    "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório do país #PaulistaNoMapa #SãoJos",
    "quando": "2026-12-11T13:51:22+0000",
-   "views": 61,
+   "views": 182,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/4199652356995076/"
   },
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #PaulistaNoMapa #SãoPaulo #Brasil",
    "quando": "2026-12-11T13:21:47+0000",
-   "views": 166,
+   "views": 177,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/2367073410800685/"
   },
@@ -843,7 +853,7 @@
   {
    "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #PaulistaNoMapa #Arandu #SãoPaulo",
    "quando": "2026-12-05T00:41:10+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/2907242169660899/"
   },
@@ -1035,13 +1045,6 @@
    "views": 1,
    "segundos": 154,
    "link": "https://www.facebook.com/reel/1698074261904768/"
-  },
-  {
-   "titulo": "Fernão tem 3 bois pra cada morador e só 1.695 habitantes #PaulistaNoMapa #Fernão #SãoPaulo",
-   "quando": "2026-11-28T09:24:49+0000",
-   "views": 1,
-   "segundos": 211,
-   "link": "https://www.facebook.com/reel/1909181513844004/"
   }
  ],
  "pagina": {
@@ -1051,7 +1054,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 142,
-  "media_count": 76
+  "followers_count": 153,
+  "media_count": 77
  }
 }

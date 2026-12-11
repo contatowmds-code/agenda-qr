@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-11T16:10:40+00:00",
+ "conferido": "2026-12-11T18:43:33+00:00",
  "reels": [
+  {
+   "id": "18001112910112230",
+   "quando": "2026-12-11T18:27:00+0000",
+   "legenda": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Buenopolis #MinasGerais #MineiroNoMapa",
+   "link": "https://www.instagram.com/reel/Dg0XmE7Nss0/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18139008473503107",
+   "quando": "2026-12-11T17:15:43+0000",
+   "legenda": "Bias Fortes (MG): a cidade que já se chamou Quilombo #BiasFortes #MinasGerais #MineiroNoMapa",
+   "link": "https://www.instagram.com/reel/Dg0PbwchwYr/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17917146474561850",
    "quando": "2026-12-11T15:00:55+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dgz_-PIo3Tu/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18116095940273657",
@@ -112,7 +130,7 @@
    "legenda": "Baldim (MG): fábrica com 93 teares movidos a água #MineiroNoMapa #Baldim #MinasGerais",
    "link": "https://www.instagram.com/reel/DgkSdf5xxOR/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 5,
    "comentarios": 5,
    "comentarios_top": [
     "Jaboticatubas",
@@ -370,7 +388,13 @@
    "link": "https://www.instagram.com/reel/DggSC9yBqrY/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "👏👏👏",
+    "Belo oriente primeira faixa eu"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18118839308175408",
@@ -379,7 +403,7 @@
    "link": "https://www.instagram.com/reel/DggGsJjvSBd/",
    "tipo": "REELS",
    "curtidas": 8,
-   "comentarios": 8,
+   "comentarios": 10,
    "comentarios_top": [
     "Perdigao",
     "Mano por favor Bias fortes tô pedindo deis do início do canal kkkkkkk 🔥🔥🔥🔥🔥",
@@ -387,11 +411,11 @@
     "Perdigao",
     "Perdigao",
     "Perdigao",
-    "Faz ipaba",
-    "Perdigao"
+    "Mapa",
+    "Faz ipaba"
    ],
-   "comentarios_lidos": 8,
-   "mapa_nos_comentarios": 0
+   "comentarios_lidos": 9,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18096780725676568",
@@ -464,7 +488,13 @@
    "link": "https://www.instagram.com/reel/DgfI5lfTefC/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "BIAS FORTES POR FAVOR 🔥🔥🔥🔥🔥",
+    "Felixlândiaaaa sou seguidor já"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18634385218065384",
@@ -507,61 +537,45 @@
    ],
    "comentarios_lidos": 15,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17939794722409740",
-   "quando": "2026-11-29T12:41:59+0000",
-   "legenda": "Santo Antônio do Rio Abaixo nasceu do ouro do rio #MineiroNoMapa #SantoAntônioDoRioAbaixo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgU2c8eB1ES/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Ipaba pfvr",
-    "E Caratinga tô um tempão aqui",
-    "São João do Oriente"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18095386184222043",
-   "quando": "2026-11-29T06:49:07+0000",
-   "legenda": "Belo Horizonte: a Pampulha é Patrimônio Mundial desde 2016 #MineiroNoMapa #BeloHorizonte #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgUOLwStU4n/",
-   "tipo": "REELS",
-   "curtidas": 14,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Campestre 🔥",
-    "Campo do meio",
-    "Mapa"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Shorts",
+   "quando": "2026-12-11T18:29:09Z",
+   "views": 1,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/wa6B4MujyPc"
+  },
+  {
+   "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
+   "quando": "2026-12-11T17:18:09Z",
+   "views": 29,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/dmXYoTDlm_Q"
+  },
+  {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
    "quando": "2026-12-11T15:03:09Z",
-   "views": 5,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 99,
+   "curtidas": 6,
+   "comentarios": 1,
    "link": "https://youtu.be/a7vfTpL2NkI"
   },
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 147,
-   "curtidas": 2,
+   "views": 218,
+   "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/WyhXO9z_Eng"
   },
   {
    "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Shorts",
    "quando": "2026-12-11T11:45:17Z",
-   "views": 10,
+   "views": 35,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1yXXuVH1mCI"
@@ -569,7 +583,7 @@
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
    "quando": "2026-12-11T09:49:01Z",
-   "views": 100,
+   "views": 134,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/fcf7-u2SvvM"
@@ -577,7 +591,7 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 125,
+   "views": 183,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/R-HG45qPeG8"
@@ -585,7 +599,7 @@
   {
    "titulo": "Sarzedo (MG): 63% das lavouras são só de chuchu #Shorts",
    "quando": "2026-12-05T23:32:01Z",
-   "views": 43,
+   "views": 47,
    "curtidas": 3,
    "comentarios": 5,
    "link": "https://youtu.be/kxvG-MKrPhw"
@@ -593,7 +607,7 @@
   {
    "titulo": "Montes Claros (MG): a cidade nascida de um arraial de formigas #Shorts",
    "quando": "2026-12-05T21:31:14Z",
-   "views": 754,
+   "views": 758,
    "curtidas": 23,
    "comentarios": 4,
    "link": "https://youtu.be/AGKHRm68frQ"
@@ -601,7 +615,7 @@
   {
    "titulo": "Uruana de Minas (MG): cidade nascida da fazenda Pasto dos Bois #Shorts",
    "quando": "2026-12-05T18:31:28Z",
-   "views": 189,
+   "views": 193,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/jV8x2X5FP_0"
@@ -609,7 +623,7 @@
   {
    "titulo": "Belo Oriente (MG): a fábrica que fez a cidade crescer #Shorts",
    "quando": "2026-12-05T15:02:03Z",
-   "views": 383,
+   "views": 392,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/MiIlSYULElo"
@@ -617,15 +631,15 @@
   {
    "titulo": "Baldim (MG): fábrica com 93 teares movidos a água #Shorts",
    "quando": "2026-12-05T12:30:55Z",
-   "views": 489,
-   "curtidas": 16,
+   "views": 494,
+   "curtidas": 17,
    "comentarios": 6,
    "link": "https://youtu.be/crT3NX4GXpw"
   },
   {
    "titulo": "Teófilo Otoni (MG): a cidade que vende pedra preciosa pro mundo #Shorts",
    "quando": "2026-12-05T11:05:58Z",
-   "views": 462,
+   "views": 469,
    "curtidas": 8,
    "comentarios": 6,
    "link": "https://youtu.be/6QTwdb8lTqU"
@@ -633,7 +647,7 @@
   {
    "titulo": "Barbacena (MG): mais de 3 milhões de galinhas #Shorts",
    "quando": "2026-12-05T09:31:22Z",
-   "views": 709,
+   "views": 718,
    "curtidas": 12,
    "comentarios": 2,
    "link": "https://youtu.be/tb8CAWm6po4"
@@ -641,7 +655,7 @@
   {
    "titulo": "São Joaquim de Bicas (MG): mulheres armadas defenderam uma pedra #Shorts",
    "quando": "2026-12-05T02:10:31Z",
-   "views": 344,
+   "views": 349,
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/YKX4ZuPTzxI"
@@ -649,7 +663,7 @@
   {
    "titulo": "Delfinópolis (MG): mais de 150 cachoeiras #Shorts",
    "quando": "2026-12-05T01:37:03Z",
-   "views": 325,
+   "views": 330,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/CDyRHoYXTs4"
@@ -657,7 +671,7 @@
   {
    "titulo": "Grupiara (MG): 4ª menor cidade de Minas nasceu de chão de diamante #Shorts",
    "quando": "2026-12-05T00:45:54Z",
-   "views": 682,
+   "views": 685,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/rIkCiUBOEQ4"
@@ -665,7 +679,7 @@
   {
    "titulo": "São Gonçalo do Rio Preto (MG): praia de areia branca no meio do rio #Shorts",
    "quando": "2026-12-05T00:03:14Z",
-   "views": 322,
+   "views": 327,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/diGeEct0z8Y"
@@ -673,7 +687,7 @@
   {
    "titulo": "Morada Nova de Minas (MG): ilha só de cientistas #Shorts",
    "quando": "2026-12-04T22:32:11Z",
-   "views": 51,
+   "views": 57,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/-xMQOnDvtLI"
@@ -681,7 +695,7 @@
   {
    "titulo": "Perdigão (MG): quase triplicou de moradores desde 1970 #Shorts",
    "quando": "2026-12-04T21:04:17Z",
-   "views": 41,
+   "views": 45,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/uYjDIY8i8jg"
@@ -689,15 +703,15 @@
   {
    "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Shorts",
    "quando": "2026-12-04T19:11:20Z",
-   "views": 291,
-   "curtidas": 8,
+   "views": 296,
+   "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/h901jPeuBQE"
   },
   {
    "titulo": "Água Comprida (MG): a terra da cana tem só 2 mil moradores e uma fazenda tombada #Shorts",
    "quando": "2026-12-04T09:38:06Z",
-   "views": 431,
+   "views": 434,
    "curtidas": 14,
    "comentarios": 6,
    "link": "https://youtu.be/k--tv24tsyQ"
@@ -705,7 +719,7 @@
   {
    "titulo": "Senador José Bento (MG): a terra do café arábica tem só 2 mil moradores e um senador no no #Shorts",
    "quando": "2026-12-04T09:25:20Z",
-   "views": 109,
+   "views": 112,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/o1FuvXyR9Ls"
@@ -713,7 +727,7 @@
   {
    "titulo": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Shorts",
    "quando": "2026-12-04T09:14:13Z",
-   "views": 262,
+   "views": 266,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/1HKsiPaQvCA"
@@ -721,7 +735,7 @@
   {
    "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #Shorts",
    "quando": "2026-12-04T09:05:38Z",
-   "views": 149,
+   "views": 155,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/zG-Ggl2I4nU"
@@ -729,7 +743,7 @@
   {
    "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Shorts",
    "quando": "2026-12-04T08:43:13Z",
-   "views": 332,
+   "views": 334,
    "curtidas": 12,
    "comentarios": 5,
    "link": "https://youtu.be/D9kc5B5dMfY"
@@ -737,15 +751,15 @@
   {
    "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #Shorts",
    "quando": "2026-12-04T02:52:34Z",
-   "views": 253,
-   "curtidas": 6,
-   "comentarios": 2,
+   "views": 259,
+   "curtidas": 7,
+   "comentarios": 3,
    "link": "https://youtu.be/lVDw5IkvLQI"
   },
   {
    "titulo": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Shorts",
    "quando": "2026-12-04T02:33:12Z",
-   "views": 207,
+   "views": 209,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/3HOZtVspD5g"
@@ -753,7 +767,7 @@
   {
    "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Shorts",
    "quando": "2026-12-04T00:37:33Z",
-   "views": 339,
+   "views": 343,
    "curtidas": 11,
    "comentarios": 5,
    "link": "https://youtu.be/EripSFfhvyA"
@@ -761,7 +775,7 @@
   {
    "titulo": "Oliveira Fortes (MG): a cidadezinha que colhe banana e pêssego e produz leite #Shorts",
    "quando": "2026-12-04T00:02:15Z",
-   "views": 317,
+   "views": 320,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/HnG-FA6AtUk"
@@ -769,7 +783,7 @@
   {
    "titulo": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Shorts",
    "quando": "2026-12-03T23:11:50Z",
-   "views": 257,
+   "views": 260,
    "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/HEXTMPTiheA"
@@ -777,7 +791,7 @@
   {
    "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
    "quando": "2026-12-03T21:32:56Z",
-   "views": 1170,
+   "views": 1173,
    "curtidas": 23,
    "comentarios": 9,
    "link": "https://youtu.be/SkS2k2PV-cM"
@@ -785,7 +799,7 @@
   {
    "titulo": "Olaria (MG): uma das 16 menores cidades de Minas tem 1.985 moradores e vive do morango #Shorts",
    "quando": "2026-12-03T20:33:01Z",
-   "views": 722,
+   "views": 724,
    "curtidas": 14,
    "comentarios": 3,
    "link": "https://youtu.be/X-dnsJ5g-8k"
@@ -793,7 +807,7 @@
   {
    "titulo": "Araxá (MG): a gruta de água radioativa e o castelo das termas #Shorts",
    "quando": "2026-12-03T19:40:42Z",
-   "views": 1004,
+   "views": 1009,
    "curtidas": 19,
    "comentarios": 14,
    "link": "https://youtu.be/fQzBlFAyhsc"
@@ -801,7 +815,7 @@
   {
    "titulo": "Douradoquara: o Rio Dourados e a cidade do Triângulo Mineiro #Shorts",
    "quando": "2026-12-03T16:55:49Z",
-   "views": 254,
+   "views": 258,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/bo5kFVtV3bE"
@@ -809,7 +823,7 @@
   {
    "titulo": "Nova Lima: a cidade do ouro com PIB de 12 bilhões #Shorts",
    "quando": "2026-12-03T15:41:18Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/roYx2ZLZUGw"
@@ -833,7 +847,7 @@
   {
    "titulo": "Pedro Teixeira: a laranja é a maior lavoura da cidade #Shorts",
    "quando": "2026-11-29T21:59:09Z",
-   "views": 1060,
+   "views": 1061,
    "curtidas": 17,
    "comentarios": 10,
    "link": "https://youtu.be/WnXMlKf9OfY"
@@ -845,36 +859,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HQc_mJcyoXM"
-  },
-  {
-   "titulo": "Santo Antônio do Rio Abaixo nasceu do ouro do rio #Shorts",
-   "quando": "2026-11-29T12:39:04Z",
-   "views": 8,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/dBgIkyg7z90"
-  },
-  {
-   "titulo": "Belo Horizonte: a Pampulha é Patrimônio Mundial desde 2016 #Shorts",
-   "quando": "2026-11-29T06:47:09Z",
-   "views": 1535,
-   "curtidas": 50,
-   "comentarios": 23,
-   "link": "https://youtu.be/PxikCSYNO4w"
   }
  ],
  "facebook": [
   {
+   "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Buenopolis #MinasGerais #MineiroNoMapa",
+   "quando": "2026-12-11T18:29:46+0000",
+   "views": 0,
+   "segundos": 151,
+   "link": "https://www.facebook.com/reel/1173097789027629/"
+  },
+  {
+   "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #BiasFortes #MinasGerais #MineiroNoMapa",
+   "quando": "2026-12-11T17:18:33+0000",
+   "views": 1,
+   "segundos": 155,
+   "link": "https://www.facebook.com/reel/3269686579893480/"
+  },
+  {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-11T15:03:46+0000",
-   "views": 0,
+   "views": 5,
    "segundos": 148,
    "link": "https://www.facebook.com/reel/1168992962773001/"
   },
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Glaucilandia #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-11T13:20:50+0000",
-   "views": 2,
+   "views": 4,
    "segundos": 158,
    "link": "https://www.facebook.com/reel/2660786354376900/"
   },
@@ -1129,20 +1141,6 @@
    "views": 1,
    "segundos": 202,
    "link": "https://www.facebook.com/reel/1203529458768590/"
-  },
-  {
-   "titulo": "Tapiraí já se chamou Perdição e 93% da lavoura é café #MineiroNoMapa #Tapiraí #MinasGerais",
-   "quando": "2026-11-28T07:54:05+0000",
-   "views": 1,
-   "segundos": 205,
-   "link": "https://www.facebook.com/reel/2358769484695389/"
-  },
-  {
-   "titulo": "Vespasiano: de 12 mil a 140 mil moradores desde 1970 #MineiroNoMapa #Vespasiano #MinasGerais",
-   "quando": "2026-11-28T02:42:26+0000",
-   "views": 0,
-   "segundos": 206,
-   "link": "https://www.facebook.com/reel/1964313581207863/"
   }
  ],
  "pagina": {
@@ -1152,7 +1150,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 2996,
-  "media_count": 81
+  "followers_count": 3003,
+  "media_count": 83
  }
 }

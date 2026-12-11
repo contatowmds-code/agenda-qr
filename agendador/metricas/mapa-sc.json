@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-11T16:10:40+00:00",
+ "conferido": "2026-12-11T18:43:33+00:00",
  "reels": [
+  {
+   "id": "18140656022500704",
+   "quando": "2026-12-11T17:55:12+0000",
+   "legenda": "Águas Mornas (SC): a cidade das águas termais a 39 graus #CatarinenseNoMapa #ÁguasMornas #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg0T8HshEey/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18135249598863319",
    "quando": "2026-12-11T15:08:55+0000",
    "legenda": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande",
    "link": "https://www.instagram.com/reel/Dg0A6b0Bxnf/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Salete sc"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18147194854520928",
@@ -88,12 +102,7 @@
    "link": "https://www.instagram.com/reel/Dgv4IBKMjtz/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "faz correia pinto mn"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18134599309693700",
@@ -492,23 +501,22 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18123086654047458",
-   "quando": "2026-12-04T08:04:45+0000",
-   "legenda": "Florianópolis (SC): a ilha ficou quase 4 vezes maior em 50 anos #Florianópolis #SantaCatarina #curiosidades",
-   "link": "https://www.instagram.com/reel/DghO2nFwfPA/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
-   "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #Shorts",
-   "quando": "2026-12-11T15:06:25Z",
+   "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #Shorts",
+   "quando": "2026-12-11T17:51:56Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/CzTGROj_bYo"
+  },
+  {
+   "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #Shorts",
+   "quando": "2026-12-11T15:06:25Z",
+   "views": 8,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/2FN6uQgP_90"
   },
@@ -523,7 +531,7 @@
   {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #Shorts",
    "quando": "2026-12-11T10:34:27Z",
-   "views": 28,
+   "views": 34,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/fwuNkqD5EnQ"
@@ -539,7 +547,7 @@
   {
    "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #Shorts",
    "quando": "2026-12-11T02:07:05Z",
-   "views": 35,
+   "views": 42,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/6-OmPrtWSUo"
@@ -547,7 +555,7 @@
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
    "quando": "2026-12-11T01:01:05Z",
-   "views": 85,
+   "views": 96,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4YvI9LGvYBQ"
@@ -555,7 +563,7 @@
   {
    "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #Shorts",
    "quando": "2026-12-11T00:10:23Z",
-   "views": 196,
+   "views": 203,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/sseri_0roDw"
@@ -563,7 +571,7 @@
   {
    "titulo": "Ponte Joinville atravessa 160 metros sem nenhum pilar! #joinville #pontejoinville #catarinensenomapa",
    "quando": "2026-12-10T00:37:28Z",
-   "views": 1114,
+   "views": 1116,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/QP88J0PSv2o"
@@ -571,7 +579,7 @@
   {
    "titulo": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
    "quando": "2026-12-09T17:45:07Z",
-   "views": 1025,
+   "views": 1026,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/Czu11DXZrWY"
@@ -611,7 +619,7 @@
   {
    "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
    "quando": "2026-12-09T06:28:10Z",
-   "views": 503,
+   "views": 504,
    "curtidas": 8,
    "comentarios": 4,
    "link": "https://youtu.be/JRvK1OUQ8XI"
@@ -627,7 +635,7 @@
   {
    "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:03:13Z",
-   "views": 336,
+   "views": 335,
    "curtidas": 14,
    "comentarios": 7,
    "link": "https://youtu.be/s9alA3FG_Ew"
@@ -635,7 +643,7 @@
   {
    "titulo": "Como construir um prédio? #predio #arranhacéu",
    "quando": "2026-12-08T18:46:47Z",
-   "views": 1007,
+   "views": 1009,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/UL-dUmJlJBI"
@@ -651,7 +659,7 @@
   {
    "titulo": "Como construir um navio? #navio",
    "quando": "2026-12-08T17:49:49Z",
-   "views": 1225,
+   "views": 1226,
    "curtidas": 29,
    "comentarios": 0,
    "link": "https://youtu.be/0jUb8PsHlb0"
@@ -675,7 +683,7 @@
   {
    "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
    "quando": "2026-12-05T18:41:37Z",
-   "views": 226,
+   "views": 227,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/xs0uWLbWsR8"
@@ -707,7 +715,7 @@
   {
    "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #Shorts",
    "quando": "2026-12-05T01:53:14Z",
-   "views": 369,
+   "views": 370,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/qhX_ZQxX2nw"
@@ -715,7 +723,7 @@
   {
    "titulo": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #Shorts",
    "quando": "2026-12-05T00:32:41Z",
-   "views": 117,
+   "views": 119,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/BMqSM4cC7HY"
@@ -815,35 +823,34 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Iq0j3ALZpxY"
-  },
-  {
-   "titulo": "São João Batista (SC): população cresceu 77% em 10 anos #Shorts",
-   "quando": "2026-12-03T21:25:52Z",
-   "views": 40,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/nAXJb6sNk9s"
   }
  ],
  "facebook": [
   {
+   "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #CatarinenseNoMapa #ÁguasMornas #SantaCatarina",
+   "quando": "2026-12-11T17:55:21+0000",
+   "views": 0,
+   "segundos": 150,
+   "link": "https://www.facebook.com/reel/1841076943814357/"
+  },
+  {
    "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande",
    "quando": "2026-12-11T15:26:53+0000",
-   "views": 0,
+   "views": 106,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/1897027634630279/"
   },
   {
    "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
    "quando": "2026-12-11T12:34:24+0000",
-   "views": 116,
+   "views": 120,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/1186579650486406/"
   },
   {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
    "quando": "2026-12-11T10:37:04+0000",
-   "views": 129,
+   "views": 131,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1792848385135541/"
   },
@@ -1098,13 +1105,6 @@
    "views": 1,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1057751284011780/"
-  },
-  {
-   "titulo": "Florianópolis (SC): a ilha ficou quase 4 vezes maior em 50 anos #Florianópolis #SantaCatarina #curiosidades",
-   "quando": "2026-12-04T08:04:50+0000",
-   "views": 210,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/1905289823822465/"
   }
  ],
  "pagina": {
@@ -1114,7 +1114,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13620,
-  "media_count": 121
+  "followers_count": 13619,
+  "media_count": 122
  }
 }
