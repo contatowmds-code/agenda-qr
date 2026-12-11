@@ -2010,5 +2010,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1600253.mp4",
   "gh_asset": 864161638,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3525706 José Bonifácio (SP): a cidade que nasceu de ",
+  "arquivo": "videos/mapa-sp-3525706.mp4",
+  "legenda": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #PaulistaNoMapa #JoséBonifácio #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T12:15:00-03:00",
+  "drive_id": "1VEHMYhZo1r125GKc_iHNbVcUXHDnylpp",
+  "tamanho": 436414340,
+  "ia": true,
+  "sha256": "f96cb46565eb856fb49cbd6feaf27e8197b427eacaea9af283d8829fa4b8cd69"
  }
 ]
