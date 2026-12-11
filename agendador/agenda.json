@@ -1530,5 +1530,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4207759.mp4",
   "gh_asset": 863480036,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5105622-v2 Mirassol d'Oeste (MT): a cidade que deu o",
+  "arquivo": "videos/mapa-mt-5105622-v2.mp4",
+  "legenda": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #MatoGrossoNoMapa #MirassolDOeste #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T06:42:00-03:00",
+  "drive_id": "1K1xcOjsE7bF6N-jPhGpWGxJxWV7dF2EJ",
+  "tamanho": 371089383,
+  "ia": true,
+  "sha256": "39a6d43a8b5997b09bf4b7193245024c9d636f962d99383c69688f6a3ce6cb59"
  }
 ]
