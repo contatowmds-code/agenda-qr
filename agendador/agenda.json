@@ -2148,5 +2148,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103007-v2.mp4",
   "gh_asset": 864837213,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3111309 Campo do Meio (MG): a cidade do café arábica",
+  "arquivo": "videos/mapa-mg-3111309.mp4",
+  "legenda": "Campo do Meio (MG): a cidade do café arábica no Sul de Minas #CampoDoMeio #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T20:39:00-03:00",
+  "drive_id": "1b7XIfA6LuJFhCO4uHbwwRELdbVMrXQSw",
+  "tamanho": 256968133,
+  "ia": true,
+  "sha256": "7a036f0076ebba4ef9cf6a107dbf793687b6c12705879cff1e20a2539d0fd881"
  }
 ]
