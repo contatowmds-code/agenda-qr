@@ -1950,5 +1950,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5101407-v2.mp4",
   "gh_asset": 864071731,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4207205 Imaruí (SC): a cidade com nome de mosquito e",
+  "arquivo": "videos/mapa-sc-4207205.mp4",
+  "legenda": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #CatarinenseNoMapa #Imaruí #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T15:30:00-03:00",
+  "drive_id": "1RrPP0gHG6XsIA6ESMkhz6tViDwg6pBtI",
+  "tamanho": 179548841,
+  "ia": true,
+  "sha256": "9c56329398e795fdcb7a524afd05121cee9b589084297c64db58ec73557f0a2d"
  }
 ]
