@@ -2336,5 +2336,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4108502.mp4",
   "gh_asset": 866985990,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3516408-v2 Franco da Rocha (SP): a cidade que já foi",
+  "arquivo": "videos/mapa-sp-3516408-v2.mp4",
+  "legenda": "Franco da Rocha (SP): a cidade que já foi a Parada do Feijão dos tropeiros #PaulistaNoMapa #FrancoDaRocha #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T17:05:00-03:00",
+  "drive_id": "1HZQnBNR7Bqeso2uvwm1KEgYwdmJSuQ0R",
+  "tamanho": 378713662,
+  "ia": true,
+  "sha256": "af1af3140bbeee9ba63d9edf6672ea1d73e2b4d71f7eee046d765000e40e166f"
  }
 ]
