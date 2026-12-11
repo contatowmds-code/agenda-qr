@@ -1890,5 +1890,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1301506.mp4",
   "gh_asset": 863937304,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3550308-v2 São Paulo (SP): a maior cidade do Brasil ",
+  "arquivo": "videos/mapa-sp-3550308-v2.mp4",
+  "legenda": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #PaulistaNoMapa #SãoPaulo #Brasil",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T09:45:00-03:00",
+  "drive_id": "1pTkLEopf7cj4_gIiCQP3MuMeKNHKUbWl",
+  "tamanho": 401802633,
+  "ia": true,
+  "sha256": "0275eb1a458fa36a9a3137466b20dbc47e494b1009cd61f16b453052fbbcce8b"
  }
 ]
