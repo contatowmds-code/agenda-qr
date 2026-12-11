@@ -2430,7 +2430,10 @@
   "drive_id": "1OcQf8YB8RSq1PoZeKCOqwIsXdDp1PX2R",
   "tamanho": 253840905,
   "ia": true,
-  "sha256": "499268b1f73b03f4f2f472052d3d0a060409606d1c40ae1ade6de23f900063a8"
+  "sha256": "499268b1f73b03f4f2f472052d3d0a060409606d1c40ae1ade6de23f900063a8",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3127354-v2.mp4",
+  "gh_asset": 867611684,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4308508 Frederico Westphalen: a cidade que nasceu de",
