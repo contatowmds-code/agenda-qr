@@ -2217,6 +2217,9 @@
   "drive_id": "1DGiyB_4VvpUlae0s7wBTWT9KiRYOOSsg",
   "tamanho": 269345908,
   "ia": true,
-  "sha256": "2740c62ce5f85053c995614ebeb5f52b28f9339735b9c38ab66c8bf9cc64d9dc"
+  "sha256": "2740c62ce5f85053c995614ebeb5f52b28f9339735b9c38ab66c8bf9cc64d9dc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4308656.mp4",
+  "gh_asset": 865521232,
+  "drive_apagado": true
  }
 ]
