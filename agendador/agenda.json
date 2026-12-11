@@ -2273,5 +2273,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4309555.mp4",
   "gh_asset": 865920849,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5100607 Alto Taquari (MT): onde nasceu o primeiro pé",
+  "arquivo": "videos/mapa-mt-5100607.mp4",
+  "legenda": "Alto Taquari (MT): onde nasceu o primeiro pé de soja do estado #MatoGrossoNoMapa #AltoTaquari #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T13:32:00-03:00",
+  "drive_id": "1Pm5PF2ElYiovP860d8rhVmeDDP_vkhfQ",
+  "tamanho": 301583105,
+  "ia": true,
+  "sha256": "fdcecce5d8cd5e3708367e45c0b7c20e4f0f6c0d2f13f4dcdec312112e313a40"
  }
 ]
