@@ -1770,5 +1770,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3127354.mp4",
   "gh_asset": 863757984,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4124301-v2 Santo Antônio do Paraíso (PR): a cidade q",
+  "arquivo": "videos/mapa-pr-4124301-v2.mp4",
+  "legenda": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #ParanaenseNoMapa #SantoAntôniodoParaíso #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T09:36:00-03:00",
+  "drive_id": "1KjB2_KeQjr975LAGYczM3iSwVhMOB4JR",
+  "tamanho": 191472108,
+  "ia": true,
+  "sha256": "eb2ba661eb00cbf049cd7f29e501e387fdb81d1e0e0c4a8e7afb50bb1ea48d41"
  }
 ]
