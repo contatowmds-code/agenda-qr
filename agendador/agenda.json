@@ -1930,5 +1930,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3151800-v2.mp4",
   "gh_asset": 864058169,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5101407-v2 Aripuanã (MT): a cidade da água de pedra",
+  "arquivo": "videos/mapa-mt-5101407-v2.mp4",
+  "legenda": "Aripuanã (MT): a cidade da água de pedra #MatoGrossoNoMapa #Aripuanã #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T15:42:00-03:00",
+  "drive_id": "18DKvan4_rzLYnPd5O1Q0z6JaF9tLPnGz",
+  "tamanho": 317848077,
+  "ia": true,
+  "sha256": "e33b56b868e20228ddf8b4fc4690f4eb5311d3c878c7274cd33ecf358d239cb9"
  }
 ]
