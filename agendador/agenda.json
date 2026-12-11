@@ -2137,7 +2137,10 @@
   "drive_id": "1OULVRmsRAWnek40GuvOoZQGiOMhp4jU7",
   "tamanho": 167380482,
   "ia": true,
-  "sha256": "180a50f6ab9446086a4a0556fe32236c57c3e1981ff519a6170fc37848e2cbdd"
+  "sha256": "180a50f6ab9446086a4a0556fe32236c57c3e1981ff519a6170fc37848e2cbdd",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3144706.mp4",
+  "gh_asset": 866502520,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4109005 Guapirama (PR): a cidade que planta soja, ca",
