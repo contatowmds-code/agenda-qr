@@ -2494,5 +2494,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4128203-v2.mp4",
   "gh_asset": 867637442,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5107958-v2 Tangará da Serra (MT): avião já pousou na",
+  "arquivo": "videos/mapa-mt-5107958-v2.mp4",
+  "legenda": "Tangará da Serra (MT): avião já pousou na avenida! #MatoGrossoNoMapa #TangaráDaSerra #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T21:22:00-03:00",
+  "drive_id": "1wslvYJnegw3-tG9k1pXqMnzvbCQZZiH0",
+  "tamanho": 206089090,
+  "ia": true,
+  "sha256": "57a916acad9917d69158cc1761ff730e25ce5fb92b6d6122e246b50c7b0867ce"
  }
 ]
