@@ -1730,5 +1730,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3550308-v3.mp4",
   "gh_asset": 863721124,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4304606-v2 Canoas (RS): a 3ª maior cidade do estado,",
+  "arquivo": "videos/mapa-rs-4304606-v2.mp4",
+  "legenda": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #GaúchoNoMapa #Canoas #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T12:03:00-03:00",
+  "drive_id": "1hIa-XK0QI0u3oSpgLBXEOD3m3vOtqa68",
+  "tamanho": 232859620,
+  "ia": true,
+  "sha256": "3115656af000cd693023689c194a7e335d6b6dcbf78f1d02957ca38aa36538f5"
  }
 ]
