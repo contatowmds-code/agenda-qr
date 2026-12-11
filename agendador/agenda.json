@@ -1850,5 +1850,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3106804.mp4",
   "gh_asset": 863912725,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4315156-v2 Progresso (RS): a cidade que já foi Grama",
+  "arquivo": "videos/mapa-rs-4315156-v2.mp4",
+  "legenda": "Progresso (RS): a cidade que já foi Gramado São Francisco e tem 2,5 milhões de galinhas #GaúchoNoMapa #Progresso #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T15:33:00-03:00",
+  "drive_id": "1nN6MJQcpSVpG_fy4DbatwwB0sih0V5XQ",
+  "tamanho": 261878443,
+  "ia": true,
+  "sha256": "22e5f10c7b12c1e54c4d5959dacaaf85248a12362ce03e797fe8cc920ff668b1"
  }
 ]
