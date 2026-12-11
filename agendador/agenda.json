@@ -1830,5 +1830,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5100508-v2.mp4",
   "gh_asset": 863892279,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3106804 Bias Fortes (MG): a cidade que já se chamou ",
+  "arquivo": "videos/mapa-mg-3106804.mp4",
+  "legenda": "Bias Fortes (MG): a cidade que já se chamou Quilombo #BiasFortes #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T12:09:00-03:00",
+  "drive_id": "18B0IB-VMtduGtfwQeJO3cai2Yp4bru3q",
+  "tamanho": 221327611,
+  "ia": true,
+  "sha256": "ae5c6e23bc550f5d56cde9407991c4da50f878f56b48873d158d38a6a2aa5f02"
  }
 ]
