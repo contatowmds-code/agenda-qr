@@ -2273,5 +2273,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5100805-v2.mp4",
   "gh_asset": 865629874,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3109204 Buenópolis (MG): a cidade que nasceu com o t",
+  "arquivo": "videos/mapa-mg-3109204.mp4",
+  "legenda": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Buenopolis #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T11:24:00-03:00",
+  "drive_id": "1o_ELu4o2BK6gv2NXiaXHCmLN67lybj3l",
+  "tamanho": 257901390,
+  "ia": true,
+  "sha256": "7d7448d956a0e69d7cd8abaf641ef2bb4847a566e65a70bbcb34a61e131f6c05"
  }
 ]
