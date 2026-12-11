@@ -1510,5 +1510,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4206900.mp4",
   "gh_asset": 862908725,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4319604-v2 São Sepé (RS): 150 anos, 98 mil bois e a ",
+  "arquivo": "videos/mapa-rs-4319604-v2.mp4",
+  "legenda": "São Sepé (RS): 150 anos, 98 mil bois e a história de Sepé Tiaraju #GaúchoNoMapa #SãoSepé #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T21:08:00-03:00",
+  "drive_id": "1HD7FFeGT8z1PW2bBoHpATCOTFxv2C2sd",
+  "tamanho": 334006061,
+  "ia": true,
+  "sha256": "44052779c28b6932b88a72f78c921197e1e465fc0d76c102988c20058b4a8b44"
  }
 ]
