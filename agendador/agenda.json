@@ -2423,7 +2423,10 @@
   "drive_id": "1GElzV_J2qURH2Dws7zHXDkMYEyx4nKAk",
   "tamanho": 269815918,
   "ia": true,
-  "sha256": "1ecebdb92d0cb61905980007a476e082be2b150dc79808baf5748dacec94286f"
+  "sha256": "1ecebdb92d0cb61905980007a476e082be2b150dc79808baf5748dacec94286f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4309654.mp4",
+  "gh_asset": 867180493,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4216305-v2 São João Batista (SC): a Capital Catarine",
