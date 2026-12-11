@@ -1590,5 +1590,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3137106.mp4",
   "gh_asset": 863560043,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4318002-v2 São Borja (RS): arroz de R$ 512 milhões e",
+  "arquivo": "videos/mapa-rs-4318002-v2.mp4",
+  "legenda": "São Borja (RS): arroz de R$ 512 milhões e as missões jesuíticas #GaúchoNoMapa #SãoBorja #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T09:33:00-03:00",
+  "drive_id": "1ppUmadwgTDtFQyqaizz59DkxB5PGdmk4",
+  "tamanho": 285291146,
+  "ia": true,
+  "sha256": "3c55e3b7ffd1de06779b8fec30a88fc4cb5a030cdd3f1dafed4882f85635b88a"
  }
 ]
