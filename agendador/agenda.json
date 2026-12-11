@@ -1524,5 +1524,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1400027.mp4",
   "gh_asset": 863139680,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4310306 Ilópolis (RS): a cidade da erva-mate, com R$",
+  "arquivo": "videos/mapa-rs-4310306.mp4",
+  "legenda": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #GaúchoNoMapa #Ilópolis #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-10T22:23:00-03:00",
+  "drive_id": "1eyTgLMfKBnqAWpvf9J4UwNwKKXfGNRUL",
+  "tamanho": 295973322,
+  "ia": true,
+  "sha256": "c25ac3ed58315a0407f357d36c4ee3ca19eee82ba46a89e24ffb3074ec554452"
  }
 ]
