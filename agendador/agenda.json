@@ -1670,5 +1670,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4218707-v2.mp4",
   "gh_asset": 863646822,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1506807-v2 Santarém: a cidade onde dois rios corr",
+  "arquivo": "videos/mapa-norte-1506807-v2.mp4",
+  "legenda": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #NorteNoMapa #Santarém #Pará",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T09:48:00-03:00",
+  "drive_id": "1Yp22-LFMywanDegUOP_4KpeqgqNyQqh7",
+  "tamanho": 311701142,
+  "ia": true,
+  "sha256": "84b5e2d36875db16eaeb4268ba37ef1b3e53894bf3a13254b6db822c59f37dff"
  }
 ]
