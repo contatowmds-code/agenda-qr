@@ -2050,5 +2050,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107883-v2.mp4",
   "gh_asset": 864252509,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4304853-v2 Carlos Gomes (RS): a 5ª menor cidade do R",
+  "arquivo": "videos/mapa-rs-4304853-v2.mp4",
+  "legenda": "Carlos Gomes (RS): a 5ª menor cidade do RS, com nome de músico #GaúchoNoMapa #CarlosGomes #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T20:33:00-03:00",
+  "drive_id": "11-7L3SZh4I8cQsKU8bRBaJ11ZJdxp9M-",
+  "tamanho": 263752525,
+  "ia": true,
+  "sha256": "c6c20de77c3340cea565bfc40f744c85660cc0951751683c7a3b27b8a0c37c6e"
  }
 ]
