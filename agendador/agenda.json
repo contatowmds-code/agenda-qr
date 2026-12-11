@@ -2352,7 +2352,10 @@
   "drive_id": "1HZQnBNR7Bqeso2uvwm1KEgYwdmJSuQ0R",
   "tamanho": 378713662,
   "ia": true,
-  "sha256": "af1af3140bbeee9ba63d9edf6672ea1d73e2b4d71f7eee046d765000e40e166f"
+  "sha256": "af1af3140bbeee9ba63d9edf6672ea1d73e2b4d71f7eee046d765000e40e166f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3516408-v2.mp4",
+  "gh_asset": 867016914,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5104203 Guiratinga (MT): a cidade da garça branca qu",
