@@ -2293,5 +2293,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5100607.mp4",
   "gh_asset": 866118073,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4322186-v2 Tupanci do Sul (RS): uma das menores cida",
+  "arquivo": "videos/mapa-rs-4322186-v2.mp4",
+  "legenda": "Tupanci do Sul (RS): uma das menores cidades do estado, com mais de 10 milhões de litros de leite por ano #GaúchoNoMapa #TupanciDoSul #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T13:23:00-03:00",
+  "drive_id": "1wXwLWEoJ1MpaqfkaUr4gQDlcgGkyUUKN",
+  "tamanho": 273194046,
+  "ia": true,
+  "sha256": "a52244b681da1563651fbcfcac5d7eff608c1c191a574139b9cdeca0b91da7d9"
  }
 ]
