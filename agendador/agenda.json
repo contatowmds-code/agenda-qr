@@ -2292,5 +2292,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4104808-v2.mp4",
   "gh_asset": 866736255,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3522307 Itapetininga (SP): a 3ª maior cidade do esta",
+  "arquivo": "videos/mapa-sp-3522307.mp4",
+  "legenda": "Itapetininga (SP): a 3ª maior cidade do estado em área tem nome tupi que quer dizer laje seca #PaulistaNoMapa #Itapetininga #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T16:25:00-03:00",
+  "drive_id": "1F_eBvYQjbj9DtkopG6a-q7nthItex3A4",
+  "tamanho": 355167270,
+  "ia": true,
+  "sha256": "2a64e59ca585fce8850b4f35c64fc4517b8c34191cd7dd41b461f0708772b912"
  }
 ]
