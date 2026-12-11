@@ -2271,5 +2271,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4304614-v2.mp4",
   "gh_asset": 866693325,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4104808-v2 Cascavel (PR): a cidade do Show Rural com",
+  "arquivo": "videos/mapa-pr-4104808-v2.mp4",
+  "legenda": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T18:36:00-03:00",
+  "drive_id": "1TrwVsHBaA_Rbll5YKJGcAb8vl2XmRUBi",
+  "tamanho": 217867826,
+  "ia": true,
+  "sha256": "aa8b926ce627dbd45c8218297eea555fa90451aed774150eb3550e19f310f8f5"
  }
 ]
