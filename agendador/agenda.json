@@ -2554,5 +2554,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-4300661-v2.mp4",
   "gh_asset": 867661533,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3541406 Presidente Prudente: nasceu de uma avenida e",
+  "arquivo": "videos/mapa-sp-3541406.mp4",
+  "legenda": "Presidente Prudente: nasceu de uma avenida e de uma estação de trem! #PaulistaNoMapa #PresidentePrudente #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T21:25:00-03:00",
+  "drive_id": "1BSdiz_UaesxEaTMaqbhoAU2s8Mo8QKkx",
+  "tamanho": 288334154,
+  "ia": true,
+  "sha256": "6b4abb8a6084020dd266d688a546bc6a78263ff5e45526cd4017c499562bf645"
  }
 ]
