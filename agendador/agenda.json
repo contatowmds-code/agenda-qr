@@ -2407,5 +2407,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3142809.mp4",
   "gh_asset": 867174345,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4309654 Hulha Negra (RS): a cidade com mais de 57 mi",
+  "arquivo": "videos/mapa-rs-4309654.mp4",
+  "legenda": "Hulha Negra (RS): a cidade com mais de 57 milhões de reais em soja e um nome que vem do carvão #GaúchoNoMapa #HulhaNegra #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T17:48:00-03:00",
+  "drive_id": "1GElzV_J2qURH2Dws7zHXDkMYEyx4nKAk",
+  "tamanho": 269815918,
+  "ia": true,
+  "sha256": "1ecebdb92d0cb61905980007a476e082be2b150dc79808baf5748dacec94286f"
  }
 ]
