@@ -1003,7 +1003,10 @@
   "drive_id": "1tBGXZMXlfMNOAxOUnKhPXVLkb7T8OFrC",
   "tamanho": 67899785,
   "ia": true,
-  "sha256": "ab117ffa26bed8c172bda60b0691c982ccfb21b781971073a0b81ca3ef6a3f48"
+  "sha256": "ab117ffa26bed8c172bda60b0691c982ccfb21b781971073a0b81ca3ef6a3f48",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-tramontina-a.mp4",
+  "gh_asset": 868504210,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-weg-b Mito ou verdade: a WEG só faz motor",
