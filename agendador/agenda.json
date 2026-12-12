@@ -1890,7 +1890,10 @@
   "sha256": "b92c29ec30262560d0941bbbf4de5e5df0b9e57c27b05dfa5b2706f9820eed3e",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-minerio-b.mp4",
   "gh_asset": 870354468,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 19:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp explica-santos-b O Porto de Santos fica em São Paulo",
