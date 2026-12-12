@@ -4380,5 +4380,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-91212303.mp4",
   "gh_asset": 871464433,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 77121209003 Bastidores da Bauducco: 5 passos da idei",
+  "arquivo": "videos/mapa-sp-77121209003.mp4",
+  "legenda": "Bastidores da Bauducco: 5 passos da ideia à estrada #PaulistaNoMapa #Bauducco #Guarulhos",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T23:04:00-03:00",
+  "drive_id": "1QlDy7uH2eSFrVN5Ym_e_HZ0YX1Tk41wl",
+  "tamanho": 168057294,
+  "ia": true,
+  "sha256": "af6a0032fd30b70837a3be163b8753f1f725cd4f09724502c7ee58ddc93fb1b4"
  }
 ]
