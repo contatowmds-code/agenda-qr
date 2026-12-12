@@ -3836,11 +3836,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:20:10-03:00",
+  "quando": "2026-12-12T15:37:00-03:00",
   "drive_id": "131FmI7gshmdlvp3W3fHC_XNBv1GBMkF_",
   "tamanho": 89520376,
   "ia": true,
-  "sha256": "e1ad984be88219fb01708852628778f9ba5211b0c4ebc142701d73c22f265ceb"
+  "sha256": "e1ad984be88219fb01708852628778f9ba5211b0c4ebc142701d73c22f265ceb",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-7700103.mp4",
+  "gh_asset": 870262869,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4106902 Curitiba: a youtuber Kéfera nasceu aqui e vo",
