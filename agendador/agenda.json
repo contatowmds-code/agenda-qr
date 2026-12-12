@@ -1695,7 +1695,10 @@
   "drive_id": "18ENL2MvBhZowVHjE8ehIG_2Z3dwuCxh0",
   "tamanho": 28102848,
   "ia": true,
-  "sha256": "1ff8169e0bf28f71526d9f446412a90c0540f7fceb54853b02d98fff7e686d38"
+  "sha256": "1ff8169e0bf28f71526d9f446412a90c0540f7fceb54853b02d98fff7e686d38",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-explica-araucaria-a.mp4",
+  "gh_asset": 868762633,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br explica-fusos-c Quantos horários cabem numa viagem p",
