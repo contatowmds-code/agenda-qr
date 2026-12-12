@@ -3470,11 +3470,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T06:43:30-03:00",
+  "quando": "2026-12-12T12:03:00-03:00",
   "drive_id": "1Z66KZpIh2hoSqcqsSBFlEkWiuNmY3v14",
   "tamanho": 90932755,
   "ia": true,
-  "sha256": "e4e252bcd948f013023a8dae9dd598db6ae025e4b53f4440524a03dab293959f"
+  "sha256": "e4e252bcd948f013023a8dae9dd598db6ae025e4b53f4440524a03dab293959f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4116208.mp4",
+  "gh_asset": 870187803,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 77121208322 Bastidores da Faber-Castell: da ripa ao ",
