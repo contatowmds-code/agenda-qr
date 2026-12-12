@@ -2087,11 +2087,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:35:18-03:00",
+  "quando": "2026-12-12T03:06:02-03:00",
   "drive_id": "1n15VcZXlkbyen5uiD6vfVnsKeVP5k2ky",
   "tamanho": 25501568,
   "ia": true,
-  "sha256": "065ff2a3045266b48735b2b4c12b2d8331a7831ee0112d5a4dd8d92ea1141ade"
+  "sha256": "065ff2a3045266b48735b2b4c12b2d8331a7831ee0112d5a4dd8d92ea1141ade",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-explica-araucaria-b.mp4",
+  "gh_asset": 868852013,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr explica-araucaria-c 3 coisas que ninguém te conta so",
