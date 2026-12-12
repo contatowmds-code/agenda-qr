@@ -2711,5 +2711,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4114906-v2.mp4",
   "gh_asset": 868015417,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3151800-v3 Poços de Caldas (MG): a cidade dos cassin",
+  "arquivo": "videos/mapa-mg-3151800-v3.mp4",
+  "legenda": "Poços de Caldas (MG): a cidade dos cassinos que apostou no turismo #MineiroNoMapa #PoçosDeCaldas #MinasGerais",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T22:09:00-03:00",
+  "drive_id": "16PdeDMixlHv15FiDAuQTtaKGCLjD9Xo3",
+  "tamanho": 312115404,
+  "ia": true,
+  "sha256": "4209e49d6ee09881626ae9e3f3599d99d4fb573c2761704c2845dd621fac0441"
  }
 ]
