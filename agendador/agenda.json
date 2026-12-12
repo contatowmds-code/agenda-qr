@@ -1891,7 +1891,10 @@
   "drive_id": "122tEm4ZTTyvEUPd2Lv9w6-cjef3EO61H",
   "tamanho": 69397159,
   "ia": true,
-  "sha256": "3d7656301605a029f4cbb72506194298a583b63609e328b4f197ad75538e3817"
+  "sha256": "3d7656301605a029f4cbb72506194298a583b63609e328b4f197ad75538e3817",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-pirarucu-a.mp4",
+  "gh_asset": 868804494,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte explica-pororoca-c 3 segredos da pororoca, a onda",
