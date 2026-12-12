@@ -2297,7 +2297,10 @@
   "sha256": "57f649137180037f0bd7d6c22dd8ec697d88511b0618257648f245ef4bc1dd91",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-cebola-b.mp4",
   "gh_asset": 868814076,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 77121205461 Como a Cacau Show faz chocolate em Itape",
