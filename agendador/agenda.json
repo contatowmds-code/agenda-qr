@@ -1727,5 +1727,22 @@
   "tamanho": 40095365,
   "ia": true,
   "sha256": "c853d8031e0c55f372417f87119a22167a02ac8abec12be8780a5411f86f6743"
+ },
+ {
+  "id": "mapa-sp construtor-metro-sp-a Como o metrô de São Paulo func",
+  "arquivo": "videos/mapa-sp-construtor-metro-sp-a.mp4",
+  "legenda": "Como o metrô de São Paulo funciona? #PaulistaNoMapa #Metrô #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T02:33:57-03:00",
+  "drive_id": "1xivh4f7qgqm-WOJLU5KeBOjXysySNwbz",
+  "tamanho": 61016383,
+  "ia": true,
+  "sha256": "e4805d71ff8547edd908f6df2c252f5adcc4f5424a5d956f32678030232a11db"
  }
 ]
