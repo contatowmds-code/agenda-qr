@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-12T13:39:37+00:00",
+ "conferido": "2026-12-12T16:53:30+00:00",
  "reels": [
+  {
+   "id": "18113294867248660",
+   "quando": "2026-12-12T15:41:19+0000",
+   "legenda": "5 passos de um jato Embraer, da tela à pista #BrasilNoMapa #Embraer #Brasil",
+   "link": "https://www.instagram.com/reel/Dg2pbQ_sP83/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17958912336319846",
    "quando": "2026-12-12T13:34:02+0000",
    "legenda": "Embraer: 5 mitos sobre como o avião é feito #BrasilNoMapa #Embraer #Brasil",
    "link": "https://www.instagram.com/reel/Dg2a2DgxlM2/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18080477753781059",
@@ -17,7 +26,7 @@
    "legenda": "Como a Embraer faz um avião? #BrasilNoMapa #Embraer #Brasil",
    "link": "https://www.instagram.com/reel/Dg2aV7KxYdr/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -26,7 +35,7 @@
    "legenda": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #BrasilNoMapa #FusoHorário",
    "link": "https://www.instagram.com/reel/Dg2PfIaA0zs/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -67,7 +76,7 @@
    "legenda": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "link": "https://www.instagram.com/reel/Dg1_gfYMwbB/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 14,
    "comentarios": 0
   },
   {
@@ -471,15 +480,6 @@
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "17906261910608151",
-   "quando": "2026-12-04T02:59:51+0000",
-   "legenda": "Nova Iguaçu (RJ): a cidade com 24 mil hectares de Mata Atlântica #BrasilNoMapa #NovaIguaçu #RioDeJaneiro",
-   "link": "https://www.instagram.com/reel/Dggr8Q-oyph/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -518,7 +518,7 @@
   {
    "titulo": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #Shorts",
    "quando": "2026-12-12T08:12:11Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ARjQQjoJVew"
@@ -526,7 +526,7 @@
   {
    "titulo": "Como Itaipu gera luz? De rio a tomada em 5 passos #Shorts",
    "quando": "2026-12-12T08:04:21Z",
-   "views": 1,
+   "views": 0,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UVxEQDBbLGI"
@@ -806,6 +806,20 @@
  ],
  "facebook": [
   {
+   "titulo": "5 passos de um jato Embraer, da tela à pista #BrasilNoMapa #Embraer #Brasil",
+   "quando": "2026-12-12T15:43:04+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/30102882209399489/"
+  },
+  {
+   "titulo": "Embraer: 5 mitos sobre como o avião é feito #BrasilNoMapa #Embraer #Brasil",
+   "quando": "2026-12-12T13:52:40+0000",
+   "views": 2,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1158902873724638/"
+  },
+  {
    "titulo": "Como a Embraer faz um avião? #BrasilNoMapa #Embraer #Brasil",
    "quando": "2026-12-12T13:31:36+0000",
    "views": 0,
@@ -815,7 +829,7 @@
   {
    "titulo": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #BrasilNoMapa #FusoHorário",
    "quando": "2026-12-12T12:36:01+0000",
-   "views": 0,
+   "views": 81,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1731694458372838/"
   },
@@ -829,7 +843,7 @@
   {
    "titulo": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
    "quando": "2026-12-12T11:16:56+0000",
-   "views": 107,
+   "views": 141,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1884616822662402/"
   },
@@ -843,14 +857,14 @@
   {
    "titulo": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "quando": "2026-12-12T09:35:41+0000",
-   "views": 144,
+   "views": 156,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/4648896268682068/"
   },
   {
    "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #BrasilNoMapa #Biomas #Pantanal",
    "quando": "2026-12-12T08:44:44+0000",
-   "views": 163,
+   "views": 165,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1194681949582417/"
   },
@@ -885,7 +899,7 @@
   {
    "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #BrasilNoMapa #Urupá #Rondônia",
    "quando": "2026-12-12T01:57:14+0000",
-   "views": 48,
+   "views": 49,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1458964413056566/"
   },
@@ -955,7 +969,7 @@
   {
    "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #BrasilNoMapa #SerraDaSaudade #MinasGerais",
    "quando": "2026-12-05T10:17:27+0000",
-   "views": 233,
+   "views": 234,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1166858695760186/"
   },
@@ -1070,20 +1084,6 @@
    "views": 0,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1828389335016708/"
-  },
-  {
-   "titulo": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #MiguelLeão #Piauí #turismo",
-   "quando": "2026-12-03T13:04:29+0000",
-   "views": 0,
-   "segundos": 99,
-   "link": "https://www.facebook.com/reel/1666789338268970/"
-  },
-  {
-   "titulo": "Engenho Velho: a pequena cidade gaúcha onde mais da metade é terra indígena #BrasilNoMapa #EngenhoVelho #RioGrandeDoSul",
-   "quando": "2026-12-03T11:55:09+0000",
-   "views": 0,
-   "segundos": 119,
-   "link": "https://www.facebook.com/reel/3014045618935163/"
   }
  ],
  "pagina": {
@@ -1094,6 +1094,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 97,
-  "media_count": 85
+  "media_count": 86
  }
 }

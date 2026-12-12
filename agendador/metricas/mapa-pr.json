@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-12T13:39:37+00:00",
+ "conferido": "2026-12-12T16:53:30+00:00",
  "reels": [
+  {
+   "id": "18138525553666038",
+   "quando": "2026-12-12T16:47:04+0000",
+   "legenda": "Curitiba: antes da fama, o que a Kéfera fazia por aqui #ParanaenseNoMapa #Curitiba",
+   "link": "https://www.instagram.com/reel/Dg2w8EOx3PA/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18121504685088113",
+   "quando": "2026-12-12T15:07:29+0000",
+   "legenda": "Como Morretes nasceu entre os morros: ouro, porto e erva-mate #ParanaenseNoMapa #Morretes",
+   "link": "https://www.instagram.com/reel/Dg2llEpCYmk/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18126614497917002",
    "quando": "2026-12-12T12:32:58+0000",
    "legenda": "Como a erva-mate vira chimarrão? #ParanaenseNoMapa #ErvaMate #Paraná",
    "link": "https://www.instagram.com/reel/Dg2T4HZPI6T/",
    "tipo": "REELS",
-   "curtidas": 13,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 53,
+   "comentarios": 0
   },
   {
    "id": "18646496638001683",
@@ -80,7 +98,7 @@
    "legenda": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
    "link": "https://www.instagram.com/reel/Dg19BToIjw0/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -135,12 +153,13 @@
    "link": "https://www.instagram.com/reel/Dg1K7UGTeAW/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 2,
+   "comentarios": 3,
    "comentarios_top": [
+    "Faz a cidade guairaça",
     "Missal",
     "Roncador"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -149,7 +168,7 @@
    "legenda": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
    "link": "https://www.instagram.com/reel/Dg1Ea0PhFf-/",
    "tipo": "REELS",
-   "curtidas": 69,
+   "curtidas": 71,
    "comentarios": 5,
    "comentarios_top": [
     "Eu sou de uniao",
@@ -358,7 +377,7 @@
    "legenda": "Ventania (PR): o nome vem de um tufão que devastou a região #Ventania #Paraná #História",
    "link": "https://www.instagram.com/reel/DgimvJuqnYl/",
    "tipo": "REELS",
-   "curtidas": 41,
+   "curtidas": 42,
    "comentarios": 15,
    "comentarios_top": [
     "Francisco Beltrão",
@@ -435,8 +454,11 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 2,
-   "comentarios_top": [],
-   "comentarios_lidos": 0,
+   "comentarios_top": [
+    "Santa Isabel do oeste PR",
+    "Cruz machado"
+   ],
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -465,36 +487,29 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18139671604670176",
-   "quando": "2026-12-04T01:01:29+0000",
-   "legenda": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Prudentópolis #Paraná #Cachoeira",
-   "link": "https://www.instagram.com/reel/DggeYENs425/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "União da Vitória"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18050199698833529",
-   "quando": "2026-12-04T00:18:57+0000",
-   "legenda": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #PinhalDeSãoBento #Paraná #História",
-   "link": "https://www.instagram.com/reel/DggZh5VhP_l/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Curitiba: antes da fama, o que a Kéfera fazia por aqui #Shorts",
+   "quando": "2026-12-12T16:44:48Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/CP2__U7ofO4"
+  },
+  {
+   "titulo": "Como Morretes nasceu entre os morros: ouro, porto e erva-mate #Shorts",
+   "quando": "2026-12-12T15:05:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/4f6OH7IMjeE"
+  },
+  {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T12:29:39Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y5IrdID8L9c"
@@ -518,7 +533,7 @@
   {
    "titulo": "3 segredos de Itaipu que ninguém te conta #Shorts",
    "quando": "2026-12-12T10:55:37Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/575NSgwHuMc"
@@ -526,7 +541,7 @@
   {
    "titulo": "Como Itaipu transforma água em energia? #Shorts",
    "quando": "2026-12-12T10:39:33Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/-PY2s0LSHMI"
@@ -534,7 +549,7 @@
   {
    "titulo": "Como o pinus vira papel? Do Paraná à sua mão #Shorts",
    "quando": "2026-12-12T10:21:01Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fAGBLYnhR8Q"
@@ -542,7 +557,7 @@
   {
    "titulo": "Coamo: 6 mitos e verdades que você nunca ouviu #Shorts",
    "quando": "2026-12-12T09:32:44Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6a6SAzP6uT8"
@@ -550,7 +565,7 @@
   {
    "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #Shorts",
    "quando": "2026-12-12T09:27:54Z",
-   "views": 115,
+   "views": 149,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q5-Y23lkGTE"
@@ -558,7 +573,7 @@
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #Shorts",
    "quando": "2026-12-12T09:14:34Z",
-   "views": 527,
+   "views": 849,
    "curtidas": 23,
    "comentarios": 0,
    "link": "https://youtu.be/ajHjrW8E2xQ"
@@ -566,7 +581,7 @@
   {
    "titulo": "Itaipu gasta água? 8 mitos e verdades sobre a usina #Shorts",
    "quando": "2026-12-12T08:41:52Z",
-   "views": 54,
+   "views": 98,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3ngqaiBt0u0"
@@ -574,7 +589,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre a araucária #Shorts",
    "quando": "2026-12-12T08:27:36Z",
-   "views": 0,
+   "views": 50,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_WFGH4Dnw7k"
@@ -582,15 +597,15 @@
   {
    "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #Shorts",
    "quando": "2026-12-12T08:26:38Z",
-   "views": 194,
-   "curtidas": 5,
+   "views": 240,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ZJKtut6NUIo"
   },
   {
    "titulo": "De onde vem o pinhão que você come no frio? #Shorts",
    "quando": "2026-12-12T08:19:32Z",
-   "views": 136,
+   "views": 183,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/b2pVs3bJ3yo"
@@ -598,15 +613,15 @@
   {
    "titulo": "Como Itaipu gera energia? Do rio à lâmpada #Shorts",
    "quando": "2026-12-12T05:00:36Z",
-   "views": 346,
-   "curtidas": 8,
+   "views": 590,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/9EYpCCG0z5I"
   },
   {
    "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
    "quando": "2026-12-12T01:56:58Z",
-   "views": 135,
+   "views": 248,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/CjJGgqmc-2k"
@@ -614,23 +629,23 @@
   {
    "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
    "quando": "2026-12-12T01:00:18Z",
-   "views": 444,
-   "curtidas": 16,
+   "views": 633,
+   "curtidas": 18,
    "comentarios": 2,
    "link": "https://youtu.be/w2HzbEbhidw"
   },
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
    "quando": "2026-12-12T00:01:40Z",
-   "views": 138,
+   "views": 172,
    "curtidas": 3,
-   "comentarios": 2,
+   "comentarios": 3,
    "link": "https://youtu.be/GSK-mK1P7Sg"
   },
   {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
    "quando": "2026-12-11T21:36:42Z",
-   "views": 85,
+   "views": 105,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WaPD3UwgXrw"
@@ -638,7 +653,7 @@
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
    "quando": "2026-12-11T20:51:58Z",
-   "views": 91,
+   "views": 108,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q-dzFN_1X-4"
@@ -646,7 +661,7 @@
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #Shorts",
    "quando": "2026-12-11T18:36:50Z",
-   "views": 72,
+   "views": 103,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/-k-T_FspXOs"
@@ -654,7 +669,7 @@
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 85,
+   "views": 101,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/id2Wkot5fxQ"
@@ -662,7 +677,7 @@
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
    "quando": "2026-12-11T09:54:33Z",
-   "views": 93,
+   "views": 120,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/jQm_zMAwlJg"
@@ -670,7 +685,7 @@
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #Shorts",
    "quando": "2026-12-11T01:58:11Z",
-   "views": 202,
+   "views": 220,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/MhJ8SQq3aOw"
@@ -694,7 +709,7 @@
   {
    "titulo": "Andirá, Paraná: o nome da cidade quer dizer morcego! #Shorts",
    "quando": "2026-12-05T01:30:49Z",
-   "views": 667,
+   "views": 668,
    "curtidas": 11,
    "comentarios": 10,
    "link": "https://youtu.be/rQBBAVPXTmk"
@@ -766,7 +781,7 @@
   {
    "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #Shorts",
    "quando": "2026-12-04T09:10:02Z",
-   "views": 167,
+   "views": 170,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/9wyj3Uj0v94"
@@ -790,29 +805,27 @@
   {
    "titulo": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Shorts",
    "quando": "2026-12-04T02:16:03Z",
-   "views": 71,
+   "views": 72,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/AnLq0W3-JTU"
-  },
-  {
-   "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Shorts",
-   "quando": "2026-12-04T01:38:04Z",
-   "views": 64,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/vvlOGUPAzMk"
-  },
-  {
-   "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
-   "quando": "2026-12-04T00:57:44Z",
-   "views": 543,
-   "curtidas": 9,
-   "comentarios": 0,
-   "link": "https://youtu.be/V0YtGSGEyVE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Curitiba: antes da fama, o que a Kéfera fazia por aqui #ParanaenseNoMapa #Curitiba",
+   "quando": "2026-12-12T16:46:55+0000",
+   "views": 0,
+   "segundos": 92,
+   "link": "https://www.facebook.com/reel/2390035395173130/"
+  },
+  {
+   "titulo": "Como Morretes nasceu entre os morros: ouro, porto e erva-mate #ParanaenseNoMapa #Morretes",
+   "quando": "2026-12-12T15:07:37+0000",
+   "views": 0,
+   "segundos": 69,
+   "link": "https://www.facebook.com/reel/1212578444768477/"
+  },
   {
    "titulo": "Como a erva-mate vira chimarrão? #ParanaenseNoMapa #ErvaMate #Paraná",
    "quando": "2026-12-12T12:32:45+0000",
@@ -851,7 +864,7 @@
   {
    "titulo": "Como o pinus vira papel? Do Paraná à sua mão #ParanaenseNoMapa #Papel #Paraná",
    "quando": "2026-12-12T10:18:49+0000",
-   "views": 233,
+   "views": 236,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/952281621183676/"
   },
@@ -872,7 +885,7 @@
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
    "quando": "2026-12-12T09:13:11+0000",
-   "views": 124,
+   "views": 134,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1741091547581724/"
   },
@@ -942,14 +955,14 @@
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #ParanaenseNoMapa #TerraBoa #Paraná",
    "quando": "2026-12-11T20:54:27+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/2198343034389381/"
   },
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #ParanaenseNoMapa #Guapirama #Paraná",
    "quando": "2026-12-11T18:39:28+0000",
-   "views": 200,
+   "views": 203,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1027907516411798/"
   },
@@ -1078,20 +1091,6 @@
    "views": 3,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1517151413622308/"
-  },
-  {
-   "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Prudentópolis #Paraná #Cachoeira",
-   "quando": "2026-12-04T01:01:20+0000",
-   "views": 1,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1673662707540867/"
-  },
-  {
-   "titulo": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #PinhalDeSãoBento #Paraná #História",
-   "quando": "2026-12-04T00:19:05+0000",
-   "views": 2,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1452969956475318/"
   }
  ],
  "pagina": {
@@ -1101,7 +1100,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 205,
-  "media_count": 107
+  "followers_count": 208,
+  "media_count": 109
  }
 }

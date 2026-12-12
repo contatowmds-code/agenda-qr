@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-12T13:39:37+00:00",
+ "conferido": "2026-12-12T16:53:30+00:00",
  "reels": [
+  {
+   "id": "18115697750169840",
+   "quando": "2026-12-12T15:45:54+0000",
+   "legenda": "5 passos para fazer uma Honda em Manaus #NorteNoMapa #Honda #Manaus",
+   "link": "https://www.instagram.com/reel/Dg2p-pWq-OF/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18079727180759503",
    "quando": "2026-12-12T13:25:57+0000",
    "legenda": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
    "link": "https://www.instagram.com/reel/Dg2Z8vKKsCf/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18150679654590782",
@@ -98,7 +107,7 @@
    "legenda": "Como o pirarucu do Amazonas chega ao seu prato? #NorteNoMapa #Pirarucu #Amazonas",
    "link": "https://www.instagram.com/reel/Dg1m28azt8N/",
    "tipo": "REELS",
-   "curtidas": 20,
+   "curtidas": 23,
    "comentarios": 0
   },
   {
@@ -388,22 +397,13 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18123427834992349",
-   "quando": "2026-12-03T18:38:10+0000",
-   "legenda": "Pimenteiras do Oeste (RO): a menor cidade de Rondônia, só 2.308 moradores #PimenteirasDoOeste #Rondônia #Guaporé",
-   "link": "https://www.instagram.com/reel/DgfyiSBTahv/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Açaí não é doce? 6 mitos que todo mundo acredita #Shorts",
    "quando": "2026-12-12T08:39:32Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1vv_orSG7IM"
@@ -443,7 +443,7 @@
   {
    "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
    "quando": "2026-12-12T06:42:12Z",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/90MlhLlDoFY"
@@ -451,7 +451,7 @@
   {
    "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #Shorts",
    "quando": "2026-12-12T05:21:09Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/IYz7ssajd4I"
@@ -459,7 +459,7 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 134,
+   "views": 163,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
@@ -467,7 +467,7 @@
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 113,
+   "views": 166,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
@@ -475,7 +475,7 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 180,
+   "views": 202,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
@@ -507,7 +507,7 @@
   {
    "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #Shorts",
    "quando": "2026-12-11T13:58:53Z",
-   "views": 2,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5JPlR89Xg18"
@@ -515,7 +515,7 @@
   {
    "titulo": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #Shorts",
    "quando": "2026-12-11T13:19:34Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d0xs2ih3gIU"
@@ -523,15 +523,15 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 239,
-   "curtidas": 6,
+   "views": 269,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
   },
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 150,
+   "views": 158,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
@@ -539,7 +539,7 @@
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 122,
+   "views": 123,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -627,7 +627,7 @@
   {
    "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #Shorts",
    "quando": "2026-12-04T21:45:35Z",
-   "views": 236,
+   "views": 237,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4NaDTjQ5xZA"
@@ -675,7 +675,7 @@
   {
    "titulo": "Pimenteiras do Oeste (RO): a menor cidade de Rondônia, só 2.308 moradores #Shorts",
    "quando": "2026-12-03T18:37:01Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RtZ1yPZcJ7M"
@@ -683,7 +683,7 @@
   {
    "titulo": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Shorts",
    "quando": "2026-12-03T17:47:50Z",
-   "views": 34,
+   "views": 35,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/TDdB75XtNO4"
@@ -723,9 +723,16 @@
  ],
  "facebook": [
   {
+   "titulo": "5 passos para fazer uma Honda em Manaus #NorteNoMapa #Honda #Manaus",
+   "quando": "2026-12-12T15:46:02+0000",
+   "views": 0,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1002225292538871/"
+  },
+  {
    "titulo": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
    "quando": "2026-12-12T13:26:02+0000",
-   "views": 0,
+   "views": 238,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1173444008394859/"
   },
@@ -746,7 +753,7 @@
   {
    "titulo": "Como a seringueira da Amazônia vira pneu? #NorteNoMapa #Borracha #Amazônia",
    "quando": "2026-12-12T09:41:01+0000",
-   "views": 255,
+   "views": 257,
    "segundos": 64,
    "link": "https://www.facebook.com/reel/2354679352041653/"
   },
@@ -994,13 +1001,6 @@
    "views": 0,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/862623103610385/"
-  },
-  {
-   "titulo": "Taipas do Tocantins (TO): asfalto de R$ 68 milhões depois de 35 anos #TaipasDoTocantins #Tocantins #estrada",
-   "quando": "2026-12-03T14:05:23+0000",
-   "views": 0,
-   "segundos": 103,
-   "link": "https://www.facebook.com/reel/982679844608372/"
   }
  ],
  "pagina": {
@@ -1011,6 +1011,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 89
+  "media_count": 90
  }
 }
