@@ -3500,7 +3500,7 @@
    "tiktok": "b:1:6b1d5c6aeb81417f37148ead:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1797086314"
   },
   "erros": {
-   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+   "youtube": "youtube em espera até 12/12 16:43 (limite de envios do canal)"
   },
   "fb_direto_em": "2026-12-12T11:16:55+00:00"
  },
