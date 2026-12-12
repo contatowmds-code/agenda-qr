@@ -4171,11 +4171,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T09:34:47-03:00",
+  "quando": "2026-12-12T09:59:57-03:00",
   "drive_id": "1MKoSuedXEv1A4y0Ey7uNwmvqMHzqScWG",
   "tamanho": 67918452,
   "ia": true,
-  "sha256": "58f8bf3cce7a091a7e465f46388e79803e698252d540b6c8367370556e257541"
+  "sha256": "58f8bf3cce7a091a7e465f46388e79803e698252d540b6c8367370556e257541",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-6812001.mp4",
+  "gh_asset": 870126791,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 7261302 Honda em Manaus: 5 mitos sobre a fábrica",
