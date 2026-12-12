@@ -3428,11 +3428,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T04:57:42-03:00",
+  "quando": "2026-12-12T07:01:52-03:00",
   "drive_id": "1EougfWpa0o08Fi7j15VS5zFy2_z0PlDG",
   "tamanho": 71369322,
   "ia": true,
-  "sha256": "81345e4345a873b32ca7eed902555c569032b4fb0a400c729ba3827622e0bd57"
+  "sha256": "81345e4345a873b32ca7eed902555c569032b4fb0a400c729ba3827622e0bd57",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-791212006242.mp4",
+  "gh_asset": 869538260,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4209102 Joinville: o youtuber Flakes Power é daqui e",
