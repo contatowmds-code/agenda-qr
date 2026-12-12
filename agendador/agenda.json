@@ -2429,7 +2429,10 @@
   "drive_id": "1C4ATYHHh9EDfIjmCr43O0spvF8dtwsr1",
   "tamanho": 37914397,
   "ia": true,
-  "sha256": "923d1384eace34805d3c13c1464236b6e034c0b735c17e93720929d8137af99e"
+  "sha256": "923d1384eace34805d3c13c1464236b6e034c0b735c17e93720929d8137af99e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-algodao-a.mp4",
+  "gh_asset": 868845803,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-etanol-a Como o milho do Mato Grosso vira",
