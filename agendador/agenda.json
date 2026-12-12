@@ -3388,7 +3388,10 @@
   "sha256": "136d0249d70e395c02db2842c1de55f97f08f14ae07be0439a8228d4ce70ef7b",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-cataratas-a.mp4",
   "gh_asset": 870310951,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 18:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-rs construtor-la-a Como a lã vira poncho gaúcho?",
