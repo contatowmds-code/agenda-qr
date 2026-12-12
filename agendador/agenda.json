@@ -3079,7 +3079,10 @@
   "sha256": "4848be6255534d5c0b1269db05043849eaa24f4a05bbf48c9e490a3ae3fe06c3",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-78121206203.mp4",
   "gh_asset": 869118174,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr 78121206202 Coamo: 6 mitos e verdades que você nunca",
