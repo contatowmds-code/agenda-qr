@@ -1009,11 +1009,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:14:17-03:00",
+  "quando": "2026-12-12T15:32:00-03:00",
   "drive_id": "1kMt5MVON3TCPESEWirE4YjBN8VF9Iqyb",
   "tamanho": 81802250,
   "ia": true,
-  "sha256": "acf2a8cf3a03d33c4deb77c74c5c445849fdd321650b0606e0ef937a4c7c406e"
+  "sha256": "acf2a8cf3a03d33c4deb77c74c5c445849fdd321650b0606e0ef937a4c7c406e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-ita-a.mp4",
+  "gh_asset": 870294950,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs explica-churrasco-a Como nasceu o churrasco gaúcho?",
