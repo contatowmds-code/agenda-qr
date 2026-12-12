@@ -2895,7 +2895,10 @@
   "sha256": "6b7e1d320903f5befca8b599b6bfa07d03e7391edec4c0d45f2d694ba77de5c6",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3555406.mp4",
   "gh_asset": 869889049,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 11:21 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-rs construtor-geada-a Como nasce a geada no pampa gaúch",
