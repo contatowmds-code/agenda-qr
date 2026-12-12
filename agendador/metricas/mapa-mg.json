@@ -1,6 +1,50 @@
 {
- "conferido": "2026-12-12T02:25:26+00:00",
+ "conferido": "2026-12-12T05:33:23+00:00",
  "reels": [
+  {
+   "id": "17932940217186330",
+   "quando": "2026-12-12T05:29:57+0000",
+   "legenda": "Como o café vira cafezinho em Minas? #MineiroNoMapa #CaféMineiro #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg1jg-_gVuW/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18111065609333706",
+   "quando": "2026-12-12T05:26:44+0000",
+   "legenda": "Queijo minas artesanal: o segredo do pingo que dá o sabor #MineiroNoMapa #QueijoMinas #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg1jIt7qBAM/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17958244050083426",
+   "quando": "2026-12-12T05:07:39+0000",
+   "legenda": "Como é feito o queijo minas artesanal? #MineiroNoMapa #QueijoMinas #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg1g7lJhS2g/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18115382474351770",
+   "quando": "2026-12-12T02:47:28+0000",
+   "legenda": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #MineiroNoMapa #CampoDoMeio #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg1Q286TbA8/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 3,
+   "comentarios_top": [
+    "Vou até parar de seguir pedi um monte de vezes são João del rei",
+    "Faz são João del rei",
+    "😍😍😍😍"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18458993866121310",
    "quando": "2026-12-12T01:35:57+0000",
@@ -8,8 +52,7 @@
    "link": "https://www.instagram.com/reel/Dg1Io2gg7in/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18117845486605575",
@@ -17,7 +60,7 @@
    "legenda": "Poços de Caldas (MG): a cidade das águas quentes #PocosdeCaldas #MinasGerais #MineiroNoMapa",
    "link": "https://www.instagram.com/reel/Dg1CwTnsHjp/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 4,
    "comentarios": 1,
    "comentarios_top": [
     "Ipaba"
@@ -64,7 +107,12 @@
    "link": "https://www.instagram.com/reel/DgzxK8JBPKl/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Não desisti de Felixlândia ainda não em"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17981331216158842",
@@ -73,7 +121,12 @@
    "link": "https://www.instagram.com/reel/Dgzp7EeBv5k/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Caramdai"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17938272933411787",
@@ -360,7 +413,7 @@
    "legenda": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #CoronelFabriciano #MinasGerais",
    "link": "https://www.instagram.com/reel/DggrX5duPkc/",
    "tipo": "REELS",
-   "curtidas": 326,
+   "curtidas": 327,
    "comentarios": 32,
    "comentarios_top": [
     "Eu moro em fabriciano",
@@ -462,90 +515,61 @@
    "tipo": "REELS",
    "curtidas": 9,
    "comentarios": 0
-  },
-  {
-   "id": "18112268600295216",
-   "quando": "2026-12-03T16:57:34+0000",
-   "legenda": "Douradoquara: o Rio Dourados e a cidade do Triângulo Mineiro #MineiroNoMapa #Douradoquara #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dgfm_d5Bd3u/",
-   "tipo": "REELS",
-   "curtidas": 12,
-   "comentarios": 8,
-   "comentarios_top": [
-    "Nova era",
-    "Santana de Cataguases ,zona da Mata Mineira",
-    "San marino",
-    "Cade Ataléia MG",
-    "Cade Ataléia MG cara",
-    "Cade Ataléia MG",
-    "Cade Ataléia MG",
-    "Felixlandiaaa"
-   ],
-   "comentarios_lidos": 8,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18113476619189676",
-   "quando": "2026-12-03T15:44:27+0000",
-   "legenda": "Nova Lima: a cidade do ouro com PIB de 12 bilhões #MineiroNoMapa #NovaLima #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgfejtgKKcL/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Nova era",
-    "Ainda espero Felixlândia viu",
-    "Campo do meio"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18251668351311412",
-   "quando": "2026-12-03T13:59:59+0000",
-   "legenda": "Seritinga: o nome quer dizer morro branco #MineiroNoMapa #Seritinga #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgfSqi0ukrl/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
-  },
-  {
-   "id": "18124599229945569",
-   "quando": "2026-12-03T12:35:14+0000",
-   "legenda": "Passos: a cidade que produz quase 90 milhões de litros de leite #MineiroNoMapa #Passos #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgfI5lfTefC/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 2,
-   "comentarios_top": [
-    "BIAS FORTES POR FAVOR 🔥🔥🔥🔥🔥",
-    "Felixlândiaaaa sou seguidor já"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #Shorts",
-   "quando": "2026-12-12T01:38:21Z",
+   "titulo": "Como o café vira cafezinho em Minas? #Shorts",
+   "quando": "2026-12-12T05:28:05Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/BkThUr-XjpI"
+  },
+  {
+   "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #Shorts",
+   "quando": "2026-12-12T05:24:51Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/FL9zDSQEX70"
+  },
+  {
+   "titulo": "Como é feito o queijo minas artesanal? #Shorts",
+   "quando": "2026-12-12T05:05:36Z",
    "views": 1,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JsMAV9GMstg"
+  },
+  {
+   "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #Shorts",
+   "quando": "2026-12-12T02:44:21Z",
+   "views": 56,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/R9oSJugVEdk"
+  },
+  {
+   "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #Shorts",
+   "quando": "2026-12-12T01:38:21Z",
+   "views": 105,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/iWylG1-3RZE"
   },
   {
    "titulo": "Poços de Caldas (MG): a cidade das águas quentes #Shorts",
    "quando": "2026-12-12T00:45:41Z",
-   "views": 23,
-   "curtidas": 0,
+   "views": 66,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/mEeBB4-RcDE"
   },
   {
    "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Shorts",
    "quando": "2026-12-11T18:29:09Z",
-   "views": 102,
+   "views": 113,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/wa6B4MujyPc"
@@ -553,15 +577,15 @@
   {
    "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
    "quando": "2026-12-11T17:18:09Z",
-   "views": 183,
-   "curtidas": 2,
+   "views": 200,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/dmXYoTDlm_Q"
   },
   {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
    "quando": "2026-12-11T15:03:09Z",
-   "views": 185,
+   "views": 197,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/a7vfTpL2NkI"
@@ -569,15 +593,15 @@
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 518,
-   "curtidas": 6,
+   "views": 642,
+   "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/WyhXO9z_Eng"
   },
   {
    "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Shorts",
    "quando": "2026-12-11T11:45:17Z",
-   "views": 59,
+   "views": 64,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1yXXuVH1mCI"
@@ -585,7 +609,7 @@
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
    "quando": "2026-12-11T09:49:01Z",
-   "views": 142,
+   "views": 147,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/fcf7-u2SvvM"
@@ -593,8 +617,8 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 227,
-   "curtidas": 6,
+   "views": 242,
+   "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/R-HG45qPeG8"
   },
@@ -609,7 +633,7 @@
   {
    "titulo": "Montes Claros (MG): a cidade nascida de um arraial de formigas #Shorts",
    "quando": "2026-12-05T21:31:14Z",
-   "views": 768,
+   "views": 772,
    "curtidas": 23,
    "comentarios": 4,
    "link": "https://youtu.be/AGKHRm68frQ"
@@ -617,7 +641,7 @@
   {
    "titulo": "Uruana de Minas (MG): cidade nascida da fazenda Pasto dos Bois #Shorts",
    "quando": "2026-12-05T18:31:28Z",
-   "views": 195,
+   "views": 196,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/jV8x2X5FP_0"
@@ -625,7 +649,7 @@
   {
    "titulo": "Belo Oriente (MG): a fábrica que fez a cidade crescer #Shorts",
    "quando": "2026-12-05T15:02:03Z",
-   "views": 396,
+   "views": 402,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/MiIlSYULElo"
@@ -641,7 +665,7 @@
   {
    "titulo": "Teófilo Otoni (MG): a cidade que vende pedra preciosa pro mundo #Shorts",
    "quando": "2026-12-05T11:05:58Z",
-   "views": 471,
+   "views": 472,
    "curtidas": 8,
    "comentarios": 6,
    "link": "https://youtu.be/6QTwdb8lTqU"
@@ -649,7 +673,7 @@
   {
    "titulo": "Barbacena (MG): mais de 3 milhões de galinhas #Shorts",
    "quando": "2026-12-05T09:31:22Z",
-   "views": 719,
+   "views": 720,
    "curtidas": 12,
    "comentarios": 2,
    "link": "https://youtu.be/tb8CAWm6po4"
@@ -665,7 +689,7 @@
   {
    "titulo": "Delfinópolis (MG): mais de 150 cachoeiras #Shorts",
    "quando": "2026-12-05T01:37:03Z",
-   "views": 331,
+   "views": 332,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/CDyRHoYXTs4"
@@ -689,7 +713,7 @@
   {
    "titulo": "Morada Nova de Minas (MG): ilha só de cientistas #Shorts",
    "quando": "2026-12-04T22:32:11Z",
-   "views": 58,
+   "views": 61,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/-xMQOnDvtLI"
@@ -705,7 +729,7 @@
   {
    "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Shorts",
    "quando": "2026-12-04T19:11:20Z",
-   "views": 303,
+   "views": 306,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/h901jPeuBQE"
@@ -737,7 +761,7 @@
   {
    "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #Shorts",
    "quando": "2026-12-04T09:05:38Z",
-   "views": 155,
+   "views": 156,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/zG-Ggl2I4nU"
@@ -745,7 +769,7 @@
   {
    "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Shorts",
    "quando": "2026-12-04T08:43:13Z",
-   "views": 334,
+   "views": 336,
    "curtidas": 12,
    "comentarios": 5,
    "link": "https://youtu.be/D9kc5B5dMfY"
@@ -753,7 +777,7 @@
   {
    "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #Shorts",
    "quando": "2026-12-04T02:52:34Z",
-   "views": 263,
+   "views": 266,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/lVDw5IkvLQI"
@@ -793,7 +817,7 @@
   {
    "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
    "quando": "2026-12-03T21:32:56Z",
-   "views": 1176,
+   "views": 1179,
    "curtidas": 23,
    "comentarios": 9,
    "link": "https://youtu.be/SkS2k2PV-cM"
@@ -809,45 +833,41 @@
   {
    "titulo": "Araxá (MG): a gruta de água radioativa e o castelo das termas #Shorts",
    "quando": "2026-12-03T19:40:42Z",
-   "views": 1010,
+   "views": 1012,
    "curtidas": 19,
    "comentarios": 14,
    "link": "https://youtu.be/fQzBlFAyhsc"
-  },
-  {
-   "titulo": "Douradoquara: o Rio Dourados e a cidade do Triângulo Mineiro #Shorts",
-   "quando": "2026-12-03T16:55:49Z",
-   "views": 259,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/bo5kFVtV3bE"
-  },
-  {
-   "titulo": "Nova Lima: a cidade do ouro com PIB de 12 bilhões #Shorts",
-   "quando": "2026-12-03T15:41:18Z",
-   "views": 17,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/roYx2ZLZUGw"
-  },
-  {
-   "titulo": "Seritinga: o nome quer dizer morro branco #Shorts",
-   "quando": "2026-12-03T13:58:20Z",
-   "views": 259,
-   "curtidas": 9,
-   "comentarios": 2,
-   "link": "https://youtu.be/pfCMH-Dme_M"
-  },
-  {
-   "titulo": "Passos: a cidade que produz quase 90 milhões de litros de leite #Shorts",
-   "quando": "2026-12-03T12:33:08Z",
-   "views": 12,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/2-ZzlK-3Qso"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como o café vira cafezinho em Minas? #MineiroNoMapa #CaféMineiro #MinasGerais",
+   "quando": "2026-12-12T05:30:01+0000",
+   "views": 0,
+   "segundos": 67,
+   "link": "https://www.facebook.com/reel/1923652925740209/"
+  },
+  {
+   "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #MineiroNoMapa #QueijoMinas #MinasGerais",
+   "quando": "2026-12-12T05:26:48+0000",
+   "views": 0,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/2205530293378756/"
+  },
+  {
+   "titulo": "Como é feito o queijo minas artesanal? #MineiroNoMapa #QueijoMinas #MinasGerais",
+   "quando": "2026-12-12T05:07:43+0000",
+   "views": 0,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1477243580544854/"
+  },
+  {
+   "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #MineiroNoMapa #CampoDoMeio #MinasGerais",
+   "quando": "2026-12-12T02:47:32+0000",
+   "views": 0,
+   "segundos": 155,
+   "link": "https://www.facebook.com/reel/1167439062881035/"
+  },
   {
    "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #CampoFlorido #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-12T01:36:03+0000",
@@ -1099,34 +1119,6 @@
    "views": 2,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/1788133915748402/"
-  },
-  {
-   "titulo": "Itabira: terra de Drummond e das primeiras minas da Vale #MineiroNoMapa #Itabira #MinasGerais",
-   "quando": "2026-11-29T17:20:27+0000",
-   "views": 1,
-   "segundos": 204,
-   "link": "https://www.facebook.com/reel/1178776284604815/"
-  },
-  {
-   "titulo": "Santo Antônio do Rio Abaixo nasceu do ouro do rio #MineiroNoMapa #SantoAntônioDoRioAbaixo #MinasGerais",
-   "quando": "2026-11-29T12:43:38+0000",
-   "views": 7,
-   "segundos": 209,
-   "link": "https://www.facebook.com/reel/1022679313516332/"
-  },
-  {
-   "titulo": "Belo Horizonte: a Pampulha é Patrimônio Mundial desde 2016 #MineiroNoMapa #BeloHorizonte #MinasGerais",
-   "quando": "2026-11-29T06:51:18+0000",
-   "views": 0,
-   "segundos": 125,
-   "link": "https://www.facebook.com/reel/4703479666645813/"
-  },
-  {
-   "titulo": "Araguari: o café rende 740 milhões por ano no Triângulo #MineiroNoMapa #Araguari #MinasGerais",
-   "quando": "2026-11-29T04:48:05+0000",
-   "views": 1,
-   "segundos": 205,
-   "link": "https://www.facebook.com/reel/1855746489276481/"
   }
  ],
  "pagina": {
@@ -1136,7 +1128,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3010,
-  "media_count": 85
+  "followers_count": 3012,
+  "media_count": 89
  }
 }

@@ -1,15 +1,139 @@
 {
- "conferido": "2026-12-12T02:25:26+00:00",
+ "conferido": "2026-12-12T05:33:23+00:00",
  "reels": [
+  {
+   "id": "17906963823376597",
+   "quando": "2026-12-12T05:11:57+0000",
+   "legenda": "Como se pesca tainha em SC? #CatarinenseNoMapa #Tainha #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1hcaMyIkv/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17999397909051808",
+   "quando": "2026-12-12T04:36:06+0000",
+   "legenda": "Do projeto ao porto: 5 passos de um motor #CatarinenseNoMapa #WEG #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1dU5SBUwj/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "17915310489480980",
+   "quando": "2026-12-12T04:20:59+0000",
+   "legenda": "Como o vento vira energia elétrica? #CatarinenseNoMapa #EnergiaEólica #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1bmWXhZK5/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0
+  },
+  {
+   "id": "17919965181514398",
+   "quando": "2026-12-12T04:15:19+0000",
+   "legenda": "Mito ou verdade: a WEG só faz motor? #CatarinenseNoMapa #WEG #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1a97DgFpQ/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0
+  },
+  {
+   "id": "18347115310277831",
+   "quando": "2026-12-12T03:58:44+0000",
+   "legenda": "Como a ostra é cultivada em Santa Catarina? #CatarinenseNoMapa #Ostras #Florianópolis",
+   "link": "https://www.instagram.com/reel/Dg1ZDGzBX_0/",
+   "tipo": "REELS",
+   "curtidas": 30,
+   "comentarios": 0
+  },
+  {
+   "id": "17876532702641790",
+   "quando": "2026-12-12T03:46:37+0000",
+   "legenda": "Como funciona uma fábrica de motores elétricos? #CatarinenseNoMapa #WEG #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1XqUApWUN/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0
+  },
+  {
+   "id": "18082029425758980",
+   "quando": "2026-12-12T03:38:45+0000",
+   "legenda": "Como uma ponte pênsil se segura no ar? #CatarinenseNoMapa #Florianópolis #Engenharia",
+   "link": "https://www.instagram.com/reel/Dg1WwtTKQ2z/",
+   "tipo": "REELS",
+   "curtidas": 41,
+   "comentarios": 0
+  },
+  {
+   "id": "18119212778150609",
+   "quando": "2026-12-12T03:26:26+0000",
+   "legenda": "Blumenau: a cidade da Oktoberfest e do enxaimel #CatarinenseNoMapa #SantaCatarina #Blumenau",
+   "link": "https://www.instagram.com/reel/Dg1VWSZB3bR/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18656342665001544",
+   "quando": "2026-12-12T03:21:50+0000",
+   "legenda": "Como Joinville foi construída: de colônia no mangue a gigante #CatarinenseNoMapa #Joinville",
+   "link": "https://www.instagram.com/reel/Dg1U07TvGsF/",
+   "tipo": "REELS",
+   "curtidas": 20,
+   "comentarios": 0
+  },
+  {
+   "id": "18139326982736840",
+   "quando": "2026-12-12T03:04:36+0000",
+   "legenda": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #CatarinenseNoMapa #Brusque #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1S2V4MrLk/",
+   "tipo": "REELS",
+   "curtidas": 50,
+   "comentarios": 6,
+   "comentarios_top": [
+    "Minha cidade mencionada",
+    "@lucianohangbr",
+    "Anapolis",
+    "Anapolis",
+    "Anapolis",
+    "Ele é muito legal"
+   ],
+   "comentarios_lidos": 6,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18136754962701734",
+   "quando": "2026-12-12T02:59:52+0000",
+   "legenda": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #CatarinenseNoMapa #Empresas #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1SUJlt8nl/",
+   "tipo": "REELS",
+   "curtidas": 13,
+   "comentarios": 0
+  },
+  {
+   "id": "18146005666618360",
+   "quando": "2026-12-12T02:29:10+0000",
+   "legenda": "Como a água chega na sua torneira #CatarinenseNoMapa #SantaCatarina #Agua",
+   "link": "https://www.instagram.com/reel/Dg1OzC8u7WF/",
+   "tipo": "REELS",
+   "curtidas": 11,
+   "comentarios": 0
+  },
   {
    "id": "17980849137170288",
    "quando": "2026-12-12T01:41:05+0000",
    "legenda": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #CatarinenseNoMapa #Itajaí #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg1JQ9fC0Dy/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 32,
+   "comentarios": 3,
+   "comentarios_top": [
+    "minha cidade né fioo",
+    "Mapa"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18662477944014160",
@@ -68,7 +192,7 @@
    "legenda": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgzvPQTMuis/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 8,
    "comentarios": 1,
    "comentarios_top": [
     "Faz de campos novos"
@@ -140,7 +264,12 @@
    "link": "https://www.instagram.com/reel/Dgv4IBKMjtz/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "faz correia pinto mn"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18134599309693700",
@@ -331,192 +460,117 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "17899071138683265",
-   "quando": "2026-12-07T23:57:36+0000",
-   "legenda": "Joinville: maior cidade de SC e único Bolshoi! #CatarinenseNoMapa #Joinville #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgqqTFmRPKA/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Sou da Bahia mais vir pra SC Joinville 😁",
-    "faz correia pinto"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18290559988293566",
-   "quando": "2026-12-07T22:36:08+0000",
-   "legenda": "Blumenau: A Oktoberfest do Brasil! #CatarinenseNoMapa #blumenau #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dgqg-J5RavI/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18114971129462532",
-   "quando": "2026-12-07T21:42:11+0000",
-   "legenda": "Itapema: 58 km² e o metro quadrado mais caro do Brasil! #CatarinenseNoMapa #Itapema #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
-   "link": "https://www.instagram.com/reel/DgqapUGu-x9/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18113824565264972",
-   "quando": "2026-12-07T02:10:44+0000",
-   "legenda": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgoUE_JM5tz/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
-  },
-  {
-   "id": "18039038180887785",
-   "quando": "2026-12-05T21:43:08+0000",
-   "legenda": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #CatarinenseNoMapa #SãoJosé #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DglRTGrKDHo/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Campos novos🔥",
-    "Ibirama",
-    "Ibirama",
-    "Rio Fortuna"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17921598336538898",
-   "quando": "2026-12-05T18:43:56+0000",
-   "legenda": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #CatarinenseNoMapa #Caçador #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dgk8yb2BGxI/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1
-  },
-  {
-   "id": "17875681899644510",
-   "quando": "2026-12-05T15:14:56+0000",
-   "legenda": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #CatarinenseNoMapa #AnitaGaribaldi #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dgkk1F7zYzF/",
-   "tipo": "REELS",
-   "curtidas": 24,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Chapecó",
-    "Blumenau",
-    "Faz de Rio Fortuna",
-    "Faz itaiopolis"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18013958886005882",
-   "quando": "2026-12-05T12:44:52+0000",
-   "legenda": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #CatarinenseNoMapa #Timbo #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgkTqGGuTGv/",
-   "tipo": "REELS",
-   "curtidas": 71,
-   "comentarios": 8,
-   "comentarios_top": [
-    "GAROPABA POR FAVORRR",
-    "Bombinhas por favor",
-    "Apiúna por favorrr",
-    "Itajaí",
-    "schroeder por favor",
-    "Witmarsum @kau.azin57 @sofias.pvd_ @pv_do_spancerski @vitor_1812_ @davitillmann @sandner_gustavo @gustazz_047",
-    "Rio dos cedros",
-    "Ibirama pvr"
-   ],
-   "comentarios_lidos": 8,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18129273868810221",
-   "quando": "2026-12-05T09:51:08+0000",
-   "legenda": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #CatarinenseNoMapa #MajorVieira #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dgj_0N1BmvR/",
-   "tipo": "REELS",
-   "curtidas": 20,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Macieira",
-    "Presidente Getúlio",
-    "Abelardo Luz",
-    "Timbo"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18083313854737091",
-   "quando": "2026-12-05T01:55:31+0000",
-   "legenda": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #CatarinenseNoMapa #BalnearioCamboriu #SantaCat",
-   "link": "https://www.instagram.com/reel/DgjJYo3hNJ0/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Mapa"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18100984670439039",
-   "quando": "2026-12-05T00:34:40+0000",
-   "legenda": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #CatarinenseNoMapa #Tangará #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgjAIgDNqdH/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Falta santo amaro da imperatriz"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18137179510806141",
-   "quando": "2026-12-04T10:04:46+0000",
-   "legenda": "Antônio Carlos (SC): mais da metade da lavoura é alface #AntônioCarlos #SantaCatarina #curiosidades",
-   "link": "https://www.instagram.com/reel/DghclcmgzXN/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 7,
-   "comentarios_top": [
-    "Joinville",
-    "Joinville",
-    "@prefeituradeantoniocarlos",
-    "correia pinto",
-    "São Miguel da boa vista SC",
-    "🔥",
-    "Rio Fortuna"
-   ],
-   "comentarios_lidos": 7,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #Shorts",
-   "quando": "2026-12-12T01:43:19Z",
+   "titulo": "Como se pesca tainha em SC? #Shorts",
+   "quando": "2026-12-12T05:09:55Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2bdwHsvaWmA"
+  },
+  {
+   "titulo": "Do projeto ao porto: 5 passos de um motor #Shorts",
+   "quando": "2026-12-12T04:33:36Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/lih43_8MJps"
+  },
+  {
+   "titulo": "Como o vento vira energia elétrica? #Shorts",
+   "quando": "2026-12-12T04:18:38Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/P0Lwu177Cog"
+  },
+  {
+   "titulo": "Mito ou verdade: a WEG só faz motor? #Shorts",
+   "quando": "2026-12-12T04:13:32Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Nf9hJWAELLQ"
+  },
+  {
+   "titulo": "Como a ostra é cultivada em Santa Catarina? #Shorts",
+   "quando": "2026-12-12T03:56:31Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qmP4ySYl3nY"
+  },
+  {
+   "titulo": "Como funciona uma fábrica de motores elétricos? #Shorts",
+   "quando": "2026-12-12T03:44:19Z",
    "views": 3,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/NQQ6okSwotA"
+  },
+  {
+   "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
+   "quando": "2026-12-12T03:36:42Z",
+   "views": 36,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/yfZr80QJxgY"
+  },
+  {
+   "titulo": "Blumenau: a cidade da Oktoberfest e do enxaimel #Shorts",
+   "quando": "2026-12-12T03:24:33Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TiHPelGEa4Q"
+  },
+  {
+   "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
+   "quando": "2026-12-12T03:19:37Z",
+   "views": 499,
+   "curtidas": 11,
+   "comentarios": 1,
+   "link": "https://youtu.be/2_oxSvJlxp8"
+  },
+  {
+   "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #Shorts",
+   "quando": "2026-12-12T03:02:28Z",
+   "views": 62,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/yp_L-tI2J_0"
+  },
+  {
+   "titulo": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #Shorts",
+   "quando": "2026-12-12T02:57:37Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/SEfpRBcd2Rs"
+  },
+  {
+   "titulo": "Como a água chega na sua torneira #Shorts",
+   "quando": "2026-12-12T02:27:07Z",
+   "views": 36,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/cMD_YkQGr48"
+  },
+  {
+   "titulo": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #Shorts",
+   "quando": "2026-12-12T01:43:19Z",
+   "views": 16,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/F4favIVLyXQ"
   },
   {
    "titulo": "Painel (SC): a cidade que nasceu num portão de tropeiros na Serra #Shorts",
    "quando": "2026-12-12T00:51:09Z",
-   "views": 2,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/oOj46EAncYU"
@@ -524,15 +578,15 @@
   {
    "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #Shorts",
    "quando": "2026-12-11T19:21:06Z",
-   "views": 108,
-   "curtidas": 4,
+   "views": 135,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1sLJPjioEBo"
   },
   {
    "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #Shorts",
    "quando": "2026-12-11T17:51:56Z",
-   "views": 63,
+   "views": 86,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CzTGROj_bYo"
@@ -548,7 +602,7 @@
   {
    "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #Shorts",
    "quando": "2026-12-11T12:31:49Z",
-   "views": 32,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/fJJSNWKq2eE"
@@ -564,7 +618,7 @@
   {
    "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #Shorts",
    "quando": "2026-12-11T09:31:21Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/lyl6KYdNbR4"
@@ -572,7 +626,7 @@
   {
    "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #Shorts",
    "quando": "2026-12-11T02:07:05Z",
-   "views": 49,
+   "views": 51,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/6-OmPrtWSUo"
@@ -596,7 +650,7 @@
   {
    "titulo": "Ponte Joinville atravessa 160 metros sem nenhum pilar! #joinville #pontejoinville #catarinensenomapa",
    "quando": "2026-12-10T00:37:28Z",
-   "views": 1121,
+   "views": 1123,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/QP88J0PSv2o"
@@ -604,7 +658,7 @@
   {
    "titulo": "Blumenau: Como proteger o rio da enchente? #blumenau #rio #CatarinenseNoMapa",
    "quando": "2026-12-09T17:45:07Z",
-   "views": 1033,
+   "views": 1034,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/Czu11DXZrWY"
@@ -612,7 +666,7 @@
   {
    "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
    "quando": "2026-12-09T17:38:32Z",
-   "views": 1120,
+   "views": 1121,
    "curtidas": 13,
    "comentarios": 6,
    "link": "https://youtu.be/iyFacldKXn0"
@@ -620,7 +674,7 @@
   {
    "titulo": "Blumenau (SC): A cidade que originou 38 municípios e faz a maior Oktoberfest das Américas  #Shorts",
    "quando": "2026-12-09T12:30:52Z",
-   "views": 863,
+   "views": 868,
    "curtidas": 27,
    "comentarios": 6,
    "link": "https://youtu.be/FpSm3KA6VWo"
@@ -660,7 +714,7 @@
   {
    "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-09T01:03:13Z",
-   "views": 337,
+   "views": 338,
    "curtidas": 14,
    "comentarios": 7,
    "link": "https://youtu.be/s9alA3FG_Ew"
@@ -677,7 +731,7 @@
    "titulo": "Como o elevador é feito? #elevador",
    "quando": "2026-12-08T18:17:48Z",
    "views": 800,
-   "curtidas": 8,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/7uPDN6I7l54"
   },
@@ -728,105 +782,93 @@
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/MkWckdtt1Mw"
-  },
-  {
-   "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #Shorts",
-   "quando": "2026-12-05T09:49:05Z",
-   "views": 612,
-   "curtidas": 16,
-   "comentarios": 3,
-   "link": "https://youtu.be/kT9U2jdmM5E"
-  },
-  {
-   "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #Shorts",
-   "quando": "2026-12-05T01:53:14Z",
-   "views": 377,
-   "curtidas": 12,
-   "comentarios": 1,
-   "link": "https://youtu.be/qhX_ZQxX2nw"
-  },
-  {
-   "titulo": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #Shorts",
-   "quando": "2026-12-05T00:32:41Z",
-   "views": 120,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/BMqSM4cC7HY"
-  },
-  {
-   "titulo": "Antônio Carlos (SC): mais da metade da lavoura é alface #Shorts",
-   "quando": "2026-12-04T10:01:46Z",
-   "views": 76,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/qAKLyabdzZI"
-  },
-  {
-   "titulo": "Florianópolis (SC): a ilha ficou quase 4 vezes maior em 50 anos #Shorts",
-   "quando": "2026-12-04T09:39:46Z",
-   "views": 207,
-   "curtidas": 12,
-   "comentarios": 2,
-   "link": "https://youtu.be/Lrv3Tp-tRa8"
-  },
-  {
-   "titulo": "Monte Castelo (SC): a cidade tem o nome de uma batalha da Segunda Guerra #Shorts",
-   "quando": "2026-12-04T09:30:54Z",
-   "views": 91,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/zNIiR2dLXfg"
-  },
-  {
-   "titulo": "Santa Rosa de Lima (SC): a Capital Nacional das abelhas sem ferrão #Shorts",
-   "quando": "2026-12-04T09:18:36Z",
-   "views": 66,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/4T4MVIJv7WY"
-  },
-  {
-   "titulo": "Bom Retiro (SC): a cidade produz 450 toneladas de mel por ano #Shorts",
-   "quando": "2026-12-04T08:56:25Z",
-   "views": 66,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/ed_y4Rj08MI"
-  },
-  {
-   "titulo": "Fraiburgo (SC): a maçã vale 46% de toda a lavoura da cidade #Shorts",
-   "quando": "2026-12-04T08:48:11Z",
-   "views": 118,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/Qb9XIREoeRo"
-  },
-  {
-   "titulo": "Cunhataí (SC): o nome da cidade quer dizer moça bonita #Shorts",
-   "quando": "2026-12-04T03:02:16Z",
-   "views": 123,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/wvt8E58Yu8M"
-  },
-  {
-   "titulo": "Santa Terezinha do Progresso (SC): a eleição decidida por só 14 votos #Shorts",
-   "quando": "2026-12-04T02:28:35Z",
-   "views": 48,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/fKqlmSDiwMg"
-  },
-  {
-   "titulo": "Forquilhinha (SC): a cidade onde 74% da lavoura é arroz #Shorts",
-   "quando": "2026-12-04T01:15:14Z",
-   "views": 70,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/tv_uZct4J0k"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como se pesca tainha em SC? #CatarinenseNoMapa #Tainha #SantaCatarina",
+   "quando": "2026-12-12T05:12:03+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1146478121531522/"
+  },
+  {
+   "titulo": "Do projeto ao porto: 5 passos de um motor #CatarinenseNoMapa #WEG #SantaCatarina",
+   "quando": "2026-12-12T04:36:14+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1897401344934437/"
+  },
+  {
+   "titulo": "Como o vento vira energia elétrica? #CatarinenseNoMapa #EnergiaEólica #SantaCatarina",
+   "quando": "2026-12-12T04:21:04+0000",
+   "views": 0,
+   "segundos": 67,
+   "link": "https://www.facebook.com/reel/1181177364844340/"
+  },
+  {
+   "titulo": "Mito ou verdade: a WEG só faz motor? #CatarinenseNoMapa #WEG #SantaCatarina",
+   "quando": "2026-12-12T04:15:26+0000",
+   "views": 0,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1140411865290795/"
+  },
+  {
+   "titulo": "Como a ostra é cultivada em Santa Catarina? #CatarinenseNoMapa #Ostras #Florianópolis",
+   "quando": "2026-12-12T03:58:49+0000",
+   "views": 0,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1517764373597108/"
+  },
+  {
+   "titulo": "Como funciona uma fábrica de motores elétricos? #CatarinenseNoMapa #WEG #SantaCatarina",
+   "quando": "2026-12-12T03:46:42+0000",
+   "views": 0,
+   "segundos": 66,
+   "link": "https://www.facebook.com/reel/1128079026722611/"
+  },
+  {
+   "titulo": "Como uma ponte pênsil se segura no ar? #CatarinenseNoMapa #Florianópolis #Engenharia",
+   "quando": "2026-12-12T03:38:50+0000",
+   "views": 0,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1035687405570303/"
+  },
+  {
+   "titulo": "Blumenau: a cidade da Oktoberfest e do enxaimel #CatarinenseNoMapa #SantaCatarina #Blumenau",
+   "quando": "2026-12-12T03:26:33+0000",
+   "views": 0,
+   "segundos": 89,
+   "link": "https://www.facebook.com/reel/1436249455258092/"
+  },
+  {
+   "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #CatarinenseNoMapa #Joinville",
+   "quando": "2026-12-12T03:21:54+0000",
+   "views": 0,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/4889516894706662/"
+  },
+  {
+   "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #CatarinenseNoMapa #Brusque #SantaCatarina",
+   "quando": "2026-12-12T03:04:41+0000",
+   "views": 0,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/1705630341347975/"
+  },
+  {
+   "titulo": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #CatarinenseNoMapa #Empresas #SantaCatarina",
+   "quando": "2026-12-12T02:59:59+0000",
+   "views": 0,
+   "segundos": 96,
+   "link": "https://www.facebook.com/reel/30061141376804575/"
+  },
+  {
+   "titulo": "Como a água chega na sua torneira #CatarinenseNoMapa #SantaCatarina #Agua",
+   "quando": "2026-12-12T02:29:16+0000",
+   "views": 0,
+   "segundos": 63,
+   "link": "https://www.facebook.com/reel/1153201360837949/"
+  },
   {
    "titulo": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #CatarinenseNoMapa #Itajaí #SantaCatarina",
    "quando": "2026-12-12T01:41:11+0000",
@@ -844,7 +886,7 @@
   {
    "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #CatarinenseNoMapa #Imaruí #SantaCatarina",
    "quando": "2026-12-11T19:18:33+0000",
-   "views": 191,
+   "views": 197,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/986956997553221/"
   },
@@ -858,7 +900,7 @@
   {
    "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande",
    "quando": "2026-12-11T15:26:53+0000",
-   "views": 151,
+   "views": 196,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/1897027634630279/"
   },
@@ -1022,90 +1064,6 @@
    "views": 166,
    "segundos": 62,
    "link": "https://www.facebook.com/reel/1156329980719686/"
-  },
-  {
-   "titulo": "Joinville: maior cidade de SC e único Bolshoi! #CatarinenseNoMapa #Joinville #SantaCatarina",
-   "quando": "2026-12-07T23:57:37+0000",
-   "views": 24,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/1636353064843769/"
-  },
-  {
-   "titulo": "Blumenau: A Oktoberfest do Brasil! #CatarinenseNoMapa #blumenau #SantaCatarina",
-   "quando": "2026-12-07T22:36:10+0000",
-   "views": 228,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/2106176153409902/"
-  },
-  {
-   "titulo": "Itapema: 58 km² e o metro quadrado mais caro do Brasil! #CatarinenseNoMapa #Itapema #sᴀɴᴛᴀᴄᴀᴛᴀʀɪɴᴀ",
-   "quando": "2026-12-07T21:42:13+0000",
-   "views": 198,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/1740629580825019/"
-  },
-  {
-   "titulo": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
-   "quando": "2026-12-07T02:10:46+0000",
-   "views": 5,
-   "segundos": 208,
-   "link": "https://www.facebook.com/reel/1876770426842748/"
-  },
-  {
-   "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #CatarinenseNoMapa #SãoJosé #SantaCatarina",
-   "quando": "2026-12-05T21:43:16+0000",
-   "views": 2,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/2406090606791368/"
-  },
-  {
-   "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #CatarinenseNoMapa #Caçador #SantaCatarina",
-   "quando": "2026-12-05T18:44:01+0000",
-   "views": 62,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/2245187506368102/"
-  },
-  {
-   "titulo": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #CatarinenseNoMapa #AnitaGaribaldi #SantaCatarina",
-   "quando": "2026-12-05T15:15:01+0000",
-   "views": 9,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1855971802410686/"
-  },
-  {
-   "titulo": "Timbó (SC): Capital Nacional do Cicloturismo, por lei federal #CatarinenseNoMapa #Timbo #SantaCatarina",
-   "quando": "2026-12-05T12:44:58+0000",
-   "views": 32,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1834193377857391/"
-  },
-  {
-   "titulo": "Major Vieira (SC): 7 mil moradores, 53 mil toneladas de soja #CatarinenseNoMapa #MajorVieira #SantaCatarina",
-   "quando": "2026-12-05T09:51:15+0000",
-   "views": 47,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1569635211639683/"
-  },
-  {
-   "titulo": "Balneário Camboriú (SC): a praia sem sol que a cidade aumentou com areia #CatarinenseNoMapa #BalnearioCamboriu #SantaCat",
-   "quando": "2026-12-05T01:55:39+0000",
-   "views": 1,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/2413066949099998/"
-  },
-  {
-   "titulo": "Tangará (SC): a cidade com mais de 3 milhões de galinhas #CatarinenseNoMapa #Tangará #SantaCatarina",
-   "quando": "2026-12-05T00:34:46+0000",
-   "views": 207,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1167151782726735/"
-  },
-  {
-   "titulo": "Antônio Carlos (SC): mais da metade da lavoura é alface #AntônioCarlos #SantaCatarina #curiosidades",
-   "quando": "2026-12-04T10:04:52+0000",
-   "views": 132,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1096802800070346/"
   }
  ],
  "pagina": {
@@ -1115,7 +1073,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13616,
-  "media_count": 125
+  "followers_count": 13623,
+  "media_count": 137
  }
 }

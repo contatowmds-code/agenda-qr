@@ -1,15 +1,78 @@
 {
- "conferido": "2026-12-12T02:25:26+00:00",
+ "conferido": "2026-12-12T05:33:23+00:00",
  "reels": [
+  {
+   "id": "18123315508969985",
+   "quando": "2026-12-12T04:59:03+0000",
+   "legenda": "Como a araucária faz o pinhão? #GauchoNoMapa #Pinhão #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dg1f6hWApS0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18067006004792436",
+   "quando": "2026-12-12T04:31:14+0000",
+   "legenda": "3 mitos sobre a faca Tramontina que você acredita #GauchoNoMapa #Tramontina #RioGrandedoSul",
+   "link": "https://www.instagram.com/reel/Dg1cysKhe32/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18226925023356310",
+   "quando": "2026-12-12T04:27:33+0000",
+   "legenda": "Como o vento vira luz? #GauchoNoMapa #EnergiaEólica #RioGrandedoSul",
+   "link": "https://www.instagram.com/reel/Dg1cTgczZg_/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17917720887579658",
+   "quando": "2026-12-12T04:11:07+0000",
+   "legenda": "Como nasce uma faca Tramontina? #GauchoNoMapa #Tramontina #RioGrandedoSul",
+   "link": "https://www.instagram.com/reel/Dg1abYihH9V/",
+   "tipo": "REELS",
+   "curtidas": 12,
+   "comentarios": 0
+  },
+  {
+   "id": "18094333979260041",
+   "quando": "2026-12-12T04:05:21+0000",
+   "legenda": "Como o arroz chega no seu prato? #GauchoNoMapa #Arroz #RioGrandedoSul",
+   "link": "https://www.instagram.com/reel/Dg1Zzh2sAGg/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0
+  },
+  {
+   "id": "18176853139462616",
+   "quando": "2026-12-12T03:53:24+0000",
+   "legenda": "Como o vinho nasce na Serra Gaúcha? #GauchoNoMapa #Vinho #SerraGaúcha",
+   "link": "https://www.instagram.com/reel/Dg1Yb8GBBHP/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18114589514267501",
+   "quando": "2026-12-12T03:33:23+0000",
+   "legenda": "Como a erva-mate vira chimarrão? #GauchoNoMapa #Chimarrão #ErvaMate",
+   "link": "https://www.instagram.com/reel/Dg1WJUxBqqo/",
+   "tipo": "REELS",
+   "curtidas": 64,
+   "comentarios": 0
+  },
   {
    "id": "18456097558123501",
    "quando": "2026-12-12T02:13:45+0000",
    "legenda": "Caraá (RS): a cidade com nome de taquara e 45 toneladas de mel por ano #GaúchoNoMapa #Caraá #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dg1M_4Xhxeo/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18091183835316566",
@@ -17,7 +80,7 @@
    "legenda": "Progresso (RS): a cidade que já foi Gramado São Francisco e tem 2,5 milhões de galinhas #GaúchoNoMapa #Progresso #RioGra",
    "link": "https://www.instagram.com/reel/Dg1LtfooDqt/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -44,7 +107,7 @@
    "legenda": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de gado #GaúchoNoMapa #Garruchos #R",
    "link": "https://www.instagram.com/reel/Dg0UoypOE9u/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -63,7 +126,12 @@
    "link": "https://www.instagram.com/reel/Dg0N-CJTQWu/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Cachoeirinha"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17927067723221768",
@@ -89,15 +157,15 @@
    "legenda": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgzgNpzB8mT/",
    "tipo": "REELS",
-   "curtidas": 66,
+   "curtidas": 68,
    "comentarios": 6,
    "comentarios_top": [
     "Cachoeirinha",
     "Ijui-rs",
+    "Santiago",
     "Ijuí",
     "Boa Vista do Incra",
-    "Crissiumal",
-    "Santiago"
+    "Crissiumal"
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
@@ -108,7 +176,7 @@
    "legenda": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
    "link": "https://www.instagram.com/reel/DgzbYVZhFyP/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 17,
    "comentarios": 5,
    "comentarios_top": [
     "Mapa",
@@ -175,8 +243,8 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 699,
-   "comentarios": 53,
+   "curtidas": 713,
+   "comentarios": 54,
    "comentarios_top": [
     "Santana minha Santana !!!!",
     "@sandra_gonsales38 @santialisson_210585 @caren.araujoferreira @marceliamendina @tamarasoares01 @marciamendina",
@@ -185,7 +253,7 @@
     "Yo soy de rivera uruguayo nomas",
     "Quero monte alegre dos campos",
     "Sou de Santana do livramento",
-    "Soy de Rivera frontera de la Paz. Amo esta tierra"
+    "minha cidade"
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 0
@@ -288,7 +356,7 @@
    "legenda": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #gauchonomapa #pelotas #riograndedos",
    "link": "https://www.instagram.com/reel/Dgj-Om8Bvrq/",
    "tipo": "REELS",
-   "curtidas": 346,
+   "curtidas": 347,
    "comentarios": 69,
    "comentarios_top": [
     "ficou faltando informação aí! dentro de pelotas tem o municipio Arroio do Padre, que é enclave. Também faltou dizer os municípios que fazem limite com Turuçu e Sao lourenço do sul.",
@@ -326,7 +394,14 @@
    "link": "https://www.instagram.com/reel/Dgi9L8UPloY/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 3
+   "comentarios": 3,
+   "comentarios_top": [
+    "Dia 2 pedindo Entre-Ijuís, lá temos as ruínas de São João Batista",
+    "Faz de candelaria pfvrr",
+    "Barracão rs"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18000287532102220",
@@ -364,7 +439,13 @@
    "link": "https://www.instagram.com/reel/DgiawCbp3C_/",
    "tipo": "REELS",
    "curtidas": 41,
-   "comentarios": 2
+   "comentarios": 2,
+   "comentarios_top": [
+    "Conta Sapiranga sobre jacobina e os muckers por favor Deus abençoe 🙏",
+    "Torres"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18061501409571735",
@@ -372,7 +453,7 @@
    "legenda": "Quaraí (RS): tem uma ponte que liga o Brasil ao Uruguai! #gauchonomapa #quarai #riograndedosul",
    "link": "https://www.instagram.com/reel/DghSe79z7hH/",
    "tipo": "REELS",
-   "curtidas": 1468,
+   "curtidas": 1470,
    "comentarios": 71,
    "comentarios_top": [
     "Santana do Livramento",
@@ -432,7 +513,7 @@
    "legenda": "Campo Bom (RS): tem a ciclovia pioneira da América Latina! #gauchonomapa #riograndedosul #campobom",
    "link": "https://www.instagram.com/reel/DghJNKlxsXp/",
    "tipo": "REELS",
-   "curtidas": 1528,
+   "curtidas": 1530,
    "comentarios": 112,
    "comentarios_top": [
     "Amo!!! Mas o vídeo foi fraco, Campo Bom tem muita coisa legal e é linda",
@@ -472,121 +553,76 @@
    "link": "https://www.instagram.com/reel/Dggqi7rBEpz/",
    "tipo": "REELS",
    "curtidas": 42,
-   "comentarios": 2
-  },
-  {
-   "id": "17913331092605418",
-   "quando": "2026-12-04T01:51:34+0000",
-   "legenda": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Vacaria #RioGrandeDoSul #maca",
-   "link": "https://www.instagram.com/reel/DggkH9-K3mM/",
-   "tipo": "REELS",
-   "curtidas": 833,
-   "comentarios": 38,
+   "comentarios": 2,
    "comentarios_top": [
-    "Sou de bom jesus faz de bom jesus",
-    "Minha cidade aí rapaiz",
-    "Esqueceram de dizer que é a Capital Estadual das Gincanas!! 👏👏👏",
-    "Monte Alegre dos campos",
-    "Eu sou de vacaria❤️❤️❤️",
-    "Minha cidade",
-    "Faz muitos capões",
-    "Minha cidade"
+    "Feliz minha cidade",
+    "Rolante"
    ],
-   "comentarios_lidos": 36,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18119040647590790",
-   "quando": "2026-12-04T00:13:36+0000",
-   "legenda": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #SantaCeciliaDoSul #RioGrandeDoSul #RS",
-   "link": "https://www.instagram.com/reel/DggY7GDhyoi/",
-   "tipo": "REELS",
-   "curtidas": 26,
-   "comentarios": 9,
-   "comentarios_top": [
-    "Frederico Westphalen",
-    "Derrubadas",
-    "Taquara",
-    "Encruzilhada do Sul",
-    "Lajeado 🙌",
-    "Faz são Lourenço do Sul",
-    "Taquara",
-    "Taquara"
-   ],
-   "comentarios_lidos": 9,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18124559762078526",
-   "quando": "2026-12-03T23:46:05+0000",
-   "legenda": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
-   "link": "https://www.instagram.com/reel/DggVxMQB_Aj/",
-   "tipo": "REELS",
-   "curtidas": 125,
-   "comentarios": 20,
-   "comentarios_top": [
-    "Candelária",
-    "Xangri-la",
-    "Santa Cruz do Sul",
-    "Porto Alegre",
-    "Vera Cruz",
-    "Serafina Corrêa",
-    "Faz Serafina Corrêa",
-    "Campo Bom"
-   ],
-   "comentarios_lidos": 20,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17987261696897267",
-   "quando": "2026-12-03T21:58:01+0000",
-   "legenda": "Tavares: onde pousam aves do Hemisfério Norte e há um farol de 1849 #GaúchoNoMapa #Tavares #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DggJV3BI89G/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1
-  },
-  {
-   "id": "17926786878224659",
-   "quando": "2026-12-03T20:42:32+0000",
-   "legenda": "Três Forquilhas: cascata de mais de 100 metros #GaúchoNoMapa #TrêsForquilhas #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DggAwQJTlOu/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Faz condor RS",
-    "Quaraí",
-    "Quaraí",
-    "Faz com quaraí"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18123978862971644",
-   "quando": "2026-12-03T20:00:08+0000",
-   "legenda": "Farroupilha: a Capital Nacional do Moscatel #GaúchoNoMapa #Farroupilha #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dgf71rkPiWF/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18137015038682627",
-   "quando": "2026-12-03T18:53:45+0000",
-   "legenda": "Novo Xingu: a cidade gaúcha com nome de rio de Mato Grosso #GaúchoNoMapa #NovoXingu #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dgf0SkAt4ml/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a araucária faz o pinhão? #Shorts",
+   "quando": "2026-12-12T04:55:55Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/QIfYfrFgnpY"
+  },
+  {
+   "titulo": "3 mitos sobre a faca Tramontina que você acredita #Shorts",
+   "quando": "2026-12-12T04:28:52Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/otqUBUscJFw"
+  },
+  {
+   "titulo": "Como o vento vira luz? #Shorts",
+   "quando": "2026-12-12T04:24:24Z",
+   "views": 11,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JNZOAL8-4MA"
+  },
+  {
+   "titulo": "Como nasce uma faca Tramontina? #Shorts",
+   "quando": "2026-12-12T04:08:02Z",
+   "views": 40,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/VprHsis590k"
+  },
+  {
+   "titulo": "Como o arroz chega no seu prato? #Shorts",
+   "quando": "2026-12-12T04:03:36Z",
+   "views": 36,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/5vYxYhYlOdM"
+  },
+  {
+   "titulo": "Como o vinho nasce na Serra Gaúcha? #Shorts",
+   "quando": "2026-12-12T03:51:25Z",
+   "views": 44,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/bXtuRWAjHTw"
+  },
+  {
+   "titulo": "Como a erva-mate vira chimarrão? #Shorts",
+   "quando": "2026-12-12T03:31:15Z",
+   "views": 69,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/tMmYrrPETAs"
+  },
+  {
    "titulo": "Caraá (RS): a cidade com nome de taquara e 45 toneladas de mel por ano #Shorts",
    "quando": "2026-12-12T02:16:07Z",
-   "views": 1,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XO4DCwbOdjY"
@@ -594,8 +630,8 @@
   {
    "titulo": "Progresso (RS): a cidade que já foi Gramado São Francisco e tem 2,5 milhões de galinhas #Shorts",
    "quando": "2026-12-12T02:04:05Z",
-   "views": 2,
-   "curtidas": 0,
+   "views": 73,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/NVMiVXZyV64"
   },
@@ -610,15 +646,15 @@
   {
    "titulo": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da mús #Shorts",
    "quando": "2026-12-11T19:47:31Z",
-   "views": 84,
-   "curtidas": 0,
+   "views": 89,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Ac20DpKvWsY"
   },
   {
    "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de ga #Shorts",
    "quando": "2026-12-11T18:03:39Z",
-   "views": 30,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UQGdUCHDvjc"
@@ -634,15 +670,15 @@
   {
    "titulo": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #Shorts",
    "quando": "2026-12-11T17:05:35Z",
-   "views": 60,
-   "curtidas": 2,
+   "views": 75,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/uSRs9XIM408"
   },
   {
    "titulo": "São Borja (RS): arroz de R$ 512 milhões e as missões jesuíticas #Shorts",
    "quando": "2026-12-11T14:50:26Z",
-   "views": 12,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/r3mLogmGd1o"
@@ -658,7 +694,7 @@
   {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #Shorts",
    "quando": "2026-12-11T10:20:26Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HqgAPPRIxnU"
@@ -674,7 +710,7 @@
   {
    "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #Shorts",
    "quando": "2026-12-11T01:27:35Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b12ZByVYIUM"
@@ -730,7 +766,7 @@
   {
    "titulo": "Giruá (RS): a cidade com nome de palmeira e russos e suecos no meio do RS! #Shorts",
    "quando": "2026-12-05T15:06:45Z",
-   "views": 164,
+   "views": 168,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/t3v1gH0oaQo"
@@ -739,8 +775,8 @@
    "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #Shorts",
    "quando": "2026-12-05T12:35:43Z",
    "views": 324,
-   "curtidas": 10,
-   "comentarios": 1,
+   "curtidas": 11,
+   "comentarios": 3,
    "link": "https://youtu.be/d7Xafjpiaf8"
   },
   {
@@ -846,69 +882,62 @@
    "curtidas": 37,
    "comentarios": 1,
    "link": "https://youtu.be/rEMK67RhRVA"
-  },
-  {
-   "titulo": "Vacaria (RS): a terra da maçã, com 200 mil toneladas #Shorts",
-   "quando": "2026-12-04T01:49:10Z",
-   "views": 1195,
-   "curtidas": 33,
-   "comentarios": 5,
-   "link": "https://youtu.be/6_iaR3hxOoc"
-  },
-  {
-   "titulo": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #Shorts",
-   "quando": "2026-12-04T00:11:39Z",
-   "views": 1033,
-   "curtidas": 21,
-   "comentarios": 1,
-   "link": "https://youtu.be/ViWua6w-45I"
-  },
-  {
-   "titulo": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #Shorts",
-   "quando": "2026-12-03T23:43:22Z",
-   "views": 34,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/ULjQjCjGu9A"
-  },
-  {
-   "titulo": "Tavares: onde pousam aves do Hemisfério Norte e há um farol de 1849 #Shorts",
-   "quando": "2026-12-03T21:55:54Z",
-   "views": 8,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/ns1H2dFo2c0"
-  },
-  {
-   "titulo": "Três Forquilhas: cascata de mais de 100 metros #Shorts",
-   "quando": "2026-12-03T20:40:54Z",
-   "views": 33,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/TSAvaHJ4uag"
-  },
-  {
-   "titulo": "Farroupilha: a Capital Nacional do Moscatel #Shorts",
-   "quando": "2026-12-03T19:57:54Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/u6e-BP1RomY"
-  },
-  {
-   "titulo": "Novo Xingu: a cidade gaúcha com nome de rio de Mato Grosso #Shorts",
-   "quando": "2026-12-03T18:51:54Z",
-   "views": 39,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/_1u9qHEBh3c"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a araucária faz o pinhão? #GauchoNoMapa #Pinhão #RioGrandeDoSul",
+   "quando": "2026-12-12T04:58:57+0000",
+   "views": 0,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/1671108964795090/"
+  },
+  {
+   "titulo": "3 mitos sobre a faca Tramontina que você acredita #GauchoNoMapa #Tramontina #RioGrandedoSul",
+   "quando": "2026-12-12T04:31:18+0000",
+   "views": 0,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/1827548718532828/"
+  },
+  {
+   "titulo": "Como o vento vira luz? #GauchoNoMapa #EnergiaEólica #RioGrandedoSul",
+   "quando": "2026-12-12T04:27:22+0000",
+   "views": 0,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/1499409848816944/"
+  },
+  {
+   "titulo": "Como nasce uma faca Tramontina? #GauchoNoMapa #Tramontina #RioGrandedoSul",
+   "quando": "2026-12-12T04:10:56+0000",
+   "views": 0,
+   "segundos": 66,
+   "link": "https://www.facebook.com/reel/28734499932891955/"
+  },
+  {
+   "titulo": "Como o arroz chega no seu prato? #GauchoNoMapa #Arroz #RioGrandedoSul",
+   "quando": "2026-12-12T04:05:28+0000",
+   "views": 0,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/1059923187137552/"
+  },
+  {
+   "titulo": "Como o vinho nasce na Serra Gaúcha? #GauchoNoMapa #Vinho #SerraGaúcha",
+   "quando": "2026-12-12T03:53:30+0000",
+   "views": 0,
+   "segundos": 64,
+   "link": "https://www.facebook.com/reel/1469763401986586/"
+  },
+  {
+   "titulo": "Como a erva-mate vira chimarrão? #GauchoNoMapa #Chimarrão #ErvaMate",
+   "quando": "2026-12-12T03:33:28+0000",
+   "views": 0,
+   "segundos": 63,
+   "link": "https://www.facebook.com/reel/4780655918833417/"
+  },
+  {
    "titulo": "Caraá (RS): a cidade com nome de taquara e 45 toneladas de mel por ano #GaúchoNoMapa #Caraá #RioGrandeDoSul",
    "quando": "2026-12-12T02:13:51+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/1768162631991585/"
   },
@@ -978,7 +1007,7 @@
   {
    "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
    "quando": "2026-12-11T09:40:46+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1545598647446747/"
   },
@@ -1135,55 +1164,6 @@
    "views": 1,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1858565318745414/"
-  },
-  {
-   "titulo": "Santa Cecília do Sul (RS): mais de 1 milhão de aves #SantaCeciliaDoSul #RioGrandeDoSul #RS",
-   "quando": "2026-12-04T00:35:33+0000",
-   "views": 1,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1188463116848602/"
-  },
-  {
-   "titulo": "Venâncio Aires (RS): a maior mateada do mundo, com 1.366 pessoas #VenancioAires #RioGrandeDoSul #chimarrao",
-   "quando": "2026-12-04T00:06:15+0000",
-   "views": 172,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1836782764110966/"
-  },
-  {
-   "titulo": "Tavares: onde pousam aves do Hemisfério Norte e há um farol de 1849 #GaúchoNoMapa #Tavares #RioGrandeDoSul",
-   "quando": "2026-12-03T22:00:07+0000",
-   "views": 141,
-   "segundos": 198,
-   "link": "https://www.facebook.com/reel/1687104526473858/"
-  },
-  {
-   "titulo": "Planalto: daqui nasceu Ametista do Sul #GaúchoNoMapa #Planalto #RioGrandeDoSul",
-   "quando": "2026-12-03T14:34:32+0000",
-   "views": 1,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/1638093753993124/"
-  },
-  {
-   "titulo": "Ametista do Sul: a única igreja do mundo de ametista #GaúchoNoMapa #AmetistaDoSul #RioGrandeDoSul",
-   "quando": "2026-12-03T13:31:04+0000",
-   "views": 3,
-   "segundos": 200,
-   "link": "https://www.facebook.com/reel/1185891953815446/"
-  },
-  {
-   "titulo": "Cruzaltense: a cidade que a Justiça derrubou #GaúchoNoMapa #Cruzaltense #RioGrandeDoSul",
-   "quando": "2026-12-03T12:08:10+0000",
-   "views": 1,
-   "segundos": 122,
-   "link": "https://www.facebook.com/reel/1683774653411308/"
-  },
-  {
-   "titulo": "Sapiranga: a Cidade das Rosas e do calçado #GaúchoNoMapa #Sapiranga #RioGrandeDoSul",
-   "quando": "2026-12-03T11:35:11+0000",
-   "views": 1,
-   "segundos": 204,
-   "link": "https://www.facebook.com/reel/1851269052665223/"
   }
  ],
  "pagina": {
@@ -1193,7 +1173,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1781,
-  "media_count": 105
+  "followers_count": 1790,
+  "media_count": 112
  }
 }

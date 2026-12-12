@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-12T02:25:26+00:00",
+ "conferido": "2026-12-12T05:33:23+00:00",
  "reels": [
+  {
+   "id": "17925189567464147",
+   "quando": "2026-12-12T05:23:35+0000",
+   "legenda": "Como a soja vira carga no Mato Grosso? #MatoGrossoNoMapa #Soja #MatoGrosso",
+   "link": "https://www.instagram.com/reel/Dg1iwxmhTNH/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17922710172544404",
+   "quando": "2026-12-12T04:50:56+0000",
+   "legenda": "Como o Pantanal enche e esvazia? #MatoGrossoNoMapa #Pantanal #MatoGrosso",
+   "link": "https://www.instagram.com/reel/Dg1fCBmsg_k/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "17922606705550226",
    "quando": "2026-12-12T02:19:23+0000",
    "legenda": "Serra Nova Dourada (MT): a cidade com nome escolhido pela comunidade #MatoGrossoNoMapa #SerraNovaDourada #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg1Np0JBhX9/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1
   },
   {
    "id": "18027873386712163",
@@ -17,8 +35,8 @@
    "legenda": "Aripuanã (MT): a cidade da água de pedra #MatoGrossoNoMapa #Aripuanã #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg1MX1ro90i/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
+   "curtidas": 44,
+   "comentarios": 3
   },
   {
    "id": "18178173406413091",
@@ -83,7 +101,7 @@
    "legenda": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dgz_RU3hYbx/",
    "tipo": "REELS",
-   "curtidas": 55,
+   "curtidas": 57,
    "comentarios": 5
   },
   {
@@ -102,7 +120,16 @@
    "link": "https://www.instagram.com/reel/DgzhH5ehuK6/",
    "tipo": "REELS",
    "curtidas": 58,
-   "comentarios": 6
+   "comentarios": 6,
+   "comentarios_top": [
+    "Nova Xavantina pfvr",
+    "Sãopedro da cipa favor",
+    "Faz de Colniza",
+    "Sou de chapada dos Guimarães",
+    "Eu moro aqui em chapada hehe sem brincadeira o clima aqui é muito louco aqui faz as 4 estações do ano em  um dia só"
+   ],
+   "comentarios_lidos": 5,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18117385676123152",
@@ -110,7 +137,7 @@
    "legenda": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #MatoGrossoNoMapa #MirassolDOeste #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dgzb8yQAsPl/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 14,
    "comentarios": 4
   },
   {
@@ -170,7 +197,7 @@
    "legenda": "Araputanga (MT): o nome vem do mogno #MatoGrossoNoMapa #Araputanga #MatoGrosso",
    "link": "https://www.instagram.com/reel/DgkFD9NSGQH/",
    "tipo": "REELS",
-   "curtidas": 50,
+   "curtidas": 51,
    "comentarios": 6
   },
   {
@@ -267,7 +294,7 @@
    "legenda": "Jauru (MT): a cidade com nome de peixe grande #MatoGrossoNoMapa #Jauru #MatoGrosso",
    "link": "https://www.instagram.com/reel/DginOFcuaku/",
    "tipo": "REELS",
-   "curtidas": 811,
+   "curtidas": 812,
    "comentarios": 67,
    "comentarios_top": [
     "Araputanga",
@@ -568,67 +595,53 @@
    ],
    "comentarios_lidos": 8,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18148017811581950",
-   "quando": "2026-11-28T21:50:29+0000",
-   "legenda": "Confresa tem quase 10 bois por morador! #MatoGrossoNoMapa #Confresa #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgTQkrXBuGW/",
-   "tipo": "REELS",
-   "curtidas": 1040,
-   "comentarios": 173,
-   "comentarios_top": [
-    "Porto Alegre do Norte",
-    "Confresa não está construindo a obra e do estado … e a cidade vizinha de Vila Rica tem mais de 30 bois por habitante",
-    "Querência-MT",
-    "Eu de Porto Alegre do Norte",
-    "Tapurah MT",
-    "Aaaaa mentira eu moro em Confresa e nasci em vila rica",
-    "Confresa mt",
-    "Confresa-MT"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 2
-  },
-  {
-   "id": "18104279912403292",
-   "quando": "2026-11-28T20:27:16+0000",
-   "legenda": "Apiacás: cidade com área quase do tamanho de Sergipe #MatoGrossoNoMapa #Apiacás #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgTG-gmxsK2/",
-   "tipo": "REELS",
-   "curtidas": 15,
-   "comentarios": 5
   }
  ],
  "youtube": [
   {
-   "titulo": "Serra Nova Dourada (MT): a cidade com nome escolhido pela comunidade #Shorts",
-   "quando": "2026-12-12T02:20:52Z",
+   "titulo": "Como a soja vira carga no Mato Grosso? #Shorts",
+   "quando": "2026-12-12T05:21:29Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/g-KdO47OFaA"
+  },
+  {
+   "titulo": "Como o Pantanal enche e esvazia? #Shorts",
+   "quando": "2026-12-12T04:48:06Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/RNla5-cX9RQ"
+  },
+  {
+   "titulo": "Serra Nova Dourada (MT): a cidade com nome escolhido pela comunidade #Shorts",
+   "quando": "2026-12-12T02:20:52Z",
+   "views": 217,
+   "curtidas": 9,
+   "comentarios": 1,
    "link": "https://youtu.be/MVc7hEaWcNs"
   },
   {
    "titulo": "Aripuanã (MT): a cidade da água de pedra #Shorts",
    "quando": "2026-12-12T02:09:46Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 124,
+   "curtidas": 5,
+   "comentarios": 1,
    "link": "https://youtu.be/AycFvL67MPk"
   },
   {
    "titulo": "Alto Taquari (MT): onde nasceu o primeiro pé de soja do estado #Shorts",
    "quando": "2026-12-11T20:36:01Z",
-   "views": 991,
-   "curtidas": 26,
+   "views": 1022,
+   "curtidas": 27,
    "comentarios": 3,
    "link": "https://youtu.be/uIOfMIPIqIQ"
   },
   {
    "titulo": "Confresa (MT): a cidade que nasceu de um projeto no papel #Shorts",
    "quando": "2026-12-11T19:57:53Z",
-   "views": 146,
+   "views": 183,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/qdGc6DzNIzw"
@@ -636,7 +649,7 @@
   {
    "titulo": "Apiacás (MT): a gigante que leva o nome de um povo #Shorts",
    "quando": "2026-12-11T18:11:13Z",
-   "views": 194,
+   "views": 202,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/WxufpedzZFI"
@@ -644,15 +657,15 @@
   {
    "titulo": "Planalto da Serra (MT): a cidade que já se chamou Vinagre #Shorts",
    "quando": "2026-12-11T17:30:31Z",
-   "views": 35,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 45,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/mlAQmtd2BFI"
   },
   {
    "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #Shorts",
    "quando": "2026-12-11T17:12:23Z",
-   "views": 56,
+   "views": 71,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/vI-uj-3lr2Q"
@@ -660,7 +673,7 @@
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #Shorts",
    "quando": "2026-12-11T14:57:15Z",
-   "views": 795,
+   "views": 821,
    "curtidas": 38,
    "comentarios": 4,
    "link": "https://youtu.be/pgUnXEY-uzs"
@@ -668,7 +681,7 @@
   {
    "titulo": "Nova Lacerda (MT): a cidade que nasceu de uma ocupação de terras #Shorts",
    "quando": "2026-12-11T12:38:41Z",
-   "views": 231,
+   "views": 237,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/Kek1LeXgRCo"
@@ -676,7 +689,7 @@
   {
    "titulo": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #Shorts",
    "quando": "2026-12-11T10:28:21Z",
-   "views": 658,
+   "views": 721,
    "curtidas": 20,
    "comentarios": 3,
    "link": "https://youtu.be/vhAPHSrAuVk"
@@ -684,7 +697,7 @@
   {
    "titulo": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #Shorts",
    "quando": "2026-12-11T09:43:03Z",
-   "views": 142,
+   "views": 148,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/lvqnmiDOshI"
@@ -692,7 +705,7 @@
   {
    "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #Shorts",
    "quando": "2026-12-10T23:43:43Z",
-   "views": 786,
+   "views": 793,
    "curtidas": 29,
    "comentarios": 4,
    "link": "https://youtu.be/StPnRdMyIl4"
@@ -700,7 +713,7 @@
   {
    "titulo": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #Shorts",
    "quando": "2026-12-10T18:42:52Z",
-   "views": 151,
+   "views": 155,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/GY4yLXj3z0A"
@@ -708,7 +721,7 @@
   {
    "titulo": "Primavera do Leste (MT): a soja que rende bilhões #Shorts",
    "quando": "2026-12-05T13:35:54Z",
-   "views": 1201,
+   "views": 1206,
    "curtidas": 35,
    "comentarios": 8,
    "link": "https://youtu.be/TMBf0yVhK6M"
@@ -716,7 +729,7 @@
   {
    "titulo": "Araputanga (MT): o nome vem do mogno #Shorts",
    "quando": "2026-12-05T10:34:48Z",
-   "views": 1192,
+   "views": 1196,
    "curtidas": 32,
    "comentarios": 8,
    "link": "https://youtu.be/s9YTVwR2HW0"
@@ -724,7 +737,7 @@
   {
    "titulo": "Itiquira (MT): a cidade onde só a soja vale quase R$ 2 bi #Shorts",
    "quando": "2026-12-05T09:44:16Z",
-   "views": 511,
+   "views": 515,
    "curtidas": 17,
    "comentarios": 7,
    "link": "https://youtu.be/v9VpWSXaXSo"
@@ -732,7 +745,7 @@
   {
    "titulo": "Reserva do Cabaçal (MT): a Cidade das Águas #Shorts",
    "quando": "2026-12-05T01:44:15Z",
-   "views": 1181,
+   "views": 1185,
    "curtidas": 44,
    "comentarios": 9,
    "link": "https://youtu.be/Gh6nTuc0p2g"
@@ -740,7 +753,7 @@
   {
    "titulo": "Alto Paraguai (MT): a cidade onde nasce o Rio Paraguai #Shorts",
    "quando": "2026-12-05T01:03:26Z",
-   "views": 1103,
+   "views": 1107,
    "curtidas": 43,
    "comentarios": 3,
    "link": "https://youtu.be/Kzs_VXeSqcU"
@@ -748,7 +761,7 @@
   {
    "titulo": "Rondonópolis: a capital do agro que só tem 4% da riqueza no campo #Shorts",
    "quando": "2026-12-05T00:17:03Z",
-   "views": 1207,
+   "views": 1212,
    "curtidas": 46,
    "comentarios": 5,
    "link": "https://youtu.be/ykqeF6UsokI"
@@ -756,7 +769,7 @@
   {
    "titulo": "Boa Esperança do Norte (MT): a cidade mais nova do Brasil #Shorts",
    "quando": "2026-12-04T23:25:09Z",
-   "views": 100,
+   "views": 105,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/Ekx6uLqeymg"
@@ -764,7 +777,7 @@
   {
    "titulo": "Campos de Júlio, MT: a cidade que cresceu mais de 3 vezes e tem só 1 morador por km² #Shorts",
    "quando": "2026-12-04T22:45:36Z",
-   "views": 66,
+   "views": 71,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/IzII0lMz_M8"
@@ -772,7 +785,7 @@
   {
    "titulo": "Jauru (MT): a cidade com nome de peixe grande #Shorts",
    "quando": "2026-12-04T20:54:48Z",
-   "views": 1212,
+   "views": 1217,
    "curtidas": 33,
    "comentarios": 3,
    "link": "https://youtu.be/bqkBd3HgxGc"
@@ -780,7 +793,7 @@
   {
    "titulo": "Campos de Júlio (MT): a terra da soja e do algodão #Shorts",
    "quando": "2026-12-04T09:35:21Z",
-   "views": 1202,
+   "views": 1206,
    "curtidas": 38,
    "comentarios": 11,
    "link": "https://youtu.be/NjuVZ34TG9w"
@@ -788,7 +801,7 @@
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro, e ninguém lembra #Shorts",
    "quando": "2026-12-04T09:31:43Z",
-   "views": 1303,
+   "views": 1307,
    "curtidas": 52,
    "comentarios": 9,
    "link": "https://youtu.be/-fIgaN52uZA"
@@ -796,7 +809,7 @@
   {
    "titulo": "Santo Afonso (MT): a cidade que nasceu do telégrafo #Shorts",
    "quando": "2026-12-04T09:00:25Z",
-   "views": 1203,
+   "views": 1207,
    "curtidas": 25,
    "comentarios": 6,
    "link": "https://youtu.be/cyZoW7sS_4M"
@@ -804,7 +817,7 @@
   {
    "titulo": "Santa Terezinha (MT): a cidade que fugiu do rio Araguaia #Shorts",
    "quando": "2026-12-04T08:52:18Z",
-   "views": 1159,
+   "views": 1163,
    "curtidas": 34,
    "comentarios": 2,
    "link": "https://youtu.be/8Bbf4eUo24k"
@@ -812,7 +825,7 @@
   {
    "titulo": "Cuiabá (MT): a pedra que marca o meio da América do Sul #Shorts",
    "quando": "2026-12-04T08:38:52Z",
-   "views": 1068,
+   "views": 1072,
    "curtidas": 37,
    "comentarios": 4,
    "link": "https://youtu.be/unzYfzRhluY"
@@ -820,7 +833,7 @@
   {
    "titulo": "Tesouro (MT): nasceu de seringueiros que viraram garimpeiros em 1909 #Shorts",
    "quando": "2026-12-04T07:31:42Z",
-   "views": 909,
+   "views": 913,
    "curtidas": 29,
    "comentarios": 8,
    "link": "https://youtu.be/S47ZaxfgofI"
@@ -828,7 +841,7 @@
   {
    "titulo": "Poxoréu (MT): nasceu atrás de diamante em 1924 e hoje a soja manda #Shorts",
    "quando": "2026-12-04T02:41:33Z",
-   "views": 1134,
+   "views": 1138,
    "curtidas": 27,
    "comentarios": 5,
    "link": "https://youtu.be/50N73XgR5qA"
@@ -836,7 +849,7 @@
   {
    "titulo": "Glória D'Oeste (MT): trocou de nome porque já existia outra no Paraná #Shorts",
    "quando": "2026-12-04T02:01:58Z",
-   "views": 1103,
+   "views": 1107,
    "curtidas": 30,
    "comentarios": 7,
    "link": "https://youtu.be/dhQF1RleSWA"
@@ -844,7 +857,7 @@
   {
    "titulo": "Nova Xavantina (MT): nasceu de uma expedição em 1944 e hoje a soja manda #Shorts",
    "quando": "2026-12-04T00:20:36Z",
-   "views": 1081,
+   "views": 1091,
    "curtidas": 33,
    "comentarios": 7,
    "link": "https://youtu.be/SVhXs2O1Axk"
@@ -852,7 +865,7 @@
   {
    "titulo": "Vale de São Domingos (MT): a cidade que precisou de 2 tentativas pra existir #Shorts",
    "quando": "2026-12-03T23:49:22Z",
-   "views": 1102,
+   "views": 1108,
    "curtidas": 30,
    "comentarios": 9,
    "link": "https://youtu.be/3OGH9OvjVmI"
@@ -860,7 +873,7 @@
   {
    "titulo": "Colniza (MT): maior que Sergipe e com menos de 1 morador por km² #Shorts",
    "quando": "2026-12-03T21:07:55Z",
-   "views": 1135,
+   "views": 1140,
    "curtidas": 28,
    "comentarios": 6,
    "link": "https://youtu.be/n3qbmEAZnjE"
@@ -868,7 +881,7 @@
   {
    "titulo": "Santo Afonso (MT): onde passou a Coluna Prestes em 1927 #Shorts",
    "quando": "2026-12-03T15:33:56Z",
-   "views": 123,
+   "views": 127,
    "curtidas": 4,
    "comentarios": 4,
    "link": "https://youtu.be/sY-KIvhTwCg"
@@ -876,7 +889,7 @@
   {
    "titulo": "Jaciara: mirante de vidro a 30 metros, o primeiro de MT! #Shorts",
    "quando": "2026-11-29T21:52:41Z",
-   "views": 1417,
+   "views": 1422,
    "curtidas": 38,
    "comentarios": 15,
    "link": "https://youtu.be/cxJOrAINykc"
@@ -892,7 +905,7 @@
   {
    "titulo": "Cuiabá: 44 graus e 2 décimos, o maior calor já medido! #Shorts",
    "quando": "2026-11-28T23:32:20Z",
-   "views": 1599,
+   "views": 1604,
    "curtidas": 54,
    "comentarios": 9,
    "link": "https://youtu.be/IBJ4acxeLO4"
@@ -904,43 +917,41 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/LcagNZMljeE"
-  },
-  {
-   "titulo": "Apiacás: cidade com área quase do tamanho de Sergipe #Shorts",
-   "quando": "2026-11-28T20:25:14Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/YU5x_fdc_CQ"
-  },
-  {
-   "titulo": "Castanheira: mais de 440 mil cabeças de gado #Shorts",
-   "quando": "2026-11-28T15:53:49Z",
-   "views": 656,
-   "curtidas": 13,
-   "comentarios": 9,
-   "link": "https://youtu.be/-HnMPj8ZXkc"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a soja vira carga no Mato Grosso? #MatoGrossoNoMapa #Soja #MatoGrosso",
+   "quando": "2026-12-12T05:23:39+0000",
+   "views": 0,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1892363731800604/"
+  },
+  {
+   "titulo": "Como o Pantanal enche e esvazia? #MatoGrossoNoMapa #Pantanal #MatoGrosso",
+   "quando": "2026-12-12T04:51:01+0000",
+   "views": 1,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1164653116259447/"
+  },
+  {
    "titulo": "Serra Nova Dourada (MT): a cidade com nome escolhido pela comunidade #MatoGrossoNoMapa #SerraNovaDourada #MatoGrosso",
    "quando": "2026-12-12T02:19:28+0000",
-   "views": 0,
+   "views": 5,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/2309906232920760/"
   },
   {
    "titulo": "Aripuanã (MT): a cidade da água de pedra #MatoGrossoNoMapa #Aripuanã #MatoGrosso",
    "quando": "2026-12-12T02:09:02+0000",
-   "views": 2,
+   "views": 11,
    "segundos": 140,
    "link": "https://www.facebook.com/reel/2037109210303728/"
   },
   {
    "titulo": "Alto Taquari (MT): onde nasceu o primeiro pé de soja do estado #MatoGrossoNoMapa #AltoTaquari #MatoGrosso",
    "quando": "2026-12-11T20:34:30+0000",
-   "views": 28,
+   "views": 30,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/1152455764077699/"
   },
@@ -954,56 +965,56 @@
   {
    "titulo": "Apiacás (MT): a gigante que leva o nome de um povo #MatoGrossoNoMapa #Apiacás #MatoGrosso",
    "quando": "2026-12-11T18:07:44+0000",
-   "views": 75,
+   "views": 78,
    "segundos": 142,
    "link": "https://www.facebook.com/reel/2174171510138357/"
   },
   {
    "titulo": "Planalto da Serra (MT): a cidade que já se chamou Vinagre #MatoGrossoNoMapa #PlanaltoDaSerra #MatoGrosso",
    "quando": "2026-12-11T17:42:53+0000",
-   "views": 368,
+   "views": 391,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/3487109584824717/"
   },
   {
    "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #MatoGrossoNoMapa #AltoParaguai #MatoGrosso",
    "quando": "2026-12-11T17:12:47+0000",
-   "views": 414,
+   "views": 497,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1885439882487261/"
   },
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "quando": "2026-12-11T14:57:46+0000",
-   "views": 793,
+   "views": 841,
    "segundos": 153,
    "link": "https://www.facebook.com/reel/1186177527608313/"
   },
   {
    "titulo": "Nova Lacerda (MT): a cidade que nasceu de uma ocupação de terras #MatoGrossoNoMapa #NovaLacerda #MatoGrosso",
    "quando": "2026-12-11T12:39:06+0000",
-   "views": 434,
+   "views": 464,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1862860104765593/"
   },
   {
    "titulo": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #MatoGrossoNoMapa #ChapadaDosGuimarães #MatoGrosso",
    "quando": "2026-12-11T10:47:16+0000",
-   "views": 696,
+   "views": 702,
    "segundos": 143,
    "link": "https://www.facebook.com/reel/4505571073088792/"
   },
   {
    "titulo": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #MatoGrossoNoMapa #MirassolDOeste #MatoGrosso",
    "quando": "2026-12-11T09:46:05+0000",
-   "views": 85,
+   "views": 86,
    "segundos": 160,
    "link": "https://www.facebook.com/reel/1902213954332379/"
   },
   {
    "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
    "quando": "2026-12-11T00:22:39+0000",
-   "views": 815,
+   "views": 817,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1070509888781496/"
   },
@@ -1188,30 +1199,16 @@
    "views": 23,
    "segundos": 190,
    "link": "https://www.facebook.com/reel/2484856101920159/"
-  },
-  {
-   "titulo": "Castanheira: mais de 440 mil cabeças de gado #MatoGrossoNoMapa #Castanheira #MatoGrosso",
-   "quando": "2026-11-28T15:58:00+0000",
-   "views": 21,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/1459610736297826/"
-  },
-  {
-   "titulo": "Serra Nova Dourada, a 2ª menor cidade de MT #MatoGrossoNoMapa #SerraNovaDourada #MatoGrosso",
-   "quando": "2026-11-28T15:48:24+0000",
-   "views": 4123,
-   "segundos": 132,
-   "link": "https://www.facebook.com/reel/1510647921127637/"
   }
  ],
  "pagina": {
   "name": "Mato Grosso No Mapa",
-  "followers_count": 1100,
-  "fan_count": 1100
+  "followers_count": 1102,
+  "fan_count": 1102
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3083,
-  "media_count": 82
+  "followers_count": 3097,
+  "media_count": 84
  }
 }
