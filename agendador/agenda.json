@@ -1725,11 +1725,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:19:55-03:00",
+  "quando": "2026-12-12T03:06:25-03:00",
   "drive_id": "1Z-Q4IN_ipiFHdfk1gcj5knrvma2P2fr2",
   "tamanho": 39143890,
   "ia": true,
-  "sha256": "3cfd2ba5aaafad7680b40461270d907ed7f2765dcf8a5410a74409ed7f6238f2"
+  "sha256": "3cfd2ba5aaafad7680b40461270d907ed7f2765dcf8a5410a74409ed7f6238f2",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-santos-a.mp4",
+  "gh_asset": 868853093,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte explica-pororoca-b Pororoca não é onda do mar: o ",
