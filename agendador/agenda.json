@@ -4501,5 +4501,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3555406-v3.mp4",
   "gh_asset": 871816572,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 2801207 Canindé de São Francisco: cânion, museu e fo",
+  "arquivo": "videos/mapa-br-2801207-v3.mp4",
+  "legenda": "Canindé de São Francisco: cânion, museu e forró em 5 passos #BrasilNoMapa #Sergipe",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T20:30:00-03:00",
+  "drive_id": "1Oa8SQvsUCb8CubUW4684SI65J5V0zreu",
+  "tamanho": 95982681,
+  "ia": true,
+  "sha256": "3db6ffc6f5eb3bd585c0eda6918f24870ce19dd2de03aedcfa3a71b130dbaf7b"
  }
 ]
