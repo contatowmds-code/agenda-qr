@@ -2541,7 +2541,10 @@
   "sha256": "1307c21aa5433cebccc31b9d58e20f94ceb571cd1532948faa62c075b20092f8",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121205461.mp4",
   "gh_asset": 869108059,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr explica-itaipu-c 3 segredos de Itaipu que ninguém te",
