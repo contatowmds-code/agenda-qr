@@ -1282,11 +1282,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:14:21-03:00",
+  "quando": "2026-12-12T04:39:11-03:00",
   "drive_id": "1z5YehoQjyM6KC6NWCCOwptZYHLAoEAsb",
   "tamanho": 36862359,
   "ia": true,
-  "sha256": "7826ce17228487b7013c2fd28533d5bc83471400ff66f0218f98b4cee046a494"
+  "sha256": "7826ce17228487b7013c2fd28533d5bc83471400ff66f0218f98b4cee046a494",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-churrasco-a.mp4",
+  "gh_asset": 869117081,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr explica-itaipu-a Como Itaipu transforma água em ener",
