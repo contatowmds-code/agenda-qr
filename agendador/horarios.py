@@ -71,6 +71,8 @@ def horario(conta, itens, agora=None, folga=0):
     """REGRA ATUAL DO DONO (04/12/2026, 14h16): no máximo 6 vídeos por dia por perfil, cada um num HORÁRIO DE PICO (lista PICO), espalhados entre manhã,
     meio-dia, tarde e noite, todos os perfis juntos. O vídeo novo pega o próximo horário de pico livre; se hoje não tem mais, vai para o primeiro livre de amanhã."""
     agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0)
+    # SEM AGENDAMENTO (dono, 11/12/2026 23h02: "ficou pronto ja posta"): todo video sai assim que chega, para todos os perfis. Sem horario de pico, sem janela, sem intervalo.
+    return agora
     # NA HORA (dono, 04/12/2026, 19h20: "assim que o Catarinense ficar pronto tu já posta"): só neste perfil e só neste dia, o vídeo sai assim que chega,
     # com 30 min de folga entre dois que chegarem juntos, até o limite do dia. Amanhã volta aos horários de pico.
     if NA_HORA.get(conta) == agora.date().isoformat():

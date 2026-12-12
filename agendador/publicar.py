@@ -626,6 +626,7 @@ def main():
     #  1) intervalo mínimo de 45 min desde a última postagem do MESMO perfil; 2) curva do dia: de 05h a 23h o perfil só pode ter postado até (horas desde 05h x 8 / 18)+1 vídeos;
     #  3) nunca mais de 3 vídeos à frente do perfil que menos postou hoje. Passou de 4 h de atraso: sai assim mesmo (nunca perde o vídeo).
     def ritmo_ok(it):
+        return True   # SEM FREIO DE RITMO (dono, 11/12/2026 23h02: ficou pronto, ja posta): nenhum video espera por intervalo, curva ou perfil a frente
         try:
             c = conta_id(it)
             if DRY or not mapa.eh(c) or any((it.get("feito") or {}).values()): return True
