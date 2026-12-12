@@ -2926,11 +2926,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:36:00-03:00",
+  "quando": "2026-12-12T04:39:45-03:00",
   "drive_id": "1vSQcDnbP2fjFHStLgz29zFx77PLU4RW5",
   "tamanho": 49820108,
   "ia": true,
-  "sha256": "b496af16c06ce484af553340cb866c92ea162e66f592f991b79434b08ba01a7f"
+  "sha256": "b496af16c06ce484af553340cb866c92ea162e66f592f991b79434b08ba01a7f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-algodao-c.mp4",
+  "gh_asset": 869118784,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1303403 Como Parintins foi construída: da ilha ri",
