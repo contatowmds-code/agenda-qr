@@ -4416,5 +4416,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3121605-v2.mp4",
   "gh_asset": 871511229,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 2801207 Canindé de São Francisco: 5 mitos do sertão ",
+  "arquivo": "videos/mapa-br-2801207-v2.mp4",
+  "legenda": "Canindé de São Francisco: 5 mitos do sertão derrubados #BrasilNoMapa #Sergipe",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T19:11:00-03:00",
+  "drive_id": "1s3ta2MLbO7ARs3gXKJ-7j6fzHz7L8rIF",
+  "tamanho": 130236123,
+  "ia": true,
+  "sha256": "6cec65114d2a97f90ce041b1dc5576116a606298610dcd32c182c4a95766fab6"
  }
 ]
