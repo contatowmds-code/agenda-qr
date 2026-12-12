@@ -2912,7 +2912,10 @@
   "drive_id": "1zNQ1PZ4NirTrtoseLJ_N-uBsl4kLwgUo",
   "tamanho": 182831464,
   "ia": true,
-  "sha256": "8d90dd46ac191fa0a1bd40cd11403b24ee0cc9bd2bad8b6371f38970f8712fd9"
+  "sha256": "8d90dd46ac191fa0a1bd40cd11403b24ee0cc9bd2bad8b6371f38970f8712fd9",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3544301.mp4",
+  "gh_asset": 868174116,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-agua Como a água chega na sua torneira",
