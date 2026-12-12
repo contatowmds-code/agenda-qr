@@ -1498,7 +1498,10 @@
   "sha256": "4756d018eb9d3ca70b03daacb3963326f06a5cc1ea4e8876632e83909f3ad838",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-soja-a.mp4",
   "gh_asset": 868718375,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "g-KdO47OFaA"
+  }
  },
  {
   "id": "mapa-mg explica-queijo-pingo-a Queijo minas artesanal: o seg",
