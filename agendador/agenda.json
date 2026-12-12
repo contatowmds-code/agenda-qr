@@ -3801,5 +3801,22 @@
   "tamanho": 89520376,
   "ia": true,
   "sha256": "e1ad984be88219fb01708852628778f9ba5211b0c4ebc142701d73c22f265ceb"
+ },
+ {
+  "id": "mapa-pr 4106902 Curitiba: a youtuber Kéfera nasceu aqui e vo",
+  "arquivo": "videos/mapa-pr-4106902.mp4",
+  "legenda": "Curitiba: a youtuber Kéfera nasceu aqui e você nem sabia #ParanaenseNoMapa #Curitiba #Kefera",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T08:20:13-03:00",
+  "drive_id": "1B11EoJJ5tUk00VyN2u_rKCOg8ahxLLgH",
+  "tamanho": 85983936,
+  "ia": true,
+  "sha256": "f61d78a5cae930d8500b7662440a8ade574039a4971774b63bb07b62eeb7298b"
  }
 ]
