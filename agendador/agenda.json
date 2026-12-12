@@ -2011,11 +2011,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:34:53-03:00",
+  "quando": "2026-12-12T03:08:45-03:00",
   "drive_id": "1fOZ4Tt-yoKyd4Te7ICio8cjAS0I2W2Yw",
   "tamanho": 30164766,
   "ia": true,
-  "sha256": "f267cf0a58ffcc8cb294e359e828722f98424d6f75b96177bb0fd98d7e50a648"
+  "sha256": "f267cf0a58ffcc8cb294e359e828722f98424d6f75b96177bb0fd98d7e50a648",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-biomas-b.mp4",
+  "gh_asset": 868860715,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt explica-soja-b Mito ou verdade: a soja de Mato Gross",
