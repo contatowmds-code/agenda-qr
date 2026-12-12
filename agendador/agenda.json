@@ -4119,7 +4119,10 @@
   "sha256": "88e980506ff50e77109e0ff4c66d4c7b71c52fe63ab7a8cd96d736d7d0f35679",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-7261301.mp4",
   "gh_asset": 870124991,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 12:14 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-br 6812001 Como a Embraer faz um avião?",
