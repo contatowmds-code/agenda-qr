@@ -2615,7 +2615,10 @@
   "sha256": "f0f736bca93a2a0e0c18f5852d1f8b1d58e7cc9f2e0604e3af0e5a8e62d3e0b9",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-cebola-c.mp4",
   "gh_asset": 869108606,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mt explica-algodao-a Como o algodão de Mato Grosso vira",
