@@ -3385,5 +3385,22 @@
   "tamanho": 71369322,
   "ia": true,
   "sha256": "81345e4345a873b32ca7eed902555c569032b4fb0a400c729ba3827622e0bd57"
+ },
+ {
+  "id": "mapa-sc 4209102 Joinville: o youtuber Flakes Power é daqui e",
+  "arquivo": "videos/mapa-sc-4209102-v4.mp4",
+  "legenda": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #CatarinenseNoMapa #Joinville",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T05:04:37-03:00",
+  "drive_id": "1gZ4vwEN5UlrPBKdSDWEJZaAyiX3ELdXs",
+  "tamanho": 89477527,
+  "ia": true,
+  "sha256": "c8021b49e362cccbc61355babae19b85b464802779c56292643d90c09715bdcc"
  }
 ]
