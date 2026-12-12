@@ -3584,11 +3584,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T06:45:22-03:00",
+  "quando": "2026-12-12T07:22:58-03:00",
   "drive_id": "1h1jvFBlKVxpBG-ARduO6gJ4-ue2JdsEo",
   "tamanho": 58849077,
   "ia": true,
-  "sha256": "49ee23ad001b8fb542b9e857e352d9fff329328b256692e44b1be5d5457fd41e"
+  "sha256": "49ee23ad001b8fb542b9e857e352d9fff329328b256692e44b1be5d5457fd41e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121206102.mp4",
+  "gh_asset": 869602345,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 7700101 Como a Amaggi funciona?",
