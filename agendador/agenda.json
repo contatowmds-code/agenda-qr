@@ -4073,11 +4073,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:50:32-03:00",
+  "quando": "2026-12-12T12:10:00-03:00",
   "drive_id": "1J1IlvwYWwNJPwD8U_IWyxMfIZRR29ZhN",
   "tamanho": 77541970,
   "ia": true,
-  "sha256": "2d35883763f0afccd14f974778ea328fc7a9769b8492ae6a06d675f6ed31dec1"
+  "sha256": "2d35883763f0afccd14f974778ea328fc7a9769b8492ae6a06d675f6ed31dec1",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3137601.mp4",
+  "gh_asset": 870175093,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3137601 Lagoa Santa: 3 mitos sobre a youtuber Emilly",
