@@ -1825,7 +1825,10 @@
   "sha256": "0560c5a943ec3c8728eed4bdc2a7e21ccde1f6ee99dbb1527a7abbf7aecad2d8",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-cantareira-c.mp4",
   "gh_asset": 870311416,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 13:41 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mg explica-minerio-a De onde vem o aço? A rota do minér",
