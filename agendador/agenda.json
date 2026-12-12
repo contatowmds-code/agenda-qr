@@ -1264,5 +1264,22 @@
   "tamanho": 81802250,
   "ia": true,
   "sha256": "acf2a8cf3a03d33c4deb77c74c5c445849fdd321650b0606e0ef937a4c7c406e"
+ },
+ {
+  "id": "mapa-rs explica-churrasco-a Como nasceu o churrasco gaúcho?",
+  "arquivo": "videos/mapa-rs-explica-churrasco-a.mp4",
+  "legenda": "Como nasceu o churrasco gaúcho? #GauchoNoMapa #Churrasco #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T02:14:21-03:00",
+  "drive_id": "1z5YehoQjyM6KC6NWCCOwptZYHLAoEAsb",
+  "tamanho": 36862359,
+  "ia": true,
+  "sha256": "7826ce17228487b7013c2fd28533d5bc83471400ff66f0218f98b4cee046a494"
  }
 ]
