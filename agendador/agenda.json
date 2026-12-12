@@ -1290,8 +1290,9 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-churrasco-a.mp4",
   "gh_asset": 869117081,
   "drive_apagado": true,
-  "erros": {
-   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:23695398237'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Vid"
+  "erros": {},
+  "feito": {
+   "youtube": "U-MWjDcUnp4"
   }
  },
  {
