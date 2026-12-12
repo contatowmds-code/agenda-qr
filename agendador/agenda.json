@@ -2144,7 +2144,10 @@
   "sha256": "c57ad8c1b7948913e802c577a688fc4f4345e4d7cb5df745f6d74c64374429b7",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-soja-c.mp4",
   "gh_asset": 868840118,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp construtor-hidreletrica-tiete-a Como uma hidrelétric",
