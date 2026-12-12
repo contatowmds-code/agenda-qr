@@ -3343,11 +3343,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T04:47:42-03:00",
+  "quando": "2026-12-12T06:43:15-03:00",
   "drive_id": "1WbKea3OKl5aMjX3dXg7uD7BAayDDDo5O",
   "tamanho": 69566950,
   "ia": true,
-  "sha256": "b3a9b5e356277501b589a1fb80bb3994ff4bcfad940ebf27f379e7aa456102ee"
+  "sha256": "b3a9b5e356277501b589a1fb80bb3994ff4bcfad940ebf27f379e7aa456102ee",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-791212006241.mp4",
+  "gh_asset": 869479219,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg construtor-ouropreto-a Como o ouro virou Ouro Preto?",
