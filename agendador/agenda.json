@@ -1791,11 +1791,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:34:09-03:00",
+  "quando": "2026-12-12T13:38:00-03:00",
   "drive_id": "17Y_byIN05PhoaUwwJjGjpB_4Y-w-0nXW",
   "tamanho": 35007121,
   "ia": true,
-  "sha256": "a4d45a4d397eb468e3d588648190ca68a2b5448e493d9ce2f61ea00b15cd3a41"
+  "sha256": "a4d45a4d397eb468e3d588648190ca68a2b5448e493d9ce2f61ea00b15cd3a41",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-pinhao-c.mp4",
+  "gh_asset": 870200307,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-pantanal-a Como o Pantanal vira uma espon",
