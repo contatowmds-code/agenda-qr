@@ -4383,5 +4383,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121209003.mp4",
   "gh_asset": 871478167,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 7812120101 Como a Tupy faz um bloco de motor?",
+  "arquivo": "videos/mapa-sc-7812120101.mp4",
+  "legenda": "Como a Tupy faz um bloco de motor? #CatarinenseNoMapa #Tupy #Joinville",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T17:08:00-03:00",
+  "drive_id": "1fKWfsRBkyM31WTYscR3E6BsTNjVMVSq0",
+  "tamanho": 120170001,
+  "ia": true,
+  "sha256": "beb87a2907c8536738d3e059e4fe20d4fd89b4ea6003ecf9fc23aea67a19a4c3"
  }
 ]
