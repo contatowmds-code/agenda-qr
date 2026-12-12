@@ -2683,11 +2683,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:34:24-03:00",
+  "quando": "2026-12-12T15:41:00-03:00",
   "drive_id": "1U52gKz6ok30mYpSaUWQu25k6n_NXowYU",
   "tamanho": 77639806,
   "ia": true,
-  "sha256": "fa2bb2aa411fbdb5b1131b127c323ba45a722ec9a661584e5bbd04870f827db4"
+  "sha256": "fa2bb2aa411fbdb5b1131b127c323ba45a722ec9a661584e5bbd04870f827db4",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-78121206201.mp4",
+  "gh_asset": 870310417,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte construtor-tacaca-a Como o tacacá chega do pé de ",
