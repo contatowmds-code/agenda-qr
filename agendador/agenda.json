@@ -1368,7 +1368,7 @@
    "facebook": "2214879896121195"
   },
   "erros": {
-   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:23695398237'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Vid"
+   "youtube": "youtube em espera até 12/12 17:13 (cota de envios do app; tenta de novo nessa hora)"
   },
   "fb_direto_em": "2026-12-12T07:51:02+00:00"
  },
