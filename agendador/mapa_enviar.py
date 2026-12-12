@@ -218,7 +218,7 @@ for tent in range(6):
     if a or p:
         # TRAVA DE "JÁ ESTAVA" REMOVIDA PARA VÍDEO DIFERENTE (dono, 12/12/2026 00h: "são vídeos diferentes"): só é duplicado o MESMO arquivo (mesmo sha256).
         # Vídeo novo da mesma cidade/perfil ganha nome novo (-v2, -v3...) e entra na fila como item próprio.
-        if not sha256 or any(x.get("sha256") == sha256 for x in a + p):
+        if not sha256 or any(x.get("sha256") == sha256 for x in ler("agenda.json") + ler("publicados.json") if x.get("conta") == conta):
             print("JÁ ESTAVA", "publicado" if p else "na fila", "- é o MESMO arquivo (mesmo sha256); não agendo de novo:", arq); sys.exit(4)
         _usados = {x.get("arquivo") for x in ler("agenda.json") + ler("publicados.json")}
         _base = _re.sub(r"-v\d+$", "", arq[:-4]); _n = 2
