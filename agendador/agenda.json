@@ -2875,7 +2875,10 @@
   "drive_id": "1eGEzoqz8wQBkIa6EyuSb0dNs_nr3MU0j",
   "tamanho": 195857926,
   "ia": true,
-  "sha256": "e5671f79d3ff57ba3576cedd89ddb9c5833b962423d7dd50cdffca9d4551a610"
+  "sha256": "e5671f79d3ff57ba3576cedd89ddb9c5833b962423d7dd50cdffca9d4551a610",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4210852-v2.mp4",
+  "gh_asset": 868173629,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4128658 Virmond (PR): a cidade que nasceu da fazenda",
