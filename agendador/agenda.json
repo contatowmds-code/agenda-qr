@@ -1289,7 +1289,10 @@
   "sha256": "7826ce17228487b7013c2fd28533d5bc83471400ff66f0218f98b4cee046a494",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-churrasco-a.mp4",
   "gh_asset": 869117081,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr explica-itaipu-a Como Itaipu transforma água em ener",
