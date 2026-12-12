@@ -4568,5 +4568,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1501402-v4.mp4",
   "gh_asset": 871923679,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 7812120102 Tupy: 5 mitos e verdades sobre o bloco de",
+  "arquivo": "videos/mapa-sc-7812120102.mp4",
+  "legenda": "Tupy: 5 mitos e verdades sobre o bloco de motor #CatarinenseNoMapa #Tupy #Joinville",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T20:07:00-03:00",
+  "drive_id": "1lhuQsvKS7BcJmWWsDPAoQwgaE1Hq6mpc",
+  "tamanho": 103691906,
+  "ia": true,
+  "sha256": "424e3ffafb102cf6cddc2584699f2557b73da52d209e8e5cbd616de6bd97d829"
  }
 ]
