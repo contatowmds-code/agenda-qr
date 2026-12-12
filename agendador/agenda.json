@@ -1316,11 +1316,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:14:24-03:00",
+  "quando": "2026-12-12T02:53:16-03:00",
   "drive_id": "1jBrEssMFQ8weSIdaKHPQe5OTDUlpG6z3",
   "tamanho": 73381436,
   "ia": true,
-  "sha256": "744456c06cdec6703c001304b8b19e5d876bd55956cee6a19b95e59cb63bb1e6"
+  "sha256": "744456c06cdec6703c001304b8b19e5d876bd55956cee6a19b95e59cb63bb1e6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-cafe-xicara-a.mp4",
+  "gh_asset": 868813425,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br explica-fusos-a Por que o relógio do Acre marca 2 ho",
