@@ -2856,7 +2856,10 @@
   "sha256": "d432ef517d0b0f50472de48dd573aca212706135c9a3a4d8b23954b0d248c3ff",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-presal-a.mp4",
   "gh_asset": 870354071,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 18:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 77121207401 Como a Faber-Castell faz lápis em São Ca",
