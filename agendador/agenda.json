@@ -4297,5 +4297,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-4812001.mp4",
   "gh_asset": 871133830,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4116208 5 segredos de Morretes: Marumbi, Itupava, ba",
+  "arquivo": "videos/mapa-pr-4116208-v3.mp4",
+  "legenda": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #ParanaenseNoMapa #Morretes",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-13T00:43:00-03:00",
+  "drive_id": "11hugug8kOz0WgIGFArfLbtZu8RJkGT5o",
+  "tamanho": 149415124,
+  "ia": true,
+  "sha256": "7f2ebe3ec078d9153b005dbe6f0e22fad8be9d5bf0f1f101651958c9e478e559"
  }
 ]
