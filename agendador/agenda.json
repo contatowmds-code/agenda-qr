@@ -910,7 +910,10 @@
   "drive_id": "1Q8BXIqP_XcM-pxhQzeyg2cB4aMbPjvsY",
   "tamanho": 192285281,
   "ia": true,
-  "sha256": "8cf8c1ec622e331645b2575086f3c0e430b540f07b775f09091b16f17c51e05e"
+  "sha256": "8cf8c1ec622e331645b2575086f3c0e430b540f07b775f09091b16f17c51e05e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1716109.mp4",
+  "gh_asset": 868262727,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3506359 Bertioga: a cidade com a primeira fortaleza ",
