@@ -2863,11 +2863,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:34:26-03:00",
+  "quando": "2026-12-12T04:56:05-03:00",
   "drive_id": "12XjqxXunpS0dtoTwQXn6c6MuCpxB6Pwp",
   "tamanho": 77701193,
   "ia": true,
-  "sha256": "35932464e6a3b8534b717b73ee3e1f1924c6dd4e8a723d656a394e67ae04d700"
+  "sha256": "35932464e6a3b8534b717b73ee3e1f1924c6dd4e8a723d656a394e67ae04d700",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-tacaca-a.mp4",
+  "gh_asset": 869165146,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-trigo-a Como o trigo vira pão? Do campo à",
