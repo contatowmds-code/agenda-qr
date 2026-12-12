@@ -2624,11 +2624,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:08:37-03:00",
+  "quando": "2026-12-12T08:49:04-03:00",
   "drive_id": "1s4b5N2tfzu7ODz7u1KIr6DxDVQshM6oy",
   "tamanho": 66736948,
   "ia": true,
-  "sha256": "cd580a69b13f827f8b78dbc8de5e60199c09767071dbfbeeff65ff4b89370264"
+  "sha256": "cd580a69b13f827f8b78dbc8de5e60199c09767071dbfbeeff65ff4b89370264",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-suco-laranja-a.mp4",
+  "gh_asset": 869888517,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs explica-porto-c Quantos passos levam a soja gaúcha a",
