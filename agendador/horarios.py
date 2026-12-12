@@ -67,25 +67,20 @@ def vagas(conta, itens, dia, agora):
         if len(out) < falta and s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= INTERVALO * 60 for q in do_dia + out): out.append(s)
     return out
 NA_HORA = {"mapa-sc": "2026-12-04"}
+# ESPALHAR AO LONGO DO DIA (dono, 12/12/2026, 10h: "nao e para postar tudo de uma vez; varia ao longo do dia, horarios de pico: manha, tarde, noite, madrugada").
+# Esta regra SUBSTITUI a antiga "ficou pronto ja posta" (11/12/2026). Sem teto por dia: cada video novo pega o PROXIMO horario livre da lista abaixo
+# (com pequena variacao de minutos), respeitando INTERVALO minutos de qualquer outro video do mesmo perfil. Videos antigos atrasados tambem sao espalhados.
+PICO_DIA = ["00:40", "06:30", "08:10", "10:00", "12:00", "13:40", "15:30", "17:15", "18:45", "20:15", "21:30", "22:45"]
 def horario(conta, itens, agora=None, folga=0):
-    """REGRA ATUAL DO DONO (04/12/2026, 14h16): no máximo 6 vídeos por dia por perfil, cada um num HORÁRIO DE PICO (lista PICO), espalhados entre manhã,
-    meio-dia, tarde e noite, todos os perfis juntos. O vídeo novo pega o próximo horário de pico livre; se hoje não tem mais, vai para o primeiro livre de amanhã."""
+    import random
     agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0)
-    # SEM AGENDAMENTO (dono, 11/12/2026 23h02: "ficou pronto ja posta"): todo video sai assim que chega, para todos os perfis. Sem horario de pico, sem janela, sem intervalo.
-    return agora
-    # NA HORA (dono, 04/12/2026, 19h20: "assim que o Catarinense ficar pronto tu já posta"): só neste perfil e só neste dia, o vídeo sai assim que chega,
-    # com 30 min de folga entre dois que chegarem juntos, até o limite do dia. Amanhã volta aos horários de pico.
-    if NA_HORA.get(conta) == agora.date().isoformat():
-        do_dia = [q for q in _dias(conta, itens) if q.date() == agora.date()]
-        if len(do_dia) < limite(agora.date()):
-            c = max([agora] + [q + dt.timedelta(minutes=30) for q in do_dia if q > agora - dt.timedelta(minutes=30)])
-            if c.date() == agora.date(): return c
-    for n in range(40):
+    usados = _dias(conta, itens)
+    for n in range(14):
         d = agora.date() + dt.timedelta(days=n)
-        v = vagas(conta, itens, d, agora)
-        if v: return v[0]
-        e = _entre(conta, itens, d, agora)
-        if e: return e
+        for hhmm in PICO_DIA:
+            h, m = map(int, hhmm.split(":")); rnd = random.Random(f"{conta}{d}{hhmm}")
+            s = dt.datetime(d.year, d.month, d.day, h, m, tzinfo=TZ) + dt.timedelta(minutes=rnd.randint(-8, 8) + (ORDEM.index(conta) if conta in ORDEM else 0) * 3)
+            if s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= INTERVALO * 60 for q in usados): return s
     return agora
 def _entre(conta, itens, dia, agora):
     """SEM TETO POR DIA (dono, 04/12/2026, 23h46: "pode tirar essa regra também"): quando os horários de pico do dia já estão ocupados, o vídeo novo
