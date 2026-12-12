@@ -2258,7 +2258,10 @@
   "sha256": "1ec4950db7a03677ffd07c3c353c4c2dd716fa63fb3aa41c0517b2439c9193df",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-santos-c.mp4",
   "gh_asset": 868839767,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mg explica-minerio-b Mito ou verdade? 4 mitos sobre o f",
