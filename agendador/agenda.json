@@ -1992,7 +1992,10 @@
   "sha256": "3871c671ba8663244b83664ccc0ef045b95b857dcbf97c404b32a1feaae0873d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-pinhao-a.mp4",
   "gh_asset": 868852422,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-br explica-biomas-b Mito ou verdade: o que quase todo m",
