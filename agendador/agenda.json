@@ -1563,11 +1563,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:15:19-03:00",
+  "quando": "2026-12-12T02:49:38-03:00",
   "drive_id": "1lQ1OMJacLkUoOqvuGER_nvgdC5w64exw",
   "tamanho": 80959258,
   "ia": true,
-  "sha256": "99e5c9817ff8e850ac3573c71a6ba0dd13dbecf551b10f95a6871867b9b1fa03"
+  "sha256": "99e5c9817ff8e850ac3573c71a6ba0dd13dbecf551b10f95a6871867b9b1fa03",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-acai-a.mp4",
+  "gh_asset": 868803827,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg construtor-cafe-xicara-a Como o café vira cafezinho ",
