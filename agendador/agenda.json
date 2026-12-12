@@ -2505,7 +2505,10 @@
   "sha256": "7cfbe316ce5725d91cb92d55b23b83446cba2d75015d95e1063ded55a466e303",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-cafe-a.mp4",
   "gh_asset": 870198554,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 16:43 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-sc construtor-chope-a Como se faz chope em Blumenau?",
