@@ -1,15 +1,42 @@
 {
- "conferido": "2026-12-12T11:19:55+00:00",
+ "conferido": "2026-12-12T13:39:37+00:00",
  "reels": [
+  {
+   "id": "18126614497917002",
+   "quando": "2026-12-12T12:32:58+0000",
+   "legenda": "Como a erva-mate vira chimarrão? #ParanaenseNoMapa #ErvaMate #Paraná",
+   "link": "https://www.instagram.com/reel/Dg2T4HZPI6T/",
+   "tipo": "REELS",
+   "curtidas": 13,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18646496638001683",
+   "quando": "2026-12-12T12:27:25+0000",
+   "legenda": "Curitiba: 3 mitos sobre a Kéfera, a youtuber curitibana #ParanaenseNoMapa #Curitiba",
+   "link": "https://www.instagram.com/reel/Dg2TPbzRjHc/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18258541186310756",
+   "quando": "2026-12-12T12:08:10+0000",
+   "legenda": "Curitiba: a youtuber Kéfera nasceu aqui e você nem sabia #ParanaenseNoMapa #Curitiba #Kefera",
+   "link": "https://www.instagram.com/reel/Dg2RDSwoLGa/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18118632746181793",
    "quando": "2026-12-12T10:57:33+0000",
    "legenda": "3 segredos de Itaipu que ninguém te conta #ParanaenseNoMapa #Itaipu #Paraná",
    "link": "https://www.instagram.com/reel/Dg2I-jiTddx/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18112328900632272",
@@ -17,7 +44,7 @@
    "legenda": "Como Itaipu transforma água em energia? #ParanaenseNoMapa #Itaipu #Paraná",
    "link": "https://www.instagram.com/reel/Dg2HH_fzONY/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -53,7 +80,7 @@
    "legenda": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
    "link": "https://www.instagram.com/reel/Dg19BToIjw0/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -122,7 +149,7 @@
    "legenda": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
    "link": "https://www.instagram.com/reel/Dg1Ea0PhFf-/",
    "tipo": "REELS",
-   "curtidas": 67,
+   "curtidas": 69,
    "comentarios": 5,
    "comentarios_top": [
     "Eu sou de uniao",
@@ -182,7 +209,7 @@
    "legenda": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #ParanaenseNoMapa #Guapirama #Paraná",
    "link": "https://www.instagram.com/reel/Dg0ZAEPB3Sc/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 1,
    "comentarios_top": [
     "Minha cidade guapirama"
@@ -408,11 +435,8 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 2,
-   "comentarios_top": [
-    "Santa Isabel do oeste PR",
-    "Cruz machado"
-   ],
-   "comentarios_lidos": 2,
+   "comentarios_top": [],
+   "comentarios_lidos": 0,
    "mapa_nos_comentarios": 0
   },
   {
@@ -464,36 +488,33 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 1
-  },
-  {
-   "id": "17894946465456264",
-   "quando": "2026-12-03T23:38:47+0000",
-   "legenda": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #PontaGrossa #Paraná #Lenda",
-   "link": "https://www.instagram.com/reel/DggU9H2swO6/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18031663001700611",
-   "quando": "2026-12-03T21:45:55+0000",
-   "legenda": "Medianeira (PR): 19 milhões de litros de leite por ano #Medianeira #Paraná #curiosidade",
-   "link": "https://www.instagram.com/reel/DggH_KNMRHj/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
-  },
-  {
-   "id": "18055415756819090",
-   "quando": "2026-12-03T21:03:53+0000",
-   "legenda": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #SãoPedroDoParaná #Paraná #curiosidade",
-   "link": "https://www.instagram.com/reel/DggDMzBqd2k/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como a erva-mate vira chimarrão? #Shorts",
+   "quando": "2026-12-12T12:29:39Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/y5IrdID8L9c"
+  },
+  {
+   "titulo": "Curitiba: 3 mitos sobre a Kéfera, a youtuber curitibana #Shorts",
+   "quando": "2026-12-12T12:25:15Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/E3tsVXTtWAQ"
+  },
+  {
+   "titulo": "Curitiba: a youtuber Kéfera nasceu aqui e você nem sabia #Shorts",
+   "quando": "2026-12-12T12:05:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/kQjnrvBD5gw"
+  },
   {
    "titulo": "3 segredos de Itaipu que ninguém te conta #Shorts",
    "quando": "2026-12-12T10:55:37Z",
@@ -529,23 +550,23 @@
   {
    "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #Shorts",
    "quando": "2026-12-12T09:27:54Z",
-   "views": 50,
-   "curtidas": 0,
+   "views": 115,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q5-Y23lkGTE"
   },
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #Shorts",
    "quando": "2026-12-12T09:14:34Z",
-   "views": 220,
-   "curtidas": 8,
+   "views": 527,
+   "curtidas": 23,
    "comentarios": 0,
    "link": "https://youtu.be/ajHjrW8E2xQ"
   },
   {
    "titulo": "Itaipu gasta água? 8 mitos e verdades sobre a usina #Shorts",
    "quando": "2026-12-12T08:41:52Z",
-   "views": 83,
+   "views": 54,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3ngqaiBt0u0"
@@ -553,7 +574,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre a araucária #Shorts",
    "quando": "2026-12-12T08:27:36Z",
-   "views": 2,
+   "views": 0,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_WFGH4Dnw7k"
@@ -561,7 +582,7 @@
   {
    "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #Shorts",
    "quando": "2026-12-12T08:26:38Z",
-   "views": 84,
+   "views": 194,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/ZJKtut6NUIo"
@@ -569,40 +590,40 @@
   {
    "titulo": "De onde vem o pinhão que você come no frio? #Shorts",
    "quando": "2026-12-12T08:19:32Z",
-   "views": 96,
-   "curtidas": 1,
+   "views": 136,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/b2pVs3bJ3yo"
   },
   {
    "titulo": "Como Itaipu gera energia? Do rio à lâmpada #Shorts",
    "quando": "2026-12-12T05:00:36Z",
-   "views": 83,
-   "curtidas": 4,
+   "views": 346,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/9EYpCCG0z5I"
   },
   {
    "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
    "quando": "2026-12-12T01:56:58Z",
-   "views": 108,
-   "curtidas": 5,
-   "comentarios": 3,
+   "views": 135,
+   "curtidas": 7,
+   "comentarios": 4,
    "link": "https://youtu.be/CjJGgqmc-2k"
   },
   {
    "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
    "quando": "2026-12-12T01:00:18Z",
-   "views": 351,
-   "curtidas": 10,
+   "views": 444,
+   "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/w2HzbEbhidw"
   },
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
    "quando": "2026-12-12T00:01:40Z",
-   "views": 118,
-   "curtidas": 2,
+   "views": 138,
+   "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/GSK-mK1P7Sg"
   },
@@ -617,7 +638,7 @@
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
    "quando": "2026-12-11T20:51:58Z",
-   "views": 90,
+   "views": 91,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q-dzFN_1X-4"
@@ -625,7 +646,7 @@
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #Shorts",
    "quando": "2026-12-11T18:36:50Z",
-   "views": 66,
+   "views": 72,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/-k-T_FspXOs"
@@ -633,7 +654,7 @@
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 75,
+   "views": 85,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/id2Wkot5fxQ"
@@ -789,33 +810,30 @@
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/V0YtGSGEyVE"
-  },
-  {
-   "titulo": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #Shorts",
-   "quando": "2026-12-04T00:16:29Z",
-   "views": 46,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/-u07sAqGTdQ"
-  },
-  {
-   "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #Shorts",
-   "quando": "2026-12-03T23:35:56Z",
-   "views": 38,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/JILsJ2WehaI"
-  },
-  {
-   "titulo": "Medianeira (PR): 19 milhões de litros de leite por ano #Shorts",
-   "quando": "2026-12-03T21:44:00Z",
-   "views": 51,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/uJD5mBrGAWI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como a erva-mate vira chimarrão? #ParanaenseNoMapa #ErvaMate #Paraná",
+   "quando": "2026-12-12T12:32:45+0000",
+   "views": 0,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1041034925215081/"
+  },
+  {
+   "titulo": "Curitiba: 3 mitos sobre a Kéfera, a youtuber curitibana #ParanaenseNoMapa #Curitiba",
+   "quando": "2026-12-12T12:27:30+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1480533983490424/"
+  },
+  {
+   "titulo": "Curitiba: a youtuber Kéfera nasceu aqui e você nem sabia #ParanaenseNoMapa #Curitiba #Kefera",
+   "quando": "2026-12-12T12:08:16+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/2439134450163877/"
+  },
   {
    "titulo": "3 segredos de Itaipu que ninguém te conta #ParanaenseNoMapa #Itaipu #Paraná",
    "quando": "2026-12-12T10:57:38+0000",
@@ -833,28 +851,28 @@
   {
    "titulo": "Como o pinus vira papel? Do Paraná à sua mão #ParanaenseNoMapa #Papel #Paraná",
    "quando": "2026-12-12T10:18:49+0000",
-   "views": 68,
+   "views": 233,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/952281621183676/"
   },
   {
    "titulo": "Coamo: 6 mitos e verdades que você nunca ouviu #ParanaenseNoMapa #Coamo #Paraná",
    "quando": "2026-12-12T09:30:34+0000",
-   "views": 49,
+   "views": 128,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1608856540914880/"
   },
   {
    "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #ParanaenseNoMapa #Coamo #Paraná",
    "quando": "2026-12-12T09:26:30+0000",
-   "views": 48,
+   "views": 151,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1806976657659706/"
   },
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
    "quando": "2026-12-12T09:13:11+0000",
-   "views": 114,
+   "views": 124,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1741091547581724/"
   },
@@ -910,7 +928,7 @@
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
    "quando": "2026-12-12T00:00:00+0000",
-   "views": 167,
+   "views": 171,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1707316224373657/"
   },
@@ -924,7 +942,7 @@
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #ParanaenseNoMapa #TerraBoa #Paraná",
    "quando": "2026-12-11T20:54:27+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/2198343034389381/"
   },
@@ -938,14 +956,14 @@
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #ParanaenseNoMapa #SantoAntôniodoParaíso",
    "quando": "2026-12-11T12:57:03+0000",
-   "views": 86,
+   "views": 87,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1809589430338830/"
   },
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "quando": "2026-12-11T09:58:15+0000",
-   "views": 177,
+   "views": 178,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/3618533421653056/"
   },
@@ -1074,27 +1092,6 @@
    "views": 2,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1452969956475318/"
-  },
-  {
-   "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #PontaGrossa #Paraná #Lenda",
-   "quando": "2026-12-03T23:38:55+0000",
-   "views": 3,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1711287530704884/"
-  },
-  {
-   "titulo": "Medianeira (PR): 19 milhões de litros de leite por ano #Medianeira #Paraná #curiosidade",
-   "quando": "2026-12-03T21:46:03+0000",
-   "views": 2,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/30271780415756799/"
-  },
-  {
-   "titulo": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #SãoPedroDoParaná #Paraná #curiosidade",
-   "quando": "2026-12-03T21:03:59+0000",
-   "views": 1,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1703029247879229/"
   }
  ],
  "pagina": {
@@ -1105,6 +1102,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 205,
-  "media_count": 104
+  "media_count": 107
  }
 }

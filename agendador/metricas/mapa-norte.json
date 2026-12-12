@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-12T11:19:55+00:00",
+ "conferido": "2026-12-12T13:39:37+00:00",
  "reels": [
+  {
+   "id": "18079727180759503",
+   "quando": "2026-12-12T13:25:57+0000",
+   "legenda": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
+   "link": "https://www.instagram.com/reel/Dg2Z8vKKsCf/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18150679654590782",
+   "quando": "2026-12-12T12:02:38+0000",
+   "legenda": "Como a castanha-do-pará chega da floresta à sua mesa? #NorteNoMapa #Castanha #Pará",
+   "link": "https://www.instagram.com/reel/Dg2QbfniEGN/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18132961400481024",
    "quando": "2026-12-12T11:05:33+0000",
    "legenda": "Como o guaraná de Maués vira bastão e chega ao seu copo? #NorteNoMapa #Guaraná",
    "link": "https://www.instagram.com/reel/Dg2J44swHuL/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18086012270752519",
@@ -35,7 +53,7 @@
    "legenda": "Pororoca não é onda do mar: o choque que sobe o rio #NorteNoMapa #Pororoca #Amazônia",
    "link": "https://www.instagram.com/reel/Dg12pgJAuhW/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -53,7 +71,7 @@
    "legenda": "Açaí: de onde ele vem de verdade? #NorteNoMapa #Açaí #Pará",
    "link": "https://www.instagram.com/reel/Dg1rluQhdBt/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -80,7 +98,7 @@
    "legenda": "Como o pirarucu do Amazonas chega ao seu prato? #NorteNoMapa #Pirarucu #Amazonas",
    "link": "https://www.instagram.com/reel/Dg1m28azt8N/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 20,
    "comentarios": 0
   },
   {
@@ -379,38 +397,13 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18151989655574954",
-   "quando": "2026-12-03T17:49:04+0000",
-   "legenda": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Itaituba #Pará #Tapajós",
-   "link": "https://www.instagram.com/reel/Dgfs63OvgIG/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18132493564910957",
-   "quando": "2026-12-03T17:04:48+0000",
-   "legenda": "Centenário (TO): a cidade que nasceu por causa de uma professora #Centenário #Tocantins #história",
-   "link": "https://www.instagram.com/reel/Dgfn3QdzV5V/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Faz de Itaituba",
-    "Faz de sao bento do tocantins",
-    "Faz de sao bento"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Açaí não é doce? 6 mitos que todo mundo acredita #Shorts",
    "quando": "2026-12-12T08:39:32Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1vv_orSG7IM"
@@ -426,7 +419,7 @@
   {
    "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #Shorts",
    "quando": "2026-12-12T08:23:34Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8jZ3O3MIvBo"
@@ -442,7 +435,7 @@
   {
    "titulo": "Como o açaí chega do açaizal à sua tigela? #Shorts",
    "quando": "2026-12-12T08:06:28Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8bO77aJ4zkQ"
@@ -450,7 +443,7 @@
   {
    "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
    "quando": "2026-12-12T06:42:12Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/90MlhLlDoFY"
@@ -458,7 +451,7 @@
   {
    "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #Shorts",
    "quando": "2026-12-12T05:21:09Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/IYz7ssajd4I"
@@ -466,7 +459,7 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 97,
+   "views": 134,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
@@ -474,7 +467,7 @@
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 52,
+   "views": 113,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
@@ -482,8 +475,8 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 161,
-   "curtidas": 4,
+   "views": 180,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
   },
@@ -530,7 +523,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 232,
+   "views": 239,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -538,8 +531,8 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 149,
-   "curtidas": 6,
+   "views": 150,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
   },
@@ -730,16 +723,30 @@
  ],
  "facebook": [
   {
+   "titulo": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
+   "quando": "2026-12-12T13:26:02+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1173444008394859/"
+  },
+  {
+   "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #NorteNoMapa #Castanha #Pará",
+   "quando": "2026-12-12T12:02:46+0000",
+   "views": 0,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/4684742945074315/"
+  },
+  {
    "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #NorteNoMapa #Guaraná",
    "quando": "2026-12-12T11:05:40+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/2516577902084626/"
   },
   {
    "titulo": "Como a seringueira da Amazônia vira pneu? #NorteNoMapa #Borracha #Amazônia",
    "quando": "2026-12-12T09:41:01+0000",
-   "views": 0,
+   "views": 255,
    "segundos": 64,
    "link": "https://www.facebook.com/reel/2354679352041653/"
   },
@@ -994,20 +1001,6 @@
    "views": 0,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/982679844608372/"
-  },
-  {
-   "titulo": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Altamira #Pará #turismo",
-   "quando": "2026-12-03T13:38:10+0000",
-   "views": 0,
-   "segundos": 105,
-   "link": "https://www.facebook.com/reel/2431183304382050/"
-  },
-  {
-   "titulo": "Brasilândia do Tocantins, a cidade que cresceu com a Belém-Brasília! #NorteNoMapa #BrasilândiaDoTocantins #Tocantins",
-   "quando": "2026-12-03T12:02:32+0000",
-   "views": 0,
-   "segundos": 120,
-   "link": "https://www.facebook.com/reel/1474247124104903/"
   }
  ],
  "pagina": {
@@ -1017,7 +1010,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 38,
-  "media_count": 87
+  "followers_count": 39,
+  "media_count": 89
  }
 }

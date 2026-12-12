@@ -1,15 +1,78 @@
 {
- "conferido": "2026-12-12T11:19:55+00:00",
+ "conferido": "2026-12-12T13:39:37+00:00",
  "reels": [
+  {
+   "id": "18063343367664177",
+   "quando": "2026-12-12T12:56:30+0000",
+   "legenda": "Como o vento vira luz no litoral gaúcho? #GauchoNoMapa #Energia #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dg2WjrTI4bU/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18138353332750437",
+   "quando": "2026-12-12T12:51:35+0000",
+   "legenda": "Como uma oficina de Caxias do Sul chegou a 140 países #GauchoNoMapa #Marcopolo",
+   "link": "https://www.instagram.com/reel/Dg2WBw1upfO/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "17982870333070223",
+   "quando": "2026-12-12T12:47:10+0000",
+   "legenda": "5 mitos sobre a Marcopolo, de Caxias do Sul #GauchoNoMapa #Marcopolo #CaxiasDoSul",
+   "link": "https://www.instagram.com/reel/Dg2Ve8-upoZ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18028369718943769",
+   "quando": "2026-12-12T12:22:16+0000",
+   "legenda": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #GauchoNoMapa #SantaRosa #Xuxa",
+   "link": "https://www.instagram.com/reel/Dg2Sq7RzEMH/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "17929920783449979",
+   "quando": "2026-12-12T11:36:16+0000",
+   "legenda": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #GauchoNoMapa #SantaRosa #Xuxa",
+   "link": "https://www.instagram.com/reel/Dg2NaBSRTOf/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
+  {
+   "id": "18358204990267621",
+   "quando": "2026-12-12T11:28:51+0000",
+   "legenda": "Como a lã vira poncho gaúcho? #GauchoNoMapa #Poncho #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dg2MjtTBp1z/",
+   "tipo": "REELS",
+   "curtidas": 52,
+   "comentarios": 0
+  },
+  {
+   "id": "18103280774445463",
+   "quando": "2026-12-12T11:25:12+0000",
+   "legenda": "3 mitos sobre a Xuxa, a rainha dos baixinhos de Santa Rosa #GauchoNoMapa #SantaRosa #Xuxa",
+   "link": "https://www.instagram.com/reel/Dg2MKAWBnmT/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18194753371406603",
    "quando": "2026-12-12T10:15:08+0000",
    "legenda": "Como a soja gaúcha chega ao navio? #GauchoNoMapa #Soja #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dg2EJu3hyj9/",
    "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 66,
+   "comentarios": 0
   },
   {
    "id": "18485695501119415",
@@ -89,7 +152,7 @@
    "legenda": "Como o vento vira luz? #GauchoNoMapa #EnergiaEólica #RioGrandedoSul",
    "link": "https://www.instagram.com/reel/Dg1cTgczZg_/",
    "tipo": "REELS",
-   "curtidas": 20,
+   "curtidas": 23,
    "comentarios": 0
   },
   {
@@ -98,7 +161,7 @@
    "legenda": "Como nasce uma faca Tramontina? #GauchoNoMapa #Tramontina #RioGrandedoSul",
    "link": "https://www.instagram.com/reel/Dg1abYihH9V/",
    "tipo": "REELS",
-   "curtidas": 25,
+   "curtidas": 31,
    "comentarios": 0
   },
   {
@@ -107,7 +170,7 @@
    "legenda": "Como o arroz chega no seu prato? #GauchoNoMapa #Arroz #RioGrandedoSul",
    "link": "https://www.instagram.com/reel/Dg1Zzh2sAGg/",
    "tipo": "REELS",
-   "curtidas": 39,
+   "curtidas": 46,
    "comentarios": 0
   },
   {
@@ -170,7 +233,7 @@
    "legenda": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de gado #GaúchoNoMapa #Garruchos #R",
    "link": "https://www.instagram.com/reel/Dg0UoypOE9u/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 15,
    "comentarios": 0
   },
   {
@@ -220,7 +283,7 @@
    "legenda": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DgzgNpzB8mT/",
    "tipo": "REELS",
-   "curtidas": 69,
+   "curtidas": 71,
    "comentarios": 6,
    "comentarios_top": [
     "Cachoeirinha",
@@ -307,20 +370,20 @@
    "legenda": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "link": "https://www.instagram.com/reel/DgtbvNbtD9J/",
    "tipo": "REELS",
-   "curtidas": 721,
-   "comentarios": 55,
+   "curtidas": 734,
+   "comentarios": 58,
    "comentarios_top": [
     "Santana minha Santana !!!!",
     "@sandra_gonsales38 @santialisson_210585 @caren.araujoferreira @marceliamendina @tamarasoares01 @marciamendina",
-    "Sou de Santana do livramento",
     "Sou de Santana do Livramento RS",
     "Yo soy de rivera uruguayo nomas",
     "Quero monte alegre dos campos",
     "Sou de Santana do livramento",
-    "minha cidade"
+    "minha cidade",
+    "Rivera Uruguay 🇺🇾"
    ],
    "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 0
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18117060503210007",
@@ -397,132 +460,65 @@
    ],
    "comentarios_lidos": 15,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18118184639144653",
-   "quando": "2026-12-05T12:37:44+0000",
-   "legenda": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #gauchonomapa #caxiasdosul #riograndedosul",
-   "link": "https://www.instagram.com/reel/DgkS2__Bagt/",
-   "tipo": "REELS",
-   "curtidas": 132,
-   "comentarios": 10,
-   "comentarios_top": [
-    "Cachoeirinha",
-    "EU SOU CAXIENSE, MAS QUERIA VER: ANTÔNIO PRADO!",
-    "Eu moro no interior de Caxias do Sul",
-    "Ivoti",
-    "Eu sou de Caxias...",
-    "Faz de condor",
-    "Sou de Caxias",
-    ".q"
-   ],
-   "comentarios_lidos": 10,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18122728651791326",
-   "quando": "2026-12-05T09:37:12+0000",
-   "legenda": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #gauchonomapa #pelotas #riograndedos",
-   "link": "https://www.instagram.com/reel/Dgj-Om8Bvrq/",
-   "tipo": "REELS",
-   "curtidas": 347,
-   "comentarios": 69,
-   "comentarios_top": [
-    "ficou faltando informação aí! dentro de pelotas tem o municipio Arroio do Padre, que é enclave. Também faltou dizer os municípios que fazem limite com Turuçu e Sao lourenço do sul.",
-    "Eu sou pelotense ❤️",
-    "Minha cidade neh",
-    "Sapiranga RS sobre jacobina e os muckers",
-    "Santa Vitória do palmar",
-    "Eu sou de Pelotas",
-    "Piratini",
-    "Pedro Osório Pedro Osório Pedro Osorio Pedro Osório Pedro Osório Pedro Osório Pedro Osório Pedro Osório"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18195743887369946",
-   "quando": "2026-12-05T08:07:49+0000",
-   "legenda": "Santa Margarida do Sul (RS): a cidade que só existe porque o povo votou #GaúchoNoMapa #SantaMargaridaDoSul #RioGrandeDoS",
-   "link": "https://www.instagram.com/reel/Dgjz_aphg-Z/",
-   "tipo": "REELS",
-   "curtidas": 35,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Dia 2 pedindo Entre-Ijuís, lá temos as ruínas de São João Batista",
-    "Coloca aí que são chupim",
-    "Cristal RS entre Camaquã RS e são Lourenço do sul Rs"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18121784543060078",
-   "quando": "2026-12-05T00:08:55+0000",
-   "legenda": "Engenho Velho (RS): a cidade onde 53% da terra virou reserva indígena! #gauchonomapa #engenhovelho #riograndedosul",
-   "link": "https://www.instagram.com/reel/Dgi9L8UPloY/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Dia 2 pedindo Entre-Ijuís, lá temos as ruínas de São João Batista",
-    "Faz de candelaria pfvrr",
-    "Barracão rs"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18000287532102220",
-   "quando": "2026-12-04T22:27:53+0000",
-   "legenda": "Tavares (RS): a ave que voa 8.300 km sem parar e a cidade do camarão e da cebola! #gauchonomapa #tavares #riograndedosul",
-   "link": "https://www.instagram.com/reel/DgixoAXBFms/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Dia 2 pedindo Entre-Ijuís, lá temos as ruínas de São João Batista"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18144170557551366",
-   "quando": "2026-12-04T20:47:04+0000",
-   "legenda": "André da Rocha (RS): a menor cidade do Rio Grande do Sul! #gauchonomapa #andredarocha #riograndedosul",
-   "link": "https://www.instagram.com/reel/DgimGe3Bpw0/",
-   "tipo": "REELS",
-   "curtidas": 20,
-   "comentarios": 8,
-   "comentarios_top": [
-    "A próxima poderia ser Entre-Ijuís, ficaria joia porque já temos Santo Ângelo",
-    "Lagoão",
-    "Aratiba, é bem pequena tmb",
-    "Itati",
-    "A minha cidade é tão pequena q acho q nn existe no mapa é do rio Grande do Sul o nome da cidade é nova hartz kkkkkk",
-    "Roque Gonzales, é pequena tbm",
-    "Frederico westphalen pff"
-   ],
-   "comentarios_lidos": 7,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18432597031146400",
-   "quando": "2026-12-04T19:08:03+0000",
-   "legenda": "Sertão Santana (RS): nome de sertão, mas pertinho de Porto Alegre! #gauchonomapa #sertaosantana #riograndedosul",
-   "link": "https://www.instagram.com/reel/DgiawCbp3C_/",
-   "tipo": "REELS",
-   "curtidas": 41,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Conta Sapiranga sobre jacobina e os muckers por favor Deus abençoe 🙏",
-    "Torres"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como o vento vira luz no litoral gaúcho? #Shorts",
+   "quando": "2026-12-12T12:54:08Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/DHPB_nfvBLI"
+  },
+  {
+   "titulo": "Como uma oficina de Caxias do Sul chegou a 140 países #Shorts",
+   "quando": "2026-12-12T12:49:36Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3igz5C0vwPU"
+  },
+  {
+   "titulo": "5 mitos sobre a Marcopolo, de Caxias do Sul #Shorts",
+   "quando": "2026-12-12T12:44:52Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/EYxOMhlbWLQ"
+  },
+  {
+   "titulo": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #Shorts",
+   "quando": "2026-12-12T12:19:31Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/EvzTwe-K3Yw"
+  },
+  {
+   "titulo": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #Shorts",
+   "quando": "2026-12-12T11:34:18Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/4d29fV_aV7I"
+  },
+  {
+   "titulo": "Como a lã vira poncho gaúcho? #Shorts",
+   "quando": "2026-12-12T11:26:46Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/8lS13MrZEv8"
+  },
+  {
+   "titulo": "3 mitos sobre a Xuxa, a rainha dos baixinhos de Santa Rosa #Shorts",
+   "quando": "2026-12-12T11:23:20Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Lf9Ml2GTHW8"
+  },
   {
    "titulo": "Como a soja gaúcha chega ao navio? #Shorts",
    "quando": "2026-12-12T10:14:13Z",
@@ -542,7 +538,7 @@
   {
    "titulo": "O maior porto gaúcho não fica em Porto Alegre: 4 mitos do porto #Shorts",
    "quando": "2026-12-12T08:55:29Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5i8bQ3iGoVo"
@@ -550,7 +546,7 @@
   {
    "titulo": "3 segredos do fogo de chão que ninguém conta #Shorts",
    "quando": "2026-12-12T08:33:03Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jgC5r23S6ck"
@@ -574,7 +570,7 @@
   {
    "titulo": "Como nasceu o churrasco gaúcho? #Shorts",
    "quando": "2026-12-12T07:57:16Z",
-   "views": 81,
+   "views": 90,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/U-MWjDcUnp4"
@@ -582,63 +578,63 @@
   {
    "titulo": "Como a araucária faz o pinhão? #Shorts",
    "quando": "2026-12-12T04:55:55Z",
-   "views": 128,
-   "curtidas": 4,
+   "views": 261,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/QIfYfrFgnpY"
   },
   {
    "titulo": "3 mitos sobre a faca Tramontina que você acredita #Shorts",
    "quando": "2026-12-12T04:28:52Z",
-   "views": 117,
-   "curtidas": 3,
+   "views": 200,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/otqUBUscJFw"
   },
   {
    "titulo": "Como o vento vira luz? #Shorts",
    "quando": "2026-12-12T04:24:24Z",
-   "views": 266,
-   "curtidas": 11,
+   "views": 589,
+   "curtidas": 22,
    "comentarios": 0,
    "link": "https://youtu.be/JNZOAL8-4MA"
   },
   {
    "titulo": "Como nasce uma faca Tramontina? #Shorts",
    "quando": "2026-12-12T04:08:02Z",
-   "views": 249,
-   "curtidas": 6,
+   "views": 663,
+   "curtidas": 13,
    "comentarios": 0,
    "link": "https://youtu.be/VprHsis590k"
   },
   {
    "titulo": "Como o arroz chega no seu prato? #Shorts",
    "quando": "2026-12-12T04:03:36Z",
-   "views": 228,
-   "curtidas": 9,
+   "views": 421,
+   "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/5vYxYhYlOdM"
   },
   {
    "titulo": "Como o vinho nasce na Serra Gaúcha? #Shorts",
    "quando": "2026-12-12T03:51:25Z",
-   "views": 256,
-   "curtidas": 6,
+   "views": 546,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/bXtuRWAjHTw"
   },
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T03:31:15Z",
-   "views": 209,
-   "curtidas": 5,
+   "views": 361,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/tMmYrrPETAs"
   },
   {
    "titulo": "Caraá (RS): a cidade com nome de taquara e 45 toneladas de mel por ano #Shorts",
    "quando": "2026-12-12T02:16:07Z",
-   "views": 56,
+   "views": 78,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/XO4DCwbOdjY"
@@ -646,7 +642,7 @@
   {
    "titulo": "Progresso (RS): a cidade que já foi Gramado São Francisco e tem 2,5 milhões de galinhas #Shorts",
    "quando": "2026-12-12T02:04:05Z",
-   "views": 98,
+   "views": 105,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/NVMiVXZyV64"
@@ -662,7 +658,7 @@
   {
    "titulo": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da mús #Shorts",
    "quando": "2026-12-11T19:47:31Z",
-   "views": 111,
+   "views": 112,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Ac20DpKvWsY"
@@ -670,7 +666,7 @@
   {
    "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de ga #Shorts",
    "quando": "2026-12-11T18:03:39Z",
-   "views": 43,
+   "views": 52,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UQGdUCHDvjc"
@@ -686,7 +682,7 @@
   {
    "titulo": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #Shorts",
    "quando": "2026-12-11T17:05:35Z",
-   "views": 101,
+   "views": 133,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/uSRs9XIM408"
@@ -702,7 +698,7 @@
   {
    "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de #Shorts",
    "quando": "2026-12-11T12:44:44Z",
-   "views": 25,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/ZgvsoMVOID0"
@@ -710,7 +706,7 @@
   {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #Shorts",
    "quando": "2026-12-11T10:20:26Z",
-   "views": 18,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HqgAPPRIxnU"
@@ -726,7 +722,7 @@
   {
    "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #Shorts",
    "quando": "2026-12-11T01:27:35Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b12ZByVYIUM"
@@ -786,69 +782,62 @@
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/t3v1gH0oaQo"
-  },
-  {
-   "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #Shorts",
-   "quando": "2026-12-05T12:35:43Z",
-   "views": 327,
-   "curtidas": 11,
-   "comentarios": 4,
-   "link": "https://youtu.be/d7Xafjpiaf8"
-  },
-  {
-   "titulo": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #Shorts",
-   "quando": "2026-12-05T09:35:05Z",
-   "views": 82,
-   "curtidas": 1,
-   "comentarios": 3,
-   "link": "https://youtu.be/XCmQhaR_K70"
-  },
-  {
-   "titulo": "Santa Margarida do Sul (RS): a cidade que só existe porque o povo votou #Shorts",
-   "quando": "2026-12-05T08:05:33Z",
-   "views": 1119,
-   "curtidas": 22,
-   "comentarios": 7,
-   "link": "https://youtu.be/_xPTiBnRzlM"
-  },
-  {
-   "titulo": "Engenho Velho (RS): a cidade onde 53% da terra virou reserva indígena! #Shorts",
-   "quando": "2026-12-05T00:06:42Z",
-   "views": 987,
-   "curtidas": 25,
-   "comentarios": 3,
-   "link": "https://youtu.be/NN3CyQ7wEvo"
-  },
-  {
-   "titulo": "Tavares (RS): a ave que voa 8.300 km sem parar e a cidade do camarão e da cebola! #Shorts",
-   "quando": "2026-12-04T22:25:18Z",
-   "views": 27,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/4PzVVc8Pjmc"
-  },
-  {
-   "titulo": "André da Rocha (RS): a menor cidade do Rio Grande do Sul! #Shorts",
-   "quando": "2026-12-04T20:44:58Z",
-   "views": 32,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/dggbyS9jsIE"
-  },
-  {
-   "titulo": "Sertão Santana (RS): nome de sertão, mas pertinho de Porto Alegre! #Shorts",
-   "quando": "2026-12-04T19:04:55Z",
-   "views": 30,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/KiJ-CZTFF9s"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como o vento vira luz no litoral gaúcho? #GauchoNoMapa #Energia #RioGrandeDoSul",
+   "quando": "2026-12-12T12:56:19+0000",
+   "views": 0,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/1760187649010238/"
+  },
+  {
+   "titulo": "Como uma oficina de Caxias do Sul chegou a 140 países #GauchoNoMapa #Marcopolo",
+   "quando": "2026-12-12T12:51:42+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1638641227382787/"
+  },
+  {
+   "titulo": "5 mitos sobre a Marcopolo, de Caxias do Sul #GauchoNoMapa #Marcopolo #CaxiasDoSul",
+   "quando": "2026-12-12T12:47:02+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1455663052921471/"
+  },
+  {
+   "titulo": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #GauchoNoMapa #SantaRosa #Xuxa",
+   "quando": "2026-12-12T12:22:23+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1803051850987567/"
+  },
+  {
+   "titulo": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #GauchoNoMapa #SantaRosa #Xuxa",
+   "quando": "2026-12-12T11:36:23+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1016966498155447/"
+  },
+  {
+   "titulo": "Como a lã vira poncho gaúcho? #GauchoNoMapa #Poncho #RioGrandeDoSul",
+   "quando": "2026-12-12T11:28:59+0000",
+   "views": 0,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/1510227824298243/"
+  },
+  {
+   "titulo": "3 mitos sobre a Xuxa, a rainha dos baixinhos de Santa Rosa #GauchoNoMapa #SantaRosa #Xuxa",
+   "quando": "2026-12-12T11:25:20+0000",
+   "views": 112,
+   "segundos": 76,
+   "link": "https://www.facebook.com/reel/1133963492808136/"
+  },
+  {
    "titulo": "Como a soja gaúcha chega ao navio? #GauchoNoMapa #Soja #RioGrandeDoSul",
    "quando": "2026-12-12T10:15:14+0000",
-   "views": 62,
+   "views": 112,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/1516852093697436/"
   },
@@ -869,7 +858,7 @@
   {
    "titulo": "3 segredos do fogo de chão que ninguém conta #GauchoNoMapa #FogoDeChão #RioGrandeDoSul",
    "quando": "2026-12-12T08:30:50+0000",
-   "views": 191,
+   "views": 197,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1242585385381973/"
   },
@@ -946,7 +935,7 @@
   {
    "titulo": "Caraá (RS): a cidade com nome de taquara e 45 toneladas de mel por ano #GaúchoNoMapa #Caraá #RioGrandeDoSul",
    "quando": "2026-12-12T02:13:51+0000",
-   "views": 1,
+   "views": 3,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/1768162631991585/"
   },
@@ -1009,7 +998,7 @@
   {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
    "quando": "2026-12-11T10:23:12+0000",
-   "views": 172,
+   "views": 173,
    "segundos": 138,
    "link": "https://www.facebook.com/reel/1726998985445216/"
   },
@@ -1044,7 +1033,7 @@
   {
    "titulo": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #ʀɪᴏɢʀᴀɴᴅᴇᴅᴏsᴜʟ",
    "quando": "2026-12-09T01:49:52+0000",
-   "views": 227,
+   "views": 228,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1111033641917333/"
   },
@@ -1075,55 +1064,6 @@
    "views": 203,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1913222746332616/"
-  },
-  {
-   "titulo": "Caxias do Sul (RS): a gigante que nasceu de colonos saídos de Milão! #gauchonomapa #caxiasdosul #riograndedosul",
-   "quando": "2026-12-05T12:59:44+0000",
-   "views": 220,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1165760272526916/"
-  },
-  {
-   "titulo": "Pelotas (RS): a capital do doce que ganhou dois títulos de patrimônio no mesmo dia! #gauchonomapa #pelotas #riograndedos",
-   "quando": "2026-12-05T09:59:27+0000",
-   "views": 2,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1164654556447178/"
-  },
-  {
-   "titulo": "Santa Margarida do Sul (RS): a cidade que só existe porque o povo votou #GaúchoNoMapa #SantaMargaridaDoSul #RioGrandeDoS",
-   "quando": "2026-12-05T08:28:32+0000",
-   "views": 119,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/2657300004733674/"
-  },
-  {
-   "titulo": "Engenho Velho (RS): a cidade onde 53% da terra virou reserva indígena! #gauchonomapa #engenhovelho #riograndedosul",
-   "quando": "2026-12-05T00:31:02+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1710886507736992/"
-  },
-  {
-   "titulo": "Tavares (RS): a ave que voa 8.300 km sem parar e a cidade do camarão e da cebola! #gauchonomapa #tavares #riograndedosul",
-   "quando": "2026-12-04T22:52:54+0000",
-   "views": 0,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1716483340030563/"
-  },
-  {
-   "titulo": "André da Rocha (RS): a menor cidade do Rio Grande do Sul! #gauchonomapa #andredarocha #riograndedosul",
-   "quando": "2026-12-04T21:23:24+0000",
-   "views": 1,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1026022033879609/"
-  },
-  {
-   "titulo": "Sertão Santana (RS): nome de sertão, mas pertinho de Porto Alegre! #gauchonomapa #sertaosantana #riograndedosul",
-   "quando": "2026-12-04T19:29:14+0000",
-   "views": 208,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/2062041984506103/"
   }
  ],
  "pagina": {
@@ -1133,7 +1073,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1802,
-  "media_count": 119
+  "followers_count": 1810,
+  "media_count": 126
  }
 }

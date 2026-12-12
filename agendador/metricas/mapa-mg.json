@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-12T11:19:55+00:00",
+ "conferido": "2026-12-12T13:39:37+00:00",
  "reels": [
+  {
+   "id": "17980967919151014",
+   "quando": "2026-12-12T13:10:17+0000",
+   "legenda": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #MineiroNoMapa #LagoaSanta #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg2YJGMoGNw/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18116812646274028",
+   "quando": "2026-12-12T11:40:12+0000",
+   "legenda": "5 passos da pedra ao aço na Usiminas #MineiroNoMapa #Aço #Ipatinga",
+   "link": "https://www.instagram.com/reel/Dg2N231NaH_/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18108602015375804",
    "quando": "2026-12-12T10:07:17+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg2DO8uhbyq/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18128873849319456",
@@ -98,7 +116,7 @@
    "legenda": "Queijo minas artesanal: o segredo do pingo que dá o sabor #MineiroNoMapa #QueijoMinas #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg1jIt7qBAM/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -132,7 +150,7 @@
    "legenda": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #CampoFlorido #MinasGerais #MineiroNoMapa",
    "link": "https://www.instagram.com/reel/Dg1Io2gg7in/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -297,7 +315,7 @@
    "legenda": "Baldim (MG): fábrica com 93 teares movidos a água #MineiroNoMapa #Baldim #MinasGerais",
    "link": "https://www.instagram.com/reel/DgkSdf5xxOR/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 5,
    "comentarios_top": [
     "Jaboticatubas",
@@ -480,47 +498,45 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18135089248770613",
-   "quando": "2026-12-04T08:45:49+0000",
-   "legenda": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Ubá #MinasGerais #Mineiro",
-   "link": "https://www.instagram.com/reel/DghTgqAs08K/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 1
-  },
-  {
-   "id": "17961075261278379",
-   "quando": "2026-12-04T08:02:16+0000",
-   "legenda": "Água Comprida (MG): a terra da cana tem só 2 mil moradores e uma fazenda tombada #ÁguaComprida #MinasGerais #Mineiro",
-   "link": "https://www.instagram.com/reel/DghOkC7xSF7/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "5 mitos do aço da Usiminas #Shorts",
-   "quando": "2026-12-12T10:04:19Z",
+   "titulo": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #Shorts",
+   "quando": "2026-12-12T13:08:12Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/SQYru7uOGyY"
+  },
+  {
+   "titulo": "5 passos da pedra ao aço na Usiminas #Shorts",
+   "quando": "2026-12-12T11:38:14Z",
    "views": 1,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/aTk5wi7eSs8"
+  },
+  {
+   "titulo": "5 mitos do aço da Usiminas #Shorts",
+   "quando": "2026-12-12T10:04:19Z",
+   "views": 7,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/cgAC2XAz9H8"
   },
   {
    "titulo": "Como o ouro virou Ouro Preto? #Shorts",
    "quando": "2026-12-12T09:57:04Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 8,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/S6iWOCEWNhY"
   },
   {
    "titulo": "Como a Usiminas faz aço? #Shorts",
    "quando": "2026-12-12T09:52:40Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqvigULTRFs"
@@ -528,15 +544,15 @@
   {
    "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #Shorts",
    "quando": "2026-12-12T09:48:26Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 3,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KO58JIaO3Ms"
   },
   {
    "titulo": "De onde vem o aço? A rota do minério de ferro em Minas #Shorts",
    "quando": "2026-12-12T09:45:32Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/yBSgz0cakas"
@@ -544,7 +560,7 @@
   {
    "titulo": "Como a chuva vira o rio São Francisco? #Shorts",
    "quando": "2026-12-12T09:05:15Z",
-   "views": 758,
+   "views": 1138,
    "curtidas": 18,
    "comentarios": 0,
    "link": "https://youtu.be/_tjpSrgXgOQ"
@@ -552,7 +568,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre o queijo minas #Shorts",
    "quando": "2026-12-12T08:25:46Z",
-   "views": 12,
+   "views": 40,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uyj8Aq49vi8"
@@ -560,8 +576,8 @@
   {
    "titulo": "Como nasce a cachaça de Salinas? #Shorts",
    "quando": "2026-12-12T08:20:36Z",
-   "views": 486,
-   "curtidas": 11,
+   "views": 992,
+   "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/Zs0xZdcI77Y"
   },
@@ -576,15 +592,15 @@
   {
    "titulo": "Como o café vira cafezinho em Minas? #Shorts",
    "quando": "2026-12-12T05:28:05Z",
-   "views": 324,
-   "curtidas": 12,
+   "views": 552,
+   "curtidas": 22,
    "comentarios": 0,
    "link": "https://youtu.be/BkThUr-XjpI"
   },
   {
    "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #Shorts",
    "quando": "2026-12-12T05:24:51Z",
-   "views": 11,
+   "views": 29,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/FL9zDSQEX70"
@@ -592,7 +608,7 @@
   {
    "titulo": "Como é feito o queijo minas artesanal? #Shorts",
    "quando": "2026-12-12T05:05:36Z",
-   "views": 78,
+   "views": 85,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JsMAV9GMstg"
@@ -600,7 +616,7 @@
   {
    "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #Shorts",
    "quando": "2026-12-12T02:44:21Z",
-   "views": 109,
+   "views": 120,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/R9oSJugVEdk"
@@ -608,7 +624,7 @@
   {
    "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #Shorts",
    "quando": "2026-12-12T01:38:21Z",
-   "views": 144,
+   "views": 150,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/iWylG1-3RZE"
@@ -616,7 +632,7 @@
   {
    "titulo": "Poços de Caldas (MG): a cidade das águas quentes #Shorts",
    "quando": "2026-12-12T00:45:41Z",
-   "views": 106,
+   "views": 121,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/mEeBB4-RcDE"
@@ -624,7 +640,7 @@
   {
    "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Shorts",
    "quando": "2026-12-11T18:29:09Z",
-   "views": 118,
+   "views": 129,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/wa6B4MujyPc"
@@ -632,23 +648,23 @@
   {
    "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
    "quando": "2026-12-11T17:18:09Z",
-   "views": 210,
+   "views": 220,
    "curtidas": 3,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/dmXYoTDlm_Q"
   },
   {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
    "quando": "2026-12-11T15:03:09Z",
-   "views": 204,
-   "curtidas": 8,
+   "views": 222,
+   "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/a7vfTpL2NkI"
   },
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 681,
+   "views": 744,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/WyhXO9z_Eng"
@@ -656,15 +672,15 @@
   {
    "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Shorts",
    "quando": "2026-12-11T11:45:17Z",
-   "views": 68,
-   "curtidas": 2,
+   "views": 75,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/1yXXuVH1mCI"
   },
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
    "quando": "2026-12-11T09:49:01Z",
-   "views": 148,
+   "views": 149,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/fcf7-u2SvvM"
@@ -672,8 +688,8 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 252,
-   "curtidas": 7,
+   "views": 271,
+   "curtidas": 8,
    "comentarios": 4,
    "link": "https://youtu.be/R-HG45qPeG8"
   },
@@ -752,7 +768,7 @@
   {
    "titulo": "Grupiara (MG): 4ª menor cidade de Minas nasceu de chão de diamante #Shorts",
    "quando": "2026-12-05T00:45:54Z",
-   "views": 687,
+   "views": 688,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/rIkCiUBOEQ4"
@@ -804,25 +820,23 @@
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/o1FuvXyR9Ls"
-  },
-  {
-   "titulo": "Ituiutaba (MG): a cidade do rio Tijuco tem mais da metade da roça em cana #Shorts",
-   "quando": "2026-12-04T09:14:13Z",
-   "views": 270,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/1HKsiPaQvCA"
-  },
-  {
-   "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #Shorts",
-   "quando": "2026-12-04T09:05:38Z",
-   "views": 157,
-   "curtidas": 4,
-   "comentarios": 3,
-   "link": "https://youtu.be/zG-Ggl2I4nU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #MineiroNoMapa #LagoaSanta #MinasGerais",
+   "quando": "2026-12-12T13:10:24+0000",
+   "views": 0,
+   "segundos": 89,
+   "link": "https://www.facebook.com/reel/1739487357843405/"
+  },
+  {
+   "titulo": "5 passos da pedra ao aço na Usiminas #MineiroNoMapa #Aço #Ipatinga",
+   "quando": "2026-12-12T11:40:18+0000",
+   "views": 0,
+   "segundos": 92,
+   "link": "https://www.facebook.com/reel/2609964349516180/"
+  },
   {
    "titulo": "5 mitos do aço da Usiminas #MineiroNoMapa #Aço #MinasGerais",
    "quando": "2026-12-12T10:07:23+0000",
@@ -833,28 +847,28 @@
   {
    "titulo": "Como o ouro virou Ouro Preto? #MineiroNoMapa #OuroPreto #MinasGerais",
    "quando": "2026-12-12T09:59:03+0000",
-   "views": 15,
+   "views": 84,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1063116523469054/"
   },
   {
    "titulo": "Como a Usiminas faz aço? #MineiroNoMapa #Usiminas #MinasGerais",
    "quando": "2026-12-12T09:54:45+0000",
-   "views": 0,
+   "views": 15,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1702495531602741/"
   },
   {
    "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-12T09:50:08+0000",
-   "views": 19,
+   "views": 58,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/2339112980214732/"
   },
   {
    "titulo": "De onde vem o aço? A rota do minério de ferro em Minas #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-12T09:47:11+0000",
-   "views": 22,
+   "views": 39,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/1168656229222232/"
   },
@@ -868,7 +882,7 @@
   {
    "titulo": "5 mitos do queijo minas artesanal que você ainda acredita #MineiroNoMapa #QueijoMinas #MinasGerais",
    "quando": "2026-12-12T08:08:53+0000",
-   "views": 78,
+   "views": 87,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/4496484100566834/"
   },
@@ -966,7 +980,7 @@
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Lagamar #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-11T09:51:56+0000",
-   "views": 12,
+   "views": 13,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1497973549099745/"
   },
@@ -1088,20 +1102,6 @@
    "views": 4,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/29450527727934667/"
-  },
-  {
-   "titulo": "Santana do Garambéu (MG): o nome vem do tupi e quer dizer: que mato tão abrangente é esse #SantanaDoGarambéu #MinasGerai",
-   "quando": "2026-12-04T09:08:48+0000",
-   "views": 0,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1902864141046944/"
-  },
-  {
-   "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Ubá #MinasGerais #Mineiro",
-   "quando": "2026-12-04T08:46:43+0000",
-   "views": 3,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1562463345671470/"
   }
  ],
  "pagina": {
@@ -1111,7 +1111,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3015,
-  "media_count": 98
+  "followers_count": 3017,
+  "media_count": 100
  }
 }

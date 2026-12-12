@@ -1,15 +1,56 @@
 {
- "conferido": "2026-12-12T11:19:55+00:00",
+ "conferido": "2026-12-12T13:39:37+00:00",
  "reels": [
+  {
+   "id": "17958912336319846",
+   "quando": "2026-12-12T13:34:02+0000",
+   "legenda": "Embraer: 5 mitos sobre como o avião é feito #BrasilNoMapa #Embraer #Brasil",
+   "link": "https://www.instagram.com/reel/Dg2a2DgxlM2/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18080477753781059",
+   "quando": "2026-12-12T13:29:29+0000",
+   "legenda": "Como a Embraer faz um avião? #BrasilNoMapa #Embraer #Brasil",
+   "link": "https://www.instagram.com/reel/Dg2aV7KxYdr/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18122506091004178",
+   "quando": "2026-12-12T11:54:27+0000",
+   "legenda": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #BrasilNoMapa #FusoHorário",
+   "link": "https://www.instagram.com/reel/Dg2PfIaA0zs/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17879842785638086",
+   "quando": "2026-12-12T11:51:21+0000",
+   "legenda": "Por que o relógio do Acre marca 2 horas a menos que o de Brasília? #BrasilNoMapa #FusoHorário",
+   "link": "https://www.instagram.com/reel/Dg2PIMnRX4x/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18653265964024363",
    "quando": "2026-12-12T11:15:53+0000",
    "legenda": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
    "link": "https://www.instagram.com/reel/Dg2LEy3NzY0/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Petrolina Pernambuco"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18135661141919787",
@@ -17,7 +58,7 @@
    "legenda": "Como o Pantanal vira uma esponja gigante? #BrasilNoMapa #Pantanal #Natureza",
    "link": "https://www.instagram.com/reel/Dg2FZ5zBN5D/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 60,
    "comentarios": 0
   },
   {
@@ -26,7 +67,7 @@
    "legenda": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "link": "https://www.instagram.com/reel/Dg1_gfYMwbB/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 11,
    "comentarios": 0
   },
   {
@@ -391,8 +432,10 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 1,
-   "comentarios_top": [],
-   "comentarios_lidos": 0,
+   "comentarios_top": [
+    "Ceu azul pr"
+   ],
+   "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
   },
   {
@@ -437,47 +480,6 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18498068275129030",
-   "quando": "2026-12-04T02:24:01+0000",
-   "legenda": "Grupiara, Minas Gerais: a cidade do diamante #BrasilNoMapa #Grupiara #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dggn2C_O2s8/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "17945545596400029",
-   "quando": "2026-12-04T00:45:17+0000",
-   "legenda": "São Bernardo do Campo (SP): a cidade da 1ª fábrica da VW fora da Alemanha #SãoBernardo #ABC",
-   "link": "https://www.instagram.com/reel/DggcjkMhYye/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Uberaba MG"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18196707838400818",
-   "quando": "2026-12-03T23:06:33+0000",
-   "legenda": "Uru (SP): a cidade com nome de ave, cercada de canavial #Uru #SãoPaulo #curiosidades",
-   "link": "https://www.instagram.com/reel/DggRO_gpUjV/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18078041012766186",
-   "quando": "2026-12-03T19:26:07+0000",
-   "legenda": "João Pessoa (PB): a capital onde o sol nasce primeiro nas Américas #JoãoPessoa #Paraíba #turismo",
-   "link": "https://www.instagram.com/reel/Dgf4CDOhY-I/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -508,7 +510,7 @@
   {
    "titulo": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #Shorts",
    "quando": "2026-12-12T08:24:39Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZmYpjH0YusI"
@@ -524,7 +526,7 @@
   {
    "titulo": "Como Itaipu gera luz? De rio a tomada em 5 passos #Shorts",
    "quando": "2026-12-12T08:04:21Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UVxEQDBbLGI"
@@ -804,9 +806,30 @@
  ],
  "facebook": [
   {
+   "titulo": "Como a Embraer faz um avião? #BrasilNoMapa #Embraer #Brasil",
+   "quando": "2026-12-12T13:31:36+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1579863224187598/"
+  },
+  {
+   "titulo": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #BrasilNoMapa #FusoHorário",
+   "quando": "2026-12-12T12:36:01+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1731694458372838/"
+  },
+  {
+   "titulo": "Por que o relógio do Acre marca 2 horas a menos que o de Brasília? #BrasilNoMapa #FusoHorário",
+   "quando": "2026-12-12T11:52:09+0000",
+   "views": 0,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/1695137815327482/"
+  },
+  {
    "titulo": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
    "quando": "2026-12-12T11:16:56+0000",
-   "views": 0,
+   "views": 107,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1884616822662402/"
   },
@@ -820,14 +843,14 @@
   {
    "titulo": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "quando": "2026-12-12T09:35:41+0000",
-   "views": 139,
+   "views": 144,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/4648896268682068/"
   },
   {
    "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #BrasilNoMapa #Biomas #Pantanal",
    "quando": "2026-12-12T08:44:44+0000",
-   "views": 159,
+   "views": 163,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1194681949582417/"
   },
@@ -869,7 +892,7 @@
   {
    "titulo": "Dourados (MS): a lavoura passa de 2 bilhões de reais #BrasilNoMapa #Dourados #MatoGrossoDoSul",
    "quando": "2026-12-12T01:00:45+0000",
-   "views": 46,
+   "views": 47,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1477788263729138/"
   },
@@ -1061,27 +1084,6 @@
    "views": 0,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/3014045618935163/"
-  },
-  {
-   "titulo": "São Luís: a única capital fundada por franceses e a Jamaica brasileira #BrasilNoMapa #SãoLuís #Maranhão",
-   "quando": "2026-11-29T22:23:20+0000",
-   "views": 1,
-   "segundos": 199,
-   "link": "https://www.facebook.com/reel/1667400978413460/"
-  },
-  {
-   "titulo": "São Jerônimo da Serra: a cidade das cachoeiras e cavernas do Paraná #BrasilNoMapa #SãoJerônimoDaSerra #Paraná",
-   "quando": "2026-11-29T19:17:06+0000",
-   "views": 2,
-   "segundos": 122,
-   "link": "https://www.facebook.com/reel/1468373428006150/"
-  },
-  {
-   "titulo": "Campinas: a cidade da catedral de barro e do Vale do Silício brasileiro #BrasilNoMapa #Campinas #SãoPaulo",
-   "quando": "2026-11-29T16:34:14+0000",
-   "views": 0,
-   "segundos": 204,
-   "link": "https://www.facebook.com/reel/2231166221129156/"
   }
  ],
  "pagina": {
@@ -1091,7 +1093,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 96,
-  "media_count": 81
+  "followers_count": 97,
+  "media_count": 85
  }
 }
