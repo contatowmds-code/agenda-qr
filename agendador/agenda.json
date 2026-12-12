@@ -1701,11 +1701,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:33:50-03:00",
+  "quando": "2026-12-12T08:31:57-03:00",
   "drive_id": "160AjMfNQoDsWh5hpBqcLavII40bvQNDx",
   "tamanho": 40460629,
   "ia": true,
-  "sha256": "c3633fdd61efe8cc8eb08dc6ec437427d6055b81875f443051f8708516858861"
+  "sha256": "c3633fdd61efe8cc8eb08dc6ec437427d6055b81875f443051f8708516858861",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-fusos-c.mp4",
+  "gh_asset": 869827546,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc explica-cebola-a Por que a cebola de Ituporanga mora",
