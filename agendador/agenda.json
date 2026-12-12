@@ -2308,7 +2308,10 @@
   "sha256": "bd8e2ee38ab142f36f987502b22c05c0d80b0c797e8193c1eece875ee03e6a47",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-churrasco-c.mp4",
   "gh_asset": 869137023,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mt explica-soja-c 3 lugares por onde passa a soja de Ma",
