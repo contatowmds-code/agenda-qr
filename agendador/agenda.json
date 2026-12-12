@@ -1581,5 +1581,22 @@
   "tamanho": 40561208,
   "ia": true,
   "sha256": "339ec13c875340873af9ce8ef4a37cf871ddc89aeb35098a0194290a7df42a88"
+ },
+ {
+  "id": "mapa-br explica-fusos-b Mito ou verdade: o Brasil inteiro vi",
+  "arquivo": "videos/mapa-br-explica-fusos-b.mp4",
+  "legenda": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #BrasilNoMapa #HorárioDeVerão #Brasil",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T02:19:49-03:00",
+  "drive_id": "1YK2EIpnf5k31Lus2wEGQTSHbgRj-JbyF",
+  "tamanho": 40806024,
+  "ia": true,
+  "sha256": "aee2b00292de702f1463417b82e55d87a29ec23fb2d0ab87c874d0d0823d4c01"
  }
 ]
