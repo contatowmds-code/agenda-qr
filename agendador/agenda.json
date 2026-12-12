@@ -959,7 +959,10 @@
   "drive_id": "1sVLIbSj8RVkR9u6kaAnD6aaDQnf6YW9d",
   "tamanho": 155509372,
   "ia": true,
-  "sha256": "715b2ea7ef8325434a7f6aaade779124f2e6f5236c839e82757e8827d33f93d6"
+  "sha256": "715b2ea7ef8325434a7f6aaade779124f2e6f5236c839e82757e8827d33f93d6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-9990001.mp4",
+  "gh_asset": 868326442,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4202909 Brusque: o youtuber Pedro Loos nasceu aqui e",
