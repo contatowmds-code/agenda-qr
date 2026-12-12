@@ -1912,7 +1912,7 @@
    "facebook": "2214879896121195"
   },
   "erros": {
-   "youtube": "youtube em espera até 12/12 05:50 (cota de envios do app; tenta de novo nessa hora)"
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
   },
   "fb_direto_em": "2026-12-12T07:51:02+00:00"
  },
