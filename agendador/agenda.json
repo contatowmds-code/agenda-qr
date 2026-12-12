@@ -2651,11 +2651,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:53:20-03:00",
+  "quando": "2026-12-12T06:43:41-03:00",
   "drive_id": "1kB8LgTGh3mH-dkqKuH7XtTFsv2IpQAgI",
   "tamanho": 34944133,
   "ia": true,
-  "sha256": "f509fe63c3a2800cc90953891a9d694f916a04335307d2ac378b670264bbc880"
+  "sha256": "f509fe63c3a2800cc90953891a9d694f916a04335307d2ac378b670264bbc880",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-minerio-c.mp4",
+  "gh_asset": 869480543,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc explica-cebola-c Como a cebola chega ao mercado? 4 p",
