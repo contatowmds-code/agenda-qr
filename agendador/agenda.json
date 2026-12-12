@@ -3468,11 +3468,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T05:17:34-03:00",
+  "quando": "2026-12-12T07:02:20-03:00",
   "drive_id": "1PQg8ZaQcIC-Z2P6rIEhnjOV2SJvDOqy9",
   "tamanho": 57618114,
   "ia": true,
-  "sha256": "c020072a2a56a31148d9fed30893470611a7c3cc3d28f30342c2bf75e6d31cbf"
+  "sha256": "c020072a2a56a31148d9fed30893470611a7c3cc3d28f30342c2bf75e6d31cbf",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-soja-a.mp4",
+  "gh_asset": 869539804,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs gnm-marcopolo-a-121226-7x4 Como a Marcopolo faz um ô",
