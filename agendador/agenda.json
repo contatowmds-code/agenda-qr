@@ -1746,7 +1746,10 @@
   "sha256": "c853d8031e0c55f372417f87119a22167a02ac8abec12be8780a5411f86f6743",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-cebola-a.mp4",
   "gh_asset": 869690485,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "wkQr6Hrd3UE"
+  }
  },
  {
   "id": "mapa-sp construtor-metro-sp-a Como o metrô de São Paulo func",
