@@ -4317,5 +4317,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-91212301.mp4",
   "gh_asset": 870631242,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1303403 3 coisas que ninguém te conta de Parintin",
+  "arquivo": "videos/mapa-norte-1303403-v3.mp4",
+  "legenda": "3 coisas que ninguém te conta de Parintins, a cidade do boi #NorteNoMapa #Parintins",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T20:37:00-03:00",
+  "drive_id": "1nsACu6ooCL_X3XE8MrPJd3tN0RVnlj80",
+  "tamanho": 57321505,
+  "ia": true,
+  "sha256": "d6b8a9a4415da1e6355fad0d06f38bb5adfdc7c0951c5fcbf0ab3def71d645de"
  }
 ]
