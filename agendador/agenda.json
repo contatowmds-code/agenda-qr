@@ -2718,7 +2718,10 @@
   "drive_id": "1i9tx0BCRz5qQHwuROedoablHi-wEvoeG",
   "tamanho": 212457310,
   "ia": true,
-  "sha256": "4fa6b83a4ea6d3eff19be1489d574c0bf6b834bf65d533b861e286164ebea441"
+  "sha256": "4fa6b83a4ea6d3eff19be1489d574c0bf6b834bf65d533b861e286164ebea441",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5101852.mp4",
+  "gh_asset": 868020753,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4314100-v2 Passo Fundo: a Capital Nacional da Litera",
