@@ -2359,7 +2359,10 @@
   "sha256": "aedb8b49d33773f007a4616662c0201d169630351609ae5148f969643565eb36",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-hidreletrica-tiete-a.mp4",
   "gh_asset": 869144986,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 05:50 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-norte explica-acai-b Açaí não é doce? 6 mitos que todo ",
