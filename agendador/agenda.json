@@ -1683,7 +1683,10 @@
   "sha256": "aee2b00292de702f1463417b82e55d87a29ec23fb2d0ab87c874d0d0823d4c01",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-fusos-b.mp4",
   "gh_asset": 868813794,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp explica-cantareira-b Mito ou verdade: a água da torn",
