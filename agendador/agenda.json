@@ -2973,11 +2973,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T04:36:05-03:00",
+  "quando": "2026-12-12T15:52:00-03:00",
   "drive_id": "1KB6sbHJZbjXyYJAhBHdXOBfCyHArQePX",
   "tamanho": 95292508,
   "ia": true,
-  "sha256": "71a5e9cfc489a097f64d80a1aaa5cee36b28288f5ae0dd77b862a1f592242bfa"
+  "sha256": "71a5e9cfc489a097f64d80a1aaa5cee36b28288f5ae0dd77b862a1f592242bfa",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-rios-a.mp4",
+  "gh_asset": 870340822,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-porto-a Como a soja do Paraná chega ao mu",
