@@ -3279,7 +3279,10 @@
   "sha256": "0d413ea642e9455d7682b8e4027092c95a3e34e9ba1873a049a9a9e3295e9fb4",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-guarana-a.mp4",
   "gh_asset": 869654981,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 09:11 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-br construtor-presal-a Como o petróleo do pré-sal chega",
