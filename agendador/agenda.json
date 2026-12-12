@@ -2529,5 +2529,22 @@
   "tamanho": 66736948,
   "ia": true,
   "sha256": "cd580a69b13f827f8b78dbc8de5e60199c09767071dbfbeeff65ff4b89370264"
+ },
+ {
+  "id": "mapa-rs explica-porto-c Quantos passos levam a soja gaúcha a",
+  "arquivo": "videos/mapa-rs-explica-porto-c.mp4",
+  "legenda": "Quantos passos levam a soja gaúcha até o navio? #GauchoNoMapa #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T03:08:42-03:00",
+  "drive_id": "15fcGpwBPlRaOqp8E2gO-8Si5ypGlR9zk",
+  "tamanho": 30300443,
+  "ia": true,
+  "sha256": "f0afa66804df1d9e4325b60b4ef1372f182adbd29ce55747c7b1870e1c65377f"
  }
 ]
