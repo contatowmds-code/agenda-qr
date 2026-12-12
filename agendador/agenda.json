@@ -2245,11 +2245,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:49:51-03:00",
+  "quando": "2026-12-12T11:58:00-03:00",
   "drive_id": "1Pg3zsfCYIrmbeOtIP5yLLxgz9GFRJbB4",
   "tamanho": 60992893,
   "ia": true,
-  "sha256": "bba559d3754eff56b1a1b723adfc0aea1b46eceaeca3304a4ede81d23118fc8e"
+  "sha256": "bba559d3754eff56b1a1b723adfc0aea1b46eceaeca3304a4ede81d23118fc8e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-queijo-a.mp4",
+  "gh_asset": 870173500,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr explica-itaipu-b Itaipu gasta água? 8 mitos e verdad",
