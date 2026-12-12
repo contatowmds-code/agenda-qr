@@ -3547,7 +3547,10 @@
   "sha256": "49ee23ad001b8fb542b9e857e352d9fff329328b256692e44b1be5d5457fd41e",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121206102.mp4",
   "gh_asset": 869602345,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 08:20 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mt 7700101 Como a Amaggi funciona?",
