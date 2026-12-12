@@ -3271,11 +3271,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T04:55:44-03:00",
+  "quando": "2026-12-12T17:31:00-03:00",
   "drive_id": "1bupWrfubDhz-q7T3Y2AKH0BKOek8xj8Z",
   "tamanho": 58229057,
   "ia": true,
-  "sha256": "d432ef517d0b0f50472de48dd573aca212706135c9a3a4d8b23954b0d248c3ff"
+  "sha256": "d432ef517d0b0f50472de48dd573aca212706135c9a3a4d8b23954b0d248c3ff",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-presal-a.mp4",
+  "gh_asset": 870354071,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 77121207401 Como a Faber-Castell faz lápis em São Ca",
