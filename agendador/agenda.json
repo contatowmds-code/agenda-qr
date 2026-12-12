@@ -3372,7 +3372,10 @@
   "sha256": "cbb11c888889dc4343d816e5e393cdab72bf553a3b3e33e8e895262893cc0073",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121207401.mp4",
   "gh_asset": 869963590,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 11:21 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mg 791212006242 5 mitos do aço da Usiminas",
