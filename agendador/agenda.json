@@ -2400,7 +2400,10 @@
   "sha256": "2abd7563d0d036725465ee25597d2da6ba35a386a9fb5e2388531944ce25d4ee",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-explica-itaipu-b.mp4",
   "gh_asset": 869109478,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-br explica-biomas-c 3 coisas que ninguém te conta sobre",
