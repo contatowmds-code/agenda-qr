@@ -169,7 +169,7 @@ def _ffmpeg():
     subprocess.run([_sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], capture_output=True, timeout=300)
     import imageio_ffmpeg; return imageio_ffmpeg.get_ffmpeg_exe()
 def capa_ms(arq):
-    """Instante (ms) de onde as redes devem tirar a capa. Vídeo do motor novo (capa parada 0,6 s no começo): 200 ms. Vídeo antigo (capa só no 1º quadro): 0.
+    """Instante (ms) de onde as redes devem tirar a capa. Vídeo com capa parada no começo: 200 ms. Vídeo antigo (capa só no 1º quadro): 0.
     Decide olhando o próprio vídeo: se o quadro de 0,2 s é quase igual ao quadro 0, a capa ainda está na tela. Em dúvida ou erro: 0 (o 1º quadro é sempre a capa)."""
     import subprocess
     try:
@@ -603,17 +603,8 @@ def _amostra(arq):
         subprocess.run([_ffmpeg(), "-y", "-v", "error", "-t", "8.2", "-i", str(arq), "-vf", "fps=3/4,scale=150:-1,tile=6x1", "-frames:v", "1", "-q:v", "9", str(d / (m.group(1) + ".jpg"))], capture_output=True, timeout=120)
     except Exception: pass
 def exige_capa(arq):
-    """CAPA NO QUADRO 0 (regra do dono; 04/12/2026: um vídeo do Paranaense subiu começando direto no 3D, sem capa). A capa de todo perfil tem fundo preto:
-    se a borda do quadro 0 está clara, o vídeo não abre com a capa e NÃO é postado. Em erro de leitura, deixa passar (nunca trava por dúvida)."""
-    import subprocess
-    try:
-        r = subprocess.run([_ffmpeg(), "-v", "error", "-ss", "0", "-i", str(arq), "-frames:v", "1", "-vf", "scale=54:96,format=gray", "-f", "rawvideo", "-"], capture_output=True, timeout=120)
-        a = r.stdout
-        if r.returncode != 0 or len(a) != 54 * 96: return
-        L = [a[y * 54:(y + 1) * 54] for y in range(96)]; b = b"".join(L[:6] + L[-8:]) + b"".join(l[:3] + l[-3:] for l in L)
-        if sum(b) / len(b) > 80: raise RuntimeError("RECUSADO 1080/CAPA: o vídeo NÃO abre com a capa (o quadro 0 já é o 3D). Não foi postado; a sessão tem de dar git pull no motor, criar a pasta de novo com setup.sh e renderizar com a capa no quadro 0.")
-    except RuntimeError: raise
-    except Exception: return
+    """REGRA REMOVIDA (dono, 11/12/2026 22h50): o robo NAO exige mais capa padrao parada no comeco (0 a 0,6 s); o video pode abrir direto no 3D. A capa nas redes continua sendo o quadro 0 (capa(arq))."""
+    return
 
 
 def exige_1080(arq):

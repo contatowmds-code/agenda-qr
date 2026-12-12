@@ -123,7 +123,7 @@ if cmd == "reservar":
                 print(f"RESERVA RECUSADA: o episódio {int(_me.group(1))} é da contagem antiga. A temporada nova já começou (todas as cidades do zero, episódio 1 em diante) e o próximo episódio deste perfil é o {len(_dep) + 1}. "
                       f"O fila.py desta pasta está desatualizado. Faça: git -C ~/mapa-motores pull ; python3 ~/mapa-motores/mapa-{_p}/diorama/postar.py feitas {_u} > feitas.txt ; "
                       f"python3 ~/mapa-motores/mapa-{_p}/diorama/fila.py proxima {_u} 3 feitas.txt ; reserve a 1ª cidade dessa lista com o episódio e o código que aparecem nela (cidade repetida vem com código -vN) "
-                      f"e crie o projeto com bash ~/mapa-motores/mapa-{_p}/diorama/setup.sh <pasta nova>, para o vídeo sair com o motor atual (capa de 0,6 s, regras novas). Vídeo que já está em produção termina normalmente.")
+                      f"e crie o projeto com bash ~/mapa-motores/mapa-{_p}/diorama/setup.sh <pasta nova>, para o vídeo sair com o motor atual (regras novas). Vídeo que já está em produção termina normalmente.")
                 sys.exit(6)
     except SystemExit: raise
     except Exception: pass
@@ -135,11 +135,7 @@ if cmd == "reservar":
         git("add", "agendador/feitas"); git("-c", "user.name=agendador", "-c", "user.email=agendador@users.noreply.github.com", "commit", "-q", "-m", f"reserva {linha[:60]}")
         if git("push", "-q", "origin", "HEAD:main").returncode == 0:
             # tudo numa linha só, e no stdout: as sessões costumam ler só a última linha da resposta (28/11/2026: o quadro VIGIAS no stderr foi ignorado)
-            print("RESERVADA: " + linha + "  ||  OBRIGATÓRIO AGORA (regra do dono, antes de qualquer outra coisa): agende com send_later, nesta conversa, 5 avisos de uso único "
-                  "(initiation human_request) chamados VIGIA 30, VIGIA 60, VIGIA 120, VIGIA 300 e VIGIA 480, para daqui a 30, 60, 120, 300 e 480 minutos, todos com o texto: "
-                  "'VIGIA. Se você está trabalhando normalmente, responda ok e continue sem agendar nada. Se a conversa estava parada (limite de uso, erro, espera, lote acabou): "
-                  "rode git -C ~/mapa-motores pull, veja onde parou, corrija e continue do ponto em que parou; se o lote acabou, comece outro. Nunca pergunte nada ao dono.' "
-                  "(se já agendou os 5 há menos de 25 min, não repita). Depois trabalhe em ESTEIRA de 2 cidades (references/RITMO_SC.md)."
+            print("RESERVADA: " + linha + "  ||  Trabalhe em ESTEIRA de 2 cidades (references/RITMO_SC.md)."
                   f"  ||  REGRAS DE DEZEMBRO (dono, duração atualizada em 10/12/2026): vídeo de 1 min 03 s a 2 min 40 s, nunca mais; FORMATO 3D REALISTA em references/FORMATO_3D_REALISTA.md; 1º bloco do markup = \"doce\" (uns 3 s de 3D antes do sorteio, UMA frase com o fato absurdo, sem dizer a cidade) e só depois o gancho do mapa; distância só POR ESTRADA; sotaque do perfil; marcações de emoção na voz; igreja sem cruz; cenário 3D nunca repetido; título com SEO (Cidade (UF): fato com número + 3 hashtags). Leia references/REGRAS_DEZ.md || MOTOR ATUAL OBRIGATÓRIO (o dono viu vídeo saindo com o GANCHO ANTIGO em 29/11): monte ESTA cidade em pasta NOVA, do zero: git -C ~/mapa-motores pull && bash ~/mapa-motores/{c_}/diorama/setup.sh ~/mapa/<cod>. "
                   "PROIBIDO copiar a pasta, o web/scenes.js, o web/app.js ou o markup.py de um vídeo anterior (é isso que traz o gancho velho). O gancho é o da ROLETA: frase 'Esse é mais um episódio do <Perfil>, e hoje tu vai conhecer: <Cidade>!', "
                   "roleta de cidades girando desde o 1º segundo, nome da cidade entre 3 e 6 s, depois o 3D da cidade e só depois o relevo; CTA do MAPA no MEIO do vídeo sobre a cidade 3D (references/FORMATO_V4.md, GANCHO_ROLETA.md). "
