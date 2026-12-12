@@ -4658,7 +4658,10 @@
   "drive_id": "1oBUceoUWDJBvtEF5szRgIsgvfcLGSECj",
   "tamanho": 150192383,
   "ia": true,
-  "sha256": "fc1fde218bca66fe2a1c3ab21f86ef1b71099f8bf28f80f3233de88224224ca9"
+  "sha256": "fc1fde218bca66fe2a1c3ab21f86ef1b71099f8bf28f80f3233de88224224ca9",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-6813001.mp4",
+  "gh_asset": 871989157,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 7421001 Como a Citrosuco faz suco de laranja em Matã",
