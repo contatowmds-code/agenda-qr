@@ -2613,11 +2613,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:08:48-03:00",
+  "quando": "2026-12-12T03:34:16-03:00",
   "drive_id": "18qaOJm9D5IRP5KAS_hnEEOfewhZDWte0",
   "tamanho": 46275140,
   "ia": true,
-  "sha256": "87c0d433a56d099db9c92affcf735b76a26f0600dd90fac06f3da8123974fe17"
+  "sha256": "87c0d433a56d099db9c92affcf735b76a26f0600dd90fac06f3da8123974fe17",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-algodao-b.mp4",
+  "gh_asset": 868930958,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg construtor-saofrancisco-a Como a chuva vira o rio Sã",
