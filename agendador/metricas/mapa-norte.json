@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-12T19:12:27+00:00",
+ "conferido": "2026-12-12T22:13:17+00:00",
  "reels": [
+  {
+   "id": "17898702750434865",
+   "quando": "2026-12-12T20:59:09+0000",
+   "legenda": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #NorteNoMapa #Parintins",
+   "link": "https://www.instagram.com/reel/Dg3Nz5YBued/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18037385915879025",
+   "quando": "2026-12-12T19:21:26+0000",
+   "legenda": "Honda em Manaus: 5 mitos sobre a fábrica #NorteNoMapa #Honda #Manaus",
+   "link": "https://www.instagram.com/reel/Dg3CpJnBm46/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18093230801276515",
    "quando": "2026-12-12T17:33:51+0000",
    "legenda": "Do pé de açaí à tigela: 5 passos que ninguém mostra #NorteNoMapa #Açaí #Pará",
    "link": "https://www.instagram.com/reel/Dg22VWUugGg/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18115697750169840",
@@ -116,7 +134,7 @@
    "legenda": "Como o pirarucu do Amazonas chega ao seu prato? #NorteNoMapa #Pirarucu #Amazonas",
    "link": "https://www.instagram.com/reel/Dg1m28azt8N/",
    "tipo": "REELS",
-   "curtidas": 27,
+   "curtidas": 28,
    "comentarios": 0
   },
   {
@@ -376,27 +394,6 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "17954649453054447",
-   "quando": "2026-12-03T22:06:36+0000",
-   "legenda": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Carmolândia #Tocantins #história",
-   "link": "https://www.instagram.com/reel/DggKZwkpIuM/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [],
-   "comentarios_lidos": 0,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18400705918207628",
-   "quando": "2026-12-03T21:38:34+0000",
-   "legenda": "Bragança (PA): o navio naufragado que aparece na praia #Bragança #Pará #história",
-   "link": "https://www.instagram.com/reel/DggHLhrhiH2/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -419,7 +416,7 @@
   {
    "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #Shorts",
    "quando": "2026-12-12T08:23:34Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8jZ3O3MIvBo"
@@ -435,7 +432,7 @@
   {
    "titulo": "Como o açaí chega do açaizal à sua tigela? #Shorts",
    "quando": "2026-12-12T08:06:28Z",
-   "views": 7,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8bO77aJ4zkQ"
@@ -459,16 +456,16 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 172,
-   "curtidas": 4,
+   "views": 196,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
   },
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 187,
-   "curtidas": 4,
+   "views": 242,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
   },
@@ -499,8 +496,8 @@
   {
    "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
    "quando": "2026-12-11T15:28:15Z",
-   "views": 9,
-   "curtidas": 0,
+   "views": 11,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qbjyoeCSv4c"
   },
@@ -523,7 +520,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 287,
+   "views": 294,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -531,7 +528,7 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 164,
+   "views": 158,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
@@ -539,7 +536,7 @@
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 125,
+   "views": 123,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -579,7 +576,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #Shorts",
    "quando": "2026-12-05T10:31:03Z",
-   "views": 13,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/USaBqCj7Yt4"
@@ -635,7 +632,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 351,
+   "views": 350,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
@@ -659,7 +656,7 @@
   {
    "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Shorts",
    "quando": "2026-12-03T21:37:16Z",
-   "views": 24,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vEjftFZf2I8"
@@ -683,7 +680,7 @@
   {
    "titulo": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Shorts",
    "quando": "2026-12-03T17:47:50Z",
-   "views": 35,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/TDdB75XtNO4"
@@ -722,6 +719,20 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #NorteNoMapa #Parintins",
+   "quando": "2026-12-12T20:59:00+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1713330156799354/"
+  },
+  {
+   "titulo": "Honda em Manaus: 5 mitos sobre a fábrica #NorteNoMapa #Honda #Manaus",
+   "quando": "2026-12-12T19:21:32+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/2274407853424744/"
+  },
   {
    "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #NorteNoMapa #Açaí #Pará",
    "quando": "2026-12-12T17:33:56+0000",
@@ -788,7 +799,7 @@
   {
    "titulo": "Açaí: de onde ele vem de verdade? #NorteNoMapa #Açaí #Pará",
    "quando": "2026-12-12T06:40:53+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1481798044059537/"
   },
@@ -823,21 +834,21 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil moradores #NorteNoMapa #ParaísoDoT",
    "quando": "2026-12-12T02:37:02+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/2195531284412567/"
   },
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #NorteNoMapa #Normandia #Roraima",
    "quando": "2026-12-12T01:52:14+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 131,
    "link": "https://www.facebook.com/reel/1746562660231758/"
   },
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #NorteNoMapa #JiParaná #Rondônia",
    "quando": "2026-12-12T00:54:22+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1181526881485140/"
   },
@@ -987,20 +998,6 @@
    "views": 0,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2995302850813502/"
-  },
-  {
-   "titulo": "Carmolândia (TO): a cidade que nasceu de sete famílias e uma casa de barro #Carmolândia #Tocantins #história",
-   "quando": "2026-12-03T22:08:42+0000",
-   "views": 2,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1019929713875542/"
-  },
-  {
-   "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Bragança #Pará #história",
-   "quando": "2026-12-03T21:39:24+0000",
-   "views": 333,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1000955586416400/"
   }
  ],
  "pagina": {
@@ -1011,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 91
+  "media_count": 93
  }
 }

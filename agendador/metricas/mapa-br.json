@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-12T19:12:27+00:00",
+ "conferido": "2026-12-12T22:13:17+00:00",
  "reels": [
+  {
+   "id": "18114446624238324",
+   "quando": "2026-12-12T21:03:24+0000",
+   "legenda": "Como o petróleo do pré-sal chega ao seu carro? #BrasilNoMapa #PréSal",
+   "link": "https://www.instagram.com/reel/Dg3OUxRhe1e/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18114759343915957",
+   "quando": "2026-12-12T19:16:40+0000",
+   "legenda": "Rios voadores: o rio que corre no céu do Brasil #BrasilNoMapa #Amazônia",
+   "link": "https://www.instagram.com/reel/Dg3CGh4zgns/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18119624939115463",
    "quando": "2026-12-12T17:24:53+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg21TRwNgn7/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18113294867248660",
@@ -85,7 +103,7 @@
    "legenda": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "link": "https://www.instagram.com/reel/Dg1_gfYMwbB/",
    "tipo": "REELS",
-   "curtidas": 18,
+   "curtidas": 21,
    "comentarios": 0
   },
   {
@@ -441,35 +459,6 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18177269950499282",
-   "quando": "2026-12-04T04:57:00+0000",
-   "legenda": "Cachoeira de Goiás (GO): a segunda menor cidade do estado nasceu na beira de um córrego #BrasilNoMapa #CachoeiraDeGoiás ",
-   "link": "https://www.instagram.com/reel/Dgg5XoCT3Eh/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Ceu azul pr"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17982908928153652",
-   "quando": "2026-12-04T04:12:50+0000",
-   "legenda": "Brasília (DF): a capital desenhada em forma de avião #BrasilNoMapa #Brasília #DistritoFederal",
-   "link": "https://www.instagram.com/reel/Dgg0SsAiyCs/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Vim morar no Rio mas sempre sinto saudades do meu quadradinho🥹❤️",
-    "Goianapolis🔥"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -508,7 +497,7 @@
   {
    "titulo": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #Shorts",
    "quando": "2026-12-12T08:12:11Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ARjQQjoJVew"
@@ -532,7 +521,7 @@
   {
    "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #Shorts",
    "quando": "2026-12-12T01:28:19Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VxSiCo1ulI4"
@@ -604,7 +593,7 @@
   {
    "titulo": "Macuco (RJ): o município com menos gente do estado #Shorts",
    "quando": "2026-12-10T23:52:05Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7khRdzKYEwA"
@@ -628,7 +617,7 @@
   {
    "titulo": "Santa Rosa do Purus, a cidade gigante do Acre com menos gente do estado #Shorts",
    "quando": "2026-12-05T13:50:34Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/G2bLSe3_L-8"
@@ -676,7 +665,7 @@
   {
    "titulo": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #Shorts",
    "quando": "2026-12-05T13:46:32Z",
-   "views": 37,
+   "views": 38,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/h-6rpdbmPiM"
@@ -748,7 +737,7 @@
   {
    "titulo": "Nova Iguaçu (RJ): a cidade com 24 mil hectares de Mata Atlântica #Shorts",
    "quando": "2026-12-04T13:02:59Z",
-   "views": 47,
+   "views": 48,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/DFkuVnFVfn8"
@@ -796,6 +785,20 @@
  ],
  "facebook": [
   {
+   "titulo": "Como o petróleo do pré-sal chega ao seu carro? #BrasilNoMapa #PréSal",
+   "quando": "2026-12-12T21:05:08+0000",
+   "views": 0,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/3096382527381737/"
+  },
+  {
+   "titulo": "Rios voadores: o rio que corre no céu do Brasil #BrasilNoMapa #Amazônia",
+   "quando": "2026-12-12T19:18:26+0000",
+   "views": 0,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1148630628063581/"
+  },
+  {
    "titulo": "Como o café chega até a sua xícara? #BrasilNoMapa #Café #Brasil",
    "quando": "2026-12-12T17:26:40+0000",
    "views": 0,
@@ -826,7 +829,7 @@
   {
    "titulo": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #BrasilNoMapa #FusoHorário",
    "quando": "2026-12-12T12:36:01+0000",
-   "views": 107,
+   "views": 154,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1731694458372838/"
   },
@@ -840,7 +843,7 @@
   {
    "titulo": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
    "quando": "2026-12-12T11:16:56+0000",
-   "views": 145,
+   "views": 154,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1884616822662402/"
   },
@@ -854,14 +857,14 @@
   {
    "titulo": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "quando": "2026-12-12T09:35:41+0000",
-   "views": 161,
+   "views": 179,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/4648896268682068/"
   },
   {
    "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #BrasilNoMapa #Biomas #Pantanal",
    "quando": "2026-12-12T08:44:44+0000",
-   "views": 168,
+   "views": 169,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1194681949582417/"
   },
@@ -1060,20 +1063,6 @@
    "views": 0,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1803404930770305/"
-  },
-  {
-   "titulo": "Brasília (DF): a capital desenhada em forma de avião #BrasilNoMapa #Brasília #DistritoFederal",
-   "quando": "2026-12-04T18:04:24+0000",
-   "views": 0,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1470793098602491/"
-  },
-  {
-   "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do estado e as 140 mil galinhas #NovaAliança #Paraná #turismo",
-   "quando": "2026-12-03T14:42:10+0000",
-   "views": 6,
-   "segundos": 98,
-   "link": "https://www.facebook.com/reel/29288984474103701/"
   }
  ],
  "pagina": {
@@ -1083,7 +1072,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 97,
-  "media_count": 87
+  "followers_count": 98,
+  "media_count": 89
  }
 }

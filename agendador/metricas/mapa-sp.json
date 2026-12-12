@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-12T19:12:27+00:00",
+ "conferido": "2026-12-12T22:13:17+00:00",
  "reels": [
+  {
+   "id": "17930147349442303",
+   "quando": "2026-12-12T20:52:19+0000",
+   "legenda": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
+   "link": "https://www.instagram.com/reel/Dg3NCeTPavD/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18116693642270041",
    "quando": "2026-12-12T19:07:10+0000",
    "legenda": "Como a Bauducco faz panetone? #PaulistaNoMapa #Bauducco #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg3BBbMxbB2/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18039058325884905",
@@ -125,7 +134,7 @@
    "legenda": "Como o metrô de São Paulo funciona? #PaulistaNoMapa #Metrô #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg1uEYqvcT8/",
    "tipo": "REELS",
-   "curtidas": 46,
+   "curtidas": 55,
    "comentarios": 0
   },
   {
@@ -134,7 +143,7 @@
    "legenda": "Como funciona o Porto de Santos? #PaulistaNoMapa #PortoDeSantos #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg1tsIwKtnf/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -188,12 +197,13 @@
    "legenda": "Presidente Prudente: a cidade que nasceu numa trilha de boiadeiro em 1917 #PaulistaNoMapa #PresidentePrudente #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg1RVO_gMVZ/",
    "tipo": "REELS",
-   "curtidas": 38,
-   "comentarios": 1,
+   "curtidas": 45,
+   "comentarios": 2,
    "comentarios_top": [
-    "Martinopolis"
+    "Martinopolis",
+    "Presidente  Bernardes"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -399,18 +409,33 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18042187487851682",
-   "quando": "2026-12-04T21:12:11+0000",
-   "legenda": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #PaulistaNoMapa #Lavínia #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dgio9oNpQan/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como uma hidrelétrica gera luz? #Shorts",
+   "quando": "2026-12-12T20:16:24Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Qg-2oHd4WGc"
+  },
+  {
+   "titulo": "3 coisas que ninguém te conta sobre a água da torneira #Shorts",
+   "quando": "2026-12-12T20:16:15Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ZFX18QUQxvA"
+  },
+  {
+   "titulo": "Como o metrô de São Paulo funciona? #Shorts",
+   "quando": "2026-12-12T20:15:29Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/XvkyEPtBy_A"
+  },
   {
    "titulo": "Como funciona o Porto de Santos? #Shorts",
    "quando": "2026-12-12T08:15:46Z",
@@ -422,7 +447,7 @@
   {
    "titulo": "Mito ou verdade: a água da torneira vem de um rio só? #Shorts",
    "quando": "2026-12-12T08:12:23Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/POdzBJ4UYZ8"
@@ -454,8 +479,8 @@
   {
    "titulo": "Presidente Prudente: a cidade que nasceu numa trilha de boiadeiro em 1917 #Shorts",
    "quando": "2026-12-12T02:52:52Z",
-   "views": 390,
-   "curtidas": 12,
+   "views": 403,
+   "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/HaTK0_YqpAY"
   },
@@ -470,7 +495,7 @@
   {
    "titulo": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município e #Shorts",
    "quando": "2026-12-12T01:48:27Z",
-   "views": 262,
+   "views": 307,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/EGZsAJpyCbo"
@@ -486,7 +511,7 @@
   {
    "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópol #Shorts",
    "quando": "2026-12-11T19:31:10Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/s496bK3zPxQ"
@@ -518,7 +543,7 @@
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
    "quando": "2026-12-11T12:59:50Z",
-   "views": 1498,
+   "views": 1516,
    "curtidas": 43,
    "comentarios": 3,
    "link": "https://youtu.be/BqKDZkQc7oc"
@@ -526,8 +551,8 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 848,
-   "curtidas": 32,
+   "views": 888,
+   "curtidas": 34,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
   },
@@ -614,7 +639,7 @@
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 75,
+   "views": 74,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -706,33 +731,16 @@
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/Cp-Cnh90H-k"
-  },
-  {
-   "titulo": "Marinópolis (SP): nasceu entre duas ferrovias e vive de laranja e limão #Shorts",
-   "quando": "2026-12-03T14:21:51Z",
-   "views": 70,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/pbCFHDav1qU"
-  },
-  {
-   "titulo": "Suzano: do trem ao papel de eucalipto, a cidade que escreve com Z #Shorts",
-   "quando": "2026-12-03T13:50:09Z",
-   "views": 18,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/yQrtr2KdQio"
-  },
-  {
-   "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
-   "quando": "2026-12-03T12:53:28Z",
-   "views": 208,
-   "curtidas": 5,
-   "comentarios": 4,
-   "link": "https://youtu.be/4AOKW_YIwLg"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
+   "quando": "2026-12-12T20:54:08+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/2946484145726311/"
+  },
   {
    "titulo": "Como a Bauducco faz panetone? #PaulistaNoMapa #Bauducco #SãoPaulo",
    "quando": "2026-12-12T19:09:02+0000",
@@ -799,14 +807,14 @@
   {
    "titulo": "Bastidores da Cacau Show: do cacau ao armazém #PaulistaNoMapa #Chocolate #Itapevi",
    "quando": "2026-12-12T11:22:03+0000",
-   "views": 144,
+   "views": 149,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1450340023754962/"
   },
   {
    "titulo": "Como a Cacau Show faz chocolate em Itapevi? #PaulistaNoMapa #CacauShow #Chocolate",
    "quando": "2026-12-12T10:54:35+0000",
-   "views": 113,
+   "views": 201,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1148157261359493/"
   },
@@ -939,7 +947,7 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #PaulistaNoMapa #ÁguasDeSãoPedro #São",
    "quando": "2026-12-11T10:15:04+0000",
-   "views": 226,
+   "views": 227,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/4341640656016586/"
   },
@@ -1005,13 +1013,6 @@
    "views": 242,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1150738861001215/"
-  },
-  {
-   "titulo": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #PaulistaNoMapa #Lavínia #SãoPaulo",
-   "quando": "2026-12-04T21:25:08+0000",
-   "views": 1,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1546843803937151/"
   }
  ],
  "pagina": {
@@ -1021,7 +1022,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 181,
-  "media_count": 102
+  "followers_count": 187,
+  "media_count": 103
  }
 }
