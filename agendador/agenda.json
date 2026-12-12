@@ -3943,11 +3943,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:36:15-03:00",
+  "quando": "2026-12-12T09:10:13-03:00",
   "drive_id": "1dTIhYXSYW702a4ScNKwAKjnMVTwQsyrV",
   "tamanho": 93431036,
   "ia": true,
-  "sha256": "1402c65736cdd1f8ada7696f7e75f816b4c8899a63e9c15ccd37e621d783f051"
+  "sha256": "1402c65736cdd1f8ada7696f7e75f816b4c8899a63e9c15ccd37e621d783f051",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-mate-a.mp4",
+  "gh_asset": 869963084,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 7812102 Portobello: mito ou verdade?",
