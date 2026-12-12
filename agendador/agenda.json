@@ -4304,5 +4304,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103403-v7.mp4",
   "gh_asset": 870339599,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5103502 Diamantino não é só soja: 5 mitos e verdades",
+  "arquivo": "videos/mapa-mt-5103502-v2.mp4",
+  "legenda": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T21:45:00-03:00",
+  "drive_id": "1Miq8Kuu49zPNxnF-kXo83Gjz9emlbmCQ",
+  "tamanho": 67858272,
+  "ia": true,
+  "sha256": "e4739bc0d4f90eb4e871dea169100bc9cfdab673beb323a273f89e1e348e5c5f"
  }
 ]
