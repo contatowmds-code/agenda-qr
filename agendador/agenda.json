@@ -2052,11 +2052,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:35:13-03:00",
+  "quando": "2026-12-12T03:03:28-03:00",
   "drive_id": "1BNzeRFuavouHhMQBh-fmk20VZVu-74ZY",
   "tamanho": 39061658,
   "ia": true,
-  "sha256": "8829309556b651ec55bbaa655314bbee586296b6f45ae907234d85fbfbaeb2ab"
+  "sha256": "8829309556b651ec55bbaa655314bbee586296b6f45ae907234d85fbfbaeb2ab",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-queijo-pingo-c.mp4",
+  "gh_asset": 868845372,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr explica-araucaria-b Pinhão é fruta? 7 mitos sobre a ",
