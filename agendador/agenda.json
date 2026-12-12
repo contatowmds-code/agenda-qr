@@ -4040,11 +4040,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:48:51-03:00",
+  "quando": "2026-12-12T09:35:08-03:00",
   "drive_id": "16dyVzB0gRvFEkn8gLsKDE89EjOc1gUVa",
   "tamanho": 55198663,
   "ia": true,
-  "sha256": "71cfa235894c50103ee37f7ef511a7f611195142248be37132123c9b577726e2"
+  "sha256": "71cfa235894c50103ee37f7ef511a7f611195142248be37132123c9b577726e2",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-eolica-a-v2.mp4",
+  "gh_asset": 870045388,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 7812103 3 segredos da Portobello",
