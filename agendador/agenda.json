@@ -4375,7 +4375,10 @@
   "sha256": "beb87a2907c8536738d3e059e4fe20d4fd89b4ea6003ecf9fc23aea67a19a4c3",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-7812120101.mp4",
   "gh_asset": 871489747,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 17:13 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mt 4812002 Bom Futuro: 4 mitos e 4 verdades sobre a gig",
