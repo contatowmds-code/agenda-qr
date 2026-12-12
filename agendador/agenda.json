@@ -2615,7 +2615,10 @@
   "drive_id": "1k3nCJX1rzed6__831PKODw6NOgL9oeW7",
   "tamanho": 283864413,
   "ia": true,
-  "sha256": "5e2bf38a88d5f8d099c4f1d708e9dfde45915db4cb2c05f17aa0c57e5a4947f8"
+  "sha256": "5e2bf38a88d5f8d099c4f1d708e9dfde45915db4cb2c05f17aa0c57e5a4947f8",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4314753.mp4",
+  "gh_asset": 867833990,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5105101-v3 Juara (MT): 40 famílias viraram 36 mil mo",
