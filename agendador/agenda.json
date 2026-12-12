@@ -4591,5 +4591,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-7812120102.mp4",
   "gh_asset": 871941402,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 43121202 4 mitos sobre a Randon: o que é verdade?",
+  "arquivo": "videos/mapa-rs-43121202.mp4",
+  "legenda": "4 mitos sobre a Randon: o que é verdade? #GauchoNoMapa #Randon #CaxiasdoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T20:21:00-03:00",
+  "drive_id": "1WElB4uuQZQqMRb6sJem9jOnKwFtlpfzK",
+  "tamanho": 157093836,
+  "ia": true,
+  "sha256": "cc23b8f63b62a7d1676706d8e2e8b4750ba07231e91f14592e0e5be0edf58a61"
  }
 ]
