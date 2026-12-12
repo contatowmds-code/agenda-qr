@@ -89,8 +89,8 @@ def _entre(conta, itens, dia, agora):
     """SEM TETO POR DIA (dono, 04/12/2026, 23h46: "pode tirar essa regra também"): quando os horários de pico do dia já estão ocupados, o vídeo novo
     NÃO espera outro dia: sai no mesmo dia, no primeiro horário livre entre 05h e 23h com pelo menos INTERVALO minutos de qualquer outro vídeo do perfil."""
     do_dia = [q for q in _dias(conta, itens) if q.date() == dia]
-    s = dt.datetime(dia.year, dia.month, dia.day, 5, 0, tzinfo=TZ) + dt.timedelta(minutes=(ORDEM.index(conta) if conta in ORDEM else 0) * 3)
-    fim = dt.datetime(dia.year, dia.month, dia.day, 23, 0, tzinfo=TZ)
+    s = dt.datetime(dia.year, dia.month, dia.day, 0, 0, tzinfo=TZ) + dt.timedelta(minutes=(ORDEM.index(conta) if conta in ORDEM else 0) * 3)
+    fim = dt.datetime(dia.year, dia.month, dia.day, 23, 59, tzinfo=TZ)   # JANELA 05h-23h REMOVIDA (dono, 11/12/2026 23h): o dia inteiro vale
     while s <= fim:
         if s >= agora + dt.timedelta(minutes=2) and all(abs((q - s).total_seconds()) >= INTERVALO * 60 for q in do_dia): return s
         s += dt.timedelta(minutes=5)

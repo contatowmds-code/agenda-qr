@@ -643,7 +643,7 @@ def main():
             ativos = ["mapa-sc", "mapa-rs", "mapa-pr", "mapa-mg", "mapa-mt", "mapa-sp", "mapa-norte", "mapa-br"]
             n = cont.get(c, 0)
             if c in ultimo and (agr - ultimo[c]) < dt.timedelta(minutes=45): return False
-            if n >= int(max(0, agr.hour + agr.minute / 60 - 5) * 8 / 18) + 1: return False
+            # CURVA DO DIA 05h-23h REMOVIDA (dono, 11/12/2026 23h): sem limite por hora do dia; ficam o intervalo de 45 min e o mesmo tanto de video para todos os perfis
             if n > min(cont.get(a, 0) for a in ativos) + 1: return False   # folga de 1 video (antes 2)
             return True
         except Exception as e:
