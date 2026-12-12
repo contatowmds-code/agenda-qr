@@ -3764,11 +3764,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T07:54:20-03:00",
+  "quando": "2026-12-12T17:20:00-03:00",
   "drive_id": "15D4XbRuRCd3sfkopN6EfyWRmQ1r3wgcC",
   "tamanho": 87020367,
   "ia": true,
-  "sha256": "136d0249d70e395c02db2842c1de55f97f08f14ae07be0439a8228d4ce70ef7b"
+  "sha256": "136d0249d70e395c02db2842c1de55f97f08f14ae07be0439a8228d4ce70ef7b",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-cataratas-a.mp4",
+  "gh_asset": 870310951,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-la-a Como a lã vira poncho gaúcho?",
