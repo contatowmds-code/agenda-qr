@@ -1735,7 +1735,10 @@
   "sha256": "3cfd2ba5aaafad7680b40461270d907ed7f2765dcf8a5410a74409ed7f6238f2",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-santos-a.mp4",
   "gh_asset": 868853093,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-norte explica-pororoca-b Pororoca não é onda do mar: o ",
