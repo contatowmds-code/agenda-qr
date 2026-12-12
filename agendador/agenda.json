@@ -2695,5 +2695,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3521309.mp4",
   "gh_asset": 867930020,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4114906-v2 Marilândia do Sul (PR): a maior produtora",
+  "arquivo": "videos/mapa-pr-4114906-v2.mp4",
+  "legenda": "Marilândia do Sul (PR): a maior produtora de cenoura do Paraná #ParanaenseNoMapa #MarilândiaDoSul #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T22:36:00-03:00",
+  "drive_id": "1Wo4-18FkJc_HYmWzI2GHbaZwvjJfUafb",
+  "tamanho": 210419392,
+  "ia": true,
+  "sha256": "04db71f7a7c31fb1ca94d188517b864a0de480ff356c9d6e5f834a190af8626e"
  }
 ]
