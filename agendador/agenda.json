@@ -1234,11 +1234,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:14:22-03:00",
+  "quando": "2026-12-12T07:38:17-03:00",
   "drive_id": "1hbJllRLeozROn1e-oRNQXFWDLQaqivWK",
   "tamanho": 43017025,
   "ia": true,
-  "sha256": "8417c3015a8b796f41e3ac4ca875534e43f84ac52f2a828e91ee5a010eb2341f"
+  "sha256": "8417c3015a8b796f41e3ac4ca875534e43f84ac52f2a828e91ee5a010eb2341f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-explica-itaipu-a.mp4",
+  "gh_asset": 869656000,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-cafe-xicara-a Como o café chega na sua xí",
