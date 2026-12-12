@@ -511,9 +511,22 @@ def buffer_tiktok(it):
     quando = (dt_.datetime.now(dt_.timezone.utc) + dt_.timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     url = url_video(it)
     q = """mutation($i: CreatePostInput!) { createPost(input: $i) { ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }"""
-    d = _bq(k, q, {"i": {"text": it["legenda"][:2200], "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": quando,
-                         "assets": [{"video": {"url": url, "metadata": {"thumbnailOffset": CAPA_MS}}}]}}).get("createPost") or {}
-    po = d.get("post") or {}
+    # CAPA DO TIKTOK PELO BUFFER (dono, 11/12/2026): so SC (Zernio) tinha a capa certa; os outros perfis (Buffer) ainda saiam com quadro errado. Agora vai a IMAGEM da capa (quadro 0)
+    # como thumbnailUrl (link publico via Zernio) E o instante 0 em thumbnailOffset; se o Buffer recusar com a imagem, repete so com o instante (nunca deixa de postar por causa da capa).
+    video = {"url": url, "metadata": {"thumbnailOffset": 0}}
+    try:
+        arq = baixar(it) if it.get("drive_id") else None
+        cj = capa(arq) if arq else None
+        if cj and os.environ.get("ZERNIO_API_KEY"):
+            pi = requests.post(f"{ZERNIO}/media/presign", headers=_zh(), json={"filename": cj.name, "contentType": "image/jpeg"}, timeout=60).json()
+            if pi.get("uploadUrl") and pi.get("publicUrl"):
+                with open(cj, "rb") as f: ui = requests.put(pi["uploadUrl"], data=f, headers={"Content-Type": "image/jpeg"}, timeout=300)
+                if ui.status_code in (200, 201, 204): video["thumbnailUrl"] = pi["publicUrl"]; print("  tiktok (Buffer): capa enviada como imagem (quadro 0)")
+    except Exception as e: print("  aviso: capa do TikTok (Buffer) como imagem falhou:", str(e)[:160])
+    def _post(v): return _bq(k, q, {"i": {"text": it["legenda"][:2200], "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled", "dueAt": quando, "assets": [{"video": v}]}}).get("createPost") or {}
+    d = _post(video); po = d.get("post") or {}
+    if not po.get("id") and "thumbnailUrl" in video:
+        print("  aviso: Buffer recusou com a imagem da capa, repetindo so com o instante:", str(d)[:200]); video.pop("thumbnailUrl"); d = _post(video); po = d.get("post") or {}
     if not po.get("id"): raise RuntimeError(f"buffer post: {str(d)[:300]}")
     print(f"  tiktok (Buffer {ch['n']}): agendado para já em {ch.get('nome')}, post {po['id']}")
     return f"b:{ch['n']}:{po['id']}:{ch['org']}:{ch['id']}:{int(time.time())}"
