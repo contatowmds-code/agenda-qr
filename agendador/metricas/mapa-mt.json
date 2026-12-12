@@ -1,15 +1,42 @@
 {
- "conferido": "2026-12-12T07:55:29+00:00",
+ "conferido": "2026-12-12T11:19:55+00:00",
  "reels": [
+  {
+   "id": "18083809469726165",
+   "quando": "2026-12-12T10:30:26+0000",
+   "legenda": "Como a Amaggi funciona? #MatoGrossoNoMapa #Amaggi #Soja",
+   "link": "https://www.instagram.com/reel/Dg2F4GPhzUT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17959411284037851",
+   "quando": "2026-12-12T09:16:58+0000",
+   "legenda": "Quantas etapas vão da flor do algodão até a sua roupa? #MatoGrossoNoMapa #Algodão #Moda",
+   "link": "https://www.instagram.com/reel/Dg19d3jA-qH/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18127377086059190",
+   "quando": "2026-12-12T09:06:23+0000",
+   "legenda": "Como nasce uma cachoeira na Chapada dos Guimarães? #MatoGrossoNoMapa #Chapada #MatoGrosso",
+   "link": "https://www.instagram.com/reel/Dg18SY2h697/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18118752137142688",
    "quando": "2026-12-12T07:32:50+0000",
    "legenda": "Mito ou verdade: 8 coisas sobre o algodão de Mato Grosso #MatoGrossoNoMapa #Algodão #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg1xkUuTBSV/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18102422609426559",
@@ -44,7 +71,7 @@
    "legenda": "Como o algodão do Mato Grosso vira camiseta? #MatoGrossoNoMapa #Algodão #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg1ooxThZXV/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 27,
    "comentarios": 0
   },
   {
@@ -98,7 +125,7 @@
    "legenda": "Aripuanã (MT): a cidade da água de pedra #MatoGrossoNoMapa #Aripuanã #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg1MX1ro90i/",
    "tipo": "REELS",
-   "curtidas": 44,
+   "curtidas": 46,
    "comentarios": 3,
    "comentarios_top": [
     "Alta floresta",
@@ -114,7 +141,14 @@
    "link": "https://www.instagram.com/reel/Dg0mLJuB8Sy/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 3
+   "comentarios": 3,
+   "comentarios_top": [
+    "Indiavai,se n vou parar de seguir",
+    "Indiavai por favor",
+    "Santa Elvira"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17908202910609929",
@@ -170,7 +204,7 @@
    "legenda": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dgz_RU3hYbx/",
    "tipo": "REELS",
-   "curtidas": 57,
+   "curtidas": 59,
    "comentarios": 5,
    "comentarios_top": [
     "Pontes e Lacerda",
@@ -189,7 +223,14 @@
    "link": "https://www.instagram.com/reel/Dgzyx4tRrgn/",
    "tipo": "REELS",
    "curtidas": 9,
-   "comentarios": 3
+   "comentarios": 3,
+   "comentarios_top": [
+    "Sao pedro da cipa",
+    "Cotriguaçu!",
+    "Comodoro"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18151654486567410",
@@ -197,7 +238,7 @@
    "legenda": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #MatoGrossoNoMapa #ChapadaDosGuimarães #MatoGrosso",
    "link": "https://www.instagram.com/reel/DgzhH5ehuK6/",
    "tipo": "REELS",
-   "curtidas": 58,
+   "curtidas": 59,
    "comentarios": 6,
    "comentarios_top": [
     "Nova Xavantina pfvr",
@@ -253,7 +294,14 @@
    "link": "https://www.instagram.com/reel/Dgx06-fNH5N/",
    "tipo": "REELS",
    "curtidas": 36,
-   "comentarios": 3
+   "comentarios": 3,
+   "comentarios_top": [
+    "Nova Guarita MT",
+    "Nortelandia",
+    "São pedro cipa por favor"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18053264978632819",
@@ -506,84 +554,101 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 1
-  },
-  {
-   "id": "18070346525787808",
-   "quando": "2026-12-04T02:43:49+0000",
-   "legenda": "Poxoréu (MT): nasceu atrás de diamante em 1924 e hoje a soja manda #Poxoreu #MatoGrosso #MatoGrossoNoMapa",
-   "link": "https://www.instagram.com/reel/DggqHtwB7vk/",
-   "tipo": "REELS",
-   "curtidas": 96,
-   "comentarios": 11,
-   "comentarios_top": [
-    "Eu em Poxoréu ✌🏽",
-    "Dom Aquino mt",
-    "São José do povo",
-    "Diamantino",
-    "👏👏👏",
-    "Peixopa.  de  Azevedo. MT",
-    "Falta nova xavantina",
-    "falta vila bella"
-   ],
-   "comentarios_lidos": 11,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18353298757249765",
-   "quando": "2026-12-04T02:04:26+0000",
-   "legenda": "Glória D'Oeste (MT): trocou de nome porque já existia outra no Paraná #GloriaDOeste #MatoGrosso #MatoGrossoNoMapa",
-   "link": "https://www.instagram.com/reel/DgglnYzMkkA/",
-   "tipo": "REELS",
-   "curtidas": 52,
-   "comentarios": 21,
-   "comentarios_top": [
-    "Mirassol D'Oeste MT",
-    "@matogrossonomapa pedimos SAPEZAL MT",
-    "Peixoto de Azevedo",
-    "Castanheira",
-    "Barra do brugres",
-    "Mapa",
-    "Canarana MT por favor",
-    "Santo Antônio do leste"
-   ],
-   "comentarios_lidos": 19,
-   "mapa_nos_comentarios": 2
-  },
-  {
-   "id": "18094774928216477",
-   "quando": "2026-12-04T00:23:23+0000",
-   "legenda": "Nova Xavantina (MT): nasceu de uma expedição em 1944 e hoje a soja manda #NovaXavantina #MatoGrosso #MatoGrossoNoMapa",
-   "link": "https://www.instagram.com/reel/DggaCjPheKc/",
-   "tipo": "REELS",
-   "curtidas": 53,
-   "comentarios": 28,
-   "comentarios_top": [
-    "Peixoto De Azevedo MT",
-    "Juina",
-    "Sao jose do rio claro mt",
-    "Santa Terezinha",
-    "Canarana",
-    "Os vídeos tão ficando mais curtos, os primeiros contavam mais da cidade",
-    "Itanhangá",
-    "Jauru"
-   ],
-   "comentarios_lidos": 25,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a Amaggi funciona? #Shorts",
+   "quando": "2026-12-12T10:28:20Z",
+   "views": 0,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/Cvc3IQuWJGM"
+  },
+  {
+   "titulo": "Quantas etapas vão da flor do algodão até a sua roupa? #Shorts",
+   "quando": "2026-12-12T09:19:03Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qZtKWYIUO9c"
+  },
+  {
+   "titulo": "Como nasce uma cachoeira na Chapada dos Guimarães? #Shorts",
+   "quando": "2026-12-12T09:08:26Z",
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/NYHLt4vUw0o"
+  },
+  {
+   "titulo": "Mito ou verdade: 8 coisas sobre o algodão de Mato Grosso #Shorts",
+   "quando": "2026-12-12T09:00:09Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/4P5XBkAlP5U"
+  },
+  {
+   "titulo": "Como o algodão de Mato Grosso vira camiseta? #Shorts",
+   "quando": "2026-12-12T08:52:15Z",
+   "views": 108,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/Ebw2PrGCBcc"
+  },
+  {
+   "titulo": "3 lugares por onde passa a soja de Mato Grosso #Shorts",
+   "quando": "2026-12-12T08:34:26Z",
+   "views": 50,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/gvZP_uBY-YE"
+  },
+  {
+   "titulo": "Como o algodão do Mato Grosso vira camiseta? #Shorts",
+   "quando": "2026-12-12T08:28:43Z",
+   "views": 250,
+   "curtidas": 6,
+   "comentarios": 0,
+   "link": "https://youtu.be/eUEBi8FuS5E"
+  },
+  {
+   "titulo": "Mito ou verdade: a soja de Mato Grosso sai pelo mar? #Shorts",
+   "quando": "2026-12-12T08:24:59Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/hyOGAGyh3LE"
+  },
+  {
+   "titulo": "Como a energia do rio chega na sua casa? #Shorts",
+   "quando": "2026-12-12T08:22:36Z",
+   "views": 136,
+   "curtidas": 3,
+   "comentarios": 0,
+   "link": "https://youtu.be/JUAR49WmhD0"
+  },
+  {
+   "titulo": "Se você já comeu frango, talvez a soja veio de MT #Shorts",
+   "quando": "2026-12-12T08:05:17Z",
+   "views": 21,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/FRM0iXlQedc"
+  },
+  {
    "titulo": "Como a soja vira carga no Mato Grosso? #Shorts",
    "quando": "2026-12-12T05:21:29Z",
-   "views": 414,
-   "curtidas": 27,
+   "views": 961,
+   "curtidas": 45,
    "comentarios": 0,
    "link": "https://youtu.be/g-KdO47OFaA"
   },
   {
    "titulo": "Como o Pantanal enche e esvazia? #Shorts",
    "quando": "2026-12-12T04:48:06Z",
-   "views": 68,
+   "views": 96,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/RNla5-cX9RQ"
@@ -591,7 +656,7 @@
   {
    "titulo": "Serra Nova Dourada (MT): a cidade com nome escolhido pela comunidade #Shorts",
    "quando": "2026-12-12T02:20:52Z",
-   "views": 262,
+   "views": 264,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/MVc7hEaWcNs"
@@ -599,7 +664,7 @@
   {
    "titulo": "Aripuanã (MT): a cidade da água de pedra #Shorts",
    "quando": "2026-12-12T02:09:46Z",
-   "views": 154,
+   "views": 164,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/AycFvL67MPk"
@@ -607,7 +672,7 @@
   {
    "titulo": "Alto Taquari (MT): onde nasceu o primeiro pé de soja do estado #Shorts",
    "quando": "2026-12-11T20:36:01Z",
-   "views": 1027,
+   "views": 1029,
    "curtidas": 27,
    "comentarios": 3,
    "link": "https://youtu.be/uIOfMIPIqIQ"
@@ -615,7 +680,7 @@
   {
    "titulo": "Confresa (MT): a cidade que nasceu de um projeto no papel #Shorts",
    "quando": "2026-12-11T19:57:53Z",
-   "views": 185,
+   "views": 196,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/qdGc6DzNIzw"
@@ -639,7 +704,7 @@
   {
    "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #Shorts",
    "quando": "2026-12-11T17:12:23Z",
-   "views": 74,
+   "views": 75,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/vI-uj-3lr2Q"
@@ -648,7 +713,7 @@
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #Shorts",
    "quando": "2026-12-11T14:57:15Z",
    "views": 821,
-   "curtidas": 38,
+   "curtidas": 40,
    "comentarios": 4,
    "link": "https://youtu.be/pgUnXEY-uzs"
   },
@@ -663,8 +728,8 @@
   {
    "titulo": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #Shorts",
    "quando": "2026-12-11T10:28:21Z",
-   "views": 750,
-   "curtidas": 20,
+   "views": 754,
+   "curtidas": 21,
    "comentarios": 3,
    "link": "https://youtu.be/vhAPHSrAuVk"
   },
@@ -687,7 +752,7 @@
   {
    "titulo": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #Shorts",
    "quando": "2026-12-10T18:42:52Z",
-   "views": 155,
+   "views": 156,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/GY4yLXj3z0A"
@@ -811,100 +876,41 @@
    "curtidas": 29,
    "comentarios": 8,
    "link": "https://youtu.be/S47ZaxfgofI"
-  },
-  {
-   "titulo": "Poxoréu (MT): nasceu atrás de diamante em 1924 e hoje a soja manda #Shorts",
-   "quando": "2026-12-04T02:41:33Z",
-   "views": 1139,
-   "curtidas": 27,
-   "comentarios": 5,
-   "link": "https://youtu.be/50N73XgR5qA"
-  },
-  {
-   "titulo": "Glória D'Oeste (MT): trocou de nome porque já existia outra no Paraná #Shorts",
-   "quando": "2026-12-04T02:01:58Z",
-   "views": 1107,
-   "curtidas": 30,
-   "comentarios": 7,
-   "link": "https://youtu.be/dhQF1RleSWA"
-  },
-  {
-   "titulo": "Nova Xavantina (MT): nasceu de uma expedição em 1944 e hoje a soja manda #Shorts",
-   "quando": "2026-12-04T00:20:36Z",
-   "views": 1091,
-   "curtidas": 33,
-   "comentarios": 7,
-   "link": "https://youtu.be/SVhXs2O1Axk"
-  },
-  {
-   "titulo": "Vale de São Domingos (MT): a cidade que precisou de 2 tentativas pra existir #Shorts",
-   "quando": "2026-12-03T23:49:22Z",
-   "views": 1108,
-   "curtidas": 30,
-   "comentarios": 9,
-   "link": "https://youtu.be/3OGH9OvjVmI"
-  },
-  {
-   "titulo": "Colniza (MT): maior que Sergipe e com menos de 1 morador por km² #Shorts",
-   "quando": "2026-12-03T21:07:55Z",
-   "views": 1141,
-   "curtidas": 28,
-   "comentarios": 6,
-   "link": "https://youtu.be/n3qbmEAZnjE"
-  },
-  {
-   "titulo": "Santo Afonso (MT): onde passou a Coluna Prestes em 1927 #Shorts",
-   "quando": "2026-12-03T15:33:56Z",
-   "views": 127,
-   "curtidas": 4,
-   "comentarios": 4,
-   "link": "https://youtu.be/sY-KIvhTwCg"
-  },
-  {
-   "titulo": "Jaciara: mirante de vidro a 30 metros, o primeiro de MT! #Shorts",
-   "quando": "2026-11-29T21:52:41Z",
-   "views": 1422,
-   "curtidas": 38,
-   "comentarios": 15,
-   "link": "https://youtu.be/cxJOrAINykc"
-  },
-  {
-   "titulo": "Canarana: R$ 2 bilhões só de soja num ano! #Shorts",
-   "quando": "2026-11-29T17:37:00Z",
-   "views": 32,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/QZ7vbh_IlOQ"
-  },
-  {
-   "titulo": "Cuiabá: 44 graus e 2 décimos, o maior calor já medido! #Shorts",
-   "quando": "2026-11-28T23:32:20Z",
-   "views": 1604,
-   "curtidas": 54,
-   "comentarios": 9,
-   "link": "https://youtu.be/IBJ4acxeLO4"
-  },
-  {
-   "titulo": "Ponte Branca nasceu de uma ponte e tem 2 119 moradores #MatoGrossoNoMapa #PonteBranca #MatoGrosso",
-   "quando": "2026-11-28T21:00:11Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/LcagNZMljeE"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a Amaggi funciona? #MatoGrossoNoMapa #Amaggi #Soja",
+   "quando": "2026-12-12T10:30:31+0000",
+   "views": 103,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1845708673428060/"
+  },
+  {
+   "titulo": "Quantas etapas vão da flor do algodão até a sua roupa? #MatoGrossoNoMapa #Algodão #Moda",
+   "quando": "2026-12-12T09:17:02+0000",
+   "views": 206,
+   "segundos": 91,
+   "link": "https://www.facebook.com/reel/1577271394165069/"
+  },
+  {
+   "titulo": "Como nasce uma cachoeira na Chapada dos Guimarães? #MatoGrossoNoMapa #Chapada #MatoGrosso",
+   "quando": "2026-12-12T09:06:29+0000",
+   "views": 238,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/2165491600836620/"
+  },
+  {
    "titulo": "Mito ou verdade: 8 coisas sobre o algodão de Mato Grosso #MatoGrossoNoMapa #Algodão #MatoGrosso",
    "quando": "2026-12-12T07:32:55+0000",
-   "views": 0,
+   "views": 2,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/29381143708161291/"
   },
   {
    "titulo": "Mito ou verdade: a soja de Mato Grosso sai pelo mar? #MatoGrossoNoMapa #Soja #MatoGrosso",
    "quando": "2026-12-12T07:21:47+0000",
-   "views": 0,
+   "views": 2,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1813622106607088/"
   },
@@ -918,7 +924,7 @@
   {
    "titulo": "3 lugares por onde passa a soja de Mato Grosso #MatoGrossoNoMapa #Soja #MatoGrosso",
    "quando": "2026-12-12T06:17:33+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1141579348744597/"
   },
@@ -939,7 +945,7 @@
   {
    "titulo": "Se você já comeu frango, talvez a soja veio de MT #MatoGrossoNoMapa #Soja #MatoGrosso",
    "quando": "2026-12-12T05:38:56+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1473401374986140/"
   },
@@ -960,14 +966,14 @@
   {
    "titulo": "Serra Nova Dourada (MT): a cidade com nome escolhido pela comunidade #MatoGrossoNoMapa #SerraNovaDourada #MatoGrosso",
    "quando": "2026-12-12T02:19:28+0000",
-   "views": 6,
+   "views": 9,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/2309906232920760/"
   },
   {
    "titulo": "Aripuanã (MT): a cidade da água de pedra #MatoGrossoNoMapa #Aripuanã #MatoGrosso",
    "quando": "2026-12-12T02:09:02+0000",
-   "views": 12,
+   "views": 18,
    "segundos": 140,
    "link": "https://www.facebook.com/reel/2037109210303728/"
   },
@@ -981,63 +987,63 @@
   {
    "titulo": "Confresa (MT): a cidade que nasceu de um projeto no papel #MatoGrossoNoMapa #Confresa #MatoGrosso",
    "quando": "2026-12-11T19:55:25+0000",
-   "views": 32,
+   "views": 33,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/2720419941731117/"
   },
   {
    "titulo": "Apiacás (MT): a gigante que leva o nome de um povo #MatoGrossoNoMapa #Apiacás #MatoGrosso",
    "quando": "2026-12-11T18:07:44+0000",
-   "views": 78,
+   "views": 92,
    "segundos": 142,
    "link": "https://www.facebook.com/reel/2174171510138357/"
   },
   {
    "titulo": "Planalto da Serra (MT): a cidade que já se chamou Vinagre #MatoGrossoNoMapa #PlanaltoDaSerra #MatoGrosso",
    "quando": "2026-12-11T17:42:53+0000",
-   "views": 395,
+   "views": 420,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/3487109584824717/"
   },
   {
    "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #MatoGrossoNoMapa #AltoParaguai #MatoGrosso",
    "quando": "2026-12-11T17:12:47+0000",
-   "views": 518,
+   "views": 658,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1885439882487261/"
   },
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "quando": "2026-12-11T14:57:46+0000",
-   "views": 846,
+   "views": 869,
    "segundos": 153,
    "link": "https://www.facebook.com/reel/1186177527608313/"
   },
   {
    "titulo": "Nova Lacerda (MT): a cidade que nasceu de uma ocupação de terras #MatoGrossoNoMapa #NovaLacerda #MatoGrosso",
    "quando": "2026-12-11T12:39:06+0000",
-   "views": 479,
+   "views": 485,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1862860104765593/"
   },
   {
    "titulo": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #MatoGrossoNoMapa #ChapadaDosGuimarães #MatoGrosso",
    "quando": "2026-12-11T10:47:16+0000",
-   "views": 703,
+   "views": 706,
    "segundos": 143,
    "link": "https://www.facebook.com/reel/4505571073088792/"
   },
   {
    "titulo": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #MatoGrossoNoMapa #MirassolDOeste #MatoGrosso",
    "quando": "2026-12-11T09:46:05+0000",
-   "views": 86,
+   "views": 88,
    "segundos": 160,
    "link": "https://www.facebook.com/reel/1902213954332379/"
   },
   {
    "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
    "quando": "2026-12-11T00:22:39+0000",
-   "views": 818,
+   "views": 821,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1070509888781496/"
   },
@@ -1152,37 +1158,16 @@
    "views": 57,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2358052611658199/"
-  },
-  {
-   "titulo": "Poxoréu (MT): nasceu atrás de diamante em 1924 e hoje a soja manda #Poxoreu #MatoGrosso #MatoGrossoNoMapa",
-   "quando": "2026-12-04T03:10:56+0000",
-   "views": 43,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/2944092129308316/"
-  },
-  {
-   "titulo": "Glória D'Oeste (MT): trocou de nome porque já existia outra no Paraná #GloriaDOeste #MatoGrosso #MatoGrossoNoMapa",
-   "quando": "2026-12-04T02:25:08+0000",
-   "views": 54,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1010115868285477/"
-  },
-  {
-   "titulo": "Nova Xavantina (MT): nasceu de uma expedição em 1944 e hoje a soja manda #NovaXavantina #MatoGrosso #MatoGrossoNoMapa",
-   "quando": "2026-12-04T00:36:13+0000",
-   "views": 408,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1173437718591714/"
   }
  ],
  "pagina": {
   "name": "Mato Grosso No Mapa",
-  "followers_count": 1102,
-  "fan_count": 1102
+  "followers_count": 1103,
+  "fan_count": 1103
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3097,
-  "media_count": 91
+  "followers_count": 3100,
+  "media_count": 94
  }
 }

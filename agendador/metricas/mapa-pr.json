@@ -1,15 +1,78 @@
 {
- "conferido": "2026-12-12T07:55:29+00:00",
+ "conferido": "2026-12-12T11:19:55+00:00",
  "reels": [
+  {
+   "id": "18118632746181793",
+   "quando": "2026-12-12T10:57:33+0000",
+   "legenda": "3 segredos de Itaipu que ninguém te conta #ParanaenseNoMapa #Itaipu #Paraná",
+   "link": "https://www.instagram.com/reel/Dg2I-jiTddx/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18112328900632272",
+   "quando": "2026-12-12T10:41:11+0000",
+   "legenda": "Como Itaipu transforma água em energia? #ParanaenseNoMapa #Itaipu #Paraná",
+   "link": "https://www.instagram.com/reel/Dg2HH_fzONY/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18649973434026521",
+   "quando": "2026-12-12T10:18:43+0000",
+   "legenda": "Como o pinus vira papel? Do Paraná à sua mão #ParanaenseNoMapa #Papel #Paraná",
+   "link": "https://www.instagram.com/reel/Dg2EiFDhaSF/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18657182149019265",
+   "quando": "2026-12-12T09:30:28+0000",
+   "legenda": "Coamo: 6 mitos e verdades que você nunca ouviu #ParanaenseNoMapa #Coamo #Paraná",
+   "link": "https://www.instagram.com/reel/Dg1_A2KoTLR/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18111897859952434",
+   "quando": "2026-12-12T09:26:25+0000",
+   "legenda": "A viagem do grão na Coamo: 6 passos do campo ao silo #ParanaenseNoMapa #Coamo #Paraná",
+   "link": "https://www.instagram.com/reel/Dg1-gl5txU9/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "17884964826543305",
+   "quando": "2026-12-12T09:13:03+0000",
+   "legenda": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
+   "link": "https://www.instagram.com/reel/Dg19BToIjw0/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18124464868767974",
+   "quando": "2026-12-12T08:40:38+0000",
+   "legenda": "Itaipu gasta água? 8 mitos e verdades sobre a usina #ParanaenseNoMapa #Itaipu #Paraná",
+   "link": "https://www.instagram.com/reel/Dg15Tm7hy_T/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "17879833980594070",
    "quando": "2026-12-12T07:29:53+0000",
    "legenda": "3 coisas que ninguém te conta sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
    "link": "https://www.instagram.com/reel/Dg1xN0pz7sV/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18141359155638502",
@@ -17,7 +80,7 @@
    "legenda": "Pinhão é fruta? 7 mitos sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
    "link": "https://www.instagram.com/reel/Dg1w4-WO7Jt/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -59,15 +122,16 @@
    "legenda": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
    "link": "https://www.instagram.com/reel/Dg1Ea0PhFf-/",
    "tipo": "REELS",
-   "curtidas": 64,
-   "comentarios": 4,
+   "curtidas": 67,
+   "comentarios": 5,
    "comentarios_top": [
+    "Eu sou de uniao",
+    "❤️❤️ união da vitória minha cidade",
     "Guairaçá",
     "União da vitória minha cidade",
-    "Eu sou de uniao",
     "Carlópolis"
    ],
-   "comentarios_lidos": 4,
+   "comentarios_lidos": 5,
    "mapa_nos_comentarios": 0
   },
   {
@@ -118,7 +182,7 @@
    "legenda": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #ParanaenseNoMapa #Guapirama #Paraná",
    "link": "https://www.instagram.com/reel/Dg0ZAEPB3Sc/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "comentarios_top": [
     "Minha cidade guapirama"
@@ -147,7 +211,7 @@
    "legenda": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "link": "https://www.instagram.com/reel/DgzdVI0CRmx/",
    "tipo": "REELS",
-   "curtidas": 49,
+   "curtidas": 51,
    "comentarios": 7,
    "comentarios_top": [
     "Maria helena prfvr",
@@ -385,7 +449,12 @@
    "link": "https://www.instagram.com/reel/DggeYENs425/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "União da Vitória"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18050199698833529",
@@ -422,96 +491,101 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 1
-  },
-  {
-   "id": "18419144839085368",
-   "quando": "2026-12-03T20:26:37+0000",
-   "legenda": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #CampoMourão #Paraná #curiosidade",
-   "link": "https://www.instagram.com/reel/Dgf-9Gwhl4H/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1
-  },
-  {
-   "id": "17894585088686498",
-   "quando": "2026-12-03T19:54:08+0000",
-   "legenda": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #AriranhadoIvaí #Paraná #curiosidade",
-   "link": "https://www.instagram.com/reel/Dgf7PCBR9ZL/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18118542638032873",
-   "quando": "2026-12-03T19:12:15+0000",
-   "legenda": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Cambé #Paraná #história",
-   "link": "https://www.instagram.com/reel/Dgf2ciPBNJ5/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
-  },
-  {
-   "id": "18032925884699069",
-   "quando": "2026-12-03T18:35:28+0000",
-   "legenda": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Iguatu #Paraná #curiosidade",
-   "link": "https://www.instagram.com/reel/DgfyM09OAmq/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18361654570171197",
-   "quando": "2026-12-03T18:02:02+0000",
-   "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
-   "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
-   "tipo": "REELS",
-   "curtidas": 46,
-   "comentarios": 16,
-   "comentarios_top": [
-    "Paranavai",
-    "Mapa",
-    "Eu souuu de Umuarama",
-    "Santo Inácio PR",
-    "Umuarama é mesmo linda! Moro nela há 14 anos ! E nunca vou sair dessa cidade maravilhosa!!",
-    "O apelido dela é capital da amizade",
-    "Mapa",
-    "Faz Moreira Sales"
-   ],
-   "comentarios_lidos": 10,
-   "mapa_nos_comentarios": 2
-  },
-  {
-   "id": "18095309393241631",
-   "quando": "2026-12-03T17:21:29+0000",
-   "legenda": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
-   "link": "https://www.instagram.com/reel/DgfpxGFKnel/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 0
-  },
-  {
-   "id": "18102235379689219",
-   "quando": "2026-12-03T16:42:15+0000",
-   "legenda": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Flórida #Paraná #história",
-   "link": "https://www.instagram.com/reel/DgflPLJh_Pu/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "3 segredos de Itaipu que ninguém te conta #Shorts",
+   "quando": "2026-12-12T10:55:37Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/575NSgwHuMc"
+  },
+  {
+   "titulo": "Como Itaipu transforma água em energia? #Shorts",
+   "quando": "2026-12-12T10:39:33Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/-PY2s0LSHMI"
+  },
+  {
+   "titulo": "Como o pinus vira papel? Do Paraná à sua mão #Shorts",
+   "quando": "2026-12-12T10:21:01Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/fAGBLYnhR8Q"
+  },
+  {
+   "titulo": "Coamo: 6 mitos e verdades que você nunca ouviu #Shorts",
+   "quando": "2026-12-12T09:32:44Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/6a6SAzP6uT8"
+  },
+  {
+   "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #Shorts",
+   "quando": "2026-12-12T09:27:54Z",
+   "views": 50,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Q5-Y23lkGTE"
+  },
+  {
+   "titulo": "Como o trigo vira pão? Do campo à mesa #Shorts",
+   "quando": "2026-12-12T09:14:34Z",
+   "views": 220,
+   "curtidas": 8,
+   "comentarios": 0,
+   "link": "https://youtu.be/ajHjrW8E2xQ"
+  },
+  {
+   "titulo": "Itaipu gasta água? 8 mitos e verdades sobre a usina #Shorts",
+   "quando": "2026-12-12T08:41:52Z",
+   "views": 83,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/3ngqaiBt0u0"
+  },
+  {
+   "titulo": "3 coisas que ninguém te conta sobre a araucária #Shorts",
+   "quando": "2026-12-12T08:27:36Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_WFGH4Dnw7k"
+  },
+  {
+   "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #Shorts",
+   "quando": "2026-12-12T08:26:38Z",
+   "views": 84,
+   "curtidas": 5,
+   "comentarios": 0,
+   "link": "https://youtu.be/ZJKtut6NUIo"
+  },
+  {
+   "titulo": "De onde vem o pinhão que você come no frio? #Shorts",
+   "quando": "2026-12-12T08:19:32Z",
+   "views": 96,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/b2pVs3bJ3yo"
+  },
+  {
    "titulo": "Como Itaipu gera energia? Do rio à lâmpada #Shorts",
    "quando": "2026-12-12T05:00:36Z",
-   "views": 64,
-   "curtidas": 3,
+   "views": 83,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/9EYpCCG0z5I"
   },
   {
    "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
    "quando": "2026-12-12T01:56:58Z",
-   "views": 83,
+   "views": 108,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/CjJGgqmc-2k"
@@ -519,15 +593,15 @@
   {
    "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
    "quando": "2026-12-12T01:00:18Z",
-   "views": 337,
-   "curtidas": 9,
+   "views": 351,
+   "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/w2HzbEbhidw"
   },
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
    "quando": "2026-12-12T00:01:40Z",
-   "views": 91,
+   "views": 118,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/GSK-mK1P7Sg"
@@ -535,7 +609,7 @@
   {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
    "quando": "2026-12-11T21:36:42Z",
-   "views": 84,
+   "views": 85,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WaPD3UwgXrw"
@@ -543,7 +617,7 @@
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
    "quando": "2026-12-11T20:51:58Z",
-   "views": 83,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q-dzFN_1X-4"
@@ -551,7 +625,7 @@
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #Shorts",
    "quando": "2026-12-11T18:36:50Z",
-   "views": 58,
+   "views": 66,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/-k-T_FspXOs"
@@ -559,15 +633,15 @@
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 72,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 75,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/id2Wkot5fxQ"
   },
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
    "quando": "2026-12-11T09:54:33Z",
-   "views": 79,
+   "views": 93,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/jQm_zMAwlJg"
@@ -739,89 +813,58 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uJD5mBrGAWI"
-  },
-  {
-   "titulo": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #Shorts",
-   "quando": "2026-12-03T21:02:19Z",
-   "views": 42,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/oMOtBjgf658"
-  },
-  {
-   "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #Shorts",
-   "quando": "2026-12-03T20:25:04Z",
-   "views": 56,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/TM4A2lfB328"
-  },
-  {
-   "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #Shorts",
-   "quando": "2026-12-03T19:52:44Z",
-   "views": 54,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/ZlMBiGetqLw"
-  },
-  {
-   "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Shorts",
-   "quando": "2026-12-03T19:10:57Z",
-   "views": 69,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/h2Y5fIYwDk8"
-  },
-  {
-   "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Shorts",
-   "quando": "2026-12-03T18:33:49Z",
-   "views": 69,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/NWVMJAd7c2I"
-  },
-  {
-   "titulo": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Shorts",
-   "quando": "2026-12-03T18:00:43Z",
-   "views": 303,
-   "curtidas": 0,
-   "comentarios": 3,
-   "link": "https://youtu.be/JtvCW2pPDJ4"
-  },
-  {
-   "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #Shorts",
-   "quando": "2026-12-03T17:20:03Z",
-   "views": 78,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/5dyKzJFEIcc"
-  },
-  {
-   "titulo": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Shorts",
-   "quando": "2026-12-03T16:40:29Z",
-   "views": 49,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/8a9iFnYtXnY"
-  },
-  {
-   "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #Shorts",
-   "quando": "2026-12-03T16:02:36Z",
-   "views": 194,
-   "curtidas": 4,
-   "comentarios": 2,
-   "link": "https://youtu.be/GipQNO4JP8s"
-  },
-  {
-   "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #Shorts",
-   "quando": "2026-12-03T11:44:06Z",
-   "views": 141,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/ruC7eITtEdQ"
   }
  ],
  "facebook": [
+  {
+   "titulo": "3 segredos de Itaipu que ninguém te conta #ParanaenseNoMapa #Itaipu #Paraná",
+   "quando": "2026-12-12T10:57:38+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/3367115790165982/"
+  },
+  {
+   "titulo": "Como Itaipu transforma água em energia? #ParanaenseNoMapa #Itaipu #Paraná",
+   "quando": "2026-12-12T10:41:17+0000",
+   "views": 0,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1189056573667453/"
+  },
+  {
+   "titulo": "Como o pinus vira papel? Do Paraná à sua mão #ParanaenseNoMapa #Papel #Paraná",
+   "quando": "2026-12-12T10:18:49+0000",
+   "views": 68,
+   "segundos": 69,
+   "link": "https://www.facebook.com/reel/952281621183676/"
+  },
+  {
+   "titulo": "Coamo: 6 mitos e verdades que você nunca ouviu #ParanaenseNoMapa #Coamo #Paraná",
+   "quando": "2026-12-12T09:30:34+0000",
+   "views": 49,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1608856540914880/"
+  },
+  {
+   "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #ParanaenseNoMapa #Coamo #Paraná",
+   "quando": "2026-12-12T09:26:30+0000",
+   "views": 48,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1806976657659706/"
+  },
+  {
+   "titulo": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
+   "quando": "2026-12-12T09:13:11+0000",
+   "views": 114,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1741091547581724/"
+  },
+  {
+   "titulo": "Itaipu gasta água? 8 mitos e verdades sobre a usina #ParanaenseNoMapa #Itaipu #Paraná",
+   "quando": "2026-12-12T08:40:46+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/2180637235875503/"
+  },
   {
    "titulo": "3 coisas que ninguém te conta sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
    "quando": "2026-12-12T07:29:59+0000",
@@ -839,7 +882,7 @@
   {
    "titulo": "De onde vem o pinhão que você come no frio? #ParanaenseNoMapa #Pinhão #Paraná",
    "quando": "2026-12-12T05:46:44+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1728160888869399/"
   },
@@ -867,14 +910,14 @@
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
    "quando": "2026-12-12T00:00:00+0000",
-   "views": 155,
+   "views": 167,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1707316224373657/"
   },
   {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
    "quando": "2026-12-11T21:39:16+0000",
-   "views": 185,
+   "views": 186,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1134442606127512/"
   },
@@ -1052,55 +1095,6 @@
    "views": 1,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1703029247879229/"
-  },
-  {
-   "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #CampoMourão #Paraná #curiosidade",
-   "quando": "2026-12-03T20:26:43+0000",
-   "views": 2,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/2188053228475856/"
-  },
-  {
-   "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #AriranhadoIvaí #Paraná #curiosidade",
-   "quando": "2026-12-03T19:54:14+0000",
-   "views": 3,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1181420907942314/"
-  },
-  {
-   "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Cambé #Paraná #história",
-   "quando": "2026-12-03T19:12:22+0000",
-   "views": 3,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1207916028462844/"
-  },
-  {
-   "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Iguatu #Paraná #curiosidade",
-   "quando": "2026-12-03T18:35:20+0000",
-   "views": 96,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/994705796631525/"
-  },
-  {
-   "titulo": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
-   "quando": "2026-12-03T18:02:09+0000",
-   "views": 206,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1246015007787194/"
-  },
-  {
-   "titulo": "Ponta Grossa (PR): cidade escolhida por 2 pombos em 1823 #PontaGrossa #Paraná #história",
-   "quando": "2026-12-03T17:21:34+0000",
-   "views": 202,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/4543434245985012/"
-  },
-  {
-   "titulo": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Flórida #Paraná #história",
-   "quando": "2026-12-03T16:42:21+0000",
-   "views": 1,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/1148116918026761/"
   }
  ],
  "pagina": {
@@ -1110,7 +1104,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 203,
-  "media_count": 97
+  "followers_count": 205,
+  "media_count": 104
  }
 }

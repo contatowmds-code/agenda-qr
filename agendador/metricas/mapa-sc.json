@@ -1,15 +1,83 @@
 {
- "conferido": "2026-12-12T07:55:29+00:00",
+ "conferido": "2026-12-12T11:19:55+00:00",
  "reels": [
+  {
+   "id": "18388955314233557",
+   "quando": "2026-12-12T11:12:17+0000",
+   "legenda": "3 mitos sobre o Flakes Power, o youtuber de Joinville #CatarinenseNoMapa #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg2KqgPyRAY/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18131165701817888",
+   "quando": "2026-12-12T10:51:53+0000",
+   "legenda": "Por que a cebola de Ituporanga mora em Santa Catarina? #CatarinenseNoMapa #Cebola #Ituporanga",
+   "link": "https://www.instagram.com/reel/Dg2IVyKo4pl/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18107231726544899",
+   "quando": "2026-12-12T10:34:50+0000",
+   "legenda": "Como a Portobello faz piso? #CatarinenseNoMapa #Portobello #Tijucas",
+   "link": "https://www.instagram.com/reel/Dg2GYIWhi8O/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "comentarios_top": [
+    "FAZ DE FLOR DO SERTAOOOOOO"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18134592916884687",
+   "quando": "2026-12-12T10:11:35+0000",
+   "legenda": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #CatarinenseNoMapa #Joinville",
+   "link": "https://www.instagram.com/reel/Dg2Dt8cgZON/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18143574208621256",
+   "quando": "2026-12-12T09:37:44+0000",
+   "legenda": "Como se faz queijo serrano em SC? #CatarinenseNoMapa #QueijoSerrano #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1_2AJTUw2/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18151701802582436",
+   "quando": "2026-12-12T09:22:27+0000",
+   "legenda": "Como se faz farinha de mandioca em Floripa? #CatarinenseNoMapa #Farinha #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg1-EiIqns_/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18159033124543186",
+   "quando": "2026-12-12T08:50:22+0000",
+   "legenda": "Como a cebola chega ao mercado? 4 passos em SC #CatarinenseNoMapa #Cebola #Ituporanga",
+   "link": "https://www.instagram.com/reel/Dg16ax_xChc/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18123381190974651",
    "quando": "2026-12-12T07:14:37+0000",
    "legenda": "Como o pinhão chega à mesa em SC? #CatarinenseNoMapa #Pinhão #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg1veVaohHd/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18140248987735754",
@@ -62,7 +130,7 @@
    "legenda": "Como o vento vira energia elétrica? #CatarinenseNoMapa #EnergiaEólica #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg1bmWXhZK5/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 63,
    "comentarios": 0
   },
   {
@@ -116,7 +184,7 @@
    "legenda": "Como Joinville foi construída: de colônia no mangue a gigante #CatarinenseNoMapa #Joinville",
    "link": "https://www.instagram.com/reel/Dg1U07TvGsF/",
    "tipo": "REELS",
-   "curtidas": 33,
+   "curtidas": 37,
    "comentarios": 0
   },
   {
@@ -125,7 +193,7 @@
    "legenda": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #CatarinenseNoMapa #Brusque #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg1S2V4MrLk/",
    "tipo": "REELS",
-   "curtidas": 51,
+   "curtidas": 61,
    "comentarios": 6,
    "comentarios_top": [
     "Minha cidade mencionada",
@@ -144,8 +212,13 @@
    "legenda": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #CatarinenseNoMapa #Empresas #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg1SUJlt8nl/",
    "tipo": "REELS",
-   "curtidas": 16,
-   "comentarios": 0
+   "curtidas": 22,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Água da serra"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18146005666618360",
@@ -162,7 +235,7 @@
    "legenda": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #CatarinenseNoMapa #Itajaí #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg1JQ9fC0Dy/",
    "tipo": "REELS",
-   "curtidas": 42,
+   "curtidas": 52,
    "comentarios": 3,
    "comentarios_top": [
     "minha cidade né fioo",
@@ -228,7 +301,7 @@
    "legenda": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
    "link": "https://www.instagram.com/reel/DgzvPQTMuis/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 9,
    "comentarios": 1,
    "comentarios_top": [
     "Faz de campos novos"
@@ -377,79 +450,89 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18138517657828772",
-   "quando": "2026-12-09T06:20:39+0000",
-   "legenda": "Ponte Hercílio luz, Floripa #florianopólis",
-   "link": "https://www.instagram.com/reel/Dgt67gCxwnn/",
-   "tipo": "REELS",
-   "curtidas": 43,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Penha",
-    "Florianópolis",
-    "Eos buraco no chão?"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18182944423445464",
-   "quando": "2026-12-09T05:03:21+0000",
-   "legenda": "Como funciona um elevador? #elevador",
-   "link": "https://www.instagram.com/reel/DgtyBCFRpG2/",
-   "tipo": "REELS",
-   "curtidas": 37,
-   "comentarios": 0
-  },
-  {
-   "id": "18131128132923336",
-   "quando": "2026-12-09T01:07:41+0000",
-   "legenda": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
-   "link": "https://www.instagram.com/reel/DgtXDDuxWoB/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18084752372386625",
-   "quando": "2026-12-09T01:01:26+0000",
-   "legenda": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
-   "link": "https://www.instagram.com/reel/DgtWZJjRZx5/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18128439649929585",
-   "quando": "2026-12-08T18:43:17+0000",
-   "legenda": "Como construir um prédio? #predio #arranhacéu",
-   "link": "https://www.instagram.com/reel/DgsrIUKONkj/",
-   "tipo": "REELS",
-   "curtidas": 55,
-   "comentarios": 0
-  },
-  {
-   "id": "18028311512947247",
-   "quando": "2026-12-08T18:14:44+0000",
-   "legenda": "Como o elevador é feito? #elevador",
-   "link": "https://www.instagram.com/reel/Dgsn2lNOcN8/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18080228363478608",
-   "quando": "2026-12-08T17:51:01+0000",
-   "legenda": "Como construir um navio? #navio",
-   "link": "https://www.instagram.com/reel/DgslI9LOQEv/",
-   "tipo": "REELS",
-   "curtidas": 60,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "3 mitos sobre o Flakes Power, o youtuber de Joinville #Shorts",
+   "quando": "2026-12-12T11:13:38Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/HIAKdYKyz_E"
+  },
+  {
+   "titulo": "Por que a cebola de Ituporanga mora em Santa Catarina? #Shorts",
+   "quando": "2026-12-12T10:49:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/wkQr6Hrd3UE"
+  },
+  {
+   "titulo": "Como a Portobello faz piso? #Shorts",
+   "quando": "2026-12-12T10:32:52Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/r8zPqXEmljk"
+  },
+  {
+   "titulo": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #Shorts",
+   "quando": "2026-12-12T10:09:20Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/l3PdAUmhpfI"
+  },
+  {
+   "titulo": "Como se faz queijo serrano em SC? #Shorts",
+   "quando": "2026-12-12T09:38:58Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/XS2nb8lM6ww"
+  },
+  {
+   "titulo": "Como se faz farinha de mandioca em Floripa? #Shorts",
+   "quando": "2026-12-12T09:23:49Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0vmMGl9j7jo"
+  },
+  {
+   "titulo": "Como a cebola chega ao mercado? 4 passos em SC #Shorts",
+   "quando": "2026-12-12T08:51:18Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/WX8L1r5SbIg"
+  },
+  {
+   "titulo": "Cebola: mito ou verdade sobre Ituporanga? #Shorts",
+   "quando": "2026-12-12T08:45:38Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TGsgf_E4aeI"
+  },
+  {
+   "titulo": "Como o pinhão chega à mesa em SC? #Shorts",
+   "quando": "2026-12-12T08:23:56Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/EwgjZLo2zKY"
+  },
+  {
+   "titulo": "Mito ou verdade: pinhão dá em qualquer pinheiro? #Shorts",
+   "quando": "2026-12-12T08:07:08Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qcxQPpGhyrU"
+  },
   {
    "titulo": "Como nasce o pinhão? A semente da araucária #Shorts",
    "quando": "2026-12-12T06:45:36Z",
@@ -493,15 +576,15 @@
   {
    "titulo": "Como a ostra é cultivada em Santa Catarina? #Shorts",
    "quando": "2026-12-12T03:56:31Z",
-   "views": 28,
-   "curtidas": 0,
+   "views": 39,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qmP4ySYl3nY"
   },
   {
    "titulo": "Como funciona uma fábrica de motores elétricos? #Shorts",
    "quando": "2026-12-12T03:44:19Z",
-   "views": 20,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NQQ6okSwotA"
@@ -509,15 +592,15 @@
   {
    "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
    "quando": "2026-12-12T03:36:42Z",
-   "views": 110,
-   "curtidas": 6,
+   "views": 202,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/yfZr80QJxgY"
   },
   {
    "titulo": "Blumenau: a cidade da Oktoberfest e do enxaimel #Shorts",
    "quando": "2026-12-12T03:24:33Z",
-   "views": 21,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TiHPelGEa4Q"
@@ -525,7 +608,7 @@
   {
    "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
    "quando": "2026-12-12T03:19:37Z",
-   "views": 798,
+   "views": 908,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/2_oxSvJlxp8"
@@ -533,15 +616,15 @@
   {
    "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-12T03:02:28Z",
-   "views": 108,
-   "curtidas": 1,
+   "views": 184,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/yp_L-tI2J_0"
   },
   {
    "titulo": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #Shorts",
    "quando": "2026-12-12T02:57:37Z",
-   "views": 7,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SEfpRBcd2Rs"
@@ -549,7 +632,7 @@
   {
    "titulo": "Como a água chega na sua torneira #Shorts",
    "quando": "2026-12-12T02:27:07Z",
-   "views": 42,
+   "views": 59,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/cMD_YkQGr48"
@@ -557,7 +640,7 @@
   {
    "titulo": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #Shorts",
    "quando": "2026-12-12T01:43:19Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/F4favIVLyXQ"
@@ -573,7 +656,7 @@
   {
    "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #Shorts",
    "quando": "2026-12-11T19:21:06Z",
-   "views": 145,
+   "views": 150,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1sLJPjioEBo"
@@ -581,15 +664,15 @@
   {
    "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #Shorts",
    "quando": "2026-12-11T17:51:56Z",
-   "views": 92,
-   "curtidas": 3,
+   "views": 93,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CzTGROj_bYo"
   },
   {
    "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #Shorts",
    "quando": "2026-12-11T15:06:25Z",
-   "views": 55,
+   "views": 56,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/2FN6uQgP_90"
@@ -629,7 +712,7 @@
   {
    "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
    "quando": "2026-12-11T01:01:05Z",
-   "views": 111,
+   "views": 113,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/4YvI9LGvYBQ"
@@ -645,7 +728,7 @@
   {
    "titulo": "Ponte Joinville atravessa 160 metros sem nenhum pilar! #joinville #pontejoinville #catarinensenomapa",
    "quando": "2026-12-10T00:37:28Z",
-   "views": 1123,
+   "views": 1125,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/QP88J0PSv2o"
@@ -661,7 +744,7 @@
   {
    "titulo": "Balneário Camboriú, praia central #balneariocamboriu #praiabc #praiacentral #CatarinenseNoMapa",
    "quando": "2026-12-09T17:38:32Z",
-   "views": 1121,
+   "views": 1124,
    "curtidas": 13,
    "comentarios": 6,
    "link": "https://youtu.be/iyFacldKXn0"
@@ -685,93 +768,62 @@
   {
    "titulo": "Ituporanga, barragem sul #ituporanga #barragemituporanga #catarinensenomapa",
    "quando": "2026-12-09T07:36:39Z",
-   "views": 978,
+   "views": 980,
    "curtidas": 26,
    "comentarios": 4,
    "link": "https://youtu.be/_naYuXf6A1o"
-  },
-  {
-   "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
-   "quando": "2026-12-09T06:28:10Z",
-   "views": 513,
-   "curtidas": 8,
-   "comentarios": 5,
-   "link": "https://youtu.be/JRvK1OUQ8XI"
-  },
-  {
-   "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
-   "quando": "2026-12-09T01:11:56Z",
-   "views": 1036,
-   "curtidas": 23,
-   "comentarios": 7,
-   "link": "https://youtu.be/yjJMWKJrhxw"
-  },
-  {
-   "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
-   "quando": "2026-12-09T01:03:13Z",
-   "views": 340,
-   "curtidas": 14,
-   "comentarios": 7,
-   "link": "https://youtu.be/s9alA3FG_Ew"
-  },
-  {
-   "titulo": "Como construir um prédio? #predio #arranhacéu",
-   "quando": "2026-12-08T18:46:47Z",
-   "views": 1014,
-   "curtidas": 21,
-   "comentarios": 0,
-   "link": "https://youtu.be/UL-dUmJlJBI"
-  },
-  {
-   "titulo": "Como o elevador é feito? #elevador",
-   "quando": "2026-12-08T18:17:48Z",
-   "views": 802,
-   "curtidas": 9,
-   "comentarios": 0,
-   "link": "https://youtu.be/7uPDN6I7l54"
-  },
-  {
-   "titulo": "Como construir um navio? #navio",
-   "quando": "2026-12-08T17:49:49Z",
-   "views": 1229,
-   "curtidas": 29,
-   "comentarios": 0,
-   "link": "https://youtu.be/0jUb8PsHlb0"
-  },
-  {
-   "titulo": "Campo Belo do Sul: a igreja com uma araucária #CatarinenseNoMapa #CampoBeloDoSul #SantaCatarina",
-   "quando": "2026-12-07T02:08:54Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/354WL2IRA44"
-  },
-  {
-   "titulo": "São José (SC): a cidade que perdeu 4 cidades e um bairro da capital #Shorts",
-   "quando": "2026-12-05T21:41:17Z",
-   "views": 187,
-   "curtidas": 7,
-   "comentarios": 5,
-   "link": "https://youtu.be/8biFQw0VeXE"
-  },
-  {
-   "titulo": "Caçador (SC): menos 14 graus em 1952 e a Guerra do Contestado #Shorts",
-   "quando": "2026-12-05T18:41:37Z",
-   "views": 231,
-   "curtidas": 10,
-   "comentarios": 3,
-   "link": "https://youtu.be/xs0uWLbWsR8"
-  },
-  {
-   "titulo": "Anita Garibaldi (SC): 32 mil bois para 8 mil moradores #Shorts",
-   "quando": "2026-12-05T15:12:08Z",
-   "views": 147,
-   "curtidas": 7,
-   "comentarios": 3,
-   "link": "https://youtu.be/LBL253ayTCQ"
   }
  ],
  "facebook": [
+  {
+   "titulo": "3 mitos sobre o Flakes Power, o youtuber de Joinville #CatarinenseNoMapa #SantaCatarina",
+   "quando": "2026-12-12T11:12:23+0000",
+   "views": 0,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/2566258523783931/"
+  },
+  {
+   "titulo": "Por que a cebola de Ituporanga mora em Santa Catarina? #CatarinenseNoMapa #Cebola #Ituporanga",
+   "quando": "2026-12-12T10:51:58+0000",
+   "views": 1,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/1841368323762766/"
+  },
+  {
+   "titulo": "Como a Portobello faz piso? #CatarinenseNoMapa #Portobello #Tijucas",
+   "quando": "2026-12-12T10:34:56+0000",
+   "views": 2,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1493958816230421/"
+  },
+  {
+   "titulo": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #CatarinenseNoMapa #Joinville",
+   "quando": "2026-12-12T10:11:41+0000",
+   "views": 27,
+   "segundos": 89,
+   "link": "https://www.facebook.com/reel/2912029142513826/"
+  },
+  {
+   "titulo": "Como se faz queijo serrano em SC? #CatarinenseNoMapa #QueijoSerrano #SantaCatarina",
+   "quando": "2026-12-12T09:37:50+0000",
+   "views": 61,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/1468466214959311/"
+  },
+  {
+   "titulo": "Como se faz farinha de mandioca em Floripa? #CatarinenseNoMapa #Farinha #SantaCatarina",
+   "quando": "2026-12-12T09:22:34+0000",
+   "views": 182,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/30425557110362681/"
+  },
+  {
+   "titulo": "Como a cebola chega ao mercado? 4 passos em SC #CatarinenseNoMapa #Cebola #Ituporanga",
+   "quando": "2026-12-12T08:50:10+0000",
+   "views": 110,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/4560364997552495/"
+  },
   {
    "titulo": "Como o pinhão chega à mesa em SC? #CatarinenseNoMapa #Pinhão #SantaCatarina",
    "quando": "2026-12-12T07:14:43+0000",
@@ -887,7 +939,7 @@
   {
    "titulo": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #CatarinenseNoMapa #Itajaí #SantaCatarina",
    "quando": "2026-12-12T01:41:11+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1184070677428073/"
   },
@@ -1002,55 +1054,6 @@
    "views": 2,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1650188113050878/"
-  },
-  {
-   "titulo": "Ponte Hercílio luz, Floripa #florianopólis",
-   "quando": "2026-12-09T06:20:40+0000",
-   "views": 4,
-   "segundos": 58,
-   "link": "https://www.facebook.com/reel/1889823088680718/"
-  },
-  {
-   "titulo": "Como funciona um elevador? #elevador",
-   "quando": "2026-12-09T05:03:23+0000",
-   "views": 2,
-   "segundos": 107,
-   "link": "https://www.facebook.com/reel/1183163920734832/"
-  },
-  {
-   "titulo": "FLORIANÓPOLIS, capital Catarinense #florianópolis #SantaCatarina #CatarinenseNoMapa",
-   "quando": "2026-12-09T01:07:43+0000",
-   "views": 3,
-   "segundos": 102,
-   "link": "https://www.facebook.com/reel/1546477630672798/"
-  },
-  {
-   "titulo": "ITUPORANGA, Capital Nacional da cebola #ituporanga #SantaCatarina #CatarinenseNoMapa",
-   "quando": "2026-12-09T01:01:28+0000",
-   "views": 229,
-   "segundos": 94,
-   "link": "https://www.facebook.com/reel/1540042224620259/"
-  },
-  {
-   "titulo": "Como construir um prédio? #predio #arranhacéu",
-   "quando": "2026-12-08T18:43:19+0000",
-   "views": 206,
-   "segundos": 65,
-   "link": "https://www.facebook.com/reel/1175183678696452/"
-  },
-  {
-   "titulo": "Como o elevador é feito? #elevador",
-   "quando": "2026-12-08T18:14:46+0000",
-   "views": 877,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/1817742906163838/"
-  },
-  {
-   "titulo": "Como construir um navio? #navio",
-   "quando": "2026-12-08T17:51:03+0000",
-   "views": 205,
-   "segundos": 94,
-   "link": "https://www.facebook.com/reel/1496912895936022/"
   }
  ],
  "pagina": {
@@ -1060,7 +1063,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13622,
-  "media_count": 141
+  "followers_count": 13624,
+  "media_count": 148
  }
 }

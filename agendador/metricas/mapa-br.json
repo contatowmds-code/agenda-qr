@@ -1,15 +1,51 @@
 {
- "conferido": "2026-12-12T07:55:29+00:00",
+ "conferido": "2026-12-12T11:19:55+00:00",
  "reels": [
+  {
+   "id": "18653265964024363",
+   "quando": "2026-12-12T11:15:53+0000",
+   "legenda": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
+   "link": "https://www.instagram.com/reel/Dg2LEy3NzY0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18135661141919787",
+   "quando": "2026-12-12T10:26:21+0000",
+   "legenda": "Como o Pantanal vira uma esponja gigante? #BrasilNoMapa #Pantanal #Natureza",
+   "link": "https://www.instagram.com/reel/Dg2FZ5zBN5D/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18086307536718589",
+   "quando": "2026-12-12T09:34:49+0000",
+   "legenda": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
+   "link": "https://www.instagram.com/reel/Dg1_gfYMwbB/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0
+  },
+  {
+   "id": "18145043404619160",
+   "quando": "2026-12-12T08:43:53+0000",
+   "legenda": "3 coisas que ninguém te conta sobre os biomas do Brasil #BrasilNoMapa #Biomas #Pantanal",
+   "link": "https://www.instagram.com/reel/Dg15sKcTfPU/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18667620355033343",
    "quando": "2026-12-12T07:18:06+0000",
    "legenda": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #BrasilNoMapa #Biomas #Mitos",
    "link": "https://www.instagram.com/reel/Dg1v3LOT3xN/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "17907427698608617",
@@ -17,7 +53,7 @@
    "legenda": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #BrasilNoMapa #HorárioDeVerão #Brasil",
    "link": "https://www.instagram.com/reel/Dg1tSs8hSsh/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -26,7 +62,7 @@
    "legenda": "Como Itaipu gera luz? De rio a tomada em 5 passos #BrasilNoMapa #Itaipu #Energia",
    "link": "https://www.instagram.com/reel/Dg1s05CRj_N/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -355,10 +391,8 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 1,
-   "comentarios_top": [
-    "Ceu azul pr"
-   ],
-   "comentarios_lidos": 1,
+   "comentarios_top": [],
+   "comentarios_lidos": 0,
    "mapa_nos_comentarios": 0
   },
   {
@@ -444,50 +478,57 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18178710559406949",
-   "quando": "2026-12-03T18:49:29+0000",
-   "legenda": "Tupanci do Sul (RS): 11 toneladas de mel e 10 milhões de litros de leite #TupanciDoSul #RS",
-   "link": "https://www.instagram.com/reel/DgfzzqquVC3/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "pirai do sul"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18124823822065050",
-   "quando": "2026-12-03T17:15:51+0000",
-   "legenda": "Carlos Gomes (RS): a cidade de 5 nomes e o atual veio de uma banda #CarlosGomes #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgfpFofBAK9/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18039123956903389",
-   "quando": "2026-12-03T16:37:54+0000",
-   "legenda": "São Gonçalo (RJ): a 2ª maior cidade do estado e a 'Cidade do Trabalho' #SãoGonçalo #RiodeJaneiro",
-   "link": "https://www.instagram.com/reel/DgfkxI1JBvq/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 0
-  },
-  {
-   "id": "17917250178664410",
-   "quando": "2026-12-03T16:10:24+0000",
-   "legenda": "Jardim Olinda (PR): nasceu de um loteamento de 8 alqueires #JardimOlinda #Paraná #curiosidades",
-   "link": "https://www.instagram.com/reel/DgfhmJdB1LT/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como o Pantanal vira uma esponja gigante? #Shorts",
+   "quando": "2026-12-12T10:25:12Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/VB_jwkwUlNU"
+  },
+  {
+   "titulo": "Como a soja do Mato Grosso chega ao mundo? #Shorts",
+   "quando": "2026-12-12T09:36:05Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qG2xvXQNwto"
+  },
+  {
+   "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #Shorts",
+   "quando": "2026-12-12T08:45:16Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_QfE3joaUNQ"
+  },
+  {
+   "titulo": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #Shorts",
+   "quando": "2026-12-12T08:24:39Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ZmYpjH0YusI"
+  },
+  {
+   "titulo": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #Shorts",
+   "quando": "2026-12-12T08:12:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ARjQQjoJVew"
+  },
+  {
+   "titulo": "Como Itaipu gera luz? De rio a tomada em 5 passos #Shorts",
+   "quando": "2026-12-12T08:04:21Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UVxEQDBbLGI"
+  },
   {
    "titulo": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #Shorts",
    "quando": "2026-12-12T06:42:05Z",
@@ -555,7 +596,7 @@
   {
    "titulo": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #Shorts",
    "quando": "2026-12-11T01:12:08Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bYqHQgfVXFo"
@@ -759,57 +800,37 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vtZQn9leE48"
-  },
-  {
-   "titulo": "Carlos Gomes (RS): a cidade de 5 nomes e o atual veio de uma banda #Shorts",
-   "quando": "2026-12-03T17:14:09Z",
-   "views": 11,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/welN5QClYpg"
-  },
-  {
-   "titulo": "São Gonçalo (RJ): a 2ª maior cidade do estado e a 'Cidade do Trabalho' #Shorts",
-   "quando": "2026-12-03T16:36:29Z",
-   "views": 28,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/SdiYuUt3960"
-  },
-  {
-   "titulo": "Jardim Olinda (PR): nasceu de um loteamento de 8 alqueires #Shorts",
-   "quando": "2026-12-03T16:08:42Z",
-   "views": 8,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/mSdVdvkQg1I"
-  },
-  {
-   "titulo": "Campo Grande (MS): o maior aquário de água doce do mundo e de graça #Shorts",
-   "quando": "2026-12-03T15:18:28Z",
-   "views": 4,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/0iOf648gVjg"
-  },
-  {
-   "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do estado e as 140 mil galinhas #Shorts",
-   "quando": "2026-12-03T14:38:43Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/DjvvSu62iV8"
-  },
-  {
-   "titulo": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Shorts",
-   "quando": "2026-12-03T13:41:47Z",
-   "views": 31,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/R97trosSyOc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
+   "quando": "2026-12-12T11:16:56+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1884616822662402/"
+  },
+  {
+   "titulo": "Como o Pantanal vira uma esponja gigante? #BrasilNoMapa #Pantanal #Natureza",
+   "quando": "2026-12-12T10:53:51+0000",
+   "views": 0,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1180671461117776/"
+  },
+  {
+   "titulo": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
+   "quando": "2026-12-12T09:35:41+0000",
+   "views": 139,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/4648896268682068/"
+  },
+  {
+   "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #BrasilNoMapa #Biomas #Pantanal",
+   "quando": "2026-12-12T08:44:44+0000",
+   "views": 159,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1194681949582417/"
+  },
   {
    "titulo": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #BrasilNoMapa #HorárioDeVerão #Brasil",
    "quando": "2026-12-12T07:40:45+0000",
@@ -1061,44 +1082,16 @@
    "views": 0,
    "segundos": 204,
    "link": "https://www.facebook.com/reel/2231166221129156/"
-  },
-  {
-   "titulo": "Coqueiro Baixo: a 3ª menor cidade do RS, onde tropeiros descansavam #BrasilNoMapa #CoqueiroBaixo #RioGrandeDoSul",
-   "quando": "2026-11-29T13:11:56+0000",
-   "views": 0,
-   "segundos": 120,
-   "link": "https://www.facebook.com/reel/1126683409971920/"
-  },
-  {
-   "titulo": "Guarulhos: a cidade do maior aeroporto da América Latina faz 466 anos #BrasilNoMapa #Guarulhos #SãoPaulo",
-   "quando": "2026-11-29T09:22:10+0000",
-   "views": 0,
-   "segundos": 194,
-   "link": "https://www.facebook.com/reel/1450565893902602/"
-  },
-  {
-   "titulo": "Sinop: a cidade planejada que nasceu de uma sigla em Mato Grosso #BrasilNoMapa #Sinop #MatoGrosso",
-   "quando": "2026-11-29T06:41:32+0000",
-   "views": 0,
-   "segundos": 196,
-   "link": "https://www.facebook.com/reel/1127133590193856/"
-  },
-  {
-   "titulo": "São Sebastião do Rio Preto: a 3ª menor cidade de Minas Gerais já se chamou Cemitério #BrasilNoMapa #SãoSebastiãoDoRioPre",
-   "quando": "2026-11-29T03:56:20+0000",
-   "views": 0,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/1715131993410011/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 8,
-  "fan_count": 8
+  "followers_count": 9,
+  "fan_count": 9
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 96,
-  "media_count": 77
+  "media_count": 81
  }
 }

@@ -1,15 +1,51 @@
 {
- "conferido": "2026-12-12T07:55:29+00:00",
+ "conferido": "2026-12-12T11:19:55+00:00",
  "reels": [
+  {
+   "id": "18132961400481024",
+   "quando": "2026-12-12T11:05:33+0000",
+   "legenda": "Como o guaraná de Maués vira bastão e chega ao seu copo? #NorteNoMapa #Guaraná",
+   "link": "https://www.instagram.com/reel/Dg2J44swHuL/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18086012270752519",
+   "quando": "2026-12-12T09:40:54+0000",
+   "legenda": "Como a seringueira da Amazônia vira pneu? #NorteNoMapa #Borracha #Amazônia",
+   "link": "https://www.instagram.com/reel/Dg2APlWsOG_/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18090406907709548",
+   "quando": "2026-12-12T09:10:27+0000",
+   "legenda": "Como o tacacá chega do pé de mandioca à cuia? #NorteNoMapa #Tacacá #Pará",
+   "link": "https://www.instagram.com/reel/Dg18vWXJhlh/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
+  {
+   "id": "18078773816487355",
+   "quando": "2026-12-12T08:17:23+0000",
+   "legenda": "Pororoca não é onda do mar: o choque que sobe o rio #NorteNoMapa #Pororoca #Amazônia",
+   "link": "https://www.instagram.com/reel/Dg12pgJAuhW/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18031605794696724",
    "quando": "2026-12-12T07:11:47+0000",
    "legenda": "3 segredos da pororoca, a onda que sobe o rio #NorteNoMapa #Pororoca #Pará",
    "link": "https://www.instagram.com/reel/Dg1vJGopnzh/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18027981089933594",
@@ -26,7 +62,7 @@
    "legenda": "Açaí não é doce? 6 mitos que todo mundo acredita #NorteNoMapa #Açaí #Norte",
    "link": "https://www.instagram.com/reel/Dg1pTvEoFQ0/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -35,7 +71,7 @@
    "legenda": "Como o açaí chega do açaizal à sua tigela? #NorteNoMapa #Açaí #Pará",
    "link": "https://www.instagram.com/reel/Dg1oPDfh4vF/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -44,7 +80,7 @@
    "legenda": "Como o pirarucu do Amazonas chega ao seu prato? #NorteNoMapa #Pirarucu #Amazonas",
    "link": "https://www.instagram.com/reel/Dg1m28azt8N/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 13,
    "comentarios": 0
   },
   {
@@ -62,7 +98,7 @@
    "legenda": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil moradores #NorteNoMapa #ParaísoDoT",
    "link": "https://www.instagram.com/reel/Dg1Pp_ZpBKh/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -368,45 +404,49 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17918559597557584",
-   "quando": "2026-12-03T14:55:08+0000",
-   "legenda": "Ji-Paraná (RO): 3º lugar no Brasil em qualidade das contas públicas #JiParaná #Rondônia #turismo",
-   "link": "https://www.instagram.com/reel/DgfZANSifki/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "17985542828913054",
-   "quando": "2026-12-03T14:03:33+0000",
-   "legenda": "Taipas do Tocantins (TO): asfalto de R$ 68 milhões depois de 35 anos #TaipasDoTocantins #Tocantins #estrada",
-   "link": "https://www.instagram.com/reel/DgfTHFkhVc1/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18031684355859898",
-   "quando": "2026-12-03T13:36:23+0000",
-   "legenda": "Altamira (PA): o maior município do Brasil, com 159 mil km² #Altamira #Pará #turismo",
-   "link": "https://www.instagram.com/reel/DgfP9o5hAt9/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18104346122392429",
-   "quando": "2026-12-03T12:00:27+0000",
-   "legenda": "Brasilândia do Tocantins, a cidade que cresceu com a Belém-Brasília! #NorteNoMapa #BrasilândiaDoTocantins #Tocantins",
-   "link": "https://www.instagram.com/reel/DgfFButu_t2/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Açaí não é doce? 6 mitos que todo mundo acredita #Shorts",
+   "quando": "2026-12-12T08:39:32Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/1vv_orSG7IM"
+  },
+  {
+   "titulo": "3 segredos da pororoca, a onda que sobe o rio #Shorts",
+   "quando": "2026-12-12T08:23:39Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/hFKRQeT6weU"
+  },
+  {
+   "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #Shorts",
+   "quando": "2026-12-12T08:23:34Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/8jZ3O3MIvBo"
+  },
+  {
+   "titulo": "Pororoca não é onda do mar: o choque que sobe o rio #Shorts",
+   "quando": "2026-12-12T08:16:16Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/8uaYyrH9t6w"
+  },
+  {
+   "titulo": "Como o açaí chega do açaizal à sua tigela? #Shorts",
+   "quando": "2026-12-12T08:06:28Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/8bO77aJ4zkQ"
+  },
   {
    "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
    "quando": "2026-12-12T06:42:12Z",
@@ -426,8 +466,8 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 72,
-   "curtidas": 3,
+   "views": 97,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
   },
@@ -442,7 +482,7 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 144,
+   "views": 161,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
@@ -490,7 +530,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 230,
+   "views": 232,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -498,7 +538,7 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 148,
+   "views": 149,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
@@ -562,7 +602,7 @@
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 393,
+   "views": 394,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/vFPrUXOvnMI"
@@ -686,53 +726,41 @@
    "curtidas": 25,
    "comentarios": 11,
    "link": "https://youtu.be/fslzT7L8aJQ"
-  },
-  {
-   "titulo": "Brasilândia do Tocantins, a cidade que cresceu com a Belém-Brasília! #Shorts",
-   "quando": "2026-12-03T11:59:09Z",
-   "views": 235,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/6YlKaebYqNc"
-  },
-  {
-   "titulo": "Barcarena, a cidade do porto de Vila do Conde! #Shorts",
-   "quando": "2026-11-29T22:57:16Z",
-   "views": 14,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/UVf6KtZunTs"
-  },
-  {
-   "titulo": "Crixás do Tocantins, a cidade nascida com a Belém-Brasília! #Shorts",
-   "quando": "2026-11-29T19:05:29Z",
-   "views": 178,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/rBBNjHhGRcU"
-  },
-  {
-   "titulo": "Ananindeua, a segunda maior cidade do Pará! #Shorts",
-   "quando": "2026-11-29T15:55:33Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/l0Dtz6YL3gI"
-  },
-  {
-   "titulo": "Cachoeirinha, a cidade que nasceu de uma casa de palha! #Shorts",
-   "quando": "2026-11-29T10:26:45Z",
-   "views": 142,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/fjfhac5ryxc"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #NorteNoMapa #Guaraná",
+   "quando": "2026-12-12T11:05:40+0000",
+   "views": 0,
+   "segundos": 66,
+   "link": "https://www.facebook.com/reel/2516577902084626/"
+  },
+  {
+   "titulo": "Como a seringueira da Amazônia vira pneu? #NorteNoMapa #Borracha #Amazônia",
+   "quando": "2026-12-12T09:41:01+0000",
+   "views": 0,
+   "segundos": 64,
+   "link": "https://www.facebook.com/reel/2354679352041653/"
+  },
+  {
+   "titulo": "Como o tacacá chega do pé de mandioca à cuia? #NorteNoMapa #Tacacá #Pará",
+   "quando": "2026-12-12T09:10:33+0000",
+   "views": 0,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/3543635455817159/"
+  },
+  {
+   "titulo": "Pororoca não é onda do mar: o choque que sobe o rio #NorteNoMapa #Pororoca #Amazônia",
+   "quando": "2026-12-12T08:17:31+0000",
+   "views": 0,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1163448676089692/"
+  },
+  {
    "titulo": "3 segredos da pororoca, a onda que sobe o rio #NorteNoMapa #Pororoca #Pará",
    "quando": "2026-12-12T07:11:56+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/30198033269781414/"
   },
@@ -767,7 +795,7 @@
   {
    "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #NorteNoMapa #Pororoca #Amapá",
    "quando": "2026-12-12T05:41:00+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1545147090760224/"
   },
@@ -865,7 +893,7 @@
   {
    "titulo": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
    "quando": "2026-12-05T16:55:41+0000",
-   "views": 255,
+   "views": 256,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1932142677948950/"
   },
@@ -980,34 +1008,6 @@
    "views": 0,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1474247124104903/"
-  },
-  {
-   "titulo": "Barcarena, a cidade do porto de Vila do Conde! #NorteNoMapa #Barcarena #Pará",
-   "quando": "2026-11-29T22:59:46+0000",
-   "views": 3,
-   "segundos": 201,
-   "link": "https://www.facebook.com/reel/2066639037625817/"
-  },
-  {
-   "titulo": "Crixás do Tocantins, a cidade nascida com a Belém-Brasília! #NorteNoMapa #CrixásDoTocantins #Tocantins",
-   "quando": "2026-11-29T19:07:55+0000",
-   "views": 2,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/1815093376231310/"
-  },
-  {
-   "titulo": "Ananindeua, a segunda maior cidade do Pará! #NorteNoMapa #Ananindeua #Pará",
-   "quando": "2026-11-29T15:59:47+0000",
-   "views": 2,
-   "segundos": 203,
-   "link": "https://www.facebook.com/reel/1190837759951733/"
-  },
-  {
-   "titulo": "Cachoeirinha, a cidade que nasceu de uma casa de palha! #NorteNoMapa #Cachoeirinha #Tocantins",
-   "quando": "2026-11-29T10:29:57+0000",
-   "views": 1,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/2696178064169323/"
   }
  ],
  "pagina": {
@@ -1018,6 +1018,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 38,
-  "media_count": 83
+  "media_count": 87
  }
 }

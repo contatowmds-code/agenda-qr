@@ -1,6 +1,70 @@
 {
- "conferido": "2026-12-12T07:55:29+00:00",
+ "conferido": "2026-12-12T11:19:55+00:00",
  "reels": [
+  {
+   "id": "18108602015375804",
+   "quando": "2026-12-12T10:07:17+0000",
+   "legenda": "5 mitos do aço da Usiminas #MineiroNoMapa #Aço #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg2DO8uhbyq/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18128873849319456",
+   "quando": "2026-12-12T09:58:55+0000",
+   "legenda": "Como o ouro virou Ouro Preto? #MineiroNoMapa #OuroPreto #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg2CSXBIm27/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18128969716787409",
+   "quando": "2026-12-12T09:54:37+0000",
+   "legenda": "Como a Usiminas faz aço? #MineiroNoMapa #Usiminas #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg2BxgbBY7e/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18000342381053742",
+   "quando": "2026-12-12T09:50:03+0000",
+   "legenda": "Como a pedra vira aço? 3 etapas do minério de Minas #MineiroNoMapa #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg2BQAshb5u/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18457372858120398",
+   "quando": "2026-12-12T09:47:02+0000",
+   "legenda": "De onde vem o aço? A rota do minério de ferro em Minas #MineiroNoMapa #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg2A7BGM0U8/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18126917285281189",
+   "quando": "2026-12-12T09:03:03+0000",
+   "legenda": "Como a chuva vira o rio São Francisco? #MineiroNoMapa #VelhoChico #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg174W8p7FO/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0
+  },
+  {
+   "id": "18132095705476710",
+   "quando": "2026-12-12T08:08:48+0000",
+   "legenda": "5 mitos do queijo minas artesanal que você ainda acredita #MineiroNoMapa #QueijoMinas #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg11qXzuWf2/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18088306583754189",
    "quando": "2026-12-12T07:23:52+0000",
@@ -8,8 +72,7 @@
    "link": "https://www.instagram.com/reel/Dg1wikQNdF2/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17918138127489186",
@@ -26,7 +89,7 @@
    "legenda": "Como o café vira cafezinho em Minas? #MineiroNoMapa #CaféMineiro #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg1jg-_gVuW/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 25,
    "comentarios": 0
   },
   {
@@ -189,7 +252,12 @@
    "link": "https://www.instagram.com/reel/DglQLBRv9Co/",
    "tipo": "REELS",
    "curtidas": 9,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Monte Alegre de Minas"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18457166965131185",
@@ -281,7 +349,12 @@
    "link": "https://www.instagram.com/reel/DgjLU13BvrO/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz nova era mg"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18002655950828937",
@@ -305,7 +378,12 @@
    "link": "https://www.instagram.com/reel/DgjCBOlB29d/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Eloi mendessss"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17995630410118127",
@@ -396,7 +474,12 @@
    "link": "https://www.instagram.com/reel/DghWFEzzJnX/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Eloi mendessss"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18135089248770613",
@@ -415,129 +498,101 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18107846309645841",
-   "quando": "2026-12-04T06:25:02+0000",
-   "legenda": "Senador José Bento (MG): a terra do café arábica tem só 2 mil moradores e um senador no nome #SenadorJoséBento #MinasGer",
-   "link": "https://www.instagram.com/reel/DghDcNFIyWH/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18103213358389100",
-   "quando": "2026-12-04T02:54:44+0000",
-   "legenda": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #CoronelFabriciano #MinasGerais",
-   "link": "https://www.instagram.com/reel/DggrX5duPkc/",
-   "tipo": "REELS",
-   "curtidas": 327,
-   "comentarios": 32,
-   "comentarios_top": [
-    "Eu moro em fabriciano",
-    "Ipatinga",
-    "Minha cidade kk",
-    "Eu morava em fabriciano",
-    "Cara Fabriciano e amaldiçoado não se destaca em nada isso e incrível kkkkkkkkkkkkkkk",
-    "Belo oriente",
-    "Minha cidade",
-    "Santana do paraiso"
-   ],
-   "comentarios_lidos": 31,
-   "mapa_nos_comentarios": 5
-  },
-  {
-   "id": "18080251628583542",
-   "quando": "2026-12-04T02:36:03+0000",
-   "legenda": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Aracitaba #MinasGerais #Mineiro",
-   "link": "https://www.instagram.com/reel/DggpOGPvYuG/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 0
-  },
-  {
-   "id": "18017629652990314",
-   "quando": "2026-12-04T00:39:47+0000",
-   "legenda": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Lavras #MinasGerais #Mineiro",
-   "link": "https://www.instagram.com/reel/Dggb7aTAgEo/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18085468601341857",
-   "quando": "2026-12-04T00:04:05+0000",
-   "legenda": "Oliveira Fortes (MG): a cidadezinha que colhe banana e pêssego e produz leite #OliveiraFortes #MinasGerais #Mineiro",
-   "link": "https://www.instagram.com/reel/DggX12ahO29/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Nova era🔥",
-    "Guanhães🔥",
-    "Juiz de fora"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18117110849579979",
-   "quando": "2026-12-03T23:13:31+0000",
-   "legenda": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Serranos #MinasGerais #turismo",
-   "link": "https://www.instagram.com/reel/DggSC9yBqrY/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 2,
-   "comentarios_top": [
-    "👏👏👏",
-    "Belo oriente primeira faixa eu"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18118839308175408",
-   "quando": "2026-12-03T21:34:17+0000",
-   "legenda": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calçado por ano #NovaSerrana #Minas",
-   "link": "https://www.instagram.com/reel/DggGsJjvSBd/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 10,
-   "comentarios_top": [
-    "Perdigao",
-    "Mapa",
-    "Mano por favor Bias fortes tô pedindo deis do início do canal kkkkkkk 🔥🔥🔥🔥🔥",
-    "Perdigao",
-    "Perdigao",
-    "Perdigao",
-    "Perdigao",
-    "Faz ipaba"
-   ],
-   "comentarios_lidos": 9,
-   "mapa_nos_comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "5 mitos do aço da Usiminas #Shorts",
+   "quando": "2026-12-12T10:04:19Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/cgAC2XAz9H8"
+  },
+  {
+   "titulo": "Como o ouro virou Ouro Preto? #Shorts",
+   "quando": "2026-12-12T09:57:04Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/S6iWOCEWNhY"
+  },
+  {
+   "titulo": "Como a Usiminas faz aço? #Shorts",
+   "quando": "2026-12-12T09:52:40Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/AqvigULTRFs"
+  },
+  {
+   "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #Shorts",
+   "quando": "2026-12-12T09:48:26Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/KO58JIaO3Ms"
+  },
+  {
+   "titulo": "De onde vem o aço? A rota do minério de ferro em Minas #Shorts",
+   "quando": "2026-12-12T09:45:32Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/yBSgz0cakas"
+  },
+  {
+   "titulo": "Como a chuva vira o rio São Francisco? #Shorts",
+   "quando": "2026-12-12T09:05:15Z",
+   "views": 758,
+   "curtidas": 18,
+   "comentarios": 0,
+   "link": "https://youtu.be/_tjpSrgXgOQ"
+  },
+  {
+   "titulo": "3 coisas que ninguém te conta sobre o queijo minas #Shorts",
+   "quando": "2026-12-12T08:25:46Z",
+   "views": 12,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/uyj8Aq49vi8"
+  },
+  {
+   "titulo": "Como nasce a cachaça de Salinas? #Shorts",
+   "quando": "2026-12-12T08:20:36Z",
+   "views": 486,
+   "curtidas": 11,
+   "comentarios": 0,
+   "link": "https://youtu.be/Zs0xZdcI77Y"
+  },
+  {
+   "titulo": "5 mitos do queijo minas artesanal que você ainda acredita #Shorts",
+   "quando": "2026-12-12T08:11:21Z",
+   "views": 33,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/d_MA3gRYUos"
+  },
+  {
    "titulo": "Como o café vira cafezinho em Minas? #Shorts",
    "quando": "2026-12-12T05:28:05Z",
-   "views": 102,
-   "curtidas": 5,
+   "views": 324,
+   "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/BkThUr-XjpI"
   },
   {
    "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #Shorts",
    "quando": "2026-12-12T05:24:51Z",
-   "views": 10,
-   "curtidas": 1,
+   "views": 11,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/FL9zDSQEX70"
   },
   {
    "titulo": "Como é feito o queijo minas artesanal? #Shorts",
    "quando": "2026-12-12T05:05:36Z",
-   "views": 55,
+   "views": 78,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JsMAV9GMstg"
@@ -545,9 +600,9 @@
   {
    "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #Shorts",
    "quando": "2026-12-12T02:44:21Z",
-   "views": 82,
+   "views": 109,
    "curtidas": 3,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/R9oSJugVEdk"
   },
   {
@@ -561,7 +616,7 @@
   {
    "titulo": "Poços de Caldas (MG): a cidade das águas quentes #Shorts",
    "quando": "2026-12-12T00:45:41Z",
-   "views": 93,
+   "views": 106,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/mEeBB4-RcDE"
@@ -569,7 +624,7 @@
   {
    "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Shorts",
    "quando": "2026-12-11T18:29:09Z",
-   "views": 113,
+   "views": 118,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/wa6B4MujyPc"
@@ -577,7 +632,7 @@
   {
    "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
    "quando": "2026-12-11T17:18:09Z",
-   "views": 208,
+   "views": 210,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/dmXYoTDlm_Q"
@@ -585,7 +640,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
    "quando": "2026-12-11T15:03:09Z",
-   "views": 200,
+   "views": 204,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/a7vfTpL2NkI"
@@ -593,7 +648,7 @@
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 669,
+   "views": 681,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/WyhXO9z_Eng"
@@ -602,7 +657,7 @@
    "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Shorts",
    "quando": "2026-12-11T11:45:17Z",
    "views": 68,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/1yXXuVH1mCI"
   },
@@ -617,7 +672,7 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 247,
+   "views": 252,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/R-HG45qPeG8"
@@ -765,81 +820,58 @@
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/zG-Ggl2I4nU"
-  },
-  {
-   "titulo": "Ubá (MG): a capital dos móveis da Zona da Mata tem centenas de fábricas e um nome tupi #Shorts",
-   "quando": "2026-12-04T08:43:13Z",
-   "views": 337,
-   "curtidas": 12,
-   "comentarios": 5,
-   "link": "https://youtu.be/D9kc5B5dMfY"
-  },
-  {
-   "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #Shorts",
-   "quando": "2026-12-04T02:52:34Z",
-   "views": 267,
-   "curtidas": 7,
-   "comentarios": 3,
-   "link": "https://youtu.be/lVDw5IkvLQI"
-  },
-  {
-   "titulo": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Shorts",
-   "quando": "2026-12-04T02:33:12Z",
-   "views": 215,
-   "curtidas": 8,
-   "comentarios": 0,
-   "link": "https://youtu.be/3HOZtVspD5g"
-  },
-  {
-   "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Shorts",
-   "quando": "2026-12-04T00:37:33Z",
-   "views": 346,
-   "curtidas": 11,
-   "comentarios": 5,
-   "link": "https://youtu.be/EripSFfhvyA"
-  },
-  {
-   "titulo": "Oliveira Fortes (MG): a cidadezinha que colhe banana e pêssego e produz leite #Shorts",
-   "quando": "2026-12-04T00:02:15Z",
-   "views": 322,
-   "curtidas": 4,
-   "comentarios": 3,
-   "link": "https://youtu.be/HnG-FA6AtUk"
-  },
-  {
-   "titulo": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Shorts",
-   "quando": "2026-12-03T23:11:50Z",
-   "views": 261,
-   "curtidas": 6,
-   "comentarios": 4,
-   "link": "https://youtu.be/HEXTMPTiheA"
-  },
-  {
-   "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calça #Shorts",
-   "quando": "2026-12-03T21:32:56Z",
-   "views": 1180,
-   "curtidas": 23,
-   "comentarios": 9,
-   "link": "https://youtu.be/SkS2k2PV-cM"
-  },
-  {
-   "titulo": "Olaria (MG): uma das 16 menores cidades de Minas tem 1.985 moradores e vive do morango #Shorts",
-   "quando": "2026-12-03T20:33:01Z",
-   "views": 725,
-   "curtidas": 14,
-   "comentarios": 3,
-   "link": "https://youtu.be/X-dnsJ5g-8k"
-  },
-  {
-   "titulo": "Araxá (MG): a gruta de água radioativa e o castelo das termas #Shorts",
-   "quando": "2026-12-03T19:40:42Z",
-   "views": 1013,
-   "curtidas": 19,
-   "comentarios": 14,
-   "link": "https://youtu.be/fQzBlFAyhsc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "5 mitos do aço da Usiminas #MineiroNoMapa #Aço #MinasGerais",
+   "quando": "2026-12-12T10:07:23+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1203169205611419/"
+  },
+  {
+   "titulo": "Como o ouro virou Ouro Preto? #MineiroNoMapa #OuroPreto #MinasGerais",
+   "quando": "2026-12-12T09:59:03+0000",
+   "views": 15,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1063116523469054/"
+  },
+  {
+   "titulo": "Como a Usiminas faz aço? #MineiroNoMapa #Usiminas #MinasGerais",
+   "quando": "2026-12-12T09:54:45+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1702495531602741/"
+  },
+  {
+   "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #MineiroNoMapa #MinasGerais",
+   "quando": "2026-12-12T09:50:08+0000",
+   "views": 19,
+   "segundos": 69,
+   "link": "https://www.facebook.com/reel/2339112980214732/"
+  },
+  {
+   "titulo": "De onde vem o aço? A rota do minério de ferro em Minas #MineiroNoMapa #MinasGerais",
+   "quando": "2026-12-12T09:47:11+0000",
+   "views": 22,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/1168656229222232/"
+  },
+  {
+   "titulo": "Como a chuva vira o rio São Francisco? #MineiroNoMapa #VelhoChico #MinasGerais",
+   "quando": "2026-12-12T09:03:10+0000",
+   "views": 0,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/4693528667460342/"
+  },
+  {
+   "titulo": "5 mitos do queijo minas artesanal que você ainda acredita #MineiroNoMapa #QueijoMinas #MinasGerais",
+   "quando": "2026-12-12T08:08:53+0000",
+   "views": 78,
+   "segundos": 76,
+   "link": "https://www.facebook.com/reel/4496484100566834/"
+  },
   {
    "titulo": "3 coisas que ninguém te conta sobre o queijo minas #MineiroNoMapa #QueijoMinas #MinasGerais",
    "quando": "2026-12-12T07:23:57+0000",
@@ -1070,55 +1102,6 @@
    "views": 3,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1562463345671470/"
-  },
-  {
-   "titulo": "Coronel Fabriciano (MG): a cidade-mãe do Vale do Aço que deu origem a Ipatinga e Timóteo #CoronelFabriciano #MinasGerais",
-   "quando": "2026-12-04T03:17:49+0000",
-   "views": 0,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1466929182220668/"
-  },
-  {
-   "titulo": "Aracitaba (MG): a Morada da Lua tem só 2 mil moradores e vive da banana #Aracitaba #MinasGerais #Mineiro",
-   "quando": "2026-12-04T02:51:06+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1784556779322602/"
-  },
-  {
-   "titulo": "Lavras (MG): a universidade que começou com só 4 alunos e a Terra dos Ipês #Lavras #MinasGerais #Mineiro",
-   "quando": "2026-12-04T00:56:20+0000",
-   "views": 32,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1768275637593594/"
-  },
-  {
-   "titulo": "Oliveira Fortes (MG): a cidadezinha que colhe banana e pêssego e produz leite #OliveiraFortes #MinasGerais #Mineiro",
-   "quando": "2026-12-04T00:26:23+0000",
-   "views": 0,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/972477155738618/"
-  },
-  {
-   "titulo": "Serranos (MG): cachoeira a 2 km do centro e desenho na pedra #Serranos #MinasGerais #turismo",
-   "quando": "2026-12-03T23:41:37+0000",
-   "views": 0,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/2085679438771894/"
-  },
-  {
-   "titulo": "Nova Serrana (MG): de 6 mil para 116 mil moradores e mais de 100 milhões de pares de calçado por ano #NovaSerrana #Minas",
-   "quando": "2026-12-03T21:36:03+0000",
-   "views": 1,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1451622096625014/"
-  },
-  {
-   "titulo": "Seritinga: o nome quer dizer morro branco #MineiroNoMapa #Seritinga #MinasGerais",
-   "quando": "2026-12-03T14:00:58+0000",
-   "views": 1,
-   "segundos": 123,
-   "link": "https://www.facebook.com/reel/1147370354550894/"
   }
  ],
  "pagina": {
@@ -1128,7 +1111,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3013,
-  "media_count": 91
+  "followers_count": 3015,
+  "media_count": 98
  }
 }
