@@ -2827,7 +2827,10 @@
   "sha256": "83d4270c7f0e97346b269a4f60f7c88ffcdca47caa0715d125932ba82c225c25",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-chapada-a.mp4",
   "gh_asset": 869146162,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 05:50 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr 78121206201 Como a Coamo funciona? Do grão ao óleo n",
