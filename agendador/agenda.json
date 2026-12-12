@@ -1701,7 +1701,10 @@
   "sha256": "339ec13c875340873af9ce8ef4a37cf871ddc89aeb35098a0194290a7df42a88",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-queijo-pingo-b.mp4",
   "gh_asset": 869108856,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-br explica-fusos-b Mito ou verdade: o Brasil inteiro vi",
