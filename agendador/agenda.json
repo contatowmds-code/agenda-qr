@@ -4172,11 +4172,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T10:02:17-03:00",
+  "quando": "2026-12-12T13:57:00-03:00",
   "drive_id": "1ACSlImG9Trdf6d4G-ZKK0f_AojVhtOuJ",
   "tamanho": 69814431,
   "ia": true,
-  "sha256": "91fe9fe8b1cfc43b3f1c2bd2c6c497dc6b16afb6c83f446968721988af87f955"
+  "sha256": "91fe9fe8b1cfc43b3f1c2bd2c6c497dc6b16afb6c83f446968721988af87f955",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3137601-v3.mp4",
+  "gh_asset": 870292880,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5103403 Cuiabá: 3 mitos sobre Otaviano Costa, o cuia",
