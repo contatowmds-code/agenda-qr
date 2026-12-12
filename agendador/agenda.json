@@ -2528,7 +2528,7 @@
   "gh_asset": 870340259,
   "drive_apagado": true,
   "erros": {
-   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:23695398237'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Vid"
+   "youtube": "youtube em espera até 12/12 16:51 (cota de envios do app; tenta de novo nessa hora)"
   },
   "feito": {
    "instagram": "18150112102596379",
