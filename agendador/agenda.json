@@ -3939,7 +3939,10 @@
   "sha256": "942ae0bfd4fb4e0750f20d35dac88db4f28691e03f44dc3317fc4be618b02f85",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1303403-v2.mp4",
   "gh_asset": 870379572,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 19:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 77121209001 Como a Bauducco faz panetone?",
