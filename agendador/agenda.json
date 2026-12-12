@@ -4003,7 +4003,10 @@
   "sha256": "54195834a394cbca63c85a8bea89df36770649f9cfd934ab8969aeef537d69af",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-91212301.mp4",
   "gh_asset": 870631242,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 21:19 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-norte 1303403 3 coisas que ninguém te conta de Parintin",
