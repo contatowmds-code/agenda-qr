@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-12T16:53:30+00:00",
+ "conferido": "2026-12-12T19:12:27+00:00",
  "reels": [
+  {
+   "id": "18093230801276515",
+   "quando": "2026-12-12T17:33:51+0000",
+   "legenda": "Do pé de açaí à tigela: 5 passos que ninguém mostra #NorteNoMapa #Açaí #Pará",
+   "link": "https://www.instagram.com/reel/Dg22VWUugGg/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18115697750169840",
    "quando": "2026-12-12T15:45:54+0000",
    "legenda": "5 passos para fazer uma Honda em Manaus #NorteNoMapa #Honda #Manaus",
    "link": "https://www.instagram.com/reel/Dg2p-pWq-OF/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18079727180759503",
@@ -107,7 +116,7 @@
    "legenda": "Como o pirarucu do Amazonas chega ao seu prato? #NorteNoMapa #Pirarucu #Amazonas",
    "link": "https://www.instagram.com/reel/Dg1m28azt8N/",
    "tipo": "REELS",
-   "curtidas": 23,
+   "curtidas": 27,
    "comentarios": 0
   },
   {
@@ -388,15 +397,6 @@
    "tipo": "REELS",
    "curtidas": 11,
    "comentarios": 0
-  },
-  {
-   "id": "18156743563539963",
-   "quando": "2026-12-03T20:10:58+0000",
-   "legenda": "Pugmil (TO): a cidade que ganhou o nome de uma máquina de moer cascalho #Pugmil #Tocantins #história",
-   "link": "https://www.instagram.com/reel/Dgf9KC7hj8R/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -435,7 +435,7 @@
   {
    "titulo": "Como o açaí chega do açaizal à sua tigela? #Shorts",
    "quando": "2026-12-12T08:06:28Z",
-   "views": 4,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8bO77aJ4zkQ"
@@ -443,7 +443,7 @@
   {
    "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
    "quando": "2026-12-12T06:42:12Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/90MlhLlDoFY"
@@ -451,7 +451,7 @@
   {
    "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #Shorts",
    "quando": "2026-12-12T05:21:09Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/IYz7ssajd4I"
@@ -459,7 +459,7 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 163,
+   "views": 172,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
@@ -467,15 +467,15 @@
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 166,
-   "curtidas": 2,
+   "views": 187,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
   },
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 202,
+   "views": 216,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
@@ -523,7 +523,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 269,
+   "views": 287,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -531,7 +531,7 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 158,
+   "views": 164,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
@@ -539,7 +539,7 @@
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 123,
+   "views": 125,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -579,7 +579,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #Shorts",
    "quando": "2026-12-05T10:31:03Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/USaBqCj7Yt4"
@@ -635,7 +635,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 350,
+   "views": 351,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
@@ -659,7 +659,7 @@
   {
    "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Shorts",
    "quando": "2026-12-03T21:37:16Z",
-   "views": 22,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vEjftFZf2I8"
@@ -722,6 +722,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #NorteNoMapa #Açaí #Pará",
+   "quando": "2026-12-12T17:33:56+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1828001375315750/"
+  },
   {
    "titulo": "5 passos para fazer uma Honda em Manaus #NorteNoMapa #Honda #Manaus",
    "quando": "2026-12-12T15:46:02+0000",
@@ -994,13 +1001,6 @@
    "views": 333,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1000955586416400/"
-  },
-  {
-   "titulo": "Ji-Paraná (RO): 3º lugar no Brasil em qualidade das contas públicas #JiParaná #Rondônia #turismo",
-   "quando": "2026-12-03T14:57:11+0000",
-   "views": 0,
-   "segundos": 104,
-   "link": "https://www.facebook.com/reel/862623103610385/"
   }
  ],
  "pagina": {
@@ -1011,6 +1011,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 90
+  "media_count": 91
  }
 }

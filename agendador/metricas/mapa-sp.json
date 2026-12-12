@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-12T16:53:30+00:00",
+ "conferido": "2026-12-12T19:12:27+00:00",
  "reels": [
+  {
+   "id": "18116693642270041",
+   "quando": "2026-12-12T19:07:10+0000",
+   "legenda": "Como a Bauducco faz panetone? #PaulistaNoMapa #Bauducco #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dg3BBbMxbB2/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18039058325884905",
+   "quando": "2026-12-12T17:16:30+0000",
+   "legenda": "Como uma ponte estaiada fica de pé? #PaulistaNoMapa #Ponte #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dg20VTMI-Av/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18144247180740358",
    "quando": "2026-12-12T15:51:27+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg2qmuyhoty/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18106540679532766",
@@ -17,7 +35,7 @@
    "legenda": "Mitos e verdades do lápis Faber-Castell #PaulistaNoMapa #Lápis #SãoCarlos",
    "link": "https://www.instagram.com/reel/Dg2cItGtDQP/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -107,7 +125,7 @@
    "legenda": "Como o metrô de São Paulo funciona? #PaulistaNoMapa #Metrô #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg1uEYqvcT8/",
    "tipo": "REELS",
-   "curtidas": 36,
+   "curtidas": 46,
    "comentarios": 0
   },
   {
@@ -170,7 +188,7 @@
    "legenda": "Presidente Prudente: a cidade que nasceu numa trilha de boiadeiro em 1917 #PaulistaNoMapa #PresidentePrudente #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg1RVO_gMVZ/",
    "tipo": "REELS",
-   "curtidas": 30,
+   "curtidas": 38,
    "comentarios": 1,
    "comentarios_top": [
     "Martinopolis"
@@ -390,34 +408,6 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18121495972814382",
-   "quando": "2026-12-04T19:22:41+0000",
-   "legenda": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #PaulistaNoMapa #SãoCarlos #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgicbtNs-MC/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz sao joao da boa vista por favorr❤️"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18113474960214046",
-   "quando": "2026-12-04T09:52:56+0000",
-   "legenda": "Jacareí (SP): o nome pode ser rio dos jacarés! #PaulistaNoMapa #Jacareí #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DghbOkOgSu3/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Quero Jaú no próximo video"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -480,7 +470,7 @@
   {
    "titulo": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município e #Shorts",
    "quando": "2026-12-12T01:48:27Z",
-   "views": 273,
+   "views": 262,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/EGZsAJpyCbo"
@@ -528,7 +518,7 @@
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
    "quando": "2026-12-11T12:59:50Z",
-   "views": 1499,
+   "views": 1498,
    "curtidas": 43,
    "comentarios": 3,
    "link": "https://youtu.be/BqKDZkQc7oc"
@@ -536,7 +526,7 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 864,
+   "views": 848,
    "curtidas": 32,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
@@ -544,7 +534,7 @@
   {
    "titulo": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #Shorts",
    "quando": "2026-12-11T00:52:06Z",
-   "views": 290,
+   "views": 293,
    "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/QrPfnhax9i8"
@@ -600,7 +590,7 @@
   {
    "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #Shorts",
    "quando": "2026-12-05T00:25:25Z",
-   "views": 633,
+   "views": 634,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Ui5wEhq4l7c"
@@ -624,7 +614,7 @@
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 73,
+   "views": 75,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -632,7 +622,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 63,
+   "views": 62,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -680,7 +670,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 488,
+   "views": 489,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -744,6 +734,20 @@
  ],
  "facebook": [
   {
+   "titulo": "Como a Bauducco faz panetone? #PaulistaNoMapa #Bauducco #SãoPaulo",
+   "quando": "2026-12-12T19:09:02+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/1680456510333412/"
+  },
+  {
+   "titulo": "Como uma ponte estaiada fica de pé? #PaulistaNoMapa #Ponte #SãoPaulo",
+   "quando": "2026-12-12T17:18:51+0000",
+   "views": 0,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/1499187372183436/"
+  },
+  {
    "titulo": "3 coisas que ninguém te conta sobre a água da torneira #PaulistaNoMapa #SãoPaulo #Cantareira",
    "quando": "2026-12-12T15:53:13+0000",
    "views": 0,
@@ -795,14 +799,14 @@
   {
    "titulo": "Bastidores da Cacau Show: do cacau ao armazém #PaulistaNoMapa #Chocolate #Itapevi",
    "quando": "2026-12-12T11:22:03+0000",
-   "views": 142,
+   "views": 144,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1450340023754962/"
   },
   {
    "titulo": "Como a Cacau Show faz chocolate em Itapevi? #PaulistaNoMapa #CacauShow #Chocolate",
    "quando": "2026-12-12T10:54:35+0000",
-   "views": 110,
+   "views": 113,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1148157261359493/"
   },
@@ -900,14 +904,14 @@
   {
    "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópolis #PaulistaNoMapa #TupiPaulis",
    "quando": "2026-12-11T19:31:26+0000",
-   "views": 221,
+   "views": 222,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1465781255640310/"
   },
   {
    "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte correnteza #PaulistaNoMapa #Avanhand",
    "quando": "2026-12-11T17:34:59+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1591907602983662/"
   },
@@ -1008,20 +1012,6 @@
    "views": 1,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1546843803937151/"
-  },
-  {
-   "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #PaulistaNoMapa #SãoCarlos #SãoPaulo",
-   "quando": "2026-12-04T19:40:54+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1483152397240706/"
-  },
-  {
-   "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #PaulistaNoMapa #Jacareí #SãoPaulo",
-   "quando": "2026-12-04T18:28:30+0000",
-   "views": 1,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1497772245653418/"
   }
  ],
  "pagina": {
@@ -1031,7 +1021,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 176,
-  "media_count": 100
+  "followers_count": 181,
+  "media_count": 102
  }
 }
