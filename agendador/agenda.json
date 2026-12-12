@@ -1383,5 +1383,22 @@
   "tamanho": 42462952,
   "ia": true,
   "sha256": "6ad7f4999ac7938f2a43a792c01db35c6955887567285f57ce77c2b8ddcdaa53"
+ },
+ {
+  "id": "mapa-rs explica-porto-a Como o Porto do Rio Grande leva a so",
+  "arquivo": "videos/mapa-rs-explica-porto-a.mp4",
+  "legenda": "Como o Porto do Rio Grande leva a soja gaúcha ao mundo? #GauchoNoMapa #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T02:14:36-03:00",
+  "drive_id": "1CixRAXUcxiL6NRkcGrc_vfuB_0K5rd82",
+  "tamanho": 28144741,
+  "ia": true,
+  "sha256": "0cb98821268209f9be13a59f3b61ba4d3f6073cbe7a39e84df718e3574ca8f37"
  }
 ]
