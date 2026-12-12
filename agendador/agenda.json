@@ -2861,11 +2861,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T04:35:47-03:00",
+  "quando": "2026-12-12T17:28:00-03:00",
   "drive_id": "14oNmRxiB27o3z0mhowKf1i7EXmR_8RwM",
   "tamanho": 102973618,
   "ia": true,
-  "sha256": "3effe109d5cfd7046d2bf5a9b2e27c10f8b54eb9ce8cfe9ef7d7664ad80b8d5c"
+  "sha256": "3effe109d5cfd7046d2bf5a9b2e27c10f8b54eb9ce8cfe9ef7d7664ad80b8d5c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1303403.mp4",
+  "gh_asset": 870309786,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4317202 Santa Rosa: a cidade onde nasceu a Xuxa e vo",
