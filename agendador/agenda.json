@@ -4034,11 +4034,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:40:58-03:00",
+  "quando": "2026-12-12T09:59:36-03:00",
   "drive_id": "1yPj3qrNUxAkpWgIjAdct7O2ehd5mjB0c",
   "tamanho": 79863067,
   "ia": true,
-  "sha256": "777edc21e151c441fcf9870ffc8c7359a04892bbcfb6ff2cc98c0b415c073a13"
+  "sha256": "777edc21e151c441fcf9870ffc8c7359a04892bbcfb6ff2cc98c0b415c073a13",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-7812102.mp4",
+  "gh_asset": 870125589,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4106902 Curitiba: antes da fama, o que a Kéfera fazi",
