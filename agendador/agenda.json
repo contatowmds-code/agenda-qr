@@ -4612,5 +4612,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-43121202.mp4",
   "gh_asset": 871952387,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 4812003 5 passos do algodão da Bom Futuro, da sement",
+  "arquivo": "videos/mapa-mt-4812003.mp4",
+  "legenda": "5 passos do algodão da Bom Futuro, da semente ao caroço #MatoGrossoNoMapa #BomFuturo #Algodão",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-13T08:16:00-03:00",
+  "drive_id": "1yxHKZNFRRunQbDV5yDXiZ1i0_pnLVKfx",
+  "tamanho": 137076750,
+  "ia": true,
+  "sha256": "dd61ce1100d75c0733deb8b552f57de769e5e228f77e0890135d777d752ca404"
  }
 ]
