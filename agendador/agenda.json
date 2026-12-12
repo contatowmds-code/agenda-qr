@@ -2581,7 +2581,10 @@
   "sha256": "758d50afbebe606c0022896731264542781dd9c5ad47ba652f848c845571447a",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-porto-a.mp4",
   "gh_asset": 870341406,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 19:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-norte construtor-castanha-a Como a castanha-do-pará che",
