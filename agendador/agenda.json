@@ -1408,7 +1408,10 @@
   "sha256": "6ad7f4999ac7938f2a43a792c01db35c6955887567285f57ce77c2b8ddcdaa53",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-pinhao-a.mp4",
   "gh_asset": 868846376,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-rs explica-porto-a Como o Porto do Rio Grande leva a so",
