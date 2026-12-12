@@ -215,7 +215,15 @@ for tent in range(6):
         if git("push", "-q", "origin", "HEAD:main").returncode == 0:
             print("TROCADO: o vídeo em 1080 assumiu o lugar do antigo; publica agora só em:", ", ".join(r for r in x.get("plataformas", []) if r not in (x.get("feito") or {})) or "nenhuma"); sys.exit(0)
         time.sleep(3); atualizar(); continue
-    if a or p: print("JÁ ESTAVA", "publicado" if p else "na fila", "- não agendo de novo:", arq); sys.exit(4)
+    if a or p:
+        # TRAVA DE "JÁ ESTAVA" REMOVIDA PARA VÍDEO DIFERENTE (dono, 12/12/2026 00h: "são vídeos diferentes"): só é duplicado o MESMO arquivo (mesmo sha256).
+        # Vídeo novo da mesma cidade/perfil ganha nome novo (-v2, -v3...) e entra na fila como item próprio.
+        if not sha256 or any(x.get("sha256") == sha256 for x in a + p):
+            print("JÁ ESTAVA", "publicado" if p else "na fila", "- é o MESMO arquivo (mesmo sha256); não agendo de novo:", arq); sys.exit(4)
+        _usados = {x.get("arquivo") for x in ler("agenda.json") + ler("publicados.json")}
+        _base = _re.sub(r"-v\d+$", "", arq[:-4]); _n = 2
+        while f"{_base}-v{_n}.mp4" in _usados: _n += 1
+        arq = f"{_base}-v{_n}.mp4"; print("vídeo diferente da mesma cidade: entra como", arq)
     ag.append({"id": f"{conta} {cod} {legenda.split('#')[0].strip()}"[:60], "arquivo": arq, "legenda": legenda, "conta": conta, "plataformas": redes,
                "quando": horario(conta).isoformat(timespec="seconds"), "drive_id": drive_id, "tamanho": tam, "ia": True, **({"sha256": sha256} if sha256 else {})})
     (AQUI / "agenda.json").write_text(json.dumps(ag, ensure_ascii=False, indent=1), encoding="utf-8")
