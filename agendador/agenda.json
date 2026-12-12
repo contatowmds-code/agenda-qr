@@ -2246,7 +2246,10 @@
   "drive_id": "1K66XaomphOLwBe4G-Bo0WJHfT__LCjvE",
   "tamanho": 33893125,
   "ia": true,
-  "sha256": "1ec4950db7a03677ffd07c3c353c4c2dd716fa63fb3aa41c0517b2439c9193df"
+  "sha256": "1ec4950db7a03677ffd07c3c353c4c2dd716fa63fb3aa41c0517b2439c9193df",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-santos-c.mp4",
+  "gh_asset": 868839767,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg explica-minerio-b Mito ou verdade? 4 mitos sobre o f",
