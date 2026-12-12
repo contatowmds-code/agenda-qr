@@ -2156,11 +2156,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:49:34-03:00",
+  "quando": "2026-12-12T03:34:49-03:00",
   "drive_id": "1dZiCkSiJR8Lx008f6KqNKhCpgpWlsi5U",
   "tamanho": 29028135,
   "ia": true,
-  "sha256": "e2d4407fede6c6e6aeabfa4fac4c4b42c4b98e6388eb4cb88b3046196df5df8a"
+  "sha256": "e2d4407fede6c6e6aeabfa4fac4c4b42c4b98e6388eb4cb88b3046196df5df8a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-explica-araucaria-c.mp4",
+  "gh_asset": 868932587,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-algodao-a Como o algodão do Mato Grosso v",
