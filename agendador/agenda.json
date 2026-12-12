@@ -1833,11 +1833,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:33:57-03:00",
+  "quando": "2026-12-12T03:34:24-03:00",
   "drive_id": "1xivh4f7qgqm-WOJLU5KeBOjXysySNwbz",
   "tamanho": 61016383,
   "ia": true,
-  "sha256": "e4805d71ff8547edd908f6df2c252f5adcc4f5424a5d956f32678030232a11db"
+  "sha256": "e4805d71ff8547edd908f6df2c252f5adcc4f5424a5d956f32678030232a11db",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-metro-sp-a.mp4",
+  "gh_asset": 868931320,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg construtor-cachaca-salinas-a Como nasce a cachaça de",
