@@ -1472,7 +1472,10 @@
   "drive_id": "1k1MYsh-9xP1jUO_N0aAz-lZzw2UEI9-o",
   "tamanho": 36886547,
   "ia": true,
-  "sha256": "7db492ed39ea06dd0c181b06f0b46bbee6843ac4c9ce7194a38810583bec7ed2"
+  "sha256": "7db492ed39ea06dd0c181b06f0b46bbee6843ac4c9ce7194a38810583bec7ed2",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-pororoca-a.mp4",
+  "gh_asset": 868717584,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-soja-a Como a soja vira carga no Mato Gro",
