@@ -1038,7 +1038,10 @@
   "drive_id": "1fdBxhOKqryjpxYBnVKpjjAN_NFX379kr",
   "tamanho": 79409607,
   "ia": true,
-  "sha256": "cbb857fa5e272f976104465470f64b789a84badb35aebe56e41e3fc899bd04af"
+  "sha256": "cbb857fa5e272f976104465470f64b789a84badb35aebe56e41e3fc899bd04af",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-eolica-a.mp4",
+  "gh_asset": 868560281,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-tramontina-b 3 mitos sobre a faca Tramont",
