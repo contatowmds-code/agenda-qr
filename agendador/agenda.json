@@ -4367,5 +4367,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3550704.mp4",
   "gh_asset": 870674268,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1501402 Belém: a cantora Gaby Amarantos nasceu aq",
+  "arquivo": "videos/mapa-norte-1501402.mp4",
+  "legenda": "Belém: a cantora Gaby Amarantos nasceu aqui e você nem sabia #NorteNoMapa #Belém #Pará",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T21:46:00-03:00",
+  "drive_id": "13Fa097so5NJzGISRotCBQegPP-djA5Xf",
+  "tamanho": 111421751,
+  "ia": true,
+  "sha256": "ce090ebce411fa97c2f934009ad34dd35aec17063fef7b16357ea2b885cc46f0"
  }
 ]
