@@ -1670,11 +1670,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:19:49-03:00",
+  "quando": "2026-12-12T02:53:23-03:00",
   "drive_id": "1YK2EIpnf5k31Lus2wEGQTSHbgRj-JbyF",
   "tamanho": 40806024,
   "ia": true,
-  "sha256": "aee2b00292de702f1463417b82e55d87a29ec23fb2d0ab87c874d0d0823d4c01"
+  "sha256": "aee2b00292de702f1463417b82e55d87a29ec23fb2d0ab87c874d0d0823d4c01",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-fusos-b.mp4",
+  "gh_asset": 868813794,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp explica-cantareira-b Mito ou verdade: a água da torn",
