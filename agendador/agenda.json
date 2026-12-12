@@ -4158,11 +4158,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T10:00:01-03:00",
+  "quando": "2026-12-12T19:03:00-03:00",
   "drive_id": "1XQsKgNBtxsXxbzJsdpWJZMnTVkT1ttSo",
   "tamanho": 89045664,
   "ia": true,
-  "sha256": "65e74fa6797b8ca2b1e4c4f24ae657c4628a7a800e51c279aa0953fc5cd59bfa"
+  "sha256": "65e74fa6797b8ca2b1e4c4f24ae657c4628a7a800e51c279aa0953fc5cd59bfa",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103403.mp4",
+  "gh_asset": 870294275,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3137601 Antes da fama: o que a Emilly Vick fazia em ",
