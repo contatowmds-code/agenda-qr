@@ -4327,5 +4327,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103502-v2.mp4",
   "gh_asset": 870367179,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1303403 Parintins: 5 mitos e verdades sobre a cid",
+  "arquivo": "videos/mapa-norte-1303403-v2.mp4",
+  "legenda": "Parintins: 5 mitos e verdades sobre a cidade do boi #NorteNoMapa #Parintins",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T19:02:00-03:00",
+  "drive_id": "1aCOEuOHMI4w8BxjyqhIvl1Gvts1GMH8m",
+  "tamanho": 78047013,
+  "ia": true,
+  "sha256": "942ae0bfd4fb4e0750f20d35dac88db4f28691e03f44dc3317fc4be618b02f85"
  }
 ]
