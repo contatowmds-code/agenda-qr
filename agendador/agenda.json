@@ -1281,5 +1281,22 @@
   "tamanho": 36862359,
   "ia": true,
   "sha256": "7826ce17228487b7013c2fd28533d5bc83471400ff66f0218f98b4cee046a494"
+ },
+ {
+  "id": "mapa-pr explica-itaipu-a Como Itaipu transforma água em ener",
+  "arquivo": "videos/mapa-pr-explica-itaipu-a.mp4",
+  "legenda": "Como Itaipu transforma água em energia? #ParanaenseNoMapa #Itaipu #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T02:14:22-03:00",
+  "drive_id": "1hbJllRLeozROn1e-oRNQXFWDLQaqivWK",
+  "tamanho": 43017025,
+  "ia": true,
+  "sha256": "8417c3015a8b796f41e3ac4ca875534e43f84ac52f2a828e91ee5a010eb2341f"
  }
 ]
