@@ -3791,7 +3791,10 @@
   "sha256": "65e74fa6797b8ca2b1e4c4f24ae657c4628a7a800e51c279aa0953fc5cd59bfa",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103403.mp4",
   "gh_asset": 870294275,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 19:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mg 3137601 Antes da fama: o que a Emilly Vick fazia em ",
