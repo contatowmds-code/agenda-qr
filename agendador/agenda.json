@@ -4138,7 +4138,10 @@
   "sha256": "ad23e53d6fba3dffd904809560502f96142f68b70e676f5674201fb0b5b95001",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-6812002.mp4",
   "gh_asset": 870174379,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 11:16 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mt 5103403 Cuiabá: o apresentador Otaviano Costa é daqu",
