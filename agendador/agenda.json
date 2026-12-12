@@ -3725,11 +3725,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T07:27:00-03:00",
+  "quando": "2026-12-12T17:33:00-03:00",
   "drive_id": "10WVpfUtZDASiop7n8gsYEWRo1ZTjhBhY",
   "tamanho": 105750079,
   "ia": true,
-  "sha256": "0cbd3f751f4ef5878a24667d8535a349f0b926437ebc4413872adc44dd4035fe"
+  "sha256": "0cbd3f751f4ef5878a24667d8535a349f0b926437ebc4413872adc44dd4035fe",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103502.mp4",
+  "gh_asset": 870264488,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 2801207 Canindé de São Francisco (SE) nasceu de um c",
