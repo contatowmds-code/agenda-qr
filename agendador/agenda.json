@@ -1116,6 +1116,9 @@
   "drive_id": "1WYB2RemcS0C4w131Ra4FQXlM4RaagHPQ",
   "tamanho": 66752994,
   "ia": true,
-  "sha256": "25b183e2ec2d29de3b9d5f7cd497f7e32de61bad0119b3cc21e1f9f7b462c116"
+  "sha256": "25b183e2ec2d29de3b9d5f7cd497f7e32de61bad0119b3cc21e1f9f7b462c116",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-pantanal-a.mp4",
+  "gh_asset": 868623887,
+  "drive_apagado": true
  }
 ]
