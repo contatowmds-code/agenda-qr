@@ -1015,7 +1015,10 @@
   "sha256": "e53d99d04f4a108021de7eda79ec308b505471b492d76ce944dc0525e9c906b2",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-vento-a.mp4",
   "gh_asset": 868546500,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "P0Lwu177Cog"
+  }
  },
  {
   "id": "mapa-rs construtor-eolica-a Como o vento vira luz?",
