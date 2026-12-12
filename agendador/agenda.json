@@ -1442,7 +1442,10 @@
   "sha256": "4aae3bcffc0dd9e7489a522cabe069eb9adb30d277a971aecf7bf25b157fd825",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-cantareira-a.mp4",
   "gh_asset": 868813100,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-br construtor-itaipu-a Como Itaipu gera luz? De rio a t",
