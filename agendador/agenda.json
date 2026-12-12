@@ -4129,11 +4129,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T09:59:30-03:00",
+  "quando": "2026-12-12T15:53:00-03:00",
   "drive_id": "11FnakJW5LRF3-wS9Eyt33Hf-8hDbrszo",
   "tamanho": 84581179,
   "ia": true,
-  "sha256": "de84f6b073d7005454ed808b2b4d4b6ee3aa34ca6e4dee4b7ff35c18ba0ab365"
+  "sha256": "de84f6b073d7005454ed808b2b4d4b6ee3aa34ca6e4dee4b7ff35c18ba0ab365",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-7261302.mp4",
+  "gh_asset": 870199895,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 6812002 Embraer: 5 mitos sobre como o avião é feito",
