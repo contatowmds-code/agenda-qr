@@ -2001,11 +2001,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:35:00-03:00",
+  "quando": "2026-12-12T03:03:46-03:00",
   "drive_id": "1_wysP-IPi7vDFaoo1yQxK5slc2Zyjmn0",
   "tamanho": 41231294,
   "ia": true,
-  "sha256": "02fd0b942e04e00fd65ff912e0665e6b905a013a06559d507d26573f282b369e"
+  "sha256": "02fd0b942e04e00fd65ff912e0665e6b905a013a06559d507d26573f282b369e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-soja-b.mp4",
+  "gh_asset": 868846075,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp explica-cantareira-c 3 coisas que ninguém te conta s",
