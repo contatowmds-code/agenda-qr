@@ -1987,11 +1987,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:34:19-03:00",
+  "quando": "2026-12-12T03:34:43-03:00",
   "drive_id": "1yZIH-fb6fvyVr93DWNbMc523nxBkeVbM",
   "tamanho": 42293672,
   "ia": true,
-  "sha256": "32fd5025cc84e338d6188a309db92d3ee7a115b0b6fd7babaea35f0b419b748c"
+  "sha256": "32fd5025cc84e338d6188a309db92d3ee7a115b0b6fd7babaea35f0b419b748c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-pororoca-c.mp4",
+  "gh_asset": 868932249,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-pinhao-a Como o pinhão chega à mesa em SC",
