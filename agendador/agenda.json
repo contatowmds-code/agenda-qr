@@ -1931,7 +1931,10 @@
   "sha256": "da855e952f3f69c409d990a49a01035c2e36ca564eca99f7ad89d245d4d4d0d7",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-pantanal-a.mp4",
   "gh_asset": 869601753,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "VB_jwkwUlNU"
+  }
  },
  {
   "id": "mapa-mt construtor-energia-a Como a energia do rio chega na ",
