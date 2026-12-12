@@ -1141,7 +1141,10 @@
   "drive_id": "1Z2KTiSGDdbafpWokfnDEKh5X6P-6Md0-",
   "tamanho": 98151686,
   "ia": true,
-  "sha256": "b5994000d0232a937f1c2cebfcd4df12365ac090d335f559b2eacf3e91bc80bb"
+  "sha256": "b5994000d0232a937f1c2cebfcd4df12365ac090d335f559b2eacf3e91bc80bb",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-araucaria-a.mp4",
+  "gh_asset": 868643777,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-itaipu-a Como Itaipu gera energia? Do rio",
