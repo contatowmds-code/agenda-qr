@@ -3731,7 +3731,8 @@
   },
   "erros": {
    "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
-  }
+  },
+  "fb_direto_em": "2026-12-12T11:16:55+00:00"
  },
  {
   "id": "mapa-rs 4317202 Antes da fama: Xuxa em Santa Rosa, em 5 pass",
