@@ -4337,5 +4337,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1303403-v3.mp4",
   "gh_asset": 870661059,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3550704 São Sebastião: o surfista Gabriel Medina nas",
+  "arquivo": "videos/mapa-sp-3550704.mp4",
+  "legenda": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T17:27:00-03:00",
+  "drive_id": "10XTC8NdlYFTpWtwbSxH27BPyjuCJV8GE",
+  "tamanho": 71537548,
+  "ia": true,
+  "sha256": "6f355ef9a0782469002d4dfdc162c9bd7ca68d24f77109f86334b5bc7c96133d"
  }
 ]
