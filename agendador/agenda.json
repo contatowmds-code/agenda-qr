@@ -1906,5 +1906,22 @@
   "tamanho": 30164766,
   "ia": true,
   "sha256": "f267cf0a58ffcc8cb294e359e828722f98424d6f75b96177bb0fd98d7e50a648"
+ },
+ {
+  "id": "mapa-mt explica-soja-b Mito ou verdade: a soja de Mato Gross",
+  "arquivo": "videos/mapa-mt-explica-soja-b.mp4",
+  "legenda": "Mito ou verdade: a soja de Mato Grosso sai pelo mar? #MatoGrossoNoMapa #Soja #MatoGrosso",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T02:35:00-03:00",
+  "drive_id": "1_wysP-IPi7vDFaoo1yQxK5slc2Zyjmn0",
+  "tamanho": 41231294,
+  "ia": true,
+  "sha256": "02fd0b942e04e00fd65ff912e0665e6b905a013a06559d507d26573f282b369e"
  }
 ]
