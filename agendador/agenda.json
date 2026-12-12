@@ -4597,7 +4597,10 @@
   "sha256": "424e3ffafb102cf6cddc2584699f2557b73da52d209e8e5cbd616de6bd97d829",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-7812120102.mp4",
   "gh_asset": 871941402,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 20:18 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-rs 43121202 4 mitos sobre a Randon: o que é verdade?",
