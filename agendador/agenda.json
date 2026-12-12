@@ -1455,7 +1455,10 @@
   "drive_id": "1qvUV1mmJJbeMkus5u51MMCUmEcioo7VY",
   "tamanho": 44813957,
   "ia": true,
-  "sha256": "2057be10f89d8557b80e836dd873ffa01bc0403f486f2946276c535a74df3f1c"
+  "sha256": "2057be10f89d8557b80e836dd873ffa01bc0403f486f2946276c535a74df3f1c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-soja-a.mp4",
+  "gh_asset": 868761990,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte explica-pororoca-a Pororoca: por que o rio da Ama",
