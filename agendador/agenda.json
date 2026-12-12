@@ -1866,11 +1866,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:34:03-03:00",
+  "quando": "2026-12-12T03:08:52-03:00",
   "drive_id": "19T1om23_NWsBNQfSJdQGyhpk4AWi8jFS",
   "tamanho": 36272792,
   "ia": true,
-  "sha256": "719dbdbdcd4e3b455ffb7f46a98833aaff6cb632f8cf30cdc1a91f61ee7c9e9e"
+  "sha256": "719dbdbdcd4e3b455ffb7f46a98833aaff6cb632f8cf30cdc1a91f61ee7c9e9e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-churrasco-b.mp4",
+  "gh_asset": 868861076,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc explica-pinhao-c 3 segredos do pinhão que ninguém te",
