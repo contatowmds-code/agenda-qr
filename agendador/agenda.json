@@ -3936,11 +3936,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:21:00-03:00",
+  "quando": "2026-12-12T09:35:01-03:00",
   "drive_id": "1FJTInlKIVPhn912Obr2cgKsPk_CGgUiw",
   "tamanho": 76589772,
   "ia": true,
-  "sha256": "e31d14db584d15ff3149c67bab6780f16f32b8c2d3f3a9b9c59860c685e2c834"
+  "sha256": "e31d14db584d15ff3149c67bab6780f16f32b8c2d3f3a9b9c59860c685e2c834",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-gnm-marcopolo-c-121226-5m2.mp4",
+  "gh_asset": 870044861,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4106902 Curitiba: 3 mitos sobre a Kéfera, a youtuber",
