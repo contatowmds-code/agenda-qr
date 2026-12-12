@@ -3013,7 +3013,10 @@
   "sha256": "5523eeef7be073d4bad3f5ef113cf35808d77d5c8f284adcce44ea851feb0982",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121207203.mp4",
   "gh_asset": 869654575,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 08:20 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-br construtor-rios-a Rios voadores: o rio que corre no ",
