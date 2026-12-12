@@ -2286,5 +2286,22 @@
   "tamanho": 77750938,
   "ia": true,
   "sha256": "1307c21aa5433cebccc31b9d58e20f94ceb571cd1532948faa62c075b20092f8"
+ },
+ {
+  "id": "mapa-pr explica-itaipu-c 3 segredos de Itaipu que ninguém te",
+  "arquivo": "videos/mapa-pr-explica-itaipu-c.mp4",
+  "legenda": "3 segredos de Itaipu que ninguém te conta #ParanaenseNoMapa #Itaipu #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T02:53:06-03:00",
+  "drive_id": "1UJg3OHjZrDUub2G50q2hnVTI3AqkjWbL",
+  "tamanho": 52618953,
+  "ia": true,
+  "sha256": "d8a5a819ee2f27acb8f374f37e44ac716163603908b8b692fa44e0221252d751"
  }
 ]
