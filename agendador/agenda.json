@@ -2071,7 +2071,10 @@
   "sha256": "8829309556b651ec55bbaa655314bbee586296b6f45ae907234d85fbfbaeb2ab",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-queijo-pingo-c.mp4",
   "gh_asset": 868845372,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr explica-araucaria-b Pinhão é fruta? 7 mitos sobre a ",
