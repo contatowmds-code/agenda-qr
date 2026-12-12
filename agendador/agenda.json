@@ -2145,7 +2145,10 @@
   "sha256": "cd2ed129011991414d2dd006f0e5e9281d62a857a5a368936b5149ac0eed3fc5",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-minerio-a.mp4",
   "gh_asset": 869480073,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "yBSgz0cakas"
+  }
  },
  {
   "id": "mapa-mg explica-queijo-pingo-c 3 coisas que ninguém te conta",
