@@ -2791,7 +2791,10 @@
   "sha256": "d2b332f9494f97ca0b7b8fb25c004005c0bda8e63a8f7d2bf517afa06512ab52",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-saofrancisco-a.mp4",
   "gh_asset": 869137330,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mt construtor-chapada-a Como nasce uma cachoeira na Cha",
