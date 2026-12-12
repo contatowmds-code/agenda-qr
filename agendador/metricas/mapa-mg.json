@@ -1,15 +1,43 @@
 {
- "conferido": "2026-12-12T00:14:02+00:00",
+ "conferido": "2026-12-12T02:25:26+00:00",
  "reels": [
+  {
+   "id": "18458993866121310",
+   "quando": "2026-12-12T01:35:57+0000",
+   "legenda": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #CampoFlorido #MinasGerais #MineiroNoMapa",
+   "link": "https://www.instagram.com/reel/Dg1Io2gg7in/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18117845486605575",
+   "quando": "2026-12-12T00:44:14+0000",
+   "legenda": "Poços de Caldas (MG): a cidade das águas quentes #PocosdeCaldas #MinasGerais #MineiroNoMapa",
+   "link": "https://www.instagram.com/reel/Dg1CwTnsHjp/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Ipaba"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18001112910112230",
    "quando": "2026-12-11T18:27:00+0000",
    "legenda": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Buenopolis #MinasGerais #MineiroNoMapa",
    "link": "https://www.instagram.com/reel/Dg0XmE7Nss0/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Revanely 🇧🇷"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18139008473503107",
@@ -495,55 +523,29 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18634385218065384",
-   "quando": "2026-11-29T22:00:51+0000",
-   "legenda": "Pedro Teixeira: a laranja é a maior lavoura da cidade #MineiroNoMapa #PedroTeixeira #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgV2g6Chs2D/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 14,
-   "comentarios_top": [
-    "Bias fortes por favor é pertinho de Pedro Teixeira 3 km",
-    "Pq vc n faz ipaba mano",
-    "Santa Juliana",
-    "Ipaba Minas gerais",
-    "Ooo vontade de ver minha cidadezinha Felixlândia",
-    "Caldas MG, por favor, essa cidade sempre é esquecida",
-    "Elói Mendes",
-    "Paraopeba Kd !?"
-   ],
-   "comentarios_lidos": 12,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18121458239287390",
-   "quando": "2026-11-29T17:18:48+0000",
-   "legenda": "Itabira: terra de Drummond e das primeiras minas da Vale #MineiroNoMapa #Itabira #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgVWHF4R-Jq/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 15,
-   "comentarios_top": [
-    "Campo do meio",
-    "Ta mas KD Cristiano Otoni",
-    "Pfvr",
-    "São Joaquim de Bicas",
-    "São Joaquim de Bicas",
-    "São Joaquim de Bicas",
-    "São João del rei",
-    "Pelo amor de Deus"
-   ],
-   "comentarios_lidos": 15,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #Shorts",
+   "quando": "2026-12-12T01:38:21Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/iWylG1-3RZE"
+  },
+  {
+   "titulo": "Poços de Caldas (MG): a cidade das águas quentes #Shorts",
+   "quando": "2026-12-12T00:45:41Z",
+   "views": 23,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mEeBB4-RcDE"
+  },
+  {
    "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Shorts",
    "quando": "2026-12-11T18:29:09Z",
-   "views": 98,
+   "views": 102,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/wa6B4MujyPc"
@@ -551,7 +553,7 @@
   {
    "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
    "quando": "2026-12-11T17:18:09Z",
-   "views": 128,
+   "views": 183,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/dmXYoTDlm_Q"
@@ -559,7 +561,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
    "quando": "2026-12-11T15:03:09Z",
-   "views": 168,
+   "views": 185,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/a7vfTpL2NkI"
@@ -567,15 +569,15 @@
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 449,
-   "curtidas": 5,
+   "views": 518,
+   "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/WyhXO9z_Eng"
   },
   {
    "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Shorts",
    "quando": "2026-12-11T11:45:17Z",
-   "views": 53,
+   "views": 59,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1yXXuVH1mCI"
@@ -583,15 +585,15 @@
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
    "quando": "2026-12-11T09:49:01Z",
-   "views": 141,
+   "views": 142,
    "curtidas": 2,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/fcf7-u2SvvM"
   },
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 223,
+   "views": 227,
    "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/R-HG45qPeG8"
@@ -607,7 +609,7 @@
   {
    "titulo": "Montes Claros (MG): a cidade nascida de um arraial de formigas #Shorts",
    "quando": "2026-12-05T21:31:14Z",
-   "views": 764,
+   "views": 768,
    "curtidas": 23,
    "comentarios": 4,
    "link": "https://youtu.be/AGKHRm68frQ"
@@ -623,7 +625,7 @@
   {
    "titulo": "Belo Oriente (MG): a fábrica que fez a cidade crescer #Shorts",
    "quando": "2026-12-05T15:02:03Z",
-   "views": 394,
+   "views": 396,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/MiIlSYULElo"
@@ -655,7 +657,7 @@
   {
    "titulo": "São Joaquim de Bicas (MG): mulheres armadas defenderam uma pedra #Shorts",
    "quando": "2026-12-05T02:10:31Z",
-   "views": 351,
+   "views": 353,
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/YKX4ZuPTzxI"
@@ -703,7 +705,7 @@
   {
    "titulo": "Muriaé (MG): o polo de saúde da Zona da Mata tem o maior complexo oncológico de Minas #Shorts",
    "quando": "2026-12-04T19:11:20Z",
-   "views": 299,
+   "views": 303,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/h901jPeuBQE"
@@ -843,25 +845,23 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2-ZzlK-3Qso"
-  },
-  {
-   "titulo": "Pedro Teixeira: a laranja é a maior lavoura da cidade #Shorts",
-   "quando": "2026-11-29T21:59:09Z",
-   "views": 1061,
-   "curtidas": 17,
-   "comentarios": 10,
-   "link": "https://youtu.be/WnXMlKf9OfY"
-  },
-  {
-   "titulo": "Itabira: terra de Drummond e das primeiras minas da Vale #Shorts",
-   "quando": "2026-11-29T17:15:31Z",
-   "views": 15,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/HQc_mJcyoXM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #CampoFlorido #MinasGerais #MineiroNoMapa",
+   "quando": "2026-12-12T01:36:03+0000",
+   "views": 2,
+   "segundos": 158,
+   "link": "https://www.facebook.com/reel/2380918615997598/"
+  },
+  {
+   "titulo": "Poços de Caldas (MG): a cidade das águas quentes #PocosdeCaldas #MinasGerais #MineiroNoMapa",
+   "quando": "2026-12-12T00:44:21+0000",
+   "views": 0,
+   "segundos": 158,
+   "link": "https://www.facebook.com/reel/2235257434012177/"
+  },
   {
    "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Buenopolis #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-11T18:29:46+0000",
@@ -1127,20 +1127,6 @@
    "views": 1,
    "segundos": 205,
    "link": "https://www.facebook.com/reel/1855746489276481/"
-  },
-  {
-   "titulo": "Queluzito: a tangerina vale quase tanto quanto a soja #MineiroNoMapa #Queluzito #MinasGerais",
-   "quando": "2026-11-28T22:01:01+0000",
-   "views": 4,
-   "segundos": 123,
-   "link": "https://www.facebook.com/reel/1918030689196658/"
-  },
-  {
-   "titulo": "Barbacena: proposta como capital em 1822 e colhe morango #MineiroNoMapa #Barbacena #MinasGerais",
-   "quando": "2026-11-28T15:11:21+0000",
-   "views": 1,
-   "segundos": 202,
-   "link": "https://www.facebook.com/reel/1203529458768590/"
   }
  ],
  "pagina": {
@@ -1150,7 +1136,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3007,
-  "media_count": 83
+  "followers_count": 3010,
+  "media_count": 85
  }
 }

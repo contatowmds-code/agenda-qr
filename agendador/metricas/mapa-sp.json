@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-12T00:14:02+00:00",
+ "conferido": "2026-12-12T02:25:26+00:00",
  "reels": [
+  {
+   "id": "17902887786396588",
+   "quando": "2026-12-12T01:46:50+0000",
+   "legenda": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município em 1993 #PaulistaNoMapa #SantaC",
+   "link": "https://www.instagram.com/reel/Dg1J6jVqPc0/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18118674415845574",
    "quando": "2026-12-11T20:39:07+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg0mrJ0Bwwf/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18067924868670406",
@@ -437,22 +446,21 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "17957422725324526",
-   "quando": "2026-11-29T06:58:04+0000",
-   "legenda": "Aspásia nasceu numa fazenda e tem a laranja como rainha da lavoura #PaulistaNoMapa #Aspásia #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgUPK1CvXDG/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município e #Shorts",
+   "quando": "2026-12-12T01:48:27Z",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/EGZsAJpyCbo"
+  },
+  {
    "titulo": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #Shorts",
    "quando": "2026-12-11T20:40:35Z",
-   "views": 4,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/BAdXco1ZR7U"
@@ -460,15 +468,15 @@
   {
    "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópol #Shorts",
    "quando": "2026-12-11T19:31:10Z",
-   "views": 4,
+   "views": 10,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/s496bK3zPxQ"
   },
   {
    "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte corren #Shorts",
    "quando": "2026-12-11T17:35:26Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/IyMVsbrAw6A"
@@ -476,7 +484,7 @@
   {
    "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #Shorts",
    "quando": "2026-12-11T15:17:17Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/jegxDxEi01E"
@@ -484,7 +492,7 @@
   {
    "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório d #Shorts",
    "quando": "2026-12-11T13:31:23Z",
-   "views": 20,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TSG5Fh9lPzU"
@@ -492,7 +500,7 @@
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
    "quando": "2026-12-11T12:59:50Z",
-   "views": 1418,
+   "views": 1477,
    "curtidas": 41,
    "comentarios": 3,
    "link": "https://youtu.be/BqKDZkQc7oc"
@@ -500,15 +508,15 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 655,
-   "curtidas": 24,
+   "views": 693,
+   "curtidas": 27,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
   },
   {
    "titulo": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #Shorts",
    "quando": "2026-12-11T00:52:06Z",
-   "views": 245,
+   "views": 256,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/QrPfnhax9i8"
@@ -516,7 +524,7 @@
   {
    "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #Shorts",
    "quando": "2026-12-10T18:47:55Z",
-   "views": 368,
+   "views": 372,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/PilCH5P82_M"
@@ -532,7 +540,7 @@
   {
    "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Shorts",
    "quando": "2026-12-05T13:50:51Z",
-   "views": 53,
+   "views": 54,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/JJIH6oMioVM"
@@ -540,7 +548,7 @@
   {
    "titulo": "Holambra (SP): o nome dela esconde três países! #Shorts",
    "quando": "2026-12-05T13:50:23Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/UtgzGM7Osy8"
@@ -548,7 +556,7 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #Shorts",
    "quando": "2026-12-05T13:48:47Z",
-   "views": 841,
+   "views": 843,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/sVIhqZqLTPo"
@@ -556,7 +564,7 @@
   {
    "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #Shorts",
    "quando": "2026-12-05T01:00:24Z",
-   "views": 579,
+   "views": 580,
    "curtidas": 8,
    "comentarios": 5,
    "link": "https://youtu.be/xRWekClYMWM"
@@ -564,7 +572,7 @@
   {
    "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #Shorts",
    "quando": "2026-12-05T00:25:25Z",
-   "views": 627,
+   "views": 628,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Ui5wEhq4l7c"
@@ -588,7 +596,7 @@
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 62,
+   "views": 65,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -604,7 +612,7 @@
   {
    "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #Shorts",
    "quando": "2026-12-04T13:05:59Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/nkh6QkArSVg"
@@ -676,7 +684,7 @@
   {
    "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
    "quando": "2026-12-03T15:57:21Z",
-   "views": 139,
+   "views": 145,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/Cp-Cnh90H-k"
@@ -700,7 +708,7 @@
   {
    "titulo": "São João de Iracema: de parada de boiadeiro a cidade da cana-de-açúcar #Shorts",
    "quando": "2026-12-03T12:53:28Z",
-   "views": 205,
+   "views": 206,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/4AOKW_YIwLg"
@@ -760,17 +768,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/s9hpE-pjJ1M"
-  },
-  {
-   "titulo": "Aspásia nasceu numa fazenda e tem a laranja como rainha da lavoura #Shorts",
-   "quando": "2026-11-29T06:55:36Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/BoCTPoCRCcE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município em 1993 #PaulistaNoMapa #SantaC",
+   "quando": "2026-12-12T01:48:50+0000",
+   "views": 0,
+   "segundos": 130,
+   "link": "https://www.facebook.com/reel/3404096223133742/"
+  },
   {
    "titulo": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #PaulistaNoMapa #Gália #SãoPaulo",
    "quando": "2026-12-11T20:40:13+0000",
@@ -781,7 +788,7 @@
   {
    "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópolis #PaulistaNoMapa #TupiPaulis",
    "quando": "2026-12-11T19:31:26+0000",
-   "views": 215,
+   "views": 218,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1465781255640310/"
   },
@@ -802,14 +809,14 @@
   {
    "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório do país #PaulistaNoMapa #SãoJos",
    "quando": "2026-12-11T13:51:22+0000",
-   "views": 200,
+   "views": 202,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/4199652356995076/"
   },
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #PaulistaNoMapa #SãoPaulo #Brasil",
    "quando": "2026-12-11T13:21:47+0000",
-   "views": 194,
+   "views": 201,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/2367073410800685/"
   },
@@ -1043,13 +1050,6 @@
    "views": 3,
    "segundos": 201,
    "link": "https://www.facebook.com/reel/1205018678753944/"
-  },
-  {
-   "titulo": "São Vicente: a primeira vila do Brasil tem ponte pênsil e fonte histórica #PaulistaNoMapa #SãoVicente #SãoPaulo",
-   "quando": "2026-11-28T18:31:15+0000",
-   "views": 0,
-   "segundos": 206,
-   "link": "https://www.facebook.com/reel/1606905264455234/"
   }
  ],
  "pagina": {
@@ -1059,7 +1059,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 155,
-  "media_count": 79
+  "followers_count": 156,
+  "media_count": 80
  }
 }

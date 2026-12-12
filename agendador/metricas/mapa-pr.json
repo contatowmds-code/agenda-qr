@@ -1,15 +1,44 @@
 {
- "conferido": "2026-12-12T00:14:02+00:00",
+ "conferido": "2026-12-12T02:25:26+00:00",
  "reels": [
+  {
+   "id": "18109407650629672",
+   "quando": "2026-12-12T01:55:39+0000",
+   "legenda": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #ParanaenseNoMapa #Cambira #Paraná",
+   "link": "https://www.instagram.com/reel/Dg1K7UGTeAW/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Roncador"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "17971903257212985",
+   "quando": "2026-12-12T00:58:43+0000",
+   "legenda": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
+   "link": "https://www.instagram.com/reel/Dg1Ea0PhFf-/",
+   "tipo": "REELS",
+   "curtidas": 21,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Carlópolis",
+    "Eu sou de uniao"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17915159322665342",
    "quando": "2026-12-11T23:59:55+0000",
    "legenda": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
    "link": "https://www.instagram.com/reel/Dg09tVTi1I3/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18181326595443402",
@@ -79,7 +108,7 @@
    "legenda": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "link": "https://www.instagram.com/reel/DgzdVI0CRmx/",
    "tipo": "REELS",
-   "curtidas": 43,
+   "curtidas": 47,
    "comentarios": 7,
    "comentarios_top": [
     "Maria helena prfvr",
@@ -186,12 +215,7 @@
    "link": "https://www.instagram.com/reel/DgizBj2hdOC/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz Moreira Sales"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18157730089529451",
@@ -229,7 +253,7 @@
    "legenda": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #CampoMourão #Paraná #História",
    "link": "https://www.instagram.com/reel/DghdHNPBnDY/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 11,
    "comentarios": 2,
    "comentarios_top": [
     "Eu sou moroense",
@@ -392,7 +416,7 @@
    "legenda": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Umuarama #Paraná #história",
    "link": "https://www.instagram.com/reel/DgfubRrhrZP/",
    "tipo": "REELS",
-   "curtidas": 45,
+   "curtidas": 46,
    "comentarios": 16,
    "comentarios_top": [
     "Paranavai",
@@ -474,54 +498,45 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 1
-  },
-  {
-   "id": "18131548351868553",
-   "quando": "2026-11-29T08:44:21+0000",
-   "legenda": "Irati: a cidade nasceu da fuga da guerra! #ParanaenseNoMapa #Irati #Paraná",
-   "link": "https://www.instagram.com/reel/DgUbVUoqc-5/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18044376971839086",
-   "quando": "2026-11-29T02:41:04+0000",
-   "legenda": "Inajá tem nome de palmeira! #ParanaenseNoMapa #Inajá #Paraná",
-   "link": "https://www.instagram.com/reel/DgTx0--Bsyf/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Santa cruz de monte castelo",
-    "Santa cuz de monte castelo",
-    "Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Paraná Arapongas Par"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
-   "quando": "2026-12-12T00:01:40Z",
+   "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
+   "quando": "2026-12-12T01:56:58Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/CjJGgqmc-2k"
+  },
+  {
+   "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
+   "quando": "2026-12-12T01:00:18Z",
+   "views": 23,
+   "curtidas": 3,
+   "comentarios": 1,
+   "link": "https://youtu.be/w2HzbEbhidw"
+  },
+  {
+   "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
+   "quando": "2026-12-12T00:01:40Z",
+   "views": 44,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/GSK-mK1P7Sg"
   },
   {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
    "quando": "2026-12-11T21:36:42Z",
-   "views": 31,
-   "curtidas": 1,
+   "views": 48,
+   "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WaPD3UwgXrw"
   },
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
    "quando": "2026-12-11T20:51:58Z",
-   "views": 27,
+   "views": 50,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Q-dzFN_1X-4"
@@ -529,15 +544,15 @@
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #Shorts",
    "quando": "2026-12-11T18:36:50Z",
-   "views": 14,
-   "curtidas": 0,
+   "views": 40,
+   "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/-k-T_FspXOs"
   },
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 46,
+   "views": 59,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/id2Wkot5fxQ"
@@ -545,7 +560,7 @@
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
    "quando": "2026-12-11T09:54:33Z",
-   "views": 49,
+   "views": 57,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/jQm_zMAwlJg"
@@ -553,7 +568,7 @@
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #Shorts",
    "quando": "2026-12-11T01:58:11Z",
-   "views": 148,
+   "views": 185,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/MhJ8SQq3aOw"
@@ -561,7 +576,7 @@
   {
    "titulo": "Barbosa Ferraz, Paraná: a cidade do bicho-da-seda e do mel! #Shorts",
    "quando": "2026-12-05T11:01:49Z",
-   "views": 319,
+   "views": 324,
    "curtidas": 5,
    "comentarios": 11,
    "link": "https://youtu.be/ko9_mRLwCac"
@@ -569,7 +584,7 @@
   {
    "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do Paraná, só 1316 moradores! #Shorts",
    "quando": "2026-12-05T09:40:01Z",
-   "views": 616,
+   "views": 623,
    "curtidas": 17,
    "comentarios": 3,
    "link": "https://youtu.be/_tUosNY5lAw"
@@ -577,7 +592,7 @@
   {
    "titulo": "Andirá, Paraná: o nome da cidade quer dizer morcego! #Shorts",
    "quando": "2026-12-05T01:30:49Z",
-   "views": 655,
+   "views": 665,
    "curtidas": 11,
    "comentarios": 10,
    "link": "https://youtu.be/rQBBAVPXTmk"
@@ -585,7 +600,7 @@
   {
    "titulo": "Ponta Grossa (PR): nasceu onde um casal de pombos pousou! #Shorts",
    "quando": "2026-12-05T00:56:44Z",
-   "views": 194,
+   "views": 196,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/b27DzviGnDk"
@@ -593,7 +608,7 @@
   {
    "titulo": "Porto Barreiro (PR): o nome junta o barro e o porto de dois lugares #Shorts",
    "quando": "2026-12-05T00:12:16Z",
-   "views": 208,
+   "views": 213,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/IjKbCgm5Ai0"
@@ -601,7 +616,7 @@
   {
    "titulo": "Andirá (PR): a cidade trocou de nome porque já existia outra igual #Shorts",
    "quando": "2026-12-04T22:37:02Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gOfWxyxJA0w"
@@ -609,7 +624,7 @@
   {
    "titulo": "Ventania (PR): o nome vem de um tufão que devastou a região #Shorts",
    "quando": "2026-12-04T20:50:10Z",
-   "views": 51,
+   "views": 58,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/tqusRJDJ0wQ"
@@ -625,7 +640,7 @@
   {
    "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #Shorts",
    "quando": "2026-12-04T10:06:49Z",
-   "views": 132,
+   "views": 133,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1bemy687NTc"
@@ -641,7 +656,7 @@
   {
    "titulo": "Campina Grande do Sul (PR): aqui fica o ponto mais alto do Sul do Brasil, com 1.877 m #Shorts",
    "quando": "2026-12-04T09:26:42Z",
-   "views": 776,
+   "views": 782,
    "curtidas": 18,
    "comentarios": 5,
    "link": "https://youtu.be/ofdq1XLrdlI"
@@ -649,7 +664,7 @@
   {
    "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #Shorts",
    "quando": "2026-12-04T09:10:02Z",
-   "views": 159,
+   "views": 165,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/9wyj3Uj0v94"
@@ -665,7 +680,7 @@
   {
    "titulo": "Barra do Jacaré (PR): quase 3 milhões de galináceos em 116 km² #Shorts",
    "quando": "2026-12-04T03:06:18Z",
-   "views": 117,
+   "views": 125,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/TCoC_zCyGVE"
@@ -673,7 +688,7 @@
   {
    "titulo": "Palmas (PR): o primeiro parque eólico do Sul do Brasil começou a girar em 1999 #Shorts",
    "quando": "2026-12-04T02:16:03Z",
-   "views": 63,
+   "views": 69,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/AnLq0W3-JTU"
@@ -681,7 +696,7 @@
   {
    "titulo": "Manfrinópolis (PR): a cidade nasceu de um cantil de cachaça esquecido #Shorts",
    "quando": "2026-12-04T01:38:04Z",
-   "views": 58,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vvlOGUPAzMk"
@@ -689,7 +704,7 @@
   {
    "titulo": "Prudentópolis (PR): uma cachoeira de 196 metros, a maior do Sul do Brasil #Shorts",
    "quando": "2026-12-04T00:57:44Z",
-   "views": 526,
+   "views": 542,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/V0YtGSGEyVE"
@@ -697,7 +712,7 @@
   {
    "titulo": "Pinhal de São Bento (PR): povo que trocava tudo sem dinheiro virou cidade em 1990 #Shorts",
    "quando": "2026-12-04T00:16:29Z",
-   "views": 40,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-u07sAqGTdQ"
@@ -705,7 +720,7 @@
   {
    "titulo": "Ponta Grossa (PR): dois pombos escolheram onde a cidade nasceu, diz a lenda do IBGE #Shorts",
    "quando": "2026-12-03T23:35:56Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/JILsJ2WehaI"
@@ -713,7 +728,7 @@
   {
    "titulo": "Medianeira (PR): 19 milhões de litros de leite por ano #Shorts",
    "quando": "2026-12-03T21:44:00Z",
-   "views": 42,
+   "views": 48,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uJD5mBrGAWI"
@@ -721,7 +736,7 @@
   {
    "titulo": "São Pedro do Paraná (PR): 52% das lavouras são de cana-de-açúcar #Shorts",
    "quando": "2026-12-03T21:02:19Z",
-   "views": 36,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/oMOtBjgf658"
@@ -729,7 +744,7 @@
   {
    "titulo": "Campo Mourão (PR): quase 2 milhões de galináceos e um governador no nome #Shorts",
    "quando": "2026-12-03T20:25:04Z",
-   "views": 52,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TM4A2lfB328"
@@ -737,7 +752,7 @@
   {
    "titulo": "Ariranha do Ivaí (PR): 885 quilos de casulos de bicho-da-seda #Shorts",
    "quando": "2026-12-03T19:52:44Z",
-   "views": 47,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZlMBiGetqLw"
@@ -745,7 +760,7 @@
   {
    "titulo": "Cambé (PR): nasceu Nova Danzig em 1932 e a guerra trocou o nome #Shorts",
    "quando": "2026-12-03T19:10:57Z",
-   "views": 63,
+   "views": 67,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h2Y5fIYwDk8"
@@ -753,7 +768,7 @@
   {
    "titulo": "Iguatu (PR): 440 mil galinhas e frangos numa cidade pequena #Shorts",
    "quando": "2026-12-03T18:33:49Z",
-   "views": 63,
+   "views": 67,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NWVMJAd7c2I"
@@ -761,7 +776,7 @@
   {
    "titulo": "Umuarama (PR): nome inventado em 1927 pra colônia de férias #Shorts",
    "quando": "2026-12-03T18:00:43Z",
-   "views": 294,
+   "views": 300,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/JtvCW2pPDJ4"
@@ -777,7 +792,7 @@
   {
    "titulo": "Flórida (PR): nasceu da luta de 2 famílias na mata em 1948 #Shorts",
    "quando": "2026-12-03T16:40:29Z",
-   "views": 39,
+   "views": 47,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8a9iFnYtXnY"
@@ -785,7 +800,7 @@
   {
    "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #Shorts",
    "quando": "2026-12-03T16:02:36Z",
-   "views": 186,
+   "views": 191,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/GipQNO4JP8s"
@@ -793,7 +808,7 @@
   {
    "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #Shorts",
    "quando": "2026-12-03T11:44:06Z",
-   "views": 135,
+   "views": 139,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ruC7eITtEdQ"
@@ -801,40 +816,38 @@
   {
    "titulo": "Marechal Cândido Rondon: uma cidade típica germânica! #Shorts",
    "quando": "2026-11-29T20:09:35Z",
-   "views": 17,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QQk2L-qVafM"
-  },
-  {
-   "titulo": "Rancho Alegre D'Oeste: ranchos alegres e causos de onça! #Shorts",
-   "quando": "2026-11-29T13:50:17Z",
-   "views": 71,
-   "curtidas": 5,
-   "comentarios": 1,
-   "link": "https://youtu.be/zL6ctmFIYVc"
-  },
-  {
-   "titulo": "Irati: a cidade nasceu da fuga da guerra! #Shorts",
-   "quando": "2026-11-29T08:42:27Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/suFLBnfT6rY"
   }
  ],
  "facebook": [
   {
+   "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #ParanaenseNoMapa #Cambira #Paraná",
+   "quando": "2026-12-12T01:55:44+0000",
+   "views": 0,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/2306762316537131/"
+  },
+  {
+   "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
+   "quando": "2026-12-12T00:58:49+0000",
+   "views": 1,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1800585744338711/"
+  },
+  {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
    "quando": "2026-12-12T00:00:00+0000",
-   "views": 0,
+   "views": 136,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1707316224373657/"
   },
   {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
    "quando": "2026-12-11T21:39:16+0000",
-   "views": 181,
+   "views": 185,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1134442606127512/"
   },
@@ -848,14 +861,14 @@
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #ParanaenseNoMapa #Guapirama #Paraná",
    "quando": "2026-12-11T18:39:28+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1027907516411798/"
   },
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #ParanaenseNoMapa #SantoAntôniodoParaíso",
    "quando": "2026-12-11T12:57:03+0000",
-   "views": 84,
+   "views": 86,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1809589430338830/"
   },
@@ -869,7 +882,7 @@
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
    "quando": "2026-12-11T02:00:35+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/2441538253321450/"
   },
@@ -1089,30 +1102,16 @@
    "views": 2,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/1252601427729465/"
-  },
-  {
-   "titulo": "Irati: a cidade nasceu da fuga da guerra! #ParanaenseNoMapa #Irati #Paraná",
-   "quando": "2026-11-29T08:45:03+0000",
-   "views": 3,
-   "segundos": 192,
-   "link": "https://www.facebook.com/reel/1174884945070657/"
-  },
-  {
-   "titulo": "Inajá tem nome de palmeira! #ParanaenseNoMapa #Inajá #Paraná",
-   "quando": "2026-11-29T02:42:45+0000",
-   "views": 2,
-   "segundos": 120,
-   "link": "https://www.facebook.com/reel/2181242262784059/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 21,
-  "fan_count": 21
+  "followers_count": 22,
+  "fan_count": 22
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 184,
-  "media_count": 91
+  "followers_count": 190,
+  "media_count": 93
  }
 }

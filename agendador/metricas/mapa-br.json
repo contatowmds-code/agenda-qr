@@ -1,15 +1,43 @@
 {
- "conferido": "2026-12-12T00:14:02+00:00",
+ "conferido": "2026-12-12T02:25:26+00:00",
  "reels": [
+  {
+   "id": "18057798140815802",
+   "quando": "2026-12-12T01:31:07+0000",
+   "legenda": "Urupá (RO): o café conilon vale 61% da lavoura #BrasilNoMapa #Urupá #Rondônia",
+   "link": "https://www.instagram.com/reel/Dg1IIAshGIa/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18362196856216994",
+   "quando": "2026-12-12T00:39:50+0000",
+   "legenda": "Dourados (MS): a lavoura passa de 2 bilhões de reais #BrasilNoMapa #Dourados #MatoGrossoDoSul",
+   "link": "https://www.instagram.com/reel/Dg1CRZXB7A7/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Anápolis Goiás"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18059967404663646",
    "quando": "2026-12-11T23:55:32+0000",
    "legenda": "André da Rocha é a menor cidade do RS #BrasilNoMapa #AndréDaRocha #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dg09MF1RcbV/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Itaperuçu"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18109690490564413",
@@ -82,7 +110,7 @@
    "legenda": "Macuco (RJ): o município com menos gente do estado #BrasilNoMapa #Macuco #RiodeJaneiro",
    "link": "https://www.instagram.com/reel/DgyYNxhh72-/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 1,
    "comentarios_top": [
     "Parauapebas - pará"
@@ -457,27 +485,25 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "17968787586034545",
-   "quando": "2026-12-03T11:54:19+0000",
-   "legenda": "Engenho Velho: a pequena cidade gaúcha onde mais da metade é terra indígena #BrasilNoMapa #EngenhoVelho #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgfEStMBhzB/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18139915024638646",
-   "quando": "2026-11-29T22:22:36+0000",
-   "legenda": "São Luís: a única capital fundada por franceses e a Jamaica brasileira #BrasilNoMapa #SãoLuís #Maranhão",
-   "link": "https://www.instagram.com/reel/DgV49zDRMXm/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #Shorts",
+   "quando": "2026-12-12T01:28:19Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/VxSiCo1ulI4"
+  },
+  {
+   "titulo": "Dourados (MS): a lavoura passa de 2 bilhões de reais #Shorts",
+   "quando": "2026-12-12T00:37:19Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ICexIX_kRCQ"
+  },
   {
    "titulo": "André da Rocha é a menor cidade do RS #Shorts",
    "quando": "2026-12-11T23:52:54Z",
@@ -505,7 +531,7 @@
   {
    "titulo": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #Shorts",
    "quando": "2026-12-11T10:06:58Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qwjrpc9Chc8"
@@ -545,7 +571,7 @@
   {
    "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #Shorts",
    "quando": "2026-12-10T21:51:50Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PHbjjNoDvh4"
@@ -569,7 +595,7 @@
   {
    "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #Shorts",
    "quando": "2026-12-05T13:50:00Z",
-   "views": 27,
+   "views": 28,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/dnGP1rDdgRU"
@@ -617,7 +643,7 @@
   {
    "titulo": "Bonfinópolis (GO): a cidade que já se chamou só 36 #Shorts",
    "quando": "2026-12-05T13:46:09Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hDNJUyTxbyE"
@@ -625,7 +651,7 @@
   {
    "titulo": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #Shorts",
    "quando": "2026-12-05T13:45:13Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5njUs1536Co"
@@ -681,7 +707,7 @@
   {
    "titulo": "Nova Iguaçu (RJ): a cidade com 24 mil hectares de Mata Atlântica #Shorts",
    "quando": "2026-12-04T13:02:59Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/DFkuVnFVfn8"
@@ -781,25 +807,23 @@
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/cyg6DXI7r4M"
-  },
-  {
-   "titulo": "Engenho Velho: a pequena cidade gaúcha onde mais da metade é terra indígena #Shorts",
-   "quando": "2026-12-03T11:52:32Z",
-   "views": 8,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/ZpLIQ9jdxNI"
-  },
-  {
-   "titulo": "São Luís: a única capital fundada por franceses e a Jamaica brasileira #Shorts",
-   "quando": "2026-11-29T22:20:18Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/FwKsZpRZwQo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #BrasilNoMapa #Urupá #Rondônia",
+   "quando": "2026-12-12T01:57:14+0000",
+   "views": 0,
+   "segundos": 139,
+   "link": "https://www.facebook.com/reel/1458964413056566/"
+  },
+  {
+   "titulo": "Dourados (MS): a lavoura passa de 2 bilhões de reais #BrasilNoMapa #Dourados #MatoGrossoDoSul",
+   "quando": "2026-12-12T01:00:45+0000",
+   "views": 2,
+   "segundos": 127,
+   "link": "https://www.facebook.com/reel/1477788263729138/"
+  },
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil nasceu num colégio de padres #BrasilNoMapa #SãoPaulo #SãoPaulo",
    "quando": "2026-12-11T15:47:02+0000",
@@ -1065,20 +1089,6 @@
    "views": 0,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/2233928677336042/"
-  },
-  {
-   "titulo": "Goiânia: a capital planejada com 22 prédios Art Déco tombados #BrasilNoMapa #Goiânia #Goiás",
-   "quando": "2026-11-28T16:38:59+0000",
-   "views": 0,
-   "segundos": 196,
-   "link": "https://www.facebook.com/reel/1444317401196410/"
-  },
-  {
-   "titulo": "Araguainha: a cidade que vive dentro de uma cratera de meteoro #BrasilNoMapa #Araguainha #MatoGrosso",
-   "quando": "2026-11-28T13:32:56+0000",
-   "views": 0,
-   "segundos": 118,
-   "link": "https://www.facebook.com/reel/1826614915247234/"
   }
  ],
  "pagina": {
@@ -1088,7 +1098,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 94,
-  "media_count": 71
+  "followers_count": 96,
+  "media_count": 73
  }
 }
