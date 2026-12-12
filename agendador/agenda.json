@@ -4241,7 +4241,10 @@
   "sha256": "47f544cb606626abf69397328e0fed55a90caf577385871f478ef39543636943",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-7261303.mp4",
   "gh_asset": 870188586,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 13:42 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mt 5103403 Cuiabá: antes da fama, os 5 passos de Otavia",
