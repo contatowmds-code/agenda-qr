@@ -2551,7 +2551,10 @@
   "sha256": "9160b2d4eb13ecab7af6888e3f238739ead95fd9771520e1265ed9c9523ac4b7",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-geada-a.mp4",
   "gh_asset": 870340259,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"Quota exceeded for quota metric 'Video Uploads' and limit 'Video Uploads per day' of service 'youtube.googleapis.com' for consumer 'project_number:23695398237'.\",\n    \"errors\": [\n      {\n        \"message\": \"Quota exceeded for quota metric 'Vid"
+  }
  },
  {
   "id": "mapa-norte 1303403 Como Parintins foi construída: da ilha ri",
