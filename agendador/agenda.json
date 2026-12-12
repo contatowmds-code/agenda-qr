@@ -2805,11 +2805,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:34:35-03:00",
+  "quando": "2026-12-12T13:47:00-03:00",
   "drive_id": "12Vz-GVVImSZzc7xkhXbUx5yZD16I3VM7",
   "tamanho": 86887467,
   "ia": true,
-  "sha256": "40630838dea359dd762e604565524978cdf1130d4ae9e785e98af70b8313c2e7"
+  "sha256": "40630838dea359dd762e604565524978cdf1130d4ae9e785e98af70b8313c2e7",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-ponte-estaiada-a.mp4",
+  "gh_asset": 870325165,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3555406 Ubatuba antes das praias: aldeia, Anchieta e",
