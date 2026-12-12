@@ -1453,7 +1453,10 @@
   "sha256": "fe2b8400371d0aaf7635a1c27fc7415573318efff98cdd5205fd39fd3b3fb9e2",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-itaipu-a.mp4",
   "gh_asset": 868804184,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mt explica-soja-a Se você já comeu frango, talvez a soj",
