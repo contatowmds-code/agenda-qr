@@ -2853,11 +2853,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:34:50-03:00",
+  "quando": "2026-12-12T15:36:00-03:00",
   "drive_id": "1qdfeJ3VWqZ6gocprdy8Ec9f5MwVfRiSY",
   "tamanho": 68693743,
   "ia": true,
-  "sha256": "9160b2d4eb13ecab7af6888e3f238739ead95fd9771520e1265ed9c9523ac4b7"
+  "sha256": "9160b2d4eb13ecab7af6888e3f238739ead95fd9771520e1265ed9c9523ac4b7",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-geada-a.mp4",
+  "gh_asset": 870340259,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1303403 Como Parintins foi construída: da ilha ri",
