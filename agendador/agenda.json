@@ -3155,7 +3155,10 @@
   "sha256": "a43c3880711d23ab9cd85902cf55082f4a1bff9b999a68e21bac7a88019ab18b",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-soja-a.mp4",
   "gh_asset": 869136739,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 04:48 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sc construtor-queijo-a Como se faz queijo serrano em SC",
