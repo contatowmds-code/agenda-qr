@@ -1170,7 +1170,10 @@
   "sha256": "e264632d58bc44d49d46ac01386ee0c80d436f37b70e0f2aede95c3446637680",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-itaipu-a.mp4",
   "gh_asset": 868644635,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "9EYpCCG0z5I"
+  }
  },
  {
   "id": "mapa-mg construtor-queijo-canastra-a Como é feito o queijo m",
