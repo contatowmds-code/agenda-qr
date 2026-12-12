@@ -2522,11 +2522,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:51:47-03:00",
+  "quando": "2026-12-12T04:35:49-03:00",
   "drive_id": "1UT49u3UzHFtypTruoScg-bfczUT-JXYn",
   "tamanho": 77750938,
   "ia": true,
-  "sha256": "1307c21aa5433cebccc31b9d58e20f94ceb571cd1532948faa62c075b20092f8"
+  "sha256": "1307c21aa5433cebccc31b9d58e20f94ceb571cd1532948faa62c075b20092f8",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121205461.mp4",
+  "gh_asset": 869108059,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr explica-itaipu-c 3 segredos de Itaipu que ninguém te",
