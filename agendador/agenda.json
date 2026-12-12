@@ -3063,11 +3063,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T04:36:13-03:00",
+  "quando": "2026-12-12T08:20:32-03:00",
   "drive_id": "1FZ7xWQScXX6IWFr2TosaOwDm_CxM3Jr6",
   "tamanho": 62418598,
   "ia": true,
-  "sha256": "f786b887cd7953d1c591c2d12fb99e5a8edee753b5c56195e656bde3deef30e6"
+  "sha256": "f786b887cd7953d1c591c2d12fb99e5a8edee753b5c56195e656bde3deef30e6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-castanha-a.mp4",
+  "gh_asset": 869790604,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 78121206203 A viagem do grão na Coamo: 6 passos do c",
