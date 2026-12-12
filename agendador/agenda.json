@@ -2497,7 +2497,10 @@
   "sha256": "3effe109d5cfd7046d2bf5a9b2e27c10f8b54eb9ce8cfe9ef7d7664ad80b8d5c",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1303403.mp4",
   "gh_asset": 870309786,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 18:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-rs 4317202 Santa Rosa: a cidade onde nasceu a Xuxa e vo",
