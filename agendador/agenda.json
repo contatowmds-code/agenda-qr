@@ -4151,7 +4151,10 @@
   "sha256": "82ea348bdb62b8d74cf856c14adabea7bbb625268c2932db4108cafce5945e5f",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121209002.mp4",
   "gh_asset": 870946817,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 19:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr 4116208 Morretes: cerca de 30% da cachaça do estado ",
