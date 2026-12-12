@@ -2635,7 +2635,10 @@
   "drive_id": "1J2l5QUlSXdGpiqvml6by4aE7d1SIXd4J",
   "tamanho": 209887225,
   "ia": true,
-  "sha256": "61a1d85ca1a87beffae714be379d83d2a1b6da41c5bcec72232ccd4852004e1a"
+  "sha256": "61a1d85ca1a87beffae714be379d83d2a1b6da41c5bcec72232ccd4852004e1a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5105101-v3.mp4",
+  "gh_asset": 867834764,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4103800 Cambira (PR): a cidade com nome de cipó e 1 ",
