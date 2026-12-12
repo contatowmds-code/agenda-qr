@@ -2612,7 +2612,10 @@
   "sha256": "f509fe63c3a2800cc90953891a9d694f916a04335307d2ac378b670264bbc880",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-minerio-c.mp4",
   "gh_asset": 869480543,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "KO58JIaO3Ms"
+  }
  },
  {
   "id": "mapa-sc explica-cebola-c Como a cebola chega ao mercado? 4 p",
