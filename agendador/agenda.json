@@ -4026,7 +4026,10 @@
   "sha256": "d6b8a9a4415da1e6355fad0d06f38bb5adfdc7c0951c5fcbf0ab3def71d645de",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1303403-v3.mp4",
   "gh_asset": 870661059,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 21:19 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 3550704 São Sebastião: o surfista Gabriel Medina nas",
