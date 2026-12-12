@@ -1444,11 +1444,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:14:41-03:00",
+  "quando": "2026-12-12T02:49:48-03:00",
   "drive_id": "1VAf8byV3rNB_kArrU_nKtqmhgjPi-6u-",
   "tamanho": 84455647,
   "ia": true,
-  "sha256": "fe2b8400371d0aaf7635a1c27fc7415573318efff98cdd5205fd39fd3b3fb9e2"
+  "sha256": "fe2b8400371d0aaf7635a1c27fc7415573318efff98cdd5205fd39fd3b3fb9e2",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-itaipu-a.mp4",
+  "gh_asset": 868804184,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt explica-soja-a Se você já comeu frango, talvez a soj",
