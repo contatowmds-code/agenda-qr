@@ -2798,11 +2798,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:34:30-03:00",
+  "quando": "2026-12-12T13:58:00-03:00",
   "drive_id": "1p0bLSm9AC7VAnMx1PVWnQKnzPDAWXRjj",
   "tamanho": 75334549,
   "ia": true,
-  "sha256": "7cfbe316ce5725d91cb92d55b23b83446cba2d75015d95e1063ded55a466e303"
+  "sha256": "7cfbe316ce5725d91cb92d55b23b83446cba2d75015d95e1063ded55a466e303",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-cafe-a.mp4",
+  "gh_asset": 870198554,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-chope-a Como se faz chope em Blumenau?",
