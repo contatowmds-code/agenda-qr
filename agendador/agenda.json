@@ -1026,7 +1026,10 @@
   "drive_id": "1algQRqvqS4EscsR0RNp417d0UW6FwKbY",
   "tamanho": 64866353,
   "ia": true,
-  "sha256": "f4ba6b9c44210285d571c8dc0e93b3ac8a98b232fa4b3e34de98fcbcb1a97b72"
+  "sha256": "f4ba6b9c44210285d571c8dc0e93b3ac8a98b232fa4b3e34de98fcbcb1a97b72",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-weg-b.mp4",
+  "gh_asset": 868505486,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-vento-a Como o vento vira energia elétric",
