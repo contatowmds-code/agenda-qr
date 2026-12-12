@@ -2830,7 +2830,10 @@
   "sha256": "db8661beb3f081172edf3dcc9c2c8ef080892d4da51288a96e9b388419aaffd0",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-pedrasabao-a.mp4",
   "gh_asset": 870325583,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 18:16 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-norte construtor-guarana-a Como o guaraná de Maués vira",
