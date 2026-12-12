@@ -3385,11 +3385,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T06:43:16-03:00",
+  "quando": "2026-12-12T15:31:00-03:00",
   "drive_id": "1DzleqDExcfn4r8uOZ2l5wLIWdXYshCQj",
   "tamanho": 107401492,
   "ia": true,
-  "sha256": "df0c06ab1eda17ead14f99f5c0bfc6a8ccde87f393fc973b6444c0f51229a6c3"
+  "sha256": "df0c06ab1eda17ead14f99f5c0bfc6a8ccde87f393fc973b6444c0f51229a6c3",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3121605.mp4",
+  "gh_asset": 870293405,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4209102 Antes da fama: o que o Flakes Power fazia em",
