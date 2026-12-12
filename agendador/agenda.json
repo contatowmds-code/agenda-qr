@@ -3417,11 +3417,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T06:43:09-03:00",
+  "quando": "2026-12-12T13:48:00-03:00",
   "drive_id": "1ICe7g8tQfafvj0d2doFkLNwivTsvCeX7",
   "tamanho": 94240148,
   "ia": true,
-  "sha256": "9156e4ce6451f3a44403443f2c2a7b2b6f344f586d0ebb0e6aaa4a4149f349e1"
+  "sha256": "9156e4ce6451f3a44403443f2c2a7b2b6f344f586d0ebb0e6aaa4a4149f349e1",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-gnm-marcopolo-a-121226-7x4.mp4",
+  "gh_asset": 870263966,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3121605 Diamantina nasceu do garimpo de diamante e v",
