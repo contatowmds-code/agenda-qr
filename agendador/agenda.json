@@ -4623,7 +4623,10 @@
   "sha256": "cc23b8f63b62a7d1676706d8e2e8b4750ba07231e91f14592e0e5be0edf58a61",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-43121202.mp4",
   "gh_asset": 871952387,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 21:19 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mt 4812003 5 passos do algodão da Bom Futuro, da sement",
