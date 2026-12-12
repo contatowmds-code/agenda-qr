@@ -986,7 +986,10 @@
   "drive_id": "1D4vb8hAQORvq_YsHoa02-R-PAJKK5flq",
   "tamanho": 82231991,
   "ia": true,
-  "sha256": "e5c198c5d907fcf2b6f54c5bc07795d448c5352933ba79f8ff19ce79ef5dc8ad"
+  "sha256": "e5c198c5d907fcf2b6f54c5bc07795d448c5352933ba79f8ff19ce79ef5dc8ad",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-arroz-a.mp4",
+  "gh_asset": 868504859,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-tramontina-a Como nasce uma faca Tramonti",
