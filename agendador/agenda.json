@@ -3666,11 +3666,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T07:22:55-03:00",
+  "quando": "2026-12-12T08:20:10-03:00",
   "drive_id": "1tWfDkk-p_oLUqiR7A_juQS90hV018Ajt",
   "tamanho": 55168877,
   "ia": true,
-  "sha256": "96078f5d5ef1d106248197c98f24eac142624ccb7c0ffe48d6a63f5b207aec0e"
+  "sha256": "96078f5d5ef1d106248197c98f24eac142624ccb7c0ffe48d6a63f5b207aec0e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4317202-v3.mp4",
+  "gh_asset": 869789441,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 7700102 Amaggi: 4 mitos e 4 verdades",
