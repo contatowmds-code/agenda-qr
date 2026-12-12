@@ -3848,7 +3848,10 @@
   "sha256": "de84f6b073d7005454ed808b2b4d4b6ee3aa34ca6e4dee4b7ff35c18ba0ab365",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-7261302.mp4",
   "gh_asset": 870199895,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 16:51 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-br 6812002 Embraer: 5 mitos sobre como o avião é feito",
