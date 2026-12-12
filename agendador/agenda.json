@@ -2743,11 +2743,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:08:42-03:00",
+  "quando": "2026-12-12T04:49:19-03:00",
   "drive_id": "15fcGpwBPlRaOqp8E2gO-8Si5ypGlR9zk",
   "tamanho": 30300443,
   "ia": true,
-  "sha256": "f0afa66804df1d9e4325b60b4ef1372f182adbd29ce55747c7b1870e1c65377f"
+  "sha256": "f0afa66804df1d9e4325b60b4ef1372f182adbd29ce55747c7b1870e1c65377f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-porto-c.mp4",
+  "gh_asset": 869145334,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt explica-algodao-b Mito ou verdade: 8 coisas sobre o ",
