@@ -1757,11 +1757,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:19:53-03:00",
+  "quando": "2026-12-12T04:56:12-03:00",
   "drive_id": "1NGJxpaNddd-znLLg8XhyyBI2j6IWtMCJ",
   "tamanho": 39246744,
   "ia": true,
-  "sha256": "13893f2d8175068e485fec2985b160c34b1678ce975c399c5af2e491d8e9a7f1"
+  "sha256": "13893f2d8175068e485fec2985b160c34b1678ce975c399c5af2e491d8e9a7f1",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-cantareira-b.mp4",
+  "gh_asset": 869165557,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp explica-santos-a Como funciona o Porto de Santos?",
