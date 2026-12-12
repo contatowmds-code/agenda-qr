@@ -4679,5 +4679,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-7421001.mp4",
   "gh_asset": 871988544,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 13026122 Samsung em Manaus: 5 mitos e verdades",
+  "arquivo": "videos/mapa-norte-13026122.mp4",
+  "legenda": "Samsung em Manaus: 5 mitos e verdades #NorteNoMapa #Samsung #Manaus",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-13T08:26:00-03:00",
+  "drive_id": "1VqCAyMrxkEkIC6XluCCqnCA2ixTplV0m",
+  "tamanho": 148409162,
+  "ia": true,
+  "sha256": "9db7be38580164ba0bbe417ec4a431700c7ee9c3e2f495fcf70022b635f2cfbd"
  }
 ]
