@@ -2577,11 +2577,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:03:28-03:00",
+  "quando": "2026-12-12T08:48:45-03:00",
   "drive_id": "1Oea3aWIfEAqUsKLyCXVQi-bbQ2zWsBBR",
   "tamanho": 46300312,
   "ia": true,
-  "sha256": "05091d785a8ea26b0a90417f43dd2c2725819f744f9f6e892db44152620f4178"
+  "sha256": "05091d785a8ea26b0a90417f43dd2c2725819f744f9f6e892db44152620f4178",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-etanol-a.mp4",
+  "gh_asset": 869887441,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs explica-porto-b O maior porto gaúcho não fica em Por",
