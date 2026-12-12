@@ -3676,11 +3676,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T07:23:53-03:00",
+  "quando": "2026-12-12T20:19:00-03:00",
   "drive_id": "1HPs8-L2qbHgCRNDUBwshCyiPYLDXBqec",
   "tamanho": 93755720,
   "ia": true,
-  "sha256": "ea335ee3c4f9b655b220514b02dc0cf2cdc97f2e064da13f04271302e539bde8"
+  "sha256": "ea335ee3c4f9b655b220514b02dc0cf2cdc97f2e064da13f04271302e539bde8",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-7700102.mp4",
+  "gh_asset": 870324648,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5103502 Diamantino (MT): a cidade que nasceu do ouro",
