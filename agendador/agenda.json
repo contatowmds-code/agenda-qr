@@ -3481,7 +3481,10 @@
   "sha256": "f3aad882b3c5db952d8f815563aae5f1e26e2663439158b82ad53f60a1fb102b",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121208322.mp4",
   "gh_asset": 869655507,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 08:20 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-sp 77121208121 Mitos e verdades do lápis Faber-Castell",
