@@ -2175,7 +2175,10 @@
   "drive_id": "1mCFCApPXrpguGKEr5Go3I3W-smvTHUnF",
   "tamanho": 48096486,
   "ia": true,
-  "sha256": "fce97bc53bdeb36580e3dbb04f01b5e325c9eefd65f1921833f2bab819b67c1f"
+  "sha256": "fce97bc53bdeb36580e3dbb04f01b5e325c9eefd65f1921833f2bab819b67c1f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-acai-b.mp4",
+  "gh_asset": 868838868,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-queijo-a Como nasce o queijo serrano?",
