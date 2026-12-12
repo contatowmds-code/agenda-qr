@@ -3932,11 +3932,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:32:07-03:00",
+  "quando": "2026-12-12T09:10:44-03:00",
   "drive_id": "1sBz9AG9N-TQUsW6dmRRxWrgqPhTJOCS0",
   "tamanho": 70818420,
   "ia": true,
-  "sha256": "94e1491fad5968dc2dacfc23433d071ecaa17df87078ccc85036c9c03641e65b"
+  "sha256": "94e1491fad5968dc2dacfc23433d071ecaa17df87078ccc85036c9c03641e65b",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4106902-v2.mp4",
+  "gh_asset": 869964648,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-mate-a Como a erva-mate vira chimarrão?",
