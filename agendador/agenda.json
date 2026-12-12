@@ -2654,7 +2654,10 @@
   "sha256": "71a5e9cfc489a097f64d80a1aaa5cee36b28288f5ae0dd77b862a1f592242bfa",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-rios-a.mp4",
   "gh_asset": 870340822,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 16:51 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr construtor-porto-a Como a soja do Paraná chega ao mu",
