@@ -1181,7 +1181,10 @@
   "drive_id": "1KiDJ9SJVuWg99PpnLKrmFiEXdoTzECLX",
   "tamanho": 66826334,
   "ia": true,
-  "sha256": "459585855d783784c425878080e770b8b47646a0a26f9d07e039d6bd9a4e7cec"
+  "sha256": "459585855d783784c425878080e770b8b47646a0a26f9d07e039d6bd9a4e7cec",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-queijo-canastra-a.mp4",
+  "gh_asset": 868645095,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-cana-etanol-a Como a cana vira etanol no ",
