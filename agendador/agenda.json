@@ -2802,7 +2802,7 @@
    "facebook": "3543635455817159"
   },
   "erros": {
-   "youtube": "youtube em espera até 12/12 09:11 (limite de envios do canal)"
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
   }
  },
  {
