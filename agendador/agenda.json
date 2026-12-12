@@ -2141,7 +2141,10 @@
   "drive_id": "1opUpXP9shSmR_CUjJ17FNpv5yOE8g1Ap",
   "tamanho": 44060090,
   "ia": true,
-  "sha256": "c57ad8c1b7948913e802c577a688fc4f4345e4d7cb5df745f6d74c64374429b7"
+  "sha256": "c57ad8c1b7948913e802c577a688fc4f4345e4d7cb5df745f6d74c64374429b7",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-soja-c.mp4",
+  "gh_asset": 868840118,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-hidreletrica-tiete-a Como uma hidrelétric",
