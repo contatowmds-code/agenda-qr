@@ -4440,5 +4440,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2801207-v2.mp4",
   "gh_asset": 871615176,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3121605 Diamantina: 4 lugares para conhecer, da grut",
+  "arquivo": "videos/mapa-mg-3121605-v3.mp4",
+  "legenda": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #MineiroNoMapa #Diamantina",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-13T06:45:00-03:00",
+  "drive_id": "1aG5S22wtVbgrReHPt75zM_-r90d-nLmR",
+  "tamanho": 110051976,
+  "ia": true,
+  "sha256": "31aa10e39d11600e815f3027950ba3df7eec5ef3bfd58e115da6be811609eaad"
  }
 ]
