@@ -2859,11 +2859,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:34:33-03:00",
+  "quando": "2026-12-12T09:34:48-03:00",
   "drive_id": "1YzgL4TXsBToa8jA7em3L0know1GQA6MF",
   "tamanho": 78627020,
   "ia": true,
-  "sha256": "baaac850e00d74d1040630310f2fac91b5b6be260906ec7098ed9d5ab6fade57"
+  "sha256": "baaac850e00d74d1040630310f2fac91b5b6be260906ec7098ed9d5ab6fade57",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-chope-a.mp4",
+  "gh_asset": 870044194,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-ponte-estaiada-a Como uma ponte estaiada ",
