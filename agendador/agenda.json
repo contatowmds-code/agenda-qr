@@ -2870,11 +2870,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T03:34:41-03:00",
+  "quando": "2026-12-12T08:49:14-03:00",
   "drive_id": "1ebvL5pYgQ_XTLQy9fcMUdtpYkKMa9MfC",
   "tamanho": 114391819,
   "ia": true,
-  "sha256": "6b7e1d320903f5befca8b599b6bfa07d03e7391edec4c0d45f2d694ba77de5c6"
+  "sha256": "6b7e1d320903f5befca8b599b6bfa07d03e7391edec4c0d45f2d694ba77de5c6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3555406.mp4",
+  "gh_asset": 869889049,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-geada-a Como nasce a geada no pampa gaúch",
