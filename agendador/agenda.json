@@ -2031,7 +2031,10 @@
   "sha256": "f267cf0a58ffcc8cb294e359e828722f98424d6f75b96177bb0fd98d7e50a648",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-biomas-b.mp4",
   "gh_asset": 868860715,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-mt explica-soja-b Mito ou verdade: a soja de Mato Gross",
