@@ -3792,7 +3792,10 @@
   "drive_id": "1VO6wlCep9FYik1goW4scM2QQUR5iJYay",
   "tamanho": 61548206,
   "ia": true,
-  "sha256": "a06fb717e6b68163f37a8e32f2e671bfe7ef44b39f4f5281a63c10b33fa221df"
+  "sha256": "a06fb717e6b68163f37a8e32f2e671bfe7ef44b39f4f5281a63c10b33fa221df",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-la-a.mp4",
+  "gh_asset": 869791000,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 7700103 5 passos da Amaggi, do adubo ao navio",
