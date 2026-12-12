@@ -3050,11 +3050,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T04:35:57-03:00",
+  "quando": "2026-12-12T07:37:53-03:00",
   "drive_id": "11azOJeUalyz79BnsGTuAAXQyuxUE1qum",
   "tamanho": 51689784,
   "ia": true,
-  "sha256": "5523eeef7be073d4bad3f5ef113cf35808d77d5c8f284adcce44ea851feb0982"
+  "sha256": "5523eeef7be073d4bad3f5ef113cf35808d77d5c8f284adcce44ea851feb0982",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121207203.mp4",
+  "gh_asset": 869654575,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-rios-a Rios voadores: o rio que corre no ",
