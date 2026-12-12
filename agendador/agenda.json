@@ -4218,7 +4218,10 @@
   "sha256": "44c33bf1788434d84b294d30799b7ddee4ff3d4442a58947d1deb5f057f6a57a",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-6812003.mp4",
   "gh_asset": 870199268,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 13:41 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-norte 7261303 5 passos para fazer uma Honda em Manaus",
