@@ -4297,5 +4297,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1303403-v2.mp4",
   "gh_asset": 870379572,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 77121209001 Como a Bauducco faz panetone?",
+  "arquivo": "videos/mapa-sp-77121209001.mp4",
+  "legenda": "Como a Bauducco faz panetone? #PaulistaNoMapa #Bauducco #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T15:42:00-03:00",
+  "drive_id": "10RIeGi3NhUL6ByF9YXZug_ToQl2CCLKQ",
+  "tamanho": 129803820,
+  "ia": true,
+  "sha256": "7a6311e726cb2ed653d0a02a7b081beff7007b2c692d3ba8c8e171a9db2e1a65"
  }
 ]
