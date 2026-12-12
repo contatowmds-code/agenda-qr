@@ -2305,11 +2305,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:50:07-03:00",
+  "quando": "2026-12-12T18:48:00-03:00",
   "drive_id": "1KGqFTyX7Ib0t_cgQQTlEjaAS9zuDi_O0",
   "tamanho": 37416224,
   "ia": true,
-  "sha256": "b92c29ec30262560d0941bbbf4de5e5df0b9e57c27b05dfa5b2706f9820eed3e"
+  "sha256": "b92c29ec30262560d0941bbbf4de5e5df0b9e57c27b05dfa5b2706f9820eed3e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-minerio-b.mp4",
+  "gh_asset": 870354468,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp explica-santos-b O Porto de Santos fica em São Paulo",
