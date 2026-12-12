@@ -1857,7 +1857,10 @@
   "sha256": "78df3e753b4fe576c36634e36684571f9bffb121271e79946973cde601f53f7b",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-cachaca-salinas-a.mp4",
   "gh_asset": 868860251,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-rs explica-churrasco-b 4 mitos do churrasco gaúcho que ",
