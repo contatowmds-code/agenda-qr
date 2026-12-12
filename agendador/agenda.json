@@ -2680,5 +2680,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1400472.mp4",
   "gh_asset": 867835432,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4211256 Morro Grande (SC): o arroz vale 72% da lavou",
+  "arquivo": "videos/mapa-sc-4211256.mp4",
+  "legenda": "Morro Grande (SC): o arroz vale 72% da lavoura de só 3 mil moradores! #CatarinenseNoMapa #MorroGrande #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T22:30:00-03:00",
+  "drive_id": "163qKaYpyV73rn38-hO-amRYsYr3Qzqeq",
+  "tamanho": 190364873,
+  "ia": true,
+  "sha256": "9fce419f03e68f8395a2b50a439de5fba61181474c159aec59f11ccb4a05fa4a"
  }
 ]
