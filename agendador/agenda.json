@@ -1370,7 +1370,10 @@
   "drive_id": "1RFOxSNjef5nqFR2d_USu7iN3VUhJdZhQ",
   "tamanho": 34404195,
   "ia": true,
-  "sha256": "6fbb04c4171be4a7ef23a75d0cccda6f39c89ac01d5375fd769bdb9712dae066"
+  "sha256": "6fbb04c4171be4a7ef23a75d0cccda6f39c89ac01d5375fd769bdb9712dae066",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-biomas-a.mp4",
+  "gh_asset": 868762929,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc explica-pinhao-a Como nasce o pinhão? A semente da a",
