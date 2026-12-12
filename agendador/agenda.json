@@ -2762,5 +2762,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4203303.mp4",
   "gh_asset": 868021346,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1501006 Aveiro (PA): a cidade que guarda Fordlând",
+  "arquivo": "videos/mapa-norte-1501006.mp4",
+  "legenda": "Aveiro (PA): a cidade que guarda Fordlândia, abandonada pela Ford #NorteNoMapa #Aveiro #Pará",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T22:48:00-03:00",
+  "drive_id": "1iH-JyDgQsbdnVyPQq1pEfwbFFd5ys8cz",
+  "tamanho": 282328572,
+  "ia": true,
+  "sha256": "0ea7d80d9c9dcd51694cc6393d60e5b63b1cd79f2d8b5587b60e354350554407"
  }
 ]
