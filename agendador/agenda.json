@@ -3853,11 +3853,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:20:13-03:00",
+  "quando": "2026-12-12T08:48:56-03:00",
   "drive_id": "1B11EoJJ5tUk00VyN2u_rKCOg8ahxLLgH",
   "tamanho": 85983936,
   "ia": true,
-  "sha256": "f61d78a5cae930d8500b7662440a8ade574039a4971774b63bb07b62eeb7298b"
+  "sha256": "f61d78a5cae930d8500b7662440a8ade574039a4971774b63bb07b62eeb7298b",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4106902.mp4",
+  "gh_asset": 869887964,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs gnm-marcopolo-c-121226-5m2 Como uma oficina de Caxia",
