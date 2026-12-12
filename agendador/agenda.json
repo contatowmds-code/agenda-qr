@@ -3448,11 +3448,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T05:04:37-03:00",
+  "quando": "2026-12-12T07:02:13-03:00",
   "drive_id": "1gZ4vwEN5UlrPBKdSDWEJZaAyiX3ELdXs",
   "tamanho": 89477527,
   "ia": true,
-  "sha256": "c8021b49e362cccbc61355babae19b85b464802779c56292643d90c09715bdcc"
+  "sha256": "c8021b49e362cccbc61355babae19b85b464802779c56292643d90c09715bdcc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4209102-v4.mp4",
+  "gh_asset": 869539390,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-soja-a Como a soja gaúcha chega ao navio?",
