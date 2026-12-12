@@ -4433,7 +4433,10 @@
   "drive_id": "16nDmqxTBDakJEUSimrv1eG3al5Te1wft",
   "tamanho": 140380135,
   "ia": true,
-  "sha256": "dfa5c84c7a3508804d3bd50e6ef2ceb494532308d9430c350566c7841aa6c797"
+  "sha256": "dfa5c84c7a3508804d3bd50e6ef2ceb494532308d9430c350566c7841aa6c797",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-7912121002.mp4",
+  "gh_asset": 870947479,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 77121209002 Mito ou verdade: a Bauducco nasceu numa ",
