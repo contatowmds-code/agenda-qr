@@ -2993,11 +2993,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T04:36:10-03:00",
+  "quando": "2026-12-12T18:44:00-03:00",
   "drive_id": "1JJaYKuh5fljN7217lpix1cQWPWZG6pyk",
   "tamanho": 66667747,
   "ia": true,
-  "sha256": "758d50afbebe606c0022896731264542781dd9c5ad47ba652f848c845571447a"
+  "sha256": "758d50afbebe606c0022896731264542781dd9c5ad47ba652f848c845571447a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-porto-a.mp4",
+  "gh_asset": 870341406,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte construtor-castanha-a Como a castanha-do-pará che",
