@@ -2700,5 +2700,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4211256.mp4",
   "gh_asset": 867867415,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 5003702 Dourados (MS): a lavoura passa de 2 bilhões ",
+  "arquivo": "videos/mapa-br-5003702.mp4",
+  "legenda": "Dourados (MS): a lavoura passa de 2 bilhões de reais #BrasilNoMapa #Dourados #MatoGrossoDoSul",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-11T21:31:00-03:00",
+  "drive_id": "1zX2BLGAt7lzZRWOMKpVdyr40yP3lZjcd",
+  "tamanho": 292875191,
+  "ia": true,
+  "sha256": "73559e95a7508c47269354ed0c49243fa04d46484ab1df68f2fb28f55fecbbe6"
  }
 ]
