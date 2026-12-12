@@ -3604,11 +3604,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T06:45:53-03:00",
+  "quando": "2026-12-12T07:23:09-03:00",
   "drive_id": "18rsyM6y21mbI0CE4v_wTroKOB4zThG1u",
   "tamanho": 82098085,
   "ia": true,
-  "sha256": "31f26b88796335ecba30f390c0d4ef3bf3a37332760bf02ffcc55ab1d393636e"
+  "sha256": "31f26b88796335ecba30f390c0d4ef3bf3a37332760bf02ffcc55ab1d393636e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-7700101.mp4",
+  "gh_asset": 869602954,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-papel-a Como o pinus vira papel? Do Paran",
