@@ -1356,11 +1356,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:14:28-03:00",
+  "quando": "2026-12-12T03:06:18-03:00",
   "drive_id": "1rJQmaW8DLRQ6uGhQVex4Rb8SRQe28GQd",
   "tamanho": 41602198,
   "ia": true,
-  "sha256": "a706fddf8bb13cc80aebd6f3d5168156023239fbaf3c4dfdb63b46c53f238129"
+  "sha256": "a706fddf8bb13cc80aebd6f3d5168156023239fbaf3c4dfdb63b46c53f238129",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-acai-a.mp4",
+  "gh_asset": 868852802,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br explica-biomas-a Quantos biomas tem o Brasil? São 6,",
