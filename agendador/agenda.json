@@ -4295,7 +4295,10 @@
   "sha256": "38fac4c8e41b0428035e13e68907ededf27de3e7f880e79910944efeb0e11433",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-43121201.mp4",
   "gh_asset": 871466524,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 17:13 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 3555406 Ubatuba não é só praia: mais de 80% é parque",
