@@ -1947,11 +1947,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T02:34:11-03:00",
+  "quando": "2026-12-12T07:22:49-03:00",
   "drive_id": "1DIYfcCA8_r2oEZ3Y0xTYUcWsyBndTPuX",
   "tamanho": 72088955,
   "ia": true,
-  "sha256": "da855e952f3f69c409d990a49a01035c2e36ca564eca99f7ad89d245d4d4d0d7"
+  "sha256": "da855e952f3f69c409d990a49a01035c2e36ca564eca99f7ad89d245d4d4d0d7",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-pantanal-a.mp4",
+  "gh_asset": 869601753,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-energia-a Como a energia do rio chega na ",
