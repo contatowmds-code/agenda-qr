@@ -2805,5 +2805,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1101708.mp4",
   "gh_asset": 868065460,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1600105 Amapá (AP): a primeira capital do Territó",
+  "arquivo": "videos/mapa-norte-1600105.mp4",
+  "legenda": "Amapá (AP): a primeira capital do Território Federal e terra de búfalos #NorteNoMapa #Amapá #AmapáEstado",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T06:48:00-03:00",
+  "drive_id": "1Cmv3PvEw5Phmfg3qZvbUW42lddhDdLDO",
+  "tamanho": 247202968,
+  "ia": true,
+  "sha256": "fbbc207de6d46c2800904b5e5b8be6c20e0027a28bf91b21a23784779f7ce482"
  }
 ]
