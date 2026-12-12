@@ -3842,5 +3842,22 @@
   "tamanho": 76589772,
   "ia": true,
   "sha256": "e31d14db584d15ff3149c67bab6780f16f32b8c2d3f3a9b9c59860c685e2c834"
+ },
+ {
+  "id": "mapa-pr 4106902 Curitiba: 3 mitos sobre a Kéfera, a youtuber",
+  "arquivo": "videos/mapa-pr-4106902-v2.mp4",
+  "legenda": "Curitiba: 3 mitos sobre a Kéfera, a youtuber curitibana #ParanaenseNoMapa #Curitiba",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T08:32:07-03:00",
+  "drive_id": "1sBz9AG9N-TQUsW6dmRRxWrgqPhTJOCS0",
+  "tamanho": 70818420,
+  "ia": true,
+  "sha256": "94e1491fad5968dc2dacfc23433d071ecaa17df87078ccc85036c9c03641e65b"
  }
 ]
