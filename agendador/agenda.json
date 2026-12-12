@@ -4310,5 +4310,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-7912121001.mp4",
   "gh_asset": 870534272,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 91212301 Como o Boticário funciona? Do laboratório à",
+  "arquivo": "videos/mapa-pr-91212301.mp4",
+  "legenda": "Como o Boticário funciona? Do laboratório à loja #ParanaenseNoMapa #Boticário #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T20:29:00-03:00",
+  "drive_id": "1W0XM01w7Mt5AccOeV6kHBeNv22xDatbW",
+  "tamanho": 152509401,
+  "ia": true,
+  "sha256": "54195834a394cbca63c85a8bea89df36770649f9cfd934ab8969aeef537d69af"
  }
 ]
