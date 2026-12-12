@@ -4549,7 +4549,10 @@
   "sha256": "3db6ffc6f5eb3bd585c0eda6918f24870ce19dd2de03aedcfa3a71b130dbaf7b",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2801207-v3.mp4",
   "gh_asset": 871826581,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 21:19 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 3550704 São Sebastião: antes da fama, o caminho do M",
