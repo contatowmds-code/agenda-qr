@@ -4638,5 +4638,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-4812003.mp4",
   "gh_asset": 871962552,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 6813001 Como a Natura faz um sabonete? Da Amazônia a",
+  "arquivo": "videos/mapa-br-6813001.mp4",
+  "legenda": "Como a Natura faz um sabonete? Da Amazônia ao Pará #BrasilNoMapa #Natura #Amazônia",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T21:52:00-03:00",
+  "drive_id": "1oBUceoUWDJBvtEF5szRgIsgvfcLGSECj",
+  "tamanho": 150192383,
+  "ia": true,
+  "sha256": "fc1fde218bca66fe2a1c3ab21f86ef1b71099f8bf28f80f3233de88224224ca9"
  }
 ]
