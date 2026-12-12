@@ -1821,7 +1821,10 @@
   "sha256": "f06af9d32d152f6435ca8c0e7177f5211041f47c9b9377255a31a276e3e2fbbc",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-pororoca-b.mp4",
   "gh_asset": 869164767,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "8uaYyrH9t6w"
+  }
  },
  {
   "id": "mapa-pr explica-araucaria-a De onde vem o pinhão que você co",
