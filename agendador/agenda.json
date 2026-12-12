@@ -4522,5 +4522,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2801207-v3.mp4",
   "gh_asset": 871826581,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3550704 São Sebastião: antes da fama, o caminho do M",
+  "arquivo": "videos/mapa-sp-3550704-v3.mp4",
+  "legenda": "São Sebastião: antes da fama, o caminho do Medina em 7 passos #PaulistaNoMapa #SãoSebastião #Surf",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-13T06:52:00-03:00",
+  "drive_id": "1e4LFDZF-r3rny7oN39xaqjRC-4392MtE",
+  "tamanho": 68273858,
+  "ia": true,
+  "sha256": "ec20e515b21af04998630df26abb1f047ef735dfe53c59f733be6eb2806c97fe"
  }
 ]
