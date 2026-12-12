@@ -964,5 +964,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-ervamate-a.mp4",
   "gh_asset": 868417011,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc construtor-ponte-a Como uma ponte pênsil se segura n",
+  "arquivo": "videos/mapa-sc-construtor-ponte-a.mp4",
+  "legenda": "Como uma ponte pênsil se segura no ar? #CatarinenseNoMapa #Florianópolis #Engenharia",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-12T00:30:21-03:00",
+  "drive_id": "11vSfZ4gpz6f2wq3bErsQXHBfaE-UIhre",
+  "tamanho": 62616154,
+  "ia": true,
+  "sha256": "d62502adcfe7d7f193f2245938394d572541f20ac1d339dc743479d982331ee8"
  }
 ]
