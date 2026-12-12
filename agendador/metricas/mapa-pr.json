@@ -1,6 +1,34 @@
 {
- "conferido": "2026-12-12T05:33:23+00:00",
+ "conferido": "2026-12-12T07:55:29+00:00",
  "reels": [
+  {
+   "id": "17879833980594070",
+   "quando": "2026-12-12T07:29:53+0000",
+   "legenda": "3 coisas que ninguém te conta sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
+   "link": "https://www.instagram.com/reel/Dg1xN0pz7sV/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18141359155638502",
+   "quando": "2026-12-12T07:27:06+0000",
+   "legenda": "Pinhão é fruta? 7 mitos sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
+   "link": "https://www.instagram.com/reel/Dg1w4-WO7Jt/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17955189162055111",
+   "quando": "2026-12-12T05:46:36+0000",
+   "legenda": "De onde vem o pinhão que você come no frio? #ParanaenseNoMapa #Pinhão #Paraná",
+   "link": "https://www.instagram.com/reel/Dg1laFku4vH/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18108380606345947",
    "quando": "2026-12-12T05:02:32+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/Dg1gWWFt-ul/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18109407650629672",
@@ -32,7 +59,7 @@
    "legenda": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
    "link": "https://www.instagram.com/reel/Dg1Ea0PhFf-/",
    "tipo": "REELS",
-   "curtidas": 63,
+   "curtidas": 64,
    "comentarios": 4,
    "comentarios_top": [
     "Guairaçá",
@@ -227,7 +254,12 @@
    "link": "https://www.instagram.com/reel/DgizBj2hdOC/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz Moreira Sales"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18157730089529451",
@@ -257,7 +289,12 @@
    "link": "https://www.instagram.com/reel/Dgib89xgzEG/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz Moreira Sales"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18033788171690992",
@@ -460,62 +497,21 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 1
-  },
-  {
-   "id": "18137256016689124",
-   "quando": "2026-12-03T16:04:32+0000",
-   "legenda": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #UniãoDaVitória #Paraná #história",
-   "link": "https://www.instagram.com/reel/Dgfg7HpBekZ/",
-   "tipo": "REELS",
-   "curtidas": 12,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Francisco Beltrão 🙌",
-    "Faz de ouro branco AL"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18120592850094932",
-   "quando": "2026-12-03T11:45:21+0000",
-   "legenda": "Cafeara: o nome da cidade é uma homenagem ao café! #ParanaenseNoMapa #Cafeara #Paraná",
-   "link": "https://www.instagram.com/reel/DgfDTMNhVVt/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17992242120113524",
-   "quando": "2026-11-29T20:11:57+0000",
-   "legenda": "Marechal Cândido Rondon: uma cidade típica germânica! #ParanaenseNoMapa #MarechalCândidoRondon #Paraná",
-   "link": "https://www.instagram.com/reel/DgVp-smB_Eo/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Cd Sapopema?",
-    "Faz nova santa rosa por favor me nota",
-    "Santa cruz de monte castelo",
-    "MAPA"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 1
   }
  ],
  "youtube": [
   {
    "titulo": "Como Itaipu gera energia? Do rio à lâmpada #Shorts",
    "quando": "2026-12-12T05:00:36Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 64,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/9EYpCCG0z5I"
   },
   {
    "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
    "quando": "2026-12-12T01:56:58Z",
-   "views": 84,
+   "views": 83,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/CjJGgqmc-2k"
@@ -523,7 +519,7 @@
   {
    "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
    "quando": "2026-12-12T01:00:18Z",
-   "views": 270,
+   "views": 337,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/w2HzbEbhidw"
@@ -531,7 +527,7 @@
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
    "quando": "2026-12-12T00:01:40Z",
-   "views": 89,
+   "views": 91,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/GSK-mK1P7Sg"
@@ -539,7 +535,7 @@
   {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
    "quando": "2026-12-11T21:36:42Z",
-   "views": 78,
+   "views": 84,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WaPD3UwgXrw"
@@ -563,7 +559,7 @@
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 66,
+   "views": 72,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/id2Wkot5fxQ"
@@ -571,7 +567,7 @@
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
    "quando": "2026-12-11T09:54:33Z",
-   "views": 70,
+   "views": 79,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/jQm_zMAwlJg"
@@ -579,7 +575,7 @@
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #Shorts",
    "quando": "2026-12-11T01:58:11Z",
-   "views": 199,
+   "views": 202,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/MhJ8SQq3aOw"
@@ -651,7 +647,7 @@
   {
    "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #Shorts",
    "quando": "2026-12-04T10:06:49Z",
-   "views": 134,
+   "views": 135,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1bemy687NTc"
@@ -659,7 +655,7 @@
   {
    "titulo": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Shorts",
    "quando": "2026-12-04T09:37:12Z",
-   "views": 120,
+   "views": 121,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/0kQAN_MI9_0"
@@ -675,7 +671,7 @@
   {
    "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #Shorts",
    "quando": "2026-12-04T09:10:02Z",
-   "views": 166,
+   "views": 167,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/9wyj3Uj0v94"
@@ -826,6 +822,27 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "3 coisas que ninguém te conta sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
+   "quando": "2026-12-12T07:29:59+0000",
+   "views": 0,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/2462718274261721/"
+  },
+  {
+   "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
+   "quando": "2026-12-12T07:27:13+0000",
+   "views": 0,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/2408725449534125/"
+  },
+  {
+   "titulo": "De onde vem o pinhão que você come no frio? #ParanaenseNoMapa #Pinhão #Paraná",
+   "quando": "2026-12-12T05:46:44+0000",
+   "views": 0,
+   "segundos": 66,
+   "link": "https://www.facebook.com/reel/1728160888869399/"
+  },
   {
    "titulo": "Como Itaipu gera energia? Do rio à lâmpada #ParanaenseNoMapa #Itaipu #Paraná",
    "quando": "2026-12-12T05:02:37+0000",
@@ -1084,27 +1101,6 @@
    "views": 1,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1148116918026761/"
-  },
-  {
-   "titulo": "União da Vitória (PR): cidade partida em 2 por trilhos em 1916 #UniãoDaVitória #Paraná #história",
-   "quando": "2026-12-03T16:04:23+0000",
-   "views": 3,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/2844655689326922/"
-  },
-  {
-   "titulo": "Cafeara: o nome da cidade é uma homenagem ao café! #ParanaenseNoMapa #Cafeara #Paraná",
-   "quando": "2026-12-03T11:47:02+0000",
-   "views": 4,
-   "segundos": 118,
-   "link": "https://www.facebook.com/reel/2425224914891579/"
-  },
-  {
-   "titulo": "Marechal Cândido Rondon: uma cidade típica germânica! #ParanaenseNoMapa #MarechalCândidoRondon #Paraná",
-   "quando": "2026-11-29T20:12:43+0000",
-   "views": 2,
-   "segundos": 191,
-   "link": "https://www.facebook.com/reel/1683943543462568/"
   }
  ],
  "pagina": {
@@ -1115,6 +1111,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 203,
-  "media_count": 94
+  "media_count": 97
  }
 }

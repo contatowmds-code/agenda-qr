@@ -1,6 +1,43 @@
 {
- "conferido": "2026-12-12T05:33:23+00:00",
+ "conferido": "2026-12-12T07:55:29+00:00",
  "reels": [
+  {
+   "id": "18667620355033343",
+   "quando": "2026-12-12T07:18:06+0000",
+   "legenda": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #BrasilNoMapa #Biomas #Mitos",
+   "link": "https://www.instagram.com/reel/Dg1v3LOT3xN/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17907427698608617",
+   "quando": "2026-12-12T06:55:42+0000",
+   "legenda": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #BrasilNoMapa #HorárioDeVerão #Brasil",
+   "link": "https://www.instagram.com/reel/Dg1tSs8hSsh/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18139519483804869",
+   "quando": "2026-12-12T06:51:36+0000",
+   "legenda": "Como Itaipu gera luz? De rio a tomada em 5 passos #BrasilNoMapa #Itaipu #Energia",
+   "link": "https://www.instagram.com/reel/Dg1s05CRj_N/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18592974349074777",
+   "quando": "2026-12-12T05:36:28+0000",
+   "legenda": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #BrasilNoMapa #Biomas #Brasil",
+   "link": "https://www.instagram.com/reel/Dg1kOxYSN-j/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18057798140815802",
    "quando": "2026-12-12T01:31:07+0000",
@@ -8,8 +45,7 @@
    "link": "https://www.instagram.com/reel/Dg1IIAshGIa/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18362196856216994",
@@ -449,45 +485,17 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18121572043797855",
-   "quando": "2026-12-03T15:19:39+0000",
-   "legenda": "Campo Grande (MS): o maior aquário de água doce do mundo e de graça #CampoGrande #MatoGrossoDoSul #turismo",
-   "link": "https://www.instagram.com/reel/Dgfbz53q2hW/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18001118682047900",
-   "quando": "2026-12-03T14:40:21+0000",
-   "legenda": "Nova Aliança do Ivaí (PR): a menor cidade do estado e as 140 mil galinhas #NovaAliança #Paraná #turismo",
-   "link": "https://www.instagram.com/reel/DgfXS4Jz4pQ/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "17995933805856005",
-   "quando": "2026-12-03T13:43:46+0000",
-   "legenda": "Maceió (AL): as piscinas naturais no meio do mar que aparecem na maré baixa #Maceió #Alagoas #turismo",
-   "link": "https://www.instagram.com/reel/DgfQxcSu045/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18143284861633436",
-   "quando": "2026-12-03T13:02:27+0000",
-   "legenda": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #MiguelLeão #Piauí #turismo",
-   "link": "https://www.instagram.com/reel/DgfMGj2OsN3/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #Shorts",
+   "quando": "2026-12-12T06:42:05Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/RYtZmGIXE0s"
+  },
   {
    "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #Shorts",
    "quando": "2026-12-12T01:28:19Z",
@@ -555,7 +563,7 @@
   {
    "titulo": "Guajará (AM): maior que o Distrito Federal e com só 14 mil moradores #Shorts",
    "quando": "2026-12-11T00:36:57Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eWZYsgu1u7U"
@@ -595,7 +603,7 @@
   {
    "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #Shorts",
    "quando": "2026-12-05T13:50:00Z",
-   "views": 27,
+   "views": 28,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/dnGP1rDdgRU"
@@ -643,7 +651,7 @@
   {
    "titulo": "Bonfinópolis (GO): a cidade que já se chamou só 36 #Shorts",
    "quando": "2026-12-05T13:46:09Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hDNJUyTxbyE"
@@ -651,7 +659,7 @@
   {
    "titulo": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #Shorts",
    "quando": "2026-12-05T13:45:13Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5njUs1536Co"
@@ -707,7 +715,7 @@
   {
    "titulo": "Nova Iguaçu (RJ): a cidade com 24 mil hectares de Mata Atlântica #Shorts",
    "quando": "2026-12-04T13:02:59Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/DFkuVnFVfn8"
@@ -799,17 +807,37 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/R97trosSyOc"
-  },
-  {
-   "titulo": "Miguel Leão (PI): a menor cidade do Piauí nasceu da fazenda de um homem só #Shorts",
-   "quando": "2026-12-03T13:01:03Z",
-   "views": 26,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/cyg6DXI7r4M"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #BrasilNoMapa #HorárioDeVerão #Brasil",
+   "quando": "2026-12-12T07:40:45+0000",
+   "views": 0,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/2211997713036948/"
+  },
+  {
+   "titulo": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #BrasilNoMapa #Biomas #Mitos",
+   "quando": "2026-12-12T07:18:59+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1014551265054178/"
+  },
+  {
+   "titulo": "Como Itaipu gera luz? De rio a tomada em 5 passos #BrasilNoMapa #Itaipu #Energia",
+   "quando": "2026-12-12T06:53:22+0000",
+   "views": 0,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/3040141846335425/"
+  },
+  {
+   "titulo": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #BrasilNoMapa #Biomas #Brasil",
+   "quando": "2026-12-12T05:51:21+0000",
+   "views": 0,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1617258440169360/"
+  },
   {
    "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #BrasilNoMapa #Urupá #Rondônia",
    "quando": "2026-12-12T01:57:14+0000",
@@ -1061,34 +1089,6 @@
    "views": 0,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/1715131993410011/"
-  },
-  {
-   "titulo": "São Paulo: Paulista, Ibirapuera e Mercadão na maior cidade do Brasil #BrasilNoMapa #SãoPaulo #Brasil",
-   "quando": "2026-11-29T02:21:11+0000",
-   "views": 0,
-   "segundos": 200,
-   "link": "https://www.facebook.com/reel/1145821891565303/"
-  },
-  {
-   "titulo": "Bujaru: a cidade paraense onde o açaí vale 82% das lavouras #BrasilNoMapa #Bujaru #Pará",
-   "quando": "2026-11-28T23:05:11+0000",
-   "views": 1,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/2169694583656326/"
-  },
-  {
-   "titulo": "Belém: o portal da Amazônia, o Ver-o-Peso e a comida que só existe no Pará #BrasilNoMapa #Belém #Pará",
-   "quando": "2026-11-28T21:25:15+0000",
-   "views": 0,
-   "segundos": 194,
-   "link": "https://www.facebook.com/reel/2058463334844842/"
-  },
-  {
-   "titulo": "Cedro do Abaeté: a 2ª menor cidade de Minas Gerais #BrasilNoMapa #CedroDoAbaeté #MinasGerais",
-   "quando": "2026-11-28T18:23:37+0000",
-   "views": 0,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/2233928677336042/"
   }
  ],
  "pagina": {
@@ -1099,6 +1099,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 96,
-  "media_count": 73
+  "media_count": 77
  }
 }
