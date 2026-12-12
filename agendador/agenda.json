@@ -3983,11 +3983,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T08:48:47-03:00",
+  "quando": "2026-12-12T13:38:00-03:00",
   "drive_id": "1lvQeHNMcY1NivgMROsqUXSOry8nF7khx",
   "tamanho": 67484810,
   "ia": true,
-  "sha256": "28054dd45c38629afbf0714609a2569383770ad48f661cf24ad904f77524a802"
+  "sha256": "28054dd45c38629afbf0714609a2569383770ad48f661cf24ad904f77524a802",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4106902-v3.mp4",
+  "gh_asset": 870263423,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-eolica-a Como o vento vira luz no litoral",
