@@ -1874,7 +1874,10 @@
   "drive_id": "1FBiY1pTdSjm1g4GQ18MvEhP46Y0Tz-mY",
   "tamanho": 70985899,
   "ia": true,
-  "sha256": "711a34f3adb138dc60c0172f675f0e9d5635cbe07d73d17c671c447b487aa39b"
+  "sha256": "711a34f3adb138dc60c0172f675f0e9d5635cbe07d73d17c671c447b487aa39b",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-energia-a.mp4",
+  "gh_asset": 868804984,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte construtor-pirarucu-a Como o pirarucu do Amazonas",
