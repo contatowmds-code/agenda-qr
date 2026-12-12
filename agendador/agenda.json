@@ -2701,7 +2701,10 @@
   "drive_id": "16PdeDMixlHv15FiDAuQTtaKGCLjD9Xo3",
   "tamanho": 312115404,
   "ia": true,
-  "sha256": "4209e49d6ee09881626ae9e3f3599d99d4fb573c2761704c2845dd621fac0441"
+  "sha256": "4209e49d6ee09881626ae9e3f3599d99d4fb573c2761704c2845dd621fac0441",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3151800-v3.mp4",
+  "gh_asset": 868023223,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5101852 Bom Jesus do Araguaia (MT): colhe 1 milhão d",
