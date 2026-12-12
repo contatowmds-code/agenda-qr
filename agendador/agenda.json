@@ -1675,7 +1675,7 @@
    "facebook": "2214879896121195"
   },
   "erros": {
-   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+   "youtube": "youtube em espera até 12/12 13:41 (limite de envios do canal)"
   },
   "fb_direto_em": "2026-12-12T07:51:02+00:00"
  },
