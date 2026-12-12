@@ -3638,11 +3638,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T07:04:26-03:00",
+  "quando": "2026-12-12T07:48:32-03:00",
   "drive_id": "1IYOLNtkqsy6ZMiM9g8iTAJMpVBLhA0fA",
   "tamanho": 71502027,
   "ia": true,
-  "sha256": "1cbc02cd3182ffa5e890f6aed46192ac23c36f3a1c43ac5e431b2c76b4602899"
+  "sha256": "1cbc02cd3182ffa5e890f6aed46192ac23c36f3a1c43ac5e431b2c76b4602899",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4209102-v6.mp4",
+  "gh_asset": 869689895,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4317202 3 mitos sobre a Xuxa, a rainha dos baixinhos",
