@@ -3156,7 +3156,10 @@
   "drive_id": "1BgwWErOkbG7Zk_znGhvtiyg3AKixTqq0",
   "tamanho": 56484194,
   "ia": true,
-  "sha256": "cbc121b7aef4ece429ccbb71060c9cadd4578b3ac6265aadc8125fb1ffed6848"
+  "sha256": "cbc121b7aef4ece429ccbb71060c9cadd4578b3ac6265aadc8125fb1ffed6848",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-borracha-a.mp4",
+  "gh_asset": 869128015,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 791212006243 5 passos da pedra ao aço na Usiminas",
