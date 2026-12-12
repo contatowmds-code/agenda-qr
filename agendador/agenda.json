@@ -4325,7 +4325,10 @@
   "drive_id": "1y6Antxl6J5WA6IX6YawORWYUafmRzHP6",
   "tamanho": 105993315,
   "ia": true,
-  "sha256": "ea331f7a90ee6e16c1cbe1357c4e0104650f47bba113fa0fa1b06b1d2baf7720"
+  "sha256": "ea331f7a90ee6e16c1cbe1357c4e0104650f47bba113fa0fa1b06b1d2baf7720",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-7912121003.mp4",
+  "gh_asset": 871465057,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 43121201 Como a Randon faz uma carreta? Do motor ao ",
