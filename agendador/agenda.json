@@ -3703,11 +3703,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-12T07:27:14-03:00",
+  "quando": "2026-12-12T07:48:15-03:00",
   "drive_id": "1sTTP8etxWzNjAa4r5XdYAeVAt-X9gg_U",
   "tamanho": 90876569,
   "ia": true,
-  "sha256": "39e94645d9657824fb956025e0f5e07ec77b04088019f5efa5472a30898cbcbd"
+  "sha256": "39e94645d9657824fb956025e0f5e07ec77b04088019f5efa5472a30898cbcbd",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2801207.mp4",
+  "gh_asset": 869688642,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4317202 Antes da fama: Xuxa em Santa Rosa, em 5 pass",
