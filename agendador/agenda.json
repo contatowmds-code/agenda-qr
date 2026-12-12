@@ -1188,7 +1188,10 @@
   "sha256": "5feb7cf4a53a9a6f42e8a74e247429e2f773f3c07083ebce2095bbcf3959e623",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-fusos-a.mp4",
   "gh_asset": 869790190,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 11:16 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-norte explica-acai-a Açaí: de onde ele vem de verdade?",
