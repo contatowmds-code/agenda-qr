@@ -2298,7 +2298,10 @@
   "sha256": "f50865087fe2693f4bdbd0ceb88a1b275e9a95e5450b8c8797ecac430c2832d6",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-santos-b.mp4",
   "gh_asset": 868839387,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 03:37 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sc explica-cebola-b Cebola: mito ou verdade sobre Itupo",
