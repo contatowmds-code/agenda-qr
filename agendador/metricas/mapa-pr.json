@@ -1,19 +1,30 @@
 {
- "conferido": "2026-12-11T21:43:46+00:00",
+ "conferido": "2026-12-12T00:14:02+00:00",
  "reels": [
+  {
+   "id": "17915159322665342",
+   "quando": "2026-12-11T23:59:55+0000",
+   "legenda": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
+   "link": "https://www.instagram.com/reel/Dg09tVTi1I3/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18181326595443402",
    "quando": "2026-12-11T21:39:11+0000",
    "legenda": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
    "link": "https://www.instagram.com/reel/Dg0tldjBsY5/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
+   "curtidas": 4,
+   "comentarios": 3,
    "comentarios_top": [
-    "Faz santa cruz de monte castelooo"
+    "Faz santa cruz de monte castelooo",
+    "Por favor",
+    "Faz Assis Chateaubriand"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -22,8 +33,16 @@
    "legenda": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #ParanaenseNoMapa #TerraBoa #Paraná",
    "link": "https://www.instagram.com/reel/Dg0odq_zDDi/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
+   "curtidas": 2,
+   "comentarios": 5,
+   "comentarios_top": [
+    "Faz por favorzinho 🥹🥹 obrigado",
+    "Siqueira Campos, PR ❤️",
+    "Faz a minha por favor, meu sonho é que vc fale de uma cidade linda e cheia de histórias boas, Rosário do Ivaí.😁😁",
+    "@paranaensenomapa vcs poderão atender o meu pedido se puder me responder eu agradeço"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "17921403543552082",
@@ -60,17 +79,18 @@
    "legenda": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "link": "https://www.instagram.com/reel/DgzdVI0CRmx/",
    "tipo": "REELS",
-   "curtidas": 38,
-   "comentarios": 6,
+   "curtidas": 43,
+   "comentarios": 7,
    "comentarios_top": [
+    "Maria helena prfvr",
+    "Terra Boa Paraná",
     "Carlópolis",
     "Foz do Iguaçu",
     "ITAIPULÂNDIA-PR",
     "Formosa do oeste",
-    "Terra Boa Paraná",
     "Faz Moreira Sales"
    ],
-   "comentarios_lidos": 6,
+   "comentarios_lidos": 7,
    "mapa_nos_comentarios": 0
   },
   {
@@ -479,35 +499,29 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18118618343037784",
-   "quando": "2026-11-28T23:13:23+0000",
-   "legenda": "Rolândia: o nome vem de um herói medieval! #ParanaenseNoMapa #Rolândia #Paraná",
-   "link": "https://www.instagram.com/reel/DgTaAY1sGR8/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 7,
-   "comentarios_top": [
-    "Unifor"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
-   "quando": "2026-12-11T21:36:42Z",
+   "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
+   "quando": "2026-12-12T00:01:40Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/GSK-mK1P7Sg"
+  },
+  {
+   "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
+   "quando": "2026-12-11T21:36:42Z",
+   "views": 31,
+   "curtidas": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/WaPD3UwgXrw"
   },
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
    "quando": "2026-12-11T20:51:58Z",
-   "views": 0,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Q-dzFN_1X-4"
@@ -523,15 +537,15 @@
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 35,
-   "curtidas": 0,
+   "views": 46,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/id2Wkot5fxQ"
   },
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
    "quando": "2026-12-11T09:54:33Z",
-   "views": 41,
+   "views": 49,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/jQm_zMAwlJg"
@@ -547,7 +561,7 @@
   {
    "titulo": "Barbosa Ferraz, Paraná: a cidade do bicho-da-seda e do mel! #Shorts",
    "quando": "2026-12-05T11:01:49Z",
-   "views": 315,
+   "views": 319,
    "curtidas": 5,
    "comentarios": 11,
    "link": "https://youtu.be/ko9_mRLwCac"
@@ -571,7 +585,7 @@
   {
    "titulo": "Ponta Grossa (PR): nasceu onde um casal de pombos pousou! #Shorts",
    "quando": "2026-12-05T00:56:44Z",
-   "views": 190,
+   "views": 194,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/b27DzviGnDk"
@@ -587,7 +601,7 @@
   {
    "titulo": "Andirá (PR): a cidade trocou de nome porque já existia outra igual #Shorts",
    "quando": "2026-12-04T22:37:02Z",
-   "views": 37,
+   "views": 43,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gOfWxyxJA0w"
@@ -603,7 +617,7 @@
   {
    "titulo": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Shorts",
    "quando": "2026-12-04T19:15:39Z",
-   "views": 71,
+   "views": 75,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/t6adZ_5U9Oc"
@@ -611,7 +625,7 @@
   {
    "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #Shorts",
    "quando": "2026-12-04T10:06:49Z",
-   "views": 128,
+   "views": 132,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1bemy687NTc"
@@ -619,7 +633,7 @@
   {
    "titulo": "Paiçandu (PR): nome vem de fortaleza da Guerra do Paraguai #Shorts",
    "quando": "2026-12-04T09:37:12Z",
-   "views": 114,
+   "views": 118,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/0kQAN_MI9_0"
@@ -635,7 +649,7 @@
   {
    "titulo": "Ponta Grossa (PR): a cidade mudou de nome em 1871 e voltou em 1872 #Shorts",
    "quando": "2026-12-04T09:10:02Z",
-   "views": 158,
+   "views": 159,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/9wyj3Uj0v94"
@@ -787,7 +801,7 @@
   {
    "titulo": "Marechal Cândido Rondon: uma cidade típica germânica! #Shorts",
    "quando": "2026-11-29T20:09:35Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QQk2L-qVafM"
@@ -807,21 +821,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/suFLBnfT6rY"
-  },
-  {
-   "titulo": "Inajá tem nome de palmeira! #Shorts",
-   "quando": "2026-11-29T02:39:51Z",
-   "views": 77,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/hqL1hxeHq7I"
   }
  ],
  "facebook": [
   {
+   "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
+   "quando": "2026-12-12T00:00:00+0000",
+   "views": 0,
+   "segundos": 126,
+   "link": "https://www.facebook.com/reel/1707316224373657/"
+  },
+  {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
    "quando": "2026-12-11T21:39:16+0000",
-   "views": 0,
+   "views": 181,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1134442606127512/"
   },
@@ -835,28 +848,28 @@
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #ParanaenseNoMapa #Guapirama #Paraná",
    "quando": "2026-12-11T18:39:28+0000",
-   "views": 177,
+   "views": 199,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1027907516411798/"
   },
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #ParanaenseNoMapa #SantoAntôniodoParaíso",
    "quando": "2026-12-11T12:57:03+0000",
-   "views": 71,
+   "views": 84,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1809589430338830/"
   },
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #ParanaenseNoMapa #Icaraíma #Paraná",
    "quando": "2026-12-11T09:58:15+0000",
-   "views": 173,
+   "views": 176,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/3618533421653056/"
   },
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
    "quando": "2026-12-11T02:00:35+0000",
-   "views": 211,
+   "views": 212,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/2441538253321450/"
   },
@@ -1090,23 +1103,16 @@
    "views": 2,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/2181242262784059/"
-  },
-  {
-   "titulo": "Rolândia: o nome vem de um herói medieval! #ParanaenseNoMapa #Rolândia #Paraná",
-   "quando": "2026-11-28T23:14:08+0000",
-   "views": 4,
-   "segundos": 193,
-   "link": "https://www.facebook.com/reel/4854973808163455/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 20,
-  "fan_count": 20
+  "followers_count": 21,
+  "fan_count": 21
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 181,
-  "media_count": 90
+  "followers_count": 184,
+  "media_count": 91
  }
 }
