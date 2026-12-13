@@ -4869,7 +4869,10 @@
   "drive_id": "1r-KQyMHJncyybYRXg-hrrUAuUEXDWf0B",
   "tamanho": 111404038,
   "ia": true,
-  "sha256": "a06d94bc0250a67102f3754dfdef9ae8d1ad73a34b81fd8045c406b4769a52f0"
+  "sha256": "a06d94bc0250a67102f3754dfdef9ae8d1ad73a34b81fd8045c406b4769a52f0",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-7912131002.mp4",
+  "gh_asset": 872587317,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 6813003 Natura: da floresta ao sabonete em 5 passos",
