@@ -4409,7 +4409,10 @@
   "sha256": "3fe460153cc254252e97d54ba547336d39c5d8609e98a76cfaee2ebc851ee766",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-sal-a.mp4",
   "gh_asset": 874150525,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 08:45 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mg construtor-mariafumaca-a Como a Maria Fumaça de Mina",
