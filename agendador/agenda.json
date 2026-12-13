@@ -4480,7 +4480,10 @@
   "drive_id": "19UA0LkNU6_ynyMdvGEHzXt_xQRF5mjgr",
   "tamanho": 90053224,
   "ia": true,
-  "sha256": "03ea83529c371c971e98be747963f97bc93511b8d1eb1fa8ff3f20070ac8fbca"
+  "sha256": "03ea83529c371c971e98be747963f97bc93511b8d1eb1fa8ff3f20070ac8fbca",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-mariafumaca-a.mp4",
+  "gh_asset": 874106611,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-ametista-a Como nasce a ametista gaúcha?",
