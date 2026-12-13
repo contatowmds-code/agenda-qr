@@ -4547,7 +4547,10 @@
   "sha256": "9ae15294c6f3011eaa264e917094886d197da936cfb1a3300d2397a137f7d06d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-erva-a.mp4",
   "gh_asset": 874373012,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 12:09 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-rs 4313201 Como Nova Petrópolis nasceu: lotes, estrada ",
