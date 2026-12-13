@@ -4662,7 +4662,10 @@
   "drive_id": "1nQxzSC46p_1hq8SzMznT8edx2o73h8M7",
   "tamanho": 116437512,
   "ia": true,
-  "sha256": "97eeb8f1b1344b25ec7e700e1fc63a8fe821b03dd93c11941a5fec97922cdf4c"
+  "sha256": "97eeb8f1b1344b25ec7e700e1fc63a8fe821b03dd93c11941a5fec97922cdf4c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4118204-v2.mp4",
+  "gh_asset": 874268832,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg construtor-ceramica-a Como nasce a cerâmica do Jequi",
