@@ -4539,7 +4539,10 @@
   "drive_id": "1gZVcEBxIwWTOEmScgyMPQIE1NGPpKIZV",
   "tamanho": 117609431,
   "ia": true,
-  "sha256": "77413f7e1fd4e728c75d8bfd69891e0f3c09c537d7f2c65791c0f49410c63ff9"
+  "sha256": "77413f7e1fd4e728c75d8bfd69891e0f3c09c537d7f2c65791c0f49410c63ff9",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-tubo-a.mp4",
+  "gh_asset": 874040448,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-sal-a Como o mar vira sal no Nordeste?",
