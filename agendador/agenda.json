@@ -4850,5 +4850,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-13026123.mp4",
   "gh_asset": 872559296,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 7912131002 4 mitos da fábrica da Fiat em Betim",
+  "arquivo": "videos/mapa-mg-7912131002.mp4",
+  "legenda": "4 mitos da fábrica da Fiat em Betim #MineiroNoMapa #Fiat #Betim",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-13T10:01:00-03:00",
+  "drive_id": "1r-KQyMHJncyybYRXg-hrrUAuUEXDWf0B",
+  "tamanho": 111404038,
+  "ia": true,
+  "sha256": "a06d94bc0250a67102f3754dfdef9ae8d1ad73a34b81fd8045c406b4769a52f0"
  }
 ]
