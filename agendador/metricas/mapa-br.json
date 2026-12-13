@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T17:41:06+00:00",
+ "conferido": "2026-12-13T20:51:44+00:00",
  "reels": [
+  {
+   "id": "17988154250903862",
+   "quando": "2026-12-13T19:25:20+0000",
+   "legenda": "Como nasce um desfile de carnaval? #BrasilNoMapa #Carnaval #Rio",
+   "link": "https://www.instagram.com/reel/Dg5n4oaMobx/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18198155998403288",
    "quando": "2026-12-13T17:36:08+0000",
    "legenda": "Como a cana vira etanol e açúcar? #BrasilNoMapa #Cana #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg5bYjWSjdH/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18097468079697873",
@@ -35,7 +44,7 @@
    "legenda": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
    "link": "https://www.instagram.com/reel/Dg41dfQyeEK/",
    "tipo": "REELS",
-   "curtidas": 48,
+   "curtidas": 49,
    "comentarios": 0
   },
   {
@@ -80,7 +89,7 @@
    "legenda": "Canindé de São Francisco: 5 mitos do sertão derrubados #BrasilNoMapa #Sergipe",
    "link": "https://www.instagram.com/reel/Dg3Y8kuBXvD/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -161,7 +170,7 @@
    "legenda": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
    "link": "https://www.instagram.com/reel/Dg2LEy3NzY0/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Petrolina Pernambuco"
@@ -393,20 +402,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18112514350958844",
-   "quando": "2026-12-04T23:52:53+0000",
-   "legenda": "Santa Rosa do Purus, a cidade gigante do Acre com menos gente do estado #BrasilNoMapa #SantaRosaDoPurus #Acre",
-   "link": "https://www.instagram.com/reel/Dgi7WeHu1Vj/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Mapa"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 1
   }
  ],
  "youtube": [
@@ -421,7 +416,7 @@
   {
    "titulo": "Rios voadores: o rio que corre no céu do Brasil #Shorts",
    "quando": "2026-12-13T08:41:16Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hv5Aahml5rk"
@@ -493,7 +488,7 @@
   {
    "titulo": "Como o Pantanal vira uma esponja gigante? #Shorts",
    "quando": "2026-12-12T10:25:12Z",
-   "views": 2,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VB_jwkwUlNU"
@@ -509,7 +504,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #Shorts",
    "quando": "2026-12-12T08:45:16Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_QfE3joaUNQ"
@@ -605,7 +600,7 @@
   {
    "titulo": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #Shorts",
    "quando": "2026-12-11T01:12:08Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bYqHQgfVXFo"
@@ -637,7 +632,7 @@
   {
    "titulo": "Pindoba (AL): a menor das 102 cidades de Alagoas #Shorts",
    "quando": "2026-12-05T13:51:10Z",
-   "views": 18,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RIGVWXobdmI"
@@ -653,7 +648,7 @@
   {
    "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #Shorts",
    "quando": "2026-12-05T13:50:00Z",
-   "views": 30,
+   "views": 32,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/dnGP1rDdgRU"
@@ -669,7 +664,7 @@
   {
    "titulo": "Três Barras do Paraná (PR): a cidade com 2,4 milhões de galinhas #Shorts",
    "quando": "2026-12-05T13:48:01Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/CkrVgcm-2EA"
@@ -693,7 +688,7 @@
   {
    "titulo": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #Shorts",
    "quando": "2026-12-05T13:46:32Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/h-6rpdbmPiM"
@@ -709,7 +704,7 @@
   {
    "titulo": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #Shorts",
    "quando": "2026-12-05T13:45:13Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5njUs1536Co"
@@ -733,9 +728,16 @@
  ],
  "facebook": [
   {
+   "titulo": "Como nasce um desfile de carnaval? #BrasilNoMapa #Carnaval #Rio",
+   "quando": "2026-12-13T19:27:02+0000",
+   "views": 3,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/1416152627088787/"
+  },
+  {
    "titulo": "Como a cana vira etanol e açúcar? #BrasilNoMapa #Cana #SãoPaulo",
    "quando": "2026-12-13T17:37:57+0000",
-   "views": 0,
+   "views": 121,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/2064069314291691/"
   },
@@ -749,14 +751,14 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #BrasilNoMapa #ErvaMate #Sul",
    "quando": "2026-12-13T13:55:46+0000",
-   "views": 144,
+   "views": 162,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1189441880707965/"
   },
   {
    "titulo": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
    "quando": "2026-12-13T12:19:14+0000",
-   "views": 207,
+   "views": 209,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1456851309951975/"
   },
@@ -931,7 +933,7 @@
   {
    "titulo": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #BrasilNoMapa #VitóriaDoJari #Amapá",
    "quando": "2026-12-11T13:25:20+0000",
-   "views": 16,
+   "views": 17,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1192717037008709/"
   },
@@ -1004,23 +1006,16 @@
    "views": 1,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1513292340686171/"
-  },
-  {
-   "titulo": "Três Barras do Paraná (PR): a cidade com 2,4 milhões de galinhas #BrasilNoMapa #TrêsBarrasDoParaná #Paraná",
-   "quando": "2026-12-04T23:06:15+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/2201689504102155/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 10,
-  "fan_count": 10
+  "followers_count": 12,
+  "fan_count": 12
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 98,
-  "media_count": 98
+  "media_count": 99
  }
 }

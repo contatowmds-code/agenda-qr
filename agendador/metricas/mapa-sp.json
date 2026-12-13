@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T17:41:06+00:00",
+ "conferido": "2026-12-13T20:51:44+00:00",
  "reels": [
+  {
+   "id": "18136923655840959",
+   "quando": "2026-12-13T19:22:20+0000",
+   "legenda": "Como um avião decola de Guarulhos? #PaulistaNoMapa #Avião #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dg5niaKMH98/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18152588740604767",
    "quando": "2026-12-13T17:31:46+0000",
    "legenda": "Como o azulejo é feito? #PaulistaNoMapa #Azulejo #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg5a4qKomNN/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18123931541055681",
@@ -94,7 +103,7 @@
    "legenda": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
    "link": "https://www.instagram.com/reel/Dg3NCeTPavD/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 17,
    "comentarios": 0
   },
   {
@@ -380,31 +389,61 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "17993917110073200",
-   "quando": "2026-12-11T10:03:29+0000",
-   "legenda": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #PaulistaNoMapa #ÁguasDeSãoPedro #São",
-   "link": "https://www.instagram.com/reel/Dgzd9unhQ3-/",
-   "tipo": "REELS",
-   "curtidas": 55,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Mapa",
-    "Mapa",
-    "Mapa",
-    "Mapa",
-    "MAPA"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 5
   }
  ],
  "youtube": [
   {
+   "titulo": "Como um avião decola de Guarulhos? #Shorts",
+   "quando": "2026-12-13T20:49:54Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/-ug5sgGke04"
+  },
+  {
+   "titulo": "Como o azulejo é feito? #Shorts",
+   "quando": "2026-12-13T20:49:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/i8sq5XL5iMw"
+  },
+  {
+   "titulo": "Como o pão francês nasce na padaria? #Shorts",
+   "quando": "2026-12-13T20:49:23Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UBE2O5TsgIQ"
+  },
+  {
+   "titulo": "Mitos e verdades da Citrosuco: 6 mitos do suco de laranja #Shorts",
+   "quando": "2026-12-13T20:49:09Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/U6TbpCs3fas"
+  },
+  {
+   "titulo": "Como a Citrosuco faz suco de laranja em Matão? #Shorts",
+   "quando": "2026-12-13T20:48:56Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/GYoAXHq7QpY"
+  },
+  {
+   "titulo": "São Sebastião: antes da fama, o caminho do Medina em 7 passos #Shorts",
+   "quando": "2026-12-13T20:47:47Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/E4Q-tqnd_cg"
+  },
+  {
    "titulo": "Como uma ponte estaiada fica de pé? #Shorts",
    "quando": "2026-12-13T08:39:36Z",
-   "views": 5,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eQPmP03vORU"
@@ -420,7 +459,7 @@
   {
    "titulo": "Como a Cacau Show faz chocolate em Itapevi? #Shorts",
    "quando": "2026-12-13T08:38:42Z",
-   "views": 298,
+   "views": 305,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/10KB3Gvm5Xs"
@@ -428,7 +467,7 @@
   {
    "titulo": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #Shorts",
    "quando": "2026-12-13T08:30:57Z",
-   "views": 299,
+   "views": 318,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/flHuaQ6VbKI"
@@ -444,7 +483,7 @@
   {
    "titulo": "Como um navio chega ao cais de Santos? 3 passos #Shorts",
    "quando": "2026-12-13T06:19:43Z",
-   "views": 148,
+   "views": 252,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Tic4CraT6mw"
@@ -452,7 +491,7 @@
   {
    "titulo": "O Porto de Santos fica em São Paulo? Mito ou verdade #Shorts",
    "quando": "2026-12-12T22:18:36Z",
-   "views": 9,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/aGS4tmci-zc"
@@ -484,7 +523,7 @@
   {
    "titulo": "Como funciona o Porto de Santos? #Shorts",
    "quando": "2026-12-12T08:15:46Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4AzJOVVo7Cw"
@@ -524,7 +563,7 @@
   {
    "titulo": "Presidente Prudente: a cidade que nasceu numa trilha de boiadeiro em 1917 #Shorts",
    "quando": "2026-12-12T02:52:52Z",
-   "views": 420,
+   "views": 426,
    "curtidas": 14,
    "comentarios": 1,
    "link": "https://youtu.be/HaTK0_YqpAY"
@@ -532,7 +571,7 @@
   {
    "titulo": "Bertioga: a cidade com a primeira fortaleza do Brasil, de 1547 #Shorts",
    "quando": "2026-12-12T02:38:46Z",
-   "views": 313,
+   "views": 315,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/IKvfougoxkk"
@@ -588,7 +627,7 @@
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
    "quando": "2026-12-11T12:59:50Z",
-   "views": 1527,
+   "views": 1531,
    "curtidas": 43,
    "comentarios": 3,
    "link": "https://youtu.be/BqKDZkQc7oc"
@@ -596,7 +635,7 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 1021,
+   "views": 1025,
    "curtidas": 36,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
@@ -672,68 +711,27 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/83EINHXYtXg"
-  },
-  {
-   "titulo": "Lavínia (SP): a cidade que tem o nome da mulher do fundador! #Shorts",
-   "quando": "2026-12-04T21:10:01Z",
-   "views": 44,
-   "curtidas": 1,
-   "comentarios": 2,
-   "link": "https://youtu.be/LQStzXFwmbk"
-  },
-  {
-   "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
-   "quando": "2026-12-04T19:20:33Z",
-   "views": 77,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/8eVTUzg2Zb8"
-  },
-  {
-   "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
-   "quando": "2026-12-04T13:06:19Z",
-   "views": 64,
-   "curtidas": 2,
-   "comentarios": 3,
-   "link": "https://youtu.be/GdElnDQe_VY"
-  },
-  {
-   "titulo": "Torre de Pedra (SP): o nome vem de uma serra de 75 metros! #Shorts",
-   "quando": "2026-12-04T13:05:59Z",
-   "views": 36,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/nkh6QkArSVg"
-  },
-  {
-   "titulo": "Araraquara (SP): o nome quer dizer morada do dia! #Shorts",
-   "quando": "2026-12-04T13:05:02Z",
-   "views": 65,
-   "curtidas": 1,
-   "comentarios": 2,
-   "link": "https://youtu.be/gkj88PhUh2c"
-  },
-  {
-   "titulo": "Nova Canaã Paulista (SP): o nome dela mudou! #Shorts",
-   "quando": "2026-12-04T13:03:41Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/EhV83aCrHaI"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como um avião decola de Guarulhos? #PaulistaNoMapa #Avião #SãoPaulo",
+   "quando": "2026-12-13T19:23:13+0000",
+   "views": 229,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/3098485097161090/"
+  },
+  {
    "titulo": "Como o azulejo é feito? #PaulistaNoMapa #Azulejo #SãoPaulo",
    "quando": "2026-12-13T17:33:39+0000",
-   "views": 0,
+   "views": 218,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1166300396327262/"
   },
   {
    "titulo": "Como o pão francês nasce na padaria? #PaulistaNoMapa #Pão #SãoPaulo",
    "quando": "2026-12-13T15:54:32+0000",
-   "views": 7,
+   "views": 157,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1706067754229230/"
   },
@@ -754,7 +752,7 @@
   {
    "titulo": "São Sebastião: antes da fama, o caminho do Medina em 7 passos #PaulistaNoMapa #SãoSebastião #Surf",
    "quando": "2026-12-13T10:32:22+0000",
-   "views": 208,
+   "views": 215,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1092474457148559/"
   },
@@ -995,23 +993,16 @@
    "views": 203,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/2367073410800685/"
-  },
-  {
-   "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #PaulistaNoMapa #ÁguasDeSãoPedro #São",
-   "quando": "2026-12-11T10:15:04+0000",
-   "views": 227,
-   "segundos": 136,
-   "link": "https://www.facebook.com/reel/4341640656016586/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 26,
-  "fan_count": 26
+  "followers_count": 27,
+  "fan_count": 27
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 190,
-  "media_count": 112
+  "media_count": 113
  }
 }

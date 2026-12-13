@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T17:41:06+00:00",
+ "conferido": "2026-12-13T20:51:44+00:00",
  "reels": [
+  {
+   "id": "18107347616533134",
+   "quando": "2026-12-13T19:18:54+0000",
+   "legenda": "Como o cupuaçu vira suco e chocolate? #NorteNoMapa #Cupuaçu #Pará",
+   "link": "https://www.instagram.com/reel/Dg5nKeThFd_/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18124248979962701",
    "quando": "2026-12-13T17:27:46+0000",
    "legenda": "Como a casa de palafita aguenta a cheia do rio? #NorteNoMapa #Palafita #Amazônia",
    "link": "https://www.instagram.com/reel/Dg5abQsNqLq/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 29,
+   "comentarios": 0
   },
   {
    "id": "17920269339501877",
@@ -17,7 +26,7 @@
    "legenda": "Como a energia de Tucuruí chega à sua tomada? #NorteNoMapa #Energia #Pará",
    "link": "https://www.instagram.com/reel/Dg5QA3fqWJi/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -71,7 +80,7 @@
    "legenda": "Belém: a cantora Gaby Amarantos nasceu aqui e você nem sabia #NorteNoMapa #Belém #Pará",
    "link": "https://www.instagram.com/reel/Dg3rTyaqVGB/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -373,27 +382,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18136010686705467",
-   "quando": "2026-12-05T16:52:57+0000",
-   "legenda": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
-   "link": "https://www.instagram.com/reel/DgkwD01hNeb/",
-   "tipo": "REELS",
-   "curtidas": 58,
-   "comentarios": 12,
-   "comentarios_top": [
-    "Arapoema",
-    "Mapa",
-    "Meu Gurupi-To",
-    "Mapa",
-    "Itacaja  Tocantins",
-    "Eu sou de gurupi 😂 a origem não procede 100% não",
-    "Gurupi - TO",
-    "Palmeirópolis TO"
-   ],
-   "comentarios_lidos": 10,
-   "mapa_nos_comentarios": 2
   }
  ],
  "youtube": [
@@ -424,7 +412,7 @@
   {
    "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #Shorts",
    "quando": "2026-12-13T08:43:35Z",
-   "views": 124,
+   "views": 127,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KEpKNqjMQDE"
@@ -440,7 +428,7 @@
   {
    "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #Shorts",
    "quando": "2026-12-13T08:42:12Z",
-   "views": 292,
+   "views": 293,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7Zpq3MXL1v0"
@@ -448,15 +436,15 @@
   {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
    "quando": "2026-12-13T08:40:55Z",
-   "views": 446,
-   "curtidas": 11,
-   "comentarios": 5,
+   "views": 655,
+   "curtidas": 12,
+   "comentarios": 7,
    "link": "https://youtu.be/qJbV0bVw4Zs"
   },
   {
    "titulo": "Como o tacacá chega do pé de mandioca à cuia? #Shorts",
    "quando": "2026-12-13T08:39:15Z",
-   "views": 250,
+   "views": 261,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/gVxwGsgjYdo"
@@ -464,7 +452,7 @@
   {
    "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #Shorts",
    "quando": "2026-12-13T08:38:52Z",
-   "views": 27,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PV8hrmNmZIs"
@@ -472,7 +460,7 @@
   {
    "titulo": "Como a Samsung faz celular em Manaus? #Shorts",
    "quando": "2026-12-13T08:30:04Z",
-   "views": 75,
+   "views": 79,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FulPkP2FwoI"
@@ -496,7 +484,7 @@
   {
    "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #Shorts",
    "quando": "2026-12-12T08:23:34Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8jZ3O3MIvBo"
@@ -544,7 +532,7 @@
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 371,
+   "views": 372,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
@@ -552,7 +540,7 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 311,
+   "views": 313,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
@@ -568,7 +556,7 @@
   {
    "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #Shorts",
    "quando": "2026-12-11T17:40:03Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eQiyhvKWZBw"
@@ -576,7 +564,7 @@
   {
    "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
    "quando": "2026-12-11T15:28:15Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qbjyoeCSv4c"
@@ -640,7 +628,7 @@
   {
    "titulo": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #Shorts",
    "quando": "2026-12-05T22:16:57Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/OgcXKSt5MaY"
@@ -720,23 +708,30 @@
  ],
  "facebook": [
   {
+   "titulo": "Como o cupuaçu vira suco e chocolate? #NorteNoMapa #Cupuaçu #Pará",
+   "quando": "2026-12-13T19:19:01+0000",
+   "views": 3,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/1498131272254011/"
+  },
+  {
    "titulo": "Como a casa de palafita aguenta a cheia do rio? #NorteNoMapa #Palafita #Amazônia",
    "quando": "2026-12-13T17:27:52+0000",
-   "views": 0,
+   "views": 334,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1020501757246076/"
   },
   {
    "titulo": "Como a energia de Tucuruí chega à sua tomada? #NorteNoMapa #Energia #Pará",
    "quando": "2026-12-13T15:56:51+0000",
-   "views": 2,
+   "views": 242,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/2041228463214209/"
   },
   {
    "titulo": "A TV da Samsung fica pronta em 11 segundos #NorteNoMapa #Samsung #Manaus",
    "quando": "2026-12-13T13:49:41+0000",
-   "views": 194,
+   "views": 197,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1590295956194161/"
   },
@@ -750,7 +745,7 @@
   {
    "titulo": "Belém: antes da fama, o caminho da Gaby Amarantos em 5 passos #NorteNoMapa #Belém",
    "quando": "2026-12-13T10:18:21+0000",
-   "views": 237,
+   "views": 239,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/2273918859833245/"
   },
@@ -991,23 +986,16 @@
    "views": 2,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1694438882260433/"
-  },
-  {
-   "titulo": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #NorteNoMapa #Gurupi #Tocantins",
-   "quando": "2026-12-05T16:55:41+0000",
-   "views": 256,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1932142677948950/"
   }
  ],
  "pagina": {
   "name": "Norte No Mapa",
-  "followers_count": 8,
-  "fan_count": 8
+  "followers_count": 9,
+  "fan_count": 9
  },
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 103
+  "media_count": 104
  }
 }

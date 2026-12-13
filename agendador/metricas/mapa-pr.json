@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T17:41:06+00:00",
+ "conferido": "2026-12-13T20:51:44+00:00",
  "reels": [
+  {
+   "id": "18136078834692738",
+   "quando": "2026-12-13T18:38:12+0000",
+   "legenda": "Porto de Paranaguá: o que mais exporta frango no Brasil #ParanaenseNoMapa #Paranaguá",
+   "link": "https://www.instagram.com/reel/Dg5ifXWsbrY/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18130974038473887",
    "quando": "2026-12-13T17:01:53+0000",
    "legenda": "Como o café do Paraná vira a sua xícara? #ParanaenseNoMapa #Café #Paraná",
    "link": "https://www.instagram.com/reel/Dg5Xd7Rz9Ee/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18156869572552794",
@@ -276,7 +285,7 @@
    "legenda": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
    "link": "https://www.instagram.com/reel/Dg1Ea0PhFf-/",
    "tipo": "REELS",
-   "curtidas": 80,
+   "curtidas": 81,
    "comentarios": 6,
    "comentarios_top": [
     "Eu sou de uniao",
@@ -421,24 +430,17 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18130732414807675",
-   "quando": "2026-12-05T01:33:31+0000",
-   "legenda": "Andirá, Paraná: o nome da cidade quer dizer morcego! #andira #paraná #norteponeiro #paranaensenomapa #cidadesdoparana",
-   "link": "https://www.instagram.com/reel/DgjG3gRhbbs/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Faz Moreira Sales",
-    "Arapoti"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
+   "quando": "2026-12-13T18:36:26Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/wRbB3AkHaZ8"
+  },
   {
    "titulo": "Como o café do Paraná vira a sua xícara? #Shorts",
    "quando": "2026-12-13T16:59:40Z",
@@ -450,7 +452,7 @@
   {
    "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #Shorts",
    "quando": "2026-12-13T15:21:32Z",
-   "views": 3,
+   "views": 76,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GEznV9uFN7o"
@@ -458,15 +460,15 @@
   {
    "titulo": "Como funciona o ônibus-tubo de Curitiba? #Shorts",
    "quando": "2026-12-13T13:16:34Z",
-   "views": 1,
-   "curtidas": 1,
+   "views": 64,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ToLQUP7IIPg"
   },
   {
    "titulo": "Como o Madero funciona? Da cozinha central ao prato #Shorts",
    "quando": "2026-12-13T11:36:15Z",
-   "views": 13,
+   "views": 36,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/VwMAhjY8eZM"
@@ -474,7 +476,7 @@
   {
    "titulo": "5 passos de um creme Boticário, da ideia à loja #Shorts",
    "quando": "2026-12-13T09:40:07Z",
-   "views": 18,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Nx8QRHH68_M"
@@ -482,7 +484,7 @@
   {
    "titulo": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #Shorts",
    "quando": "2026-12-13T08:59:36Z",
-   "views": 55,
+   "views": 57,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AXPXC644q5I"
@@ -490,7 +492,7 @@
   {
    "titulo": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #Shorts",
    "quando": "2026-12-13T08:57:17Z",
-   "views": 104,
+   "views": 145,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/98MYG1s1xGo"
@@ -506,7 +508,7 @@
   {
    "titulo": "Como o Boticário funciona? Do laboratório à loja #Shorts",
    "quando": "2026-12-13T08:52:58Z",
-   "views": 9,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/rPYZ6l8ujTQ"
@@ -514,8 +516,8 @@
   {
    "titulo": "Como nasceram as Cataratas do Iguaçu? #Shorts",
    "quando": "2026-12-13T08:46:28Z",
-   "views": 495,
-   "curtidas": 12,
+   "views": 682,
+   "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/DDQDyMWEVIg"
   },
@@ -530,7 +532,7 @@
   {
    "titulo": "Como a Coamo funciona? Do grão ao óleo no Paraná #Shorts",
    "quando": "2026-12-12T18:45:18Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/5Reqx6UhiEU"
@@ -610,7 +612,7 @@
   {
    "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #Shorts",
    "quando": "2026-12-12T09:27:54Z",
-   "views": 211,
+   "views": 212,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q5-Y23lkGTE"
@@ -618,7 +620,7 @@
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #Shorts",
    "quando": "2026-12-12T09:14:34Z",
-   "views": 1020,
+   "views": 1018,
    "curtidas": 30,
    "comentarios": 0,
    "link": "https://youtu.be/ajHjrW8E2xQ"
@@ -626,7 +628,7 @@
   {
    "titulo": "Itaipu gasta água? 8 mitos e verdades sobre a usina #Shorts",
    "quando": "2026-12-12T08:41:52Z",
-   "views": 137,
+   "views": 139,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3ngqaiBt0u0"
@@ -634,7 +636,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre a araucária #Shorts",
    "quando": "2026-12-12T08:27:36Z",
-   "views": 156,
+   "views": 157,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/_WFGH4Dnw7k"
@@ -642,7 +644,7 @@
   {
    "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #Shorts",
    "quando": "2026-12-12T08:26:38Z",
-   "views": 405,
+   "views": 406,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ZJKtut6NUIo"
@@ -650,7 +652,7 @@
   {
    "titulo": "De onde vem o pinhão que você come no frio? #Shorts",
    "quando": "2026-12-12T08:19:32Z",
-   "views": 280,
+   "views": 281,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/b2pVs3bJ3yo"
@@ -658,7 +660,7 @@
   {
    "titulo": "Como Itaipu gera energia? Do rio à lâmpada #Shorts",
    "quando": "2026-12-12T05:00:36Z",
-   "views": 943,
+   "views": 949,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/9EYpCCG0z5I"
@@ -666,7 +668,7 @@
   {
    "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
    "quando": "2026-12-12T01:56:58Z",
-   "views": 458,
+   "views": 459,
    "curtidas": 10,
    "comentarios": 5,
    "link": "https://youtu.be/CjJGgqmc-2k"
@@ -674,7 +676,7 @@
   {
    "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
    "quando": "2026-12-12T01:00:18Z",
-   "views": 934,
+   "views": 936,
    "curtidas": 20,
    "comentarios": 2,
    "link": "https://youtu.be/w2HzbEbhidw"
@@ -682,8 +684,8 @@
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
    "quando": "2026-12-12T00:01:40Z",
-   "views": 344,
-   "curtidas": 5,
+   "views": 352,
+   "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/GSK-mK1P7Sg"
   },
@@ -698,7 +700,7 @@
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
    "quando": "2026-12-11T20:51:58Z",
-   "views": 155,
+   "views": 157,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q-dzFN_1X-4"
@@ -706,7 +708,7 @@
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #Shorts",
    "quando": "2026-12-11T18:36:50Z",
-   "views": 203,
+   "views": 204,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/-k-T_FspXOs"
@@ -746,53 +748,52 @@
   {
    "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do Paraná, só 1316 moradores! #Shorts",
    "quando": "2026-12-05T09:40:01Z",
-   "views": 627,
+   "views": 629,
    "curtidas": 17,
    "comentarios": 4,
    "link": "https://youtu.be/_tUosNY5lAw"
-  },
-  {
-   "titulo": "Andirá, Paraná: o nome da cidade quer dizer morcego! #Shorts",
-   "quando": "2026-12-05T01:30:49Z",
-   "views": 672,
-   "curtidas": 11,
-   "comentarios": 10,
-   "link": "https://youtu.be/rQBBAVPXTmk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #ParanaenseNoMapa #Paranaguá",
+   "quando": "2026-12-13T18:38:16+0000",
+   "views": 57,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1169327705682590/"
+  },
+  {
    "titulo": "Como o café do Paraná vira a sua xícara? #ParanaenseNoMapa #Café #Paraná",
    "quando": "2026-12-13T17:02:00+0000",
-   "views": 0,
+   "views": 118,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1171622395279256/"
   },
   {
    "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #ParanaenseNoMapa #Paranaguá",
    "quando": "2026-12-13T15:23:55+0000",
-   "views": 39,
+   "views": 133,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1722460465891364/"
   },
   {
    "titulo": "Como funciona o ônibus-tubo de Curitiba? #ParanaenseNoMapa #Curitiba #Ônibus",
    "quando": "2026-12-13T13:18:56+0000",
-   "views": 147,
+   "views": 150,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1149907334290239/"
   },
   {
    "titulo": "Como o Madero funciona? Da cozinha central ao prato #ParanaenseNoMapa #Madero #Paraná",
    "quando": "2026-12-13T11:33:55+0000",
-   "views": 121,
+   "views": 125,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1684630526437363/"
   },
   {
    "titulo": "5 passos de um creme Boticário, da ideia à loja #ParanaenseNoMapa #Boticário #Paraná",
    "quando": "2026-12-13T09:42:21+0000",
-   "views": 73,
+   "views": 75,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/29420985190904313/"
   },
@@ -960,7 +961,7 @@
   {
    "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #ParanaenseNoMapa #Cambira #Paraná",
    "quando": "2026-12-12T01:55:44+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/2306762316537131/"
   },
@@ -981,7 +982,7 @@
   {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
    "quando": "2026-12-11T21:39:16+0000",
-   "views": 186,
+   "views": 187,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1134442606127512/"
   },
@@ -1033,23 +1034,16 @@
    "views": 180,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/2085375885499623/"
-  },
-  {
-   "titulo": "Andirá, Paraná: o nome da cidade quer dizer morcego! #andira #paraná #norteponeiro #paranaensenomapa #cidadesdoparana",
-   "quando": "2026-12-05T01:33:37+0000",
-   "views": 2,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1189679243412428/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 22,
-  "fan_count": 22
+  "followers_count": 23,
+  "fan_count": 23
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 211,
-  "media_count": 121
+  "media_count": 122
  }
 }
