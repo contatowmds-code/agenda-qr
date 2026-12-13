@@ -4687,7 +4687,10 @@
   "drive_id": "1Emus4wq9zMPfC0c2arZun0sZr7Ot20q5",
   "tamanho": 100031242,
   "ia": true,
-  "sha256": "6068fca61f09c34bfcaf0b9008ec3dfefcfbc3eeb00b0b44dacd4ff3ed84f630"
+  "sha256": "6068fca61f09c34bfcaf0b9008ec3dfefcfbc3eeb00b0b44dacd4ff3ed84f630",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-cupuacu-a.mp4",
+  "gh_asset": 874188839,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-boi-a Como o boi do Mato Grosso vira carn",
