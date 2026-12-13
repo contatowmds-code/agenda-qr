@@ -4747,7 +4747,10 @@
   "drive_id": "1KeHT_--ahFKltnwUAyeF3iNfuu37NWBk",
   "tamanho": 99049860,
   "ia": true,
-  "sha256": "a2b406020d6f62b172879e5374ea85437c91d3dc0786802c75ecd5b99735f24a"
+  "sha256": "a2b406020d6f62b172879e5374ea85437c91d3dc0786802c75ecd5b99735f24a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-zfm-a.mp4",
+  "gh_asset": 874227504,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-cana-a Como a cana vira etanol e açúcar?",
