@@ -4445,6 +4445,9 @@
   "sha256": "3a68d1f9362cb12a9d92b0de7136a9e4ef3d380a06bee0574b34c8542e1a24e1",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-carnaval-a.mp4",
   "gh_asset": 874371596,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 17:42 (limite de envios do canal)"
+  }
  }
 ]
