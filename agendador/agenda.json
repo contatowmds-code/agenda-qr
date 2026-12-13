@@ -4810,7 +4810,10 @@
   "drive_id": "1jKaAsPwnWKZMs06WJ4r_9HMiVdovmwGs",
   "tamanho": 80995760,
   "ia": true,
-  "sha256": "2ba6d5a946891aa8585686cbb967e3d038b4aaf37f06471c65a02f6c1294a0af"
+  "sha256": "2ba6d5a946891aa8585686cbb967e3d038b4aaf37f06471c65a02f6c1294a0af",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-uba-a.mp4",
+  "gh_asset": 874267269,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-carnaval-a Como nasce um desfile de carna",
