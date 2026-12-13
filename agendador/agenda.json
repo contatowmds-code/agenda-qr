@@ -4790,7 +4790,10 @@
   "drive_id": "1Sv3oTPfFRwjvIJlqMukdzMwtSGrKq2Qa",
   "tamanho": 84655180,
   "ia": true,
-  "sha256": "bfe2ba75da1d782dbb63ff21a6101b827d9bbeb20f02a1c1352babd01378e072"
+  "sha256": "bfe2ba75da1d782dbb63ff21a6101b827d9bbeb20f02a1c1352babd01378e072",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-aviao-guarulhos-a.mp4",
+  "gh_asset": 874229269,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg construtor-uba-a Como a árvore vira móvel em Ubá?",
