@@ -4311,7 +4311,10 @@
   "sha256": "4799d2fa632fc2f03bc9f701c93c311ffb181608988b7cee58498de63944bed1",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3555406-v2.mp4",
   "gh_asset": 871465768,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 22:19 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr 91212303 5 passos de um creme Boticário, da ideia à ",
