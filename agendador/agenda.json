@@ -4257,7 +4257,10 @@
   "sha256": "5f75f802921520dd7cce392869a76e69f6508e66762cb86fef6469fb1ca40335",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-palafita-a.mp4",
   "gh_asset": 874189733,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 15:15 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-rs construtor-churrasco-a Como fazer churrasco gaúcho?",
