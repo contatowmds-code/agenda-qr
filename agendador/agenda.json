@@ -4565,7 +4565,10 @@
   "drive_id": "1MpF_vGhJMTbTXMBNzpgoohQm5VHd1bo8",
   "tamanho": 92801655,
   "ia": true,
-  "sha256": "244098c95d8ed66a4eec4e9210b105704771c7519467886d34c04b1d0f6f8bcc"
+  "sha256": "244098c95d8ed66a4eec4e9210b105704771c7519467886d34c04b1d0f6f8bcc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-azulejo-a.mp4",
+  "gh_asset": 874267811,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-erva-a Como a erva-mate vira chimarrão?",
