@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T03:52:34+00:00",
+ "conferido": "2026-12-13T06:16:30+00:00",
  "reels": [
+  {
+   "id": "18032274410700063",
+   "quando": "2026-12-13T04:34:52+0000",
+   "legenda": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #PaulistaNoMapa #Ubatuba",
+   "link": "https://www.instagram.com/reel/Dg4B-GHsVIK/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18129672779516622",
    "quando": "2026-12-13T01:24:11+0000",
    "legenda": "Ubatuba não é só praia: mais de 80% é parque! #PaulistaNoMapa #Ubatuba",
    "link": "https://www.instagram.com/reel/Dg3sJ36uU-4/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz de Mauá"
    ],
@@ -40,7 +49,7 @@
    "legenda": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
    "link": "https://www.instagram.com/reel/Dg3NCeTPavD/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -399,28 +408,13 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18109819730365643",
-   "quando": "2026-12-05T02:02:03+0000",
-   "legenda": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Guapiara #SãoPaulo #tomate",
-   "link": "https://www.instagram.com/reel/DgjKI0OozwR/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Jambeiro SP pfvr",
-    "Pedreira"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "O Porto de Santos fica em São Paulo? Mito ou verdade #Shorts",
    "quando": "2026-12-12T22:18:36Z",
-   "views": 3,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/aGS4tmci-zc"
@@ -428,7 +422,7 @@
   {
    "titulo": "Como uma hidrelétrica gera luz? #Shorts",
    "quando": "2026-12-12T20:16:24Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Qg-2oHd4WGc"
@@ -436,7 +430,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre a água da torneira #Shorts",
    "quando": "2026-12-12T20:16:15Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZFX18QUQxvA"
@@ -444,7 +438,7 @@
   {
    "titulo": "Como o metrô de São Paulo funciona? #Shorts",
    "quando": "2026-12-12T20:15:29Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XvkyEPtBy_A"
@@ -500,7 +494,7 @@
   {
    "titulo": "Bertioga: a cidade com a primeira fortaleza do Brasil, de 1547 #Shorts",
    "quando": "2026-12-12T02:38:46Z",
-   "views": 279,
+   "views": 312,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/IKvfougoxkk"
@@ -548,7 +542,7 @@
   {
    "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório d #Shorts",
    "quando": "2026-12-11T13:31:23Z",
-   "views": 37,
+   "views": 38,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TSG5Fh9lPzU"
@@ -564,7 +558,7 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 956,
+   "views": 992,
    "curtidas": 35,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
@@ -580,7 +574,7 @@
   {
    "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #Shorts",
    "quando": "2026-12-10T18:47:55Z",
-   "views": 391,
+   "views": 393,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/PilCH5P82_M"
@@ -596,7 +590,7 @@
   {
    "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Shorts",
    "quando": "2026-12-05T13:50:51Z",
-   "views": 58,
+   "views": 59,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/JJIH6oMioVM"
@@ -636,7 +630,7 @@
   {
    "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Shorts",
    "quando": "2026-12-04T22:41:52Z",
-   "views": 48,
+   "views": 49,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/83EINHXYtXg"
@@ -660,7 +654,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -676,7 +670,7 @@
   {
    "titulo": "Araraquara (SP): o nome quer dizer morada do dia! #Shorts",
    "quando": "2026-12-04T13:05:02Z",
-   "views": 64,
+   "views": 65,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/gkj88PhUh2c"
@@ -708,7 +702,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 492,
+   "views": 493,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -739,6 +733,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #PaulistaNoMapa #Ubatuba",
+   "quando": "2026-12-13T04:36:54+0000",
+   "views": 0,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/1050733904739738/"
+  },
   {
    "titulo": "Ubatuba não é só praia: mais de 80% é parque! #PaulistaNoMapa #Ubatuba",
    "quando": "2026-12-13T01:26:17+0000",
@@ -840,7 +841,7 @@
   {
    "titulo": "Como a Cacau Show faz chocolate em Itapevi? #PaulistaNoMapa #CacauShow #Chocolate",
    "quando": "2026-12-12T10:54:35+0000",
-   "views": 201,
+   "views": 202,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1148157261359493/"
   },
@@ -1011,13 +1012,6 @@
    "views": 305,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1170565392349487/"
-  },
-  {
-   "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Guapiara #SãoPaulo #tomate",
-   "quando": "2026-12-05T02:03:57+0000",
-   "views": 0,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1654239373115704/"
   }
  ],
  "pagina": {
@@ -1028,6 +1022,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 188,
-  "media_count": 106
+  "media_count": 107
  }
 }

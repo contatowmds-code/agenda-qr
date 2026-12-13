@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-13T03:52:34+00:00",
+ "conferido": "2026-12-13T06:16:30+00:00",
  "reels": [
+  {
+   "id": "17979661677173204",
+   "quando": "2026-12-13T04:31:25+0000",
+   "legenda": "Como a Samsung faz celular em Manaus? #NorteNoMapa #Samsung #Manaus",
+   "link": "https://www.instagram.com/reel/Dg4Bld5hmBg/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18092961776292252",
    "quando": "2026-12-13T02:24:18+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg3zDYuN5TO/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18071880659790511",
@@ -170,7 +179,7 @@
    "legenda": "Como o pirarucu do Amazonas chega ao seu prato? #NorteNoMapa #Pirarucu #Amazonas",
    "link": "https://www.instagram.com/reel/Dg1m28azt8N/",
    "tipo": "REELS",
-   "curtidas": 28,
+   "curtidas": 30,
    "comentarios": 0
   },
   {
@@ -385,15 +394,6 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18136857229832021",
-   "quando": "2026-12-04T23:22:04+0000",
-   "legenda": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
-   "link": "https://www.instagram.com/reel/Dgi305os3G7/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -440,7 +440,7 @@
   {
    "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
    "quando": "2026-12-12T06:42:12Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/90MlhLlDoFY"
@@ -456,7 +456,7 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 234,
+   "views": 246,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
@@ -464,7 +464,7 @@
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 340,
+   "views": 350,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
@@ -472,8 +472,8 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 268,
-   "curtidas": 7,
+   "views": 292,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
   },
@@ -496,7 +496,7 @@
   {
    "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
    "quando": "2026-12-11T15:28:15Z",
-   "views": 23,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qbjyoeCSv4c"
@@ -520,7 +520,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 311,
+   "views": 313,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -656,7 +656,7 @@
   {
    "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Shorts",
    "quando": "2026-12-03T21:37:16Z",
-   "views": 26,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vEjftFZf2I8"
@@ -664,7 +664,7 @@
   {
    "titulo": "Pugmil (TO): a cidade que ganhou o nome de uma máquina de moer cascalho #Shorts",
    "quando": "2026-12-03T20:09:37Z",
-   "views": 24,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/hVkvVE7JJKM"
@@ -672,7 +672,7 @@
   {
    "titulo": "Pimenteiras do Oeste (RO): a menor cidade de Rondônia, só 2.308 moradores #Shorts",
    "quando": "2026-12-03T18:37:01Z",
-   "views": 12,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/RtZ1yPZcJ7M"
@@ -719,6 +719,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como a Samsung faz celular em Manaus? #NorteNoMapa #Samsung #Manaus",
+   "quando": "2026-12-13T04:31:31+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/29500972379559439/"
+  },
   {
    "titulo": "Belém: 3 mitos sobre a cantora Gaby Amarantos #NorteNoMapa #Belém #Pará",
    "quando": "2026-12-13T02:24:23+0000",
@@ -991,13 +998,6 @@
    "views": 1,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2193282794629178/"
-  },
-  {
-   "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #NorteNoMapa #BoaVista #Roraima",
-   "quando": "2026-12-04T23:44:29+0000",
-   "views": 3,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1474314554092952/"
   }
  ],
  "pagina": {
@@ -1008,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 97
+  "media_count": 98
  }
 }

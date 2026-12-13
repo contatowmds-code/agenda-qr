@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-13T03:52:34+00:00",
+ "conferido": "2026-12-13T06:16:30+00:00",
  "reels": [
+  {
+   "id": "17898186747436066",
+   "quando": "2026-12-13T04:39:58+0000",
+   "legenda": "Natura: da floresta ao sabonete em 5 passos #BrasilNoMapa #Natura #Amazônia",
+   "link": "https://www.instagram.com/reel/Dg4Cj7_tXwZ/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18148354267591776",
    "quando": "2026-12-13T02:37:04+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg30f58hu1_/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17916392088570720",
@@ -139,7 +148,7 @@
    "legenda": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "link": "https://www.instagram.com/reel/Dg1_gfYMwbB/",
    "tipo": "REELS",
-   "curtidas": 23,
+   "curtidas": 26,
    "comentarios": 0
   },
   {
@@ -423,25 +432,6 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18096098087200884",
-   "quando": "2026-12-04T09:43:43+0000",
-   "legenda": "Bonfinópolis (GO): a cidade que já se chamou só 36 #BrasilNoMapa #Bonfinópolis #Goiás",
-   "link": "https://www.instagram.com/reel/DghaLVvzs-6/",
-   "tipo": "REELS",
-   "curtidas": 36,
-   "comentarios": 7,
-   "comentarios_top": [
-    "Pontalina-Goiás",
-    "Piranhas Goiás",
-    "Goiânia",
-    "Caldazinha",
-    "Rio verde",
-    "Segundo"
-   ],
-   "comentarios_lidos": 6,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -456,7 +446,7 @@
   {
    "titulo": "Como o Pantanal vira uma esponja gigante? #Shorts",
    "quando": "2026-12-12T10:25:12Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VB_jwkwUlNU"
@@ -480,7 +470,7 @@
   {
    "titulo": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #Shorts",
    "quando": "2026-12-12T08:24:39Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZmYpjH0YusI"
@@ -504,7 +494,7 @@
   {
    "titulo": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #Shorts",
    "quando": "2026-12-12T06:42:05Z",
-   "views": 7,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RYtZmGIXE0s"
@@ -656,7 +646,7 @@
   {
    "titulo": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #Shorts",
    "quando": "2026-12-05T13:46:32Z",
-   "views": 38,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/h-6rpdbmPiM"
@@ -767,6 +757,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Natura: da floresta ao sabonete em 5 passos #BrasilNoMapa #Natura #Amazônia",
+   "quando": "2026-12-13T04:42:05+0000",
+   "views": 0,
+   "segundos": 89,
+   "link": "https://www.facebook.com/reel/1841023780379759/"
+  },
   {
    "titulo": "Natura: 5 mitos sobre o sabonete da Amazônia #BrasilNoMapa #Natura #Mitos",
    "quando": "2026-12-13T02:39:19+0000",
@@ -1039,13 +1036,6 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1723828132597095/"
-  },
-  {
-   "titulo": "Bujari (AC): em 1978, um governador comprou terra pra dar casa a quem perdeu a sua #BrasilNoMapa #Bujari #Acre",
-   "quando": "2026-12-04T19:30:15+0000",
-   "views": 0,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1885540442441306/"
   }
  ],
  "pagina": {
@@ -1056,6 +1046,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 98,
-  "media_count": 93
+  "media_count": 94
  }
 }

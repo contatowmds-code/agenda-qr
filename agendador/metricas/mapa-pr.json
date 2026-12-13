@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-13T03:52:34+00:00",
+ "conferido": "2026-12-13T06:16:30+00:00",
  "reels": [
+  {
+   "id": "18122492636093440",
+   "quando": "2026-12-13T04:18:54+0000",
+   "legenda": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #ParanaenseNoMapa #Morretes",
+   "link": "https://www.instagram.com/reel/Dg4AJidOi4o/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18359179588283459",
    "quando": "2026-12-13T02:20:28+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg3yltCqU0W/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18020114171992201",
@@ -44,7 +53,7 @@
    "legenda": "Como nasceram as Cataratas do Iguaçu? #ParanaenseNoMapa #Cataratas #Paraná",
    "link": "https://www.instagram.com/reel/Dg3MnVGBTEz/",
    "tipo": "REELS",
-   "curtidas": 30,
+   "curtidas": 47,
    "comentarios": 0
   },
   {
@@ -460,21 +469,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18033788171690992",
-   "quando": "2026-12-04T10:09:46+0000",
-   "legenda": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #CampoMourão #Paraná #História",
-   "link": "https://www.instagram.com/reel/DghdHNPBnDY/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Eu sou moroense",
-    "Faz Moreira Sales logoooo"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -497,7 +491,7 @@
   {
    "titulo": "Como Morretes nasceu entre os morros: ouro, porto e erva-mate #Shorts",
    "quando": "2026-12-12T15:05:11Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4f6OH7IMjeE"
@@ -561,7 +555,7 @@
   {
    "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #Shorts",
    "quando": "2026-12-12T09:27:54Z",
-   "views": 205,
+   "views": 207,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q5-Y23lkGTE"
@@ -569,15 +563,15 @@
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #Shorts",
    "quando": "2026-12-12T09:14:34Z",
-   "views": 983,
-   "curtidas": 27,
+   "views": 997,
+   "curtidas": 28,
    "comentarios": 0,
    "link": "https://youtu.be/ajHjrW8E2xQ"
   },
   {
    "titulo": "Itaipu gasta água? 8 mitos e verdades sobre a usina #Shorts",
    "quando": "2026-12-12T08:41:52Z",
-   "views": 132,
+   "views": 134,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3ngqaiBt0u0"
@@ -585,7 +579,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre a araucária #Shorts",
    "quando": "2026-12-12T08:27:36Z",
-   "views": 137,
+   "views": 144,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/_WFGH4Dnw7k"
@@ -593,7 +587,7 @@
   {
    "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #Shorts",
    "quando": "2026-12-12T08:26:38Z",
-   "views": 383,
+   "views": 396,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ZJKtut6NUIo"
@@ -601,7 +595,7 @@
   {
    "titulo": "De onde vem o pinhão que você come no frio? #Shorts",
    "quando": "2026-12-12T08:19:32Z",
-   "views": 270,
+   "views": 276,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/b2pVs3bJ3yo"
@@ -609,7 +603,7 @@
   {
    "titulo": "Como Itaipu gera energia? Do rio à lâmpada #Shorts",
    "quando": "2026-12-12T05:00:36Z",
-   "views": 917,
+   "views": 931,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/9EYpCCG0z5I"
@@ -617,7 +611,7 @@
   {
    "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
    "quando": "2026-12-12T01:56:58Z",
-   "views": 423,
+   "views": 441,
    "curtidas": 10,
    "comentarios": 5,
    "link": "https://youtu.be/CjJGgqmc-2k"
@@ -625,7 +619,7 @@
   {
    "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
    "quando": "2026-12-12T01:00:18Z",
-   "views": 896,
+   "views": 905,
    "curtidas": 20,
    "comentarios": 2,
    "link": "https://youtu.be/w2HzbEbhidw"
@@ -633,7 +627,7 @@
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
    "quando": "2026-12-12T00:01:40Z",
-   "views": 314,
+   "views": 329,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/GSK-mK1P7Sg"
@@ -649,7 +643,7 @@
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
    "quando": "2026-12-11T20:51:58Z",
-   "views": 148,
+   "views": 154,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q-dzFN_1X-4"
@@ -657,7 +651,7 @@
   {
    "titulo": "Guapirama (PR): a cidade que planta soja, café, abóbora e morango #Shorts",
    "quando": "2026-12-11T18:36:50Z",
-   "views": 184,
+   "views": 190,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/-k-T_FspXOs"
@@ -665,7 +659,7 @@
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 135,
+   "views": 138,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/id2Wkot5fxQ"
@@ -673,7 +667,7 @@
   {
    "titulo": "Icaraíma (PR): a Praia do Sol que dobra a população quando o rio baixa #Shorts",
    "quando": "2026-12-11T09:54:33Z",
-   "views": 199,
+   "views": 207,
    "curtidas": 1,
    "comentarios": 3,
    "link": "https://youtu.be/jQm_zMAwlJg"
@@ -753,7 +747,7 @@
   {
    "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #Shorts",
    "quando": "2026-12-04T10:06:49Z",
-   "views": 138,
+   "views": 139,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/1bemy687NTc"
@@ -800,6 +794,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #ParanaenseNoMapa #Morretes",
+   "quando": "2026-12-13T04:19:01+0000",
+   "views": 0,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/941916605673689/"
+  },
   {
    "titulo": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #ParanaenseNoMapa #Morretes",
    "quando": "2026-12-13T02:20:36+0000",
@@ -915,7 +916,7 @@
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
    "quando": "2026-12-12T09:13:11+0000",
-   "views": 146,
+   "views": 147,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1741091547581724/"
   },
@@ -1072,13 +1073,6 @@
    "views": 159,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2737831730002383/"
-  },
-  {
-   "titulo": "Campo Mourão (PR): já teve 12 distritos que viraram cidades #CampoMourão #Paraná #História",
-   "quando": "2026-12-04T10:09:36+0000",
-   "views": 26,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1145521224938382/"
   }
  ],
  "pagina": {
@@ -1088,7 +1082,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 210,
-  "media_count": 115
+  "followers_count": 211,
+  "media_count": 116
  }
 }

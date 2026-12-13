@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T03:52:34+00:00",
+ "conferido": "2026-12-13T06:16:30+00:00",
  "reels": [
+  {
+   "id": "18089886734519982",
+   "quando": "2026-12-13T04:06:34+0000",
+   "legenda": "Diamantina: 5 mitos sobre o trabalho da cidade #MineiroNoMapa #Diamantina",
+   "link": "https://www.instagram.com/reel/Dg3-vLsBcDF/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18105714605536539",
    "quando": "2026-12-13T02:11:52+0000",
    "legenda": "Cemig: 5 passos da barragem à sua tomada #MineiroNoMapa #Cemig #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg3xnXgTW0Q/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "17932930341430751",
@@ -79,7 +88,7 @@
    "legenda": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #MineiroNoMapa #LagoaSanta",
    "link": "https://www.instagram.com/reel/Dg2mtYJB8eC/",
    "tipo": "REELS",
-   "curtidas": 12,
+   "curtidas": 13,
    "comentarios": 2,
    "comentarios_top": [
     "Curvelo",
@@ -445,27 +454,13 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17979432738159990",
-   "quando": "2026-12-05T02:12:28+0000",
-   "legenda": "São Joaquim de Bicas (MG): mulheres armadas defenderam uma pedra #SaoJoaquimdeBicas #MinasGerais #historia",
-   "link": "https://www.instagram.com/reel/DgjLU13BvrO/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz nova era mg"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Mito ou verdade? 4 mitos sobre o ferro de Minas #Shorts",
    "quando": "2026-12-12T22:17:58Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZwXUuaa0nes"
@@ -473,7 +468,7 @@
   {
    "titulo": "Diamantina nasceu do garimpo de diamante e virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-12T18:32:29Z",
-   "views": 4,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/ql4JOQXC8hk"
@@ -481,7 +476,7 @@
   {
    "titulo": "Antes da fama: o que a Emilly Vick fazia em Lagoa Santa #Shorts",
    "quando": "2026-12-12T17:02:55Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Y__ChnPhWQo"
@@ -489,7 +484,7 @@
   {
    "titulo": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #Shorts",
    "quando": "2026-12-12T15:15:13Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qlMan-lm4_w"
@@ -497,7 +492,7 @@
   {
    "titulo": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #Shorts",
    "quando": "2026-12-12T13:08:12Z",
-   "views": 12,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SQYru7uOGyY"
@@ -505,7 +500,7 @@
   {
    "titulo": "5 passos da pedra ao aço na Usiminas #Shorts",
    "quando": "2026-12-12T11:38:14Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/aTk5wi7eSs8"
@@ -513,7 +508,7 @@
   {
    "titulo": "5 mitos do aço da Usiminas #Shorts",
    "quando": "2026-12-12T10:04:19Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/cgAC2XAz9H8"
@@ -521,7 +516,7 @@
   {
    "titulo": "Como o ouro virou Ouro Preto? #Shorts",
    "quando": "2026-12-12T09:57:04Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/S6iWOCEWNhY"
@@ -553,7 +548,7 @@
   {
    "titulo": "Como a chuva vira o rio São Francisco? #Shorts",
    "quando": "2026-12-12T09:05:15Z",
-   "views": 1333,
+   "views": 1339,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/_tjpSrgXgOQ"
@@ -561,7 +556,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre o queijo minas #Shorts",
    "quando": "2026-12-12T08:25:46Z",
-   "views": 107,
+   "views": 114,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/uyj8Aq49vi8"
@@ -569,7 +564,7 @@
   {
    "titulo": "Como nasce a cachaça de Salinas? #Shorts",
    "quando": "2026-12-12T08:20:36Z",
-   "views": 1162,
+   "views": 1183,
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/Zs0xZdcI77Y"
@@ -577,7 +572,7 @@
   {
    "titulo": "5 mitos do queijo minas artesanal que você ainda acredita #Shorts",
    "quando": "2026-12-12T08:11:21Z",
-   "views": 97,
+   "views": 98,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d_MA3gRYUos"
@@ -585,7 +580,7 @@
   {
    "titulo": "Como o café vira cafezinho em Minas? #Shorts",
    "quando": "2026-12-12T05:28:05Z",
-   "views": 1035,
+   "views": 1038,
    "curtidas": 29,
    "comentarios": 0,
    "link": "https://youtu.be/BkThUr-XjpI"
@@ -593,7 +588,7 @@
   {
    "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #Shorts",
    "quando": "2026-12-12T05:24:51Z",
-   "views": 117,
+   "views": 122,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/FL9zDSQEX70"
@@ -601,7 +596,7 @@
   {
    "titulo": "Como é feito o queijo minas artesanal? #Shorts",
    "quando": "2026-12-12T05:05:36Z",
-   "views": 322,
+   "views": 350,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JsMAV9GMstg"
@@ -609,7 +604,7 @@
   {
    "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #Shorts",
    "quando": "2026-12-12T02:44:21Z",
-   "views": 170,
+   "views": 175,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/R9oSJugVEdk"
@@ -617,7 +612,7 @@
   {
    "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #Shorts",
    "quando": "2026-12-12T01:38:21Z",
-   "views": 214,
+   "views": 219,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/iWylG1-3RZE"
@@ -625,7 +620,7 @@
   {
    "titulo": "Poços de Caldas (MG): a cidade das águas quentes #Shorts",
    "quando": "2026-12-12T00:45:41Z",
-   "views": 205,
+   "views": 212,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/mEeBB4-RcDE"
@@ -641,7 +636,7 @@
   {
    "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
    "quando": "2026-12-11T17:18:09Z",
-   "views": 289,
+   "views": 295,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/dmXYoTDlm_Q"
@@ -649,7 +644,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
    "quando": "2026-12-11T15:03:09Z",
-   "views": 258,
+   "views": 261,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/a7vfTpL2NkI"
@@ -657,7 +652,7 @@
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 1014,
+   "views": 1028,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/WyhXO9z_Eng"
@@ -665,7 +660,7 @@
   {
    "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Shorts",
    "quando": "2026-12-11T11:45:17Z",
-   "views": 115,
+   "views": 116,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/1yXXuVH1mCI"
@@ -673,7 +668,7 @@
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
    "quando": "2026-12-11T09:49:01Z",
-   "views": 169,
+   "views": 172,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/fcf7-u2SvvM"
@@ -681,7 +676,7 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 382,
+   "views": 383,
    "curtidas": 9,
    "comentarios": 4,
    "link": "https://youtu.be/R-HG45qPeG8"
@@ -689,7 +684,7 @@
   {
    "titulo": "Sarzedo (MG): 63% das lavouras são só de chuchu #Shorts",
    "quando": "2026-12-05T23:32:01Z",
-   "views": 54,
+   "views": 55,
    "curtidas": 3,
    "comentarios": 5,
    "link": "https://youtu.be/kxvG-MKrPhw"
@@ -697,7 +692,7 @@
   {
    "titulo": "Montes Claros (MG): a cidade nascida de um arraial de formigas #Shorts",
    "quando": "2026-12-05T21:31:14Z",
-   "views": 778,
+   "views": 780,
    "curtidas": 23,
    "comentarios": 4,
    "link": "https://youtu.be/AGKHRm68frQ"
@@ -705,7 +700,7 @@
   {
    "titulo": "Uruana de Minas (MG): cidade nascida da fazenda Pasto dos Bois #Shorts",
    "quando": "2026-12-05T18:31:28Z",
-   "views": 196,
+   "views": 198,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/jV8x2X5FP_0"
@@ -713,7 +708,7 @@
   {
    "titulo": "Belo Oriente (MG): a fábrica que fez a cidade crescer #Shorts",
    "quando": "2026-12-05T15:02:03Z",
-   "views": 404,
+   "views": 405,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/MiIlSYULElo"
@@ -721,7 +716,7 @@
   {
    "titulo": "Baldim (MG): fábrica com 93 teares movidos a água #Shorts",
    "quando": "2026-12-05T12:30:55Z",
-   "views": 501,
+   "views": 502,
    "curtidas": 17,
    "comentarios": 6,
    "link": "https://youtu.be/crT3NX4GXpw"
@@ -729,7 +724,7 @@
   {
    "titulo": "Teófilo Otoni (MG): a cidade que vende pedra preciosa pro mundo #Shorts",
    "quando": "2026-12-05T11:05:58Z",
-   "views": 476,
+   "views": 477,
    "curtidas": 9,
    "comentarios": 6,
    "link": "https://youtu.be/6QTwdb8lTqU"
@@ -737,7 +732,7 @@
   {
    "titulo": "Barbacena (MG): mais de 3 milhões de galinhas #Shorts",
    "quando": "2026-12-05T09:31:22Z",
-   "views": 721,
+   "views": 722,
    "curtidas": 12,
    "comentarios": 2,
    "link": "https://youtu.be/tb8CAWm6po4"
@@ -745,7 +740,7 @@
   {
    "titulo": "São Joaquim de Bicas (MG): mulheres armadas defenderam uma pedra #Shorts",
    "quando": "2026-12-05T02:10:31Z",
-   "views": 356,
+   "views": 357,
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/YKX4ZuPTzxI"
@@ -753,7 +748,7 @@
   {
    "titulo": "Delfinópolis (MG): mais de 150 cachoeiras #Shorts",
    "quando": "2026-12-05T01:37:03Z",
-   "views": 334,
+   "views": 336,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/CDyRHoYXTs4"
@@ -761,7 +756,7 @@
   {
    "titulo": "Grupiara (MG): 4ª menor cidade de Minas nasceu de chão de diamante #Shorts",
    "quando": "2026-12-05T00:45:54Z",
-   "views": 688,
+   "views": 690,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/rIkCiUBOEQ4"
@@ -769,7 +764,7 @@
   {
    "titulo": "São Gonçalo do Rio Preto (MG): praia de areia branca no meio do rio #Shorts",
    "quando": "2026-12-05T00:03:14Z",
-   "views": 328,
+   "views": 329,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/diGeEct0z8Y"
@@ -777,13 +772,20 @@
   {
    "titulo": "Morada Nova de Minas (MG): ilha só de cientistas #Shorts",
    "quando": "2026-12-04T22:32:11Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/-xMQOnDvtLI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Diamantina: 5 mitos sobre o trabalho da cidade #MineiroNoMapa #Diamantina",
+   "quando": "2026-12-13T04:06:41+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1789754959822490/"
+  },
   {
    "titulo": "Cemig: 5 passos da barragem à sua tomada #MineiroNoMapa #Cemig #MinasGerais",
    "quando": "2026-12-13T02:11:58+0000",
@@ -1056,13 +1058,6 @@
    "views": 32,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1690072239168806/"
-  },
-  {
-   "titulo": "São Joaquim de Bicas (MG): mulheres armadas defenderam uma pedra #SaoJoaquimdeBicas #MinasGerais #historia",
-   "quando": "2026-12-05T02:36:23+0000",
-   "views": 2,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1479438557470463/"
   }
  ],
  "pagina": {
@@ -1072,7 +1067,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3026,
-  "media_count": 108
+  "followers_count": 3027,
+  "media_count": 109
  }
 }
