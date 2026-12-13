@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-12T22:13:17+00:00",
+ "conferido": "2026-12-13T00:44:48+00:00",
  "reels": [
+  {
+   "id": "17983517298070138",
+   "quando": "2026-12-13T00:01:15+0000",
+   "legenda": "Canindé de São Francisco: cânion, museu e forró em 5 passos #BrasilNoMapa #Sergipe",
+   "link": "https://www.instagram.com/reel/Dg3iqXSM5lz/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18089187485364781",
+   "quando": "2026-12-12T22:36:18+0000",
+   "legenda": "Canindé de São Francisco: 5 mitos do sertão derrubados #BrasilNoMapa #Sergipe",
+   "link": "https://www.instagram.com/reel/Dg3Y8kuBXvD/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0
+  },
   {
    "id": "18114446624238324",
    "quando": "2026-12-12T21:03:24+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg3OUxRhe1e/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18114759343915957",
@@ -103,7 +121,7 @@
    "legenda": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "link": "https://www.instagram.com/reel/Dg1_gfYMwbB/",
    "tipo": "REELS",
-   "curtidas": 21,
+   "curtidas": 22,
    "comentarios": 0
   },
   {
@@ -158,7 +176,12 @@
    "link": "https://www.instagram.com/reel/Dg1IIAshGIa/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "Quem e de Goianésia??❤️❤️"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18362196856216994",
@@ -434,31 +457,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17915632947572247",
-   "quando": "2026-12-04T06:27:39+0000",
-   "legenda": "Bujari (AC): a cidade com mais de 377 mil cabeças de boi #BrasilNoMapa #Bujari #Acre",
-   "link": "https://www.instagram.com/reel/DghDvaEoVy2/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18167385610537419",
-   "quando": "2026-12-04T05:41:14+0000",
-   "legenda": "Fortaleza (CE): a capital que tem quase 28% de toda a população do Ceará #BrasilNoMapa #Fortaleza #Ceará",
-   "link": "https://www.instagram.com/reel/Dgg-bU6BhVx/",
-   "tipo": "REELS",
-   "curtidas": 11,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Sobral",
-    "Cuiabá",
-    "Eu sou de Fortaleza 😄"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -481,7 +479,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #Shorts",
    "quando": "2026-12-12T08:45:16Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_QfE3joaUNQ"
@@ -489,7 +487,7 @@
   {
    "titulo": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #Shorts",
    "quando": "2026-12-12T08:24:39Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZmYpjH0YusI"
@@ -513,7 +511,7 @@
   {
    "titulo": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #Shorts",
    "quando": "2026-12-12T06:42:05Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RYtZmGIXE0s"
@@ -521,7 +519,7 @@
   {
    "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #Shorts",
    "quando": "2026-12-12T01:28:19Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VxSiCo1ulI4"
@@ -577,7 +575,7 @@
   {
    "titulo": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #Shorts",
    "quando": "2026-12-11T01:12:08Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bYqHQgfVXFo"
@@ -593,7 +591,7 @@
   {
    "titulo": "Macuco (RJ): o município com menos gente do estado #Shorts",
    "quando": "2026-12-10T23:52:05Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7khRdzKYEwA"
@@ -601,7 +599,7 @@
   {
    "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #Shorts",
    "quando": "2026-12-10T21:51:50Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PHbjjNoDvh4"
@@ -681,7 +679,7 @@
   {
    "titulo": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #Shorts",
    "quando": "2026-12-05T13:45:13Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5njUs1536Co"
@@ -737,7 +735,7 @@
   {
    "titulo": "Nova Iguaçu (RJ): a cidade com 24 mil hectares de Mata Atlântica #Shorts",
    "quando": "2026-12-04T13:02:59Z",
-   "views": 48,
+   "views": 51,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/DFkuVnFVfn8"
@@ -785,6 +783,20 @@
  ],
  "facebook": [
   {
+   "titulo": "Canindé de São Francisco: cânion, museu e forró em 5 passos #BrasilNoMapa #Sergipe",
+   "quando": "2026-12-13T00:03:02+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/2156727918270047/"
+  },
+  {
+   "titulo": "Canindé de São Francisco: 5 mitos do sertão derrubados #BrasilNoMapa #Sergipe",
+   "quando": "2026-12-12T22:37:10+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/2192997944632959/"
+  },
+  {
    "titulo": "Como o petróleo do pré-sal chega ao seu carro? #BrasilNoMapa #PréSal",
    "quando": "2026-12-12T21:05:08+0000",
    "views": 0,
@@ -829,7 +841,7 @@
   {
    "titulo": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #BrasilNoMapa #FusoHorário",
    "quando": "2026-12-12T12:36:01+0000",
-   "views": 154,
+   "views": 194,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1731694458372838/"
   },
@@ -843,7 +855,7 @@
   {
    "titulo": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
    "quando": "2026-12-12T11:16:56+0000",
-   "views": 154,
+   "views": 158,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1884616822662402/"
   },
@@ -857,7 +869,7 @@
   {
    "titulo": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "quando": "2026-12-12T09:35:41+0000",
-   "views": 179,
+   "views": 183,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/4648896268682068/"
   },
@@ -1049,20 +1061,6 @@
    "views": 1,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1475373567276023/"
-  },
-  {
-   "titulo": "Fortaleza (CE): a capital que tem quase 28% de toda a população do Ceará #BrasilNoMapa #Fortaleza #Ceará",
-   "quando": "2026-12-04T18:25:35+0000",
-   "views": 0,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/2130049580960775/"
-  },
-  {
-   "titulo": "Cachoeira de Goiás (GO): a segunda menor cidade do estado nasceu na beira de um córrego #BrasilNoMapa #CachoeiraDeGoiás ",
-   "quando": "2026-12-04T18:05:27+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1803404930770305/"
   }
  ],
  "pagina": {
@@ -1073,6 +1071,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 98,
-  "media_count": 89
+  "media_count": 91
  }
 }

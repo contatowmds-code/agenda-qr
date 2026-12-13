@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-12T22:13:17+00:00",
+ "conferido": "2026-12-13T00:44:48+00:00",
  "reels": [
+  {
+   "id": "18393586930236573",
+   "quando": "2026-12-12T23:57:36+0000",
+   "legenda": "São Sebastião: 3 mitos sobre Gabriel Medina, o tricampeão mundial #PaulistaNoMapa #Medina #Surf",
+   "link": "https://www.instagram.com/reel/Dg3iP1PBXdy/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18383021260208430",
+   "quando": "2026-12-12T22:21:47+0000",
+   "legenda": "Mito ou verdade: a Bauducco nasceu numa fábrica gigante? #PaulistaNoMapa #Bauducco #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dg3XSMaJGXr/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17930147349442303",
    "quando": "2026-12-12T20:52:19+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg3NCeTPavD/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18116693642270041",
@@ -80,7 +98,7 @@
    "legenda": "Bastidores da Faber-Castell: da ripa ao lápis #PaulistaNoMapa #Lápis #SãoCarlos",
    "link": "https://www.instagram.com/reel/Dg2KRJchpTs/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -143,7 +161,7 @@
    "legenda": "Como funciona o Porto de Santos? #PaulistaNoMapa #PortoDeSantos #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg1tsIwKtnf/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -161,7 +179,7 @@
    "legenda": "Como o café chega na sua xícara? #PaulistaNoMapa #Café #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg1rNNvBn0r/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -197,8 +215,8 @@
    "legenda": "Presidente Prudente: a cidade que nasceu numa trilha de boiadeiro em 1917 #PaulistaNoMapa #PresidentePrudente #SãoPaulo",
    "link": "https://www.instagram.com/reel/Dg1RVO_gMVZ/",
    "tipo": "REELS",
-   "curtidas": 45,
-   "comentarios": 2,
+   "curtidas": 46,
+   "comentarios": 3,
    "comentarios_top": [
     "Martinopolis",
     "Presidente  Bernardes"
@@ -391,31 +409,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18110195372565305",
-   "quando": "2026-12-05T00:26:55+0000",
-   "legenda": "Arandu (SP): a cidade com nome de barulho de papagaios! #PaulistaNoMapa #Arandu #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dgi_QBCvwY7/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18111133274348725",
-   "quando": "2026-12-04T22:43:48+0000",
-   "legenda": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Ourinhos #SãoPaulo #turismo",
-   "link": "https://www.instagram.com/reel/DgizcN-y4We/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "O Porto de Santos fica em São Paulo? Mito ou verdade #Shorts",
+   "quando": "2026-12-12T22:18:36Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/aGS4tmci-zc"
+  },
+  {
    "titulo": "Como uma hidrelétrica gera luz? #Shorts",
    "quando": "2026-12-12T20:16:24Z",
-   "views": 1,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Qg-2oHd4WGc"
@@ -423,7 +431,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre a água da torneira #Shorts",
    "quando": "2026-12-12T20:16:15Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZFX18QUQxvA"
@@ -431,7 +439,7 @@
   {
    "titulo": "Como o metrô de São Paulo funciona? #Shorts",
    "quando": "2026-12-12T20:15:29Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XvkyEPtBy_A"
@@ -439,7 +447,7 @@
   {
    "titulo": "Como funciona o Porto de Santos? #Shorts",
    "quando": "2026-12-12T08:15:46Z",
-   "views": 4,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4AzJOVVo7Cw"
@@ -447,7 +455,7 @@
   {
    "titulo": "Mito ou verdade: a água da torneira vem de um rio só? #Shorts",
    "quando": "2026-12-12T08:12:23Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/POdzBJ4UYZ8"
@@ -455,7 +463,7 @@
   {
    "titulo": "De onde vem a água da torneira em São Paulo? #Shorts",
    "quando": "2026-12-12T08:03:28Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/oPhLWNRsw5k"
@@ -463,7 +471,7 @@
   {
    "titulo": "Como o café chega na sua xícara? #Shorts",
    "quando": "2026-12-12T06:39:41Z",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b9GhCfnDWC0"
@@ -471,7 +479,7 @@
   {
    "titulo": "Como a cana vira etanol no interior paulista? #Shorts",
    "quando": "2026-12-12T05:15:28Z",
-   "views": 2,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/o93sCLfkLfQ"
@@ -479,15 +487,15 @@
   {
    "titulo": "Presidente Prudente: a cidade que nasceu numa trilha de boiadeiro em 1917 #Shorts",
    "quando": "2026-12-12T02:52:52Z",
-   "views": 403,
-   "curtidas": 13,
+   "views": 413,
+   "curtidas": 14,
    "comentarios": 1,
    "link": "https://youtu.be/HaTK0_YqpAY"
   },
   {
    "titulo": "Bertioga: a cidade com a primeira fortaleza do Brasil, de 1547 #Shorts",
    "quando": "2026-12-12T02:38:46Z",
-   "views": 275,
+   "views": 276,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/IKvfougoxkk"
@@ -495,7 +503,7 @@
   {
    "titulo": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município e #Shorts",
    "quando": "2026-12-12T01:48:27Z",
-   "views": 307,
+   "views": 319,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/EGZsAJpyCbo"
@@ -503,7 +511,7 @@
   {
    "titulo": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #Shorts",
    "quando": "2026-12-11T20:40:35Z",
-   "views": 19,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/BAdXco1ZR7U"
@@ -511,7 +519,7 @@
   {
    "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópol #Shorts",
    "quando": "2026-12-11T19:31:10Z",
-   "views": 18,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/s496bK3zPxQ"
@@ -519,7 +527,7 @@
   {
    "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte corren #Shorts",
    "quando": "2026-12-11T17:35:26Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/IyMVsbrAw6A"
@@ -527,7 +535,7 @@
   {
    "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #Shorts",
    "quando": "2026-12-11T15:17:17Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/jegxDxEi01E"
@@ -535,7 +543,7 @@
   {
    "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório d #Shorts",
    "quando": "2026-12-11T13:31:23Z",
-   "views": 30,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TSG5Fh9lPzU"
@@ -543,7 +551,7 @@
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
    "quando": "2026-12-11T12:59:50Z",
-   "views": 1516,
+   "views": 1521,
    "curtidas": 43,
    "comentarios": 3,
    "link": "https://youtu.be/BqKDZkQc7oc"
@@ -551,15 +559,15 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 888,
-   "curtidas": 34,
+   "views": 925,
+   "curtidas": 35,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
   },
   {
    "titulo": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #Shorts",
    "quando": "2026-12-11T00:52:06Z",
-   "views": 293,
+   "views": 301,
    "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/QrPfnhax9i8"
@@ -567,7 +575,7 @@
   {
    "titulo": "Nova Europa (SP): o IBGE contou 11.519 moradores, mas eram 9.311 #Shorts",
    "quando": "2026-12-10T18:47:55Z",
-   "views": 390,
+   "views": 391,
    "curtidas": 5,
    "comentarios": 4,
    "link": "https://youtu.be/PilCH5P82_M"
@@ -575,7 +583,7 @@
   {
    "titulo": "Barra do Turvo (SP): a cidade com mais búfalos de São Paulo! #Shorts",
    "quando": "2026-12-05T17:01:59Z",
-   "views": 55,
+   "views": 56,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/gnN9hFN4p9k"
@@ -583,7 +591,7 @@
   {
    "titulo": "Guapiara (SP): de cada 2 reais da lavoura, 1 vem do tomate! #Shorts",
    "quando": "2026-12-05T13:50:51Z",
-   "views": 57,
+   "views": 58,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/JJIH6oMioVM"
@@ -599,8 +607,8 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #Shorts",
    "quando": "2026-12-05T13:48:47Z",
-   "views": 850,
-   "curtidas": 11,
+   "views": 851,
+   "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/sVIhqZqLTPo"
   },
@@ -639,7 +647,7 @@
   {
    "titulo": "São Carlos (SP): a cidade que a lei chama de capital da tecnologia! #Shorts",
    "quando": "2026-12-04T19:20:33Z",
-   "views": 74,
+   "views": 75,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/8eVTUzg2Zb8"
@@ -647,7 +655,7 @@
   {
    "titulo": "Jacareí (SP): o nome pode ser rio dos jacarés! #Shorts",
    "quando": "2026-12-04T13:06:19Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/GdElnDQe_VY"
@@ -695,7 +703,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 489,
+   "views": 490,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -723,17 +731,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MX8zkiFeAzM"
-  },
-  {
-   "titulo": "Monções (SP): a cidade que pagou engenheiro com 1300 alqueires #Shorts",
-   "quando": "2026-12-03T15:57:21Z",
-   "views": 149,
-   "curtidas": 4,
-   "comentarios": 2,
-   "link": "https://youtu.be/Cp-Cnh90H-k"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Sebastião: 3 mitos sobre Gabriel Medina, o tricampeão mundial #PaulistaNoMapa #Medina #Surf",
+   "quando": "2026-12-12T23:58:29+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1853659942421383/"
+  },
+  {
+   "titulo": "Mito ou verdade: a Bauducco nasceu numa fábrica gigante? #PaulistaNoMapa #Bauducco #SãoPaulo",
+   "quando": "2026-12-12T22:23:40+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1960152161621400/"
+  },
   {
    "titulo": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
    "quando": "2026-12-12T20:54:08+0000",
@@ -807,7 +821,7 @@
   {
    "titulo": "Bastidores da Cacau Show: do cacau ao armazém #PaulistaNoMapa #Chocolate #Itapevi",
    "quando": "2026-12-12T11:22:03+0000",
-   "views": 149,
+   "views": 167,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1450340023754962/"
   },
@@ -898,7 +912,7 @@
   {
    "titulo": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município em 1993 #PaulistaNoMapa #SantaC",
    "quando": "2026-12-12T01:48:50+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/3404096223133742/"
   },
@@ -912,7 +926,7 @@
   {
    "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópolis #PaulistaNoMapa #TupiPaulis",
    "quando": "2026-12-11T19:31:26+0000",
-   "views": 222,
+   "views": 223,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1465781255640310/"
   },
@@ -926,7 +940,7 @@
   {
    "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #PaulistaNoMapa #JoséBonifácio #S",
    "quando": "2026-12-11T15:40:46+0000",
-   "views": 204,
+   "views": 206,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1659906932817670/"
   },
@@ -999,20 +1013,6 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1872200847531880/"
-  },
-  {
-   "titulo": "Arandu (SP): a cidade com nome de barulho de papagaios! #PaulistaNoMapa #Arandu #SãoPaulo",
-   "quando": "2026-12-05T00:41:10+0000",
-   "views": 1,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/2907242169660899/"
-  },
-  {
-   "titulo": "Ourinhos (SP): o nome dela veio de um riacho de outro estado! #Ourinhos #SãoPaulo #turismo",
-   "quando": "2026-12-04T23:00:30+0000",
-   "views": 242,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1150738861001215/"
   }
  ],
  "pagina": {
@@ -1022,7 +1022,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 187,
-  "media_count": 103
+  "followers_count": 188,
+  "media_count": 105
  }
 }

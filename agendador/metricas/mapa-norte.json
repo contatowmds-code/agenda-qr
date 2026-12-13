@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-12T22:13:17+00:00",
+ "conferido": "2026-12-13T00:44:48+00:00",
  "reels": [
+  {
+   "id": "18586772002074908",
+   "quando": "2026-12-13T00:08:34+0000",
+   "legenda": "3 coisas que ninguém te conta de Parintins, a cidade do boi #NorteNoMapa #Parintins",
+   "link": "https://www.instagram.com/reel/Dg3jf9mB6VV/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18091901201309907",
+   "quando": "2026-12-12T22:32:44+0000",
+   "legenda": "Parintins: 5 mitos e verdades sobre a cidade do boi #NorteNoMapa #Parintins",
+   "link": "https://www.instagram.com/reel/Dg3YiYxCLIa/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17898702750434865",
    "quando": "2026-12-12T20:59:09+0000",
    "legenda": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #NorteNoMapa #Parintins",
    "link": "https://www.instagram.com/reel/Dg3Nz5YBued/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18037385915879025",
@@ -376,24 +394,6 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17980241784177491",
-   "quando": "2026-12-04T21:17:59+0000",
-   "legenda": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
-   "link": "https://www.instagram.com/reel/DgipnaGzxLY/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "17872961055663452",
-   "quando": "2026-12-04T19:26:39+0000",
-   "legenda": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #NorteNoMapa #RioBranco #Acre",
-   "link": "https://www.instagram.com/reel/Dgic4fdRVXg/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -408,7 +408,7 @@
   {
    "titulo": "3 segredos da pororoca, a onda que sobe o rio #Shorts",
    "quando": "2026-12-12T08:23:39Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hFKRQeT6weU"
@@ -416,7 +416,7 @@
   {
    "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #Shorts",
    "quando": "2026-12-12T08:23:34Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8jZ3O3MIvBo"
@@ -424,7 +424,7 @@
   {
    "titulo": "Pororoca não é onda do mar: o choque que sobe o rio #Shorts",
    "quando": "2026-12-12T08:16:16Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8uaYyrH9t6w"
@@ -432,7 +432,7 @@
   {
    "titulo": "Como o açaí chega do açaizal à sua tigela? #Shorts",
    "quando": "2026-12-12T08:06:28Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8bO77aJ4zkQ"
@@ -440,7 +440,7 @@
   {
    "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
    "quando": "2026-12-12T06:42:12Z",
-   "views": 6,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/90MlhLlDoFY"
@@ -456,7 +456,7 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 196,
+   "views": 212,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
@@ -464,7 +464,7 @@
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 242,
+   "views": 290,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
@@ -472,8 +472,8 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 216,
-   "curtidas": 5,
+   "views": 242,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
   },
@@ -488,7 +488,7 @@
   {
    "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #Shorts",
    "quando": "2026-12-11T17:40:03Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eQiyhvKWZBw"
@@ -496,9 +496,9 @@
   {
    "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
    "quando": "2026-12-11T15:28:15Z",
-   "views": 11,
+   "views": 16,
    "curtidas": 1,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/qbjyoeCSv4c"
   },
   {
@@ -520,7 +520,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 294,
+   "views": 305,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -528,7 +528,7 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 158,
+   "views": 174,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
@@ -536,7 +536,7 @@
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 123,
+   "views": 129,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -544,7 +544,7 @@
   {
    "titulo": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #Shorts",
    "quando": "2026-12-05T22:31:54Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PagcmYxp3jU"
@@ -576,7 +576,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #Shorts",
    "quando": "2026-12-05T10:31:03Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/USaBqCj7Yt4"
@@ -584,7 +584,7 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 268,
+   "views": 269,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
@@ -592,7 +592,7 @@
   {
    "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #Shorts",
    "quando": "2026-12-05T01:09:21Z",
-   "views": 394,
+   "views": 395,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/vFPrUXOvnMI"
@@ -600,7 +600,7 @@
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
    "quando": "2026-12-05T00:20:48Z",
-   "views": 369,
+   "views": 371,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/4A7V9urXXkA"
@@ -632,7 +632,7 @@
   {
    "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #Shorts",
    "quando": "2026-12-04T21:15:08Z",
-   "views": 350,
+   "views": 351,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/KeW-COvwWKk"
@@ -640,7 +640,7 @@
   {
    "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #Shorts",
    "quando": "2026-12-04T19:24:27Z",
-   "views": 672,
+   "views": 673,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/LnNtHLR3foQ"
@@ -656,7 +656,7 @@
   {
    "titulo": "Bragança (PA): o navio naufragado que aparece na praia #Shorts",
    "quando": "2026-12-03T21:37:16Z",
-   "views": 22,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vEjftFZf2I8"
@@ -680,7 +680,7 @@
   {
    "titulo": "Itaituba (PA): onde a soja vira barcaça no Tapajós #Shorts",
    "quando": "2026-12-03T17:47:50Z",
-   "views": 34,
+   "views": 35,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/TDdB75XtNO4"
@@ -720,6 +720,20 @@
  ],
  "facebook": [
   {
+   "titulo": "3 coisas que ninguém te conta de Parintins, a cidade do boi #NorteNoMapa #Parintins",
+   "quando": "2026-12-13T00:08:41+0000",
+   "views": 0,
+   "segundos": 64,
+   "link": "https://www.facebook.com/reel/1517372076904715/"
+  },
+  {
+   "titulo": "Parintins: 5 mitos e verdades sobre a cidade do boi #NorteNoMapa #Parintins",
+   "quando": "2026-12-12T22:32:51+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1849547052761555/"
+  },
+  {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #NorteNoMapa #Parintins",
    "quando": "2026-12-12T20:59:00+0000",
    "views": 0,
@@ -750,7 +764,7 @@
   {
    "titulo": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
    "quando": "2026-12-12T13:26:02+0000",
-   "views": 238,
+   "views": 239,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1173444008394859/"
   },
@@ -883,7 +897,7 @@
   {
    "titulo": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #NorteNoMapa #Santarém #Pará",
    "quando": "2026-12-11T13:20:01+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 135,
    "link": "https://www.facebook.com/reel/1936671027294707/"
   },
@@ -984,20 +998,6 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1140736488874502/"
-  },
-  {
-   "titulo": "Canutama (AM): maior que Alagoas e com só 16 mil moradores #NorteNoMapa #Canutama #Amazonas",
-   "quando": "2026-12-04T21:25:53+0000",
-   "views": 2,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1146643018154970/"
-  },
-  {
-   "titulo": "Rio Branco (AC): o Brasil pagou 2 milhões de libras por ela #NorteNoMapa #RioBranco #Acre",
-   "quando": "2026-12-04T19:43:29+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/2995302850813502/"
   }
  ],
  "pagina": {
@@ -1008,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 93
+  "media_count": 95
  }
 }
