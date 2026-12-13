@@ -4667,7 +4667,10 @@
   "drive_id": "1kggCUBOqFxS7_cb5fQoM-e5_WTnQeO7h",
   "tamanho": 90147450,
   "ia": true,
-  "sha256": "2221abc9662bb34dddacf07dfe0952f6c48ecd407e349d5b0a68c8c73ece2aca"
+  "sha256": "2221abc9662bb34dddacf07dfe0952f6c48ecd407e349d5b0a68c8c73ece2aca",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-ceramica-a.mp4",
+  "gh_asset": 874188353,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte construtor-cupuacu-a Como o cupuaçu vira suco e c",
