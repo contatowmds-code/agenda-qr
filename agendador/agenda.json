@@ -4157,7 +4157,10 @@
   "sha256": "ea7adbcbf8730b65c74347d4e1cc1c4111d0c5985992363851b0c21fe18d29a1",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1501402-v4.mp4",
   "gh_asset": 871923679,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 08:50 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-sc 7812120102 Tupy: 5 mitos e verdades sobre o bloco de",
