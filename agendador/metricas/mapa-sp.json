@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-13T00:44:48+00:00",
+ "conferido": "2026-12-13T03:52:34+00:00",
  "reels": [
+  {
+   "id": "18129672779516622",
+   "quando": "2026-12-13T01:24:11+0000",
+   "legenda": "Ubatuba não é só praia: mais de 80% é parque! #PaulistaNoMapa #Ubatuba",
+   "link": "https://www.instagram.com/reel/Dg3sJ36uU-4/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz de Mauá"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18393586930236573",
    "quando": "2026-12-12T23:57:36+0000",
    "legenda": "São Sebastião: 3 mitos sobre Gabriel Medina, o tricampeão mundial #PaulistaNoMapa #Medina #Surf",
    "link": "https://www.instagram.com/reel/Dg3iP1PBXdy/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18383021260208430",
@@ -400,15 +414,6 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17914957470304935",
-   "quando": "2026-12-05T01:01:45+0000",
-   "legenda": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #VárzeaPaulista #SãoPaulo #orquíde",
-   "link": "https://www.instagram.com/reel/DgjDQS2R3x6/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -423,7 +428,7 @@
   {
    "titulo": "Como uma hidrelétrica gera luz? #Shorts",
    "quando": "2026-12-12T20:16:24Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Qg-2oHd4WGc"
@@ -439,7 +444,7 @@
   {
    "titulo": "Como o metrô de São Paulo funciona? #Shorts",
    "quando": "2026-12-12T20:15:29Z",
-   "views": 4,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XvkyEPtBy_A"
@@ -447,7 +452,7 @@
   {
    "titulo": "Como funciona o Porto de Santos? #Shorts",
    "quando": "2026-12-12T08:15:46Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4AzJOVVo7Cw"
@@ -455,7 +460,7 @@
   {
    "titulo": "Mito ou verdade: a água da torneira vem de um rio só? #Shorts",
    "quando": "2026-12-12T08:12:23Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/POdzBJ4UYZ8"
@@ -487,7 +492,7 @@
   {
    "titulo": "Presidente Prudente: a cidade que nasceu numa trilha de boiadeiro em 1917 #Shorts",
    "quando": "2026-12-12T02:52:52Z",
-   "views": 413,
+   "views": 418,
    "curtidas": 14,
    "comentarios": 1,
    "link": "https://youtu.be/HaTK0_YqpAY"
@@ -495,15 +500,15 @@
   {
    "titulo": "Bertioga: a cidade com a primeira fortaleza do Brasil, de 1547 #Shorts",
    "quando": "2026-12-12T02:38:46Z",
-   "views": 276,
-   "curtidas": 9,
+   "views": 279,
+   "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/IKvfougoxkk"
   },
   {
    "titulo": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município e #Shorts",
    "quando": "2026-12-12T01:48:27Z",
-   "views": 319,
+   "views": 369,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/EGZsAJpyCbo"
@@ -511,7 +516,7 @@
   {
    "titulo": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #Shorts",
    "quando": "2026-12-11T20:40:35Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/BAdXco1ZR7U"
@@ -519,7 +524,7 @@
   {
    "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópol #Shorts",
    "quando": "2026-12-11T19:31:10Z",
-   "views": 25,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/s496bK3zPxQ"
@@ -527,7 +532,7 @@
   {
    "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte corren #Shorts",
    "quando": "2026-12-11T17:35:26Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/IyMVsbrAw6A"
@@ -535,7 +540,7 @@
   {
    "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #Shorts",
    "quando": "2026-12-11T15:17:17Z",
-   "views": 15,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/jegxDxEi01E"
@@ -543,7 +548,7 @@
   {
    "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório d #Shorts",
    "quando": "2026-12-11T13:31:23Z",
-   "views": 34,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TSG5Fh9lPzU"
@@ -551,7 +556,7 @@
   {
    "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #Shorts",
    "quando": "2026-12-11T12:59:50Z",
-   "views": 1521,
+   "views": 1523,
    "curtidas": 43,
    "comentarios": 3,
    "link": "https://youtu.be/BqKDZkQc7oc"
@@ -559,7 +564,7 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 925,
+   "views": 956,
    "curtidas": 35,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
@@ -567,7 +572,7 @@
   {
    "titulo": "Santa Fé do Sul (SP): a cidade que nasceu de um plano pra achar petróleo #Shorts",
    "quando": "2026-12-11T00:52:06Z",
-   "views": 301,
+   "views": 309,
    "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/QrPfnhax9i8"
@@ -607,7 +612,7 @@
   {
    "titulo": "Borá (SP): a menor cidade do estado inteiro! #Shorts",
    "quando": "2026-12-05T13:48:47Z",
-   "views": 851,
+   "views": 853,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/sVIhqZqLTPo"
@@ -615,7 +620,7 @@
   {
    "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #Shorts",
    "quando": "2026-12-05T01:00:24Z",
-   "views": 583,
+   "views": 584,
    "curtidas": 8,
    "comentarios": 5,
    "link": "https://youtu.be/xRWekClYMWM"
@@ -703,7 +708,7 @@
   {
    "titulo": "Sumaré (SP): pulou de 23 mil para 100 mil moradores em 10 anos #Shorts",
    "quando": "2026-12-04T01:06:06Z",
-   "views": 490,
+   "views": 492,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/_n-zyfO5eNo"
@@ -734,6 +739,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ubatuba não é só praia: mais de 80% é parque! #PaulistaNoMapa #Ubatuba",
+   "quando": "2026-12-13T01:26:17+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1151458017803130/"
+  },
   {
    "titulo": "São Sebastião: 3 mitos sobre Gabriel Medina, o tricampeão mundial #PaulistaNoMapa #Medina #Surf",
    "quando": "2026-12-12T23:58:29+0000",
@@ -1006,13 +1018,6 @@
    "views": 0,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1654239373115704/"
-  },
-  {
-   "titulo": "Várzea Paulista (SP): uma das menores cidades do estado, com quase 120 mil moradores! #VárzeaPaulista #SãoPaulo #orquíde",
-   "quando": "2026-12-05T01:20:44+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1872200847531880/"
   }
  ],
  "pagina": {
@@ -1023,6 +1028,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 188,
-  "media_count": 105
+  "media_count": 106
  }
 }

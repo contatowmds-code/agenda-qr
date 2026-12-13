@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T00:44:48+00:00",
+ "conferido": "2026-12-13T03:52:34+00:00",
  "reels": [
+  {
+   "id": "18090011129331741",
+   "quando": "2026-12-13T01:05:59+0000",
+   "legenda": "Os 5 passos da Randon: da oficina ao mundo #GauchoNoMapa #Randon #CaxiasdoSul",
+   "link": "https://www.instagram.com/reel/Dg3qFWxysDC/",
+   "tipo": "REELS",
+   "curtidas": 37,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18093001121705729",
    "quando": "2026-12-12T23:45:31+0000",
    "legenda": "4 mitos sobre a Randon: o que é verdade? #GauchoNoMapa #Randon #CaxiasdoSul",
    "link": "https://www.instagram.com/reel/Dg3g3UhBYnT/",
    "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 19,
+   "comentarios": 0
   },
   {
    "id": "18122323355597529",
@@ -26,7 +35,7 @@
    "legenda": "Como nasce a geada no pampa gaúcho? #GauchoNoMapa #Geada #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dg2_81iBtFt/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -206,7 +215,7 @@
    "legenda": "Como nasce uma faca Tramontina? #GauchoNoMapa #Tramontina #RioGrandedoSul",
    "link": "https://www.instagram.com/reel/Dg1abYihH9V/",
    "tipo": "REELS",
-   "curtidas": 36,
+   "curtidas": 40,
    "comentarios": 0
   },
   {
@@ -352,7 +361,7 @@
    "legenda": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
    "link": "https://www.instagram.com/reel/DgzbYVZhFyP/",
    "tipo": "REELS",
-   "curtidas": 30,
+   "curtidas": 31,
    "comentarios": 6,
    "comentarios_top": [
     "😍🤝🏼",
@@ -392,35 +401,14 @@
    ],
    "comentarios_lidos": 7,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17917242735570936",
-   "quando": "2026-12-09T21:44:18+0000",
-   "legenda": "Porto Alegre: rio ou lago? A capital gaúcha no mapa! #GaúchoNoMapa #PortoAlegre #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgvkUMKyKGq/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 13,
-   "comentarios_top": [
-    "Frederico Westphalen",
-    "Frederico Westphalen",
-    "Frederico Westphalen",
-    "Frederico Westphalen",
-    "Frederico Westphalen",
-    "Frederico Westphalen",
-    "Frederico Westphalen",
-    "Frederico Westphalen"
-   ],
-   "comentarios_lidos": 13,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Como a Marcopolo faz um ônibus em Caxias do Sul? #Shorts",
    "quando": "2026-12-12T16:57:05Z",
-   "views": 12,
-   "curtidas": 2,
+   "views": 24,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/rwZ8BEXbsy4"
   },
@@ -459,7 +447,7 @@
   {
    "titulo": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #Shorts",
    "quando": "2026-12-12T12:19:31Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/EvzTwe-K3Yw"
@@ -467,7 +455,7 @@
   {
    "titulo": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #Shorts",
    "quando": "2026-12-12T11:34:18Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4d29fV_aV7I"
@@ -475,7 +463,7 @@
   {
    "titulo": "Como a lã vira poncho gaúcho? #Shorts",
    "quando": "2026-12-12T11:26:46Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8lS13MrZEv8"
@@ -523,7 +511,7 @@
   {
    "titulo": "4 mitos do churrasco gaúcho que você acredita #Shorts",
    "quando": "2026-12-12T08:21:43Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1B4U7z-jzV8"
@@ -539,7 +527,7 @@
   {
    "titulo": "Como nasceu o churrasco gaúcho? #Shorts",
    "quando": "2026-12-12T07:57:16Z",
-   "views": 164,
+   "views": 160,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/U-MWjDcUnp4"
@@ -547,7 +535,7 @@
   {
    "titulo": "Como a araucária faz o pinhão? #Shorts",
    "quando": "2026-12-12T04:55:55Z",
-   "views": 912,
+   "views": 919,
    "curtidas": 22,
    "comentarios": 1,
    "link": "https://youtu.be/QIfYfrFgnpY"
@@ -555,15 +543,15 @@
   {
    "titulo": "3 mitos sobre a faca Tramontina que você acredita #Shorts",
    "quando": "2026-12-12T04:28:52Z",
-   "views": 756,
-   "curtidas": 11,
+   "views": 835,
+   "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/otqUBUscJFw"
   },
   {
    "titulo": "Como o vento vira luz? #Shorts",
    "quando": "2026-12-12T04:24:24Z",
-   "views": 994,
+   "views": 1000,
    "curtidas": 23,
    "comentarios": 0,
    "link": "https://youtu.be/JNZOAL8-4MA"
@@ -579,15 +567,15 @@
   {
    "titulo": "Como o arroz chega no seu prato? #Shorts",
    "quando": "2026-12-12T04:03:36Z",
-   "views": 1074,
-   "curtidas": 28,
+   "views": 1137,
+   "curtidas": 27,
    "comentarios": 0,
    "link": "https://youtu.be/5vYxYhYlOdM"
   },
   {
    "titulo": "Como o vinho nasce na Serra Gaúcha? #Shorts",
    "quando": "2026-12-12T03:51:25Z",
-   "views": 956,
+   "views": 957,
    "curtidas": 13,
    "comentarios": 0,
    "link": "https://youtu.be/bXtuRWAjHTw"
@@ -595,15 +583,15 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T03:31:15Z",
-   "views": 937,
-   "curtidas": 14,
+   "views": 955,
+   "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/tMmYrrPETAs"
   },
   {
    "titulo": "Caraá (RS): a cidade com nome de taquara e 45 toneladas de mel por ano #Shorts",
    "quando": "2026-12-12T02:16:07Z",
-   "views": 370,
+   "views": 376,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/XO4DCwbOdjY"
@@ -611,7 +599,7 @@
   {
    "titulo": "Progresso (RS): a cidade que já foi Gramado São Francisco e tem 2,5 milhões de galinhas #Shorts",
    "quando": "2026-12-12T02:04:05Z",
-   "views": 120,
+   "views": 133,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/NVMiVXZyV64"
@@ -627,7 +615,7 @@
   {
    "titulo": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da mús #Shorts",
    "quando": "2026-12-11T19:47:31Z",
-   "views": 125,
+   "views": 126,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Ac20DpKvWsY"
@@ -635,7 +623,7 @@
   {
    "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de ga #Shorts",
    "quando": "2026-12-11T18:03:39Z",
-   "views": 73,
+   "views": 79,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/UQGdUCHDvjc"
@@ -651,7 +639,7 @@
   {
    "titulo": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #Shorts",
    "quando": "2026-12-11T17:05:35Z",
-   "views": 288,
+   "views": 317,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/uSRs9XIM408"
@@ -675,7 +663,7 @@
   {
    "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #Shorts",
    "quando": "2026-12-11T10:20:26Z",
-   "views": 32,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/HqgAPPRIxnU"
@@ -691,7 +679,7 @@
   {
    "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #Shorts",
    "quando": "2026-12-11T01:27:35Z",
-   "views": 33,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b12ZByVYIUM"
@@ -699,7 +687,7 @@
   {
    "titulo": "São Sepé (RS): 150 anos, 98 mil bois e a história de Sepé Tiaraju #Shorts",
    "quando": "2026-12-11T00:16:15Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/SIxrikqWiYM"
@@ -715,7 +703,7 @@
   {
    "titulo": "Sant'Ana do Livramento: atravessa a rua e tá no Uruguai! #GaúchoNoMapa #Livramento #RioGrandeDoSul",
    "quando": "2026-12-09T01:57:16Z",
-   "views": 132,
+   "views": 133,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/X3K_iybaxsQ"
@@ -738,6 +726,13 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Os 5 passos da Randon: da oficina ao mundo #GauchoNoMapa #Randon #CaxiasdoSul",
+   "quando": "2026-12-13T01:06:06+0000",
+   "views": 0,
+   "segundos": 92,
+   "link": "https://www.facebook.com/reel/4236691203128384/"
+  },
   {
    "titulo": "4 mitos sobre a Randon: o que é verdade? #GauchoNoMapa #Randon #CaxiasdoSul",
    "quando": "2026-12-12T23:45:37+0000",
@@ -951,7 +946,7 @@
   {
    "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de gado #GaúchoNoMapa #Garruchos #R",
    "quando": "2026-12-11T18:04:35+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 134,
    "link": "https://www.facebook.com/reel/2259946964872710/"
   },
@@ -1010,13 +1005,6 @@
    "views": 0,
    "segundos": 156,
    "link": "https://www.facebook.com/reel/1201904785506719/"
-  },
-  {
-   "titulo": "Porto Alegre: rio ou lago? A capital gaúcha no mapa! #GaúchoNoMapa #PortoAlegre #RioGrandeDoSul",
-   "quando": "2026-12-09T21:44:20+0000",
-   "views": 212,
-   "segundos": 175,
-   "link": "https://www.facebook.com/reel/1992929565418195/"
   }
  ],
  "pagina": {
@@ -1026,7 +1014,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1830,
-  "media_count": 131
+  "followers_count": 1836,
+  "media_count": 132
  }
 }

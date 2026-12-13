@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-13T00:44:48+00:00",
+ "conferido": "2026-12-13T03:52:34+00:00",
  "reels": [
+  {
+   "id": "18092961776292252",
+   "quando": "2026-12-13T02:24:18+0000",
+   "legenda": "Belém: 3 mitos sobre a cantora Gaby Amarantos #NorteNoMapa #Belém #Pará",
+   "link": "https://www.instagram.com/reel/Dg3zDYuN5TO/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18071880659790511",
+   "quando": "2026-12-13T01:16:46+0000",
+   "legenda": "Belém: a cantora Gaby Amarantos nasceu aqui e você nem sabia #NorteNoMapa #Belém #Pará",
+   "link": "https://www.instagram.com/reel/Dg3rTyaqVGB/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18586772002074908",
    "quando": "2026-12-13T00:08:34+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg3jf9mB6VV/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18091901201309907",
@@ -376,31 +394,13 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17920137957510025",
-   "quando": "2026-12-04T22:50:29+0000",
-   "legenda": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #NorteNoMapa #Pracuúba #Amapá",
-   "link": "https://www.instagram.com/reel/Dgi0NWhNsAA/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18144413278624643",
-   "quando": "2026-12-04T21:47:06+0000",
-   "legenda": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #NorteNoMapa #Cujubim #Rondônia",
-   "link": "https://www.instagram.com/reel/Dgis9Z1hkv4/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Açaí não é doce? 6 mitos que todo mundo acredita #Shorts",
    "quando": "2026-12-12T08:39:32Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1vv_orSG7IM"
@@ -416,7 +416,7 @@
   {
    "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #Shorts",
    "quando": "2026-12-12T08:23:34Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8jZ3O3MIvBo"
@@ -424,7 +424,7 @@
   {
    "titulo": "Pororoca não é onda do mar: o choque que sobe o rio #Shorts",
    "quando": "2026-12-12T08:16:16Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8uaYyrH9t6w"
@@ -440,7 +440,7 @@
   {
    "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
    "quando": "2026-12-12T06:42:12Z",
-   "views": 9,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/90MlhLlDoFY"
@@ -448,7 +448,7 @@
   {
    "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #Shorts",
    "quando": "2026-12-12T05:21:09Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/IYz7ssajd4I"
@@ -456,24 +456,24 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 212,
-   "curtidas": 5,
+   "views": 234,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
   },
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 290,
-   "curtidas": 6,
+   "views": 340,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
   },
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 242,
-   "curtidas": 6,
+   "views": 268,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
   },
@@ -496,7 +496,7 @@
   {
    "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
    "quando": "2026-12-11T15:28:15Z",
-   "views": 16,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qbjyoeCSv4c"
@@ -520,7 +520,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 305,
+   "views": 311,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -528,7 +528,7 @@
   {
    "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
    "quando": "2026-12-11T01:24:02Z",
-   "views": 174,
+   "views": 176,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/u9XxrBDLw1k"
@@ -536,7 +536,7 @@
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 129,
+   "views": 130,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -584,7 +584,7 @@
   {
    "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #Shorts",
    "quando": "2026-12-05T01:41:24Z",
-   "views": 269,
+   "views": 270,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hCHTOsrFhCk"
@@ -664,7 +664,7 @@
   {
    "titulo": "Pugmil (TO): a cidade que ganhou o nome de uma máquina de moer cascalho #Shorts",
    "quando": "2026-12-03T20:09:37Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/hVkvVE7JJKM"
@@ -674,7 +674,7 @@
    "quando": "2026-12-03T18:37:01Z",
    "views": 12,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/RtZ1yPZcJ7M"
   },
   {
@@ -720,6 +720,20 @@
  ],
  "facebook": [
   {
+   "titulo": "Belém: 3 mitos sobre a cantora Gaby Amarantos #NorteNoMapa #Belém #Pará",
+   "quando": "2026-12-13T02:24:23+0000",
+   "views": 0,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1172257332118499/"
+  },
+  {
+   "titulo": "Belém: a cantora Gaby Amarantos nasceu aqui e você nem sabia #NorteNoMapa #Belém #Pará",
+   "quando": "2026-12-13T01:16:52+0000",
+   "views": 0,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/2358956984644611/"
+  },
+  {
    "titulo": "3 coisas que ninguém te conta de Parintins, a cidade do boi #NorteNoMapa #Parintins",
    "quando": "2026-12-13T00:08:41+0000",
    "views": 0,
@@ -764,7 +778,7 @@
   {
    "titulo": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
    "quando": "2026-12-12T13:26:02+0000",
-   "views": 239,
+   "views": 241,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1173444008394859/"
   },
@@ -785,7 +799,7 @@
   {
    "titulo": "Como a seringueira da Amazônia vira pneu? #NorteNoMapa #Borracha #Amazônia",
    "quando": "2026-12-12T09:41:01+0000",
-   "views": 257,
+   "views": 258,
    "segundos": 64,
    "link": "https://www.facebook.com/reel/2354679352041653/"
   },
@@ -984,20 +998,6 @@
    "views": 3,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1474314554092952/"
-  },
-  {
-   "titulo": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #NorteNoMapa #Pracuúba #Amapá",
-   "quando": "2026-12-04T23:04:04+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1140576158978880/"
-  },
-  {
-   "titulo": "Cujubim (RO): o IBGE esperava 27 mil moradores e o Censo contou 14 mil #NorteNoMapa #Cujubim #Rondônia",
-   "quando": "2026-12-04T22:18:51+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1140736488874502/"
   }
  ],
  "pagina": {
@@ -1008,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 95
+  "media_count": 97
  }
 }

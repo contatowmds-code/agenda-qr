@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-13T00:44:48+00:00",
+ "conferido": "2026-12-13T03:52:34+00:00",
  "reels": [
+  {
+   "id": "17963956863012034",
+   "quando": "2026-12-13T02:46:44+0000",
+   "legenda": "5 lugares para conhecer em Diamantino, no coração de Mato Grosso #MatoGrossoNoMapa #Diamantino",
+   "link": "https://www.instagram.com/reel/Dg31nKQNZxx/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17998049100057642",
+   "quando": "2026-12-13T01:13:29+0000",
+   "legenda": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
+   "link": "https://www.instagram.com/reel/Dg3q7Hpqthz/",
+   "tipo": "REELS",
+   "curtidas": 36,
+   "comentarios": 0
+  },
   {
    "id": "17917500909579663",
    "quando": "2026-12-12T23:42:26+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg3ggq6NHiO/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17998607102846510",
@@ -17,8 +35,17 @@
    "legenda": "Cuiabá: o apresentador Otaviano Costa é daqui e você nem sabia #MatoGrossoNoMapa #Cuiabá",
    "link": "https://www.instagram.com/reel/Dg3YIdahI-n/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
+   "curtidas": 40,
+   "comentarios": 5,
+   "comentarios_top": [
+    "Ele também e o meu tio",
+    "Eu ja vi ele pessoal mente",
+    "Ele é primo da prima da minha vo",
+    "Eu conheso ele",
+    "Euu"
+   ],
+   "comentarios_lidos": 5,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18107833373533668",
@@ -26,7 +53,7 @@
    "legenda": "Diamantino (MT): a cidade que nasceu do ouro e dos diamantes #MatoGrossoNoMapa #Diamantino",
    "link": "https://www.instagram.com/reel/Dg3OxveIASZ/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 13,
    "comentarios": 1,
    "comentarios_top": [
     "Barra do garças MT"
@@ -49,7 +76,7 @@
    "legenda": "Cuiabá: antes da fama, os 5 passos de Otaviano Costa até a TV #MatoGrossoNoMapa #Cuiabá",
    "link": "https://www.instagram.com/reel/Dg2zkm9O839/",
    "tipo": "REELS",
-   "curtidas": 36,
+   "curtidas": 38,
    "comentarios": 0
   },
   {
@@ -58,7 +85,7 @@
    "legenda": "Cuiabá: 3 mitos sobre Otaviano Costa, o cuiabano da TV #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg2nQKGMpfp/",
    "tipo": "REELS",
-   "curtidas": 45,
+   "curtidas": 46,
    "comentarios": 2,
    "comentarios_top": [
     "Primeiro fixa",
@@ -73,7 +100,7 @@
    "legenda": "Como o milho do Mato Grosso vira combustível? #MatoGrossoNoMapa #Etanol #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg2QCP7RKNu/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 20,
    "comentarios": 0
   },
   {
@@ -164,7 +191,12 @@
    "link": "https://www.instagram.com/reel/Dg1kgD2uZmP/",
    "tipo": "REELS",
    "curtidas": 8,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Eu sendo mato-grossense e vendo o vídeo"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17925189567464147",
@@ -181,7 +213,7 @@
    "legenda": "Como o Pantanal enche e esvazia? #MatoGrossoNoMapa #Pantanal #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg1fCBmsg_k/",
    "tipo": "REELS",
-   "curtidas": 33,
+   "curtidas": 34,
    "comentarios": 0
   },
   {
@@ -208,19 +240,20 @@
    "legenda": "Aripuanã (MT): a cidade da água de pedra #MatoGrossoNoMapa #Aripuanã #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg1MX1ro90i/",
    "tipo": "REELS",
-   "curtidas": 71,
-   "comentarios": 9,
+   "curtidas": 76,
+   "comentarios": 13,
    "comentarios_top": [
     "Eu sou de aripuana",
     "Nova união MT",
     "Alta floresta",
     "Mapa",
+    "Mapa",
+    "Esqueceu das mineradora",
     "Eu conheço gravei o vídeo das andorinhas kkkkkkkk",
-    "Pula pro lado e faz juruena kkk",
-    "Mapa"
+    "Pula pro lado e faz juruena kkk"
    ],
-   "comentarios_lidos": 7,
-   "mapa_nos_comentarios": 2
+   "comentarios_lidos": 9,
+   "mapa_nos_comentarios": 3
   },
   {
    "id": "18178173406413091",
@@ -503,50 +536,13 @@
    ],
    "comentarios_lidos": 7,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18106719197381826",
-   "quando": "2026-12-04T23:27:13+0000",
-   "legenda": "Boa Esperança do Norte (MT): a cidade mais nova do Brasil #MatoGrossoNoMapa #BoaEsperançaDoNorte #MatoGrosso",
-   "link": "https://www.instagram.com/reel/Dgi4ay8hic8/",
-   "tipo": "REELS",
-   "curtidas": 13,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Araputanga",
-    "Ribeirão Cascalheira",
-    "General Carneiro"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18110709188368343",
-   "quando": "2026-12-04T22:47:42+0000",
-   "legenda": "Campos de Júlio, MT: a cidade que cresceu mais de 3 vezes e tem só 1 morador por km² #CamposDeJúlio #MatoGrosso #MatoGro",
-   "link": "https://www.instagram.com/reel/Dgiz5V0Buvz/",
-   "tipo": "REELS",
-   "curtidas": 14,
-   "comentarios": 14,
-   "comentarios_top": [
-    "Primeiro comodoro MT pfvr v",
-    "Comodoro mt",
-    "Nova lacerrdaaa",
-    "Comodoro",
-    "Comodoro",
-    "Comodoro",
-    "Comodoro",
-    "Comodoro"
-   ],
-   "comentarios_lidos": 14,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Cuiabá: antes da fama, os 5 passos de Otaviano Costa até a TV #Shorts",
    "quando": "2026-12-12T17:07:46Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/658NuFtOpVs"
@@ -554,7 +550,7 @@
   {
    "titulo": "Cuiabá: 3 mitos sobre Otaviano Costa, o cuiabano da TV #Shorts",
    "quando": "2026-12-12T15:20:02Z",
-   "views": 7,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/pMkB6RxrGoM"
@@ -570,7 +566,7 @@
   {
    "titulo": "Como a Amaggi funciona? #Shorts",
    "quando": "2026-12-12T10:28:20Z",
-   "views": 12,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Cvc3IQuWJGM"
@@ -586,7 +582,7 @@
   {
    "titulo": "Como nasce uma cachoeira na Chapada dos Guimarães? #Shorts",
    "quando": "2026-12-12T09:08:26Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NYHLt4vUw0o"
@@ -594,7 +590,7 @@
   {
    "titulo": "Mito ou verdade: 8 coisas sobre o algodão de Mato Grosso #Shorts",
    "quando": "2026-12-12T09:00:09Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4P5XBkAlP5U"
@@ -602,23 +598,23 @@
   {
    "titulo": "Como o algodão de Mato Grosso vira camiseta? #Shorts",
    "quando": "2026-12-12T08:52:15Z",
-   "views": 235,
-   "curtidas": 4,
+   "views": 290,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Ebw2PrGCBcc"
   },
   {
    "titulo": "3 lugares por onde passa a soja de Mato Grosso #Shorts",
    "quando": "2026-12-12T08:34:26Z",
-   "views": 114,
-   "curtidas": 3,
+   "views": 126,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/gvZP_uBY-YE"
   },
   {
    "titulo": "Como o algodão do Mato Grosso vira camiseta? #Shorts",
    "quando": "2026-12-12T08:28:43Z",
-   "views": 921,
+   "views": 928,
    "curtidas": 26,
    "comentarios": 0,
    "link": "https://youtu.be/eUEBi8FuS5E"
@@ -626,7 +622,7 @@
   {
    "titulo": "Mito ou verdade: a soja de Mato Grosso sai pelo mar? #Shorts",
    "quando": "2026-12-12T08:24:59Z",
-   "views": 97,
+   "views": 117,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hyOGAGyh3LE"
@@ -634,7 +630,7 @@
   {
    "titulo": "Como a energia do rio chega na sua casa? #Shorts",
    "quando": "2026-12-12T08:22:36Z",
-   "views": 244,
+   "views": 258,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/JUAR49WmhD0"
@@ -642,15 +638,15 @@
   {
    "titulo": "Se você já comeu frango, talvez a soja veio de MT #Shorts",
    "quando": "2026-12-12T08:05:17Z",
-   "views": 70,
-   "curtidas": 3,
+   "views": 80,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/FRM0iXlQedc"
   },
   {
    "titulo": "Como a soja vira carga no Mato Grosso? #Shorts",
    "quando": "2026-12-12T05:21:29Z",
-   "views": 1110,
+   "views": 1113,
    "curtidas": 48,
    "comentarios": 0,
    "link": "https://youtu.be/g-KdO47OFaA"
@@ -658,7 +654,7 @@
   {
    "titulo": "Como o Pantanal enche e esvazia? #Shorts",
    "quando": "2026-12-12T04:48:06Z",
-   "views": 108,
+   "views": 110,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/RNla5-cX9RQ"
@@ -666,7 +662,7 @@
   {
    "titulo": "Serra Nova Dourada (MT): a cidade com nome escolhido pela comunidade #Shorts",
    "quando": "2026-12-12T02:20:52Z",
-   "views": 278,
+   "views": 281,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/MVc7hEaWcNs"
@@ -674,7 +670,7 @@
   {
    "titulo": "Aripuanã (MT): a cidade da água de pedra #Shorts",
    "quando": "2026-12-12T02:09:46Z",
-   "views": 214,
+   "views": 225,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/AycFvL67MPk"
@@ -682,8 +678,8 @@
   {
    "titulo": "Alto Taquari (MT): onde nasceu o primeiro pé de soja do estado #Shorts",
    "quando": "2026-12-11T20:36:01Z",
-   "views": 1049,
-   "curtidas": 30,
+   "views": 1061,
+   "curtidas": 31,
    "comentarios": 4,
    "link": "https://youtu.be/uIOfMIPIqIQ"
   },
@@ -715,14 +711,14 @@
    "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #Shorts",
    "quando": "2026-12-11T17:12:23Z",
    "views": 86,
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/vI-uj-3lr2Q"
   },
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #Shorts",
    "quando": "2026-12-11T14:57:15Z",
-   "views": 851,
+   "views": 856,
    "curtidas": 46,
    "comentarios": 5,
    "link": "https://youtu.be/pgUnXEY-uzs"
@@ -738,15 +734,15 @@
   {
    "titulo": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #Shorts",
    "quando": "2026-12-11T10:28:21Z",
-   "views": 873,
-   "curtidas": 28,
+   "views": 874,
+   "curtidas": 29,
    "comentarios": 4,
    "link": "https://youtu.be/vhAPHSrAuVk"
   },
   {
    "titulo": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #Shorts",
    "quando": "2026-12-11T09:43:03Z",
-   "views": 163,
+   "views": 164,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/lvqnmiDOshI"
@@ -754,7 +750,7 @@
   {
    "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #Shorts",
    "quando": "2026-12-10T23:43:43Z",
-   "views": 814,
+   "views": 818,
    "curtidas": 32,
    "comentarios": 4,
    "link": "https://youtu.be/StPnRdMyIl4"
@@ -786,7 +782,7 @@
   {
    "titulo": "Itiquira (MT): a cidade onde só a soja vale quase R$ 2 bi #Shorts",
    "quando": "2026-12-05T09:44:16Z",
-   "views": 517,
+   "views": 518,
    "curtidas": 17,
    "comentarios": 7,
    "link": "https://youtu.be/v9VpWSXaXSo"
@@ -802,7 +798,7 @@
   {
    "titulo": "Alto Paraguai (MT): a cidade onde nasce o Rio Paraguai #Shorts",
    "quando": "2026-12-05T01:03:26Z",
-   "views": 1111,
+   "views": 1112,
    "curtidas": 43,
    "comentarios": 3,
    "link": "https://youtu.be/Kzs_VXeSqcU"
@@ -818,7 +814,7 @@
   {
    "titulo": "Boa Esperança do Norte (MT): a cidade mais nova do Brasil #Shorts",
    "quando": "2026-12-04T23:25:09Z",
-   "views": 109,
+   "views": 110,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/Ekx6uLqeymg"
@@ -858,7 +854,7 @@
   {
    "titulo": "Santo Afonso (MT): a cidade que nasceu do telégrafo #Shorts",
    "quando": "2026-12-04T09:00:25Z",
-   "views": 1210,
+   "views": 1211,
    "curtidas": 25,
    "comentarios": 6,
    "link": "https://youtu.be/cyZoW7sS_4M"
@@ -866,72 +862,86 @@
  ],
  "facebook": [
   {
+   "titulo": "5 lugares para conhecer em Diamantino, no coração de Mato Grosso #MatoGrossoNoMapa #Diamantino",
+   "quando": "2026-12-13T02:46:50+0000",
+   "views": 1,
+   "segundos": 96,
+   "link": "https://www.facebook.com/reel/1207647001745103/"
+  },
+  {
+   "titulo": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
+   "quando": "2026-12-13T01:13:37+0000",
+   "views": 5,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1671124098127219/"
+  },
+  {
    "titulo": "Amaggi: 4 mitos e 4 verdades #MatoGrossoNoMapa #Amaggi #Soja",
    "quando": "2026-12-12T23:42:32+0000",
-   "views": 5,
+   "views": 7,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1468194342055379/"
   },
   {
    "titulo": "Cuiabá: o apresentador Otaviano Costa é daqui e você nem sabia #MatoGrossoNoMapa #Cuiabá",
    "quando": "2026-12-12T22:29:20+0000",
-   "views": 3,
+   "views": 8,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/2007772120608110/"
   },
   {
    "titulo": "Diamantino (MT): a cidade que nasceu do ouro e dos diamantes #MatoGrossoNoMapa #Diamantino",
    "quando": "2026-12-12T21:07:33+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1746904900369253/"
   },
   {
    "titulo": "5 passos da Amaggi, do adubo ao navio #MatoGrossoNoMapa #Amaggi #Soja",
    "quando": "2026-12-12T19:02:31+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2498918063964554/"
   },
   {
    "titulo": "Cuiabá: antes da fama, os 5 passos de Otaviano Costa até a TV #MatoGrossoNoMapa #Cuiabá",
    "quando": "2026-12-12T17:10:11+0000",
-   "views": 12,
+   "views": 15,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/2242673576647761/"
   },
   {
    "titulo": "Cuiabá: 3 mitos sobre Otaviano Costa, o cuiabano da TV #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "quando": "2026-12-12T15:22:26+0000",
-   "views": 10,
+   "views": 12,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1153728827472901/"
   },
   {
    "titulo": "Como o milho do Mato Grosso vira combustível? #MatoGrossoNoMapa #Etanol #MatoGrosso",
    "quando": "2026-12-12T11:59:19+0000",
-   "views": 545,
+   "views": 552,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1166428635790204/"
   },
   {
    "titulo": "Como a Amaggi funciona? #MatoGrossoNoMapa #Amaggi #Soja",
    "quando": "2026-12-12T10:30:31+0000",
-   "views": 359,
+   "views": 389,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1845708673428060/"
   },
   {
    "titulo": "Quantas etapas vão da flor do algodão até a sua roupa? #MatoGrossoNoMapa #Algodão #Moda",
    "quando": "2026-12-12T09:17:02+0000",
-   "views": 249,
+   "views": 250,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/1577271394165069/"
   },
   {
    "titulo": "Como nasce uma cachoeira na Chapada dos Guimarães? #MatoGrossoNoMapa #Chapada #MatoGrosso",
    "quando": "2026-12-12T09:06:29+0000",
-   "views": 417,
+   "views": 439,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/2165491600836620/"
   },
@@ -1008,7 +1018,7 @@
   {
    "titulo": "Aripuanã (MT): a cidade da água de pedra #MatoGrossoNoMapa #Aripuanã #MatoGrosso",
    "quando": "2026-12-12T02:09:02+0000",
-   "views": 27,
+   "views": 30,
    "segundos": 140,
    "link": "https://www.facebook.com/reel/2037109210303728/"
   },
@@ -1036,56 +1046,56 @@
   {
    "titulo": "Planalto da Serra (MT): a cidade que já se chamou Vinagre #MatoGrossoNoMapa #PlanaltoDaSerra #MatoGrosso",
    "quando": "2026-12-11T17:42:53+0000",
-   "views": 466,
+   "views": 468,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/3487109584824717/"
   },
   {
    "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #MatoGrossoNoMapa #AltoParaguai #MatoGrosso",
    "quando": "2026-12-11T17:12:47+0000",
-   "views": 696,
+   "views": 702,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1885439882487261/"
   },
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "quando": "2026-12-11T14:57:46+0000",
-   "views": 935,
+   "views": 937,
    "segundos": 153,
    "link": "https://www.facebook.com/reel/1186177527608313/"
   },
   {
    "titulo": "Nova Lacerda (MT): a cidade que nasceu de uma ocupação de terras #MatoGrossoNoMapa #NovaLacerda #MatoGrosso",
    "quando": "2026-12-11T12:39:06+0000",
-   "views": 488,
+   "views": 489,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1862860104765593/"
   },
   {
    "titulo": "Chapada dos Guimarães (MT): a cachoeira de 86 metros de queda livre #MatoGrossoNoMapa #ChapadaDosGuimarães #MatoGrosso",
    "quando": "2026-12-11T10:47:16+0000",
-   "views": 726,
+   "views": 728,
    "segundos": 143,
    "link": "https://www.facebook.com/reel/4505571073088792/"
   },
   {
    "titulo": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #MatoGrossoNoMapa #MirassolDOeste #MatoGrosso",
    "quando": "2026-12-11T09:46:05+0000",
-   "views": 90,
+   "views": 91,
    "segundos": 160,
    "link": "https://www.facebook.com/reel/1902213954332379/"
   },
   {
    "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
    "quando": "2026-12-11T00:22:39+0000",
-   "views": 887,
+   "views": 902,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1070509888781496/"
   },
   {
    "titulo": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #MatoGrossoNoMapa #NovaMarilândia #MatoGrosso",
    "quando": "2026-12-10T19:07:30+0000",
-   "views": 170,
+   "views": 171,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1874128277346402/"
   },
@@ -1130,30 +1140,16 @@
    "views": 312,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1795680454881984/"
-  },
-  {
-   "titulo": "Boa Esperança do Norte (MT): a cidade mais nova do Brasil #MatoGrossoNoMapa #BoaEsperançaDoNorte #MatoGrosso",
-   "quando": "2026-12-04T23:45:13+0000",
-   "views": 2862,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1141869515126713/"
-  },
-  {
-   "titulo": "Campos de Júlio, MT: a cidade que cresceu mais de 3 vezes e tem só 1 morador por km² #CamposDeJúlio #MatoGrosso #MatoGro",
-   "quando": "2026-12-04T22:58:12+0000",
-   "views": 246,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1814991856379530/"
   }
  ],
  "pagina": {
   "name": "Mato Grosso No Mapa",
-  "followers_count": 1105,
-  "fan_count": 1105
+  "followers_count": 1104,
+  "fan_count": 1104
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3126,
-  "media_count": 101
+  "followers_count": 3135,
+  "media_count": 103
  }
 }
