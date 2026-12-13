@@ -4251,7 +4251,8 @@
   "gh_asset": 871478167,
   "drive_apagado": true,
   "erros": {
-   "youtube": "youtube em espera até 12/12 23:46 (cota de envios do app; tenta de novo nessa hora)"
+   "youtube": "youtube em espera até 12/12 23:46 (cota de envios do app; tenta de novo nessa hora)",
+   "instagram": "processar: {'id': '18024175886766256', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}"
   }
  },
  {
