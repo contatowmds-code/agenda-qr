@@ -4648,7 +4648,10 @@
   "drive_id": "1s0AXXQWyT01IyoOIHV4omt33eYc5GZhy",
   "tamanho": 136504359,
   "ia": true,
-  "sha256": "3bdbd6a51d8744b7aff8dd91af41e03e86e60097cb428903e03cd775a6db15cc"
+  "sha256": "3bdbd6a51d8744b7aff8dd91af41e03e86e60097cb428903e03cd775a6db15cc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4313201.mp4",
+  "gh_asset": 874152517,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-cafe-a Como o café do Paraná vira a sua x",
