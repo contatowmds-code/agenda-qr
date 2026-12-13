@@ -4263,7 +4263,10 @@
   "sha256": "af6a0032fd30b70837a3be163b8753f1f725cd4f09724502c7ee58ddc93fb1b4",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121209003.mp4",
   "gh_asset": 871478167,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 23:46 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sc 7812120101 Como a Tupy faz um bloco de motor?",
