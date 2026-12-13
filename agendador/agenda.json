@@ -3858,7 +3858,10 @@
   "sha256": "e4739bc0d4f90eb4e871dea169100bc9cfdab673beb323a273f89e1e348e5c5f",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5103502-v2.mp4",
   "gh_asset": 870367179,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 22:46 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-norte 1303403 Parintins: 5 mitos e verdades sobre a cid",
