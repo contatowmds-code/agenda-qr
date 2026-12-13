@@ -4744,7 +4744,10 @@
   "drive_id": "1rYQriTbJ1PmvwyS9mdeUmOEe_R2JrEvw",
   "tamanho": 152020383,
   "ia": true,
-  "sha256": "860421c47e85dee05d528ef281823f662d776bf11b6fc39043a8973020074d02"
+  "sha256": "860421c47e85dee05d528ef281823f662d776bf11b6fc39043a8973020074d02",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-6813002.mp4",
+  "gh_asset": 872329010,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 7912131001 Como a Fiat faz um carro? Da chapa ao ceg",
