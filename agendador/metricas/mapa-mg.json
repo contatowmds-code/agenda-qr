@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-13T12:06:49+00:00",
+ "conferido": "2026-12-13T15:38:41+00:00",
  "reels": [
+  {
+   "id": "18086508137742091",
+   "quando": "2026-12-13T15:18:56+0000",
+   "legenda": "Como nasce o pão de queijo mineiro? #MineiroNoMapa #PãoDeQueijo #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg5Lss7skcW/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18120725312043321",
+   "quando": "2026-12-13T13:14:09+0000",
+   "legenda": "4 mitos da fábrica da Fiat em Betim #MineiroNoMapa #Fiat #Betim",
+   "link": "https://www.instagram.com/reel/Dg49Z3ltk8S/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18066038828540458",
    "quando": "2026-12-13T11:29:46+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg4xdZUOW7M/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18124790120055064",
@@ -111,7 +129,7 @@
    "legenda": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #MineiroNoMapa #LagoaSanta",
    "link": "https://www.instagram.com/reel/Dg2mtYJB8eC/",
    "tipo": "REELS",
-   "curtidas": 18,
+   "curtidas": 19,
    "comentarios": 2,
    "comentarios_top": [
     "Curvelo",
@@ -410,63 +428,45 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18113081345256068",
-   "quando": "2026-12-05T15:04:57+0000",
-   "legenda": "Belo Oriente (MG): a fábrica que fez a cidade crescer #MineiroNoMapa #BeloOriente #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgkjsLahYbF/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Nova era prf",
-    "Cataguases",
-    "Faz de Coromandel"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17923008786524320",
-   "quando": "2026-12-05T12:34:21+0000",
-   "legenda": "Baldim (MG): fábrica com 93 teares movidos a água #MineiroNoMapa #Baldim #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgkSdf5xxOR/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Jaboticatubas",
-    "Eloi mendessssss",
-    "Eloi mendessssss",
-    "Eloi mendessssss",
-    "Faz nova era"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #Shorts",
-   "quando": "2026-12-13T11:27:28Z",
+   "titulo": "Como nasce o pão de queijo mineiro? #Shorts",
+   "quando": "2026-12-13T15:17:20Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Re6_a6QeScY"
+  },
+  {
+   "titulo": "4 mitos da fábrica da Fiat em Betim #Shorts",
+   "quando": "2026-12-13T13:11:49Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/N6kNrfnfUMM"
+  },
+  {
+   "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #Shorts",
+   "quando": "2026-12-13T11:27:28Z",
+   "views": 287,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/DUG7Vs5qDyI"
   },
   {
    "titulo": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #Shorts",
    "quando": "2026-12-13T09:57:08Z",
-   "views": 87,
-   "curtidas": 3,
+   "views": 372,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/nP1Z7RqLpWg"
   },
   {
    "titulo": "Cemig: 5 passos da barragem à sua tomada #Shorts",
    "quando": "2026-12-13T09:00:49Z",
-   "views": 32,
+   "views": 55,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/tiQlH8Es98s"
@@ -474,39 +474,39 @@
   {
    "titulo": "4 mitos sobre a luz da Cemig #Shorts",
    "quando": "2026-12-13T08:56:07Z",
-   "views": 42,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 97,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/AowBVWEi3kA"
   },
   {
    "titulo": "Como a Cemig leva luz até você? #Shorts",
    "quando": "2026-12-13T08:51:41Z",
-   "views": 87,
-   "curtidas": 5,
+   "views": 148,
+   "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/wfnZyROWutc"
   },
   {
    "titulo": "Como nasce a panela de pedra-sabão? #Shorts",
    "quando": "2026-12-13T08:42:32Z",
-   "views": 440,
-   "curtidas": 11,
+   "views": 662,
+   "curtidas": 13,
    "comentarios": 0,
    "link": "https://youtu.be/FyrpyVl3Ep0"
   },
   {
    "titulo": "Diamantina: 5 mitos sobre o trabalho da cidade #Shorts",
    "quando": "2026-12-13T08:28:32Z",
-   "views": 84,
-   "curtidas": 1,
+   "views": 154,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/at4w2vXHN38"
   },
   {
    "titulo": "Mito ou verdade? 4 mitos sobre o ferro de Minas #Shorts",
    "quando": "2026-12-12T22:17:58Z",
-   "views": 6,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZwXUuaa0nes"
@@ -514,7 +514,7 @@
   {
    "titulo": "Diamantina nasceu do garimpo de diamante e virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-12T18:32:29Z",
-   "views": 8,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/ql4JOQXC8hk"
@@ -522,7 +522,7 @@
   {
    "titulo": "Antes da fama: o que a Emilly Vick fazia em Lagoa Santa #Shorts",
    "quando": "2026-12-12T17:02:55Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Y__ChnPhWQo"
@@ -530,7 +530,7 @@
   {
    "titulo": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #Shorts",
    "quando": "2026-12-12T15:15:13Z",
-   "views": 19,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qlMan-lm4_w"
@@ -538,7 +538,7 @@
   {
    "titulo": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #Shorts",
    "quando": "2026-12-12T13:08:12Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SQYru7uOGyY"
@@ -554,7 +554,7 @@
   {
    "titulo": "5 mitos do aço da Usiminas #Shorts",
    "quando": "2026-12-12T10:04:19Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/cgAC2XAz9H8"
@@ -570,7 +570,7 @@
   {
    "titulo": "Como a Usiminas faz aço? #Shorts",
    "quando": "2026-12-12T09:52:40Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/AqvigULTRFs"
@@ -594,7 +594,7 @@
   {
    "titulo": "Como a chuva vira o rio São Francisco? #Shorts",
    "quando": "2026-12-12T09:05:15Z",
-   "views": 1339,
+   "views": 1341,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/_tjpSrgXgOQ"
@@ -610,7 +610,7 @@
   {
    "titulo": "Como nasce a cachaça de Salinas? #Shorts",
    "quando": "2026-12-12T08:20:36Z",
-   "views": 1204,
+   "views": 1210,
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/Zs0xZdcI77Y"
@@ -626,7 +626,7 @@
   {
    "titulo": "Como o café vira cafezinho em Minas? #Shorts",
    "quando": "2026-12-12T05:28:05Z",
-   "views": 1039,
+   "views": 1045,
    "curtidas": 29,
    "comentarios": 0,
    "link": "https://youtu.be/BkThUr-XjpI"
@@ -634,7 +634,7 @@
   {
    "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #Shorts",
    "quando": "2026-12-12T05:24:51Z",
-   "views": 124,
+   "views": 125,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/FL9zDSQEX70"
@@ -642,23 +642,23 @@
   {
    "titulo": "Como é feito o queijo minas artesanal? #Shorts",
    "quando": "2026-12-12T05:05:36Z",
-   "views": 380,
-   "curtidas": 3,
+   "views": 422,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/JsMAV9GMstg"
   },
   {
    "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #Shorts",
    "quando": "2026-12-12T02:44:21Z",
-   "views": 180,
-   "curtidas": 3,
+   "views": 183,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/R9oSJugVEdk"
   },
   {
    "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #Shorts",
    "quando": "2026-12-12T01:38:21Z",
-   "views": 219,
+   "views": 220,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/iWylG1-3RZE"
@@ -674,7 +674,7 @@
   {
    "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Shorts",
    "quando": "2026-12-11T18:29:09Z",
-   "views": 212,
+   "views": 213,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/wa6B4MujyPc"
@@ -682,7 +682,7 @@
   {
    "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
    "quando": "2026-12-11T17:18:09Z",
-   "views": 295,
+   "views": 299,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/dmXYoTDlm_Q"
@@ -698,7 +698,7 @@
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 1083,
+   "views": 1143,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/WyhXO9z_Eng"
@@ -722,7 +722,7 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 384,
+   "views": 386,
    "curtidas": 9,
    "comentarios": 4,
    "link": "https://youtu.be/R-HG45qPeG8"
@@ -746,33 +746,31 @@
   {
    "titulo": "Uruana de Minas (MG): cidade nascida da fazenda Pasto dos Bois #Shorts",
    "quando": "2026-12-05T18:31:28Z",
-   "views": 198,
+   "views": 200,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/jV8x2X5FP_0"
-  },
-  {
-   "titulo": "Belo Oriente (MG): a fábrica que fez a cidade crescer #Shorts",
-   "quando": "2026-12-05T15:02:03Z",
-   "views": 405,
-   "curtidas": 7,
-   "comentarios": 3,
-   "link": "https://youtu.be/MiIlSYULElo"
-  },
-  {
-   "titulo": "Baldim (MG): fábrica com 93 teares movidos a água #Shorts",
-   "quando": "2026-12-05T12:30:55Z",
-   "views": 503,
-   "curtidas": 17,
-   "comentarios": 6,
-   "link": "https://youtu.be/crT3NX4GXpw"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como nasce o pão de queijo mineiro? #MineiroNoMapa #PãoDeQueijo #MinasGerais",
+   "quando": "2026-12-13T15:19:02+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1643553073597981/"
+  },
+  {
+   "titulo": "4 mitos da fábrica da Fiat em Betim #MineiroNoMapa #Fiat #Betim",
+   "quando": "2026-12-13T13:14:17+0000",
+   "views": 2,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1723778589375104/"
+  },
+  {
    "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #MineiroNoMapa #Fiat #Betim",
    "quando": "2026-12-13T11:29:52+0000",
-   "views": 0,
+   "views": 191,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1179307551158453/"
   },
@@ -870,7 +868,7 @@
   {
    "titulo": "Como o ouro virou Ouro Preto? #MineiroNoMapa #OuroPreto #MinasGerais",
    "quando": "2026-12-12T09:59:03+0000",
-   "views": 88,
+   "views": 89,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1063116523469054/"
   },
@@ -954,7 +952,7 @@
   {
    "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #CampoFlorido #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-12T01:36:03+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 158,
    "link": "https://www.facebook.com/reel/2380918615997598/"
   },
@@ -1034,20 +1032,6 @@
    "views": 218,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1193884919739424/"
-  },
-  {
-   "titulo": "Belo Oriente (MG): a fábrica que fez a cidade crescer #MineiroNoMapa #BeloOriente #MinasGerais",
-   "quando": "2026-12-05T15:25:18+0000",
-   "views": 0,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/29327879266834707/"
-  },
-  {
-   "titulo": "Baldim (MG): fábrica com 93 teares movidos a água #MineiroNoMapa #Baldim #MinasGerais",
-   "quando": "2026-12-05T12:55:36+0000",
-   "views": 200,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1551856226772536/"
   }
  ],
  "pagina": {
@@ -1057,7 +1041,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3032,
-  "media_count": 111
+  "followers_count": 3035,
+  "media_count": 113
  }
 }

@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-13T12:06:49+00:00",
+ "conferido": "2026-12-13T15:38:41+00:00",
  "reels": [
+  {
+   "id": "18130361372292499",
+   "quando": "2026-12-13T15:32:25+0000",
+   "legenda": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #GauchoNoMapa #NovaPetrópolis",
+   "link": "https://www.instagram.com/reel/Dg5NOzvgpjq/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18016811327779028",
+   "quando": "2026-12-13T13:23:25+0000",
+   "legenda": "Como fazer churrasco gaúcho? #GauchoNoMapa #Churrasco #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dg4-fHGBREU/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18018230987996363",
    "quando": "2026-12-13T11:39:58+0000",
    "legenda": "Como nasce a ametista gaúcha? #GauchoNoMapa #Ametista #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dg4yo5yOO31/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 39,
+   "comentarios": 0
   },
   {
    "id": "18090011129331741",
@@ -17,7 +35,7 @@
    "legenda": "Os 5 passos da Randon: da oficina ao mundo #GauchoNoMapa #Randon #CaxiasdoSul",
    "link": "https://www.instagram.com/reel/Dg3qFWxysDC/",
    "tipo": "REELS",
-   "curtidas": 49,
+   "curtidas": 50,
    "comentarios": 0
   },
   {
@@ -44,7 +62,7 @@
    "legenda": "Como nasce a geada no pampa gaúcho? #GauchoNoMapa #Geada #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dg2_81iBtFt/",
    "tipo": "REELS",
-   "curtidas": 30,
+   "curtidas": 45,
    "comentarios": 0
   },
   {
@@ -363,56 +381,45 @@
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17987100117129463",
-   "quando": "2026-12-11T09:40:40+0000",
-   "legenda": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
-   "link": "https://www.instagram.com/reel/DgzbYVZhFyP/",
-   "tipo": "REELS",
-   "curtidas": 32,
-   "comentarios": 6,
-   "comentarios_top": [
-    "😍🤝🏼",
-    "Mapa",
-    "Por favor",
-    "Rs",
-    "Santana da boa vista"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "17897729652653873",
-   "quando": "2026-12-11T01:30:21+0000",
-   "legenda": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #GaúchoNoMapa #Ilópolis #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgyjPtYBDcp/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Como nasce a ametista gaúcha? #Shorts",
-   "quando": "2026-12-13T11:37:21Z",
+   "titulo": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #Shorts",
+   "quando": "2026-12-13T15:34:56Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3EmMUNwglgI"
+  },
+  {
+   "titulo": "Como fazer churrasco gaúcho? #Shorts",
+   "quando": "2026-12-13T13:21:22Z",
+   "views": 48,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/lLlJS3S5OB4"
+  },
+  {
+   "titulo": "Como nasce a ametista gaúcha? #Shorts",
+   "quando": "2026-12-13T11:37:21Z",
+   "views": 354,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_dNOyeFvCPE"
   },
   {
    "titulo": "Como a Randon faz uma carreta? Do motor ao freio #Shorts",
    "quando": "2026-12-13T09:02:01Z",
-   "views": 142,
-   "curtidas": 2,
+   "views": 316,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UXGdSWkaHiQ"
   },
   {
    "titulo": "Como nasce a geada no pampa gaúcho? #Shorts",
    "quando": "2026-12-13T08:39:46Z",
-   "views": 67,
+   "views": 104,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_k9xOrs3tW0"
@@ -420,15 +427,15 @@
   {
    "titulo": "Os 5 passos da Randon: da oficina ao mundo #Shorts",
    "quando": "2026-12-13T08:35:20Z",
-   "views": 9,
-   "curtidas": 1,
+   "views": 62,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/AWFO15CkBU0"
   },
   {
    "titulo": "4 mitos sobre a Randon: o que é verdade? #Shorts",
    "quando": "2026-12-13T08:32:31Z",
-   "views": 6,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XNEJXn_xEM8"
@@ -436,8 +443,8 @@
   {
    "titulo": "Como a Marcopolo faz um ônibus em Caxias do Sul? #Shorts",
    "quando": "2026-12-12T16:57:05Z",
-   "views": 24,
-   "curtidas": 3,
+   "views": 25,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/rwZ8BEXbsy4"
   },
@@ -452,7 +459,7 @@
   {
    "titulo": "Como o vento vira luz no litoral gaúcho? #Shorts",
    "quando": "2026-12-12T12:54:08Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DHPB_nfvBLI"
@@ -476,7 +483,7 @@
   {
    "titulo": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #Shorts",
    "quando": "2026-12-12T12:19:31Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/EvzTwe-K3Yw"
@@ -484,7 +491,7 @@
   {
    "titulo": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #Shorts",
    "quando": "2026-12-12T11:34:18Z",
-   "views": 10,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4d29fV_aV7I"
@@ -556,7 +563,7 @@
   {
    "titulo": "Como nasceu o churrasco gaúcho? #Shorts",
    "quando": "2026-12-12T07:57:16Z",
-   "views": 196,
+   "views": 197,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/U-MWjDcUnp4"
@@ -564,7 +571,7 @@
   {
    "titulo": "Como a araucária faz o pinhão? #Shorts",
    "quando": "2026-12-12T04:55:55Z",
-   "views": 926,
+   "views": 928,
    "curtidas": 22,
    "comentarios": 1,
    "link": "https://youtu.be/QIfYfrFgnpY"
@@ -572,15 +579,15 @@
   {
    "titulo": "3 mitos sobre a faca Tramontina que você acredita #Shorts",
    "quando": "2026-12-12T04:28:52Z",
-   "views": 933,
-   "curtidas": 11,
+   "views": 939,
+   "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/otqUBUscJFw"
   },
   {
    "titulo": "Como o vento vira luz? #Shorts",
    "quando": "2026-12-12T04:24:24Z",
-   "views": 1004,
+   "views": 1005,
    "curtidas": 23,
    "comentarios": 0,
    "link": "https://youtu.be/JNZOAL8-4MA"
@@ -596,7 +603,7 @@
   {
    "titulo": "Como o arroz chega no seu prato? #Shorts",
    "quando": "2026-12-12T04:03:36Z",
-   "views": 1143,
+   "views": 1146,
    "curtidas": 27,
    "comentarios": 0,
    "link": "https://youtu.be/5vYxYhYlOdM"
@@ -604,7 +611,7 @@
   {
    "titulo": "Como o vinho nasce na Serra Gaúcha? #Shorts",
    "quando": "2026-12-12T03:51:25Z",
-   "views": 963,
+   "views": 964,
    "curtidas": 13,
    "comentarios": 0,
    "link": "https://youtu.be/bXtuRWAjHTw"
@@ -612,15 +619,15 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T03:31:15Z",
-   "views": 966,
-   "curtidas": 16,
+   "views": 971,
+   "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/tMmYrrPETAs"
   },
   {
    "titulo": "Caraá (RS): a cidade com nome de taquara e 45 toneladas de mel por ano #Shorts",
    "quando": "2026-12-12T02:16:07Z",
-   "views": 501,
+   "views": 516,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/XO4DCwbOdjY"
@@ -628,7 +635,7 @@
   {
    "titulo": "Progresso (RS): a cidade que já foi Gramado São Francisco e tem 2,5 milhões de galinhas #Shorts",
    "quando": "2026-12-12T02:04:05Z",
-   "views": 136,
+   "views": 141,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/NVMiVXZyV64"
@@ -652,7 +659,7 @@
   {
    "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de ga #Shorts",
    "quando": "2026-12-11T18:03:39Z",
-   "views": 83,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/UQGdUCHDvjc"
@@ -660,7 +667,7 @@
   {
    "titulo": "Herval (RS): a cidade com mais de 147 toneladas de lã e nome que vem da erva-mate #Shorts",
    "quando": "2026-12-11T17:24:07Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Ja34iDlISDI"
@@ -668,7 +675,7 @@
   {
    "titulo": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #Shorts",
    "quando": "2026-12-11T17:05:35Z",
-   "views": 344,
+   "views": 358,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/uSRs9XIM408"
@@ -696,29 +703,27 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/HqgAPPRIxnU"
-  },
-  {
-   "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #Shorts",
-   "quando": "2026-12-11T09:37:48Z",
-   "views": 21,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/A7_Y9OBviVM"
-  },
-  {
-   "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #Shorts",
-   "quando": "2026-12-11T01:27:35Z",
-   "views": 35,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/b12ZByVYIUM"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #GauchoNoMapa #NovaPetrópolis",
+   "quando": "2026-12-13T15:32:33+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/3335752969955504/"
+  },
+  {
+   "titulo": "Como fazer churrasco gaúcho? #GauchoNoMapa #Churrasco #RioGrandeDoSul",
+   "quando": "2026-12-13T13:23:31+0000",
+   "views": 1,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1683992816248723/"
+  },
+  {
    "titulo": "Como nasce a ametista gaúcha? #GauchoNoMapa #Ametista #RioGrandeDoSul",
    "quando": "2026-12-13T11:40:04+0000",
-   "views": 2,
+   "views": 116,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/2176013283040989/"
   },
@@ -739,7 +744,7 @@
   {
    "titulo": "Como a Randon faz uma carreta? Do motor ao freio #GauchoNoMapa #Randon #CaxiasdoSul",
    "quando": "2026-12-12T20:38:09+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1804371550863404/"
   },
@@ -980,20 +985,6 @@
    "views": 176,
    "segundos": 138,
    "link": "https://www.facebook.com/reel/1726998985445216/"
-  },
-  {
-   "titulo": "Arroio do Padre (RS): colônia alemã que nasceu sem fundação, 30 anos de município #GaúchoNoMapa #ArroiodoPadre #RioGrand",
-   "quando": "2026-12-11T09:40:46+0000",
-   "views": 5,
-   "segundos": 132,
-   "link": "https://www.facebook.com/reel/1545598647446747/"
-  },
-  {
-   "titulo": "Ilópolis (RS): a cidade da erva-mate, com R$ 79 milhões na lavoura #GaúchoNoMapa #Ilópolis #RioGrandeDoSul",
-   "quando": "2026-12-11T01:48:59+0000",
-   "views": 0,
-   "segundos": 139,
-   "link": "https://www.facebook.com/reel/1177069304875665/"
   }
  ],
  "pagina": {
@@ -1003,7 +994,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1844,
-  "media_count": 133
+  "followers_count": 1853,
+  "media_count": 135
  }
 }

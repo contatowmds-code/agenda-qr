@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T12:06:49+00:00",
+ "conferido": "2026-12-13T15:38:41+00:00",
  "reels": [
+  {
+   "id": "18183362218452654",
+   "quando": "2026-12-13T13:53:49+0000",
+   "legenda": "Como a erva-mate vira chimarrão? #BrasilNoMapa #ErvaMate #Sul",
+   "link": "https://www.instagram.com/reel/Dg5B5zzzvt7/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17997209931096938",
    "quando": "2026-12-13T12:04:32+0000",
    "legenda": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
    "link": "https://www.instagram.com/reel/Dg41dfQyeEK/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 40,
+   "comentarios": 0
   },
   {
    "id": "17898186747436066",
@@ -411,21 +420,6 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18650048290053049",
-   "quando": "2026-12-04T10:47:40+0000",
-   "legenda": "Bujari (AC): em 1978, um governador comprou terra pra dar casa a quem perdeu a sua #BrasilNoMapa #Bujari #Acre",
-   "link": "https://www.instagram.com/reel/DghhfqaTfME/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 2,
-   "comentarios_top": [
-    "GOIANÉSIA 👏",
-    "Aracati CE"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -472,7 +466,7 @@
   {
    "titulo": "Como a Natura faz um sabonete? Da Amazônia ao Pará #Shorts",
    "quando": "2026-12-13T08:33:46Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PipMh57pFM4"
@@ -480,7 +474,7 @@
   {
    "titulo": "Canindé de São Francisco: cânion, museu e forró em 5 passos #Shorts",
    "quando": "2026-12-13T08:31:09Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fuW9jZf7X5c"
@@ -552,7 +546,7 @@
   {
    "titulo": "Como Itaipu gera luz? De rio a tomada em 5 passos #Shorts",
    "quando": "2026-12-12T08:04:21Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UVxEQDBbLGI"
@@ -672,7 +666,7 @@
   {
    "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #Shorts",
    "quando": "2026-12-05T13:50:00Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/dnGP1rDdgRU"
@@ -751,6 +745,20 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como a erva-mate vira chimarrão? #BrasilNoMapa #ErvaMate #Sul",
+   "quando": "2026-12-13T13:55:46+0000",
+   "views": 0,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1189441880707965/"
+  },
+  {
+   "titulo": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
+   "quando": "2026-12-13T12:19:14+0000",
+   "views": 174,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1456851309951975/"
+  },
   {
    "titulo": "Natura: da floresta ao sabonete em 5 passos #BrasilNoMapa #Natura #Amazônia",
    "quando": "2026-12-13T04:42:05+0000",
@@ -1016,20 +1024,6 @@
    "views": 0,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1667990031538737/"
-  },
-  {
-   "titulo": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #BrasilNoMapa #Tucuruí #Pará",
-   "quando": "2026-12-04T20:11:05+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/2034448247234074/"
-  },
-  {
-   "titulo": "Pracuúba (AP): a menor cidade do Amapá tem mais de 9 mil búfalos #BrasilNoMapa #Pracuúba #Amapá",
-   "quando": "2026-12-04T19:50:41+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1723828132597095/"
   }
  ],
  "pagina": {
@@ -1040,6 +1034,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 98,
-  "media_count": 95
+  "media_count": 96
  }
 }

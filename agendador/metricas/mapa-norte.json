@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T12:06:49+00:00",
+ "conferido": "2026-12-13T15:38:41+00:00",
  "reels": [
+  {
+   "id": "18116877311579606",
+   "quando": "2026-12-13T13:49:35+0000",
+   "legenda": "A TV da Samsung fica pronta em 11 segundos #NorteNoMapa #Samsung #Manaus",
+   "link": "https://www.instagram.com/reel/Dg5BdQeT5bV/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18082300907760539",
    "quando": "2026-12-13T12:01:01+0000",
    "legenda": "Samsung em Manaus: 5 mitos e verdades #NorteNoMapa #Samsung #Manaus",
    "link": "https://www.instagram.com/reel/Dg41CKETDEB/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18213452647370878",
@@ -385,30 +394,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18035928326912573",
-   "quando": "2026-12-05T01:42:38+0000",
-   "legenda": "Porto Nacional (TO): a cidade que deu origem a oito municípios #NorteNoMapa #PortoNacional #Tocantins",
-   "link": "https://www.instagram.com/reel/DgjH6qRh9_n/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "5 passos para fazer uma Honda em Manaus #Shorts",
    "quando": "2026-12-13T08:50:14Z",
-   "views": 51,
-   "curtidas": 0,
+   "views": 57,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JepBq4xromM"
   },
   {
    "titulo": "Honda em Manaus: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-13T08:48:53Z",
-   "views": 32,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/jAdykXXXniM"
@@ -416,7 +416,7 @@
   {
    "titulo": "Como a Honda faz moto em Manaus? #Shorts",
    "quando": "2026-12-13T08:48:48Z",
-   "views": 44,
+   "views": 48,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fBGkSubtoFY"
@@ -424,7 +424,7 @@
   {
    "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #Shorts",
    "quando": "2026-12-13T08:43:35Z",
-   "views": 88,
+   "views": 121,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KEpKNqjMQDE"
@@ -432,7 +432,7 @@
   {
    "titulo": "Como a seringueira da Amazônia vira pneu? #Shorts",
    "quando": "2026-12-13T08:42:21Z",
-   "views": 176,
+   "views": 221,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ka1oprv6n8I"
@@ -440,7 +440,7 @@
   {
    "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #Shorts",
    "quando": "2026-12-13T08:42:12Z",
-   "views": 211,
+   "views": 282,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7Zpq3MXL1v0"
@@ -448,15 +448,15 @@
   {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
    "quando": "2026-12-13T08:40:55Z",
-   "views": 261,
-   "curtidas": 7,
+   "views": 386,
+   "curtidas": 9,
    "comentarios": 4,
    "link": "https://youtu.be/qJbV0bVw4Zs"
   },
   {
    "titulo": "Como o tacacá chega do pé de mandioca à cuia? #Shorts",
    "quando": "2026-12-13T08:39:15Z",
-   "views": 179,
+   "views": 243,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/gVxwGsgjYdo"
@@ -464,7 +464,7 @@
   {
    "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #Shorts",
    "quando": "2026-12-13T08:38:52Z",
-   "views": 10,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PV8hrmNmZIs"
@@ -472,7 +472,7 @@
   {
    "titulo": "Como a Samsung faz celular em Manaus? #Shorts",
    "quando": "2026-12-13T08:30:04Z",
-   "views": 53,
+   "views": 73,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FulPkP2FwoI"
@@ -536,7 +536,7 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 247,
+   "views": 252,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
@@ -544,7 +544,7 @@
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 354,
+   "views": 363,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
@@ -552,7 +552,7 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 300,
+   "views": 311,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
@@ -568,7 +568,7 @@
   {
    "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #Shorts",
    "quando": "2026-12-11T17:40:03Z",
-   "views": 3,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eQiyhvKWZBw"
@@ -584,7 +584,7 @@
   {
    "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #Shorts",
    "quando": "2026-12-11T13:58:53Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5JPlR89Xg18"
@@ -640,7 +640,7 @@
   {
    "titulo": "Gurupi (TO): nasceu de garimpo de cristal e é a 3ª maior cidade do Tocantins #Shorts",
    "quando": "2026-12-05T22:16:57Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/OgcXKSt5MaY"
@@ -720,6 +720,13 @@
  ],
  "facebook": [
   {
+   "titulo": "A TV da Samsung fica pronta em 11 segundos #NorteNoMapa #Samsung #Manaus",
+   "quando": "2026-12-13T13:49:41+0000",
+   "views": 1,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1590295956194161/"
+  },
+  {
    "titulo": "Samsung em Manaus: 5 mitos e verdades #NorteNoMapa #Samsung #Manaus",
    "quando": "2026-12-13T12:01:08+0000",
    "views": 0,
@@ -729,14 +736,14 @@
   {
    "titulo": "Belém: antes da fama, o caminho da Gaby Amarantos em 5 passos #NorteNoMapa #Belém",
    "quando": "2026-12-13T10:18:21+0000",
-   "views": 0,
+   "views": 237,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/2273918859833245/"
   },
   {
    "titulo": "Como a Samsung faz celular em Manaus? #NorteNoMapa #Samsung #Manaus",
    "quando": "2026-12-13T04:31:31+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/29500972379559439/"
   },
@@ -799,7 +806,7 @@
   {
    "titulo": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
    "quando": "2026-12-12T13:26:02+0000",
-   "views": 245,
+   "views": 246,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1173444008394859/"
   },
@@ -841,7 +848,7 @@
   {
    "titulo": "3 segredos da pororoca, a onda que sobe o rio #NorteNoMapa #Pororoca #Pará",
    "quando": "2026-12-12T07:11:56+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/30198033269781414/"
   },
@@ -883,14 +890,14 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil moradores #NorteNoMapa #ParaísoDoT",
    "quando": "2026-12-12T02:37:02+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/2195531284412567/"
   },
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #NorteNoMapa #Normandia #Roraima",
    "quando": "2026-12-12T01:52:14+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 131,
    "link": "https://www.facebook.com/reel/1746562660231758/"
   },
@@ -991,13 +998,6 @@
    "views": 244,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1867086898222453/"
-  },
-  {
-   "titulo": "Porto Nacional (TO): a cidade que deu origem a oito municípios #NorteNoMapa #PortoNacional #Tocantins",
-   "quando": "2026-12-05T02:06:49+0000",
-   "views": 0,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1706408877618132/"
   }
  ],
  "pagina": {
@@ -1008,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 100
+  "media_count": 101
  }
 }
