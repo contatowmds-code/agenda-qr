@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-13T15:38:41+00:00",
+ "conferido": "2026-12-13T17:41:06+00:00",
  "reels": [
+  {
+   "id": "18124248979962701",
+   "quando": "2026-12-13T17:27:46+0000",
+   "legenda": "Como a casa de palafita aguenta a cheia do rio? #NorteNoMapa #Palafita #Amazônia",
+   "link": "https://www.instagram.com/reel/Dg5abQsNqLq/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17920269339501877",
+   "quando": "2026-12-13T15:56:46+0000",
+   "legenda": "Como a energia de Tucuruí chega à sua tomada? #NorteNoMapa #Energia #Pará",
+   "link": "https://www.instagram.com/reel/Dg5QA3fqWJi/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18116877311579606",
    "quando": "2026-12-13T13:49:35+0000",
    "legenda": "A TV da Samsung fica pronta em 11 segundos #NorteNoMapa #Samsung #Manaus",
    "link": "https://www.instagram.com/reel/Dg5BdQeT5bV/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18082300907760539",
@@ -376,31 +394,13 @@
    ],
    "comentarios_lidos": 10,
    "mapa_nos_comentarios": 2
-  },
-  {
-   "id": "18132668048315337",
-   "quando": "2026-12-05T13:32:21+0000",
-   "legenda": "Cutias (AP): o 3º maior rebanho de búfalos do país #NorteNoMapa #Cutias #Amapá",
-   "link": "https://www.instagram.com/reel/DgkZF9GhQRT/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17958904266275921",
-   "quando": "2026-12-05T10:33:19+0000",
-   "legenda": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
-   "link": "https://www.instagram.com/reel/DgkEpbdNmJB/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "5 passos para fazer uma Honda em Manaus #Shorts",
    "quando": "2026-12-13T08:50:14Z",
-   "views": 57,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JepBq4xromM"
@@ -424,7 +424,7 @@
   {
    "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #Shorts",
    "quando": "2026-12-13T08:43:35Z",
-   "views": 121,
+   "views": 124,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KEpKNqjMQDE"
@@ -432,7 +432,7 @@
   {
    "titulo": "Como a seringueira da Amazônia vira pneu? #Shorts",
    "quando": "2026-12-13T08:42:21Z",
-   "views": 221,
+   "views": 229,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ka1oprv6n8I"
@@ -440,7 +440,7 @@
   {
    "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #Shorts",
    "quando": "2026-12-13T08:42:12Z",
-   "views": 282,
+   "views": 292,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7Zpq3MXL1v0"
@@ -448,15 +448,15 @@
   {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
    "quando": "2026-12-13T08:40:55Z",
-   "views": 386,
-   "curtidas": 9,
-   "comentarios": 4,
+   "views": 446,
+   "curtidas": 11,
+   "comentarios": 5,
    "link": "https://youtu.be/qJbV0bVw4Zs"
   },
   {
    "titulo": "Como o tacacá chega do pé de mandioca à cuia? #Shorts",
    "quando": "2026-12-13T08:39:15Z",
-   "views": 243,
+   "views": 250,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/gVxwGsgjYdo"
@@ -464,7 +464,7 @@
   {
    "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #Shorts",
    "quando": "2026-12-13T08:38:52Z",
-   "views": 25,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PV8hrmNmZIs"
@@ -472,7 +472,7 @@
   {
    "titulo": "Como a Samsung faz celular em Manaus? #Shorts",
    "quando": "2026-12-13T08:30:04Z",
-   "views": 73,
+   "views": 75,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FulPkP2FwoI"
@@ -536,7 +536,7 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 252,
+   "views": 253,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
@@ -544,8 +544,8 @@
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 363,
-   "curtidas": 9,
+   "views": 371,
+   "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
   },
@@ -584,7 +584,7 @@
   {
    "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #Shorts",
    "quando": "2026-12-11T13:58:53Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5JPlR89Xg18"
@@ -656,7 +656,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #Shorts",
    "quando": "2026-12-05T10:31:03Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/USaBqCj7Yt4"
@@ -720,9 +720,23 @@
  ],
  "facebook": [
   {
+   "titulo": "Como a casa de palafita aguenta a cheia do rio? #NorteNoMapa #Palafita #Amazônia",
+   "quando": "2026-12-13T17:27:52+0000",
+   "views": 0,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/1020501757246076/"
+  },
+  {
+   "titulo": "Como a energia de Tucuruí chega à sua tomada? #NorteNoMapa #Energia #Pará",
+   "quando": "2026-12-13T15:56:51+0000",
+   "views": 2,
+   "segundos": 67,
+   "link": "https://www.facebook.com/reel/2041228463214209/"
+  },
+  {
    "titulo": "A TV da Samsung fica pronta em 11 segundos #NorteNoMapa #Samsung #Manaus",
    "quando": "2026-12-13T13:49:41+0000",
-   "views": 1,
+   "views": 194,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1590295956194161/"
   },
@@ -984,20 +998,6 @@
    "views": 256,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1932142677948950/"
-  },
-  {
-   "titulo": "Cutias (AP): o 3º maior rebanho de búfalos do país #NorteNoMapa #Cutias #Amapá",
-   "quando": "2026-12-05T13:55:46+0000",
-   "views": 184,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1474934698173155/"
-  },
-  {
-   "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #NorteNoMapa #Manaquiri #Amazonas",
-   "quando": "2026-12-05T10:56:47+0000",
-   "views": 244,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1867086898222453/"
   }
  ],
  "pagina": {
@@ -1008,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 101
+  "media_count": 103
  }
 }

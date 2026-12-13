@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T15:38:41+00:00",
+ "conferido": "2026-12-13T17:41:06+00:00",
  "reels": [
+  {
+   "id": "17973434559205674",
+   "quando": "2026-12-13T16:44:29+0000",
+   "legenda": "Como a Maria Fumaça de Minas anda? #MineiroNoMapa #MariaFumaça #MinasGerais",
+   "link": "https://www.instagram.com/reel/Dg5VeR4TGJB/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18086508137742091",
    "quando": "2026-12-13T15:18:56+0000",
    "legenda": "Como nasce o pão de queijo mineiro? #MineiroNoMapa #PãoDeQueijo #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg5Lss7skcW/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "18120725312043321",
@@ -94,7 +103,7 @@
    "legenda": "Como nasce a panela de pedra-sabão? #MineiroNoMapa #PedraSabão #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg3MH7ezwRY/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -412,61 +421,53 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18457166965131185",
-   "quando": "2026-12-05T18:33:53+0000",
-   "legenda": "Uruana de Minas (MG): cidade nascida da fazenda Pasto dos Bois #MineiroNoMapa #UruanaDeMinas #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dgk7pGXhfem/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Águas formosas o9",
-    "Florestal",
-    "Nova era"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a Maria Fumaça de Minas anda? #Shorts",
+   "quando": "2026-12-13T16:42:22Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/GrNJC5LrlQs"
+  },
+  {
    "titulo": "Como nasce o pão de queijo mineiro? #Shorts",
    "quando": "2026-12-13T15:17:20Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 134,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Re6_a6QeScY"
   },
   {
    "titulo": "4 mitos da fábrica da Fiat em Betim #Shorts",
    "quando": "2026-12-13T13:11:49Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 167,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/N6kNrfnfUMM"
   },
   {
    "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #Shorts",
    "quando": "2026-12-13T11:27:28Z",
-   "views": 287,
-   "curtidas": 9,
+   "views": 395,
+   "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/DUG7Vs5qDyI"
   },
   {
    "titulo": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #Shorts",
    "quando": "2026-12-13T09:57:08Z",
-   "views": 372,
-   "curtidas": 6,
+   "views": 565,
+   "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/nP1Z7RqLpWg"
   },
   {
    "titulo": "Cemig: 5 passos da barragem à sua tomada #Shorts",
    "quando": "2026-12-13T09:00:49Z",
-   "views": 55,
+   "views": 57,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/tiQlH8Es98s"
@@ -474,15 +475,15 @@
   {
    "titulo": "4 mitos sobre a luz da Cemig #Shorts",
    "quando": "2026-12-13T08:56:07Z",
-   "views": 97,
-   "curtidas": 1,
+   "views": 120,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/AowBVWEi3kA"
   },
   {
    "titulo": "Como a Cemig leva luz até você? #Shorts",
    "quando": "2026-12-13T08:51:41Z",
-   "views": 148,
+   "views": 155,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/wfnZyROWutc"
@@ -490,16 +491,16 @@
   {
    "titulo": "Como nasce a panela de pedra-sabão? #Shorts",
    "quando": "2026-12-13T08:42:32Z",
-   "views": 662,
-   "curtidas": 13,
+   "views": 687,
+   "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/FyrpyVl3Ep0"
   },
   {
    "titulo": "Diamantina: 5 mitos sobre o trabalho da cidade #Shorts",
    "quando": "2026-12-13T08:28:32Z",
-   "views": 154,
-   "curtidas": 2,
+   "views": 163,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/at4w2vXHN38"
   },
@@ -539,7 +540,7 @@
    "titulo": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #Shorts",
    "quando": "2026-12-12T13:08:12Z",
    "views": 17,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/SQYru7uOGyY"
   },
@@ -548,7 +549,7 @@
    "quando": "2026-12-12T11:38:14Z",
    "views": 15,
    "curtidas": 2,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/aTk5wi7eSs8"
   },
   {
@@ -594,7 +595,7 @@
   {
    "titulo": "Como a chuva vira o rio São Francisco? #Shorts",
    "quando": "2026-12-12T09:05:15Z",
-   "views": 1341,
+   "views": 1345,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/_tjpSrgXgOQ"
@@ -610,7 +611,7 @@
   {
    "titulo": "Como nasce a cachaça de Salinas? #Shorts",
    "quando": "2026-12-12T08:20:36Z",
-   "views": 1210,
+   "views": 1211,
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/Zs0xZdcI77Y"
@@ -634,7 +635,7 @@
   {
    "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #Shorts",
    "quando": "2026-12-12T05:24:51Z",
-   "views": 125,
+   "views": 126,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/FL9zDSQEX70"
@@ -642,8 +643,8 @@
   {
    "titulo": "Como é feito o queijo minas artesanal? #Shorts",
    "quando": "2026-12-12T05:05:36Z",
-   "views": 422,
-   "curtidas": 6,
+   "views": 432,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/JsMAV9GMstg"
   },
@@ -658,7 +659,7 @@
   {
    "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #Shorts",
    "quando": "2026-12-12T01:38:21Z",
-   "views": 220,
+   "views": 221,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/iWylG1-3RZE"
@@ -666,7 +667,7 @@
   {
    "titulo": "Poços de Caldas (MG): a cidade das águas quentes #Shorts",
    "quando": "2026-12-12T00:45:41Z",
-   "views": 214,
+   "views": 215,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/mEeBB4-RcDE"
@@ -682,7 +683,7 @@
   {
    "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
    "quando": "2026-12-11T17:18:09Z",
-   "views": 299,
+   "views": 298,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/dmXYoTDlm_Q"
@@ -690,7 +691,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
    "quando": "2026-12-11T15:03:09Z",
-   "views": 265,
+   "views": 267,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/a7vfTpL2NkI"
@@ -698,7 +699,7 @@
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 1143,
+   "views": 1194,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/WyhXO9z_Eng"
@@ -742,17 +743,16 @@
    "curtidas": 23,
    "comentarios": 4,
    "link": "https://youtu.be/AGKHRm68frQ"
-  },
-  {
-   "titulo": "Uruana de Minas (MG): cidade nascida da fazenda Pasto dos Bois #Shorts",
-   "quando": "2026-12-05T18:31:28Z",
-   "views": 200,
-   "curtidas": 3,
-   "comentarios": 3,
-   "link": "https://youtu.be/jV8x2X5FP_0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como a Maria Fumaça de Minas anda? #MineiroNoMapa #MariaFumaça #MinasGerais",
+   "quando": "2026-12-13T16:44:34+0000",
+   "views": 18,
+   "segundos": 69,
+   "link": "https://www.facebook.com/reel/2370756350437771/"
+  },
   {
    "titulo": "Como nasce o pão de queijo mineiro? #MineiroNoMapa #PãoDeQueijo #MinasGerais",
    "quando": "2026-12-13T15:19:02+0000",
@@ -763,14 +763,14 @@
   {
    "titulo": "4 mitos da fábrica da Fiat em Betim #MineiroNoMapa #Fiat #Betim",
    "quando": "2026-12-13T13:14:17+0000",
-   "views": 2,
+   "views": 17,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1723778589375104/"
   },
   {
    "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #MineiroNoMapa #Fiat #Betim",
    "quando": "2026-12-13T11:29:52+0000",
-   "views": 191,
+   "views": 197,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1179307551158453/"
   },
@@ -1001,7 +1001,7 @@
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Lagamar #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-11T09:51:56+0000",
-   "views": 14,
+   "views": 15,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1497973549099745/"
   },
@@ -1025,13 +1025,6 @@
    "views": 255,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2595015730996524/"
-  },
-  {
-   "titulo": "Uruana de Minas (MG): cidade nascida da fazenda Pasto dos Bois #MineiroNoMapa #UruanaDeMinas #MinasGerais",
-   "quando": "2026-12-05T18:56:03+0000",
-   "views": 218,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1193884919739424/"
   }
  ],
  "pagina": {
@@ -1041,7 +1034,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3035,
-  "media_count": 113
+  "followers_count": 3036,
+  "media_count": 114
  }
 }

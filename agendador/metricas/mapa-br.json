@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-13T15:38:41+00:00",
+ "conferido": "2026-12-13T17:41:06+00:00",
  "reels": [
+  {
+   "id": "18198155998403288",
+   "quando": "2026-12-13T17:36:08+0000",
+   "legenda": "Como a cana vira etanol e açúcar? #BrasilNoMapa #Cana #SãoPaulo",
+   "link": "https://www.instagram.com/reel/Dg5bYjWSjdH/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18097468079697873",
+   "quando": "2026-12-13T16:00:29+0000",
+   "legenda": "Como o açaí chega à sua tigela? #BrasilNoMapa #Açaí #Pará",
+   "link": "https://www.instagram.com/reel/Dg5Qb-eT98N/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18183362218452654",
    "quando": "2026-12-13T13:53:49+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg5B5zzzvt7/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17997209931096938",
@@ -17,7 +35,7 @@
    "legenda": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
    "link": "https://www.instagram.com/reel/Dg41dfQyeEK/",
    "tipo": "REELS",
-   "curtidas": 40,
+   "curtidas": 48,
    "comentarios": 0
   },
   {
@@ -389,37 +407,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18150824146570631",
-   "quando": "2026-12-04T23:03:07+0000",
-   "legenda": "Três Barras do Paraná (PR): a cidade com 2,4 milhões de galinhas #BrasilNoMapa #TrêsBarrasDoParaná #Paraná",
-   "link": "https://www.instagram.com/reel/Dgi1qMttX4W/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Pindamonhangaba",
-    "Mapa"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18137932567781226",
-   "quando": "2026-12-04T22:15:51+0000",
-   "legenda": "Divino de São Lourenço (ES): a menor cidade do Espírito Santo vive do café #BrasilNoMapa #DivinoDeSãoLourenço #EspíritoS",
-   "link": "https://www.instagram.com/reel/DgiwP-VhaVI/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Mapa",
-    "Aracati/CE",
-    "Pindamonhangaba"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 1
   }
  ],
  "youtube": [
@@ -458,7 +445,7 @@
   {
    "titulo": "Natura: 5 mitos sobre o sabonete da Amazônia #Shorts",
    "quando": "2026-12-13T08:35:17Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ejUF71hWNi0"
@@ -474,7 +461,7 @@
   {
    "titulo": "Canindé de São Francisco: cânion, museu e forró em 5 passos #Shorts",
    "quando": "2026-12-13T08:31:09Z",
-   "views": 3,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fuW9jZf7X5c"
@@ -666,7 +653,7 @@
   {
    "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #Shorts",
    "quando": "2026-12-05T13:50:00Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/dnGP1rDdgRU"
@@ -722,7 +709,7 @@
   {
    "titulo": "Tucuruí (PA): a cidade da usina com mais de 8 mil megawatts #Shorts",
    "quando": "2026-12-05T13:45:13Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5njUs1536Co"
@@ -746,16 +733,30 @@
  ],
  "facebook": [
   {
+   "titulo": "Como a cana vira etanol e açúcar? #BrasilNoMapa #Cana #SãoPaulo",
+   "quando": "2026-12-13T17:37:57+0000",
+   "views": 0,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/2064069314291691/"
+  },
+  {
+   "titulo": "Como o açaí chega à sua tigela? #BrasilNoMapa #Açaí #Pará",
+   "quando": "2026-12-13T16:02:42+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/2226860691253092/"
+  },
+  {
    "titulo": "Como a erva-mate vira chimarrão? #BrasilNoMapa #ErvaMate #Sul",
    "quando": "2026-12-13T13:55:46+0000",
-   "views": 0,
+   "views": 144,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1189441880707965/"
   },
   {
    "titulo": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
    "quando": "2026-12-13T12:19:14+0000",
-   "views": 174,
+   "views": 207,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1456851309951975/"
   },
@@ -867,7 +868,7 @@
   {
    "titulo": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "quando": "2026-12-12T09:35:41+0000",
-   "views": 187,
+   "views": 188,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/4648896268682068/"
   },
@@ -1010,30 +1011,16 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2201689504102155/"
-  },
-  {
-   "titulo": "Divino de São Lourenço (ES): a menor cidade do Espírito Santo vive do café #BrasilNoMapa #DivinoDeSãoLourenço #EspíritoS",
-   "quando": "2026-12-04T22:17:49+0000",
-   "views": 1,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1137646369148943/"
-  },
-  {
-   "titulo": "Bonfinópolis (GO): a cidade que já se chamou só 36 #BrasilNoMapa #Bonfinópolis #Goiás",
-   "quando": "2026-12-04T20:31:25+0000",
-   "views": 0,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1667990031538737/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 9,
-  "fan_count": 9
+  "followers_count": 10,
+  "fan_count": 10
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 98,
-  "media_count": 96
+  "media_count": 98
  }
 }

@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-13T15:38:41+00:00",
+ "conferido": "2026-12-13T17:41:06+00:00",
  "reels": [
+  {
+   "id": "18142057135646614",
+   "quando": "2026-12-13T17:11:13+0000",
+   "legenda": "Como o trigo vira pão gaúcho? #GauchoNoMapa #Pão #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dg5Yhtpsei5/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18130361372292499",
    "quando": "2026-12-13T15:32:25+0000",
    "legenda": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #GauchoNoMapa #NovaPetrópolis",
    "link": "https://www.instagram.com/reel/Dg5NOzvgpjq/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18016811327779028",
@@ -26,7 +35,7 @@
    "legenda": "Como nasce a ametista gaúcha? #GauchoNoMapa #Ametista #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/Dg4yo5yOO31/",
    "tipo": "REELS",
-   "curtidas": 39,
+   "curtidas": 40,
    "comentarios": 0
   },
   {
@@ -143,7 +152,7 @@
    "legenda": "3 mitos sobre a Xuxa, a rainha dos baixinhos de Santa Rosa #GauchoNoMapa #SantaRosa #Xuxa",
    "link": "https://www.instagram.com/reel/Dg2MKAWBnmT/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -362,32 +371,21 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "18078706052772394",
-   "quando": "2026-12-11T10:23:06+0000",
-   "legenda": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DgzgNpzB8mT/",
-   "tipo": "REELS",
-   "curtidas": 75,
-   "comentarios": 6,
-   "comentarios_top": [
-    "Cachoeirinha",
-    "Ijui-rs",
-    "Santiago",
-    "Ijuí",
-    "Boa Vista do Incra",
-    "Crissiumal"
-   ],
-   "comentarios_lidos": 6,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como o trigo vira pão gaúcho? #Shorts",
+   "quando": "2026-12-13T17:08:56Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/VHK7JO-PVxs"
+  },
+  {
    "titulo": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #Shorts",
    "quando": "2026-12-13T15:34:56Z",
-   "views": 0,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3EmMUNwglgI"
@@ -395,7 +393,7 @@
   {
    "titulo": "Como fazer churrasco gaúcho? #Shorts",
    "quando": "2026-12-13T13:21:22Z",
-   "views": 48,
+   "views": 59,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lLlJS3S5OB4"
@@ -403,23 +401,23 @@
   {
    "titulo": "Como nasce a ametista gaúcha? #Shorts",
    "quando": "2026-12-13T11:37:21Z",
-   "views": 354,
-   "curtidas": 4,
+   "views": 554,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/_dNOyeFvCPE"
   },
   {
    "titulo": "Como a Randon faz uma carreta? Do motor ao freio #Shorts",
    "quando": "2026-12-13T09:02:01Z",
-   "views": 316,
-   "curtidas": 5,
+   "views": 343,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/UXGdSWkaHiQ"
   },
   {
    "titulo": "Como nasce a geada no pampa gaúcho? #Shorts",
    "quando": "2026-12-13T08:39:46Z",
-   "views": 104,
+   "views": 114,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_k9xOrs3tW0"
@@ -427,7 +425,7 @@
   {
    "titulo": "Os 5 passos da Randon: da oficina ao mundo #Shorts",
    "quando": "2026-12-13T08:35:20Z",
-   "views": 62,
+   "views": 78,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/AWFO15CkBU0"
@@ -435,7 +433,7 @@
   {
    "titulo": "4 mitos sobre a Randon: o que é verdade? #Shorts",
    "quando": "2026-12-13T08:32:31Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XNEJXn_xEM8"
@@ -443,7 +441,7 @@
   {
    "titulo": "Como a Marcopolo faz um ônibus em Caxias do Sul? #Shorts",
    "quando": "2026-12-12T16:57:05Z",
-   "views": 25,
+   "views": 29,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/rwZ8BEXbsy4"
@@ -563,7 +561,7 @@
   {
    "titulo": "Como nasceu o churrasco gaúcho? #Shorts",
    "quando": "2026-12-12T07:57:16Z",
-   "views": 197,
+   "views": 202,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/U-MWjDcUnp4"
@@ -579,8 +577,8 @@
   {
    "titulo": "3 mitos sobre a faca Tramontina que você acredita #Shorts",
    "quando": "2026-12-12T04:28:52Z",
-   "views": 939,
-   "curtidas": 12,
+   "views": 940,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/otqUBUscJFw"
   },
@@ -588,7 +586,7 @@
    "titulo": "Como o vento vira luz? #Shorts",
    "quando": "2026-12-12T04:24:24Z",
    "views": 1005,
-   "curtidas": 23,
+   "curtidas": 24,
    "comentarios": 0,
    "link": "https://youtu.be/JNZOAL8-4MA"
   },
@@ -619,7 +617,7 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T03:31:15Z",
-   "views": 971,
+   "views": 975,
    "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/tMmYrrPETAs"
@@ -627,7 +625,7 @@
   {
    "titulo": "Caraá (RS): a cidade com nome de taquara e 45 toneladas de mel por ano #Shorts",
    "quando": "2026-12-12T02:16:07Z",
-   "views": 516,
+   "views": 520,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/XO4DCwbOdjY"
@@ -651,7 +649,7 @@
   {
    "titulo": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da mús #Shorts",
    "quando": "2026-12-11T19:47:31Z",
-   "views": 131,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Ac20DpKvWsY"
@@ -659,7 +657,7 @@
   {
    "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de ga #Shorts",
    "quando": "2026-12-11T18:03:39Z",
-   "views": 86,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/UQGdUCHDvjc"
@@ -675,8 +673,8 @@
   {
    "titulo": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #Shorts",
    "quando": "2026-12-11T17:05:35Z",
-   "views": 358,
-   "curtidas": 7,
+   "views": 360,
+   "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/uSRs9XIM408"
   },
@@ -695,21 +693,20 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/ZgvsoMVOID0"
-  },
-  {
-   "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #Shorts",
-   "quando": "2026-12-11T10:20:26Z",
-   "views": 35,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/HqgAPPRIxnU"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como o trigo vira pão gaúcho? #GauchoNoMapa #Pão #RioGrandeDoSul",
+   "quando": "2026-12-13T17:11:20+0000",
+   "views": 0,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/1729938378716847/"
+  },
+  {
    "titulo": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #GauchoNoMapa #NovaPetrópolis",
    "quando": "2026-12-13T15:32:33+0000",
-   "views": 0,
+   "views": 24,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/3335752969955504/"
   },
@@ -723,7 +720,7 @@
   {
    "titulo": "Como nasce a ametista gaúcha? #GauchoNoMapa #Ametista #RioGrandeDoSul",
    "quando": "2026-12-13T11:40:04+0000",
-   "views": 116,
+   "views": 124,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/2176013283040989/"
   },
@@ -978,13 +975,6 @@
    "views": 0,
    "segundos": 158,
    "link": "https://www.facebook.com/reel/2202389910353483/"
-  },
-  {
-   "titulo": "Tupanciretã (RS): mais de 61 mil cabeças de gado e nome de lenda indígena #GaúchoNoMapa #Tupanciretã #RioGrandeDoSul",
-   "quando": "2026-12-11T10:23:12+0000",
-   "views": 176,
-   "segundos": 138,
-   "link": "https://www.facebook.com/reel/1726998985445216/"
   }
  ],
  "pagina": {
@@ -994,7 +984,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1853,
-  "media_count": 135
+  "followers_count": 1862,
+  "media_count": 136
  }
 }
