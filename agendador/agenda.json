@@ -4275,7 +4275,10 @@
   "sha256": "8bc2cdb3030de822c3443cd909f87e72857e0cdb25e7f92fe22ccf55cbedf4f9",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-pao-frances-a.mp4",
   "gh_asset": 874107484,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 15:15 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-norte construtor-tucurui-a Como a energia de Tucuruí ch",
