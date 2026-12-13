@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-13T20:51:44+00:00",
+ "conferido": "2026-12-13T23:20:41+00:00",
  "reels": [
+  {
+   "id": "17919327903591158",
+   "quando": "2026-12-13T21:05:22+0000",
+   "legenda": "Como as fábricas de Manaus montam motos? #NorteNoMapa #Manaus #Motos",
+   "link": "https://www.instagram.com/reel/Dg5zVmxOGeY/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18107347616533134",
    "quando": "2026-12-13T19:18:54+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg5nKeThFd_/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18124248979962701",
@@ -17,7 +26,7 @@
    "legenda": "Como a casa de palafita aguenta a cheia do rio? #NorteNoMapa #Palafita #Amazônia",
    "link": "https://www.instagram.com/reel/Dg5abQsNqLq/",
    "tipo": "REELS",
-   "curtidas": 29,
+   "curtidas": 31,
    "comentarios": 0
   },
   {
@@ -373,22 +382,13 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18136144747758462",
-   "quando": "2026-12-05T19:53:37+0000",
-   "legenda": "Ananindeua (PA): 478 mil moradores em 190 km², a 3ª maior cidade do Norte #NorteNoMapa #Ananindeua #Pará",
-   "link": "https://www.instagram.com/reel/DglEwocJfUd/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "5 passos para fazer uma Honda em Manaus #Shorts",
    "quando": "2026-12-13T08:50:14Z",
-   "views": 60,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JepBq4xromM"
@@ -396,7 +396,7 @@
   {
    "titulo": "Honda em Manaus: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-13T08:48:53Z",
-   "views": 37,
+   "views": 49,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/jAdykXXXniM"
@@ -404,7 +404,7 @@
   {
    "titulo": "Como a Honda faz moto em Manaus? #Shorts",
    "quando": "2026-12-13T08:48:48Z",
-   "views": 48,
+   "views": 52,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fBGkSubtoFY"
@@ -412,7 +412,7 @@
   {
    "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #Shorts",
    "quando": "2026-12-13T08:43:35Z",
-   "views": 127,
+   "views": 150,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KEpKNqjMQDE"
@@ -420,7 +420,7 @@
   {
    "titulo": "Como a seringueira da Amazônia vira pneu? #Shorts",
    "quando": "2026-12-13T08:42:21Z",
-   "views": 229,
+   "views": 256,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ka1oprv6n8I"
@@ -428,7 +428,7 @@
   {
    "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #Shorts",
    "quando": "2026-12-13T08:42:12Z",
-   "views": 293,
+   "views": 320,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7Zpq3MXL1v0"
@@ -436,15 +436,15 @@
   {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
    "quando": "2026-12-13T08:40:55Z",
-   "views": 655,
-   "curtidas": 12,
+   "views": 736,
+   "curtidas": 14,
    "comentarios": 7,
    "link": "https://youtu.be/qJbV0bVw4Zs"
   },
   {
    "titulo": "Como o tacacá chega do pé de mandioca à cuia? #Shorts",
    "quando": "2026-12-13T08:39:15Z",
-   "views": 261,
+   "views": 275,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/gVxwGsgjYdo"
@@ -452,7 +452,7 @@
   {
    "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #Shorts",
    "quando": "2026-12-13T08:38:52Z",
-   "views": 31,
+   "views": 45,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PV8hrmNmZIs"
@@ -460,8 +460,8 @@
   {
    "titulo": "Como a Samsung faz celular em Manaus? #Shorts",
    "quando": "2026-12-13T08:30:04Z",
-   "views": 79,
-   "curtidas": 0,
+   "views": 118,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FulPkP2FwoI"
   },
@@ -484,7 +484,7 @@
   {
    "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #Shorts",
    "quando": "2026-12-12T08:23:34Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8jZ3O3MIvBo"
@@ -492,7 +492,7 @@
   {
    "titulo": "Pororoca não é onda do mar: o choque que sobe o rio #Shorts",
    "quando": "2026-12-12T08:16:16Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8uaYyrH9t6w"
@@ -500,7 +500,7 @@
   {
    "titulo": "Como o açaí chega do açaizal à sua tigela? #Shorts",
    "quando": "2026-12-12T08:06:28Z",
-   "views": 15,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8bO77aJ4zkQ"
@@ -508,7 +508,7 @@
   {
    "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
    "quando": "2026-12-12T06:42:12Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/90MlhLlDoFY"
@@ -516,7 +516,7 @@
   {
    "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #Shorts",
    "quando": "2026-12-12T05:21:09Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/IYz7ssajd4I"
@@ -524,23 +524,23 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 253,
-   "curtidas": 6,
+   "views": 260,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
   },
   {
    "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
    "quando": "2026-12-12T01:54:18Z",
-   "views": 372,
-   "curtidas": 10,
+   "views": 378,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
   },
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 313,
+   "views": 320,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
@@ -564,7 +564,7 @@
   {
    "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
    "quando": "2026-12-11T15:28:15Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qbjyoeCSv4c"
@@ -580,7 +580,7 @@
   {
    "titulo": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #Shorts",
    "quando": "2026-12-11T13:19:34Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d0xs2ih3gIU"
@@ -588,7 +588,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 315,
+   "views": 316,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -604,7 +604,7 @@
   {
    "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
    "quando": "2026-12-11T00:04:52Z",
-   "views": 130,
+   "views": 132,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
@@ -620,7 +620,7 @@
   {
    "titulo": "Ananindeua (PA): 478 mil moradores em 190 km², a 3ª maior cidade do Norte #Shorts",
    "quando": "2026-12-05T22:18:03Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/f7GPNl8I7qA"
@@ -644,7 +644,7 @@
   {
    "titulo": "Manaquiri (AM): quase 4 mil km² e acesso por rio #Shorts",
    "quando": "2026-12-05T10:31:03Z",
-   "views": 14,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/USaBqCj7Yt4"
@@ -668,7 +668,7 @@
   {
    "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #Shorts",
    "quando": "2026-12-05T00:20:48Z",
-   "views": 371,
+   "views": 372,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/4A7V9urXXkA"
@@ -676,7 +676,7 @@
   {
    "titulo": "Boa Vista (RR): a única capital do Brasil acima da linha do Equador #Shorts",
    "quando": "2026-12-04T23:20:54Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/cSuSUyPNSK0"
@@ -684,7 +684,7 @@
   {
    "titulo": "Pracuúba (AP): o menor município do Amapá guarda parte de uma floresta nacional #Shorts",
    "quando": "2026-12-04T22:49:11Z",
-   "views": 21,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/o6SChijcEnI"
@@ -708,16 +708,23 @@
  ],
  "facebook": [
   {
+   "titulo": "Como as fábricas de Manaus montam motos? #NorteNoMapa #Manaus #Motos",
+   "quando": "2026-12-13T21:05:29+0000",
+   "views": 0,
+   "segundos": 69,
+   "link": "https://www.facebook.com/reel/1170701925416577/"
+  },
+  {
    "titulo": "Como o cupuaçu vira suco e chocolate? #NorteNoMapa #Cupuaçu #Pará",
    "quando": "2026-12-13T19:19:01+0000",
-   "views": 3,
+   "views": 127,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1498131272254011/"
   },
   {
    "titulo": "Como a casa de palafita aguenta a cheia do rio? #NorteNoMapa #Palafita #Amazônia",
    "quando": "2026-12-13T17:27:52+0000",
-   "views": 334,
+   "views": 339,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1020501757246076/"
   },
@@ -941,7 +948,7 @@
   {
    "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #NorteNoMapa #CrixásDoTocantins #Tocantins",
    "quando": "2026-12-11T14:23:49+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1980347373320090/"
   },
@@ -979,13 +986,6 @@
    "views": 231,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1918829362625663/"
-  },
-  {
-   "titulo": "Ananindeua (PA): 478 mil moradores em 190 km², a 3ª maior cidade do Norte #NorteNoMapa #Ananindeua #Pará",
-   "quando": "2026-12-05T19:55:35+0000",
-   "views": 2,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1694438882260433/"
   }
  ],
  "pagina": {
@@ -996,6 +996,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 104
+  "media_count": 105
  }
 }
