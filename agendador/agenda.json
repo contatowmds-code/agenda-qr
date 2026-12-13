@@ -4794,7 +4794,10 @@
   "sha256": "2865e65f60baa108809fd3ee9e31a4702685ff17d485e07781993347ae9a01be",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-43121203.mp4",
   "gh_asset": 872366587,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 22:19 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr 71212401 Como o Madero funciona? Da cozinha central ",
