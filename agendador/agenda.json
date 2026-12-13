@@ -4520,7 +4520,10 @@
   "drive_id": "1OHmI3HnAJj3w2GjdW7VXoSDyEda0GreF",
   "tamanho": 83293065,
   "ia": true,
-  "sha256": "8bc2cdb3030de822c3443cd909f87e72857e0cdb25e7f92fe22ccf55cbedf4f9"
+  "sha256": "8bc2cdb3030de822c3443cd909f87e72857e0cdb25e7f92fe22ccf55cbedf4f9",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-pao-frances-a.mp4",
+  "gh_asset": 874107484,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte construtor-tucurui-a Como a energia de Tucuruí ch",
