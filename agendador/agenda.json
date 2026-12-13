@@ -4731,7 +4731,10 @@
   "sha256": "ad334e84788e8e459499068ad2d9f314f88767f51fa732530a08b5f3502d0b62",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-7812120103.mp4",
   "gh_asset": 872328380,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 22:19 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-br 6813002 Natura: 5 mitos sobre o sabonete da Amazônia",
