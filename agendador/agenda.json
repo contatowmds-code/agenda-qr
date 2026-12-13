@@ -4505,7 +4505,10 @@
   "drive_id": "1gxjzF0FNjtz_webeUbcxOxQr0k9XsJ6o",
   "tamanho": 96702326,
   "ia": true,
-  "sha256": "5f75f802921520dd7cce392869a76e69f6508e66762cb86fef6469fb1ca40335"
+  "sha256": "5f75f802921520dd7cce392869a76e69f6508e66762cb86fef6469fb1ca40335",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-palafita-a.mp4",
+  "gh_asset": 874189733,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-churrasco-a Como fazer churrasco gaúcho?",
