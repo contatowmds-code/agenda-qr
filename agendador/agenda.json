@@ -4574,7 +4574,10 @@
   "drive_id": "1K-NxssGuGdFiINgfyvhXtMHzu_a11KZB",
   "tamanho": 107234047,
   "ia": true,
-  "sha256": "590237e427b211b9d2db090ca1e47261827e9d0f7f495bb607d94aa26d17ec33"
+  "sha256": "590237e427b211b9d2db090ca1e47261827e9d0f7f495bb607d94aa26d17ec33",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-churrasco-a.mp4",
+  "gh_asset": 874151064,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-peixe-a Como o peixe do tanque chega no s",
