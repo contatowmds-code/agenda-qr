@@ -4110,7 +4110,10 @@
   "sha256": "8b59e5ae04621d0132c289e465c0505687aafdf75f79ea5ffd0d69254fc849a4",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1501402-v3.mp4",
   "gh_asset": 871426369,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 12/12 23:46 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 3550704 São Sebastião: 3 mitos sobre Gabriel Medina,",
