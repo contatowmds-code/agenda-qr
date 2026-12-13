@@ -4788,5 +4788,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-43121203.mp4",
   "gh_asset": 872366587,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 71212401 Como o Madero funciona? Da cozinha central ",
+  "arquivo": "videos/mapa-pr-71212401.mp4",
+  "legenda": "Como o Madero funciona? Da cozinha central ao prato #ParanaenseNoMapa #Madero #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-13T08:11:00-03:00",
+  "drive_id": "1sasVaB0D8yQ7sVtwmsfub2a3alw8NbYd",
+  "tamanho": 135865767,
+  "ia": true,
+  "sha256": "c89968b53256da981a33f26c58269c7da8676be9b5ef5d9cf83185945c8e1a48"
  }
 ]
