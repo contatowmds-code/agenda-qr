@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-13T06:16:30+00:00",
+ "conferido": "2026-12-13T09:25:13+00:00",
  "reels": [
   {
    "id": "18031934438697421",
@@ -40,7 +40,7 @@
    "legenda": "Como funciona a usina de Itá, em SC? #CatarinenseNoMapa #Itá #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg2-GS3ugZC/",
    "tipo": "REELS",
-   "curtidas": 24,
+   "curtidas": 25,
    "comentarios": 0
   },
   {
@@ -126,7 +126,7 @@
    "legenda": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #CatarinenseNoMapa #Joinville",
    "link": "https://www.instagram.com/reel/Dg2Dt8cgZON/",
    "tipo": "REELS",
-   "curtidas": 84,
+   "curtidas": 86,
    "comentarios": 3,
    "comentarios_top": [
     "Eu tbm",
@@ -292,7 +292,7 @@
    "legenda": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #CatarinenseNoMapa #Brusque #SantaCatarina",
    "link": "https://www.instagram.com/reel/Dg1S2V4MrLk/",
    "tipo": "REELS",
-   "curtidas": 261,
+   "curtidas": 262,
    "comentarios": 16,
    "comentarios_top": [
     "Minha cidade mencionada",
@@ -431,6 +431,30 @@
  ],
  "youtube": [
   {
+   "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
+   "quando": "2026-12-13T08:33:54Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/T7VVMTwCwEM"
+  },
+  {
+   "titulo": "Tupy: 5 mitos e verdades sobre o bloco de motor #Shorts",
+   "quando": "2026-12-13T08:31:19Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Q7YeFwWdwGg"
+  },
+  {
+   "titulo": "Como a Tupy faz um bloco de motor? #Shorts",
+   "quando": "2026-12-13T08:27:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/hr0cFiE5xH8"
+  },
+  {
    "titulo": "Como funciona a usina de Itá, em SC? #Shorts",
    "quando": "2026-12-12T18:39:24Z",
    "views": 6,
@@ -473,7 +497,7 @@
   {
    "titulo": "Antes da fama: o que o Flakes Power fazia em Joinville #Shorts",
    "quando": "2026-12-12T11:42:32Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/VXysmapcmG0"
@@ -561,7 +585,7 @@
   {
    "titulo": "Como nasce o pinhão? A semente da araucária #Shorts",
    "quando": "2026-12-12T06:45:36Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6d_LUusHH2Y"
@@ -601,7 +625,7 @@
   {
    "titulo": "Como a ostra é cultivada em Santa Catarina? #Shorts",
    "quando": "2026-12-12T03:56:31Z",
-   "views": 147,
+   "views": 155,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/qmP4ySYl3nY"
@@ -609,7 +633,7 @@
   {
    "titulo": "Como funciona uma fábrica de motores elétricos? #Shorts",
    "quando": "2026-12-12T03:44:19Z",
-   "views": 60,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/NQQ6okSwotA"
@@ -617,23 +641,23 @@
   {
    "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
    "quando": "2026-12-12T03:36:42Z",
-   "views": 877,
-   "curtidas": 22,
+   "views": 889,
+   "curtidas": 23,
    "comentarios": 1,
    "link": "https://youtu.be/yfZr80QJxgY"
   },
   {
    "titulo": "Blumenau: a cidade da Oktoberfest e do enxaimel #Shorts",
    "quando": "2026-12-12T03:24:33Z",
-   "views": 253,
-   "curtidas": 6,
+   "views": 280,
+   "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/TiHPelGEa4Q"
   },
   {
    "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
    "quando": "2026-12-12T03:19:37Z",
-   "views": 941,
+   "views": 1162,
    "curtidas": 23,
    "comentarios": 1,
    "link": "https://youtu.be/2_oxSvJlxp8"
@@ -641,7 +665,7 @@
   {
    "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-12T03:02:28Z",
-   "views": 907,
+   "views": 912,
    "curtidas": 14,
    "comentarios": 1,
    "link": "https://youtu.be/yp_L-tI2J_0"
@@ -649,7 +673,7 @@
   {
    "titulo": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #Shorts",
    "quando": "2026-12-12T02:57:37Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/SEfpRBcd2Rs"
@@ -657,7 +681,7 @@
   {
    "titulo": "Como a água chega na sua torneira #Shorts",
    "quando": "2026-12-12T02:27:07Z",
-   "views": 59,
+   "views": 60,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/cMD_YkQGr48"
@@ -665,7 +689,7 @@
   {
    "titulo": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #Shorts",
    "quando": "2026-12-12T01:43:19Z",
-   "views": 32,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/F4favIVLyXQ"
@@ -673,7 +697,7 @@
   {
    "titulo": "Painel (SC): a cidade que nasceu num portão de tropeiros na Serra #Shorts",
    "quando": "2026-12-12T00:51:09Z",
-   "views": 85,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/oOj46EAncYU"
@@ -681,7 +705,7 @@
   {
    "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #Shorts",
    "quando": "2026-12-11T19:21:06Z",
-   "views": 248,
+   "views": 251,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/1sLJPjioEBo"
@@ -689,7 +713,7 @@
   {
    "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #Shorts",
    "quando": "2026-12-11T17:51:56Z",
-   "views": 127,
+   "views": 128,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/CzTGROj_bYo"
@@ -725,30 +749,6 @@
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/lyl6KYdNbR4"
-  },
-  {
-   "titulo": "Major Gercino (SC): a cidade que produz 80 mil quilos de mel por ano #Shorts",
-   "quando": "2026-12-11T02:07:05Z",
-   "views": 70,
-   "curtidas": 3,
-   "comentarios": 2,
-   "link": "https://youtu.be/6-OmPrtWSUo"
-  },
-  {
-   "titulo": "Campo Belo do Sul (SC): a Capital Nacional do Kiwi, que já se chamou Baguais #Shorts",
-   "quando": "2026-12-11T01:01:05Z",
-   "views": 119,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/4YvI9LGvYBQ"
-  },
-  {
-   "titulo": "Ibirama (SC): nasceu de uma empresa alemã em 1897 #Shorts",
-   "quando": "2026-12-11T00:10:23Z",
-   "views": 222,
-   "curtidas": 8,
-   "comentarios": 0,
-   "link": "https://youtu.be/sseri_0roDw"
   }
  ],
  "facebook": [
@@ -1040,7 +1040,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13631,
+  "followers_count": 13632,
   "media_count": 157
  }
 }
