@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-13T09:25:13+00:00",
+ "conferido": "2026-12-13T12:06:49+00:00",
  "reels": [
+  {
+   "id": "18147105511664964",
+   "quando": "2026-12-13T11:56:30+0000",
+   "legenda": "Como a Citrosuco faz suco de laranja em Matão? #PaulistaNoMapa #Citrosuco #Laranja",
+   "link": "https://www.instagram.com/reel/Dg40f-hybQg/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18125273641980233",
+   "quando": "2026-12-13T10:13:57+0000",
+   "legenda": "São Sebastião: antes da fama, o caminho do Medina em 7 passos #PaulistaNoMapa #SãoSebastião #Surf",
+   "link": "https://www.instagram.com/reel/Dg4ox9tBO9I/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18032274410700063",
    "quando": "2026-12-13T04:34:52+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg4B-GHsVIK/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18129672779516622",
@@ -49,7 +67,7 @@
    "legenda": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
    "link": "https://www.instagram.com/reel/Dg3NCeTPavD/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -239,7 +257,7 @@
    "link": "https://www.instagram.com/reel/Dg1RVO_gMVZ/",
    "tipo": "REELS",
    "curtidas": 46,
-   "comentarios": 3,
+   "comentarios": 2,
    "comentarios_top": [
     "Martinopolis",
     "Presidente  Bernardes"
@@ -385,29 +403,6 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18125391034948334",
-   "quando": "2026-12-05T13:08:22+0000",
-   "legenda": "Holambra (SP): o nome dela esconde três países! #Holambra #SãoPaulo #flores",
-   "link": "https://www.instagram.com/reel/DgkWY8MPi1U/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18049789178819537",
-   "quando": "2026-12-05T10:06:59+0000",
-   "legenda": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DgkBomuirlg/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "O cara mais pede indicação e sugestão do que explica o vídeo 😂"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -430,16 +425,16 @@
   {
    "titulo": "Como a Cacau Show faz chocolate em Itapevi? #Shorts",
    "quando": "2026-12-13T08:38:42Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 278,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/10KB3Gvm5Xs"
   },
   {
    "titulo": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #Shorts",
    "quando": "2026-12-13T08:30:57Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 241,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/flHuaQ6VbKI"
   },
@@ -454,7 +449,7 @@
   {
    "titulo": "Como um navio chega ao cais de Santos? 3 passos #Shorts",
    "quando": "2026-12-13T06:19:43Z",
-   "views": 83,
+   "views": 100,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Tic4CraT6mw"
@@ -486,7 +481,7 @@
   {
    "titulo": "Como o metrô de São Paulo funciona? #Shorts",
    "quando": "2026-12-12T20:15:29Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XvkyEPtBy_A"
@@ -606,8 +601,8 @@
   {
    "titulo": "Águas de São Pedro (SP): a cidade que nasceu de um poço de petróleo que deu errado #Shorts",
    "quando": "2026-12-11T10:00:12Z",
-   "views": 1003,
-   "curtidas": 35,
+   "views": 1017,
+   "curtidas": 36,
    "comentarios": 2,
    "link": "https://youtu.be/h5z6DUHyXBE"
   },
@@ -733,6 +728,20 @@
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como a Citrosuco faz suco de laranja em Matão? #PaulistaNoMapa #Citrosuco #Laranja",
+   "quando": "2026-12-13T11:58:20+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/4747452688857298/"
+  },
+  {
+   "titulo": "São Sebastião: antes da fama, o caminho do Medina em 7 passos #PaulistaNoMapa #SãoSebastião #Surf",
+   "quando": "2026-12-13T10:32:22+0000",
+   "views": 152,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1092474457148559/"
+  },
   {
    "titulo": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #PaulistaNoMapa #Ubatuba",
    "quando": "2026-12-13T04:36:54+0000",
@@ -998,30 +1007,16 @@
    "views": 1,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1120239677730762/"
-  },
-  {
-   "titulo": "Holambra (SP): o nome dela esconde três países! #Holambra #SãoPaulo #flores",
-   "quando": "2026-12-05T13:10:49+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1627054205839310/"
-  },
-  {
-   "titulo": "Borá (SP): a menor cidade do estado inteiro! #PaulistaNoMapa #Borá #SãoPaulo",
-   "quando": "2026-12-05T10:10:17+0000",
-   "views": 305,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/1170565392349487/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 24,
-  "fan_count": 24
+  "followers_count": 25,
+  "fan_count": 25
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 188,
-  "media_count": 107
+  "media_count": 109
  }
 }

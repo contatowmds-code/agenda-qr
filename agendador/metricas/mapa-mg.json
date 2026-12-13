@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-13T09:25:13+00:00",
+ "conferido": "2026-12-13T12:06:49+00:00",
  "reels": [
+  {
+   "id": "18066038828540458",
+   "quando": "2026-12-13T11:29:46+0000",
+   "legenda": "Como a Fiat faz um carro? Da chapa ao cegonha #MineiroNoMapa #Fiat #Betim",
+   "link": "https://www.instagram.com/reel/Dg4xdZUOW7M/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18124790120055064",
+   "quando": "2026-12-13T09:58:50+0000",
+   "legenda": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #MineiroNoMapa #Diamantina",
+   "link": "https://www.instagram.com/reel/Dg4nEsTBSWl/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Lassance"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18089886734519982",
    "quando": "2026-12-13T04:06:34+0000",
@@ -8,8 +32,7 @@
    "link": "https://www.instagram.com/reel/Dg3-vLsBcDF/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18105714605536539",
@@ -53,7 +76,7 @@
    "legenda": "Como nasce a panela de pedra-sabão? #MineiroNoMapa #PedraSabão #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg3MH7ezwRY/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -88,7 +111,7 @@
    "legenda": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #MineiroNoMapa #LagoaSanta",
    "link": "https://www.instagram.com/reel/Dg2mtYJB8eC/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 18,
    "comentarios": 2,
    "comentarios_top": [
     "Curvelo",
@@ -421,46 +444,29 @@
    ],
    "comentarios_lidos": 5,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18118653803605066",
-   "quando": "2026-12-05T11:08:10+0000",
-   "legenda": "Teófilo Otoni (MG): a cidade que vende pedra preciosa pro mundo #TeofiloOtoni #MinasGerais #gemas",
-   "link": "https://www.instagram.com/reel/DgkIospzzy_/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Carmo do Paranaiba",
-    "Florestal",
-    "Mapa",
-    "Nova era"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18117209792207539",
-   "quando": "2026-12-05T09:33:24+0000",
-   "legenda": "Barbacena (MG): mais de 3 milhões de galinhas #MineiroNoMapa #Barbacena #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dgj9ymahFho/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Faz paraíso sobralia pfv",
-    "Florestal",
-    "Ritapolis please... Gabirobas merecem ser lembrados... Kkkk"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #Shorts",
+   "quando": "2026-12-13T11:27:28Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/DUG7Vs5qDyI"
+  },
+  {
+   "titulo": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #Shorts",
+   "quando": "2026-12-13T09:57:08Z",
+   "views": 87,
+   "curtidas": 3,
+   "comentarios": 1,
+   "link": "https://youtu.be/nP1Z7RqLpWg"
+  },
+  {
    "titulo": "Cemig: 5 passos da barragem à sua tomada #Shorts",
    "quando": "2026-12-13T09:00:49Z",
-   "views": 0,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/tiQlH8Es98s"
@@ -468,7 +474,7 @@
   {
    "titulo": "4 mitos sobre a luz da Cemig #Shorts",
    "quando": "2026-12-13T08:56:07Z",
-   "views": 0,
+   "views": 42,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AowBVWEi3kA"
@@ -476,31 +482,31 @@
   {
    "titulo": "Como a Cemig leva luz até você? #Shorts",
    "quando": "2026-12-13T08:51:41Z",
-   "views": 2,
-   "curtidas": 1,
+   "views": 87,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/wfnZyROWutc"
   },
   {
    "titulo": "Como nasce a panela de pedra-sabão? #Shorts",
    "quando": "2026-12-13T08:42:32Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 440,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/FyrpyVl3Ep0"
   },
   {
    "titulo": "Diamantina: 5 mitos sobre o trabalho da cidade #Shorts",
    "quando": "2026-12-13T08:28:32Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 84,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/at4w2vXHN38"
   },
   {
    "titulo": "Mito ou verdade? 4 mitos sobre o ferro de Minas #Shorts",
    "quando": "2026-12-12T22:17:58Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZwXUuaa0nes"
@@ -516,7 +522,7 @@
   {
    "titulo": "Antes da fama: o que a Emilly Vick fazia em Lagoa Santa #Shorts",
    "quando": "2026-12-12T17:02:55Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Y__ChnPhWQo"
@@ -524,7 +530,7 @@
   {
    "titulo": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #Shorts",
    "quando": "2026-12-12T15:15:13Z",
-   "views": 17,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qlMan-lm4_w"
@@ -540,7 +546,7 @@
   {
    "titulo": "5 passos da pedra ao aço na Usiminas #Shorts",
    "quando": "2026-12-12T11:38:14Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/aTk5wi7eSs8"
@@ -556,7 +562,7 @@
   {
    "titulo": "Como o ouro virou Ouro Preto? #Shorts",
    "quando": "2026-12-12T09:57:04Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/S6iWOCEWNhY"
@@ -572,7 +578,7 @@
   {
    "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #Shorts",
    "quando": "2026-12-12T09:48:26Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/KO58JIaO3Ms"
@@ -580,7 +586,7 @@
   {
    "titulo": "De onde vem o aço? A rota do minério de ferro em Minas #Shorts",
    "quando": "2026-12-12T09:45:32Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yBSgz0cakas"
@@ -596,7 +602,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre o queijo minas #Shorts",
    "quando": "2026-12-12T08:25:46Z",
-   "views": 118,
+   "views": 119,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/uyj8Aq49vi8"
@@ -604,7 +610,7 @@
   {
    "titulo": "Como nasce a cachaça de Salinas? #Shorts",
    "quando": "2026-12-12T08:20:36Z",
-   "views": 1196,
+   "views": 1204,
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/Zs0xZdcI77Y"
@@ -612,7 +618,7 @@
   {
    "titulo": "5 mitos do queijo minas artesanal que você ainda acredita #Shorts",
    "quando": "2026-12-12T08:11:21Z",
-   "views": 98,
+   "views": 99,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d_MA3gRYUos"
@@ -636,15 +642,15 @@
   {
    "titulo": "Como é feito o queijo minas artesanal? #Shorts",
    "quando": "2026-12-12T05:05:36Z",
-   "views": 378,
-   "curtidas": 2,
-   "comentarios": 0,
+   "views": 380,
+   "curtidas": 3,
+   "comentarios": 1,
    "link": "https://youtu.be/JsMAV9GMstg"
   },
   {
    "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #Shorts",
    "quando": "2026-12-12T02:44:21Z",
-   "views": 177,
+   "views": 180,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/R9oSJugVEdk"
@@ -660,7 +666,7 @@
   {
    "titulo": "Poços de Caldas (MG): a cidade das águas quentes #Shorts",
    "quando": "2026-12-12T00:45:41Z",
-   "views": 212,
+   "views": 214,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/mEeBB4-RcDE"
@@ -668,7 +674,7 @@
   {
    "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Shorts",
    "quando": "2026-12-11T18:29:09Z",
-   "views": 209,
+   "views": 212,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/wa6B4MujyPc"
@@ -684,7 +690,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
    "quando": "2026-12-11T15:03:09Z",
-   "views": 261,
+   "views": 265,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/a7vfTpL2NkI"
@@ -692,7 +698,7 @@
   {
    "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
    "quando": "2026-12-11T12:48:43Z",
-   "views": 1041,
+   "views": 1083,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/WyhXO9z_Eng"
@@ -700,7 +706,7 @@
   {
    "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Shorts",
    "quando": "2026-12-11T11:45:17Z",
-   "views": 116,
+   "views": 118,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/1yXXuVH1mCI"
@@ -708,7 +714,7 @@
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
    "quando": "2026-12-11T09:49:01Z",
-   "views": 172,
+   "views": 173,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/fcf7-u2SvvM"
@@ -716,7 +722,7 @@
   {
    "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
    "quando": "2026-12-11T00:30:13Z",
-   "views": 383,
+   "views": 384,
    "curtidas": 9,
    "comentarios": 4,
    "link": "https://youtu.be/R-HG45qPeG8"
@@ -724,7 +730,7 @@
   {
    "titulo": "Sarzedo (MG): 63% das lavouras são só de chuchu #Shorts",
    "quando": "2026-12-05T23:32:01Z",
-   "views": 55,
+   "views": 56,
    "curtidas": 3,
    "comentarios": 5,
    "link": "https://youtu.be/kxvG-MKrPhw"
@@ -732,7 +738,7 @@
   {
    "titulo": "Montes Claros (MG): a cidade nascida de um arraial de formigas #Shorts",
    "quando": "2026-12-05T21:31:14Z",
-   "views": 780,
+   "views": 782,
    "curtidas": 23,
    "comentarios": 4,
    "link": "https://youtu.be/AGKHRm68frQ"
@@ -756,29 +762,27 @@
   {
    "titulo": "Baldim (MG): fábrica com 93 teares movidos a água #Shorts",
    "quando": "2026-12-05T12:30:55Z",
-   "views": 502,
+   "views": 503,
    "curtidas": 17,
    "comentarios": 6,
    "link": "https://youtu.be/crT3NX4GXpw"
-  },
-  {
-   "titulo": "Teófilo Otoni (MG): a cidade que vende pedra preciosa pro mundo #Shorts",
-   "quando": "2026-12-05T11:05:58Z",
-   "views": 477,
-   "curtidas": 9,
-   "comentarios": 6,
-   "link": "https://youtu.be/6QTwdb8lTqU"
-  },
-  {
-   "titulo": "Barbacena (MG): mais de 3 milhões de galinhas #Shorts",
-   "quando": "2026-12-05T09:31:22Z",
-   "views": 722,
-   "curtidas": 12,
-   "comentarios": 2,
-   "link": "https://youtu.be/tb8CAWm6po4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #MineiroNoMapa #Fiat #Betim",
+   "quando": "2026-12-13T11:29:52+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1179307551158453/"
+  },
+  {
+   "titulo": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #MineiroNoMapa #Diamantina",
+   "quando": "2026-12-13T09:58:55+0000",
+   "views": 0,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/4606767689544713/"
+  },
   {
    "titulo": "Diamantina: 5 mitos sobre o trabalho da cidade #MineiroNoMapa #Diamantina",
    "quando": "2026-12-13T04:06:41+0000",
@@ -810,14 +814,14 @@
   {
    "titulo": "Mito ou verdade? 4 mitos sobre o ferro de Minas #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-12T22:16:56+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/2378803179586493/"
   },
   {
    "titulo": "Como nasce a panela de pedra-sabão? #MineiroNoMapa #PedraSabão #MinasGerais",
    "quando": "2026-12-12T20:44:25+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/1163356536107645/"
   },
@@ -880,7 +884,7 @@
   {
    "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-12T09:50:08+0000",
-   "views": 79,
+   "views": 80,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/2339112980214732/"
   },
@@ -908,7 +912,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre o queijo minas #MineiroNoMapa #QueijoMinas #MinasGerais",
    "quando": "2026-12-12T07:23:57+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/4702846299999083/"
   },
@@ -1044,20 +1048,6 @@
    "views": 200,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1551856226772536/"
-  },
-  {
-   "titulo": "Teófilo Otoni (MG): a cidade que vende pedra preciosa pro mundo #TeofiloOtoni #MinasGerais #gemas",
-   "quando": "2026-12-05T11:26:50+0000",
-   "views": 12,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/2572343736576237/"
-  },
-  {
-   "titulo": "Barbacena (MG): mais de 3 milhões de galinhas #MineiroNoMapa #Barbacena #MinasGerais",
-   "quando": "2026-12-05T09:56:45+0000",
-   "views": 32,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1690072239168806/"
   }
  ],
  "pagina": {
@@ -1067,7 +1057,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3029,
-  "media_count": 109
+  "followers_count": 3032,
+  "media_count": 111
  }
 }

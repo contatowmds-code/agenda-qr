@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-13T09:25:13+00:00",
+ "conferido": "2026-12-13T12:06:49+00:00",
  "reels": [
+  {
+   "id": "17997209931096938",
+   "quando": "2026-12-13T12:04:32+0000",
+   "legenda": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
+   "link": "https://www.instagram.com/reel/Dg41dfQyeEK/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17898186747436066",
    "quando": "2026-12-13T04:39:58+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg4Cj7_tXwZ/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18148354267591776",
@@ -417,21 +426,6 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17973739992206159",
-   "quando": "2026-12-04T09:49:21+0000",
-   "legenda": "Itapipoca (CE): o nome da cidade quer dizer pedra rebentada #BrasilNoMapa #Itapipoca #Ceará",
-   "link": "https://www.instagram.com/reel/DghazLhsw1y/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 2,
-   "comentarios_top": [
-    "@itapipoca_ceara_brasil",
-    "Uruburetama tem mais banana do que Itapipoca"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
@@ -486,7 +480,7 @@
   {
    "titulo": "Canindé de São Francisco: cânion, museu e forró em 5 passos #Shorts",
    "quando": "2026-12-13T08:31:09Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fuW9jZf7X5c"
@@ -865,7 +859,7 @@
   {
    "titulo": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
    "quando": "2026-12-12T09:35:41+0000",
-   "views": 184,
+   "views": 187,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/4648896268682068/"
   },
@@ -970,7 +964,7 @@
   {
    "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
    "quando": "2026-12-10T22:16:31+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1043533821340773/"
   },
@@ -1046,6 +1040,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 98,
-  "media_count": 94
+  "media_count": 95
  }
 }

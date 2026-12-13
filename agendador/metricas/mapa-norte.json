@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-13T09:25:13+00:00",
+ "conferido": "2026-12-13T12:06:49+00:00",
  "reels": [
+  {
+   "id": "18082300907760539",
+   "quando": "2026-12-13T12:01:01+0000",
+   "legenda": "Samsung em Manaus: 5 mitos e verdades #NorteNoMapa #Samsung #Manaus",
+   "link": "https://www.instagram.com/reel/Dg41CKETDEB/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18213452647370878",
+   "quando": "2026-12-13T10:18:15+0000",
+   "legenda": "Belém: antes da fama, o caminho da Gaby Amarantos em 5 passos #NorteNoMapa #Belém",
+   "link": "https://www.instagram.com/reel/Dg4pRu1RSLQ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17979661677173204",
    "quando": "2026-12-13T04:31:25+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg4Bld5hmBg/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18092961776292252",
@@ -376,31 +394,13 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18661363276000025",
-   "quando": "2026-12-05T01:10:52+0000",
-   "legenda": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #NorteNoMapa #OliveiraDeFátima #Tocantins",
-   "link": "https://www.instagram.com/reel/DgjERciisz9/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18171121213465699",
-   "quando": "2026-12-05T00:22:03+0000",
-   "legenda": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #NorteNoMapa #Belém #Pará",
-   "link": "https://www.instagram.com/reel/Dgi-sZHSqDz/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "5 passos para fazer uma Honda em Manaus #Shorts",
    "quando": "2026-12-13T08:50:14Z",
-   "views": 0,
+   "views": 51,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/JepBq4xromM"
@@ -408,15 +408,15 @@
   {
    "titulo": "Honda em Manaus: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-13T08:48:53Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 32,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/jAdykXXXniM"
   },
   {
    "titulo": "Como a Honda faz moto em Manaus? #Shorts",
    "quando": "2026-12-13T08:48:48Z",
-   "views": 0,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fBGkSubtoFY"
@@ -424,47 +424,47 @@
   {
    "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #Shorts",
    "quando": "2026-12-13T08:43:35Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 88,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KEpKNqjMQDE"
   },
   {
    "titulo": "Como a seringueira da Amazônia vira pneu? #Shorts",
    "quando": "2026-12-13T08:42:21Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 176,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ka1oprv6n8I"
   },
   {
    "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #Shorts",
    "quando": "2026-12-13T08:42:12Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 211,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7Zpq3MXL1v0"
   },
   {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
    "quando": "2026-12-13T08:40:55Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 261,
+   "curtidas": 7,
+   "comentarios": 4,
    "link": "https://youtu.be/qJbV0bVw4Zs"
   },
   {
    "titulo": "Como o tacacá chega do pé de mandioca à cuia? #Shorts",
    "quando": "2026-12-13T08:39:15Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 179,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/gVxwGsgjYdo"
   },
   {
    "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #Shorts",
    "quando": "2026-12-13T08:38:52Z",
-   "views": 0,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PV8hrmNmZIs"
@@ -472,7 +472,7 @@
   {
    "titulo": "Como a Samsung faz celular em Manaus? #Shorts",
    "quando": "2026-12-13T08:30:04Z",
-   "views": 0,
+   "views": 53,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FulPkP2FwoI"
@@ -536,7 +536,7 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 246,
+   "views": 247,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
@@ -552,7 +552,7 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 296,
+   "views": 300,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
@@ -600,7 +600,7 @@
   {
    "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
    "quando": "2026-12-11T10:14:29Z",
-   "views": 313,
+   "views": 315,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/gSly2fXJCXM"
@@ -720,6 +720,20 @@
  ],
  "facebook": [
   {
+   "titulo": "Samsung em Manaus: 5 mitos e verdades #NorteNoMapa #Samsung #Manaus",
+   "quando": "2026-12-13T12:01:08+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1185286480640155/"
+  },
+  {
+   "titulo": "Belém: antes da fama, o caminho da Gaby Amarantos em 5 passos #NorteNoMapa #Belém",
+   "quando": "2026-12-13T10:18:21+0000",
+   "views": 0,
+   "segundos": 96,
+   "link": "https://www.facebook.com/reel/2273918859833245/"
+  },
+  {
    "titulo": "Como a Samsung faz celular em Manaus? #NorteNoMapa #Samsung #Manaus",
    "quando": "2026-12-13T04:31:31+0000",
    "views": 0,
@@ -785,7 +799,7 @@
   {
    "titulo": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
    "quando": "2026-12-12T13:26:02+0000",
-   "views": 243,
+   "views": 245,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1173444008394859/"
   },
@@ -984,20 +998,6 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1706408877618132/"
-  },
-  {
-   "titulo": "Oliveira de Fátima (TO): só 1164 moradores e a soja domina a roça #NorteNoMapa #OliveiraDeFátima #Tocantins",
-   "quando": "2026-12-05T01:27:27+0000",
-   "views": 0,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1507384431266945/"
-  },
-  {
-   "titulo": "Belém (PA): o Theatro da Paz virou Patrimônio Mundial da UNESCO #NorteNoMapa #Belém #Pará",
-   "quando": "2026-12-05T00:44:38+0000",
-   "views": 1,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/2193282794629178/"
   }
  ],
  "pagina": {
@@ -1008,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 39,
-  "media_count": 98
+  "media_count": 100
  }
 }

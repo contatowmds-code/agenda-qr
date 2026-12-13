@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-13T09:25:13+00:00",
+ "conferido": "2026-12-13T12:06:49+00:00",
  "reels": [
+  {
+   "id": "18001895229015580",
+   "quando": "2026-12-13T11:33:49+0000",
+   "legenda": "Como o Madero funciona? Da cozinha central ao prato #ParanaenseNoMapa #Madero #Paraná",
+   "link": "https://www.instagram.com/reel/Dg4x43JBjTy/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18280445065306112",
+   "quando": "2026-12-13T09:42:33+0000",
+   "legenda": "5 passos de um creme Boticário, da ideia à loja #ParanaenseNoMapa #Boticário #Paraná",
+   "link": "https://www.instagram.com/reel/Dg4lKNgzpLX/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18122492636093440",
    "quando": "2026-12-13T04:18:54+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg4AJidOi4o/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18359179588283459",
@@ -434,48 +452,29 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18157730089529451",
-   "quando": "2026-12-04T20:52:51+0000",
-   "legenda": "Ventania (PR): o nome vem de um tufão que devastou a região #Ventania #Paraná #História",
-   "link": "https://www.instagram.com/reel/DgimvJuqnYl/",
-   "tipo": "REELS",
-   "curtidas": 42,
-   "comentarios": 15,
-   "comentarios_top": [
-    "Francisco Beltrão",
-    "Faz Moreira Sales",
-    "Umuarama PR ❤️",
-    "Umuarama PR❤️",
-    "Paranavaí pr",
-    "Plisss",
-    "🙌",
-    "Porto barreiro"
-   ],
-   "comentarios_lidos": 15,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18124928917963558",
-   "quando": "2026-12-04T19:18:53+0000",
-   "legenda": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Cornélio #Paraná #História",
-   "link": "https://www.instagram.com/reel/Dgib89xgzEG/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz Moreira Sales"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como o Madero funciona? Da cozinha central ao prato #Shorts",
+   "quando": "2026-12-13T11:36:15Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/VwMAhjY8eZM"
+  },
+  {
+   "titulo": "5 passos de um creme Boticário, da ideia à loja #Shorts",
+   "quando": "2026-12-13T09:40:07Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Nx8QRHH68_M"
+  },
+  {
    "titulo": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #Shorts",
    "quando": "2026-12-13T08:59:36Z",
-   "views": 0,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AXPXC644q5I"
@@ -483,15 +482,15 @@
   {
    "titulo": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #Shorts",
    "quando": "2026-12-13T08:57:17Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 80,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/98MYG1s1xGo"
   },
   {
    "titulo": "Boticário: 5 mitos e verdades sobre a fábrica #Shorts",
    "quando": "2026-12-13T08:55:05Z",
-   "views": 0,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/04QTs5sQFjw"
@@ -499,7 +498,7 @@
   {
    "titulo": "Como o Boticário funciona? Do laboratório à loja #Shorts",
    "quando": "2026-12-13T08:52:58Z",
-   "views": 0,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/rPYZ6l8ujTQ"
@@ -507,16 +506,16 @@
   {
    "titulo": "Como nasceram as Cataratas do Iguaçu? #Shorts",
    "quando": "2026-12-13T08:46:28Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 201,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/DDQDyMWEVIg"
   },
   {
    "titulo": "Como a soja do Paraná chega ao mundo? #Shorts",
    "quando": "2026-12-13T08:41:12Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 103,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/5ZiOpJFUyMA"
   },
@@ -547,7 +546,7 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T12:29:39Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y5IrdID8L9c"
@@ -571,7 +570,7 @@
   {
    "titulo": "3 segredos de Itaipu que ninguém te conta #Shorts",
    "quando": "2026-12-12T10:55:37Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/575NSgwHuMc"
@@ -611,8 +610,8 @@
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #Shorts",
    "quando": "2026-12-12T09:14:34Z",
-   "views": 1000,
-   "curtidas": 28,
+   "views": 1004,
+   "curtidas": 30,
    "comentarios": 0,
    "link": "https://youtu.be/ajHjrW8E2xQ"
   },
@@ -627,7 +626,7 @@
   {
    "titulo": "3 coisas que ninguém te conta sobre a araucária #Shorts",
    "quando": "2026-12-12T08:27:36Z",
-   "views": 146,
+   "views": 148,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/_WFGH4Dnw7k"
@@ -635,7 +634,7 @@
   {
    "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #Shorts",
    "quando": "2026-12-12T08:26:38Z",
-   "views": 399,
+   "views": 400,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ZJKtut6NUIo"
@@ -643,7 +642,7 @@
   {
    "titulo": "De onde vem o pinhão que você come no frio? #Shorts",
    "quando": "2026-12-12T08:19:32Z",
-   "views": 278,
+   "views": 279,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/b2pVs3bJ3yo"
@@ -651,7 +650,7 @@
   {
    "titulo": "Como Itaipu gera energia? Do rio à lâmpada #Shorts",
    "quando": "2026-12-12T05:00:36Z",
-   "views": 933,
+   "views": 934,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/9EYpCCG0z5I"
@@ -659,7 +658,7 @@
   {
    "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
    "quando": "2026-12-12T01:56:58Z",
-   "views": 443,
+   "views": 449,
    "curtidas": 10,
    "comentarios": 5,
    "link": "https://youtu.be/CjJGgqmc-2k"
@@ -667,7 +666,7 @@
   {
    "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
    "quando": "2026-12-12T01:00:18Z",
-   "views": 905,
+   "views": 928,
    "curtidas": 20,
    "comentarios": 2,
    "link": "https://youtu.be/w2HzbEbhidw"
@@ -675,7 +674,7 @@
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
    "quando": "2026-12-12T00:01:40Z",
-   "views": 331,
+   "views": 334,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/GSK-mK1P7Sg"
@@ -683,7 +682,7 @@
   {
    "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
    "quando": "2026-12-11T21:36:42Z",
-   "views": 124,
+   "views": 125,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WaPD3UwgXrw"
@@ -691,7 +690,7 @@
   {
    "titulo": "Terra Boa (PR): do café à soja, cana e 4,5 milhões de aves #Shorts",
    "quando": "2026-12-11T20:51:58Z",
-   "views": 154,
+   "views": 155,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q-dzFN_1X-4"
@@ -707,7 +706,7 @@
   {
    "titulo": "Santo Antônio do Paraíso (PR): a cidade que já se chamou Pari e vive do pêssego #Shorts",
    "quando": "2026-12-11T12:54:24Z",
-   "views": 138,
+   "views": 139,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/id2Wkot5fxQ"
@@ -731,7 +730,7 @@
   {
    "titulo": "Barbosa Ferraz, Paraná: a cidade do bicho-da-seda e do mel! #Shorts",
    "quando": "2026-12-05T11:01:49Z",
-   "views": 326,
+   "views": 327,
    "curtidas": 5,
    "comentarios": 11,
    "link": "https://youtu.be/ko9_mRLwCac"
@@ -775,25 +774,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gOfWxyxJA0w"
-  },
-  {
-   "titulo": "Ventania (PR): o nome vem de um tufão que devastou a região #Shorts",
-   "quando": "2026-12-04T20:50:10Z",
-   "views": 61,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/tqusRJDJ0wQ"
-  },
-  {
-   "titulo": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Shorts",
-   "quando": "2026-12-04T19:15:39Z",
-   "views": 79,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/t6adZ_5U9Oc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como o Madero funciona? Da cozinha central ao prato #ParanaenseNoMapa #Madero #Paraná",
+   "quando": "2026-12-13T11:33:55+0000",
+   "views": 1,
+   "segundos": 98,
+   "link": "https://www.facebook.com/reel/1684630526437363/"
+  },
+  {
+   "titulo": "5 passos de um creme Boticário, da ideia à loja #ParanaenseNoMapa #Boticário #Paraná",
+   "quando": "2026-12-13T09:42:21+0000",
+   "views": 39,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/29420985190904313/"
+  },
   {
    "titulo": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #ParanaenseNoMapa #Morretes",
    "quando": "2026-12-13T04:19:01+0000",
@@ -916,7 +913,7 @@
   {
    "titulo": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
    "quando": "2026-12-12T09:13:11+0000",
-   "views": 147,
+   "views": 148,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1741091547581724/"
   },
@@ -972,7 +969,7 @@
   {
    "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
    "quando": "2026-12-12T00:00:00+0000",
-   "views": 174,
+   "views": 175,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1707316224373657/"
   },
@@ -1014,7 +1011,7 @@
   {
    "titulo": "Rio Branco do Sul (PR): a ponte Dama de Ferro de 31 metros e a gruta com 3 entradas #ParanaenseNoMapa #RioBrancoDoSul #P",
    "quando": "2026-12-11T02:00:35+0000",
-   "views": 214,
+   "views": 215,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/2441538253321450/"
   },
@@ -1059,20 +1056,6 @@
    "views": 8,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2215970322365956/"
-  },
-  {
-   "titulo": "Ventania (PR): o nome vem de um tufão que devastou a região #Ventania #Paraná #História",
-   "quando": "2026-12-04T20:52:59+0000",
-   "views": 85,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/2052582268730448/"
-  },
-  {
-   "titulo": "Cornélio Procópio (PR): coronel deu 5 mil alqueires ao genro #Cornélio #Paraná #História",
-   "quando": "2026-12-04T19:18:43+0000",
-   "views": 159,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/2737831730002383/"
   }
  ],
  "pagina": {
@@ -1083,6 +1066,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 212,
-  "media_count": 116
+  "media_count": 118
  }
 }
