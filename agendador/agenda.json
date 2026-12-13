@@ -4812,7 +4812,10 @@
   "drive_id": "1M-W7EywbZOFUqW5BNIwQJXKNWp3HgIRo",
   "tamanho": 104772432,
   "ia": true,
-  "sha256": "43934b655eecb9e623900feec64637950559934a0c46fecf623cfa0c9b0a348f"
+  "sha256": "43934b655eecb9e623900feec64637950559934a0c46fecf623cfa0c9b0a348f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-cana-a.mp4",
+  "gh_asset": 874372331,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-aviao-guarulhos-a Como um avião decola de",
