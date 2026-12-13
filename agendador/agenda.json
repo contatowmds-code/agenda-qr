@@ -3845,7 +3845,10 @@
   "sha256": "68d24e7438fa4d7f1d7e257b63e5abd88f0af7b6994fe4ce996975678fd30dc0",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-4812001.mp4",
   "gh_asset": 871133830,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 01:49 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-pr 4116208 5 segredos de Morretes: Marumbi, Itupava, ba",
