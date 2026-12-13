@@ -4810,5 +4810,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-4812101.mp4",
   "gh_asset": 872545200,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 7421002 Mitos e verdades da Citrosuco: 6 mitos do su",
+  "arquivo": "videos/mapa-sp-7421002.mp4",
+  "legenda": "Mitos e verdades da Citrosuco: 6 mitos do suco de laranja #PaulistaNoMapa #Citrosuco #Matão",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-13T10:21:00-03:00",
+  "drive_id": "1QiIA0bvZVFkitXbqhUYwtuYhGgMZ0bl4",
+  "tamanho": 136099405,
+  "ia": true,
+  "sha256": "8073738d658e7ca0122e5a2e157a41dfd02275a81f9c5dd0ea2e8b28f054b7c2"
  }
 ]
