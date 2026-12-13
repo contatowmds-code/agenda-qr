@@ -4508,7 +4508,10 @@
   "sha256": "7abbda877df99948cb192cc515c1ddf031b91544cd60a04217c52ac8ca8e51e8",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-acai-a.mp4",
   "gh_asset": 874190390,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 15:20 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-pr 4118204 Porto de Paranaguá: o que mais exporta frang",
