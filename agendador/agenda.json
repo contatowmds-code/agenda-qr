@@ -4201,7 +4201,10 @@
   "sha256": "5d332f5763ad2b84e56db81cf257d0034467e586bbfc30e77e654f0e98043458",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-13026121.mp4",
   "gh_asset": 871758618,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 13/12 01:49 (cota de envios do app; tenta de novo nessa hora)"
+  }
  },
  {
   "id": "mapa-sp 3555406 Ubatuba em 5 passos: surf, cachoeira, trilha",
