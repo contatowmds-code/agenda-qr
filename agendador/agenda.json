@@ -3140,7 +3140,7 @@
   "gh_asset": 871478167,
   "drive_apagado": true,
   "erros": {
-   "instagram": "enviar: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} | link: {'error': {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'AhuEDaUBSDnGkrfeP50qLzM'}}"
+   "instagram": "criar: {'error': {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'AEG7E62POGjv-chBSZQGaHH'}}"
   },
   "feito": {
    "facebook": "1451126027185470",
