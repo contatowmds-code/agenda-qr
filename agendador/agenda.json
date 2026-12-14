@@ -3140,7 +3140,7 @@
   "gh_asset": 871478167,
   "drive_apagado": true,
   "erros": {
-   "instagram": "enviar: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} | link: {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'code': 2, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'AwxXpx-L"
+   "instagram": "enviar: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} | link: {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'AeEUZkIz"
   },
   "feito": {
    "facebook": "1451126027185470",
