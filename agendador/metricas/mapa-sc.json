@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-14T21:48:28+00:00",
+ "conferido": "2026-12-15T00:58:45+00:00",
  "reels": [
+  {
+   "id": "18133034501312454",
+   "quando": "2026-12-14T23:32:06+0000",
+   "legenda": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
+   "link": "https://www.instagram.com/reel/Dg8o6kxBX5Y/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18031934438697421",
    "quando": "2026-12-13T01:01:00+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg3pgMXhYUm/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18065522468798862",
@@ -418,39 +427,38 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18135286618967786",
-   "quando": "2026-12-11T09:34:06+0000",
-   "legenda": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #CatarinenseNoMapa #Iraceminha",
-   "link": "https://www.instagram.com/reel/DgzalHKt4lB/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
+   "quando": "2026-12-14T23:30:23Z",
+   "views": 39,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/565TM1TAYlg"
+  },
+  {
    "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
    "quando": "2026-12-13T08:33:54Z",
-   "views": 84,
-   "curtidas": 2,
+   "views": 88,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/T7VVMTwCwEM"
   },
   {
    "titulo": "Tupy: 5 mitos e verdades sobre o bloco de motor #Shorts",
    "quando": "2026-12-13T08:31:19Z",
-   "views": 82,
-   "curtidas": 1,
+   "views": 83,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q7YeFwWdwGg"
   },
   {
    "titulo": "Como a Tupy faz um bloco de motor? #Shorts",
    "quando": "2026-12-13T08:27:24Z",
-   "views": 190,
-   "curtidas": 5,
+   "views": 197,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hr0cFiE5xH8"
   },
@@ -633,7 +641,7 @@
   {
    "titulo": "Como funciona uma fábrica de motores elétricos? #Shorts",
    "quando": "2026-12-12T03:44:19Z",
-   "views": 90,
+   "views": 89,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/NQQ6okSwotA"
@@ -641,7 +649,7 @@
   {
    "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
    "quando": "2026-12-12T03:36:42Z",
-   "views": 1052,
+   "views": 1054,
    "curtidas": 25,
    "comentarios": 1,
    "link": "https://youtu.be/yfZr80QJxgY"
@@ -657,15 +665,15 @@
   {
    "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
    "quando": "2026-12-12T03:19:37Z",
-   "views": 1237,
-   "curtidas": 23,
+   "views": 1254,
+   "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/2_oxSvJlxp8"
   },
   {
    "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-12T03:02:28Z",
-   "views": 976,
+   "views": 984,
    "curtidas": 18,
    "comentarios": 2,
    "link": "https://youtu.be/yp_L-tI2J_0"
@@ -689,7 +697,7 @@
   {
    "titulo": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #Shorts",
    "quando": "2026-12-12T01:43:19Z",
-   "views": 37,
+   "views": 38,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/F4favIVLyXQ"
@@ -705,7 +713,7 @@
   {
    "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #Shorts",
    "quando": "2026-12-11T19:21:06Z",
-   "views": 256,
+   "views": 258,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/1sLJPjioEBo"
@@ -729,7 +737,7 @@
   {
    "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #Shorts",
    "quando": "2026-12-11T12:31:49Z",
-   "views": 71,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/fJJSNWKq2eE"
@@ -737,21 +745,20 @@
   {
    "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #Shorts",
    "quando": "2026-12-11T10:34:27Z",
-   "views": 67,
+   "views": 68,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/fwuNkqD5EnQ"
-  },
-  {
-   "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #Shorts",
-   "quando": "2026-12-11T09:31:21Z",
-   "views": 40,
-   "curtidas": 4,
-   "comentarios": 1,
-   "link": "https://youtu.be/lyl6KYdNbR4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
+   "quando": "2026-12-14T23:32:12+0000",
+   "views": 30,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1721943262956860/"
+  },
   {
    "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #CatarinenseNoMapa #Tupy #Joinville",
    "quando": "2026-12-13T01:01:07+0000",
@@ -1024,13 +1031,6 @@
    "views": 142,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1792848385135541/"
-  },
-  {
-   "titulo": "Iraceminha (SC): mais de 1 milhão de aves e um hotel que nasceu numa Casa de Misericórdia #CatarinenseNoMapa #Iraceminha",
-   "quando": "2026-12-11T09:34:13+0000",
-   "views": 2,
-   "segundos": 127,
-   "link": "https://www.facebook.com/reel/1669352318027216/"
   }
  ],
  "pagina": {
@@ -1040,7 +1040,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13632,
-  "media_count": 157
+  "followers_count": 13633,
+  "media_count": 158
  }
 }

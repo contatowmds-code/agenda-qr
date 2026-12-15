@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-14T21:48:28+00:00",
+ "conferido": "2026-12-15T00:58:45+00:00",
  "reels": [
+  {
+   "id": "18081842270453317",
+   "quando": "2026-12-15T00:42:45+0000",
+   "legenda": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #GauchoNoMapa #LagoaDosPatos #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dg8w_8rOaqq/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18142057135646614",
    "quando": "2026-12-13T17:11:13+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg5Yhtpsei5/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18130361372292499",
@@ -362,22 +371,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18244190362319246",
-   "quando": "2026-12-11T12:42:15+0000",
-   "legenda": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de 145 mil galinhas #GaúchoNoMap",
-   "link": "https://www.instagram.com/reel/DgzwIv4wPZi/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
+   "quando": "2026-12-15T00:40:43Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0ysCGiJCCVA"
+  },
+  {
    "titulo": "Como o trigo vira pão gaúcho? #Shorts",
    "quando": "2026-12-13T17:08:56Z",
-   "views": 946,
+   "views": 947,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/VHK7JO-PVxs"
@@ -385,7 +393,7 @@
   {
    "titulo": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #Shorts",
    "quando": "2026-12-13T15:34:56Z",
-   "views": 923,
+   "views": 924,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/3EmMUNwglgI"
@@ -393,7 +401,7 @@
   {
    "titulo": "Como fazer churrasco gaúcho? #Shorts",
    "quando": "2026-12-13T13:21:22Z",
-   "views": 199,
+   "views": 212,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/lLlJS3S5OB4"
@@ -401,7 +409,7 @@
   {
    "titulo": "Como nasce a ametista gaúcha? #Shorts",
    "quando": "2026-12-13T11:37:21Z",
-   "views": 952,
+   "views": 954,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/_dNOyeFvCPE"
@@ -409,7 +417,7 @@
   {
    "titulo": "Como a Randon faz uma carreta? Do motor ao freio #Shorts",
    "quando": "2026-12-13T09:02:01Z",
-   "views": 529,
+   "views": 537,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/UXGdSWkaHiQ"
@@ -417,7 +425,7 @@
   {
    "titulo": "Como nasce a geada no pampa gaúcho? #Shorts",
    "quando": "2026-12-13T08:39:46Z",
-   "views": 201,
+   "views": 208,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_k9xOrs3tW0"
@@ -425,7 +433,7 @@
   {
    "titulo": "Os 5 passos da Randon: da oficina ao mundo #Shorts",
    "quando": "2026-12-13T08:35:20Z",
-   "views": 127,
+   "views": 128,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/AWFO15CkBU0"
@@ -433,7 +441,7 @@
   {
    "titulo": "4 mitos sobre a Randon: o que é verdade? #Shorts",
    "quando": "2026-12-13T08:32:31Z",
-   "views": 67,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XNEJXn_xEM8"
@@ -481,7 +489,7 @@
   {
    "titulo": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #Shorts",
    "quando": "2026-12-12T12:19:31Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/EvzTwe-K3Yw"
@@ -505,7 +513,7 @@
   {
    "titulo": "3 mitos sobre a Xuxa, a rainha dos baixinhos de Santa Rosa #Shorts",
    "quando": "2026-12-12T11:23:20Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Lf9Ml2GTHW8"
@@ -577,7 +585,7 @@
   {
    "titulo": "3 mitos sobre a faca Tramontina que você acredita #Shorts",
    "quando": "2026-12-12T04:28:52Z",
-   "views": 1038,
+   "views": 1039,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/otqUBUscJFw"
@@ -585,7 +593,7 @@
   {
    "titulo": "Como o vento vira luz? #Shorts",
    "quando": "2026-12-12T04:24:24Z",
-   "views": 1020,
+   "views": 1025,
    "curtidas": 25,
    "comentarios": 0,
    "link": "https://youtu.be/JNZOAL8-4MA"
@@ -593,7 +601,7 @@
   {
    "titulo": "Como nasce uma faca Tramontina? #Shorts",
    "quando": "2026-12-12T04:08:02Z",
-   "views": 991,
+   "views": 995,
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/VprHsis590k"
@@ -601,7 +609,7 @@
   {
    "titulo": "Como o arroz chega no seu prato? #Shorts",
    "quando": "2026-12-12T04:03:36Z",
-   "views": 1185,
+   "views": 1189,
    "curtidas": 30,
    "comentarios": 0,
    "link": "https://youtu.be/5vYxYhYlOdM"
@@ -609,7 +617,7 @@
   {
    "titulo": "Como o vinho nasce na Serra Gaúcha? #Shorts",
    "quando": "2026-12-12T03:51:25Z",
-   "views": 981,
+   "views": 985,
    "curtidas": 13,
    "comentarios": 0,
    "link": "https://youtu.be/bXtuRWAjHTw"
@@ -617,7 +625,7 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T03:31:15Z",
-   "views": 1000,
+   "views": 1003,
    "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/tMmYrrPETAs"
@@ -681,21 +689,20 @@
   {
    "titulo": "São Borja (RS): arroz de R$ 512 milhões e as missões jesuíticas #Shorts",
    "quando": "2026-12-11T14:50:26Z",
-   "views": 25,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/r3mLogmGd1o"
-  },
-  {
-   "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de #Shorts",
-   "quando": "2026-12-11T12:44:44Z",
-   "views": 43,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/ZgvsoMVOID0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #GauchoNoMapa #LagoaDosPatos #RioGrandeDoSul",
+   "quando": "2026-12-15T00:42:51+0000",
+   "views": 0,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1541882411124521/"
+  },
   {
    "titulo": "Como o trigo vira pão gaúcho? #GauchoNoMapa #Pão #RioGrandeDoSul",
    "quando": "2026-12-13T17:11:20+0000",
@@ -706,7 +713,7 @@
   {
    "titulo": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #GauchoNoMapa #NovaPetrópolis",
    "quando": "2026-12-13T15:32:33+0000",
-   "views": 190,
+   "views": 191,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/3335752969955504/"
   },
@@ -968,13 +975,6 @@
    "views": 117,
    "segundos": 135,
    "link": "https://www.facebook.com/reel/1567568028490696/"
-  },
-  {
-   "titulo": "Lagoa Vermelha (RS): a antiga capital do pinheiro, com lagoa de água avermelhada e mais de 145 mil galinhas #GaúchoNoMap",
-   "quando": "2026-12-11T12:45:49+0000",
-   "views": 0,
-   "segundos": 158,
-   "link": "https://www.facebook.com/reel/2202389910353483/"
   }
  ],
  "pagina": {
@@ -984,7 +984,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1898,
-  "media_count": 136
+  "followers_count": 1905,
+  "media_count": 137
  }
 }
