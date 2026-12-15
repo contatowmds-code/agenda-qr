@@ -2829,6 +2829,9 @@
   "drive_id": "1MqiagLbClHwqYVo7idXj1gBBsv4QaZnE",
   "tamanho": 54184079,
   "ia": true,
-  "sha256": "529c140f307fa7928c100b3e7555041d968a01b5969d91ae94529b4c3f0a0ce0"
+  "sha256": "529c140f307fa7928c100b3e7555041d968a01b5969d91ae94529b4c3f0a0ce0",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-maca-a.mp4",
+  "gh_asset": 882648801,
+  "drive_apagado": true
  }
 ]
