@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-15T08:54:15+00:00",
+ "conferido": "2026-12-15T11:55:33+00:00",
  "reels": [
+  {
+   "id": "18004192029104014",
+   "quando": "2026-12-15T11:20:42+0000",
+   "legenda": "Como a Intelbras fabrica eletrônicos em SC? #CatarinenseNoMapa #Intelbras #SãoJosé",
+   "link": "https://www.instagram.com/reel/Dg96Au0tOT1/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18082738805424402",
+   "quando": "2026-12-15T09:38:07+0000",
+   "legenda": "5 passos da maçã da Serra Catarinense até sua mesa #CatarinenseNoMapa #Maçã #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg9uQ7ltTmL/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz flor do sertão aaaaaaaa"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18205874560387417",
    "quando": "2026-12-15T06:57:08+0000",
@@ -8,8 +32,7 @@
    "link": "https://www.instagram.com/reel/Dg9b4gluucS/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18040608299886836",
@@ -44,7 +67,7 @@
    "legenda": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
    "link": "https://www.instagram.com/reel/Dg8o6kxBX5Y/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 45,
    "comentarios": 0
   },
   {
@@ -389,49 +412,37 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18662477944014160",
-   "quando": "2026-12-12T00:48:15+0000",
-   "legenda": "Painel (SC): a cidade que nasceu num portão de tropeiros na Serra #CatarinenseNoMapa #Painel #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1DO-DBDSz/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Cade bn"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18135542566701514",
-   "quando": "2026-12-11T19:18:26+0000",
-   "legenda": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #CatarinenseNoMapa #Imaruí #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg0dewth-Gz/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz de Ascurra por favor vc vez de todos os vizinhos de Ascurra mas n vez ascurra"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
+   "quando": "2026-12-15T11:18:29Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/sgmIe0wkT7E"
+  },
+  {
+   "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #Shorts",
+   "quando": "2026-12-15T09:36:03Z",
+   "views": 196,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/RWuj9sB1Yw4"
+  },
+  {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 17,
-   "curtidas": 2,
-   "comentarios": 0,
+   "views": 110,
+   "curtidas": 7,
+   "comentarios": 1,
    "link": "https://youtu.be/wN21MX_ZnwE"
   },
   {
    "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #Shorts",
    "quando": "2026-12-15T03:53:55Z",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QNjmNNnhths"
@@ -447,7 +458,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 187,
+   "views": 191,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -663,7 +674,7 @@
   {
    "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
    "quando": "2026-12-12T03:36:42Z",
-   "views": 1068,
+   "views": 1069,
    "curtidas": 25,
    "comentarios": 1,
    "link": "https://youtu.be/yfZr80QJxgY"
@@ -687,7 +698,7 @@
   {
    "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-12T03:02:28Z",
-   "views": 995,
+   "views": 997,
    "curtidas": 18,
    "comentarios": 2,
    "link": "https://youtu.be/yp_L-tI2J_0"
@@ -723,57 +734,55 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/oOj46EAncYU"
-  },
-  {
-   "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #Shorts",
-   "quando": "2026-12-11T19:21:06Z",
-   "views": 260,
-   "curtidas": 7,
-   "comentarios": 3,
-   "link": "https://youtu.be/1sLJPjioEBo"
-  },
-  {
-   "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #Shorts",
-   "quando": "2026-12-11T17:51:56Z",
-   "views": 134,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/CzTGROj_bYo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a Intelbras fabrica eletrônicos em SC? #CatarinenseNoMapa #Intelbras #SãoJosé",
+   "quando": "2026-12-15T11:20:48+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1014495035066929/"
+  },
+  {
+   "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #CatarinenseNoMapa #Maçã #SantaCatarina",
+   "quando": "2026-12-15T09:38:14+0000",
+   "views": 122,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/1893262894999500/"
+  },
+  {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:57:10+0000",
-   "views": 32,
+   "views": 181,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1690121519272943/"
   },
   {
    "titulo": "Laguna e o farol #laguna #farol #catarinensenomapa",
    "quando": "2026-12-15T05:32:53+0000",
-   "views": 89,
+   "views": 206,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1244552334564547/"
   },
   {
    "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #CatarinenseNoMapa #SãoJoaquim #SC",
    "quando": "2026-12-15T03:55:57+0000",
-   "views": 117,
+   "views": 132,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1024393054076634/"
   },
   {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #CatarinenseNoMapa #Maçã #SantaCatarina",
    "quando": "2026-12-15T01:54:17+0000",
-   "views": 182,
+   "views": 202,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1201223662331041/"
   },
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
    "quando": "2026-12-14T23:32:12+0000",
-   "views": 194,
+   "views": 198,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1721943262956860/"
   },
@@ -878,7 +887,7 @@
   {
    "titulo": "Como se faz farinha de mandioca em Floripa? #CatarinenseNoMapa #Farinha #SantaCatarina",
    "quando": "2026-12-12T09:22:34+0000",
-   "views": 203,
+   "views": 204,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/30425557110362681/"
   },
@@ -1007,30 +1016,16 @@
    "views": 3,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1184070677428073/"
-  },
-  {
-   "titulo": "Painel (SC): a cidade que nasceu num portão de tropeiros na Serra #CatarinenseNoMapa #Painel #SantaCatarina",
-   "quando": "2026-12-12T00:48:23+0000",
-   "views": 3,
-   "segundos": 131,
-   "link": "https://www.facebook.com/reel/1721692563084914/"
-  },
-  {
-   "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #CatarinenseNoMapa #Imaruí #SantaCatarina",
-   "quando": "2026-12-11T19:18:33+0000",
-   "views": 200,
-   "segundos": 132,
-   "link": "https://www.facebook.com/reel/986956997553221/"
   }
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 43,
-  "fan_count": 43
+  "followers_count": 44,
+  "fan_count": 44
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13629,
-  "media_count": 162
+  "followers_count": 13627,
+  "media_count": 164
  }
 }
