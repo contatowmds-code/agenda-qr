@@ -2678,7 +2678,10 @@
   "sha256": "9efd32494443fdcf9b9465dde89d8357ba131f5b84502491df4d279977ac88f7",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-maca-c.mp4",
   "gh_asset": 883299726,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "RWuj9sB1Yw4"
+  }
  },
  {
   "id": "mapa-sc construtor-intelbras-a Como a Intelbras fabrica elet",
