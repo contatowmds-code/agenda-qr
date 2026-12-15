@@ -721,7 +721,9 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-queijo-pingo-c.mp4",
   "gh_asset": 868845372,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "buffer: [{'message': 'The operation was aborted due to timeout', 'path': ['createPost'], 'extensions': {'request': {'method': 'POST', 'body': '{\"query\":\"mutation($input:CreatePostInput!){createPost(input:$input){__typename ...on PostActionSuccess{post{id status}}...on MutationError{message}}}\",\"vari"
+  },
   "feito": {
    "instagram": "18088306583754189",
    "facebook": "4702846299999083",
