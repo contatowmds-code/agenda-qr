@@ -2676,7 +2676,10 @@
   "drive_id": "1R6a7oxwXA8RdXt9Z1JACEYTG4dL1mlmp",
   "tamanho": 45686594,
   "ia": true,
-  "sha256": "301fff1528fabdfe4d91a1ea9b0d8146a7721770ed5769355118099a80c0e605"
+  "sha256": "301fff1528fabdfe4d91a1ea9b0d8146a7721770ed5769355118099a80c0e605",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-lagoa-patos-c.mp4",
+  "gh_asset": 883108368,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc explica-maca-b Mito ou verdade: a maçã de SC precisa",
