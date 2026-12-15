@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-15T00:58:45+00:00",
+ "conferido": "2026-12-15T03:18:49+00:00",
  "reels": [
+  {
+   "id": "18377653852243807",
+   "quando": "2026-12-15T01:54:11+0000",
+   "legenda": "Como a maçã de São Joaquim fica crocante o ano todo? #CatarinenseNoMapa #Maçã #SantaCatarina",
+   "link": "https://www.instagram.com/reel/Dg85LGgBmhJ/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18133034501312454",
    "quando": "2026-12-14T23:32:06+0000",
    "legenda": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
    "link": "https://www.instagram.com/reel/Dg8o6kxBX5Y/",
    "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 10,
+   "comentarios": 0
   },
   {
    "id": "18031934438697421",
@@ -418,30 +427,29 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18138173776705213",
-   "quando": "2026-12-11T10:37:14+0000",
-   "legenda": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
-   "link": "https://www.instagram.com/reel/DgzhytUKVih/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #Shorts",
+   "quando": "2026-12-15T01:51:58Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/VBxgcZNIJy8"
+  },
+  {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 39,
-   "curtidas": 2,
+   "views": 120,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/565TM1TAYlg"
   },
   {
    "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
    "quando": "2026-12-13T08:33:54Z",
-   "views": 88,
+   "views": 90,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/T7VVMTwCwEM"
@@ -449,7 +457,7 @@
   {
    "titulo": "Tupy: 5 mitos e verdades sobre o bloco de motor #Shorts",
    "quando": "2026-12-13T08:31:19Z",
-   "views": 83,
+   "views": 84,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q7YeFwWdwGg"
@@ -457,7 +465,7 @@
   {
    "titulo": "Como a Tupy faz um bloco de motor? #Shorts",
    "quando": "2026-12-13T08:27:24Z",
-   "views": 197,
+   "views": 205,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hr0cFiE5xH8"
@@ -473,7 +481,7 @@
   {
    "titulo": "3 segredos do pinhão que ninguém te conta #Shorts",
    "quando": "2026-12-12T16:38:24Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/W9TAUdeiJ9w"
@@ -521,7 +529,7 @@
   {
    "titulo": "Por que a cebola de Ituporanga mora em Santa Catarina? #Shorts",
    "quando": "2026-12-12T10:49:55Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/wkQr6Hrd3UE"
@@ -529,7 +537,7 @@
   {
    "titulo": "Como a Portobello faz piso? #Shorts",
    "quando": "2026-12-12T10:32:52Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/r8zPqXEmljk"
@@ -537,7 +545,7 @@
   {
    "titulo": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #Shorts",
    "quando": "2026-12-12T10:09:20Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/l3PdAUmhpfI"
@@ -561,7 +569,7 @@
   {
    "titulo": "Como a cebola chega ao mercado? 4 passos em SC #Shorts",
    "quando": "2026-12-12T08:51:18Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WX8L1r5SbIg"
@@ -577,7 +585,7 @@
   {
    "titulo": "Como o pinhão chega à mesa em SC? #Shorts",
    "quando": "2026-12-12T08:23:56Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/EwgjZLo2zKY"
@@ -601,7 +609,7 @@
   {
    "titulo": "Como se pesca tainha em SC? #Shorts",
    "quando": "2026-12-12T05:09:55Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2bdwHsvaWmA"
@@ -649,7 +657,7 @@
   {
    "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
    "quando": "2026-12-12T03:36:42Z",
-   "views": 1054,
+   "views": 1065,
    "curtidas": 25,
    "comentarios": 1,
    "link": "https://youtu.be/yfZr80QJxgY"
@@ -665,7 +673,7 @@
   {
    "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
    "quando": "2026-12-12T03:19:37Z",
-   "views": 1254,
+   "views": 1263,
    "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/2_oxSvJlxp8"
@@ -673,7 +681,7 @@
   {
    "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-12T03:02:28Z",
-   "views": 984,
+   "views": 989,
    "curtidas": 18,
    "comentarios": 2,
    "link": "https://youtu.be/yp_L-tI2J_0"
@@ -697,7 +705,7 @@
   {
    "titulo": "Itajaí (SC): o porto que movimentou 588 mil contêineres em seis meses #Shorts",
    "quando": "2026-12-12T01:43:19Z",
-   "views": 38,
+   "views": 40,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/F4favIVLyXQ"
@@ -705,7 +713,7 @@
   {
    "titulo": "Painel (SC): a cidade que nasceu num portão de tropeiros na Serra #Shorts",
    "quando": "2026-12-12T00:51:09Z",
-   "views": 87,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/oOj46EAncYU"
@@ -713,7 +721,7 @@
   {
    "titulo": "Imaruí (SC): a cidade com nome de mosquito e raízes em Laguna #Shorts",
    "quando": "2026-12-11T19:21:06Z",
-   "views": 258,
+   "views": 259,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/1sLJPjioEBo"
@@ -721,7 +729,7 @@
   {
    "titulo": "Águas Mornas (SC): a cidade das águas termais a 39 graus #Shorts",
    "quando": "2026-12-11T17:51:56Z",
-   "views": 131,
+   "views": 133,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/CzTGROj_bYo"
@@ -729,7 +737,7 @@
   {
    "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #Shorts",
    "quando": "2026-12-11T15:06:25Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/2FN6uQgP_90"
@@ -741,21 +749,20 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/fJJSNWKq2eE"
-  },
-  {
-   "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #Shorts",
-   "quando": "2026-12-11T10:34:27Z",
-   "views": 68,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/fwuNkqD5EnQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #CatarinenseNoMapa #Maçã #SantaCatarina",
+   "quando": "2026-12-15T01:54:17+0000",
+   "views": 39,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1201223662331041/"
+  },
+  {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
    "quando": "2026-12-14T23:32:12+0000",
-   "views": 30,
+   "views": 165,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1721943262956860/"
   },
@@ -1024,13 +1031,6 @@
    "views": 135,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/1186579650486406/"
-  },
-  {
-   "titulo": "Guaramirim (SC): a cidade que já se chamou Bananal e deu origem a dois municípios #CatarinenseNoMapa #Guaramirim #SantaC",
-   "quando": "2026-12-11T10:37:04+0000",
-   "views": 142,
-   "segundos": 144,
-   "link": "https://www.facebook.com/reel/1792848385135541/"
   }
  ],
  "pagina": {
@@ -1040,7 +1040,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13633,
-  "media_count": 158
+  "followers_count": 13630,
+  "media_count": 159
  }
 }
