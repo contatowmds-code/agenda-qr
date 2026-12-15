@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-15T06:25:17+00:00",
+ "conferido": "2026-12-15T08:54:15+00:00",
  "reels": [
+  {
+   "id": "18152866930588624",
+   "quando": "2026-12-15T06:54:33+0000",
+   "legenda": "A ponte de Vespasiano Corrêa #vespasianocorrea #ponte #gauchonomapa",
+   "link": "https://www.instagram.com/reel/Dg9bj03B48l/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17944130955389402",
    "quando": "2026-12-15T03:51:24+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg9GlppMfKi/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18106265693546509",
@@ -305,7 +314,7 @@
    "legenda": "Como a erva-mate vira chimarrão? #GauchoNoMapa #Chimarrão #ErvaMate",
    "link": "https://www.instagram.com/reel/Dg1WJUxBqqo/",
    "tipo": "REELS",
-   "curtidas": 71,
+   "curtidas": 70,
    "comentarios": 0
   },
   {
@@ -357,22 +366,13 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18118785902134883",
-   "quando": "2026-12-11T17:21:47+0000",
-   "legenda": "Herval (RS): a cidade com mais de 147 toneladas de lã e nome que vem da erva-mate #GaúchoNoMapa #Herval #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg0QGInhnV5/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #Shorts",
    "quando": "2026-12-15T03:49:22Z",
-   "views": 1,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/JqKAmUFseu4"
@@ -388,7 +388,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
    "quando": "2026-12-15T00:40:43Z",
-   "views": 20,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/0ysCGiJCCVA"
@@ -452,7 +452,7 @@
   {
    "titulo": "4 mitos sobre a Randon: o que é verdade? #Shorts",
    "quando": "2026-12-13T08:32:31Z",
-   "views": 76,
+   "views": 77,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XNEJXn_xEM8"
@@ -612,7 +612,7 @@
   {
    "titulo": "Como nasce uma faca Tramontina? #Shorts",
    "quando": "2026-12-12T04:08:02Z",
-   "views": 1006,
+   "views": 1007,
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/VprHsis590k"
@@ -692,6 +692,13 @@
  ],
  "facebook": [
   {
+   "titulo": "A ponte de Vespasiano Corrêa #vespasianocorrea #ponte #gauchonomapa",
+   "quando": "2026-12-15T06:54:36+0000",
+   "views": 74,
+   "segundos": 98,
+   "link": "https://www.facebook.com/reel/1046261257726272/"
+  },
+  {
    "titulo": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #GauchoNoMapa #RioGrandeDoSul",
    "quando": "2026-12-15T03:51:30+0000",
    "views": 0,
@@ -708,7 +715,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #GauchoNoMapa #LagoaDosPatos #RioGrandeDoSul",
    "quando": "2026-12-15T00:42:51+0000",
-   "views": 8,
+   "views": 11,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1541882411124521/"
   },
@@ -963,13 +970,6 @@
    "views": 2,
    "segundos": 134,
    "link": "https://www.facebook.com/reel/2259946964872710/"
-  },
-  {
-   "titulo": "Herval (RS): a cidade com mais de 147 toneladas de lã e nome que vem da erva-mate #GaúchoNoMapa #Herval #RioGrandeDoSul",
-   "quando": "2026-12-11T17:41:45+0000",
-   "views": 202,
-   "segundos": 141,
-   "link": "https://www.facebook.com/reel/1915188389787426/"
   }
  ],
  "pagina": {
@@ -979,7 +979,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1909,
-  "media_count": 139
+  "followers_count": 1912,
+  "media_count": 140
  }
 }
