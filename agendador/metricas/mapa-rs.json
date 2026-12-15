@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-15T03:18:49+00:00",
+ "conferido": "2026-12-15T06:25:17+00:00",
  "reels": [
+  {
+   "id": "17944130955389402",
+   "quando": "2026-12-15T03:51:24+0000",
+   "legenda": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #GauchoNoMapa #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/Dg9GlppMfKi/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18106265693546509",
    "quando": "2026-12-15T02:10:06+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg87AjKTEix/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18081842270453317",
@@ -357,27 +366,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18025368692728086",
-   "quando": "2026-12-11T17:02:54+0000",
-   "legenda": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #GaúchoNoMapa #Canoas #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg0N-CJTQWu/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Cachoeirinha"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #Shorts",
+   "quando": "2026-12-15T03:49:22Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JqKAmUFseu4"
+  },
+  {
    "titulo": "4 mitos sobre a Lagoa dos Patos que quase todo mundo acredita #Shorts",
    "quando": "2026-12-15T02:07:08Z",
-   "views": 1,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZZGggsKzYNo"
@@ -385,7 +388,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
    "quando": "2026-12-15T00:40:43Z",
-   "views": 8,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/0ysCGiJCCVA"
@@ -401,7 +404,7 @@
   {
    "titulo": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #Shorts",
    "quando": "2026-12-13T15:34:56Z",
-   "views": 924,
+   "views": 926,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/3EmMUNwglgI"
@@ -409,7 +412,7 @@
   {
    "titulo": "Como fazer churrasco gaúcho? #Shorts",
    "quando": "2026-12-13T13:21:22Z",
-   "views": 239,
+   "views": 240,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/lLlJS3S5OB4"
@@ -417,7 +420,7 @@
   {
    "titulo": "Como nasce a ametista gaúcha? #Shorts",
    "quando": "2026-12-13T11:37:21Z",
-   "views": 954,
+   "views": 956,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/_dNOyeFvCPE"
@@ -425,7 +428,7 @@
   {
    "titulo": "Como a Randon faz uma carreta? Do motor ao freio #Shorts",
    "quando": "2026-12-13T09:02:01Z",
-   "views": 537,
+   "views": 540,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/UXGdSWkaHiQ"
@@ -433,7 +436,7 @@
   {
    "titulo": "Como nasce a geada no pampa gaúcho? #Shorts",
    "quando": "2026-12-13T08:39:46Z",
-   "views": 208,
+   "views": 218,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_k9xOrs3tW0"
@@ -449,7 +452,7 @@
   {
    "titulo": "4 mitos sobre a Randon: o que é verdade? #Shorts",
    "quando": "2026-12-13T08:32:31Z",
-   "views": 75,
+   "views": 76,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XNEJXn_xEM8"
@@ -457,7 +460,7 @@
   {
    "titulo": "Como a Marcopolo faz um ônibus em Caxias do Sul? #Shorts",
    "quando": "2026-12-12T16:57:05Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/rwZ8BEXbsy4"
@@ -465,7 +468,7 @@
   {
    "titulo": "Como nasce o queijo serrano? #Shorts",
    "quando": "2026-12-12T15:00:07Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QqgqGci7vmI"
@@ -577,7 +580,7 @@
   {
    "titulo": "Como nasceu o churrasco gaúcho? #Shorts",
    "quando": "2026-12-12T07:57:16Z",
-   "views": 207,
+   "views": 208,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/U-MWjDcUnp4"
@@ -585,7 +588,7 @@
   {
    "titulo": "Como a araucária faz o pinhão? #Shorts",
    "quando": "2026-12-12T04:55:55Z",
-   "views": 941,
+   "views": 942,
    "curtidas": 22,
    "comentarios": 1,
    "link": "https://youtu.be/QIfYfrFgnpY"
@@ -609,7 +612,7 @@
   {
    "titulo": "Como nasce uma faca Tramontina? #Shorts",
    "quando": "2026-12-12T04:08:02Z",
-   "views": 997,
+   "views": 1006,
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/VprHsis590k"
@@ -617,7 +620,7 @@
   {
    "titulo": "Como o arroz chega no seu prato? #Shorts",
    "quando": "2026-12-12T04:03:36Z",
-   "views": 1189,
+   "views": 1191,
    "curtidas": 30,
    "comentarios": 0,
    "link": "https://youtu.be/5vYxYhYlOdM"
@@ -685,17 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Ja34iDlISDI"
-  },
-  {
-   "titulo": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #Shorts",
-   "quando": "2026-12-11T17:05:35Z",
-   "views": 375,
-   "curtidas": 8,
-   "comentarios": 2,
-   "link": "https://youtu.be/uSRs9XIM408"
   }
  ],
  "facebook": [
+  {
+   "titulo": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #GauchoNoMapa #RioGrandeDoSul",
+   "quando": "2026-12-15T03:51:30+0000",
+   "views": 0,
+   "segundos": 97,
+   "link": "https://www.facebook.com/reel/1182165384260035/"
+  },
   {
    "titulo": "4 mitos sobre a Lagoa dos Patos que quase todo mundo acredita #GauchoNoMapa #LagoaDosPatos",
    "quando": "2026-12-15T02:10:12+0000",
@@ -706,7 +708,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #GauchoNoMapa #LagoaDosPatos #RioGrandeDoSul",
    "quando": "2026-12-15T00:42:51+0000",
-   "views": 5,
+   "views": 8,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1541882411124521/"
   },
@@ -968,13 +970,6 @@
    "views": 202,
    "segundos": 141,
    "link": "https://www.facebook.com/reel/1915188389787426/"
-  },
-  {
-   "titulo": "Canoas (RS): a 3ª maior cidade do estado, com PIB de R$ 29 bilhões #GaúchoNoMapa #Canoas #RioGrandeDoSul",
-   "quando": "2026-12-11T17:06:39+0000",
-   "views": 0,
-   "segundos": 122,
-   "link": "https://www.facebook.com/reel/1529564525888261/"
   }
  ],
  "pagina": {
@@ -984,7 +979,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1908,
-  "media_count": 138
+  "followers_count": 1909,
+  "media_count": 139
  }
 }

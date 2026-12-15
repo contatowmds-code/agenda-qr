@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-15T03:18:49+00:00",
+ "conferido": "2026-12-15T06:25:17+00:00",
  "reels": [
+  {
+   "id": "18040608299886836",
+   "quando": "2026-12-15T05:32:51+0000",
+   "legenda": "Laguna e o farol #laguna #farol #catarinensenomapa",
+   "link": "https://www.instagram.com/reel/Dg9SLdWu6aE/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18141610415495404",
+   "quando": "2026-12-15T03:55:51+0000",
+   "legenda": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #CatarinenseNoMapa #SãoJoaquim #SC",
+   "link": "https://www.instagram.com/reel/Dg9HG17h-6S/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18377653852243807",
    "quando": "2026-12-15T01:54:11+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg85LGgBmhJ/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18133034501312454",
@@ -17,7 +35,7 @@
    "legenda": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
    "link": "https://www.instagram.com/reel/Dg8o6kxBX5Y/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 17,
    "comentarios": 0
   },
   {
@@ -399,41 +417,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18135249598863319",
-   "quando": "2026-12-11T15:08:55+0000",
-   "legenda": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande",
-   "link": "https://www.instagram.com/reel/Dg0A6b0Bxnf/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Salete sc"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18147194854520928",
-   "quando": "2026-12-11T12:34:18+0000",
-   "legenda": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DgzvPQTMuis/",
-   "tipo": "REELS",
-   "curtidas": 13,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz de campos novos"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #Shorts",
+   "quando": "2026-12-15T03:53:55Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/QNjmNNnhths"
+  },
+  {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #Shorts",
    "quando": "2026-12-15T01:51:58Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VBxgcZNIJy8"
@@ -441,7 +439,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 120,
+   "views": 146,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -457,7 +455,7 @@
   {
    "titulo": "Tupy: 5 mitos e verdades sobre o bloco de motor #Shorts",
    "quando": "2026-12-13T08:31:19Z",
-   "views": 84,
+   "views": 86,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q7YeFwWdwGg"
@@ -473,7 +471,7 @@
   {
    "titulo": "Como funciona a usina de Itá, em SC? #Shorts",
    "quando": "2026-12-12T18:39:24Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pg-HJ_bhV18"
@@ -489,7 +487,7 @@
   {
    "titulo": "3 segredos da Portobello #Shorts",
    "quando": "2026-12-12T15:10:18Z",
-   "views": 14,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/44ig88Rg6G4"
@@ -521,7 +519,7 @@
   {
    "titulo": "3 mitos sobre o Flakes Power, o youtuber de Joinville #Shorts",
    "quando": "2026-12-12T11:13:38Z",
-   "views": 29,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HIAKdYKyz_E"
@@ -553,7 +551,7 @@
   {
    "titulo": "Como se faz queijo serrano em SC? #Shorts",
    "quando": "2026-12-12T09:38:58Z",
-   "views": 12,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XS2nb8lM6ww"
@@ -569,7 +567,7 @@
   {
    "titulo": "Como a cebola chega ao mercado? 4 passos em SC #Shorts",
    "quando": "2026-12-12T08:51:18Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WX8L1r5SbIg"
@@ -577,7 +575,7 @@
   {
    "titulo": "Cebola: mito ou verdade sobre Ituporanga? #Shorts",
    "quando": "2026-12-12T08:45:38Z",
-   "views": 16,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TGsgf_E4aeI"
@@ -609,7 +607,7 @@
   {
    "titulo": "Como se pesca tainha em SC? #Shorts",
    "quando": "2026-12-12T05:09:55Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2bdwHsvaWmA"
@@ -649,7 +647,7 @@
   {
    "titulo": "Como funciona uma fábrica de motores elétricos? #Shorts",
    "quando": "2026-12-12T03:44:19Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/NQQ6okSwotA"
@@ -689,7 +687,7 @@
   {
    "titulo": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #Shorts",
    "quando": "2026-12-12T02:57:37Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/SEfpRBcd2Rs"
@@ -697,7 +695,7 @@
   {
    "titulo": "Como a água chega na sua torneira #Shorts",
    "quando": "2026-12-12T02:27:07Z",
-   "views": 61,
+   "views": 62,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/cMD_YkQGr48"
@@ -741,28 +739,34 @@
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/2FN6uQgP_90"
-  },
-  {
-   "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #Shorts",
-   "quando": "2026-12-11T12:31:49Z",
-   "views": 73,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/fJJSNWKq2eE"
   }
  ],
  "facebook": [
   {
+   "titulo": "Laguna e o farol #laguna #farol #catarinensenomapa",
+   "quando": "2026-12-15T05:32:53+0000",
+   "views": 8,
+   "segundos": 100,
+   "link": "https://www.facebook.com/reel/1244552334564547/"
+  },
+  {
+   "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #CatarinenseNoMapa #SãoJoaquim #SC",
+   "quando": "2026-12-15T03:55:57+0000",
+   "views": 110,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1024393054076634/"
+  },
+  {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #CatarinenseNoMapa #Maçã #SantaCatarina",
    "quando": "2026-12-15T01:54:17+0000",
-   "views": 39,
+   "views": 165,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1201223662331041/"
   },
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
    "quando": "2026-12-14T23:32:12+0000",
-   "views": 165,
+   "views": 190,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1721943262956860/"
   },
@@ -1017,20 +1021,6 @@
    "views": 1,
    "segundos": 150,
    "link": "https://www.facebook.com/reel/1841076943814357/"
-  },
-  {
-   "titulo": "Timbó Grande (SC): a cidade que ganhou nome de árvore e passou pela Guerra do Contestado #CatarinenseNoMapa #TimbóGrande",
-   "quando": "2026-12-11T15:26:53+0000",
-   "views": 199,
-   "segundos": 130,
-   "link": "https://www.facebook.com/reel/1897027634630279/"
-  },
-  {
-   "titulo": "Tubarão (SC): a cidade onde 66% da economia vem de serviços #CatarinenseNoMapa #Tubarão #SantaCatarina",
-   "quando": "2026-12-11T12:34:24+0000",
-   "views": 135,
-   "segundos": 130,
-   "link": "https://www.facebook.com/reel/1186579650486406/"
   }
  ],
  "pagina": {
@@ -1040,7 +1030,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13630,
-  "media_count": 159
+  "followers_count": 13629,
+  "media_count": 161
  }
 }
