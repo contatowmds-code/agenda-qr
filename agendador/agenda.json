@@ -1144,7 +1144,9 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-77121206102.mp4",
   "gh_asset": 869602345,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "Expecting value: line 1 column 1 (char 0)"
+  },
   "feito": {
    "instagram": "18133380934897343",
    "facebook": "2181619582454033",
