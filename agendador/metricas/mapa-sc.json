@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-16T01:40:16+00:00",
+ "conferido": "2026-12-16T04:44:10+00:00",
  "reels": [
+  {
+   "id": "18118612223136815",
+   "quando": "2026-12-16T02:41:47+0000",
+   "legenda": "Cortaram 90 metros de rocha pra chegar em Urubici #catarinensenomapa #santacatarina #urubici",
+   "link": "https://www.instagram.com/reel/Dg_jaMmO_Id/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18040931609904849",
+   "quando": "2026-12-16T02:38:45+0000",
+   "legenda": "A Cidade em Santa Catarina com Casas de 150 Anos Sem Um Único Prego",
+   "link": "https://www.instagram.com/reel/Dg_jBdruuGs/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18119751905613109",
    "quando": "2026-12-15T23:38:20+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dg_OaSYuYu-/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18117267299464027",
@@ -365,24 +383,6 @@
    "tipo": "REELS",
    "curtidas": 30,
    "comentarios": 0
-  },
-  {
-   "id": "17876532702641790",
-   "quando": "2026-12-12T03:46:37+0000",
-   "legenda": "Como funciona uma fábrica de motores elétricos? #CatarinenseNoMapa #WEG #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1XqUApWUN/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18082029425758980",
-   "quando": "2026-12-12T03:38:45+0000",
-   "legenda": "Como uma ponte pênsil se segura no ar? #CatarinenseNoMapa #Florianópolis #Engenharia",
-   "link": "https://www.instagram.com/reel/Dg1WwtTKQ2z/",
-   "tipo": "REELS",
-   "curtidas": 43,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -397,7 +397,7 @@
   {
    "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #Shorts",
    "quando": "2026-12-15T09:36:03Z",
-   "views": 205,
+   "views": 206,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RWuj9sB1Yw4"
@@ -405,7 +405,7 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 526,
+   "views": 594,
    "curtidas": 14,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
@@ -413,7 +413,7 @@
   {
    "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #Shorts",
    "quando": "2026-12-15T03:53:55Z",
-   "views": 24,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/QNjmNNnhths"
@@ -421,7 +421,7 @@
   {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #Shorts",
    "quando": "2026-12-15T01:51:58Z",
-   "views": 23,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VBxgcZNIJy8"
@@ -429,15 +429,15 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 402,
-   "curtidas": 6,
+   "views": 414,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
   },
   {
    "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
    "quando": "2026-12-13T08:33:54Z",
-   "views": 104,
+   "views": 105,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/T7VVMTwCwEM"
@@ -445,7 +445,7 @@
   {
    "titulo": "Tupy: 5 mitos e verdades sobre o bloco de motor #Shorts",
    "quando": "2026-12-13T08:31:19Z",
-   "views": 95,
+   "views": 96,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q7YeFwWdwGg"
@@ -581,7 +581,7 @@
   {
    "titulo": "Mito ou verdade: pinhão dá em qualquer pinheiro? #Shorts",
    "quando": "2026-12-12T08:07:08Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qcxQPpGhyrU"
@@ -589,7 +589,7 @@
   {
    "titulo": "Como nasce o pinhão? A semente da araucária #Shorts",
    "quando": "2026-12-12T06:45:36Z",
-   "views": 26,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/6d_LUusHH2Y"
@@ -645,7 +645,7 @@
   {
    "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
    "quando": "2026-12-12T03:36:42Z",
-   "views": 1084,
+   "views": 1087,
    "curtidas": 25,
    "comentarios": 1,
    "link": "https://youtu.be/yfZr80QJxgY"
@@ -661,7 +661,7 @@
   {
    "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
    "quando": "2026-12-12T03:19:37Z",
-   "views": 1289,
+   "views": 1299,
    "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/2_oxSvJlxp8"
@@ -701,13 +701,27 @@
   {
    "titulo": "Painel (SC): a cidade que nasceu num portão de tropeiros na Serra #Shorts",
    "quando": "2026-12-12T00:51:09Z",
-   "views": 91,
+   "views": 93,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/oOj46EAncYU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Cortaram 90 metros de rocha pra chegar em Urubici #catarinensenomapa #santacatarina #urubici",
+   "quando": "2026-12-16T02:41:49+0000",
+   "views": 1,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1151522051131497/"
+  },
+  {
+   "titulo": "A Cidade em Santa Catarina com Casas de 150 Anos Sem Um Único Prego",
+   "quando": "2026-12-16T02:38:47+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/29523764790622909/"
+  },
   {
    "titulo": "A broca que achou água quente em Piratuba #catarinensenomapa #santacatarina #piratuba",
    "quando": "2026-12-15T23:38:22+0000",
@@ -718,21 +732,21 @@
   {
    "titulo": "O segredo dos 4 olhais de aço da Ponte Hercílio Luz (1926)! #florianopolis #santacatarina #catarinensenomapa",
    "quando": "2026-12-15T23:31:51+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1473778214881156/"
   },
   {
    "titulo": "284 curvas na rocha em Bom Jardim da Serra! #catarinensenomapa #santacatarina #serradoriodorastro",
    "quando": "2026-12-15T23:15:55+0000",
-   "views": 160,
+   "views": 192,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1741151780917782/"
   },
   {
    "titulo": "Laguna (SC): 2 obras de engenharia inacreditáveis no litoral sul! #catarinensenomapa #santacatarina #laguna",
    "quando": "2026-12-15T23:12:29+0000",
-   "views": 114,
+   "views": 120,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1765168602280715/"
   },
@@ -746,7 +760,7 @@
   {
    "titulo": "Ponte de Floripa #florianópolis #herecilioluz #catarinensenomapa",
    "quando": "2026-12-15T15:51:42+0000",
-   "views": 170,
+   "views": 181,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1462580079360432/"
   },
@@ -760,7 +774,7 @@
   {
    "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #CatarinenseNoMapa #Maçã #SantaCatarina",
    "quando": "2026-12-15T09:38:14+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1893262894999500/"
   },
@@ -973,20 +987,6 @@
    "views": 0,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1517764373597108/"
-  },
-  {
-   "titulo": "Como funciona uma fábrica de motores elétricos? #CatarinenseNoMapa #WEG #SantaCatarina",
-   "quando": "2026-12-12T03:46:42+0000",
-   "views": 0,
-   "segundos": 66,
-   "link": "https://www.facebook.com/reel/1128079026722611/"
-  },
-  {
-   "titulo": "Como uma ponte pênsil se segura no ar? #CatarinenseNoMapa #Florianópolis #Engenharia",
-   "quando": "2026-12-12T03:38:50+0000",
-   "views": 0,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/1035687405570303/"
   }
  ],
  "pagina": {
@@ -996,7 +996,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13632,
-  "media_count": 170
+  "followers_count": 13631,
+  "media_count": 172
  }
 }
