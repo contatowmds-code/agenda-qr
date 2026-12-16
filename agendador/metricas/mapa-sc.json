@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-16T18:21:02+00:00",
+ "conferido": "2026-12-16T21:26:38+00:00",
  "reels": [
+  {
+   "id": "18129477884013192",
+   "quando": "2026-12-16T20:24:26+0000",
+   "legenda": "Urussanga: a Capital do Vinho Goethe premiado em NY #catarinensenomapa #santacatarina #urussanga",
+   "link": "https://www.instagram.com/reel/DhBdCDJOBV6/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18095502644243722",
+   "quando": "2026-12-16T18:31:39+0000",
+   "legenda": "Nova Trento: 2º maior polo de turismo religioso do Brasil #catarinensenomapa #santacatarina #novatrento",
+   "link": "https://www.instagram.com/reel/DhBQJz-hlhz/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18087044492739423",
    "quando": "2026-12-16T16:40:33+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhBDYEro29O/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18106753799056407",
@@ -370,31 +388,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18136659703767809",
-   "quando": "2026-12-12T06:28:12+0000",
-   "legenda": "Cebola: mito ou verdade sobre Ituporanga? #CatarinenseNoMapa #Cebola #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1qJhrNP2D/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18118920611590130",
-   "quando": "2026-12-12T05:44:14+0000",
-   "legenda": "Mito ou verdade: pinhão dá em qualquer pinheiro? #CatarinenseNoMapa #Pinhão #Araucária",
-   "link": "https://www.instagram.com/reel/Dg1lHikhanY/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #Shorts",
+   "quando": "2026-12-16T20:22:25Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TaUqrtr7h5o"
+  },
+  {
+   "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #Shorts",
+   "quando": "2026-12-16T18:30:29Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/BfwRtLGefyk"
+  },
+  {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
    "quando": "2026-12-16T16:38:14Z",
-   "views": 2,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/55QOKuNKeVI"
@@ -410,15 +426,15 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
    "quando": "2026-12-16T13:08:27Z",
-   "views": 21,
-   "curtidas": 2,
+   "views": 26,
+   "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/b4fYdTprmqM"
   },
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
    "quando": "2026-12-16T11:20:54Z",
-   "views": 189,
+   "views": 196,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/zbX1lSpv27A"
@@ -426,7 +442,7 @@
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #Shorts",
    "quando": "2026-12-16T09:32:12Z",
-   "views": 232,
+   "views": 241,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WZr-qCNiP6E"
@@ -450,7 +466,7 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 667,
+   "views": 673,
    "curtidas": 16,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
@@ -466,7 +482,7 @@
   {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #Shorts",
    "quando": "2026-12-15T01:51:58Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VBxgcZNIJy8"
@@ -522,7 +538,7 @@
   {
    "titulo": "3 segredos da Portobello #Shorts",
    "quando": "2026-12-12T15:10:18Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/44ig88Rg6G4"
@@ -586,7 +602,7 @@
   {
    "titulo": "Como se faz queijo serrano em SC? #Shorts",
    "quando": "2026-12-12T09:38:58Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XS2nb8lM6ww"
@@ -666,7 +682,7 @@
   {
    "titulo": "Mito ou verdade: a WEG só faz motor? #Shorts",
    "quando": "2026-12-12T04:13:32Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Nf9hJWAELLQ"
@@ -694,36 +710,34 @@
    "curtidas": 25,
    "comentarios": 1,
    "link": "https://youtu.be/yfZr80QJxgY"
-  },
-  {
-   "titulo": "Blumenau: a cidade da Oktoberfest e do enxaimel #Shorts",
-   "quando": "2026-12-12T03:24:33Z",
-   "views": 285,
-   "curtidas": 7,
-   "comentarios": 2,
-   "link": "https://youtu.be/TiHPelGEa4Q"
-  },
-  {
-   "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
-   "quando": "2026-12-12T03:19:37Z",
-   "views": 1300,
-   "curtidas": 24,
-   "comentarios": 1,
-   "link": "https://youtu.be/2_oxSvJlxp8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #catarinensenomapa #santacatarina #urussanga",
+   "quando": "2026-12-16T20:24:33+0000",
+   "views": 0,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1199378842661842/"
+  },
+  {
+   "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #catarinensenomapa #santacatarina #novatrento",
+   "quando": "2026-12-16T18:31:46+0000",
+   "views": 197,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1837242270699883/"
+  },
+  {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
    "quando": "2026-12-16T16:40:40+0000",
-   "views": 26,
+   "views": 172,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1028321746408236/"
   },
   {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #catarinensenomapa #santacatarina #garopaba",
    "quando": "2026-12-16T15:07:06+0000",
-   "views": 139,
+   "views": 197,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/1915319032992598/"
   },
@@ -737,14 +751,14 @@
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
    "quando": "2026-12-16T11:23:11+0000",
-   "views": 175,
+   "views": 181,
    "segundos": 90,
    "link": "https://www.facebook.com/reel/1524748466200086/"
   },
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #catarinensenomapa #santacatarina #pomerode",
    "quando": "2026-12-16T09:35:17+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1815827302802200/"
   },
@@ -828,14 +842,14 @@
   {
    "titulo": "Laguna e o farol #laguna #farol #catarinensenomapa",
    "quando": "2026-12-15T05:32:53+0000",
-   "views": 211,
+   "views": 212,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1244552334564547/"
   },
   {
    "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #CatarinenseNoMapa #SãoJoaquim #SC",
    "quando": "2026-12-15T03:55:57+0000",
-   "views": 137,
+   "views": 138,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1024393054076634/"
   },
@@ -978,30 +992,16 @@
    "views": 0,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/4077943369181327/"
-  },
-  {
-   "titulo": "Cebola: mito ou verdade sobre Ituporanga? #CatarinenseNoMapa #Cebola #SantaCatarina",
-   "quando": "2026-12-12T06:28:16+0000",
-   "views": 1,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1925613721942151/"
-  },
-  {
-   "titulo": "Mito ou verdade: pinhão dá em qualquer pinheiro? #CatarinenseNoMapa #Pinhão #Araucária",
-   "quando": "2026-12-12T05:44:19+0000",
-   "views": 0,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/1746156233735891/"
   }
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 45,
-  "fan_count": 45
+  "followers_count": 47,
+  "fan_count": 47
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13638,
-  "media_count": 177
+  "media_count": 179
  }
 }
