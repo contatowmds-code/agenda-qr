@@ -1848,5 +1848,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4211702.mp4",
   "gh_asset": 889758099
+ },
+ {
+  "id": "mapa-sc 4218954 Urupema: a Capital Nacional do Frio e a Casc",
+  "arquivo": "videos/mapa-sc-4218954.mp4",
+  "legenda": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #catarinensenomapa #santacatarina #urupema",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-16T20:07:00-03:00",
+  "drive_id": "1sYi_T-rM0U8mLhieM_C-TPFMXBpEnbUr",
+  "tamanho": 75004669,
+  "ia": true
  }
 ]
