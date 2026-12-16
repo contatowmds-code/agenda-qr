@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-15T23:07:52+00:00",
+ "conferido": "2026-12-16T01:40:16+00:00",
  "reels": [
   {
    "id": "17995882535860452",
@@ -8,13 +8,14 @@
    "link": "https://www.instagram.com/reel/Dg_A5vMPJ11/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 2,
+   "comentarios": 3,
    "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
+    "Alto Garças-MT",
     "Araputanga-MT",
     "Araputanga mt"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -82,7 +83,7 @@
    "legenda": "5 lugares para conhecer em Diamantino, no coração de Mato Grosso #MatoGrossoNoMapa #Diamantino",
    "link": "https://www.instagram.com/reel/Dg31nKQNZxx/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 2,
    "comentarios_top": [
     "Por favor",
@@ -97,7 +98,7 @@
    "legenda": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
    "link": "https://www.instagram.com/reel/Dg3q7Hpqthz/",
    "tipo": "REELS",
-   "curtidas": 528,
+   "curtidas": 539,
    "comentarios": 18,
    "comentarios_top": [
     "Aqui é muito feio em Diamantino ,tem buracos ,mas a arquitetura da igreja e outras coisas são bonitas ,sou morador de  Diamantino",
@@ -541,7 +542,7 @@
   {
    "titulo": "5 passos do algodão da Bom Futuro, da semente ao caroço #Shorts",
    "quando": "2026-12-13T11:22:45Z",
-   "views": 1079,
+   "views": 1080,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/INUHw1jPaC0"
@@ -741,7 +742,7 @@
   {
    "titulo": "Aripuanã (MT): a cidade da água de pedra #Shorts",
    "quando": "2026-12-12T02:09:46Z",
-   "views": 243,
+   "views": 245,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/AycFvL67MPk"
@@ -839,14 +840,14 @@
   {
    "titulo": "A cidade que desafiou o Pantanal: Poconé #pocone #MatoGrossoNoMapa",
    "quando": "2026-12-15T21:41:02+0000",
-   "views": 243,
+   "views": 282,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1934646417950362/"
   },
   {
    "titulo": "Como o boi do Mato Grosso vira carne? #MatoGrossoNoMapa #Carne #MatoGrosso",
    "quando": "2026-12-13T17:06:43+0000",
-   "views": 351,
+   "views": 352,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1159457300206989/"
   },
@@ -1077,14 +1078,14 @@
   {
    "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #MatoGrossoNoMapa #AltoParaguai #MatoGrosso",
    "quando": "2026-12-11T17:12:47+0000",
-   "views": 736,
+   "views": 738,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1885439882487261/"
   },
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "quando": "2026-12-11T14:57:46+0000",
-   "views": 963,
+   "views": 964,
    "segundos": 153,
    "link": "https://www.facebook.com/reel/1186177527608313/"
   },
@@ -1105,7 +1106,7 @@
   {
    "titulo": "Mirassol d'Oeste (MT): a cidade que deu origem a 3 cidades #MatoGrossoNoMapa #MirassolDOeste #MatoGrosso",
    "quando": "2026-12-11T09:46:05+0000",
-   "views": 97,
+   "views": 98,
    "segundos": 160,
    "link": "https://www.facebook.com/reel/1902213954332379/"
   },
@@ -1119,12 +1120,12 @@
  ],
  "pagina": {
   "name": "Mato Grosso No Mapa",
-  "followers_count": 1106,
-  "fan_count": 1106
+  "followers_count": 1107,
+  "fan_count": 1107
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3275,
+  "followers_count": 3279,
   "media_count": 110
  }
 }

@@ -1,6 +1,52 @@
 {
- "conferido": "2026-12-15T23:07:52+00:00",
+ "conferido": "2026-12-16T01:40:16+00:00",
  "reels": [
+  {
+   "id": "18119751905613109",
+   "quando": "2026-12-15T23:38:20+0000",
+   "legenda": "A broca que achou água quente em Piratuba #catarinensenomapa #santacatarina #piratuba",
+   "link": "https://www.instagram.com/reel/Dg_OaSYuYu-/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18117267299464027",
+   "quando": "2026-12-15T23:31:49+0000",
+   "legenda": "O segredo dos 4 olhais de aço da Ponte Hercílio Luz (1926)! #florianopolis #santacatarina #catarinensenomapa",
+   "link": "https://www.instagram.com/reel/Dg_Np8YuEMB/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "17880895158582581",
+   "quando": "2026-12-15T23:15:53+0000",
+   "legenda": "284 curvas na rocha em Bom Jardim da Serra! #catarinensenomapa #santacatarina #serradoriodorastro",
+   "link": "https://www.instagram.com/reel/Dg_L2gAuOWd/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17908551537608213",
+   "quando": "2026-12-15T23:12:26+0000",
+   "legenda": "Laguna (SC): 2 obras de engenharia inacreditáveis no litoral sul! #catarinensenomapa #santacatarina #laguna",
+   "link": "https://www.instagram.com/reel/Dg_LcVcOg_A/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
+  {
+   "id": "18128276833931440",
+   "quando": "2026-12-15T23:07:22+0000",
+   "legenda": "A estrada de 284 curvas em Lauro Müller #catarinensenomapa #lauromuller #santacatarina",
+   "link": "https://www.instagram.com/reel/Dg_K23fOVp0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18037824392906442",
    "quando": "2026-12-15T15:51:39+0000",
@@ -8,8 +54,7 @@
    "link": "https://www.instagram.com/reel/Dg-ZASZO_gV/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18004192029104014",
@@ -338,81 +383,13 @@
    "tipo": "REELS",
    "curtidas": 43,
    "comentarios": 0
-  },
-  {
-   "id": "18119212778150609",
-   "quando": "2026-12-12T03:26:26+0000",
-   "legenda": "Blumenau: a cidade da Oktoberfest e do enxaimel #CatarinenseNoMapa #SantaCatarina #Blumenau",
-   "link": "https://www.instagram.com/reel/Dg1VWSZB3bR/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18656342665001544",
-   "quando": "2026-12-12T03:21:50+0000",
-   "legenda": "Como Joinville foi construída: de colônia no mangue a gigante #CatarinenseNoMapa #Joinville",
-   "link": "https://www.instagram.com/reel/Dg1U07TvGsF/",
-   "tipo": "REELS",
-   "curtidas": 50,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Capinzal sc",
-    "Faz de Garuva é vizinha de Joinville"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18139326982736840",
-   "quando": "2026-12-12T03:04:36+0000",
-   "legenda": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #CatarinenseNoMapa #Brusque #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1S2V4MrLk/",
-   "tipo": "REELS",
-   "curtidas": 276,
-   "comentarios": 16,
-   "comentarios_top": [
-    "Minha cidade mencionada",
-    "Minha cidade🙌",
-    "E floripa?",
-    "Ele é muito legal",
-    "Anapolis",
-    "@lucianohangbr",
-    "Anapolis",
-    "Anapolis"
-   ],
-   "comentarios_lidos": 14,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18136754962701734",
-   "quando": "2026-12-12T02:59:52+0000",
-   "legenda": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #CatarinenseNoMapa #Empresas #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1SUJlt8nl/",
-   "tipo": "REELS",
-   "curtidas": 53,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Água da serra"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18146005666618360",
-   "quando": "2026-12-12T02:29:10+0000",
-   "legenda": "Como a água chega na sua torneira #CatarinenseNoMapa #SantaCatarina #Agua",
-   "link": "https://www.instagram.com/reel/Dg1OzC8u7WF/",
-   "tipo": "REELS",
-   "curtidas": 18,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
    "quando": "2026-12-15T11:18:29Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sgmIe0wkT7E"
@@ -420,7 +397,7 @@
   {
    "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #Shorts",
    "quando": "2026-12-15T09:36:03Z",
-   "views": 204,
+   "views": 205,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RWuj9sB1Yw4"
@@ -428,7 +405,7 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 518,
+   "views": 526,
    "curtidas": 14,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
@@ -436,15 +413,15 @@
   {
    "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #Shorts",
    "quando": "2026-12-15T03:53:55Z",
-   "views": 21,
-   "curtidas": 0,
+   "views": 24,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/QNjmNNnhths"
   },
   {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #Shorts",
    "quando": "2026-12-15T01:51:58Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VBxgcZNIJy8"
@@ -452,7 +429,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 395,
+   "views": 402,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -644,7 +621,7 @@
   {
    "titulo": "Mito ou verdade: a WEG só faz motor? #Shorts",
    "quando": "2026-12-12T04:13:32Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Nf9hJWAELLQ"
@@ -684,7 +661,7 @@
   {
    "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
    "quando": "2026-12-12T03:19:37Z",
-   "views": 1291,
+   "views": 1289,
    "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/2_oxSvJlxp8"
@@ -732,9 +709,44 @@
  ],
  "facebook": [
   {
+   "titulo": "A broca que achou água quente em Piratuba #catarinensenomapa #santacatarina #piratuba",
+   "quando": "2026-12-15T23:38:22+0000",
+   "views": 0,
+   "segundos": 97,
+   "link": "https://www.facebook.com/reel/29126132983754429/"
+  },
+  {
+   "titulo": "O segredo dos 4 olhais de aço da Ponte Hercílio Luz (1926)! #florianopolis #santacatarina #catarinensenomapa",
+   "quando": "2026-12-15T23:31:51+0000",
+   "views": 0,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1473778214881156/"
+  },
+  {
+   "titulo": "284 curvas na rocha em Bom Jardim da Serra! #catarinensenomapa #santacatarina #serradoriodorastro",
+   "quando": "2026-12-15T23:15:55+0000",
+   "views": 160,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1741151780917782/"
+  },
+  {
+   "titulo": "Laguna (SC): 2 obras de engenharia inacreditáveis no litoral sul! #catarinensenomapa #santacatarina #laguna",
+   "quando": "2026-12-15T23:12:29+0000",
+   "views": 114,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/1765168602280715/"
+  },
+  {
+   "titulo": "A estrada de 284 curvas em Lauro Müller #catarinensenomapa #lauromuller #santacatarina",
+   "quando": "2026-12-15T23:07:24+0000",
+   "views": 215,
+   "segundos": 121,
+   "link": "https://www.facebook.com/reel/2186647778878514/"
+  },
+  {
    "titulo": "Ponte de Floripa #florianópolis #herecilioluz #catarinensenomapa",
    "quando": "2026-12-15T15:51:42+0000",
-   "views": 163,
+   "views": 170,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1462580079360432/"
   },
@@ -748,21 +760,21 @@
   {
    "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #CatarinenseNoMapa #Maçã #SantaCatarina",
    "quando": "2026-12-15T09:38:14+0000",
-   "views": 196,
+   "views": 197,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1893262894999500/"
   },
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:57:10+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1690121519272943/"
   },
   {
    "titulo": "Laguna e o farol #laguna #farol #catarinensenomapa",
    "quando": "2026-12-15T05:32:53+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1244552334564547/"
   },
@@ -776,14 +788,14 @@
   {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #CatarinenseNoMapa #Maçã #SantaCatarina",
    "quando": "2026-12-15T01:54:17+0000",
-   "views": 202,
+   "views": 203,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1201223662331041/"
   },
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
    "quando": "2026-12-14T23:32:12+0000",
-   "views": 204,
+   "views": 205,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1721943262956860/"
   },
@@ -975,51 +987,16 @@
    "views": 0,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1035687405570303/"
-  },
-  {
-   "titulo": "Blumenau: a cidade da Oktoberfest e do enxaimel #CatarinenseNoMapa #SantaCatarina #Blumenau",
-   "quando": "2026-12-12T03:26:33+0000",
-   "views": 0,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1436249455258092/"
-  },
-  {
-   "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #CatarinenseNoMapa #Joinville",
-   "quando": "2026-12-12T03:21:54+0000",
-   "views": 0,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/4889516894706662/"
-  },
-  {
-   "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #CatarinenseNoMapa #Brusque #SantaCatarina",
-   "quando": "2026-12-12T03:04:41+0000",
-   "views": 0,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/1705630341347975/"
-  },
-  {
-   "titulo": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #CatarinenseNoMapa #Empresas #SantaCatarina",
-   "quando": "2026-12-12T02:59:59+0000",
-   "views": 0,
-   "segundos": 96,
-   "link": "https://www.facebook.com/reel/30061141376804575/"
-  },
-  {
-   "titulo": "Como a água chega na sua torneira #CatarinenseNoMapa #SantaCatarina #Agua",
-   "quando": "2026-12-12T02:29:16+0000",
-   "views": 0,
-   "segundos": 63,
-   "link": "https://www.facebook.com/reel/1153201360837949/"
   }
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 44,
-  "fan_count": 44
+  "followers_count": 45,
+  "fan_count": 45
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13628,
-  "media_count": 166
+  "followers_count": 13632,
+  "media_count": 170
  }
 }
