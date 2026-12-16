@@ -1781,5 +1781,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4200705.mp4",
   "gh_asset": 890005937
+ },
+ {
+  "id": "mapa-sc 4214300 Rancho Queimado: a Capital Catarinense do Mo",
+  "arquivo": "videos/mapa-sc-4214300.mp4",
+  "legenda": "Rancho Queimado: a Capital Catarinense do Morango #catarinensenomapa #santacatarina #ranchoqueimado",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-16T22:51:00-03:00",
+  "drive_id": "1p2RDulfM11voEBtghWVdf-0_O_fw04K5",
+  "tamanho": 76418047,
+  "ia": true
  }
 ]
