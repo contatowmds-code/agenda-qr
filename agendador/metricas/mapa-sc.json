@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-16T12:49:11+00:00",
+ "conferido": "2026-12-16T15:53:18+00:00",
  "reels": [
+  {
+   "id": "18106753799056407",
+   "quando": "2026-12-16T15:06:59+0000",
+   "legenda": "Garopaba: a Capital do Surf que cresceu 65% #catarinensenomapa #santacatarina #garopaba",
+   "link": "https://www.instagram.com/reel/DhA4tVVhRkc/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18111943172262323",
+   "quando": "2026-12-16T13:10:38+0000",
+   "legenda": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
+   "link": "https://www.instagram.com/reel/DhArZFHAolY/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz de São José do Cedro!!"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18349999714285346",
    "quando": "2026-12-16T11:23:03+0000",
@@ -8,8 +32,7 @@
    "link": "https://www.instagram.com/reel/DhAfEyfPkJL/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18120893672606800",
@@ -365,39 +388,37 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "17999397909051808",
-   "quando": "2026-12-12T04:36:06+0000",
-   "legenda": "Do projeto ao porto: 5 passos de um motor #CatarinenseNoMapa #WEG #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1dU5SBUwj/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "17915310489480980",
-   "quando": "2026-12-12T04:20:59+0000",
-   "legenda": "Como o vento vira energia elétrica? #CatarinenseNoMapa #EnergiaEólica #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1bmWXhZK5/",
-   "tipo": "REELS",
-   "curtidas": 63,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
-   "quando": "2026-12-16T11:20:54Z",
-   "views": 0,
+   "titulo": "Garopaba: a Capital do Surf que cresceu 65% #Shorts",
+   "quando": "2026-12-16T15:04:42Z",
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/PDhh_A31N2c"
+  },
+  {
+   "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
+   "quando": "2026-12-16T13:08:27Z",
+   "views": 9,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/b4fYdTprmqM"
+  },
+  {
+   "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
+   "quando": "2026-12-16T11:20:54Z",
+   "views": 155,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/zbX1lSpv27A"
   },
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #Shorts",
    "quando": "2026-12-16T09:32:12Z",
-   "views": 163,
+   "views": 221,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/WZr-qCNiP6E"
@@ -405,7 +426,7 @@
   {
    "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
    "quando": "2026-12-15T11:18:29Z",
-   "views": 15,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sgmIe0wkT7E"
@@ -413,7 +434,7 @@
   {
    "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #Shorts",
    "quando": "2026-12-15T09:36:03Z",
-   "views": 206,
+   "views": 208,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RWuj9sB1Yw4"
@@ -421,7 +442,7 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 638,
+   "views": 662,
    "curtidas": 15,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
@@ -429,7 +450,7 @@
   {
    "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #Shorts",
    "quando": "2026-12-15T03:53:55Z",
-   "views": 27,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/QNjmNNnhths"
@@ -437,7 +458,7 @@
   {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #Shorts",
    "quando": "2026-12-15T01:51:58Z",
-   "views": 30,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VBxgcZNIJy8"
@@ -445,7 +466,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 420,
+   "views": 424,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -453,7 +474,7 @@
   {
    "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
    "quando": "2026-12-13T08:33:54Z",
-   "views": 105,
+   "views": 107,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/T7VVMTwCwEM"
@@ -461,7 +482,7 @@
   {
    "titulo": "Tupy: 5 mitos e verdades sobre o bloco de motor #Shorts",
    "quando": "2026-12-13T08:31:19Z",
-   "views": 96,
+   "views": 98,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q7YeFwWdwGg"
@@ -469,7 +490,7 @@
   {
    "titulo": "Como a Tupy faz um bloco de motor? #Shorts",
    "quando": "2026-12-13T08:27:24Z",
-   "views": 214,
+   "views": 216,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hr0cFiE5xH8"
@@ -477,7 +498,7 @@
   {
    "titulo": "Como funciona a usina de Itá, em SC? #Shorts",
    "quando": "2026-12-12T18:39:24Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pg-HJ_bhV18"
@@ -485,7 +506,7 @@
   {
    "titulo": "3 segredos do pinhão que ninguém te conta #Shorts",
    "quando": "2026-12-12T16:38:24Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/W9TAUdeiJ9w"
@@ -493,7 +514,7 @@
   {
    "titulo": "3 segredos da Portobello #Shorts",
    "quando": "2026-12-12T15:10:18Z",
-   "views": 21,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/44ig88Rg6G4"
@@ -509,7 +530,7 @@
   {
    "titulo": "Como se faz chope em Blumenau? #Shorts",
    "quando": "2026-12-12T12:37:44Z",
-   "views": 24,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Kxn9iPApjOU"
@@ -517,7 +538,7 @@
   {
    "titulo": "Antes da fama: o que o Flakes Power fazia em Joinville #Shorts",
    "quando": "2026-12-12T11:42:32Z",
-   "views": 41,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/VXysmapcmG0"
@@ -525,7 +546,7 @@
   {
    "titulo": "3 mitos sobre o Flakes Power, o youtuber de Joinville #Shorts",
    "quando": "2026-12-12T11:13:38Z",
-   "views": 36,
+   "views": 38,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HIAKdYKyz_E"
@@ -549,7 +570,7 @@
   {
    "titulo": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #Shorts",
    "quando": "2026-12-12T10:09:20Z",
-   "views": 29,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/l3PdAUmhpfI"
@@ -573,7 +594,7 @@
   {
    "titulo": "Como a cebola chega ao mercado? 4 passos em SC #Shorts",
    "quando": "2026-12-12T08:51:18Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WX8L1r5SbIg"
@@ -581,7 +602,7 @@
   {
    "titulo": "Cebola: mito ou verdade sobre Ituporanga? #Shorts",
    "quando": "2026-12-12T08:45:38Z",
-   "views": 21,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TGsgf_E4aeI"
@@ -677,7 +698,7 @@
   {
    "titulo": "Como Joinville foi construída: de colônia no mangue a gigante #Shorts",
    "quando": "2026-12-12T03:19:37Z",
-   "views": 1301,
+   "views": 1300,
    "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/2_oxSvJlxp8"
@@ -689,36 +710,34 @@
    "curtidas": 18,
    "comentarios": 2,
    "link": "https://youtu.be/yp_L-tI2J_0"
-  },
-  {
-   "titulo": "Havan, Tigre e Proaço: como 3 gigantes de SC funcionam #Shorts",
-   "quando": "2026-12-12T02:57:37Z",
-   "views": 49,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/SEfpRBcd2Rs"
-  },
-  {
-   "titulo": "Como a água chega na sua torneira #Shorts",
-   "quando": "2026-12-12T02:27:07Z",
-   "views": 64,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/cMD_YkQGr48"
   }
  ],
  "facebook": [
   {
+   "titulo": "Garopaba: a Capital do Surf que cresceu 65% #catarinensenomapa #santacatarina #garopaba",
+   "quando": "2026-12-16T15:07:06+0000",
+   "views": 12,
+   "segundos": 69,
+   "link": "https://www.facebook.com/reel/1915319032992598/"
+  },
+  {
+   "titulo": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
+   "quando": "2026-12-16T13:10:44+0000",
+   "views": 134,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1613846217175906/"
+  },
+  {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
    "quando": "2026-12-16T11:23:11+0000",
-   "views": 39,
+   "views": 173,
    "segundos": 90,
    "link": "https://www.facebook.com/reel/1524748466200086/"
   },
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #catarinensenomapa #santacatarina #pomerode",
    "quando": "2026-12-16T09:35:17+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1815827302802200/"
   },
@@ -767,14 +786,14 @@
   {
    "titulo": "A estrada de 284 curvas em Lauro Müller #catarinensenomapa #lauromuller #santacatarina",
    "quando": "2026-12-15T23:07:24+0000",
-   "views": 215,
+   "views": 216,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/2186647778878514/"
   },
   {
    "titulo": "Ponte de Floripa #florianópolis #herecilioluz #catarinensenomapa",
    "quando": "2026-12-15T15:51:42+0000",
-   "views": 181,
+   "views": 182,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1462580079360432/"
   },
@@ -973,20 +992,6 @@
    "views": 1,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1146478121531522/"
-  },
-  {
-   "titulo": "Do projeto ao porto: 5 passos de um motor #CatarinenseNoMapa #WEG #SantaCatarina",
-   "quando": "2026-12-12T04:36:14+0000",
-   "views": 0,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/1897401344934437/"
-  },
-  {
-   "titulo": "Como o vento vira energia elétrica? #CatarinenseNoMapa #EnergiaEólica #SantaCatarina",
-   "quando": "2026-12-12T04:21:04+0000",
-   "views": 0,
-   "segundos": 67,
-   "link": "https://www.facebook.com/reel/1181177364844340/"
   }
  ],
  "pagina": {
@@ -996,7 +1001,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13629,
-  "media_count": 174
+  "followers_count": 13635,
+  "media_count": 176
  }
 }
