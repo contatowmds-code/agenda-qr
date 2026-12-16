@@ -1374,5 +1374,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4206009.mp4",
   "gh_asset": 891072558
+ },
+ {
+  "id": "mapa-sc 4213500 Porto Belo: a Capital Catarinense dos Transa",
+  "arquivo": "videos/mapa-sc-4213500.mp4",
+  "legenda": "Porto Belo: a Capital Catarinense dos Transatlânticos #catarinensenomapa #santacatarina #portobelo",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-17T08:11:00-03:00",
+  "drive_id": "1KD1q-ofJdgt_Y9M-oGWR9pRNcsbacDRy",
+  "tamanho": 73787045,
+  "ia": true
  }
 ]
