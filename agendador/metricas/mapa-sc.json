@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-16T15:53:18+00:00",
+ "conferido": "2026-12-16T18:21:02+00:00",
  "reels": [
+  {
+   "id": "18087044492739423",
+   "quando": "2026-12-16T16:40:33+0000",
+   "legenda": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
+   "link": "https://www.instagram.com/reel/DhBDYEro29O/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18106753799056407",
    "quando": "2026-12-16T15:06:59+0000",
    "legenda": "Garopaba: a Capital do Surf que cresceu 65% #catarinensenomapa #santacatarina #garopaba",
    "link": "https://www.instagram.com/reel/DhA4tVVhRkc/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18111943172262323",
@@ -379,22 +388,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "17906963823376597",
-   "quando": "2026-12-12T05:11:57+0000",
-   "legenda": "Como se pesca tainha em SC? #CatarinenseNoMapa #Tainha #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1hcaMyIkv/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
+   "quando": "2026-12-16T16:38:14Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/55QOKuNKeVI"
+  },
+  {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #Shorts",
    "quando": "2026-12-16T15:04:42Z",
-   "views": 1,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PDhh_A31N2c"
@@ -402,15 +410,15 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
    "quando": "2026-12-16T13:08:27Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 21,
+   "curtidas": 2,
+   "comentarios": 4,
    "link": "https://youtu.be/b4fYdTprmqM"
   },
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
    "quando": "2026-12-16T11:20:54Z",
-   "views": 155,
+   "views": 189,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/zbX1lSpv27A"
@@ -418,15 +426,15 @@
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #Shorts",
    "quando": "2026-12-16T09:32:12Z",
-   "views": 221,
-   "curtidas": 1,
+   "views": 232,
+   "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WZr-qCNiP6E"
   },
   {
    "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
    "quando": "2026-12-15T11:18:29Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sgmIe0wkT7E"
@@ -442,8 +450,8 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 662,
-   "curtidas": 15,
+   "views": 667,
+   "curtidas": 16,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
   },
@@ -466,7 +474,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 424,
+   "views": 421,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -474,7 +482,7 @@
   {
    "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
    "quando": "2026-12-13T08:33:54Z",
-   "views": 107,
+   "views": 109,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/T7VVMTwCwEM"
@@ -538,7 +546,7 @@
   {
    "titulo": "Antes da fama: o que o Flakes Power fazia em Joinville #Shorts",
    "quando": "2026-12-12T11:42:32Z",
-   "views": 45,
+   "views": 48,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/VXysmapcmG0"
@@ -546,7 +554,7 @@
   {
    "titulo": "3 mitos sobre o Flakes Power, o youtuber de Joinville #Shorts",
    "quando": "2026-12-12T11:13:38Z",
-   "views": 38,
+   "views": 39,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HIAKdYKyz_E"
@@ -682,7 +690,7 @@
   {
    "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
    "quando": "2026-12-12T03:36:42Z",
-   "views": 1088,
+   "views": 1086,
    "curtidas": 25,
    "comentarios": 1,
    "link": "https://youtu.be/yfZr80QJxgY"
@@ -702,42 +710,41 @@
    "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/2_oxSvJlxp8"
-  },
-  {
-   "titulo": "Brusque: o youtuber Pedro Loos nasceu aqui e você nem sabia #Shorts",
-   "quando": "2026-12-12T03:02:28Z",
-   "views": 1011,
-   "curtidas": 18,
-   "comentarios": 2,
-   "link": "https://youtu.be/yp_L-tI2J_0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
+   "quando": "2026-12-16T16:40:40+0000",
+   "views": 26,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/1028321746408236/"
+  },
+  {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #catarinensenomapa #santacatarina #garopaba",
    "quando": "2026-12-16T15:07:06+0000",
-   "views": 12,
+   "views": 139,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/1915319032992598/"
   },
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
    "quando": "2026-12-16T13:10:44+0000",
-   "views": 134,
+   "views": 137,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1613846217175906/"
   },
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
    "quando": "2026-12-16T11:23:11+0000",
-   "views": 173,
+   "views": 175,
    "segundos": 90,
    "link": "https://www.facebook.com/reel/1524748466200086/"
   },
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #catarinensenomapa #santacatarina #pomerode",
    "quando": "2026-12-16T09:35:17+0000",
-   "views": 211,
+   "views": 212,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1815827302802200/"
   },
@@ -985,13 +992,6 @@
    "views": 0,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1746156233735891/"
-  },
-  {
-   "titulo": "Como se pesca tainha em SC? #CatarinenseNoMapa #Tainha #SantaCatarina",
-   "quando": "2026-12-12T05:12:03+0000",
-   "views": 1,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1146478121531522/"
   }
  ],
  "pagina": {
@@ -1001,7 +1001,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13635,
-  "media_count": 176
+  "followers_count": 13638,
+  "media_count": 177
  }
 }
