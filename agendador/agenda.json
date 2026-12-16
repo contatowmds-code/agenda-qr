@@ -1828,5 +1828,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4211504.mp4",
   "gh_asset": 889510815
+ },
+ {
+  "id": "mapa-sc 4219002 Urussanga: a Capital do Vinho Goethe premiad",
+  "arquivo": "videos/mapa-sc-4219002.mp4",
+  "legenda": "Urussanga: a Capital do Vinho Goethe premiado em NY #catarinensenomapa #santacatarina #urussanga",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-16T17:17:00-03:00",
+  "drive_id": "1H0apSgMl6oWAqxijk7KRS0Hj8eFxSTs_",
+  "tamanho": 72657525,
+  "ia": true
  }
 ]
