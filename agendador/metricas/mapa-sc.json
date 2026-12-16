@@ -1,15 +1,43 @@
 {
- "conferido": "2026-12-16T21:26:38+00:00",
+ "conferido": "2026-12-16T23:59:24+00:00",
  "reels": [
+  {
+   "id": "18140697853741987",
+   "quando": "2026-12-16T23:15:49+0000",
+   "legenda": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #catarinensenomapa #santacatarina #urupema",
+   "link": "https://www.instagram.com/reel/DhBwpXXR-_u/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17887239399629319",
+   "quando": "2026-12-16T21:53:53+0000",
+   "legenda": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #catarinensenomapa #santacatarina #orleans",
+   "link": "https://www.instagram.com/reel/DhBnQ6rsuOT/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz da cidade de São Ludgero SC"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18129477884013192",
    "quando": "2026-12-16T20:24:26+0000",
    "legenda": "Urussanga: a Capital do Vinho Goethe premiado em NY #catarinensenomapa #santacatarina #urussanga",
    "link": "https://www.instagram.com/reel/DhBdCDJOBV6/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "e incrível como vc é insistente nos vídeos! sucesso irmão!!"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18095502644243722",
@@ -370,47 +398,45 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18123381190974651",
-   "quando": "2026-12-12T07:14:37+0000",
-   "legenda": "Como o pinhão chega à mesa em SC? #CatarinenseNoMapa #Pinhão #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1veVaohHd/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18140248987735754",
-   "quando": "2026-12-12T06:44:17+0000",
-   "legenda": "Como nasce o pinhão? A semente da araucária #CatarinenseNoMapa #Pinhão #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1r_Qqgvhs/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #Shorts",
-   "quando": "2026-12-16T20:22:25Z",
+   "titulo": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #Shorts",
+   "quando": "2026-12-16T23:13:20Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/NtpMuUO21_A"
+  },
+  {
+   "titulo": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #Shorts",
+   "quando": "2026-12-16T21:51:41Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TimArTNDnxk"
+  },
+  {
+   "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #Shorts",
+   "quando": "2026-12-16T20:22:25Z",
+   "views": 35,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/TaUqrtr7h5o"
   },
   {
    "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #Shorts",
    "quando": "2026-12-16T18:30:29Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 32,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/BfwRtLGefyk"
   },
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
    "quando": "2026-12-16T16:38:14Z",
-   "views": 16,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/55QOKuNKeVI"
@@ -418,7 +444,7 @@
   {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #Shorts",
    "quando": "2026-12-16T15:04:42Z",
-   "views": 10,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PDhh_A31N2c"
@@ -426,7 +452,7 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
    "quando": "2026-12-16T13:08:27Z",
-   "views": 26,
+   "views": 35,
    "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/b4fYdTprmqM"
@@ -450,7 +476,7 @@
   {
    "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
    "quando": "2026-12-15T11:18:29Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sgmIe0wkT7E"
@@ -466,7 +492,7 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 673,
+   "views": 683,
    "curtidas": 16,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
@@ -490,7 +516,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 421,
+   "views": 424,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -602,7 +628,7 @@
   {
    "titulo": "Como se faz queijo serrano em SC? #Shorts",
    "quando": "2026-12-12T09:38:58Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XS2nb8lM6ww"
@@ -626,7 +652,7 @@
   {
    "titulo": "Cebola: mito ou verdade sobre Ituporanga? #Shorts",
    "quando": "2026-12-12T08:45:38Z",
-   "views": 23,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TGsgf_E4aeI"
@@ -650,7 +676,7 @@
   {
    "titulo": "Como nasce o pinhão? A semente da araucária #Shorts",
    "quando": "2026-12-12T06:45:36Z",
-   "views": 27,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/6d_LUusHH2Y"
@@ -694,25 +720,23 @@
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/qmP4ySYl3nY"
-  },
-  {
-   "titulo": "Como funciona uma fábrica de motores elétricos? #Shorts",
-   "quando": "2026-12-12T03:44:19Z",
-   "views": 92,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/NQQ6okSwotA"
-  },
-  {
-   "titulo": "Como uma ponte pênsil se segura no ar? #Shorts",
-   "quando": "2026-12-12T03:36:42Z",
-   "views": 1086,
-   "curtidas": 25,
-   "comentarios": 1,
-   "link": "https://youtu.be/yfZr80QJxgY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #catarinensenomapa #santacatarina #urupema",
+   "quando": "2026-12-16T23:15:56+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1545212814194021/"
+  },
+  {
+   "titulo": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #catarinensenomapa #santacatarina #orleans",
+   "quando": "2026-12-16T21:54:00+0000",
+   "views": 0,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/3554100484763629/"
+  },
   {
    "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #catarinensenomapa #santacatarina #urussanga",
    "quando": "2026-12-16T20:24:33+0000",
@@ -723,14 +747,14 @@
   {
    "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #catarinensenomapa #santacatarina #novatrento",
    "quando": "2026-12-16T18:31:46+0000",
-   "views": 197,
+   "views": 199,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1837242270699883/"
   },
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
    "quando": "2026-12-16T16:40:40+0000",
-   "views": 172,
+   "views": 189,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1028321746408236/"
   },
@@ -744,21 +768,21 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
    "quando": "2026-12-16T13:10:44+0000",
-   "views": 137,
+   "views": 141,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1613846217175906/"
   },
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
    "quando": "2026-12-16T11:23:11+0000",
-   "views": 181,
+   "views": 184,
    "segundos": 90,
    "link": "https://www.facebook.com/reel/1524748466200086/"
   },
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #catarinensenomapa #santacatarina #pomerode",
    "quando": "2026-12-16T09:35:17+0000",
-   "views": 213,
+   "views": 214,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1815827302802200/"
   },
@@ -807,14 +831,14 @@
   {
    "titulo": "A estrada de 284 curvas em Lauro Müller #catarinensenomapa #lauromuller #santacatarina",
    "quando": "2026-12-15T23:07:24+0000",
-   "views": 216,
+   "views": 218,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/2186647778878514/"
   },
   {
    "titulo": "Ponte de Floripa #florianópolis #herecilioluz #catarinensenomapa",
    "quando": "2026-12-15T15:51:42+0000",
-   "views": 182,
+   "views": 183,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1462580079360432/"
   },
@@ -978,30 +1002,16 @@
    "views": 119,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4560364997552495/"
-  },
-  {
-   "titulo": "Como o pinhão chega à mesa em SC? #CatarinenseNoMapa #Pinhão #SantaCatarina",
-   "quando": "2026-12-12T07:14:43+0000",
-   "views": 0,
-   "segundos": 69,
-   "link": "https://www.facebook.com/reel/1482265390754992/"
-  },
-  {
-   "titulo": "Como nasce o pinhão? A semente da araucária #CatarinenseNoMapa #Pinhão #SantaCatarina",
-   "quando": "2026-12-12T06:44:23+0000",
-   "views": 0,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/4077943369181327/"
   }
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 47,
-  "fan_count": 47
+  "followers_count": 48,
+  "fan_count": 48
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13638,
-  "media_count": 179
+  "followers_count": 13639,
+  "media_count": 181
  }
 }
