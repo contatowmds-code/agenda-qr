@@ -1756,5 +1756,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4218509.mp4",
   "gh_asset": 889040150
+ },
+ {
+  "id": "mapa-sc 4202453 Bombinhas: 39 praias em apenas 35 km²",
+  "arquivo": "videos/mapa-sc-4202453.mp4",
+  "legenda": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-16T10:00:00-03:00",
+  "drive_id": "1DcecFNUjJFbrli0wwGqA_YlEYRIrqghs",
+  "tamanho": 79259767,
+  "ia": true
  }
 ]
