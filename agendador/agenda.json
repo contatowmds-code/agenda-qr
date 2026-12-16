@@ -1738,5 +1738,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4213203-v6.mp4",
   "gh_asset": 888883062
+ },
+ {
+  "id": "mapa-sc 4218509 Treze Tílias: o Tirol Brasileiro em SC",
+  "arquivo": "videos/mapa-sc-4218509.mp4",
+  "legenda": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-16T08:17:00-03:00",
+  "drive_id": "1OHmo1nTxY_fb71vfv9CZl2SKXKBi-COE",
+  "tamanho": 102145310,
+  "ia": true
  }
 ]
