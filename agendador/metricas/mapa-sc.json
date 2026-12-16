@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-16T07:11:42+00:00",
+ "conferido": "2026-12-16T10:19:59+00:00",
  "reels": [
+  {
+   "id": "18120893672606800",
+   "quando": "2026-12-16T09:35:10+0000",
+   "legenda": "Pomerode: casas gigantes sem um único prego #catarinensenomapa #santacatarina #pomerode",
+   "link": "https://www.instagram.com/reel/DhAStZphkZ-/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18118612223136815",
    "quando": "2026-12-16T02:41:47+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg_jaMmO_Id/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18040931609904849",
@@ -139,7 +148,7 @@
    "legenda": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões (Ep. 05/295) #catarinensenoma",
    "link": "https://www.instagram.com/reel/Dg8o6kxBX5Y/",
    "tipo": "REELS",
-   "curtidas": 70,
+   "curtidas": 69,
    "comentarios": 0
   },
   {
@@ -374,18 +383,17 @@
    "tipo": "REELS",
    "curtidas": 9,
    "comentarios": 0
-  },
-  {
-   "id": "18347115310277831",
-   "quando": "2026-12-12T03:58:44+0000",
-   "legenda": "Como a ostra é cultivada em Santa Catarina? #CatarinenseNoMapa #Ostras #Florianópolis",
-   "link": "https://www.instagram.com/reel/Dg1ZDGzBX_0/",
-   "tipo": "REELS",
-   "curtidas": 30,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Pomerode: casas gigantes sem um único prego #Shorts",
+   "quando": "2026-12-16T09:32:12Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/WZr-qCNiP6E"
+  },
   {
    "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
    "quando": "2026-12-15T11:18:29Z",
@@ -697,17 +705,16 @@
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/F4favIVLyXQ"
-  },
-  {
-   "titulo": "Painel (SC): a cidade que nasceu num portão de tropeiros na Serra #Shorts",
-   "quando": "2026-12-12T00:51:09Z",
-   "views": 93,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/oOj46EAncYU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Pomerode: casas gigantes sem um único prego #catarinensenomapa #santacatarina #pomerode",
+   "quando": "2026-12-16T09:35:17+0000",
+   "views": 70,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/1815827302802200/"
+  },
   {
    "titulo": "Cortaram 90 metros de rocha pra chegar em Urubici #catarinensenomapa #santacatarina #urubici",
    "quando": "2026-12-16T02:41:49+0000",
@@ -739,14 +746,14 @@
   {
    "titulo": "284 curvas na rocha em Bom Jardim da Serra! #catarinensenomapa #santacatarina #serradoriodorastro",
    "quando": "2026-12-15T23:15:55+0000",
-   "views": 197,
+   "views": 199,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1741151780917782/"
   },
   {
    "titulo": "Laguna (SC): 2 obras de engenharia inacreditáveis no litoral sul! #catarinensenomapa #santacatarina #laguna",
    "quando": "2026-12-15T23:12:29+0000",
-   "views": 126,
+   "views": 153,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1765168602280715/"
   },
@@ -980,13 +987,6 @@
    "views": 0,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1140411865290795/"
-  },
-  {
-   "titulo": "Como a ostra é cultivada em Santa Catarina? #CatarinenseNoMapa #Ostras #Florianópolis",
-   "quando": "2026-12-12T03:58:49+0000",
-   "views": 0,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/1517764373597108/"
   }
  ],
  "pagina": {
@@ -997,6 +997,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13631,
-  "media_count": 172
+  "media_count": 173
  }
 }
