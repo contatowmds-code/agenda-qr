@@ -1792,5 +1792,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4205704.mp4",
   "gh_asset": 889253133
+ },
+ {
+  "id": "mapa-sc 4209003 Joaçaba: 8ª melhor cidade do Brasil e Carnav",
+  "arquivo": "videos/mapa-sc-4209003.mp4",
+  "legenda": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-16T13:34:00-03:00",
+  "drive_id": "17biaAFmLwDeIh0WBXCjSU58I4LrE1t5A",
+  "tamanho": 76868102,
+  "ia": true
  }
 ]
