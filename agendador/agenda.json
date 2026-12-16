@@ -1774,5 +1774,21 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4202453.mp4",
   "gh_asset": 889144704
+ },
+ {
+  "id": "mapa-sc 4205704 Garopaba: a Capital do Surf que cresceu 65%",
+  "arquivo": "videos/mapa-sc-4205704.mp4",
+  "legenda": "Garopaba: a Capital do Surf que cresceu 65% #catarinensenomapa #santacatarina #garopaba",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-16T11:52:00-03:00",
+  "drive_id": "19gQjlpOt1wNxlG4qS_r9as88uMKxHLke",
+  "tamanho": 71572937,
+  "ia": true
  }
 ]
