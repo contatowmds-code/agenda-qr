@@ -1528,7 +1528,10 @@
   "drive_id": "1AkqR4t0fSLqMpCJZh8KVoaN-axEh5TyO",
   "tamanho": 106607408,
   "ia": true,
-  "sha256": "7ddf9f82adaf874c12cc7cb544a6ea58a993b2c355cb35b0ef3418ca92bcec39"
+  "sha256": "7ddf9f82adaf874c12cc7cb544a6ea58a993b2c355cb35b0ef3418ca92bcec39",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-onca-pintada-a.mp4",
+  "gh_asset": 896356401,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-botanico-a Como funciona o Jardim Botânic",
