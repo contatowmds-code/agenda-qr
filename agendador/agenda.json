@@ -1091,7 +1091,10 @@
   "drive_id": "1EsK0iDbBXQ08t-7NtOF-yxZPPMWpofDQ",
   "tamanho": 104545409,
   "ia": true,
-  "sha256": "d25be4876550e8e9a5cd41897fcfcb11b4d823847746c16d99377c9b09e0905d"
+  "sha256": "d25be4876550e8e9a5cd41897fcfcb11b4d823847746c16d99377c9b09e0905d",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-sirius-a.mp4",
+  "gh_asset": 896207517,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4216503-v2 São Joaquim (SC): a cidade onde a maçã re",
