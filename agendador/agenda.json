@@ -826,7 +826,10 @@
   "drive_id": "1kQ714_BK2H3ApL7DNCYi-eyuviTjoxOs",
   "tamanho": 118584516,
   "ia": true,
-  "sha256": "641c2a743c1670574e48760ddf0e3488c58cb36c33c5123e7216c84d9f162a46"
+  "sha256": "641c2a743c1670574e48760ddf0e3488c58cb36c33c5123e7216c84d9f162a46",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4216057.mp4",
+  "gh_asset": 895690547,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-presal-a Como o petróleo do pré-sal chega",
