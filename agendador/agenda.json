@@ -853,7 +853,7 @@
   "gh_asset": 871478167,
   "drive_apagado": true,
   "erros": {
-   "instagram": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v21.0/18025417184766256?fields=status_code%2Cstatus&access_token=EAAWIPd4ZBzHQBTQEaZCTtF2dibmO3INtal6K765sGXAr7I2ABA4vryZClMFqQvZC1rDUZBesNDmDzh9DXeg0whcg49hRqnkPuJDoUzSxmP4VZBKbICBgFiDmVwvMzEeq77maSLf9muqmWD2X"
+   "instagram": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v21.0/17841452987660876/media (Caused by NameResolutionError(\"HTTPSConnection(host='graph.facebook.com', port=443): Failed to resolve 'graph.facebook.com' ([Errno -3] Temporary failure in name resolution)\"))"
   },
   "feito": {
    "facebook": "1451126027185470",
