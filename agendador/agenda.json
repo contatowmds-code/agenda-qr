@@ -1745,10 +1745,13 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-17T13:43:26-03:00",
+  "quando": "2026-12-17T17:11:21-03:00",
   "drive_id": "1-_IOX8MsaAxFonnHZwLKBQUDFMI8veEO",
   "tamanho": 115779581,
   "ia": true,
-  "sha256": "d4579659e2067f82b5105d8f1c5bfb2bde941d7b000bd35b5dfbfd056e81e41c"
+  "sha256": "d4579659e2067f82b5105d8f1c5bfb2bde941d7b000bd35b5dfbfd056e81e41c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4209805.mp4",
+  "gh_asset": 897621418,
+  "drive_apagado": true
  }
 ]
