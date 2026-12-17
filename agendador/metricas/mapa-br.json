@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-17T14:18:07+00:00",
+ "conferido": "2026-12-17T16:42:12+00:00",
  "reels": [
+  {
+   "id": "18082579220571694",
+   "quando": "2026-12-17T15:39:56+0000",
+   "legenda": "Como o Cristo Redentor ficou de pé no Corcovado? #BrasilNoMapa #CristoRedentor #RiodeJaneiro",
+   "link": "https://www.instagram.com/reel/DhDhRHbhpcN/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18113532038625106",
    "quando": "2026-12-17T13:36:11+0000",
    "legenda": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
    "link": "https://www.instagram.com/reel/DhDTHl1B9oD/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 18,
+   "comentarios": 0
   },
   {
    "id": "17988154250903862",
@@ -388,18 +397,17 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18142909516652201",
-   "quando": "2026-12-05T01:23:19+0000",
-   "legenda": "Pindoba (AL): a menor das 102 cidades de Alagoas #BrasilNoMapa #Pindoba #Alagoas",
-   "link": "https://www.instagram.com/reel/DgjFs2NN4av/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #Shorts",
+   "quando": "2026-12-17T15:41:29Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/1zoLTm2tGbM"
+  },
   {
    "titulo": "Como nascem as lagoas dos Lençóis Maranhenses? #Shorts",
    "quando": "2026-12-17T13:34:11Z",
@@ -507,7 +515,7 @@
   {
    "titulo": "Natura: da floresta ao sabonete em 5 passos #Shorts",
    "quando": "2026-12-13T08:36:26Z",
-   "views": 2,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pgRa1BKzxgk"
@@ -651,7 +659,7 @@
   {
    "titulo": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #Shorts",
    "quando": "2026-12-11T13:11:44Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/9baWGzLmHcs"
@@ -700,7 +708,7 @@
    "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #Shorts",
    "quando": "2026-12-10T21:51:50Z",
    "views": 7,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/PHbjjNoDvh4"
   },
@@ -711,21 +719,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RIGVWXobdmI"
-  },
-  {
-   "titulo": "Santa Rosa do Purus, a cidade gigante do Acre com menos gente do estado #Shorts",
-   "quando": "2026-12-05T13:50:34Z",
-   "views": 18,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/G2bLSe3_L-8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #BrasilNoMapa #CristoRedentor #RiodeJaneiro",
+   "quando": "2026-12-17T16:01:50+0000",
+   "views": 0,
+   "segundos": 76,
+   "link": "https://www.facebook.com/reel/3521935148194667/"
+  },
+  {
    "titulo": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
    "quando": "2026-12-17T13:53:53+0000",
-   "views": 0,
+   "views": 195,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/2150117958945210/"
   },
@@ -994,23 +1001,16 @@
    "views": 0,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1510930837610231/"
-  },
-  {
-   "titulo": "Sinop, a cidade que nasceu de uma sigla e faz o maior etanol de milho do mundo #BrasilNoMapa #Sinop #MatoGrosso",
-   "quando": "2026-12-05T00:55:11+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/2594444487723168/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 13,
-  "fan_count": 13
+  "followers_count": 14,
+  "fan_count": 14
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 99,
-  "media_count": 100
+  "media_count": 101
  }
 }

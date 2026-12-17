@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-17T14:18:07+00:00",
+ "conferido": "2026-12-17T16:42:12+00:00",
  "reels": [
+  {
+   "id": "17915064786598483",
+   "quando": "2026-12-17T15:20:56+0000",
+   "legenda": "Como o petróleo do pré-sal chega a SP? #PaulistaNoMapa #PréSal #Santos",
+   "link": "https://www.instagram.com/reel/DhDfGoxMVQD/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18021486801001240",
    "quando": "2026-12-17T13:31:37+0000",
    "legenda": "Como a Imigrantes desce a Serra do Mar? #PaulistaNoMapa #Imigrantes #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhDSlDVhXG2/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18136923655840959",
@@ -381,23 +390,22 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18118271789058336",
-   "quando": "2026-12-11T13:34:36+0000",
-   "legenda": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório do país #PaulistaNoMapa #SãoJos",
-   "link": "https://www.instagram.com/reel/Dgz2FW8PEQ9/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
+   "quando": "2026-12-17T15:19:13Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/DbWushY6hmU"
+  },
+  {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 2,
-   "curtidas": 0,
+   "views": 156,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
   },
@@ -428,7 +436,7 @@
   {
    "titulo": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-14T19:15:43Z",
-   "views": 365,
+   "views": 367,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/ecUYVesiqE8"
@@ -436,7 +444,7 @@
   {
    "titulo": "Como a Bauducco faz panetone? #Shorts",
    "quando": "2026-12-14T19:15:32Z",
-   "views": 303,
+   "views": 302,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CtfTlUXg5Zw"
@@ -468,7 +476,7 @@
   {
    "titulo": "Como a Faber-Castell faz lápis em São Carlos #Shorts",
    "quando": "2026-12-13T20:53:35Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TcD5z5ymD_Y"
@@ -696,17 +704,16 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/IyMVsbrAw6A"
-  },
-  {
-   "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #Shorts",
-   "quando": "2026-12-11T15:17:17Z",
-   "views": 30,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/jegxDxEi01E"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como o petróleo do pré-sal chega a SP? #PaulistaNoMapa #PréSal #Santos",
+   "quando": "2026-12-17T16:01:08+0000",
+   "views": 4,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/2388347278684058/"
+  },
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #PaulistaNoMapa #Imigrantes #SãoPaulo",
    "quando": "2026-12-17T13:53:20+0000",
@@ -979,13 +986,6 @@
    "views": 207,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1659906932817670/"
-  },
-  {
-   "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório do país #PaulistaNoMapa #SãoJos",
-   "quando": "2026-12-11T13:51:22+0000",
-   "views": 206,
-   "segundos": 126,
-   "link": "https://www.facebook.com/reel/4199652356995076/"
   }
  ],
  "pagina": {
@@ -996,6 +996,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 190,
-  "media_count": 114
+  "media_count": 115
  }
 }

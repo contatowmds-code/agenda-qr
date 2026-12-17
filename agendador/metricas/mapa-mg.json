@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T14:18:07+00:00",
+ "conferido": "2026-12-17T16:42:12+00:00",
  "reels": [
+  {
+   "id": "18140331685708699",
+   "quando": "2026-12-17T15:26:16+0000",
+   "legenda": "De onde vem o feijão tropeiro? #MineiroNoMapa #FeijãoTropeiro #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhDfphiBVsl/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18014994668775856",
    "quando": "2026-12-17T13:10:54+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhDQN0QT6JN/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18121602203030055",
@@ -368,7 +377,7 @@
    "legenda": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Buenopolis #MinasGerais #MineiroNoMapa",
    "link": "https://www.instagram.com/reel/Dg0XmE7Nss0/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Revanely 🇧🇷"
@@ -407,35 +416,29 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17981331216158842",
-   "quando": "2026-12-11T11:48:02+0000",
-   "legenda": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Umburatiba #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/Dgzp7EeBv5k/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Caramdai"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "De onde vem o feijão tropeiro? #Shorts",
+   "quando": "2026-12-17T15:23:44Z",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/u0BC3g4wP4U"
+  },
+  {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #Shorts",
    "quando": "2026-12-17T13:09:07Z",
-   "views": 5,
-   "curtidas": 1,
+   "views": 75,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oUI2AEXNMQk"
   },
   {
    "titulo": "Como a árvore vira móvel em Ubá? #Shorts",
    "quando": "2026-12-13T20:33:18Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/R8MoN3jtA6Q"
@@ -507,7 +510,7 @@
   {
    "titulo": "Como a Cemig leva luz até você? #Shorts",
    "quando": "2026-12-13T08:51:41Z",
-   "views": 207,
+   "views": 208,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/wfnZyROWutc"
@@ -735,21 +738,20 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/1yXXuVH1mCI"
-  },
-  {
-   "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
-   "quando": "2026-12-11T09:49:01Z",
-   "views": 185,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/fcf7-u2SvvM"
   }
  ],
  "facebook": [
   {
+   "titulo": "De onde vem o feijão tropeiro? #MineiroNoMapa #FeijãoTropeiro #MinasGerais",
+   "quando": "2026-12-17T15:26:06+0000",
+   "views": 0,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/1216769744183241/"
+  },
+  {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #MineiroNoMapa #Pampulha #BeloHorizonte",
    "quando": "2026-12-17T13:11:01+0000",
-   "views": 0,
+   "views": 215,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1632811198157499/"
   },
@@ -1018,13 +1020,6 @@
    "views": 6,
    "segundos": 158,
    "link": "https://www.facebook.com/reel/2660786354376900/"
-  },
-  {
-   "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Umburatiba #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-11T12:09:30+0000",
-   "views": 2,
-   "segundos": 154,
-   "link": "https://www.facebook.com/reel/1713329620128148/"
   }
  ],
  "pagina": {
@@ -1034,7 +1029,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3076,
-  "media_count": 118
+  "followers_count": 3078,
+  "media_count": 119
  }
 }

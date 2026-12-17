@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-17T14:18:07+00:00",
+ "conferido": "2026-12-17T16:42:12+00:00",
  "reels": [
+  {
+   "id": "18119981948134783",
+   "quando": "2026-12-17T15:30:27+0000",
+   "legenda": "Por que a hortênsia fica azul ou rosa? #GauchoNoMapa #Hortênsia #Gramado",
+   "link": "https://www.instagram.com/reel/DhDgMRIBfyI/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18086894438549572",
    "quando": "2026-12-17T13:15:26+0000",
    "legenda": "Como o carvão de Candiota vira luz? #GauchoNoMapa #Candiota #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhDQsqVuEYv/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 9,
+   "comentarios": 0
   },
   {
    "id": "18152866930588624",
@@ -363,18 +372,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "17971651599210984",
-   "quando": "2026-12-11T19:46:10+0000",
-   "legenda": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da música #GaúchoNoMapa #Harmonia #R",
-   "link": "https://www.instagram.com/reel/Dg0gnqmPKs2/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Por que a hortênsia fica azul ou rosa? #Shorts",
+   "quando": "2026-12-17T15:27:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/xGiKk6e1dNM"
+  },
   {
    "titulo": "Como o carvão de Candiota vira luz? #Shorts",
    "quando": "2026-12-17T13:13:07Z",
@@ -686,17 +694,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Ac20DpKvWsY"
-  },
-  {
-   "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de ga #Shorts",
-   "quando": "2026-12-11T18:03:39Z",
-   "views": 90,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/UQGdUCHDvjc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Por que a hortênsia fica azul ou rosa? #GauchoNoMapa #Hortênsia #Gramado",
+   "quando": "2026-12-17T15:30:33+0000",
+   "views": 4,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1031111090067735/"
+  },
   {
    "titulo": "Como o carvão de Candiota vira luz? #GauchoNoMapa #Candiota #RioGrandeDoSul",
    "quando": "2026-12-17T13:15:18+0000",
@@ -969,13 +976,6 @@
    "views": 4,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/1470226855298084/"
-  },
-  {
-   "titulo": "Harmonia (RS): a cidade das tangerinas, com mais de 774 mil galinhas e nome que vem da música #GaúchoNoMapa #Harmonia #R",
-   "quando": "2026-12-11T19:46:03+0000",
-   "views": 0,
-   "segundos": 140,
-   "link": "https://www.facebook.com/reel/1396261839089864/"
   }
  ],
  "pagina": {
@@ -985,7 +985,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1985,
-  "media_count": 142
+  "followers_count": 1989,
+  "media_count": 144
  }
 }

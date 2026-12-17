@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T14:18:07+00:00",
+ "conferido": "2026-12-17T16:42:12+00:00",
  "reels": [
+  {
+   "id": "18152948959575921",
+   "quando": "2026-12-17T15:48:44+0000",
+   "legenda": "Por que você boia no Fervedouro do Jalapão? #NorteNoMapa #Jalapão #Tocantins",
+   "link": "https://www.instagram.com/reel/DhDiPJzzENZ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17919327903591158",
    "quando": "2026-12-13T21:05:22+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg5zVmxOGeY/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18107347616533134",
@@ -367,24 +376,17 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17906303670608883",
-   "quando": "2026-12-05T22:33:15+0000",
-   "legenda": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #NorteNoMapa #Peixe #Tocantins",
-   "link": "https://www.instagram.com/reel/DglXB4eNhqD/",
-   "tipo": "REELS",
-   "curtidas": 51,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Horrível o vídeo, muita propagando e pouco conteúdo… teve até que acelerar no final.\nSe vai usar IA para produzir conteúdo, utiliza para a qualidade e informação",
-    "Paraíso"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
+   "quando": "2026-12-17T15:51:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/voDztnjKOcM"
+  },
   {
    "titulo": "Como as fábricas de Manaus montam motos? #Shorts",
    "quando": "2026-12-15T09:04:11Z",
@@ -420,7 +422,7 @@
   {
    "titulo": "A TV da Samsung fica pronta em 11 segundos #Shorts",
    "quando": "2026-12-14T10:49:23Z",
-   "views": 65,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/B3UgILmj4Zo"
@@ -540,7 +542,7 @@
   {
    "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #Shorts",
    "quando": "2026-12-13T08:38:52Z",
-   "views": 59,
+   "views": 60,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PV8hrmNmZIs"
@@ -696,17 +698,16 @@
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/SfhoYd_aTNM"
-  },
-  {
-   "titulo": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #Shorts",
-   "quando": "2026-12-05T22:31:54Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/PagcmYxp3jU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Por que você boia no Fervedouro do Jalapão? #NorteNoMapa #Jalapão #Tocantins",
+   "quando": "2026-12-17T15:48:50+0000",
+   "views": 1,
+   "segundos": 69,
+   "link": "https://www.facebook.com/reel/925734960567000/"
+  },
   {
    "titulo": "Como as fábricas de Manaus montam motos? #NorteNoMapa #Manaus #Motos",
    "quando": "2026-12-13T21:05:29+0000",
@@ -899,7 +900,7 @@
   {
    "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #NorteNoMapa #Pororoca #Amapá",
    "quando": "2026-12-12T05:41:00+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1545147090760224/"
   },
@@ -979,13 +980,6 @@
    "views": 0,
    "segundos": 134,
    "link": "https://www.facebook.com/reel/2190000914939352/"
-  },
-  {
-   "titulo": "Peixe (TO): a cidade que nasceu de um peixe gigante e tem 366 ilhas #NorteNoMapa #Peixe #Tocantins",
-   "quando": "2026-12-05T22:55:54+0000",
-   "views": 231,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1918829362625663/"
   }
  ],
  "pagina": {
@@ -996,6 +990,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 105
+  "media_count": 106
  }
 }

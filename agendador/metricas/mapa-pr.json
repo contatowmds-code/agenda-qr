@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T14:18:07+00:00",
+ "conferido": "2026-12-17T16:42:12+00:00",
  "reels": [
+  {
+   "id": "18164850094508792",
+   "quando": "2026-12-17T15:36:26+0000",
+   "legenda": "Como o trem desce a Serra do Mar? #ParanaenseNoMapa #Trem #Paraná",
+   "link": "https://www.instagram.com/reel/DhDgwFMRBJX/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18136078834692738",
    "quando": "2026-12-13T18:38:12+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg5ifXWsbrY/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18130974038473887",
@@ -416,23 +425,17 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18095272934215970",
-   "quando": "2026-12-05T09:42:38+0000",
-   "legenda": "Nova Aliança do Ivaí (PR): a menor cidade do Paraná, só 1316 moradores! #ParanaenseNoMapa #NovaAliancaDoIvai #Paraná",
-   "link": "https://www.instagram.com/reel/Dgj-2tZhP0R/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz Moreira Sales"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como o trem desce a Serra do Mar? #Shorts",
+   "quando": "2026-12-17T15:33:18Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/etOuhCTVwRA"
+  },
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
    "quando": "2026-12-13T18:36:26Z",
@@ -744,17 +747,16 @@
    "curtidas": 5,
    "comentarios": 11,
    "link": "https://youtu.be/ko9_mRLwCac"
-  },
-  {
-   "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do Paraná, só 1316 moradores! #Shorts",
-   "quando": "2026-12-05T09:40:01Z",
-   "views": 643,
-   "curtidas": 17,
-   "comentarios": 4,
-   "link": "https://youtu.be/_tUosNY5lAw"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como o trem desce a Serra do Mar? #ParanaenseNoMapa #Trem #Paraná",
+   "quando": "2026-12-17T15:36:16+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1711859857307354/"
+  },
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #ParanaenseNoMapa #Paranaguá",
    "quando": "2026-12-13T18:38:16+0000",
@@ -1027,13 +1029,6 @@
    "views": 201,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1178860987868038/"
-  },
-  {
-   "titulo": "Nova Aliança do Ivaí (PR): a menor cidade do Paraná, só 1316 moradores! #ParanaenseNoMapa #NovaAliancaDoIvai #Paraná",
-   "quando": "2026-12-05T09:42:49+0000",
-   "views": 180,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/2085375885499623/"
   }
  ],
  "pagina": {
@@ -1044,6 +1039,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 213,
-  "media_count": 122
+  "media_count": 123
  }
 }

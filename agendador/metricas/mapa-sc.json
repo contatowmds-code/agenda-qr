@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-17T14:18:07+00:00",
+ "conferido": "2026-12-17T16:42:12+00:00",
  "reels": [
+  {
+   "id": "18066176231801434",
+   "quando": "2026-12-17T16:36:38+0000",
+   "legenda": "São Cristóvão do Sul (SC): a cidade que nasceu de um cruzamento de tropeiros #CatarinenseNoMapa #SaoCristovaoDoSul #Sant",
+   "link": "https://www.instagram.com/reel/DhDnvOPqHmg/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18513361018100995",
+   "quando": "2026-12-17T15:16:23+0000",
+   "legenda": "Como funciona o Porto de Itajaí? #CatarinenseNoMapa #Itajaí #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DhDelYWRp84/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17925071790495462",
    "quando": "2026-12-17T13:06:34+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhDPuWMypx_/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18904542200614371",
@@ -378,27 +396,25 @@
    "tipo": "REELS",
    "curtidas": 17,
    "comentarios": 0
-  },
-  {
-   "id": "18006271218031584",
-   "quando": "2026-12-12T11:45:02+0000",
-   "legenda": "Antes da fama: o que o Flakes Power fazia em Joinville #CatarinenseNoMapa #Joinville",
-   "link": "https://www.instagram.com/reel/Dg2ObAMhGmx/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18388955314233557",
-   "quando": "2026-12-12T11:12:17+0000",
-   "legenda": "3 mitos sobre o Flakes Power, o youtuber de Joinville #CatarinenseNoMapa #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg2KqgPyRAY/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "São Cristóvão do Sul (SC): a cidade que nasceu de um cruzamento de tropeiros #Shorts",
+   "quando": "2026-12-17T16:34:16Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/iibVsNhcQls"
+  },
+  {
+   "titulo": "Como funciona o Porto de Itajaí? #Shorts",
+   "quando": "2026-12-17T15:13:27Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/WfM7U8ymvEk"
+  },
   {
    "titulo": "Como a Embraco faz o frio da geladeira? #Shorts",
    "quando": "2026-12-17T13:03:47Z",
@@ -418,15 +434,15 @@
   {
    "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #Shorts",
    "quando": "2026-12-17T09:35:51Z",
-   "views": 26,
-   "curtidas": 1,
+   "views": 36,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/gVV7aTlpbUg"
   },
   {
    "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #Shorts",
    "quando": "2026-12-17T03:52:28Z",
-   "views": 34,
+   "views": 41,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WMpD7EjLdVA"
@@ -434,7 +450,7 @@
   {
    "titulo": "Rancho Queimado: a Capital Catarinense do Morango #Shorts",
    "quando": "2026-12-17T02:00:41Z",
-   "views": 38,
+   "views": 46,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hkhSVdaDnEM"
@@ -450,7 +466,7 @@
   {
    "titulo": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #Shorts",
    "quando": "2026-12-16T23:13:20Z",
-   "views": 156,
+   "views": 161,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NtpMuUO21_A"
@@ -458,7 +474,7 @@
   {
    "titulo": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #Shorts",
    "quando": "2026-12-16T21:51:41Z",
-   "views": 14,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TimArTNDnxk"
@@ -466,7 +482,7 @@
   {
    "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #Shorts",
    "quando": "2026-12-16T20:22:25Z",
-   "views": 59,
+   "views": 62,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TaUqrtr7h5o"
@@ -474,7 +490,7 @@
   {
    "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #Shorts",
    "quando": "2026-12-16T18:30:29Z",
-   "views": 56,
+   "views": 58,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BfwRtLGefyk"
@@ -482,7 +498,7 @@
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
    "quando": "2026-12-16T16:38:14Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/55QOKuNKeVI"
@@ -490,7 +506,7 @@
   {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #Shorts",
    "quando": "2026-12-16T15:04:42Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PDhh_A31N2c"
@@ -498,7 +514,7 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
    "quando": "2026-12-16T13:08:27Z",
-   "views": 39,
+   "views": 40,
    "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/b4fYdTprmqM"
@@ -506,7 +522,7 @@
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
    "quando": "2026-12-16T11:20:54Z",
-   "views": 202,
+   "views": 203,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/zbX1lSpv27A"
@@ -522,7 +538,7 @@
   {
    "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
    "quando": "2026-12-15T11:18:29Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sgmIe0wkT7E"
@@ -702,43 +718,41 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TGsgf_E4aeI"
-  },
-  {
-   "titulo": "Como o pinhão chega à mesa em SC? #Shorts",
-   "quando": "2026-12-12T08:23:56Z",
-   "views": 12,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/EwgjZLo2zKY"
-  },
-  {
-   "titulo": "Mito ou verdade: pinhão dá em qualquer pinheiro? #Shorts",
-   "quando": "2026-12-12T08:07:08Z",
-   "views": 17,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/qcxQPpGhyrU"
   }
  ],
  "facebook": [
   {
+   "titulo": "São Cristóvão do Sul (SC): a cidade que nasceu de um cruzamento de tropeiros #CatarinenseNoMapa #SaoCristovaoDoSul #Sant",
+   "quando": "2026-12-17T16:36:46+0000",
+   "views": 0,
+   "segundos": 98,
+   "link": "https://www.facebook.com/reel/1163538693317179/"
+  },
+  {
+   "titulo": "Como funciona o Porto de Itajaí? #CatarinenseNoMapa #Itajaí #SantaCatarina",
+   "quando": "2026-12-17T15:16:30+0000",
+   "views": 20,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1741716584003511/"
+  },
+  {
    "titulo": "Como a Embraco faz o frio da geladeira? #CatarinenseNoMapa #Embraco #Joinville",
    "quando": "2026-12-17T13:06:40+0000",
-   "views": 12,
+   "views": 13,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1043380754760271/"
   },
   {
    "titulo": "Porto Belo: a Capital Catarinense dos Transatlânticos #catarinensenomapa #santacatarina #portobelo",
    "quando": "2026-12-17T11:20:14+0000",
-   "views": 106,
+   "views": 112,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1748431673516088/"
   },
   {
    "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #catarinensenomapa #santacatarina #governadorcel",
    "quando": "2026-12-17T09:38:22+0000",
-   "views": 218,
+   "views": 221,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/2405397293605720/"
   },
@@ -822,7 +836,7 @@
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #catarinensenomapa #santacatarina #pomerode",
    "quando": "2026-12-16T09:35:17+0000",
-   "views": 219,
+   "views": 220,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1815827302802200/"
   },
@@ -986,20 +1000,6 @@
    "views": 1,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1677449640431963/"
-  },
-  {
-   "titulo": "Antes da fama: o que o Flakes Power fazia em Joinville #CatarinenseNoMapa #Joinville",
-   "quando": "2026-12-12T11:45:07+0000",
-   "views": 0,
-   "segundos": 98,
-   "link": "https://www.facebook.com/reel/29734643689498618/"
-  },
-  {
-   "titulo": "3 mitos sobre o Flakes Power, o youtuber de Joinville #CatarinenseNoMapa #SantaCatarina",
-   "quando": "2026-12-12T11:12:23+0000",
-   "views": 0,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/2566258523783931/"
   }
  ],
  "pagina": {
@@ -1009,7 +1009,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13633,
-  "media_count": 187
+  "followers_count": 13634,
+  "media_count": 189
  }
 }
