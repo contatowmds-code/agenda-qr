@@ -769,7 +769,10 @@
   "sha256": "60ca58b545b5354752225599589df89a11e4c73bbdbbaf3e986e95f517499bc6",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-pampulha-a.mp4",
   "gh_asset": 895631983,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "oUI2AEXNMQk"
+  }
  },
  {
   "id": "mapa-sp construtor-imigrantes-a Como a Imigrantes desce a Se",
