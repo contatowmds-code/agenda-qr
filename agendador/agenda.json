@@ -998,7 +998,10 @@
   "sha256": "5afc42b6257147fd41ad4213f97aa138df3c306d6daae131aa744e51062fe0a1",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-trem-a.mp4",
   "gh_asset": 896079470,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "etOuhCTVwRA"
+  }
  },
  {
   "id": "mapa-mg construtor-inhotim-a Como nasceu Inhotim, em Brumadi",
