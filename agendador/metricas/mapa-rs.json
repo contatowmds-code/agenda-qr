@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T11:09:03+00:00",
+ "conferido": "2026-12-17T14:18:07+00:00",
  "reels": [
+  {
+   "id": "18086894438549572",
+   "quando": "2026-12-17T13:15:26+0000",
+   "legenda": "Como o carvão de Candiota vira luz? #GauchoNoMapa #Candiota #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DhDQsqVuEYv/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18152866930588624",
    "quando": "2026-12-15T06:54:33+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 32,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Pasei muito neste viaduto",
     "Flores da Cunha"
@@ -363,23 +372,17 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18118890911171382",
-   "quando": "2026-12-11T18:01:10+0000",
-   "legenda": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de gado #GaúchoNoMapa #Garruchos #R",
-   "link": "https://www.instagram.com/reel/Dg0UoypOE9u/",
-   "tipo": "REELS",
-   "curtidas": 36,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Cacapava do sul @miguelbluiz"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como o carvão de Candiota vira luz? #Shorts",
+   "quando": "2026-12-17T13:13:07Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qvJPX5hLdic"
+  },
   {
    "titulo": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #Shorts",
    "quando": "2026-12-15T03:49:22Z",
@@ -691,17 +694,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/UQGdUCHDvjc"
-  },
-  {
-   "titulo": "Herval (RS): a cidade com mais de 147 toneladas de lã e nome que vem da erva-mate #Shorts",
-   "quando": "2026-12-11T17:24:07Z",
-   "views": 26,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Ja34iDlISDI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como o carvão de Candiota vira luz? #GauchoNoMapa #Candiota #RioGrandeDoSul",
+   "quando": "2026-12-17T13:15:18+0000",
+   "views": 0,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/2276489646246632/"
+  },
   {
    "titulo": "A ponte de Vespasiano Corrêa #vespasianocorrea #ponte #gauchonomapa",
    "quando": "2026-12-15T06:54:36+0000",
@@ -957,7 +959,7 @@
   {
    "titulo": "Progresso (RS): a cidade que já foi Gramado São Francisco e tem 2,5 milhões de galinhas #GaúchoNoMapa #Progresso #RioGra",
    "quando": "2026-12-12T02:02:32+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 125,
    "link": "https://www.facebook.com/reel/1597285752435386/"
   },
@@ -974,13 +976,6 @@
    "views": 0,
    "segundos": 140,
    "link": "https://www.facebook.com/reel/1396261839089864/"
-  },
-  {
-   "titulo": "Garruchos (RS): a cidade com nome de ferramenta de campeiro e mais de 48 mil cabeças de gado #GaúchoNoMapa #Garruchos #R",
-   "quando": "2026-12-11T18:04:35+0000",
-   "views": 2,
-   "segundos": 134,
-   "link": "https://www.facebook.com/reel/2259946964872710/"
   }
  ],
  "pagina": {
@@ -990,7 +985,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 1983,
-  "media_count": 140
+  "followers_count": 1985,
+  "media_count": 142
  }
 }

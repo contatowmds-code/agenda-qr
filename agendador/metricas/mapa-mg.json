@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T11:09:03+00:00",
+ "conferido": "2026-12-17T14:18:07+00:00",
  "reels": [
+  {
+   "id": "18014994668775856",
+   "quando": "2026-12-17T13:10:54+0000",
+   "legenda": "Como nasceu a Pampulha de Niemeyer? #MineiroNoMapa #Pampulha #BeloHorizonte",
+   "link": "https://www.instagram.com/reel/DhDQN0QT6JN/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18121602203030055",
    "quando": "2026-12-15T21:29:13+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg-_j6kywbD/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18137661274809612",
@@ -44,7 +53,7 @@
    "legenda": "Como a Maria Fumaça de Minas anda? #MineiroNoMapa #MariaFumaça #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg5VeR4TGJB/",
    "tipo": "REELS",
-   "curtidas": 33,
+   "curtidas": 34,
    "comentarios": 0
   },
   {
@@ -194,7 +203,7 @@
    "legenda": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #MineiroNoMapa #LagoaSanta #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg2YJGMoGNw/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -412,18 +421,17 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17938272933411787",
-   "quando": "2026-12-11T09:51:47+0000",
-   "legenda": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Lagamar #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/DgzcnMcK9Xl/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como nasceu a Pampulha de Niemeyer? #Shorts",
+   "quando": "2026-12-17T13:09:07Z",
+   "views": 5,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/oUI2AEXNMQk"
+  },
   {
    "titulo": "Como a árvore vira móvel em Ubá? #Shorts",
    "quando": "2026-12-13T20:33:18Z",
@@ -731,21 +739,20 @@
   {
    "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Shorts",
    "quando": "2026-12-11T09:49:01Z",
-   "views": 184,
+   "views": 185,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/fcf7-u2SvvM"
-  },
-  {
-   "titulo": "Jaboticatubas (MG): a maior parte do Parque da Serra do Cipó #Shorts",
-   "quando": "2026-12-11T00:30:13Z",
-   "views": 389,
-   "curtidas": 9,
-   "comentarios": 4,
-   "link": "https://youtu.be/R-HG45qPeG8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como nasceu a Pampulha de Niemeyer? #MineiroNoMapa #Pampulha #BeloHorizonte",
+   "quando": "2026-12-17T13:11:01+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1632811198157499/"
+  },
   {
    "titulo": "As minas de MARIANA #mariana #ᴍɪɴᴀsɢᴇʀᴀɪs #mineironomapa",
    "quando": "2026-12-15T21:29:15+0000",
@@ -1018,13 +1025,6 @@
    "views": 2,
    "segundos": 154,
    "link": "https://www.facebook.com/reel/1713329620128148/"
-  },
-  {
-   "titulo": "Lagamar (MG): a cidade com nome de mar no meio do sertão #Lagamar #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-11T09:51:56+0000",
-   "views": 17,
-   "segundos": 144,
-   "link": "https://www.facebook.com/reel/1497973549099745/"
   }
  ],
  "pagina": {
@@ -1034,7 +1034,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3078,
-  "media_count": 117
+  "followers_count": 3076,
+  "media_count": 118
  }
 }

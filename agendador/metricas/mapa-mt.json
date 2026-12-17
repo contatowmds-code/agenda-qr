@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T11:09:03+00:00",
+ "conferido": "2026-12-17T14:18:07+00:00",
  "reels": [
+  {
+   "id": "18027291404948555",
+   "quando": "2026-12-17T13:39:43+0000",
+   "legenda": "Como o tuiuiú constrói o ninho gigante do Pantanal? #MatoGrossoNoMapa #Tuiuiú #Pantanal",
+   "link": "https://www.instagram.com/reel/DhDTgjRODxL/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17995882535860452",
    "quando": "2026-12-15T21:41:00+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 6,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Alto Garças-MT",
     "Curvelândia MT",
@@ -101,7 +110,7 @@
    "legenda": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
    "link": "https://www.instagram.com/reel/Dg3q7Hpqthz/",
    "tipo": "REELS",
-   "curtidas": 570,
+   "curtidas": 572,
    "comentarios": 21,
    "comentarios_top": [
     "Aqui é muito feio em Diamantino ,tem buracos ,mas a arquitetura da igreja e outras coisas são bonitas ,sou morador de  Diamantino",
@@ -336,7 +345,7 @@
    "legenda": "Aripuanã (MT): a cidade da água de pedra #MatoGrossoNoMapa #Aripuanã #MatoGrosso",
    "link": "https://www.instagram.com/reel/Dg1MX1ro90i/",
    "tipo": "REELS",
-   "curtidas": 90,
+   "curtidas": 91,
    "comentarios": 14,
    "comentarios_top": [
     "Você já fez de Alta Floresta MT?",
@@ -495,30 +504,17 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18134840383829010",
-   "quando": "2026-12-10T23:46:26+0000",
-   "legenda": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgyXWvJBcuV/",
-   "tipo": "REELS",
-   "curtidas": 9,
-   "comentarios": 8,
-   "comentarios_top": [
-    "Comodoro",
-    "Indiavai",
-    "Indiavai",
-    "Indiavai",
-    "India",
-    "Indiavai",
-    "Comodoro MT pode ir pfv",
-    "E Cotriguaçu, moço???"
-   ],
-   "comentarios_lidos": 8,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #Shorts",
+   "quando": "2026-12-17T13:42:04Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/RtPoo7hmJC4"
+  },
   {
    "titulo": "Como o boi do Mato Grosso vira carne? #Shorts",
    "quando": "2026-12-13T17:04:24Z",
@@ -830,17 +826,16 @@
    "curtidas": 31,
    "comentarios": 4,
    "link": "https://youtu.be/StPnRdMyIl4"
-  },
-  {
-   "titulo": "Nova Marilândia (MT): nasceu atrás de diamante e hoje tem 119 mil bois #Shorts",
-   "quando": "2026-12-10T18:42:52Z",
-   "views": 164,
-   "curtidas": 6,
-   "comentarios": 0,
-   "link": "https://youtu.be/GY4yLXj3z0A"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #MatoGrossoNoMapa #Tuiuiú #Pantanal",
+   "quando": "2026-12-17T13:39:49+0000",
+   "views": 29,
+   "segundos": 67,
+   "link": "https://www.facebook.com/reel/2075763793110533/"
+  },
   {
    "titulo": "A cidade que desafiou o Pantanal: Poconé #pocone #MatoGrossoNoMapa",
    "quando": "2026-12-15T21:41:02+0000",
@@ -879,7 +874,7 @@
   {
    "titulo": "Bom Futuro: 4 mitos e 4 verdades sobre a gigante do agro #MatoGrossoNoMapa #BomFuturo #Agro",
    "quando": "2026-12-13T09:54:02+0000",
-   "views": 34,
+   "views": 35,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1138365095703256/"
   },
@@ -1082,14 +1077,14 @@
   {
    "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #MatoGrossoNoMapa #AltoParaguai #MatoGrosso",
    "quando": "2026-12-11T17:12:47+0000",
-   "views": 742,
+   "views": 743,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1885439882487261/"
   },
   {
    "titulo": "Cuiabá (MT): a capital que nasceu de ouro e de uma batalha perdida #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "quando": "2026-12-11T14:57:46+0000",
-   "views": 964,
+   "views": 965,
    "segundos": 153,
    "link": "https://www.facebook.com/reel/1186177527608313/"
   },
@@ -1113,13 +1108,6 @@
    "views": 99,
    "segundos": 160,
    "link": "https://www.facebook.com/reel/1902213954332379/"
-  },
-  {
-   "titulo": "Nova Guarita (MT): nasceu em 1978 com gente do Sul e ouro #MatoGrossoNoMapa #NovaGuarita #MatoGrosso",
-   "quando": "2026-12-11T00:22:39+0000",
-   "views": 938,
-   "segundos": 144,
-   "link": "https://www.facebook.com/reel/1070509888781496/"
   }
  ],
  "pagina": {
@@ -1129,7 +1117,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3300,
-  "media_count": 110
+  "followers_count": 3297,
+  "media_count": 111
  }
 }

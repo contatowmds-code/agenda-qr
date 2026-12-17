@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-17T11:09:03+00:00",
+ "conferido": "2026-12-17T14:18:07+00:00",
  "reels": [
+  {
+   "id": "17925071790495462",
+   "quando": "2026-12-17T13:06:34+0000",
+   "legenda": "Como a Embraco faz o frio da geladeira? #CatarinenseNoMapa #Embraco #Joinville",
+   "link": "https://www.instagram.com/reel/DhDPuWMypx_/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18904542200614371",
+   "quando": "2026-12-17T11:20:08+0000",
+   "legenda": "Porto Belo: a Capital Catarinense dos Transatlânticos #catarinensenomapa #santacatarina #portobelo",
+   "link": "https://www.instagram.com/reel/DhDDiLdx8IT/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18106626035542877",
    "quando": "2026-12-17T09:38:16+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhC336ysuKA/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18081962030440982",
@@ -378,37 +396,30 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "18131165701817888",
-   "quando": "2026-12-12T10:51:53+0000",
-   "legenda": "Por que a cebola de Ituporanga mora em Santa Catarina? #CatarinenseNoMapa #Cebola #Ituporanga",
-   "link": "https://www.instagram.com/reel/Dg2IVyKo4pl/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18107231726544899",
-   "quando": "2026-12-12T10:34:50+0000",
-   "legenda": "Como a Portobello faz piso? #CatarinenseNoMapa #Portobello #Tijucas",
-   "link": "https://www.instagram.com/reel/Dg2GYIWhi8O/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "FAZ DE FLOR DO SERTAOOOOOO"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #Shorts",
-   "quando": "2026-12-17T09:35:51Z",
+   "titulo": "Como a Embraco faz o frio da geladeira? #Shorts",
+   "quando": "2026-12-17T13:03:47Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/7oJ_wCw4lJQ"
+  },
+  {
+   "titulo": "Porto Belo: a Capital Catarinense dos Transatlânticos #Shorts",
+   "quando": "2026-12-17T11:18:01Z",
+   "views": 44,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/1wk-HIJePn8"
+  },
+  {
+   "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #Shorts",
+   "quando": "2026-12-17T09:35:51Z",
+   "views": 26,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gVV7aTlpbUg"
   },
@@ -431,7 +442,7 @@
   {
    "titulo": "Alfredo Wagner: Soldados de Sebold e Gruta do Poço Certo #Shorts",
    "quando": "2026-12-17T00:28:27Z",
-   "views": 14,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YdCyh-bwP0w"
@@ -479,7 +490,7 @@
   {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #Shorts",
    "quando": "2026-12-16T15:04:42Z",
-   "views": 26,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PDhh_A31N2c"
@@ -707,29 +718,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qcxQPpGhyrU"
-  },
-  {
-   "titulo": "Como nasce o pinhão? A semente da araucária #Shorts",
-   "quando": "2026-12-12T06:45:36Z",
-   "views": 28,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/6d_LUusHH2Y"
-  },
-  {
-   "titulo": "Como se pesca tainha em SC? #Shorts",
-   "quando": "2026-12-12T05:09:55Z",
-   "views": 26,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/2bdwHsvaWmA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a Embraco faz o frio da geladeira? #CatarinenseNoMapa #Embraco #Joinville",
+   "quando": "2026-12-17T13:06:40+0000",
+   "views": 12,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/1043380754760271/"
+  },
+  {
+   "titulo": "Porto Belo: a Capital Catarinense dos Transatlânticos #catarinensenomapa #santacatarina #portobelo",
+   "quando": "2026-12-17T11:20:14+0000",
+   "views": 106,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/1748431673516088/"
+  },
+  {
    "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #catarinensenomapa #santacatarina #governadorcel",
    "quando": "2026-12-17T09:38:22+0000",
-   "views": 213,
+   "views": 218,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/2405397293605720/"
   },
@@ -806,7 +815,7 @@
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
    "quando": "2026-12-16T11:23:11+0000",
-   "views": 185,
+   "views": 186,
    "segundos": 90,
    "link": "https://www.facebook.com/reel/1524748466200086/"
   },
@@ -991,20 +1000,6 @@
    "views": 0,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/2566258523783931/"
-  },
-  {
-   "titulo": "Por que a cebola de Ituporanga mora em Santa Catarina? #CatarinenseNoMapa #Cebola #Ituporanga",
-   "quando": "2026-12-12T10:51:58+0000",
-   "views": 2,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/1841368323762766/"
-  },
-  {
-   "titulo": "Como a Portobello faz piso? #CatarinenseNoMapa #Portobello #Tijucas",
-   "quando": "2026-12-12T10:34:56+0000",
-   "views": 104,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1493958816230421/"
   }
  ],
  "pagina": {
@@ -1014,7 +1009,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13632,
-  "media_count": 185
+  "followers_count": 13633,
+  "media_count": 187
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T11:09:03+00:00",
+ "conferido": "2026-12-17T14:18:07+00:00",
  "reels": [
+  {
+   "id": "18113532038625106",
+   "quando": "2026-12-17T13:36:11+0000",
+   "legenda": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
+   "link": "https://www.instagram.com/reel/DhDTHl1B9oD/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17988154250903862",
    "quando": "2026-12-13T19:25:20+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg5n4oaMobx/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18198155998403288",
@@ -388,23 +397,17 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17877014676646168",
-   "quando": "2026-12-05T00:43:42+0000",
-   "legenda": "Sinop, a cidade que nasceu de uma sigla e faz o maior etanol de milho do mundo #BrasilNoMapa #Sinop #MatoGrosso",
-   "link": "https://www.instagram.com/reel/DgjBLGJybXZ/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Mapa"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 1
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como nascem as lagoas dos Lençóis Maranhenses? #Shorts",
+   "quando": "2026-12-17T13:34:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Pu2Avon4oJ8"
+  },
   {
    "titulo": "Como nasce um desfile de carnaval? #Shorts",
    "quando": "2026-12-14T08:15:25Z",
@@ -716,17 +719,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/G2bLSe3_L-8"
-  },
-  {
-   "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #Shorts",
-   "quando": "2026-12-05T13:50:00Z",
-   "views": 39,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/dnGP1rDdgRU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
+   "quando": "2026-12-17T13:53:53+0000",
+   "views": 0,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/2150117958945210/"
+  },
   {
    "titulo": "Como nasce um desfile de carnaval? #BrasilNoMapa #Carnaval #Rio",
    "quando": "2026-12-13T19:27:02+0000",
@@ -999,13 +1001,6 @@
    "views": 0,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2594444487723168/"
-  },
-  {
-   "titulo": "Santa Rosa do Purus, a cidade gigante do Acre com menos gente do estado #BrasilNoMapa #SantaRosaDoPurus #Acre",
-   "quando": "2026-12-04T23:57:25+0000",
-   "views": 1,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1513292340686171/"
   }
  ],
  "pagina": {
@@ -1016,6 +1011,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 99,
-  "media_count": 99
+  "media_count": 100
  }
 }

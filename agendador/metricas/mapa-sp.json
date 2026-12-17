@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T11:09:03+00:00",
+ "conferido": "2026-12-17T14:18:07+00:00",
  "reels": [
+  {
+   "id": "18021486801001240",
+   "quando": "2026-12-17T13:31:37+0000",
+   "legenda": "Como a Imigrantes desce a Serra do Mar? #PaulistaNoMapa #Imigrantes #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhDSlDVhXG2/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18136923655840959",
    "quando": "2026-12-13T19:22:20+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dg5niaKMH98/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18152588740604767",
@@ -381,18 +390,17 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18504077734108775",
-   "quando": "2026-12-11T13:02:03+0000",
-   "legenda": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #PaulistaNoMapa #SãoPaulo #Brasil",
-   "link": "https://www.instagram.com/reel/DgzyZ9avYen/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
+   "quando": "2026-12-17T13:28:31Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NsuoQxbht_w"
+  },
   {
    "titulo": "Ubatuba não é só praia: mais de 80% é parque! #Shorts",
    "quando": "2026-12-14T19:16:32Z",
@@ -696,17 +704,16 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/jegxDxEi01E"
-  },
-  {
-   "titulo": "São José dos Campos (SP): a cidade que já foi aldeia jesuíta e abrigou o maior sanatório d #Shorts",
-   "quando": "2026-12-11T13:31:23Z",
-   "views": 45,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/TSG5Fh9lPzU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Como a Imigrantes desce a Serra do Mar? #PaulistaNoMapa #Imigrantes #SãoPaulo",
+   "quando": "2026-12-17T13:53:20+0000",
+   "views": 0,
+   "segundos": 67,
+   "link": "https://www.facebook.com/reel/2588152751667371/"
+  },
   {
    "titulo": "Como um avião decola de Guarulhos? #PaulistaNoMapa #Avião #SãoPaulo",
    "quando": "2026-12-13T19:23:13+0000",
@@ -979,13 +986,6 @@
    "views": 206,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/4199652356995076/"
-  },
-  {
-   "titulo": "São Paulo (SP): a maior cidade do Brasil também planta alface e produz mel #PaulistaNoMapa #SãoPaulo #Brasil",
-   "quando": "2026-12-11T13:21:47+0000",
-   "views": 203,
-   "segundos": 121,
-   "link": "https://www.facebook.com/reel/2367073410800685/"
   }
  ],
  "pagina": {
@@ -996,6 +996,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 190,
-  "media_count": 113
+  "media_count": 114
  }
 }
