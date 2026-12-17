@@ -960,6 +960,9 @@
   "drive_id": "15TcaPPzwLnzqmyACQInZ94aPxrsJIjDy",
   "tamanho": 82936530,
   "ia": true,
-  "sha256": "23df34c3cc9f1115fc6c33d781412f43a4ff26b467501b27bbde2d99f56bb2da"
+  "sha256": "23df34c3cc9f1115fc6c33d781412f43a4ff26b467501b27bbde2d99f56bb2da",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-embraer-a.mp4",
+  "gh_asset": 895835482,
+  "drive_apagado": true
  }
 ]
