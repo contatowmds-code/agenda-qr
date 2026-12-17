@@ -1359,7 +1359,10 @@
   "drive_id": "1v61C1JFMIjwJIp2xzDbZycYXCu3WK6ci",
   "tamanho": 100353788,
   "ia": true,
-  "sha256": "e95db615269a67ed1de6c44f58070837d1d783b41786e704cf28d21b41b7f11c"
+  "sha256": "e95db615269a67ed1de6c44f58070837d1d783b41786e704cf28d21b41b7f11c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-banana-a.mp4",
+  "gh_asset": 896205831,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-fronteira-a Onde três países se encontram",
