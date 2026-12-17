@@ -748,5 +748,22 @@
   "ia": true,
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4213500.mp4",
   "gh_asset": 891736324
+ },
+ {
+  "id": "mapa-sc 7812130101 Como a Embraco faz o frio da geladeira?",
+  "arquivo": "videos/mapa-sc-7812130101.mp4",
+  "legenda": "Como a Embraco faz o frio da geladeira? #CatarinenseNoMapa #Embraco #Joinville",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-17T09:58:00-03:00",
+  "drive_id": "1A0z0bAtSwwvnSvIH8zA4zNN7bBKJFrbA",
+  "tamanho": 113683361,
+  "ia": true,
+  "sha256": "a58a6c2fdc8a73306b6adf3d40fe6b5d71b68a41b7fa4bcfc5a6cc12b4d1ed70"
  }
 ]
