@@ -1228,7 +1228,10 @@
   "drive_id": "1XR6KdJ_CpxHckb48wfr3AcCsi90aXUpZ",
   "tamanho": 127090624,
   "ia": true,
-  "sha256": "62ec47d0618ce6b5be3a23bb4eb07d6083c8c8c2421c5208a7121ea34e55d5f0"
+  "sha256": "62ec47d0618ce6b5be3a23bb4eb07d6083c8c8c2421c5208a7121ea34e55d5f0",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-azeite-a.mp4",
+  "gh_asset": 896206525,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-duna-a Como nascem as dunas da Joaquina, ",
