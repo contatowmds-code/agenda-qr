@@ -1056,7 +1056,10 @@
   "drive_id": "1OF6mGKLk3sMpbd79eGEx072yFBkwl3YQ",
   "tamanho": 117566008,
   "ia": true,
-  "sha256": "7ec6fed231419e3e31a1a2b7d8af0d915668d09d2f1a6ee45d5793fb69454264"
+  "sha256": "7ec6fed231419e3e31a1a2b7d8af0d915668d09d2f1a6ee45d5793fb69454264",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-cristo-a.mp4",
+  "gh_asset": 896032800,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-balao-a Como o balão de ar quente sobe? V",
