@@ -900,7 +900,10 @@
   "drive_id": "18kGWfvHcvYqu1iElaLWsm1FYiyOy_F6f",
   "tamanho": 101178278,
   "ia": true,
-  "sha256": "7dfd055650fe3c1d10cbce6ccdc674699dd4afc19f2b633f36d1e4e69af25995"
+  "sha256": "7dfd055650fe3c1d10cbce6ccdc674699dd4afc19f2b633f36d1e4e69af25995",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-tropeiro-a.mp4",
+  "gh_asset": 895762623,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-carvao-a Como o carvão de Candiota vira l",
