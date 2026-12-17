@@ -847,7 +847,10 @@
   "drive_id": "1k5t9rGOryOErfX2e61fLOw5wzLPgeNiH",
   "tamanho": 80134453,
   "ia": true,
-  "sha256": "bc3906c6cf59758868d907e7c6958d6c75d05c912af7fff480b3ef8a372459bc"
+  "sha256": "bc3906c6cf59758868d907e7c6958d6c75d05c912af7fff480b3ef8a372459bc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-presal-a.mp4",
+  "gh_asset": 895727843,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-vinho-a Como nasce o vinho de altitude em",
