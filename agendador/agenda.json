@@ -864,7 +864,10 @@
   "drive_id": "1O8McNjh-nK9MgFLhd5FCTp1H-S4kHDob",
   "tamanho": 105937807,
   "ia": true,
-  "sha256": "7d0a941962ba146a7c6e43833023375862d7904f2b71b48d5349e40b55a65fef"
+  "sha256": "7d0a941962ba146a7c6e43833023375862d7904f2b71b48d5349e40b55a65fef",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-vinho-a.mp4",
+  "gh_asset": 895727105,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-lencois-a Como nascem as lagoas dos Lençó",
