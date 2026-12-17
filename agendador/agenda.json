@@ -1171,5 +1171,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-charque-a.mp4",
   "gh_asset": 896077111,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp construtor-butantan-a Como o Butantan faz soro contr",
+  "arquivo": "videos/mapa-sp-construtor-butantan-a.mp4",
+  "legenda": "Como o Butantan faz soro contra cobra? #PaulistaNoMapa #Butantan #Soro",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-17T17:26:00-03:00",
+  "drive_id": "1c5TY-mWlT4tA_sgJFmxQvQBImq3fVkru",
+  "tamanho": 93433746,
+  "ia": true,
+  "sha256": "6d11cd3ee8400698e4304902188049218cac283762c029d8785ca13ec9f0e97c"
  }
 ]
