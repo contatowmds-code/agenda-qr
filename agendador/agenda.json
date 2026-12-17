@@ -881,7 +881,10 @@
   "drive_id": "1_0oElmP6VkpnoJT9NQKPTHo596h3FR4h",
   "tamanho": 99026132,
   "ia": true,
-  "sha256": "dd9b99aaf254978fc0f449b854d4d951682d64a41812f48274b56b220f9dc039"
+  "sha256": "dd9b99aaf254978fc0f449b854d4d951682d64a41812f48274b56b220f9dc039",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-lencois-a.mp4",
+  "gh_asset": 895726523,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-tuiuiu-a Como o tuiuiú constrói o ninho g",
