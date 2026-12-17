@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-17T08:40:34+00:00",
+ "conferido": "2026-12-17T11:09:03+00:00",
  "reels": [
+  {
+   "id": "18106626035542877",
+   "quando": "2026-12-17T09:38:16+0000",
+   "legenda": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #catarinensenomapa #santacatarina #governadorcel",
+   "link": "https://www.instagram.com/reel/DhC336ysuKA/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18081962030440982",
    "quando": "2026-12-17T03:55:37+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz Fraiburgo"
    ],
@@ -392,29 +401,21 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18134592916884687",
-   "quando": "2026-12-12T10:11:35+0000",
-   "legenda": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #CatarinenseNoMapa #Joinville",
-   "link": "https://www.instagram.com/reel/Dg2Dt8cgZON/",
-   "tipo": "REELS",
-   "curtidas": 87,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Eu tbm",
-    "E o @xhakinha",
-    "Dessa eu já sabia👏❤️"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #Shorts",
+   "quando": "2026-12-17T09:35:51Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gVV7aTlpbUg"
+  },
+  {
    "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #Shorts",
    "quando": "2026-12-17T03:52:28Z",
-   "views": 22,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WMpD7EjLdVA"
@@ -438,7 +439,7 @@
   {
    "titulo": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #Shorts",
    "quando": "2026-12-16T23:13:20Z",
-   "views": 155,
+   "views": 156,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NtpMuUO21_A"
@@ -722,17 +723,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2bdwHsvaWmA"
-  },
-  {
-   "titulo": "Do projeto ao porto: 5 passos de um motor #Shorts",
-   "quando": "2026-12-12T04:33:36Z",
-   "views": 15,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/lih43_8MJps"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #catarinensenomapa #santacatarina #governadorcel",
+   "quando": "2026-12-17T09:38:22+0000",
+   "views": 213,
+   "segundos": 76,
+   "link": "https://www.facebook.com/reel/2405397293605720/"
+  },
   {
    "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #catarinensenomapa #santacatarina #santoamaro",
    "quando": "2026-12-17T03:55:44+0000",
@@ -785,7 +785,7 @@
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
    "quando": "2026-12-16T16:40:40+0000",
-   "views": 203,
+   "views": 204,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1028321746408236/"
   },
@@ -1005,13 +1005,6 @@
    "views": 104,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1493958816230421/"
-  },
-  {
-   "titulo": "Joinville: o youtuber Flakes Power é daqui e você nem sabia #CatarinenseNoMapa #Joinville",
-   "quando": "2026-12-12T10:11:41+0000",
-   "views": 87,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/2912029142513826/"
   }
  ],
  "pagina": {
@@ -1022,6 +1015,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13632,
-  "media_count": 184
+  "media_count": 185
  }
 }
