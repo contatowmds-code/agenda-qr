@@ -951,7 +951,10 @@
   "drive_id": "1hxMsEBgogAt9uPzN3N0VGfV0g7w_kql8",
   "tamanho": 107244908,
   "ia": true,
-  "sha256": "c12b817efd9d9e93d5c7719120ad43e765177140eb3fb86dd05fa308b3ea3a2a"
+  "sha256": "c12b817efd9d9e93d5c7719120ad43e765177140eb3fb86dd05fa308b3ea3a2a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-furnas-a.mp4",
+  "gh_asset": 896119250,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-trem-a Como o trem desce a Serra do Mar?",
