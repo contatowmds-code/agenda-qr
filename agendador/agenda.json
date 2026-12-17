@@ -964,5 +964,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-embraer-a.mp4",
   "gh_asset": 895835482,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs construtor-hortensia-a Por que a hortênsia fica azul",
+  "arquivo": "videos/mapa-rs-construtor-hortensia-a.mp4",
+  "legenda": "Por que a hortênsia fica azul ou rosa? #GauchoNoMapa #Hortênsia #Gramado",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-17T12:08:00-03:00",
+  "drive_id": "1FAHO9hZ5WfTX8cRJo6xSecu6ofxfEoJT",
+  "tamanho": 111143647,
+  "ia": true,
+  "sha256": "76e4c0e7d7a1e6d265d845154111e3e053de129526913d693c49a909685e8912"
  }
 ]
