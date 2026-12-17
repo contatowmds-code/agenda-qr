@@ -1302,7 +1302,10 @@
   "drive_id": "1fy7knsVJqbR27CDms442BzesfS2NmT2R",
   "tamanho": 116248118,
   "ia": true,
-  "sha256": "9506380b8e163b08a1ca6e95473887c0da8a475d65a2a625bc8acf3b8194152c"
+  "sha256": "9506380b8e163b08a1ca6e95473887c0da8a475d65a2a625bc8acf3b8194152c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-carajas-a.mp4",
+  "gh_asset": 896166428,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-chuva-bacias-a Para onde vai a chuva de M",
