@@ -1208,7 +1208,10 @@
   "drive_id": "1c5TY-mWlT4tA_sgJFmxQvQBImq3fVkru",
   "tamanho": 93433746,
   "ia": true,
-  "sha256": "6d11cd3ee8400698e4304902188049218cac283762c029d8785ca13ec9f0e97c"
+  "sha256": "6d11cd3ee8400698e4304902188049218cac283762c029d8785ca13ec9f0e97c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-butantan-a.mp4",
+  "gh_asset": 896163805,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-azeite-a Como a azeitona vira azeite no p",
