@@ -1122,7 +1122,10 @@
   "drive_id": "1GIdV32ZHKxPYxgG4kzr1yk84rtyPsJcY",
   "tamanho": 111889203,
   "ia": true,
-  "sha256": "6d2f7811ddd7f4dd56e1c13440add1224293e4997bb5d200be45d404a42c1bf9"
+  "sha256": "6d2f7811ddd7f4dd56e1c13440add1224293e4997bb5d200be45d404a42c1bf9",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-oeste-a.mp4",
+  "gh_asset": 896118059,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-vilavelha-a Como o vento esculpiu Vila Ve",
