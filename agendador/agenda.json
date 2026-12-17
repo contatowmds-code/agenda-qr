@@ -1499,7 +1499,10 @@
   "drive_id": "1cqYgrsn2vfhZ1c6c4cbAsYairf4niLyl",
   "tamanho": 100758086,
   "ia": true,
-  "sha256": "39311559db7b00ee61dc26565f8e23578f6df8a274ed99ad06dc0b808634cbec"
+  "sha256": "39311559db7b00ee61dc26565f8e23578f6df8a274ed99ad06dc0b808634cbec",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-fervedouro-a.mp4",
+  "gh_asset": 896308118,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-onca-pintada-a Como a onça-pintada caça n",
