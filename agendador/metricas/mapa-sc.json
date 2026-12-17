@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-17T03:00:40+00:00",
+ "conferido": "2026-12-17T05:34:52+00:00",
  "reels": [
+  {
+   "id": "18081962030440982",
+   "quando": "2026-12-17T03:55:37+0000",
+   "legenda": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #catarinensenomapa #santacatarina #santoamaro",
+   "link": "https://www.instagram.com/reel/DhCQqdYSNsW/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz Fraiburgo"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18134806096918270",
    "quando": "2026-12-17T02:02:57+0000",
    "legenda": "Rancho Queimado: a Capital Catarinense do Morango #catarinensenomapa #santacatarina #ranchoqueimado",
    "link": "https://www.instagram.com/reel/DhCDy-qPXLQ/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18364492876223135",
@@ -394,18 +408,17 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18143574208621256",
-   "quando": "2026-12-12T09:37:44+0000",
-   "legenda": "Como se faz queijo serrano em SC? #CatarinenseNoMapa #QueijoSerrano #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1_2AJTUw2/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #Shorts",
+   "quando": "2026-12-17T03:52:28Z",
+   "views": 22,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/WMpD7EjLdVA"
+  },
   {
    "titulo": "Rancho Queimado: a Capital Catarinense do Morango #Shorts",
    "quando": "2026-12-17T02:00:41Z",
@@ -417,7 +430,7 @@
   {
    "titulo": "Alfredo Wagner: Soldados de Sebold e Gruta do Poço Certo #Shorts",
    "quando": "2026-12-17T00:28:27Z",
-   "views": 7,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YdCyh-bwP0w"
@@ -433,7 +446,7 @@
   {
    "titulo": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #Shorts",
    "quando": "2026-12-16T21:51:41Z",
-   "views": 4,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TimArTNDnxk"
@@ -441,7 +454,7 @@
   {
    "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #Shorts",
    "quando": "2026-12-16T20:22:25Z",
-   "views": 35,
+   "views": 59,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TaUqrtr7h5o"
@@ -449,7 +462,7 @@
   {
    "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #Shorts",
    "quando": "2026-12-16T18:30:29Z",
-   "views": 34,
+   "views": 55,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BfwRtLGefyk"
@@ -457,7 +470,7 @@
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
    "quando": "2026-12-16T16:38:14Z",
-   "views": 40,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/55QOKuNKeVI"
@@ -465,7 +478,7 @@
   {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #Shorts",
    "quando": "2026-12-16T15:04:42Z",
-   "views": 21,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PDhh_A31N2c"
@@ -473,7 +486,7 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
    "quando": "2026-12-16T13:08:27Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/b4fYdTprmqM"
@@ -481,7 +494,7 @@
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
    "quando": "2026-12-16T11:20:54Z",
-   "views": 199,
+   "views": 201,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/zbX1lSpv27A"
@@ -489,7 +502,7 @@
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #Shorts",
    "quando": "2026-12-16T09:32:12Z",
-   "views": 242,
+   "views": 243,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WZr-qCNiP6E"
@@ -497,7 +510,7 @@
   {
    "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
    "quando": "2026-12-15T11:18:29Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sgmIe0wkT7E"
@@ -505,7 +518,7 @@
   {
    "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #Shorts",
    "quando": "2026-12-15T09:36:03Z",
-   "views": 208,
+   "views": 212,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RWuj9sB1Yw4"
@@ -513,7 +526,7 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 684,
+   "views": 692,
    "curtidas": 17,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
@@ -521,7 +534,7 @@
   {
    "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #Shorts",
    "quando": "2026-12-15T03:53:55Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/QNjmNNnhths"
@@ -529,7 +542,7 @@
   {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #Shorts",
    "quando": "2026-12-15T01:51:58Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VBxgcZNIJy8"
@@ -537,7 +550,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 428,
+   "views": 430,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -545,7 +558,7 @@
   {
    "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
    "quando": "2026-12-13T08:33:54Z",
-   "views": 109,
+   "views": 112,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/T7VVMTwCwEM"
@@ -553,7 +566,7 @@
   {
    "titulo": "Tupy: 5 mitos e verdades sobre o bloco de motor #Shorts",
    "quando": "2026-12-13T08:31:19Z",
-   "views": 98,
+   "views": 99,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q7YeFwWdwGg"
@@ -561,7 +574,7 @@
   {
    "titulo": "Como a Tupy faz um bloco de motor? #Shorts",
    "quando": "2026-12-13T08:27:24Z",
-   "views": 216,
+   "views": 217,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hr0cFiE5xH8"
@@ -569,7 +582,7 @@
   {
    "titulo": "Como funciona a usina de Itá, em SC? #Shorts",
    "quando": "2026-12-12T18:39:24Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pg-HJ_bhV18"
@@ -577,7 +590,7 @@
   {
    "titulo": "3 segredos do pinhão que ninguém te conta #Shorts",
    "quando": "2026-12-12T16:38:24Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/W9TAUdeiJ9w"
@@ -585,7 +598,7 @@
   {
    "titulo": "3 segredos da Portobello #Shorts",
    "quando": "2026-12-12T15:10:18Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/44ig88Rg6G4"
@@ -593,7 +606,7 @@
   {
    "titulo": "Portobello: mito ou verdade? #Shorts",
    "quando": "2026-12-12T13:03:46Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qvI9lgdQXk8"
@@ -609,7 +622,7 @@
   {
    "titulo": "Antes da fama: o que o Flakes Power fazia em Joinville #Shorts",
    "quando": "2026-12-12T11:42:32Z",
-   "views": 48,
+   "views": 49,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/VXysmapcmG0"
@@ -617,7 +630,7 @@
   {
    "titulo": "3 mitos sobre o Flakes Power, o youtuber de Joinville #Shorts",
    "quando": "2026-12-12T11:13:38Z",
-   "views": 39,
+   "views": 40,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HIAKdYKyz_E"
@@ -625,7 +638,7 @@
   {
    "titulo": "Por que a cebola de Ituporanga mora em Santa Catarina? #Shorts",
    "quando": "2026-12-12T10:49:55Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/wkQr6Hrd3UE"
@@ -633,7 +646,7 @@
   {
    "titulo": "Como a Portobello faz piso? #Shorts",
    "quando": "2026-12-12T10:32:52Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/r8zPqXEmljk"
@@ -717,17 +730,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/lih43_8MJps"
-  },
-  {
-   "titulo": "Como o vento vira energia elétrica? #Shorts",
-   "quando": "2026-12-12T04:18:38Z",
-   "views": 17,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/P0Lwu177Cog"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #catarinensenomapa #santacatarina #santoamaro",
+   "quando": "2026-12-17T03:55:44+0000",
+   "views": 0,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/4653349998245861/"
+  },
   {
    "titulo": "Rancho Queimado: a Capital Catarinense do Morango #catarinensenomapa #santacatarina #ranchoqueimado",
    "quando": "2026-12-17T02:03:05+0000",
@@ -773,7 +785,7 @@
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
    "quando": "2026-12-16T16:40:40+0000",
-   "views": 202,
+   "views": 203,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1028321746408236/"
   },
@@ -794,14 +806,14 @@
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
    "quando": "2026-12-16T11:23:11+0000",
-   "views": 184,
+   "views": 185,
    "segundos": 90,
    "link": "https://www.facebook.com/reel/1524748466200086/"
   },
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #catarinensenomapa #santacatarina #pomerode",
    "quando": "2026-12-16T09:35:17+0000",
-   "views": 214,
+   "views": 219,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1815827302802200/"
   },
@@ -836,7 +848,7 @@
   {
    "titulo": "284 curvas na rocha em Bom Jardim da Serra! #catarinensenomapa #santacatarina #serradoriodorastro",
    "quando": "2026-12-15T23:15:55+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1741151780917782/"
   },
@@ -1000,13 +1012,6 @@
    "views": 87,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/2912029142513826/"
-  },
-  {
-   "titulo": "Como se faz queijo serrano em SC? #CatarinenseNoMapa #QueijoSerrano #SantaCatarina",
-   "quando": "2026-12-12T09:37:50+0000",
-   "views": 140,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/1468466214959311/"
   }
  ],
  "pagina": {
@@ -1016,7 +1021,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13634,
-  "media_count": 183
+  "followers_count": 13633,
+  "media_count": 184
  }
 }
