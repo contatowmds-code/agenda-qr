@@ -750,5 +750,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-7812130101.mp4",
   "gh_asset": 895493159,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc construtor-porto-a Como funciona o Porto de Itajaí?",
+  "arquivo": "videos/mapa-sc-construtor-porto-a.mp4",
+  "legenda": "Como funciona o Porto de Itajaí? #CatarinenseNoMapa #Itajaí #SantaCatarina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-17T12:04:00-03:00",
+  "drive_id": "1tGYz5m7MCn7W_if0rE82lUqTJ41-zihj",
+  "tamanho": 107918250,
+  "ia": true,
+  "sha256": "6663d7d63967ba97bc0cd77e836845c95703b01a59f02f17eb7f2d6f23b877c2"
  }
 ]
