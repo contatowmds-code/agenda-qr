@@ -1532,7 +1532,10 @@
   "drive_id": "1NHeclvekhx9Jx3oyVduLHJlZP_3OPqfc",
   "tamanho": 105043605,
   "ia": true,
-  "sha256": "9bbca415f15bb09e62f8ab56597aa355d65e905e63a4616da79b405770453649"
+  "sha256": "9bbca415f15bb09e62f8ab56597aa355d65e905e63a4616da79b405770453649",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-cerrado-agua-a.mp4",
+  "gh_asset": 896600171,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte construtor-verpeso-a Como o Ver-o-Peso acorda Bel",
