@@ -1629,7 +1629,10 @@
   "drive_id": "1aC2jbr_ibCji07dnVlYbmW27QgKF5ymM",
   "tamanho": 111462248,
   "ia": true,
-  "sha256": "ac119098b955a24e72a31439770ecb7f30bd26f09fd3cc79e3da169439b2cbb3"
+  "sha256": "ac119098b955a24e72a31439770ecb7f30bd26f09fd3cc79e3da169439b2cbb3",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-noronha-a.mp4",
+  "gh_asset": 896646130,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4210506 Maravilha (SC): a cidade que ganhou o nome d",
