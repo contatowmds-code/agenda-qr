@@ -1036,7 +1036,10 @@
   "drive_id": "1Wv0kYkgR7zoKtwyj1-W5Whi28yAGx8ag",
   "tamanho": 120082939,
   "ia": true,
-  "sha256": "c860a7c3470ce3acd37fb5cf2c8f401f094de9ea7b6f693300f61a0859ccf12b"
+  "sha256": "c860a7c3470ce3acd37fb5cf2c8f401f094de9ea7b6f693300f61a0859ccf12b",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-inhotim-a.mp4",
+  "gh_asset": 896031988,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-cristo-a Como o Cristo Redentor ficou de ",
