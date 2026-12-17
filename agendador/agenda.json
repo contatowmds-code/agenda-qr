@@ -1153,7 +1153,10 @@
   "drive_id": "1e8ZzUck6I5TD72GS4iSrnFZBzJSmzfBm",
   "tamanho": 126194921,
   "ia": true,
-  "sha256": "77576928c4d2a96837647fa82e5b504dd0c13d2a6d6484786209a8cd969ff545"
+  "sha256": "77576928c4d2a96837647fa82e5b504dd0c13d2a6d6484786209a8cd969ff545",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-lixo-a.mp4",
+  "gh_asset": 896078703,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs construtor-charque-a Como nasce o charque? As charqu",
