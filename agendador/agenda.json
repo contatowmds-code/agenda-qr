@@ -1251,7 +1251,10 @@
   "drive_id": "1xl6uMaYc7G52bog4QRUSGYAOlYf5HrMZ",
   "tamanho": 110255300,
   "ia": true,
-  "sha256": "3edcf0222663dcb8442ed4cc09268c8055c477d9c4f2b64bd0b881e3b3e19d67"
+  "sha256": "3edcf0222663dcb8442ed4cc09268c8055c477d9c4f2b64bd0b881e3b3e19d67",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-duna-a.mp4",
+  "gh_asset": 896250651,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4201406-v2 Araranguá (SC): do Caminho dos Conventos ",
