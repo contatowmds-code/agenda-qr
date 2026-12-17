@@ -1104,7 +1104,10 @@
   "drive_id": "1xu2KsDeCtR5XeNfOxMzTaC5mTLfUjp0R",
   "tamanho": 104105599,
   "ia": true,
-  "sha256": "97dfa8ab0e20dd4dbb56ac3e1a25db4c2326bb5161b50fc5d5c0ed2f13215a9a"
+  "sha256": "97dfa8ab0e20dd4dbb56ac3e1a25db4c2326bb5161b50fc5d5c0ed2f13215a9a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-soja-milho-a.mp4",
+  "gh_asset": 896030615,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-sirius-a Sirius, em Campinas: como a luz ",
