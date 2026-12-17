@@ -722,7 +722,10 @@
   "sha256": "6663d7d63967ba97bc0cd77e836845c95703b01a59f02f17eb7f2d6f23b877c2",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-porto-a.mp4",
   "gh_asset": 895632698,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "WfM7U8ymvEk"
+  }
  },
  {
   "id": "mapa-mg construtor-pampulha-a Como nasceu a Pampulha de Niem",
