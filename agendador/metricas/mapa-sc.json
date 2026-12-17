@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-16T23:59:24+00:00",
+ "conferido": "2026-12-17T03:00:40+00:00",
  "reels": [
+  {
+   "id": "18134806096918270",
+   "quando": "2026-12-17T02:02:57+0000",
+   "legenda": "Rancho Queimado: a Capital Catarinense do Morango #catarinensenomapa #santacatarina #ranchoqueimado",
+   "link": "https://www.instagram.com/reel/DhCDy-qPXLQ/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18364492876223135",
+   "quando": "2026-12-17T00:30:37+0000",
+   "legenda": "Alfredo Wagner: Soldados de Sebold e Gruta do Poço Certo #catarinensenomapa #santacatarina #alfredowagner",
+   "link": "https://www.instagram.com/reel/DhB5MyWBTFY/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Bom retiro sc"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18140697853741987",
    "quando": "2026-12-16T23:15:49+0000",
@@ -8,8 +32,7 @@
    "link": "https://www.instagram.com/reel/DhBwpXXR-_u/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17887239399629319",
@@ -380,39 +403,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18151701802582436",
-   "quando": "2026-12-12T09:22:27+0000",
-   "legenda": "Como se faz farinha de mandioca em Floripa? #CatarinenseNoMapa #Farinha #SantaCatarina",
-   "link": "https://www.instagram.com/reel/Dg1-EiIqns_/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18159033124543186",
-   "quando": "2026-12-12T08:50:22+0000",
-   "legenda": "Como a cebola chega ao mercado? 4 passos em SC #CatarinenseNoMapa #Cebola #Ituporanga",
-   "link": "https://www.instagram.com/reel/Dg16ax_xChc/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #Shorts",
-   "quando": "2026-12-16T23:13:20Z",
-   "views": 0,
+   "titulo": "Rancho Queimado: a Capital Catarinense do Morango #Shorts",
+   "quando": "2026-12-17T02:00:41Z",
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/hkhSVdaDnEM"
+  },
+  {
+   "titulo": "Alfredo Wagner: Soldados de Sebold e Gruta do Poço Certo #Shorts",
+   "quando": "2026-12-17T00:28:27Z",
+   "views": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/YdCyh-bwP0w"
+  },
+  {
+   "titulo": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #Shorts",
+   "quando": "2026-12-16T23:13:20Z",
+   "views": 132,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/NtpMuUO21_A"
   },
   {
    "titulo": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #Shorts",
    "quando": "2026-12-16T21:51:41Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TimArTNDnxk"
@@ -428,16 +449,16 @@
   {
    "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #Shorts",
    "quando": "2026-12-16T18:30:29Z",
-   "views": 32,
-   "curtidas": 1,
+   "views": 34,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BfwRtLGefyk"
   },
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
    "quando": "2026-12-16T16:38:14Z",
-   "views": 31,
-   "curtidas": 0,
+   "views": 40,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/55QOKuNKeVI"
   },
@@ -460,7 +481,7 @@
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
    "quando": "2026-12-16T11:20:54Z",
-   "views": 196,
+   "views": 199,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/zbX1lSpv27A"
@@ -468,7 +489,7 @@
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #Shorts",
    "quando": "2026-12-16T09:32:12Z",
-   "views": 241,
+   "views": 242,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WZr-qCNiP6E"
@@ -492,8 +513,8 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 683,
-   "curtidas": 16,
+   "views": 684,
+   "curtidas": 17,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
   },
@@ -516,7 +537,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 424,
+   "views": 428,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -704,71 +725,69 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/P0Lwu177Cog"
-  },
-  {
-   "titulo": "Mito ou verdade: a WEG só faz motor? #Shorts",
-   "quando": "2026-12-12T04:13:32Z",
-   "views": 22,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Nf9hJWAELLQ"
-  },
-  {
-   "titulo": "Como a ostra é cultivada em Santa Catarina? #Shorts",
-   "quando": "2026-12-12T03:56:31Z",
-   "views": 242,
-   "curtidas": 10,
-   "comentarios": 0,
-   "link": "https://youtu.be/qmP4ySYl3nY"
   }
  ],
  "facebook": [
   {
+   "titulo": "Rancho Queimado: a Capital Catarinense do Morango #catarinensenomapa #santacatarina #ranchoqueimado",
+   "quando": "2026-12-17T02:03:05+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1847471636583280/"
+  },
+  {
+   "titulo": "Alfredo Wagner: Soldados de Sebold e Gruta do Poço Certo #catarinensenomapa #santacatarina #alfredowagner",
+   "quando": "2026-12-17T00:30:43+0000",
+   "views": 0,
+   "segundos": 76,
+   "link": "https://www.facebook.com/reel/1186108327618156/"
+  },
+  {
    "titulo": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #catarinensenomapa #santacatarina #urupema",
    "quando": "2026-12-16T23:15:56+0000",
-   "views": 0,
+   "views": 2,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1545212814194021/"
   },
   {
    "titulo": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #catarinensenomapa #santacatarina #orleans",
    "quando": "2026-12-16T21:54:00+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/3554100484763629/"
   },
   {
    "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #catarinensenomapa #santacatarina #urussanga",
    "quando": "2026-12-16T20:24:33+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1199378842661842/"
   },
   {
    "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #catarinensenomapa #santacatarina #novatrento",
    "quando": "2026-12-16T18:31:46+0000",
-   "views": 199,
+   "views": 202,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1837242270699883/"
   },
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
    "quando": "2026-12-16T16:40:40+0000",
-   "views": 189,
+   "views": 202,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1028321746408236/"
   },
   {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #catarinensenomapa #santacatarina #garopaba",
    "quando": "2026-12-16T15:07:06+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/1915319032992598/"
   },
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
    "quando": "2026-12-16T13:10:44+0000",
-   "views": 141,
+   "views": 159,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1613846217175906/"
   },
@@ -988,20 +1007,6 @@
    "views": 140,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1468466214959311/"
-  },
-  {
-   "titulo": "Como se faz farinha de mandioca em Floripa? #CatarinenseNoMapa #Farinha #SantaCatarina",
-   "quando": "2026-12-12T09:22:34+0000",
-   "views": 204,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/30425557110362681/"
-  },
-  {
-   "titulo": "Como a cebola chega ao mercado? 4 passos em SC #CatarinenseNoMapa #Cebola #Ituporanga",
-   "quando": "2026-12-12T08:50:10+0000",
-   "views": 119,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/4560364997552495/"
   }
  ],
  "pagina": {
@@ -1011,7 +1016,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13639,
-  "media_count": 181
+  "followers_count": 13634,
+  "media_count": 183
  }
 }
