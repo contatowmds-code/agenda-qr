@@ -1,6 +1,43 @@
 {
- "conferido": "2026-12-17T16:42:12+00:00",
+ "conferido": "2026-12-17T20:10:03+00:00",
  "reels": [
+  {
+   "id": "18224457880356138",
+   "quando": "2026-12-17T19:56:21+0000",
+   "legenda": "Como Fernando de Noronha nasceu do fundo do mar? #BrasilNoMapa #Noronha #Pernambuco",
+   "link": "https://www.instagram.com/reel/DhD-nZkCbUU/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17970169713236990",
+   "quando": "2026-12-17T19:49:08+0000",
+   "legenda": "Como a Ponte Rio-Niterói foi construída? #BrasilNoMapa #RioDeJaneiro #Niterói",
+   "link": "https://www.instagram.com/reel/DhD9ytVODzQ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17956831521050109",
+   "quando": "2026-12-17T19:08:18+0000",
+   "legenda": "Como nasce o rio Amazonas? O Encontro das Águas #BrasilNoMapa #Manaus #Amazonas",
+   "link": "https://www.instagram.com/reel/DhD5ICVMn0h/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "17934417399177123",
+   "quando": "2026-12-17T18:27:42+0000",
+   "legenda": "Como o minério de Carajás chega ao navio? #BrasilNoMapa #Carajás #Pará",
+   "link": "https://www.instagram.com/reel/DhD0duIRhto/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18082579220571694",
    "quando": "2026-12-17T15:39:56+0000",
@@ -8,8 +45,7 @@
    "link": "https://www.instagram.com/reel/DhDhRHbhpcN/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18113532038625106",
@@ -17,7 +53,7 @@
    "legenda": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
    "link": "https://www.instagram.com/reel/DhDTHl1B9oD/",
    "tipo": "REELS",
-   "curtidas": 18,
+   "curtidas": 40,
    "comentarios": 0
   },
   {
@@ -202,7 +238,7 @@
    "legenda": "Como o Pantanal vira uma esponja gigante? #BrasilNoMapa #Pantanal #Natureza",
    "link": "https://www.instagram.com/reel/Dg2FZ5zBN5D/",
    "tipo": "REELS",
-   "curtidas": 60,
+   "curtidas": 59,
    "comentarios": 0
   },
   {
@@ -356,50 +392,41 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18121638385823705",
-   "quando": "2026-12-11T00:38:39+0000",
-   "legenda": "Guajará (AM): maior que o Distrito Federal e com só 14 mil moradores #BrasilNoMapa #Guajará #Amazonas",
-   "link": "https://www.instagram.com/reel/DgydWSgP80P/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18137863762839337",
-   "quando": "2026-12-10T23:53:34+0000",
-   "legenda": "Macuco (RJ): o município com menos gente do estado #BrasilNoMapa #Macuco #RiodeJaneiro",
-   "link": "https://www.instagram.com/reel/DgyYNxhh72-/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Parauapebas - pará"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17947569909090929",
-   "quando": "2026-12-10T21:55:03+0000",
-   "legenda": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
-   "link": "https://www.instagram.com/reel/DgyKomhA6Ie/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18457874647192270",
-   "quando": "2026-12-05T10:14:42+0000",
-   "legenda": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #BrasilNoMapa #SerraDaSaudade #MinasGerais",
-   "link": "https://www.instagram.com/reel/DgkCgj4iOOl/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como Fernando de Noronha nasceu do fundo do mar? #Shorts",
+   "quando": "2026-12-17T19:58:40Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TreN-X2EZs0"
+  },
+  {
+   "titulo": "Como a Ponte Rio-Niterói foi construída? #Shorts",
+   "quando": "2026-12-17T19:51:31Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_SM_gze1sHU"
+  },
+  {
+   "titulo": "Como nasce o rio Amazonas? O Encontro das Águas #Shorts",
+   "quando": "2026-12-17T19:10:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/4013dgIAXvI"
+  },
+  {
+   "titulo": "Como o minério de Carajás chega ao navio? #Shorts",
+   "quando": "2026-12-17T18:30:08Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/CTYlJCSs9EI"
+  },
   {
    "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #Shorts",
    "quando": "2026-12-17T15:41:29Z",
@@ -419,7 +446,7 @@
   {
    "titulo": "Como nasce um desfile de carnaval? #Shorts",
    "quando": "2026-12-14T08:15:25Z",
-   "views": 10,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uSacHeR2Z50"
@@ -687,52 +714,41 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bYqHQgfVXFo"
-  },
-  {
-   "titulo": "Guajará (AM): maior que o Distrito Federal e com só 14 mil moradores #Shorts",
-   "quando": "2026-12-11T00:36:57Z",
-   "views": 2,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/eWZYsgu1u7U"
-  },
-  {
-   "titulo": "Macuco (RJ): o município com menos gente do estado #Shorts",
-   "quando": "2026-12-10T23:52:05Z",
-   "views": 16,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/7khRdzKYEwA"
-  },
-  {
-   "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #Shorts",
-   "quando": "2026-12-10T21:51:50Z",
-   "views": 7,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/PHbjjNoDvh4"
-  },
-  {
-   "titulo": "Pindoba (AL): a menor das 102 cidades de Alagoas #Shorts",
-   "quando": "2026-12-05T13:51:10Z",
-   "views": 22,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/RIGVWXobdmI"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a Ponte Rio-Niterói foi construída? #BrasilNoMapa #RioDeJaneiro #Niterói",
+   "quando": "2026-12-17T19:51:13+0000",
+   "views": 0,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/4581157298769672/"
+  },
+  {
+   "titulo": "Como nasce o rio Amazonas? O Encontro das Águas #BrasilNoMapa #Manaus #Amazonas",
+   "quando": "2026-12-17T19:10:40+0000",
+   "views": 0,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1827936645090242/"
+  },
+  {
+   "titulo": "Como o minério de Carajás chega ao navio? #BrasilNoMapa #Carajás #Pará",
+   "quando": "2026-12-17T18:30:37+0000",
+   "views": 0,
+   "segundos": 76,
+   "link": "https://www.facebook.com/reel/4680965195471525/"
+  },
+  {
    "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #BrasilNoMapa #CristoRedentor #RiodeJaneiro",
    "quando": "2026-12-17T16:01:50+0000",
-   "views": 0,
+   "views": 145,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/3521935148194667/"
   },
   {
    "titulo": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
    "quando": "2026-12-17T13:53:53+0000",
-   "views": 195,
+   "views": 200,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/2150117958945210/"
   },
@@ -942,7 +958,7 @@
   {
    "titulo": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #BrasilNoMapa #VitóriaDoJari #Amapá",
    "quando": "2026-12-11T13:25:20+0000",
-   "views": 18,
+   "views": 19,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/1192717037008709/"
   },
@@ -980,37 +996,16 @@
    "views": 20,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1511944234134098/"
-  },
-  {
-   "titulo": "Terra de Areia (RS): a cidade que faz 82% do abacaxi do estado #BrasilNoMapa #TerradeAreia #RioGrandedoSul",
-   "quando": "2026-12-10T22:16:31+0000",
-   "views": 214,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1043533821340773/"
-  },
-  {
-   "titulo": "Serra da Saudade (MG): a menor cidade de Minas Gerais, e o trem dela sumiu! #BrasilNoMapa #SerraDaSaudade #MinasGerais",
-   "quando": "2026-12-05T10:17:27+0000",
-   "views": 235,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1166858695760186/"
-  },
-  {
-   "titulo": "Pindoba (AL): a menor das 102 cidades de Alagoas #BrasilNoMapa #Pindoba #Alagoas",
-   "quando": "2026-12-05T01:34:28+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1510930837610231/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 14,
-  "fan_count": 14
+  "followers_count": 15,
+  "fan_count": 15
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 99,
-  "media_count": 101
+  "media_count": 105
  }
 }

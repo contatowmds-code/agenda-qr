@@ -1,6 +1,43 @@
 {
- "conferido": "2026-12-17T16:42:12+00:00",
+ "conferido": "2026-12-17T20:10:03+00:00",
  "reels": [
+  {
+   "id": "18065157719804093",
+   "quando": "2026-12-17T19:02:34+0000",
+   "legenda": "Como Aleijadinho esculpiu os Profetas? #MineiroNoMapa #Aleijadinho #Congonhas",
+   "link": "https://www.instagram.com/reel/DhD4dYmtHD_/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18135085562487740",
+   "quando": "2026-12-17T18:38:31+0000",
+   "legenda": "Como nasceram as cavernas do Peruaçu? #MineiroNoMapa #Peruaçu #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhD1s1HNvYJ/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "17962359573272323",
+   "quando": "2026-12-17T17:17:43+0000",
+   "legenda": "Como nasceu Inhotim, em Brumadinho? #MineiroNoMapa #Inhotim #Brumadinho",
+   "link": "https://www.instagram.com/reel/DhDsdS9BAEj/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18443170459179682",
+   "quando": "2026-12-17T17:14:06+0000",
+   "legenda": "Como o Lago de Furnas virou praia mineira? #MineiroNoMapa #Furnas #Capitólio",
+   "link": "https://www.instagram.com/reel/DhDsCpbhAEf/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18140331685708699",
    "quando": "2026-12-17T15:26:16+0000",
@@ -8,8 +45,7 @@
    "link": "https://www.instagram.com/reel/DhDfphiBVsl/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18014994668775856",
@@ -370,67 +406,53 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18001112910112230",
-   "quando": "2026-12-11T18:27:00+0000",
-   "legenda": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Buenopolis #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/Dg0XmE7Nss0/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Revanely 🇧🇷"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18139008473503107",
-   "quando": "2026-12-11T17:15:43+0000",
-   "legenda": "Bias Fortes (MG): a cidade que já se chamou Quilombo #BiasFortes #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/Dg0PbwchwYr/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "17917146474561850",
-   "quando": "2026-12-11T15:00:55+0000",
-   "legenda": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/Dgz_-PIo3Tu/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18116095940273657",
-   "quando": "2026-12-11T12:51:20+0000",
-   "legenda": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Glaucilandia #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/DgzxK8JBPKl/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Não desisti de Felixlândia ainda não em"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como Aleijadinho esculpiu os Profetas? #Shorts",
+   "quando": "2026-12-17T19:05:18Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/8li6vuig2Ts"
+  },
+  {
+   "titulo": "Como nasceram as cavernas do Peruaçu? #Shorts",
+   "quando": "2026-12-17T18:40:55Z",
+   "views": 11,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/O2-MjpiciNo"
+  },
+  {
+   "titulo": "Como nasceu Inhotim, em Brumadinho? #Shorts",
+   "quando": "2026-12-17T17:20:08Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/i-_NH528YgQ"
+  },
+  {
+   "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
+   "quando": "2026-12-17T17:15:25Z",
+   "views": 11,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Ks5QnBK1lsI"
+  },
+  {
    "titulo": "De onde vem o feijão tropeiro? #Shorts",
    "quando": "2026-12-17T15:23:44Z",
-   "views": 5,
-   "curtidas": 0,
+   "views": 51,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/u0BC3g4wP4U"
   },
   {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #Shorts",
    "quando": "2026-12-17T13:09:07Z",
-   "views": 75,
+   "views": 98,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oUI2AEXNMQk"
@@ -706,52 +728,48 @@
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/wa6B4MujyPc"
-  },
-  {
-   "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #Shorts",
-   "quando": "2026-12-11T17:18:09Z",
-   "views": 297,
-   "curtidas": 3,
-   "comentarios": 2,
-   "link": "https://youtu.be/dmXYoTDlm_Q"
-  },
-  {
-   "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #Shorts",
-   "quando": "2026-12-11T15:03:09Z",
-   "views": 272,
-   "curtidas": 11,
-   "comentarios": 1,
-   "link": "https://youtu.be/a7vfTpL2NkI"
-  },
-  {
-   "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Shorts",
-   "quando": "2026-12-11T12:48:43Z",
-   "views": 2071,
-   "curtidas": 10,
-   "comentarios": 3,
-   "link": "https://youtu.be/WyhXO9z_Eng"
-  },
-  {
-   "titulo": "Umburatiba (MG): a cidade que já se chamou Comercinho dos Gangás #Shorts",
-   "quando": "2026-12-11T11:45:17Z",
-   "views": 121,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/1yXXuVH1mCI"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como Aleijadinho esculpiu os Profetas? #MineiroNoMapa #Aleijadinho #Congonhas",
+   "quando": "2026-12-17T19:02:40+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/2181182692478962/"
+  },
+  {
+   "titulo": "Como nasceram as cavernas do Peruaçu? #MineiroNoMapa #Peruaçu #MinasGerais",
+   "quando": "2026-12-17T18:38:37+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1196021049590979/"
+  },
+  {
+   "titulo": "Como nasceu Inhotim, em Brumadinho? #MineiroNoMapa #Inhotim #Brumadinho",
+   "quando": "2026-12-17T17:17:50+0000",
+   "views": 1,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1640036854477180/"
+  },
+  {
+   "titulo": "Como o Lago de Furnas virou praia mineira? #MineiroNoMapa #Furnas #Capitólio",
+   "quando": "2026-12-17T17:14:12+0000",
+   "views": 56,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/1880080029852824/"
+  },
+  {
    "titulo": "De onde vem o feijão tropeiro? #MineiroNoMapa #FeijãoTropeiro #MinasGerais",
    "quando": "2026-12-17T15:26:06+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1216769744183241/"
   },
   {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #MineiroNoMapa #Pampulha #BeloHorizonte",
    "quando": "2026-12-17T13:11:01+0000",
-   "views": 215,
+   "views": 217,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1632811198157499/"
   },
@@ -992,34 +1010,6 @@
    "views": 0,
    "segundos": 158,
    "link": "https://www.facebook.com/reel/2235257434012177/"
-  },
-  {
-   "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Buenopolis #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-11T18:29:46+0000",
-   "views": 6,
-   "segundos": 151,
-   "link": "https://www.facebook.com/reel/1173097789027629/"
-  },
-  {
-   "titulo": "Bias Fortes (MG): a cidade que já se chamou Quilombo #BiasFortes #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-11T17:18:33+0000",
-   "views": 9,
-   "segundos": 155,
-   "link": "https://www.facebook.com/reel/3269686579893480/"
-  },
-  {
-   "titulo": "São João do Oriente (MG): a cidade onde o inhame é rei da lavoura #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-11T15:03:46+0000",
-   "views": 9,
-   "segundos": 148,
-   "link": "https://www.facebook.com/reel/1168992962773001/"
-  },
-  {
-   "titulo": "Glaucilândia (MG): a pequena cidade do abacate e da goiaba #Glaucilandia #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-11T13:20:50+0000",
-   "views": 6,
-   "segundos": 158,
-   "link": "https://www.facebook.com/reel/2660786354376900/"
   }
  ],
  "pagina": {
@@ -1029,7 +1019,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3078,
-  "media_count": 119
+  "followers_count": 3082,
+  "media_count": 123
  }
 }

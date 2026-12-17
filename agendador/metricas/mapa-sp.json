@@ -1,15 +1,51 @@
 {
- "conferido": "2026-12-17T16:42:12+00:00",
+ "conferido": "2026-12-17T20:10:03+00:00",
  "reels": [
+  {
+   "id": "18200616964395952",
+   "quando": "2026-12-17T18:43:18+0000",
+   "legenda": "Como a banana do Vale do Ribeira chega à feira? #PaulistaNoMapa #Banana #ValeDoRibeira",
+   "link": "https://www.instagram.com/reel/DhD2P-9ilKg/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18059222315805592",
+   "quando": "2026-12-17T18:02:28+0000",
+   "legenda": "Como o Butantan faz soro contra cobra? #PaulistaNoMapa #Butantan #Soro",
+   "link": "https://www.instagram.com/reel/DhDxjtZBlHm/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18118155929598251",
+   "quando": "2026-12-17T17:33:41+0000",
+   "legenda": "Sirius, em Campinas: como a luz enxerga um grão? #PaulistaNoMapa #Sirius #Campinas",
+   "link": "https://www.instagram.com/reel/DhDuSOCJcTF/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18097313060493444",
+   "quando": "2026-12-17T17:03:33+0000",
+   "legenda": "Como a Embraer faz um avião em São José dos Campos? #PaulistaNoMapa #Embraer #Avião",
+   "link": "https://www.instagram.com/reel/DhDq1jGuC6K/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17915064786598483",
    "quando": "2026-12-17T15:20:56+0000",
    "legenda": "Como o petróleo do pré-sal chega a SP? #PaulistaNoMapa #PréSal #Santos",
    "link": "https://www.instagram.com/reel/DhDfGoxMVQD/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18021486801001240",
@@ -342,70 +378,54 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18118674415845574",
-   "quando": "2026-12-11T20:39:07+0000",
-   "legenda": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #PaulistaNoMapa #Gália #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg0mrJ0Bwwf/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18067924868670406",
-   "quando": "2026-12-11T19:29:28+0000",
-   "legenda": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópolis #PaulistaNoMapa #TupiPaulis",
-   "link": "https://www.instagram.com/reel/Dg0eve7Bw6C/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18138772810806078",
-   "quando": "2026-12-11T17:33:49+0000",
-   "legenda": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte correnteza #PaulistaNoMapa #Avanhand",
-   "link": "https://www.instagram.com/reel/Dg0RdKNTPoy/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Coloca indiapora"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18122775125051836",
-   "quando": "2026-12-11T15:19:53+0000",
-   "legenda": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #PaulistaNoMapa #JoséBonifácio #S",
-   "link": "https://www.instagram.com/reel/Dg0CGODB9ck/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Bebedouro SP 🍊",
-    "Nhandeara sp",
-    "Descalvado😢"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
+   "quando": "2026-12-17T18:46:21Z",
+   "views": 21,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/eew-rx_IF_U"
+  },
+  {
+   "titulo": "Como o Butantan faz soro contra cobra? #Shorts",
+   "quando": "2026-12-17T18:05:17Z",
+   "views": 148,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/OMTdKuKJrsY"
+  },
+  {
+   "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #Shorts",
+   "quando": "2026-12-17T17:36:03Z",
+   "views": 39,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/B6vdPHdJTXE"
+  },
+  {
+   "titulo": "Como a Embraer faz um avião em São José dos Campos? #Shorts",
+   "quando": "2026-12-17T17:06:15Z",
+   "views": 40,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/9Oo-hhZHTdo"
+  },
+  {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 8,
-   "curtidas": 0,
+   "views": 145,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
   },
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 156,
-   "curtidas": 2,
+   "views": 255,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
   },
@@ -420,7 +440,7 @@
   {
    "titulo": "São Sebastião: 3 mitos sobre Gabriel Medina, o tricampeão mundial #Shorts",
    "quando": "2026-12-14T19:16:13Z",
-   "views": 403,
+   "views": 404,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/-IwTr2nDwns"
@@ -444,7 +464,7 @@
   {
    "titulo": "Como a Bauducco faz panetone? #Shorts",
    "quando": "2026-12-14T19:15:32Z",
-   "views": 302,
+   "views": 303,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CtfTlUXg5Zw"
@@ -468,7 +488,7 @@
   {
    "titulo": "Bastidores da Faber-Castell: da ripa ao lápis #Shorts",
    "quando": "2026-12-13T20:54:00Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KSTz0MS0k2M"
@@ -508,7 +528,7 @@
   {
    "titulo": "Como o azulejo é feito? #Shorts",
    "quando": "2026-12-13T20:49:24Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/i8sq5XL5iMw"
@@ -524,7 +544,7 @@
   {
    "titulo": "Mitos e verdades da Citrosuco: 6 mitos do suco de laranja #Shorts",
    "quando": "2026-12-13T20:49:09Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/U6TbpCs3fas"
@@ -532,7 +552,7 @@
   {
    "titulo": "Como a Citrosuco faz suco de laranja em Matão? #Shorts",
    "quando": "2026-12-13T20:48:56Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GYoAXHq7QpY"
@@ -564,7 +584,7 @@
   {
    "titulo": "Como a Cacau Show faz chocolate em Itapevi? #Shorts",
    "quando": "2026-12-13T08:38:42Z",
-   "views": 326,
+   "views": 327,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/10KB3Gvm5Xs"
@@ -580,7 +600,7 @@
   {
    "titulo": "Como um navio chega ao cais de Santos? 3 passos #Shorts",
    "quando": "2026-12-13T06:19:43Z",
-   "views": 259,
+   "views": 261,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Tic4CraT6mw"
@@ -620,7 +640,7 @@
   {
    "titulo": "Como funciona o Porto de Santos? #Shorts",
    "quando": "2026-12-12T08:15:46Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4AzJOVVo7Cw"
@@ -672,52 +692,48 @@
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/IKvfougoxkk"
-  },
-  {
-   "titulo": "Santa Cruz da Esperança (SP): a cidade que mudou de nome duas vezes e só virou município e #Shorts",
-   "quando": "2026-12-12T01:48:27Z",
-   "views": 371,
-   "curtidas": 7,
-   "comentarios": 3,
-   "link": "https://youtu.be/EGZsAJpyCbo"
-  },
-  {
-   "titulo": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #Shorts",
-   "quando": "2026-12-11T20:40:35Z",
-   "views": 30,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/BAdXco1ZR7U"
-  },
-  {
-   "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópol #Shorts",
-   "quando": "2026-12-11T19:31:10Z",
-   "views": 33,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/s496bK3zPxQ"
-  },
-  {
-   "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte corren #Shorts",
-   "quando": "2026-12-11T17:35:26Z",
-   "views": 20,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/IyMVsbrAw6A"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a banana do Vale do Ribeira chega à feira? #PaulistaNoMapa #Banana #ValeDoRibeira",
+   "quando": "2026-12-17T18:45:29+0000",
+   "views": 0,
+   "segundos": 67,
+   "link": "https://www.facebook.com/reel/1537944388483230/"
+  },
+  {
+   "titulo": "Como o Butantan faz soro contra cobra? #PaulistaNoMapa #Butantan #Soro",
+   "quando": "2026-12-17T18:04:51+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1474907567524188/"
+  },
+  {
+   "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #PaulistaNoMapa #Sirius #Campinas",
+   "quando": "2026-12-17T17:35:41+0000",
+   "views": 143,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/3068964483476766/"
+  },
+  {
+   "titulo": "Como a Embraer faz um avião em São José dos Campos? #PaulistaNoMapa #Embraer #Avião",
+   "quando": "2026-12-17T17:06:32+0000",
+   "views": 221,
+   "segundos": 70,
+   "link": "https://www.facebook.com/reel/2487933565314478/"
+  },
+  {
    "titulo": "Como o petróleo do pré-sal chega a SP? #PaulistaNoMapa #PréSal #Santos",
    "quando": "2026-12-17T16:01:08+0000",
-   "views": 4,
+   "views": 195,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/2388347278684058/"
   },
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #PaulistaNoMapa #Imigrantes #SãoPaulo",
    "quando": "2026-12-17T13:53:20+0000",
-   "views": 0,
+   "views": 128,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/2588152751667371/"
   },
@@ -738,7 +754,7 @@
   {
    "titulo": "Como o pão francês nasce na padaria? #PaulistaNoMapa #Pão #SãoPaulo",
    "quando": "2026-12-13T15:54:32+0000",
-   "views": 193,
+   "views": 194,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1706067754229230/"
   },
@@ -958,44 +974,16 @@
    "views": 2,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/3404096223133742/"
-  },
-  {
-   "titulo": "Gália (SP): a cidade que ganhou o nome da França antiga e vive do café, 62% da lavoura #PaulistaNoMapa #Gália #SãoPaulo",
-   "quando": "2026-12-11T20:40:13+0000",
-   "views": 1,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/4535813579990601/"
-  },
-  {
-   "titulo": "Tupi Paulista (SP): a cidade que nasceu de um loteamento chamado Tupy e já foi Gracianópolis #PaulistaNoMapa #TupiPaulis",
-   "quando": "2026-12-11T19:31:26+0000",
-   "views": 226,
-   "segundos": 137,
-   "link": "https://www.facebook.com/reel/1465781255640310/"
-  },
-  {
-   "titulo": "Avanhandava (SP): a cidade com nome de salto no Tietê, que significa lugar de forte correnteza #PaulistaNoMapa #Avanhand",
-   "quando": "2026-12-11T17:34:59+0000",
-   "views": 201,
-   "segundos": 121,
-   "link": "https://www.facebook.com/reel/1591907602983662/"
-  },
-  {
-   "titulo": "José Bonifácio (SP): a cidade que nasceu de 3 casas de pau a pique e hoje vive da cana #PaulistaNoMapa #JoséBonifácio #S",
-   "quando": "2026-12-11T15:40:46+0000",
-   "views": 207,
-   "segundos": 133,
-   "link": "https://www.facebook.com/reel/1659906932817670/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 27,
-  "fan_count": 27
+  "followers_count": 29,
+  "fan_count": 29
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 190,
-  "media_count": 115
+  "media_count": 119
  }
 }

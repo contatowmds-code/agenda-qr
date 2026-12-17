@@ -1,6 +1,52 @@
 {
- "conferido": "2026-12-17T16:42:12+00:00",
+ "conferido": "2026-12-17T20:10:03+00:00",
  "reels": [
+  {
+   "id": "18352877467281021",
+   "quando": "2026-12-17T20:05:24+0000",
+   "legenda": "Por que a vitória-régia não afunda? #NorteNoMapa #VitóriaRégia #Amazônia",
+   "link": "https://www.instagram.com/reel/DhD_l9OyjUv/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18660709660046557",
+   "quando": "2026-12-17T19:53:35+0000",
+   "legenda": "Como a Ponte Rio Negro fica em pé? #NorteNoMapa #Manaus #Amazonas",
+   "link": "https://www.instagram.com/reel/DhD-SmNhbO-/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18092023520296757",
+   "quando": "2026-12-17T19:40:49+0000",
+   "legenda": "Como o Ver-o-Peso acorda Belém de madrugada? #NorteNoMapa #VerOPeso #Belém",
+   "link": "https://www.instagram.com/reel/DhD82cfvqUa/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18656184592032373",
+   "quando": "2026-12-17T19:32:16+0000",
+   "legenda": "Como a floresta amazônica faz chover? #NorteNoMapa #Amazônia #RiosVoadores",
+   "link": "https://www.instagram.com/reel/DhD73aUMPJa/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18122924894281236",
+   "quando": "2026-12-17T19:27:06+0000",
+   "legenda": "Como o boto enxerga no escuro? #NorteNoMapa #Boto #Amazônia",
+   "link": "https://www.instagram.com/reel/DhD7Q35hhFQ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18152948959575921",
    "quando": "2026-12-17T15:48:44+0000",
@@ -8,8 +54,7 @@
    "link": "https://www.instagram.com/reel/DhDiPJzzENZ/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17919327903591158",
@@ -326,64 +371,54 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "18129412340315992",
-   "quando": "2026-12-11T14:01:00+0000",
-   "legenda": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #NorteNoMapa #CrixásDoTocantins #Tocantins",
-   "link": "https://www.instagram.com/reel/Dgz5HbnpPav/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18132126953293113",
-   "quando": "2026-12-11T13:18:07+0000",
-   "legenda": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #NorteNoMapa #Santarém #Pará",
-   "link": "https://www.instagram.com/reel/Dgz0Oviyo_q/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18224417416358656",
-   "quando": "2026-12-11T10:12:49+0000",
-   "legenda": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #NorteNoMapa #SantaRosaDoPurus #Acre",
-   "link": "https://www.instagram.com/reel/DgzfCT4N7uF/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18475075351189407",
-   "quando": "2026-12-11T01:25:47+0000",
-   "legenda": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #NorteNoMapa #Amajari #Roraima",
-   "link": "https://www.instagram.com/reel/DgyiuPuSddi/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Rorainopolis"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17918771907287896",
-   "quando": "2026-12-11T00:07:43+0000",
-   "legenda": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #NorteNoMapa #PortoVelho #Rondônia",
-   "link": "https://www.instagram.com/reel/DgyZzi3ssff/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
-   "quando": "2026-12-17T15:51:24Z",
+   "titulo": "Por que a vitória-régia não afunda? #Shorts",
+   "quando": "2026-12-17T20:07:39Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/GqencCHwOmE"
+  },
+  {
+   "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
+   "quando": "2026-12-17T19:55:05Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/oojI-NA9eBA"
+  },
+  {
+   "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
+   "quando": "2026-12-17T19:43:15Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/DYhrG1C4gLw"
+  },
+  {
+   "titulo": "Como a floresta amazônica faz chover? #Shorts",
+   "quando": "2026-12-17T19:34:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/SeJG-yaM1SE"
+  },
+  {
+   "titulo": "Como o boto enxerga no escuro? #Shorts",
+   "quando": "2026-12-17T19:29:36Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/MNJ809RHqtQ"
+  },
+  {
+   "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
+   "quando": "2026-12-17T15:51:24Z",
+   "views": 248,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/voDztnjKOcM"
   },
@@ -414,7 +449,7 @@
   {
    "titulo": "Como a casa de palafita aguenta a cheia do rio? #Shorts",
    "quando": "2026-12-14T10:49:50Z",
-   "views": 875,
+   "views": 876,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/_630MkJwJMI"
@@ -526,7 +561,7 @@
   {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
    "quando": "2026-12-13T08:40:55Z",
-   "views": 943,
+   "views": 944,
    "curtidas": 18,
    "comentarios": 7,
    "link": "https://youtu.be/qJbV0bVw4Zs"
@@ -658,53 +693,48 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qbjyoeCSv4c"
-  },
-  {
-   "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #Shorts",
-   "quando": "2026-12-11T13:58:53Z",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/5JPlR89Xg18"
-  },
-  {
-   "titulo": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #Shorts",
-   "quando": "2026-12-11T13:19:34Z",
-   "views": 11,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/d0xs2ih3gIU"
-  },
-  {
-   "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #Shorts",
-   "quando": "2026-12-11T10:14:29Z",
-   "views": 319,
-   "curtidas": 8,
-   "comentarios": 0,
-   "link": "https://youtu.be/gSly2fXJCXM"
-  },
-  {
-   "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #Shorts",
-   "quando": "2026-12-11T01:24:02Z",
-   "views": 177,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/u9XxrBDLw1k"
-  },
-  {
-   "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #Shorts",
-   "quando": "2026-12-11T00:04:52Z",
-   "views": 136,
-   "curtidas": 3,
-   "comentarios": 2,
-   "link": "https://youtu.be/SfhoYd_aTNM"
   }
  ],
  "facebook": [
   {
+   "titulo": "Por que a vitória-régia não afunda? #NorteNoMapa #VitóriaRégia #Amazônia",
+   "quando": "2026-12-17T20:05:15+0000",
+   "views": 0,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1645312196808311/"
+  },
+  {
+   "titulo": "Como a Ponte Rio Negro fica em pé? #NorteNoMapa #Manaus #Amazonas",
+   "quando": "2026-12-17T19:53:42+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/29503145682690214/"
+  },
+  {
+   "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #NorteNoMapa #VerOPeso #Belém",
+   "quando": "2026-12-17T19:40:55+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1665564125048149/"
+  },
+  {
+   "titulo": "Como a floresta amazônica faz chover? #NorteNoMapa #Amazônia #RiosVoadores",
+   "quando": "2026-12-17T19:32:22+0000",
+   "views": 0,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/1949625576225873/"
+  },
+  {
+   "titulo": "Como o boto enxerga no escuro? #NorteNoMapa #Boto #Amazônia",
+   "quando": "2026-12-17T19:27:13+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1518121253526787/"
+  },
+  {
    "titulo": "Por que você boia no Fervedouro do Jalapão? #NorteNoMapa #Jalapão #Tocantins",
    "quando": "2026-12-17T15:48:50+0000",
-   "views": 1,
+   "views": 206,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/925734960567000/"
   },
@@ -945,41 +975,6 @@
    "views": 0,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1203988812286746/"
-  },
-  {
-   "titulo": "Crixás do Tocantins (TO): a cidade que nasceu na beira da Belém-Brasília #NorteNoMapa #CrixásDoTocantins #Tocantins",
-   "quando": "2026-12-11T14:23:49+0000",
-   "views": 2,
-   "segundos": 145,
-   "link": "https://www.facebook.com/reel/1980347373320090/"
-  },
-  {
-   "titulo": "Santarém: a cidade onde dois rios correm lado a lado sem se misturar #NorteNoMapa #Santarém #Pará",
-   "quando": "2026-12-11T13:20:01+0000",
-   "views": 1,
-   "segundos": 135,
-   "link": "https://www.facebook.com/reel/1936671027294707/"
-  },
-  {
-   "titulo": "Santa Rosa do Purus: a menor cidade do Acre, colada no Peru #NorteNoMapa #SantaRosaDoPurus #Acre",
-   "quando": "2026-12-11T10:12:56+0000",
-   "views": 0,
-   "segundos": 129,
-   "link": "https://www.facebook.com/reel/1475271604729820/"
-  },
-  {
-   "titulo": "Amajari: a cidade da Serra do Tepequém, onde o povo garimpou diamante #NorteNoMapa #Amajari #Roraima",
-   "quando": "2026-12-11T01:48:17+0000",
-   "views": 283,
-   "segundos": 125,
-   "link": "https://www.facebook.com/reel/2256193988634002/"
-  },
-  {
-   "titulo": "Porto Velho: a capital que nasceu de uma ferrovia no meio da floresta #NorteNoMapa #PortoVelho #Rondônia",
-   "quando": "2026-12-11T00:28:13+0000",
-   "views": 0,
-   "segundos": 134,
-   "link": "https://www.facebook.com/reel/2190000914939352/"
   }
  ],
  "pagina": {
@@ -990,6 +985,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 106
+  "media_count": 111
  }
 }
