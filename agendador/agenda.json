@@ -1139,7 +1139,10 @@
   "drive_id": "1U9BfXcQ5RpgM1E7LMBqU4-F3Gw-o83UC",
   "tamanho": 114831434,
   "ia": true,
-  "sha256": "f10042f883b3600fdaa9e4baef9d4410af2403943604ae5ef386cb1d8402f3fb"
+  "sha256": "f10042f883b3600fdaa9e4baef9d4410af2403943604ae5ef386cb1d8402f3fb",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-vilavelha-a.mp4",
+  "gh_asset": 896117384,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr construtor-lixo-a Lixo que não é lixo: como Curitiba",
