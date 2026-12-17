@@ -1442,7 +1442,10 @@
   "drive_id": "1NL6WWF5vBvkiCBIAd-gTOUohLCCe7TQO",
   "tamanho": 121295426,
   "ia": true,
-  "sha256": "b279edc87df18b932cc27e6391420276f922beeaffbb2ce16ce6c55d708155cc"
+  "sha256": "b279edc87df18b932cc27e6391420276f922beeaffbb2ce16ce6c55d708155cc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-congonhas-a2.mp4",
+  "gh_asset": 896249760,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br construtor-encontro-a Como nasce o rio Amazonas? O E",
