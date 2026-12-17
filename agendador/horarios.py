@@ -72,6 +72,10 @@ NA_HORA = {"mapa-sc": "2026-12-04"}
 # (com pequena variacao de minutos), respeitando INTERVALO minutos de qualquer outro video do mesmo perfil. Videos antigos atrasados tambem sao espalhados.
 PICO_DIA = ["00:40", "06:30", "08:10", "10:00", "12:00", "13:40", "15:30", "17:15", "18:45", "20:15", "21:30", "22:45"]
 def horario(conta, itens, agora=None, folga=0):
+    """SEM AGENDAR (dono, 17/12/2026: "não quero que agende, à medida que os vídeos ficam prontos é pra ir postando"): o vídeo sai assim que fica pronto, daqui a 1 minuto. Sem horário de pico, sem espalhar."""
+    agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0)
+    return agora + dt.timedelta(minutes=1)
+def _horario_pico_antigo(conta, itens, agora=None, folga=0):
     import random
     agora = (agora or dt.datetime.now(TZ)).astimezone(TZ).replace(microsecond=0)
     usados = _dias(conta, itens)
