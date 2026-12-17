@@ -1575,5 +1575,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-boto-a.mp4",
   "gh_asset": 896357956,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte construtor-chuva-a Como a floresta amazônica faz ",
+  "arquivo": "videos/mapa-norte-construtor-chuva-a.mp4",
+  "legenda": "Como a floresta amazônica faz chover? #NorteNoMapa #Amazônia #RiosVoadores",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-17T15:50:00-03:00",
+  "drive_id": "1PP3c515ahxq49S0eLe_YocC2KTWIlSIA",
+  "tamanho": 113806648,
+  "ia": true,
+  "sha256": "92c27d75aae161092f338b989dba1efaf362f49c3508c3865dfa1e473c9d1f76"
  }
 ]
