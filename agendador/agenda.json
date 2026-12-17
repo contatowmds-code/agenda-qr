@@ -1331,7 +1331,10 @@
   "drive_id": "1IFCkuP29RFLURqUyI-sN9R_WH5EFlBd6",
   "tamanho": 97887213,
   "ia": true,
-  "sha256": "101766a7446645ab66ebfebcca586dc85cd11604895dae18a19ef9d99489f1f7"
+  "sha256": "101766a7446645ab66ebfebcca586dc85cd11604895dae18a19ef9d99489f1f7",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-chuva-bacias-a.mp4",
+  "gh_asset": 896309843,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg construtor-peruacu-a Como nasceram as cavernas do Pe",
