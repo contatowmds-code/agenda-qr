@@ -1422,7 +1422,10 @@
   "drive_id": "1OGNKBnwKhNJMjP6YXR_lJQbZiy7v96bC",
   "tamanho": 116970766,
   "ia": true,
-  "sha256": "a739f40fe62ee6bb5dd90c252d744685db807b80b2b5276568ecf70d41e6a9b0"
+  "sha256": "a739f40fe62ee6bb5dd90c252d744685db807b80b2b5276568ecf70d41e6a9b0",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-canion-a.mp4",
+  "gh_asset": 896248865,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg construtor-congonhas-a2 Como Aleijadinho esculpiu os",
