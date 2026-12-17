@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-17T20:10:03+00:00",
+ "conferido": "2026-12-17T22:17:35+00:00",
  "reels": [
   {
    "id": "18065157719804093",
@@ -89,8 +89,13 @@
    "legenda": "Como nasce a cerâmica do Jequitinhonha? #MineiroNoMapa #Cerâmica #MinasGerais",
    "link": "https://www.instagram.com/reel/Dg5kJR2u9Rf/",
    "tipo": "REELS",
-   "curtidas": 24,
-   "comentarios": 0
+   "curtidas": 25,
+   "comentarios": 1,
+   "comentarios_top": [
+    "É Minas!"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17973434559205674",
@@ -412,15 +417,15 @@
   {
    "titulo": "Como Aleijadinho esculpiu os Profetas? #Shorts",
    "quando": "2026-12-17T19:05:18Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 12,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/8li6vuig2Ts"
   },
   {
    "titulo": "Como nasceram as cavernas do Peruaçu? #Shorts",
    "quando": "2026-12-17T18:40:55Z",
-   "views": 11,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/O2-MjpiciNo"
@@ -428,7 +433,7 @@
   {
    "titulo": "Como nasceu Inhotim, em Brumadinho? #Shorts",
    "quando": "2026-12-17T17:20:08Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/i-_NH528YgQ"
@@ -436,7 +441,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 11,
+   "views": 72,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -444,15 +449,15 @@
   {
    "titulo": "De onde vem o feijão tropeiro? #Shorts",
    "quando": "2026-12-17T15:23:44Z",
-   "views": 51,
-   "curtidas": 2,
+   "views": 82,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/u0BC3g4wP4U"
   },
   {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #Shorts",
    "quando": "2026-12-17T13:09:07Z",
-   "views": 98,
+   "views": 104,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oUI2AEXNMQk"
@@ -476,7 +481,7 @@
   {
    "titulo": "Como a Maria Fumaça de Minas anda? #Shorts",
    "quando": "2026-12-13T16:42:22Z",
-   "views": 1009,
+   "views": 1011,
    "curtidas": 19,
    "comentarios": 3,
    "link": "https://youtu.be/GrNJC5LrlQs"
@@ -484,7 +489,7 @@
   {
    "titulo": "Como nasce o pão de queijo mineiro? #Shorts",
    "quando": "2026-12-13T15:17:20Z",
-   "views": 895,
+   "views": 896,
    "curtidas": 26,
    "comentarios": 1,
    "link": "https://youtu.be/Re6_a6QeScY"
@@ -508,7 +513,7 @@
   {
    "titulo": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #Shorts",
    "quando": "2026-12-13T09:57:08Z",
-   "views": 896,
+   "views": 897,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/nP1Z7RqLpWg"
@@ -524,7 +529,7 @@
   {
    "titulo": "4 mitos sobre a luz da Cemig #Shorts",
    "quando": "2026-12-13T08:56:07Z",
-   "views": 199,
+   "views": 200,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/AowBVWEi3kA"
@@ -755,7 +760,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #MineiroNoMapa #Furnas #Capitólio",
    "quando": "2026-12-17T17:14:12+0000",
-   "views": 56,
+   "views": 80,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1880080029852824/"
   },
@@ -769,7 +774,7 @@
   {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #MineiroNoMapa #Pampulha #BeloHorizonte",
    "quando": "2026-12-17T13:11:01+0000",
-   "views": 217,
+   "views": 218,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1632811198157499/"
   },
@@ -1019,7 +1024,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3082,
+  "followers_count": 3083,
   "media_count": 123
  }
 }

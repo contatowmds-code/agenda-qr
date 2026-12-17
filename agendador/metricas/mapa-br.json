@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-17T20:10:03+00:00",
+ "conferido": "2026-12-17T22:17:35+00:00",
  "reels": [
   {
    "id": "18224457880356138",
@@ -7,7 +7,7 @@
    "legenda": "Como Fernando de Noronha nasceu do fundo do mar? #BrasilNoMapa #Noronha #Pernambuco",
    "link": "https://www.instagram.com/reel/DhD-nZkCbUU/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 4,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -17,7 +17,7 @@
    "legenda": "Como a Ponte Rio-Niterói foi construída? #BrasilNoMapa #RioDeJaneiro #Niterói",
    "link": "https://www.instagram.com/reel/DhD9ytVODzQ/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -26,7 +26,7 @@
    "legenda": "Como nasce o rio Amazonas? O Encontro das Águas #BrasilNoMapa #Manaus #Amazonas",
    "link": "https://www.instagram.com/reel/DhD5ICVMn0h/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -44,7 +44,7 @@
    "legenda": "Como o Cristo Redentor ficou de pé no Corcovado? #BrasilNoMapa #CristoRedentor #RiodeJaneiro",
    "link": "https://www.instagram.com/reel/DhDhRHbhpcN/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -53,7 +53,7 @@
    "legenda": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
    "link": "https://www.instagram.com/reel/DhDTHl1B9oD/",
    "tipo": "REELS",
-   "curtidas": 40,
+   "curtidas": 65,
    "comentarios": 0
   },
   {
@@ -414,7 +414,7 @@
   {
    "titulo": "Como nasce o rio Amazonas? O Encontro das Águas #Shorts",
    "quando": "2026-12-17T19:10:55Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4013dgIAXvI"
@@ -430,7 +430,7 @@
   {
    "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #Shorts",
    "quando": "2026-12-17T15:41:29Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1zoLTm2tGbM"
@@ -462,7 +462,7 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-14T08:14:44Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NUYyqNHGFJc"
@@ -502,7 +502,7 @@
   {
    "titulo": "Canindé de São Francisco (SE) nasceu de um curtume #Shorts",
    "quando": "2026-12-14T08:05:12Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/84HzftsxxbM"
@@ -574,7 +574,7 @@
   {
    "titulo": "Canindé de São Francisco: 5 mitos do sertão derrubados #Shorts",
    "quando": "2026-12-13T08:29:39Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WS8sBvgbgcU"
@@ -718,16 +718,23 @@
  ],
  "facebook": [
   {
+   "titulo": "Como Fernando de Noronha nasceu do fundo do mar? #BrasilNoMapa #Noronha #Pernambuco",
+   "quando": "2026-12-17T20:19:57+0000",
+   "views": 80,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1428474932433716/"
+  },
+  {
    "titulo": "Como a Ponte Rio-Niterói foi construída? #BrasilNoMapa #RioDeJaneiro #Niterói",
    "quando": "2026-12-17T19:51:13+0000",
-   "views": 0,
+   "views": 214,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/4581157298769672/"
   },
   {
    "titulo": "Como nasce o rio Amazonas? O Encontro das Águas #BrasilNoMapa #Manaus #Amazonas",
    "quando": "2026-12-17T19:10:40+0000",
-   "views": 0,
+   "views": 245,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1827936645090242/"
   },
@@ -741,7 +748,7 @@
   {
    "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #BrasilNoMapa #CristoRedentor #RiodeJaneiro",
    "quando": "2026-12-17T16:01:50+0000",
-   "views": 145,
+   "views": 203,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/3521935148194667/"
   },
@@ -989,19 +996,12 @@
    "views": 21,
    "segundos": 135,
    "link": "https://www.facebook.com/reel/1940229216958954/"
-  },
-  {
-   "titulo": "Macuco (RJ): o município com menos gente do estado #BrasilNoMapa #Macuco #RiodeJaneiro",
-   "quando": "2026-12-11T00:22:04+0000",
-   "views": 20,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/1511944234134098/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 15,
-  "fan_count": 15
+  "followers_count": 17,
+  "fan_count": 17
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",

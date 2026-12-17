@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-17T20:10:03+00:00",
+ "conferido": "2026-12-17T22:17:35+00:00",
  "reels": [
   {
    "id": "18004289709051696",
@@ -7,7 +7,7 @@
    "legenda": "Como o cerrado de Mato Grosso guarda água para a seca? #MatoGrossoNoMapa #Cerrado #Água",
    "link": "https://www.instagram.com/reel/DhD8UMkBOm4/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 5,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -26,7 +26,7 @@
    "legenda": "Como a Transpantaneira atravessa o Pantanal alagado? #MatoGrossoNoMapa #Pantanal #Estrada",
    "link": "https://www.instagram.com/reel/DhD3VI1OFR8/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 11,
    "comentarios": 0
   },
   {
@@ -35,7 +35,7 @@
    "legenda": "Para onde vai a chuva de Mato Grosso? São 3 destinos #MatoGrossoNoMapa #Rios #Pantanal",
    "link": "https://www.instagram.com/reel/DhD1Kc0AF3k/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 14,
    "comentarios": 0
   },
   {
@@ -479,7 +479,7 @@
   {
    "titulo": "Como a onça-pintada caça no Pantanal? #Shorts",
    "quando": "2026-12-17T19:20:21Z",
-   "views": 0,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/17UiyM4d-nA"
@@ -487,7 +487,7 @@
   {
    "titulo": "Como a Transpantaneira atravessa o Pantanal alagado? #Shorts",
    "quando": "2026-12-17T18:54:53Z",
-   "views": 4,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TDqK-Pr9kdg"
@@ -495,7 +495,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #Shorts",
    "quando": "2026-12-17T18:36:12Z",
-   "views": 12,
+   "views": 22,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/JVXelBfYxoQ"
@@ -503,15 +503,15 @@
   {
    "titulo": "Como Mato Grosso colhe soja e milho no mesmo ano? #Shorts",
    "quando": "2026-12-17T15:45:14Z",
-   "views": 87,
-   "curtidas": 0,
+   "views": 116,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7veVgRL9ReY"
   },
   {
    "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #Shorts",
    "quando": "2026-12-17T13:42:04Z",
-   "views": 864,
+   "views": 875,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/RtPoo7hmJC4"
@@ -599,7 +599,7 @@
   {
    "titulo": "Diamantino (MT): a cidade que nasceu do ouro e dos diamantes #Shorts",
    "quando": "2026-12-13T08:45:18Z",
-   "views": 611,
+   "views": 612,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/L4BoqUwPSBY"
@@ -793,14 +793,14 @@
   {
    "titulo": "Como o cerrado de Mato Grosso guarda água para a seca? #MatoGrossoNoMapa #Cerrado #Água",
    "quando": "2026-12-17T19:36:25+0000",
-   "views": 64,
+   "views": 206,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1761547315394270/"
   },
   {
    "titulo": "Como a onça-pintada caça no Pantanal? #MatoGrossoNoMapa #Onça #Pantanal",
    "quando": "2026-12-17T19:17:45+0000",
-   "views": 0,
+   "views": 4,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/1181816601071104/"
   },
@@ -814,7 +814,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #MatoGrossoNoMapa #Rios #Pantanal",
    "quando": "2026-12-17T18:33:50+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1646622746655727/"
   },
@@ -828,14 +828,14 @@
   {
    "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #MatoGrossoNoMapa #Tuiuiú #Pantanal",
    "quando": "2026-12-17T13:39:49+0000",
-   "views": 211,
+   "views": 213,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/2075763793110533/"
   },
   {
    "titulo": "A cidade que desafiou o Pantanal: Poconé #pocone #MatoGrossoNoMapa",
    "quando": "2026-12-15T21:41:02+0000",
-   "views": 432,
+   "views": 433,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1934646417950362/"
   },
@@ -1078,7 +1078,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3306,
+  "followers_count": 3305,
   "media_count": 116
  }
 }
