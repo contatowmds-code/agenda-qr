@@ -1048,7 +1048,10 @@
   "drive_id": "1v7arpJUJW_BxAN4W4uvC0lYQtIKtTsDf",
   "tamanho": 91784969,
   "ia": true,
-  "sha256": "16aa36ba9edf84be3d7c4cee2ccc52c9415f87d266ec4511e25ff180e111b9b0"
+  "sha256": "16aa36ba9edf84be3d7c4cee2ccc52c9415f87d266ec4511e25ff180e111b9b0",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-malha-a.mp4",
+  "gh_asset": 896118637,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-soja-milho-a Como Mato Grosso colhe soja ",
