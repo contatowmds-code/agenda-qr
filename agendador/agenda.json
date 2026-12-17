@@ -1070,7 +1070,10 @@
   "drive_id": "1yAJaslAmY69OWkB0G29jmf8Rv2kNkn3t",
   "tamanho": 109982123,
   "ia": true,
-  "sha256": "0aa6dc6acb4db0065d57128549b6c291bd0f62cadf278626c8e123e541ef4013"
+  "sha256": "0aa6dc6acb4db0065d57128549b6c291bd0f62cadf278626c8e123e541ef4013",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-balao-a.mp4",
+  "gh_asset": 896031322,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-malha-a Como o fio vira camiseta em Blume",
