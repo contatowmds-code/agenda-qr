@@ -853,7 +853,7 @@
   "gh_asset": 871478167,
   "drive_apagado": true,
   "erros": {
-   "instagram": "processar: {'id': '18025415003766256', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}"
+   "instagram": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v21.0/18025417184766256?fields=status_code%2Cstatus&access_token=EAAWIPd4ZBzHQBTQEaZCTtF2dibmO3INtal6K765sGXAr7I2ABA4vryZClMFqQvZC1rDUZBesNDmDzh9DXeg0whcg49hRqnkPuJDoUzSxmP4VZBKbICBgFiDmVwvMzEeq77maSLf9muqmWD2X"
   },
   "feito": {
    "facebook": "1451126027185470",
