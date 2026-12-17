@@ -723,7 +723,10 @@
   "sha256": "a58a6c2fdc8a73306b6adf3d40fe6b5d71b68a41b7fa4bcfc5a6cc12b4d1ed70",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-7812130101.mp4",
   "gh_asset": 895493159,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "7oJ_wCw4lJQ"
+  }
  },
  {
   "id": "mapa-sc construtor-porto-a Como funciona o Porto de Itajaí?",
