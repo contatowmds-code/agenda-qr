@@ -1639,6 +1639,9 @@
   "drive_id": "1PP3c515ahxq49S0eLe_YocC2KTWIlSIA",
   "tamanho": 113806648,
   "ia": true,
-  "sha256": "92c27d75aae161092f338b989dba1efaf362f49c3508c3865dfa1e473c9d1f76"
+  "sha256": "92c27d75aae161092f338b989dba1efaf362f49c3508c3865dfa1e473c9d1f76",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-chuva-a.mp4",
+  "gh_asset": 896566808,
+  "drive_apagado": true
  }
 ]
