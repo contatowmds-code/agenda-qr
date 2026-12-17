@@ -1385,7 +1385,10 @@
   "drive_id": "1xCNtxIBBQEkv3GQ5d1IgTUiqIwx3N4Ai",
   "tamanho": 115199128,
   "ia": true,
-  "sha256": "fffad1b0e8abe23ea0b9ab01a2981707191a46dd5620195a462ff18a5eea6ee2"
+  "sha256": "fffad1b0e8abe23ea0b9ab01a2981707191a46dd5620195a462ff18a5eea6ee2",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-fronteira-a.mp4",
+  "gh_asset": 896247801,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-transpantaneira-a Como a Transpantaneira ",
