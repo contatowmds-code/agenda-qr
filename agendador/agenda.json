@@ -937,7 +937,10 @@
   "drive_id": "12-X2IbW86dEW1ztzhQz2umsYjwAC5-Kh",
   "tamanho": 123887770,
   "ia": true,
-  "sha256": "4c9a67eac9818cb105dc63a149fe8a9f1afc3943a37def12b93e983a737591b6"
+  "sha256": "4c9a67eac9818cb105dc63a149fe8a9f1afc3943a37def12b93e983a737591b6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-1712260101.mp4",
+  "gh_asset": 902639927,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 7913121001 Como a Cooxupé leva o café do pé à xícara",
