@@ -1,20 +1,39 @@
 {
- "conferido": "2026-12-18T01:22:12+00:00",
+ "conferido": "2026-12-18T03:58:29+00:00",
  "reels": [
+  {
+   "id": "18402480028160165",
+   "quando": "2026-12-18T03:53:03+0000",
+   "legenda": "3 lugares de Canela que só quem é de lá conhece #Canela #GauchoNoMapa #SerraGaucha",
+   "link": "https://www.instagram.com/reel/DhE1IzHhMG1/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18025833044954283",
+   "quando": "2026-12-18T03:24:21+0000",
+   "legenda": "Bento Gonçalves: 1ª região do vinho com selo de origem #GauchoNoMapa #BentoGonçalves #Vinho",
+   "link": "https://www.instagram.com/reel/DhEx4GlMsCN/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18092608142703547",
    "quando": "2026-12-17T19:44:42+0000",
    "legenda": "Mata (RS): a cidade da pedra que já foi madeira #GaúchoNoMapa #Mata #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhD9R3rhnIv/",
    "tipo": "REELS",
-   "curtidas": 28,
-   "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
+   "curtidas": 31,
+   "comentarios": 3,
    "comentarios_top": [
     "Faz dois lajeados",
-    "Mata"
+    "Mata",
+    "Faz de condor"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -32,7 +51,7 @@
    "legenda": "Como a azeitona vira azeite no pampa gaúcho? #GauchoNoMapa #Azeite #Olival",
    "link": "https://www.instagram.com/reel/DhDyHSBh-WQ/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -41,7 +60,7 @@
    "legenda": "Como nasce o charque? As charqueadas de Pelotas #GauchoNoMapa #Charque #Pelotas",
    "link": "https://www.instagram.com/reel/DhDw-14BqUB/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 10,
    "comentarios": 0
   },
   {
@@ -50,7 +69,7 @@
    "legenda": "Como o balão de ar quente sobe? Voo em Torres, RS #GauchoNoMapa #Torres #Balão",
    "link": "https://www.instagram.com/reel/DhDtGsIBXLH/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -59,7 +78,7 @@
    "legenda": "Por que a hortênsia fica azul ou rosa? #GauchoNoMapa #Hortênsia #Gramado",
    "link": "https://www.instagram.com/reel/DhDgMRIBfyI/",
    "tipo": "REELS",
-   "curtidas": 14,
+   "curtidas": 17,
    "comentarios": 1,
    "comentarios_top": [
     "Errado, tem também roxa, branca, amarela"
@@ -73,7 +92,7 @@
    "legenda": "Como o carvão de Candiota vira luz? #GauchoNoMapa #Candiota #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhDQsqVuEYv/",
    "tipo": "REELS",
-   "curtidas": 30,
+   "curtidas": 31,
    "comentarios": 0
   },
   {
@@ -360,31 +379,29 @@
    "tipo": "REELS",
    "curtidas": 24,
    "comentarios": 0
-  },
-  {
-   "id": "17917720887579658",
-   "quando": "2026-12-12T04:11:07+0000",
-   "legenda": "Como nasce uma faca Tramontina? #GauchoNoMapa #Tramontina #RioGrandedoSul",
-   "link": "https://www.instagram.com/reel/Dg1abYihH9V/",
-   "tipo": "REELS",
-   "curtidas": 40,
-   "comentarios": 0
-  },
-  {
-   "id": "18094333979260041",
-   "quando": "2026-12-12T04:05:21+0000",
-   "legenda": "Como o arroz chega no seu prato? #GauchoNoMapa #Arroz #RioGrandedoSul",
-   "link": "https://www.instagram.com/reel/Dg1Zzh2sAGg/",
-   "tipo": "REELS",
-   "curtidas": 47,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "3 lugares de Canela que só quem é de lá conhece #Shorts",
+   "quando": "2026-12-18T03:54:46Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/wvwYiYSmSps"
+  },
+  {
+   "titulo": "Bento Gonçalves: 1ª região do vinho com selo de origem #Shorts",
+   "quando": "2026-12-18T03:22:20Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/AHzZ1Y7FYsA"
+  },
+  {
    "titulo": "Mata (RS): a cidade da pedra que já foi madeira #Shorts",
    "quando": "2026-12-17T19:46:19Z",
-   "views": 506,
+   "views": 838,
    "curtidas": 10,
    "comentarios": 4,
    "link": "https://youtu.be/aAH2zo0KKZM"
@@ -392,7 +409,7 @@
   {
    "titulo": "Como nasce o cânion Itaimbezinho? Aparados da Serra #Shorts",
    "quando": "2026-12-17T19:00:00Z",
-   "views": 65,
+   "views": 80,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JF-eR9B-cYQ"
@@ -400,7 +417,7 @@
   {
    "titulo": "Como a azeitona vira azeite no pampa gaúcho? #Shorts",
    "quando": "2026-12-17T18:09:58Z",
-   "views": 15,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HqJCOBgcvtw"
@@ -408,15 +425,15 @@
   {
    "titulo": "Como nasce o charque? As charqueadas de Pelotas #Shorts",
    "quando": "2026-12-17T17:59:40Z",
-   "views": 30,
-   "curtidas": 0,
+   "views": 40,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MfjdGg4AkSk"
   },
   {
    "titulo": "Como o balão de ar quente sobe? Voo em Torres, RS #Shorts",
    "quando": "2026-12-17T17:25:43Z",
-   "views": 72,
+   "views": 84,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/izHXbHvieDg"
@@ -424,7 +441,7 @@
   {
    "titulo": "Por que a hortênsia fica azul ou rosa? #Shorts",
    "quando": "2026-12-17T15:27:58Z",
-   "views": 380,
+   "views": 510,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/xGiKk6e1dNM"
@@ -432,7 +449,7 @@
   {
    "titulo": "Como o carvão de Candiota vira luz? #Shorts",
    "quando": "2026-12-17T13:13:07Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qvJPX5hLdic"
@@ -440,7 +457,7 @@
   {
    "titulo": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #Shorts",
    "quando": "2026-12-15T03:49:22Z",
-   "views": 59,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JqKAmUFseu4"
@@ -448,7 +465,7 @@
   {
    "titulo": "4 mitos sobre a Lagoa dos Patos que quase todo mundo acredita #Shorts",
    "quando": "2026-12-15T02:07:08Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZZGggsKzYNo"
@@ -456,7 +473,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
    "quando": "2026-12-15T00:40:43Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0ysCGiJCCVA"
@@ -496,7 +513,7 @@
   {
    "titulo": "Como a Randon faz uma carreta? Do motor ao freio #Shorts",
    "quando": "2026-12-13T09:02:01Z",
-   "views": 545,
+   "views": 546,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/UXGdSWkaHiQ"
@@ -528,7 +545,7 @@
   {
    "titulo": "Como a Marcopolo faz um ônibus em Caxias do Sul? #Shorts",
    "quando": "2026-12-12T16:57:05Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/rwZ8BEXbsy4"
@@ -576,7 +593,7 @@
   {
    "titulo": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #Shorts",
    "quando": "2026-12-12T11:34:18Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4d29fV_aV7I"
@@ -648,7 +665,7 @@
   {
    "titulo": "Como nasceu o churrasco gaúcho? #Shorts",
    "quando": "2026-12-12T07:57:16Z",
-   "views": 209,
+   "views": 210,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/U-MWjDcUnp4"
@@ -684,25 +701,23 @@
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/VprHsis590k"
-  },
-  {
-   "titulo": "Como o arroz chega no seu prato? #Shorts",
-   "quando": "2026-12-12T04:03:36Z",
-   "views": 1201,
-   "curtidas": 30,
-   "comentarios": 0,
-   "link": "https://youtu.be/5vYxYhYlOdM"
-  },
-  {
-   "titulo": "Como o vinho nasce na Serra Gaúcha? #Shorts",
-   "quando": "2026-12-12T03:51:25Z",
-   "views": 987,
-   "curtidas": 13,
-   "comentarios": 0,
-   "link": "https://youtu.be/bXtuRWAjHTw"
   }
  ],
  "facebook": [
+  {
+   "titulo": "3 lugares de Canela que só quem é de lá conhece #Canela #GauchoNoMapa #SerraGaucha",
+   "quando": "2026-12-18T03:53:10+0000",
+   "views": 0,
+   "segundos": 154,
+   "link": "https://www.facebook.com/reel/2215979015622002/"
+  },
+  {
+   "titulo": "Bento Gonçalves: 1ª região do vinho com selo de origem #GauchoNoMapa #BentoGonçalves #Vinho",
+   "quando": "2026-12-18T03:24:27+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1147721294726994/"
+  },
   {
    "titulo": "Mata (RS): a cidade da pedra que já foi madeira #GaúchoNoMapa #Mata #RioGrandeDoSul",
    "quando": "2026-12-17T19:44:49+0000",
@@ -713,7 +728,7 @@
   {
    "titulo": "Como nasce o cânion Itaimbezinho? Aparados da Serra #GauchoNoMapa #Itaimbezinho #Cânion",
    "quando": "2026-12-17T18:57:29+0000",
-   "views": 195,
+   "views": 210,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1170610158846602/"
   },
@@ -727,21 +742,21 @@
   {
    "titulo": "Como nasce o charque? As charqueadas de Pelotas #GauchoNoMapa #Charque #Pelotas",
    "quando": "2026-12-17T17:57:22+0000",
-   "views": 186,
+   "views": 203,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/3430227827161391/"
   },
   {
    "titulo": "Como o balão de ar quente sobe? Voo em Torres, RS #GauchoNoMapa #Torres #Balão",
    "quando": "2026-12-17T17:23:27+0000",
-   "views": 191,
+   "views": 195,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1233239669367859/"
   },
   {
    "titulo": "Por que a hortênsia fica azul ou rosa? #GauchoNoMapa #Hortênsia #Gramado",
    "quando": "2026-12-17T15:30:33+0000",
-   "views": 196,
+   "views": 197,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1031111090067735/"
   },
@@ -968,20 +983,6 @@
    "views": 0,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/1499409848816944/"
-  },
-  {
-   "titulo": "Como nasce uma faca Tramontina? #GauchoNoMapa #Tramontina #RioGrandedoSul",
-   "quando": "2026-12-12T04:10:56+0000",
-   "views": 0,
-   "segundos": 66,
-   "link": "https://www.facebook.com/reel/28734499932891955/"
-  },
-  {
-   "titulo": "Como o arroz chega no seu prato? #GauchoNoMapa #Arroz #RioGrandedoSul",
-   "quando": "2026-12-12T04:05:28+0000",
-   "views": 0,
-   "segundos": 65,
-   "link": "https://www.facebook.com/reel/1059923187137552/"
   }
  ],
  "pagina": {
@@ -991,7 +992,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2008,
-  "media_count": 154
+  "followers_count": 2015,
+  "media_count": 158
  }
 }

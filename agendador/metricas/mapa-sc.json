@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-18T01:22:12+00:00",
+ "conferido": "2026-12-18T03:58:29+00:00",
  "reels": [
+  {
+   "id": "18173638120489876",
+   "quando": "2026-12-18T03:48:17+0000",
+   "legenda": "Urubici (SC): estrada dentro de uma rocha de 90 m #CatarinenseNoMapa #Urubici #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DhE0nlZhEs_/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz macieira"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18043461860907312",
    "quando": "2026-12-17T20:23:24+0000",
@@ -9,7 +24,6 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "São José do Cedro!! Por favor"
    ],
@@ -74,7 +88,7 @@
    "legenda": "Como o frango do Oeste catarinense chega ao mundo? #CatarinenseNoMapa #Frango #Chapecó",
    "link": "https://www.instagram.com/reel/DhDve-ivUoN/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -109,8 +123,8 @@
    "curtidas": 5,
    "comentarios": 2,
    "comentarios_top": [
-    "Faz de São José do Cedro!!! Por favor",
-    "Chapecó-sc"
+    "Chapecó-sc",
+    "Faz de São José do Cedro!!! Por favor"
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
@@ -121,7 +135,7 @@
    "legenda": "Por que a baleia-franca vem a Santa Catarina? #CatarinenseNoMapa #BaleiaFranca #Garopaba",
    "link": "https://www.instagram.com/reel/DhDqVZfBn4U/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 10,
    "comentarios": 0
   },
   {
@@ -153,7 +167,7 @@
    "legenda": "Como funciona o Porto de Itajaí? #CatarinenseNoMapa #Itajaí #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhDelYWRp84/",
    "tipo": "REELS",
-   "curtidas": 14,
+   "curtidas": 15,
    "comentarios": 0
   },
   {
@@ -424,30 +438,29 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18040608299886836",
-   "quando": "2026-12-15T05:32:51+0000",
-   "legenda": "Laguna e o farol #laguna #farol #catarinensenomapa",
-   "link": "https://www.instagram.com/reel/Dg9SLdWu6aE/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Urubici (SC): estrada dentro de uma rocha de 90 m #Shorts",
+   "quando": "2026-12-18T03:46:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/igobubSyXJg"
+  },
+  {
    "titulo": "Leoberto Leal (SC): 71% da lavoura vem de uma só planta #Shorts",
    "quando": "2026-12-17T20:21:15Z",
-   "views": 8,
+   "views": 16,
    "curtidas": 0,
-   "comentarios": 2,
+   "comentarios": 3,
    "link": "https://youtu.be/dWrVyr_HKO8"
   },
   {
    "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #Shorts",
    "quando": "2026-12-17T20:02:30Z",
-   "views": 20,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1t16a89Mp4c"
@@ -455,7 +468,7 @@
   {
    "titulo": "Salete (SC): a cidade com nome de santa e mais de 81 mil suínos #Shorts",
    "quando": "2026-12-17T19:15:35Z",
-   "views": 11,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p4IpY0iCzeY"
@@ -463,7 +476,7 @@
   {
    "titulo": "Araranguá (SC): do Caminho dos Conventos aos 77 mil moradores #Shorts",
    "quando": "2026-12-17T18:20:34Z",
-   "views": 8,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4S7KYXdmQzA"
@@ -471,7 +484,7 @@
   {
    "titulo": "Como nascem as dunas da Joaquina, em Floripa? #Shorts",
    "quando": "2026-12-17T18:14:03Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HKYrK77o50g"
@@ -479,7 +492,7 @@
   {
    "titulo": "Como o frango do Oeste catarinense chega ao mundo? #Shorts",
    "quando": "2026-12-17T17:42:00Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AHhI13NbjHo"
@@ -487,7 +500,7 @@
   {
    "titulo": "São Joaquim (SC): a cidade onde a maçã rende mais de R$ 1 bilhão #Shorts",
    "quando": "2026-12-17T17:36:56Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/E58-1xIJGnQ"
@@ -495,7 +508,7 @@
   {
    "titulo": "Como o fio vira camiseta em Blumenau e Brusque? #Shorts",
    "quando": "2026-12-17T17:27:20Z",
-   "views": 10,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g7kfOxDuD0Q"
@@ -503,23 +516,23 @@
   {
    "titulo": "Rancho Queimado (SC): mais da metade da lavoura é morango #Shorts",
    "quando": "2026-12-17T17:07:45Z",
-   "views": 8,
-   "curtidas": 0,
+   "views": 11,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/EUDBV0wEqq4"
   },
   {
    "titulo": "Por que a baleia-franca vem a Santa Catarina? #Shorts",
    "quando": "2026-12-17T16:57:02Z",
-   "views": 10,
+   "views": 16,
    "curtidas": 1,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/QSwGLbPR1KY"
   },
   {
    "titulo": "Como nasce o vinho de altitude em SC? #Shorts",
    "quando": "2026-12-17T16:51:42Z",
-   "views": 20,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NwK90y0qHVg"
@@ -527,7 +540,7 @@
   {
    "titulo": "São Cristóvão do Sul (SC): a cidade que nasceu de um cruzamento de tropeiros #Shorts",
    "quando": "2026-12-17T16:34:16Z",
-   "views": 755,
+   "views": 794,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/iibVsNhcQls"
@@ -535,7 +548,7 @@
   {
    "titulo": "Como funciona o Porto de Itajaí? #Shorts",
    "quando": "2026-12-17T15:13:27Z",
-   "views": 23,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WfM7U8ymvEk"
@@ -543,7 +556,7 @@
   {
    "titulo": "Como a Embraco faz o frio da geladeira? #Shorts",
    "quando": "2026-12-17T13:03:47Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7oJ_wCw4lJQ"
@@ -551,7 +564,7 @@
   {
    "titulo": "Porto Belo: a Capital Catarinense dos Transatlânticos #Shorts",
    "quando": "2026-12-17T11:18:01Z",
-   "views": 795,
+   "views": 798,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/1wk-HIJePn8"
@@ -559,7 +572,7 @@
   {
    "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #Shorts",
    "quando": "2026-12-17T09:35:51Z",
-   "views": 284,
+   "views": 294,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/gVV7aTlpbUg"
@@ -567,7 +580,7 @@
   {
    "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #Shorts",
    "quando": "2026-12-17T03:52:28Z",
-   "views": 62,
+   "views": 64,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WMpD7EjLdVA"
@@ -575,7 +588,7 @@
   {
    "titulo": "Rancho Queimado: a Capital Catarinense do Morango #Shorts",
    "quando": "2026-12-17T02:00:41Z",
-   "views": 204,
+   "views": 205,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hkhSVdaDnEM"
@@ -583,7 +596,7 @@
   {
    "titulo": "Alfredo Wagner: Soldados de Sebold e Gruta do Poço Certo #Shorts",
    "quando": "2026-12-17T00:28:27Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/YdCyh-bwP0w"
@@ -591,7 +604,7 @@
   {
    "titulo": "Urupema: a Capital Nacional do Frio e a Cascata que Congela #Shorts",
    "quando": "2026-12-16T23:13:20Z",
-   "views": 183,
+   "views": 185,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NtpMuUO21_A"
@@ -599,7 +612,7 @@
   {
    "titulo": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #Shorts",
    "quando": "2026-12-16T21:51:41Z",
-   "views": 39,
+   "views": 41,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TimArTNDnxk"
@@ -607,7 +620,7 @@
   {
    "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #Shorts",
    "quando": "2026-12-16T20:22:25Z",
-   "views": 70,
+   "views": 84,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TaUqrtr7h5o"
@@ -615,7 +628,7 @@
   {
    "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #Shorts",
    "quando": "2026-12-16T18:30:29Z",
-   "views": 76,
+   "views": 80,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BfwRtLGefyk"
@@ -623,7 +636,7 @@
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
    "quando": "2026-12-16T16:38:14Z",
-   "views": 56,
+   "views": 59,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/55QOKuNKeVI"
@@ -631,7 +644,7 @@
   {
    "titulo": "Garopaba: a Capital do Surf que cresceu 65% #Shorts",
    "quando": "2026-12-16T15:04:42Z",
-   "views": 34,
+   "views": 43,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PDhh_A31N2c"
@@ -639,7 +652,7 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
    "quando": "2026-12-16T13:08:27Z",
-   "views": 53,
+   "views": 54,
    "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/b4fYdTprmqM"
@@ -647,7 +660,7 @@
   {
    "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
    "quando": "2026-12-16T11:20:54Z",
-   "views": 218,
+   "views": 219,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/zbX1lSpv27A"
@@ -655,7 +668,7 @@
   {
    "titulo": "Pomerode: casas gigantes sem um único prego #Shorts",
    "quando": "2026-12-16T09:32:12Z",
-   "views": 263,
+   "views": 264,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/WZr-qCNiP6E"
@@ -663,7 +676,7 @@
   {
    "titulo": "Como a Intelbras fabrica eletrônicos em SC? #Shorts",
    "quando": "2026-12-15T11:18:29Z",
-   "views": 33,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sgmIe0wkT7E"
@@ -671,7 +684,7 @@
   {
    "titulo": "5 passos da maçã da Serra Catarinense até sua mesa #Shorts",
    "quando": "2026-12-15T09:36:03Z",
-   "views": 219,
+   "views": 221,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RWuj9sB1Yw4"
@@ -679,7 +692,7 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 710,
+   "views": 717,
    "curtidas": 18,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
@@ -687,7 +700,7 @@
   {
    "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #Shorts",
    "quando": "2026-12-15T03:53:55Z",
-   "views": 41,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/QNjmNNnhths"
@@ -695,7 +708,7 @@
   {
    "titulo": "Como a maçã de São Joaquim fica crocante o ano todo? #Shorts",
    "quando": "2026-12-15T01:51:58Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VBxgcZNIJy8"
@@ -703,7 +716,7 @@
   {
    "titulo": "Itajaí (SC): Onde navios gigantes passam colados na avenida e o PIB passa de R$ 48 bilhões #Shorts",
    "quando": "2026-12-14T23:30:23Z",
-   "views": 437,
+   "views": 446,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
@@ -711,7 +724,7 @@
   {
    "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
    "quando": "2026-12-13T08:33:54Z",
-   "views": 123,
+   "views": 125,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/T7VVMTwCwEM"
@@ -719,7 +732,7 @@
   {
    "titulo": "Tupy: 5 mitos e verdades sobre o bloco de motor #Shorts",
    "quando": "2026-12-13T08:31:19Z",
-   "views": 110,
+   "views": 112,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q7YeFwWdwGg"
@@ -727,7 +740,7 @@
   {
    "titulo": "Como a Tupy faz um bloco de motor? #Shorts",
    "quando": "2026-12-13T08:27:24Z",
-   "views": 226,
+   "views": 227,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/hr0cFiE5xH8"
@@ -747,17 +760,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/W9TAUdeiJ9w"
-  },
-  {
-   "titulo": "3 segredos da Portobello #Shorts",
-   "quando": "2026-12-12T15:10:18Z",
-   "views": 31,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/44ig88Rg6G4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Urubici (SC): estrada dentro de uma rocha de 90 m #CatarinenseNoMapa #Urubici #SantaCatarina",
+   "quando": "2026-12-18T03:48:22+0000",
+   "views": 0,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1022606737075708/"
+  },
   {
    "titulo": "Leoberto Leal (SC): 71% da lavoura vem de uma só planta #CatarinenseNoMapa #LeobertoLeal #SantaCatarina",
    "quando": "2026-12-17T20:23:32+0000",
@@ -768,7 +780,7 @@
   {
    "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #CatarinenseNoMapa #Maravilha #SantaCatarina",
    "quando": "2026-12-17T20:00:07+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/1031420290020349/"
   },
@@ -1030,13 +1042,6 @@
    "views": 201,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1690121519272943/"
-  },
-  {
-   "titulo": "Laguna e o farol #laguna #farol #catarinensenomapa",
-   "quando": "2026-12-15T05:32:53+0000",
-   "views": 212,
-   "segundos": 100,
-   "link": "https://www.facebook.com/reel/1244552334564547/"
   }
  ],
  "pagina": {
@@ -1046,7 +1051,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13633,
-  "media_count": 200
+  "followers_count": 13634,
+  "media_count": 201
  }
 }
