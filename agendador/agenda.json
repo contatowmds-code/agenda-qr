@@ -587,7 +587,7 @@
   "gh_asset": 871478167,
   "drive_apagado": true,
   "erros": {
-   "instagram": "processar: {'id': '18025945598766256', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}"
+   "instagram": "demorou demais para processar"
   },
   "feito": {
    "facebook": "1451126027185470",
