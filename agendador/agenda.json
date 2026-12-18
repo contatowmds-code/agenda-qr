@@ -1045,7 +1045,10 @@
   "drive_id": "1ip8ZWVPX9UU4wAx1GHzQwJoCGSi08C7h",
   "tamanho": 195509215,
   "ia": true,
-  "sha256": "eea83b189d73d37f308003a2f0df0960338f586e2c0a2723a7c062bd3b15762f"
+  "sha256": "eea83b189d73d37f308003a2f0df0960338f586e2c0a2723a7c062bd3b15762f",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1600303.mp4",
+  "gh_asset": 901007470,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-brotas Brotas: a capital da aventura que ",
