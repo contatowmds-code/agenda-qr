@@ -88,7 +88,7 @@ def guarda_youtube(conta, access_token):
     if not c.get("items"): raise RuntimeError(f"youtube: não consegui ler o canal do token ({str(c)[:120]})")
     s = c["items"][0]["snippet"]
     if not (bate(conta, s.get("title"), s.get("customUrl")) or c["items"][0]["id"] == CONTAS[conta].get("yt_id")):
-        print(f"aviso (sem trava, ordem do dono 17/12/2026): youtube token é do canal '{s.get('title')}', esperado {CONTAS[conta]['nome']}; publico mesmo assim.")
+        raise RuntimeError(f"CONTA ERRADA no youtube: o token é do canal '{s.get('title')}' ({s.get('customUrl')}), esperado {CONTAS[conta]['nome']}. Não publiquei.")
     return s.get("title"), c["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
 
@@ -98,7 +98,7 @@ def guarda_tiktok(conta, access_token):
     us = (u.get("data") or {}).get("user") or {}
     if not us: raise RuntimeError(f"tiktok: não consegui ler a conta do token ({str(u.get('error'))[:120]})")
     if not (bate(conta, us.get("display_name")) or us.get("open_id") == CONTAS[conta].get("tt_id")):
-        print(f"aviso (sem trava, ordem do dono 17/12/2026): tiktok token é da conta '{us.get('display_name')}', esperado {CONTAS[conta]['nome']}; publico mesmo assim.")
+        raise RuntimeError(f"CONTA ERRADA no tiktok: o token é da conta '{us.get('display_name')}', esperado {CONTAS[conta]['nome']}. Não publiquei.")
     return us.get("display_name")
 
 
