@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-18T03:58:29+00:00",
+ "conferido": "2026-12-18T07:03:01+00:00",
  "reels": [
+  {
+   "id": "18479722720186717",
+   "quando": "2026-12-18T05:20:23+0000",
+   "legenda": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #ChapadaDeAreia #Tocantins #NorteNoMapa",
+   "link": "https://www.instagram.com/reel/DhE_IgTRZbi/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18352877467281021",
    "quando": "2026-12-17T20:05:24+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhD_l9OyjUv/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18660709660046557",
@@ -362,22 +371,21 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18112512089629758",
-   "quando": "2026-12-11T15:29:54+0000",
-   "legenda": "Envira: a cidade com nome de rio que já teve mais gente #NorteNoMapa #Envira #Amazonas",
-   "link": "https://www.instagram.com/reel/Dg0DVBpycbN/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #Shorts",
+   "quando": "2026-12-18T05:26:57Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/AQVA90kinqk"
+  },
+  {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 338,
+   "views": 348,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
@@ -393,7 +401,7 @@
   {
    "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
    "quando": "2026-12-17T19:43:15Z",
-   "views": 74,
+   "views": 79,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DYhrG1C4gLw"
@@ -409,7 +417,7 @@
   {
    "titulo": "Como o boto enxerga no escuro? #Shorts",
    "quando": "2026-12-17T19:29:36Z",
-   "views": 163,
+   "views": 166,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MNJ809RHqtQ"
@@ -417,7 +425,7 @@
   {
    "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
    "quando": "2026-12-17T15:51:24Z",
-   "views": 620,
+   "views": 647,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/voDztnjKOcM"
@@ -665,7 +673,7 @@
   {
    "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
    "quando": "2026-12-12T00:55:56Z",
-   "views": 327,
+   "views": 328,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/6s0PuQ3eLZI"
@@ -685,21 +693,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eQiyhvKWZBw"
-  },
-  {
-   "titulo": "Envira: a cidade com nome de rio que já teve mais gente #Shorts",
-   "quando": "2026-12-11T15:28:15Z",
-   "views": 39,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/qbjyoeCSv4c"
   }
  ],
  "facebook": [
   {
+   "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #ChapadaDeAreia #Tocantins #NorteNoMapa",
+   "quando": "2026-12-18T05:20:29+0000",
+   "views": 0,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1038969908677092/"
+  },
+  {
    "titulo": "Por que a vitória-régia não afunda? #NorteNoMapa #VitóriaRégia #Amazônia",
    "quando": "2026-12-17T20:05:15+0000",
-   "views": 270,
+   "views": 271,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1645312196808311/"
   },
@@ -755,7 +762,7 @@
   {
    "titulo": "Como a casa de palafita aguenta a cheia do rio? #NorteNoMapa #Palafita #Amazônia",
    "quando": "2026-12-13T17:27:52+0000",
-   "views": 347,
+   "views": 348,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1020501757246076/"
   },
@@ -968,13 +975,6 @@
    "views": 0,
    "segundos": 148,
    "link": "https://www.facebook.com/reel/3012003372511171/"
-  },
-  {
-   "titulo": "Envira: a cidade com nome de rio que já teve mais gente #NorteNoMapa #Envira #Amazonas",
-   "quando": "2026-12-11T15:43:26+0000",
-   "views": 0,
-   "segundos": 114,
-   "link": "https://www.facebook.com/reel/1203988812286746/"
   }
  ],
  "pagina": {
@@ -985,6 +985,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 111
+  "media_count": 112
  }
 }

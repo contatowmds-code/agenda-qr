@@ -1,15 +1,56 @@
 {
- "conferido": "2026-12-18T03:58:29+00:00",
+ "conferido": "2026-12-18T07:03:01+00:00",
  "reels": [
+  {
+   "id": "18049008380832640",
+   "quando": "2026-12-18T05:53:52+0000",
+   "legenda": "Canela em 3 coisas: brasão, Caminho das Graças e Árvore dos Parques #Canela #GauchoNoMapa",
+   "link": "https://www.instagram.com/reel/DhFDAMNh5cl/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18424066960082500",
+   "quando": "2026-12-18T05:13:54+0000",
+   "legenda": "Por que União da Serra é assim? Nasceu de dois lugares #RioGrandeDoSul #UniãoDaSerra #GaúchoNoMapa",
+   "link": "https://www.instagram.com/reel/DhE-bC8TFMi/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Santiago"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18144600305503936",
+   "quando": "2026-12-18T04:52:45+0000",
+   "legenda": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Canela #GauchoNoMapa #RS",
+   "link": "https://www.instagram.com/reel/DhE7_dTIia8/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0
+  },
+  {
+   "id": "18115522493250302",
+   "quando": "2026-12-18T04:39:31+0000",
+   "legenda": "Bento Gonçalves não nasceu com esse nome! 6 mitos x verdades #GauchoNoMapa #BentoGonçalves",
+   "link": "https://www.instagram.com/reel/DhE6crkSTaN/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18402480028160165",
    "quando": "2026-12-18T03:53:03+0000",
    "legenda": "3 lugares de Canela que só quem é de lá conhece #Canela #GauchoNoMapa #SerraGaucha",
    "link": "https://www.instagram.com/reel/DhE1IzHhMG1/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18025833044954283",
@@ -26,12 +67,12 @@
    "legenda": "Mata (RS): a cidade da pedra que já foi madeira #GaúchoNoMapa #Mata #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhD9R3rhnIv/",
    "tipo": "REELS",
-   "curtidas": 31,
+   "curtidas": 32,
    "comentarios": 3,
    "comentarios_top": [
+    "Faz de condor",
     "Faz dois lajeados",
-    "Mata",
-    "Faz de condor"
+    "Mata"
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
@@ -51,7 +92,7 @@
    "legenda": "Como a azeitona vira azeite no pampa gaúcho? #GauchoNoMapa #Azeite #Olival",
    "link": "https://www.instagram.com/reel/DhDyHSBh-WQ/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -60,7 +101,7 @@
    "legenda": "Como nasce o charque? As charqueadas de Pelotas #GauchoNoMapa #Charque #Pelotas",
    "link": "https://www.instagram.com/reel/DhDw-14BqUB/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 11,
    "comentarios": 0
   },
   {
@@ -78,7 +119,7 @@
    "legenda": "Por que a hortênsia fica azul ou rosa? #GauchoNoMapa #Hortênsia #Gramado",
    "link": "https://www.instagram.com/reel/DhDgMRIBfyI/",
    "tipo": "REELS",
-   "curtidas": 17,
+   "curtidas": 23,
    "comentarios": 1,
    "comentarios_top": [
     "Errado, tem também roxa, branca, amarela"
@@ -343,57 +384,53 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18061681664569921",
-   "quando": "2026-12-12T07:08:50+0000",
-   "legenda": "4 mitos do churrasco gaúcho que você acredita #GauchoNoMapa #Churrasco #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg1u0Ebxi9X/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18123315508969985",
-   "quando": "2026-12-12T04:59:03+0000",
-   "legenda": "Como a araucária faz o pinhão? #GauchoNoMapa #Pinhão #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg1f6hWApS0/",
-   "tipo": "REELS",
-   "curtidas": 67,
-   "comentarios": 0
-  },
-  {
-   "id": "18067006004792436",
-   "quando": "2026-12-12T04:31:14+0000",
-   "legenda": "3 mitos sobre a faca Tramontina que você acredita #GauchoNoMapa #Tramontina #RioGrandedoSul",
-   "link": "https://www.instagram.com/reel/Dg1cysKhe32/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18226925023356310",
-   "quando": "2026-12-12T04:27:33+0000",
-   "legenda": "Como o vento vira luz? #GauchoNoMapa #EnergiaEólica #RioGrandedoSul",
-   "link": "https://www.instagram.com/reel/Dg1cTgczZg_/",
-   "tipo": "REELS",
-   "curtidas": 24,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "3 lugares de Canela que só quem é de lá conhece #Shorts",
-   "quando": "2026-12-18T03:54:46Z",
+   "titulo": "Canela em 3 coisas: brasão, Caminho das Graças e Árvore dos Parques #Shorts",
+   "quando": "2026-12-18T05:52:26Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UiruQFFjl7w"
+  },
+  {
+   "titulo": "Por que União da Serra é assim? Nasceu de dois lugares #Shorts",
+   "quando": "2026-12-18T05:16:35Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/azkIA79pZZQ"
+  },
+  {
+   "titulo": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Shorts",
+   "quando": "2026-12-18T04:55:11Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_z7pfzvOX74"
+  },
+  {
+   "titulo": "Bento Gonçalves não nasceu com esse nome! 6 mitos x verdades #Shorts",
+   "quando": "2026-12-18T04:37:12Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/1lilqmHVaXU"
+  },
+  {
+   "titulo": "3 lugares de Canela que só quem é de lá conhece #Shorts",
+   "quando": "2026-12-18T03:54:46Z",
+   "views": 9,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wvwYiYSmSps"
   },
   {
    "titulo": "Bento Gonçalves: 1ª região do vinho com selo de origem #Shorts",
    "quando": "2026-12-18T03:22:20Z",
-   "views": 0,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AHzZ1Y7FYsA"
@@ -401,7 +438,7 @@
   {
    "titulo": "Mata (RS): a cidade da pedra que já foi madeira #Shorts",
    "quando": "2026-12-17T19:46:19Z",
-   "views": 838,
+   "views": 861,
    "curtidas": 10,
    "comentarios": 4,
    "link": "https://youtu.be/aAH2zo0KKZM"
@@ -409,7 +446,7 @@
   {
    "titulo": "Como nasce o cânion Itaimbezinho? Aparados da Serra #Shorts",
    "quando": "2026-12-17T19:00:00Z",
-   "views": 80,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JF-eR9B-cYQ"
@@ -417,7 +454,7 @@
   {
    "titulo": "Como a azeitona vira azeite no pampa gaúcho? #Shorts",
    "quando": "2026-12-17T18:09:58Z",
-   "views": 21,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HqJCOBgcvtw"
@@ -425,7 +462,7 @@
   {
    "titulo": "Como nasce o charque? As charqueadas de Pelotas #Shorts",
    "quando": "2026-12-17T17:59:40Z",
-   "views": 40,
+   "views": 47,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MfjdGg4AkSk"
@@ -433,7 +470,7 @@
   {
    "titulo": "Como o balão de ar quente sobe? Voo em Torres, RS #Shorts",
    "quando": "2026-12-17T17:25:43Z",
-   "views": 84,
+   "views": 90,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/izHXbHvieDg"
@@ -441,7 +478,7 @@
   {
    "titulo": "Por que a hortênsia fica azul ou rosa? #Shorts",
    "quando": "2026-12-17T15:27:58Z",
-   "views": 510,
+   "views": 578,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/xGiKk6e1dNM"
@@ -473,7 +510,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
    "quando": "2026-12-15T00:40:43Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0ysCGiJCCVA"
@@ -669,41 +706,37 @@
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/U-MWjDcUnp4"
-  },
-  {
-   "titulo": "Como a araucária faz o pinhão? #Shorts",
-   "quando": "2026-12-12T04:55:55Z",
-   "views": 945,
-   "curtidas": 22,
-   "comentarios": 1,
-   "link": "https://youtu.be/QIfYfrFgnpY"
-  },
-  {
-   "titulo": "3 mitos sobre a faca Tramontina que você acredita #Shorts",
-   "quando": "2026-12-12T04:28:52Z",
-   "views": 1041,
-   "curtidas": 11,
-   "comentarios": 0,
-   "link": "https://youtu.be/otqUBUscJFw"
-  },
-  {
-   "titulo": "Como o vento vira luz? #Shorts",
-   "quando": "2026-12-12T04:24:24Z",
-   "views": 1031,
-   "curtidas": 24,
-   "comentarios": 0,
-   "link": "https://youtu.be/JNZOAL8-4MA"
-  },
-  {
-   "titulo": "Como nasce uma faca Tramontina? #Shorts",
-   "quando": "2026-12-12T04:08:02Z",
-   "views": 1008,
-   "curtidas": 16,
-   "comentarios": 0,
-   "link": "https://youtu.be/VprHsis590k"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Canela em 3 coisas: brasão, Caminho das Graças e Árvore dos Parques #Canela #GauchoNoMapa",
+   "quando": "2026-12-18T05:53:59+0000",
+   "views": 0,
+   "segundos": 68,
+   "link": "https://www.facebook.com/reel/2528963564263818/"
+  },
+  {
+   "titulo": "Por que União da Serra é assim? Nasceu de dois lugares #RioGrandeDoSul #UniãoDaSerra #GaúchoNoMapa",
+   "quando": "2026-12-18T05:14:02+0000",
+   "views": 0,
+   "segundos": 89,
+   "link": "https://www.facebook.com/reel/2756629721462053/"
+  },
+  {
+   "titulo": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Canela #GauchoNoMapa #RS",
+   "quando": "2026-12-18T04:52:51+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1482099753426464/"
+  },
+  {
+   "titulo": "Bento Gonçalves não nasceu com esse nome! 6 mitos x verdades #GauchoNoMapa #BentoGonçalves",
+   "quando": "2026-12-18T04:39:21+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1732148228463504/"
+  },
   {
    "titulo": "3 lugares de Canela que só quem é de lá conhece #Canela #GauchoNoMapa #SerraGaucha",
    "quando": "2026-12-18T03:53:10+0000",
@@ -955,34 +988,6 @@
    "views": 0,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1527539949281842/"
-  },
-  {
-   "titulo": "4 mitos do churrasco gaúcho que você acredita #GauchoNoMapa #Churrasco #RioGrandeDoSul",
-   "quando": "2026-12-12T07:08:55+0000",
-   "views": 0,
-   "segundos": 67,
-   "link": "https://www.facebook.com/reel/2241875629726570/"
-  },
-  {
-   "titulo": "Como a araucária faz o pinhão? #GauchoNoMapa #Pinhão #RioGrandeDoSul",
-   "quando": "2026-12-12T04:58:57+0000",
-   "views": 0,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/1671108964795090/"
-  },
-  {
-   "titulo": "3 mitos sobre a faca Tramontina que você acredita #GauchoNoMapa #Tramontina #RioGrandedoSul",
-   "quando": "2026-12-12T04:31:18+0000",
-   "views": 0,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/1827548718532828/"
-  },
-  {
-   "titulo": "Como o vento vira luz? #GauchoNoMapa #EnergiaEólica #RioGrandedoSul",
-   "quando": "2026-12-12T04:27:22+0000",
-   "views": 0,
-   "segundos": 65,
-   "link": "https://www.facebook.com/reel/1499409848816944/"
   }
  ],
  "pagina": {
@@ -992,7 +997,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2015,
-  "media_count": 158
+  "followers_count": 2020,
+  "media_count": 166
  }
 }
