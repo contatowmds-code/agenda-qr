@@ -467,13 +467,12 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1200138-v2.mp4",
   "gh_asset": 831057905,
   "drive_apagado": true,
-  "erros": {
-   "tiktok": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  },
+  "erros": {},
   "feito": {
    "instagram": "18650048290053049",
    "facebook": "1885540442441306",
-   "youtube": "hEq14iVmTQM"
+   "youtube": "hEq14iVmTQM",
+   "tiktok": "b:1:6b25853444cf8408daddf038:6b08dfecd593469888bf3bb7:6b08e0ff8541f09ecbba2385:1797621044"
   },
   "fb_direto_em": "2026-12-04T19:30:09+00:00",
   "tt_falhas": [
