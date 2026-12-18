@@ -995,11 +995,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-18T00:38:04-03:00",
+  "quando": "2026-12-18T01:00:01-03:00",
   "drive_id": "1uZjc4icXZ647rDdmvIs6EpE08q9Woxn7",
   "tamanho": 178416713,
   "ia": true,
-  "sha256": "a4f52a12952453f68d80722779b97a60b6e544eddb0f252c57a0735078e8ff3d"
+  "sha256": "a4f52a12952453f68d80722779b97a60b6e544eddb0f252c57a0735078e8ff3d",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4209151.mp4",
+  "gh_asset": 899238688,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4209300 Lages: 5 lugares que só quem é de lá conhece",
