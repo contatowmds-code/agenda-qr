@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-18T07:03:01+00:00",
+ "conferido": "2026-12-18T09:31:21+00:00",
  "reels": [
+  {
+   "id": "18131493400906092",
+   "quando": "2026-12-18T07:14:19+0000",
+   "legenda": "Você sabia? Em Lages, o campo vale menos de 2% do PIB #Lages #SantaCatarina #CatarinenseNoMapa",
+   "link": "https://www.instagram.com/reel/DhFMMr6OgTm/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "😍"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18147521293613516",
    "quando": "2026-12-18T05:29:47+0000",
@@ -8,8 +23,7 @@
    "link": "https://www.instagram.com/reel/DhFANrDsWRa/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18140685337657903",
@@ -41,7 +55,7 @@
    "legenda": "As barragens de SC feitas pra ficar vazias, em José Boiteux #CatarinenseNoMapa #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhE3PWeB-K4/",
    "tipo": "REELS",
-   "curtidas": 29,
+   "curtidas": 43,
    "comentarios": 0
   },
   {
@@ -130,7 +144,7 @@
    "legenda": "Como o frango do Oeste catarinense chega ao mundo? #CatarinenseNoMapa #Frango #Chapecó",
    "link": "https://www.instagram.com/reel/DhDve-ivUoN/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 9,
    "comentarios": 0
   },
   {
@@ -153,7 +167,7 @@
    "legenda": "Como o fio vira camiseta em Blumenau e Brusque? #CatarinenseNoMapa #Blumenau #Malha",
    "link": "https://www.instagram.com/reel/DhDt1O3hZTP/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -209,7 +223,7 @@
    "legenda": "Como funciona o Porto de Itajaí? #CatarinenseNoMapa #Itajaí #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhDelYWRp84/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 16,
    "comentarios": 0
   },
   {
@@ -430,30 +444,29 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18128276833931440",
-   "quando": "2026-12-15T23:07:22+0000",
-   "legenda": "A estrada de 284 curvas em Lauro Müller #catarinensenomapa #lauromuller #santacatarina",
-   "link": "https://www.instagram.com/reel/Dg_K23fOVp0/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Você sabia? Em Lages, o campo vale menos de 2% do PIB #Shorts",
+   "quando": "2026-12-18T07:11:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/sujuKgosk5g"
+  },
+  {
    "titulo": "Você sabia? São Martinho já se chamou Praia Redonda #Shorts",
    "quando": "2026-12-18T05:31:44Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 44,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Gyz4bmmLTkM"
   },
   {
    "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #Shorts",
    "quando": "2026-12-18T04:56:58Z",
-   "views": 0,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FrlSfGOk06Q"
@@ -461,16 +474,16 @@
   {
    "titulo": "Lages: 5 lugares que só quem é de lá conhece #Shorts",
    "quando": "2026-12-18T04:17:05Z",
-   "views": 18,
-   "curtidas": 0,
+   "views": 28,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fYCtBeVSc1Y"
   },
   {
    "titulo": "As barragens de SC feitas pra ficar vazias, em José Boiteux #Shorts",
    "quando": "2026-12-18T04:08:04Z",
-   "views": 9,
-   "curtidas": 0,
+   "views": 23,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/OEp_vXlraeY"
   },
@@ -485,7 +498,7 @@
   {
    "titulo": "Leoberto Leal (SC): 71% da lavoura vem de uma só planta #Shorts",
    "quando": "2026-12-17T20:21:15Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/dWrVyr_HKO8"
@@ -509,7 +522,7 @@
   {
    "titulo": "Araranguá (SC): do Caminho dos Conventos aos 77 mil moradores #Shorts",
    "quando": "2026-12-17T18:20:34Z",
-   "views": 12,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4S7KYXdmQzA"
@@ -533,7 +546,7 @@
   {
    "titulo": "São Joaquim (SC): a cidade onde a maçã rende mais de R$ 1 bilhão #Shorts",
    "quando": "2026-12-17T17:36:56Z",
-   "views": 17,
+   "views": 21,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/E58-1xIJGnQ"
@@ -541,7 +554,7 @@
   {
    "titulo": "Como o fio vira camiseta em Blumenau e Brusque? #Shorts",
    "quando": "2026-12-17T17:27:20Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g7kfOxDuD0Q"
@@ -549,7 +562,7 @@
   {
    "titulo": "Rancho Queimado (SC): mais da metade da lavoura é morango #Shorts",
    "quando": "2026-12-17T17:07:45Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/EUDBV0wEqq4"
@@ -557,7 +570,7 @@
   {
    "titulo": "Por que a baleia-franca vem a Santa Catarina? #Shorts",
    "quando": "2026-12-17T16:57:02Z",
-   "views": 18,
+   "views": 16,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/QSwGLbPR1KY"
@@ -565,7 +578,7 @@
   {
    "titulo": "Como nasce o vinho de altitude em SC? #Shorts",
    "quando": "2026-12-17T16:51:42Z",
-   "views": 35,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NwK90y0qHVg"
@@ -573,7 +586,7 @@
   {
    "titulo": "São Cristóvão do Sul (SC): a cidade que nasceu de um cruzamento de tropeiros #Shorts",
    "quando": "2026-12-17T16:34:16Z",
-   "views": 796,
+   "views": 797,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/iibVsNhcQls"
@@ -581,7 +594,7 @@
   {
    "titulo": "Como funciona o Porto de Itajaí? #Shorts",
    "quando": "2026-12-17T15:13:27Z",
-   "views": 28,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WfM7U8ymvEk"
@@ -589,7 +602,7 @@
   {
    "titulo": "Como a Embraco faz o frio da geladeira? #Shorts",
    "quando": "2026-12-17T13:03:47Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7oJ_wCw4lJQ"
@@ -621,7 +634,7 @@
   {
    "titulo": "Rancho Queimado: a Capital Catarinense do Morango #Shorts",
    "quando": "2026-12-17T02:00:41Z",
-   "views": 205,
+   "views": 208,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hkhSVdaDnEM"
@@ -725,7 +738,7 @@
   {
    "titulo": "Serra de Lauro Muller #lauromüller #serra #catarinensenomapa",
    "quando": "2026-12-15T06:59:54Z",
-   "views": 717,
+   "views": 718,
    "curtidas": 18,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
@@ -753,17 +766,16 @@
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/565TM1TAYlg"
-  },
-  {
-   "titulo": "5 passos de um bloco de motor da Tupy, em Joinville #Shorts",
-   "quando": "2026-12-13T08:33:54Z",
-   "views": 125,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/T7VVMTwCwEM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Você sabia? Em Lages, o campo vale menos de 2% do PIB #Lages #SantaCatarina #CatarinenseNoMapa",
+   "quando": "2026-12-18T07:14:28+0000",
+   "views": 0,
+   "segundos": 97,
+   "link": "https://www.facebook.com/reel/1491403416495252/"
+  },
   {
    "titulo": "Você sabia? São Martinho já se chamou Praia Redonda #SãoMartinho #SantaCatarina #CatarinenseNoMapa",
    "quando": "2026-12-18T05:29:54+0000",
@@ -774,7 +786,7 @@
   {
    "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #CatarinenseNoMapa #SaoJoseDoCedro #SantaCatari",
    "quando": "2026-12-18T04:59:40+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 152,
    "link": "https://www.facebook.com/reel/1483221966663903/"
   },
@@ -1036,13 +1048,6 @@
    "views": 163,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1765168602280715/"
-  },
-  {
-   "titulo": "A estrada de 284 curvas em Lauro Müller #catarinensenomapa #lauromuller #santacatarina",
-   "quando": "2026-12-15T23:07:24+0000",
-   "views": 218,
-   "segundos": 121,
-   "link": "https://www.facebook.com/reel/2186647778878514/"
   }
  ],
  "pagina": {
@@ -1052,7 +1057,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13633,
-  "media_count": 205
+  "followers_count": 13632,
+  "media_count": 206
  }
 }
