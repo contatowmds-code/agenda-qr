@@ -1073,10 +1073,13 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-18T13:16:29-03:00",
+  "quando": "2026-12-18T13:44:06-03:00",
   "drive_id": "1jqkeEOBXu85yvCUffLlL5RhfPMwW8xQD",
   "tamanho": 118040765,
   "ia": true,
-  "sha256": "e008ddc9de726fff3ae89999c8470c854ef1639de8016630c46c2cb7864dd85c"
+  "sha256": "e008ddc9de726fff3ae89999c8470c854ef1639de8016630c46c2cb7864dd85c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-4812102.mp4",
+  "gh_asset": 902027390,
+  "drive_apagado": true
  }
 ]
