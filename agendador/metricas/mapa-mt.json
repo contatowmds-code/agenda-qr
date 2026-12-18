@@ -1,15 +1,42 @@
 {
- "conferido": "2026-12-18T12:52:33+00:00",
+ "conferido": "2026-12-18T15:08:34+00:00",
  "reels": [
+  {
+   "id": "18407833693203725",
+   "quando": "2026-12-18T13:48:51+0000",
+   "legenda": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #MatoGrossoNoMapa #Araguaia #Turismo",
+   "link": "https://www.instagram.com/reel/DhF5W5JqGQW/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17923741950546764",
+   "quando": "2026-12-18T13:22:32+0000",
+   "legenda": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #MatoGrossoNoMapa #Pantanal #Turismo",
+   "link": "https://www.instagram.com/reel/DhF2VdShT1X/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0
+  },
+  {
+   "id": "18150933238714875",
+   "quando": "2026-12-18T13:08:48+0000",
+   "legenda": "Nobres: a piscina natural de 6 metros que parece um aquário #MatoGrossoNoMapa #Nobres #Turismo",
+   "link": "https://www.instagram.com/reel/DhF0xB7oesv/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18004289709051696",
    "quando": "2026-12-17T19:36:19+0000",
    "legenda": "Como o cerrado de Mato Grosso guarda água para a seca? #MatoGrossoNoMapa #Cerrado #Água",
    "link": "https://www.instagram.com/reel/DhD8UMkBOm4/",
    "tipo": "REELS",
-   "curtidas": 13,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 16,
+   "comentarios": 0
   },
   {
    "id": "17999914098113354",
@@ -26,7 +53,7 @@
    "legenda": "Como a Transpantaneira atravessa o Pantanal alagado? #MatoGrossoNoMapa #Pantanal #Estrada",
    "link": "https://www.instagram.com/reel/DhD3VI1OFR8/",
    "tipo": "REELS",
-   "curtidas": 24,
+   "curtidas": 31,
    "comentarios": 0
   },
   {
@@ -155,7 +182,7 @@
    "legenda": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
    "link": "https://www.instagram.com/reel/Dg3q7Hpqthz/",
    "tipo": "REELS",
-   "curtidas": 585,
+   "curtidas": 586,
    "comentarios": 22,
    "comentarios_top": [
     "Aqui é muito feio em Diamantino ,tem buracos ,mas a arquitetura da igreja e outras coisas são bonitas ,sou morador de  Diamantino",
@@ -420,58 +447,37 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17908202910609929",
-   "quando": "2026-12-11T19:55:19+0000",
-   "legenda": "Confresa (MT): a cidade que nasceu de um projeto no papel #MatoGrossoNoMapa #Confresa #MatoGrosso",
-   "link": "https://www.instagram.com/reel/Dg0ht9BPav2/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Nova Monte Verde"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17960641605322970",
-   "quando": "2026-12-11T18:07:38+0000",
-   "legenda": "Apiacás (MT): a gigante que leva o nome de um povo #MatoGrossoNoMapa #Apiacás #MatoGrosso",
-   "link": "https://www.instagram.com/reel/Dg0VYUIgq0G/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Faz comodoro 🔥🔥",
-    "São pedro da cipa já pedi um monte di ves"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18003573723105808",
-   "quando": "2026-12-11T17:27:53+0000",
-   "legenda": "Planalto da Serra (MT): a cidade que já se chamou Vinagre #MatoGrossoNoMapa #PlanaltoDaSerra #MatoGrosso",
-   "link": "https://www.instagram.com/reel/Dg0Q0Xjhukb/",
-   "tipo": "REELS",
-   "curtidas": 39,
-   "comentarios": 3,
-   "comentarios_top": [
-    "tangará da serra",
-    "Varzea Grande",
-    "@graziely_borgesg"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #Shorts",
+   "quando": "2026-12-18T13:45:56Z",
+   "views": 27,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/VR7FKZONH4w"
+  },
+  {
+   "titulo": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #Shorts",
+   "quando": "2026-12-18T13:24:58Z",
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/RRlDFRELBaE"
+  },
+  {
+   "titulo": "Nobres: a piscina natural de 6 metros que parece um aquário #Shorts",
+   "quando": "2026-12-18T13:06:38Z",
+   "views": 79,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/6PNX0D2HSjw"
+  },
+  {
    "titulo": "Como o cerrado de Mato Grosso guarda água para a seca? #Shorts",
    "quando": "2026-12-17T19:38:44Z",
-   "views": 45,
+   "views": 57,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NZLp1n9ruiQ"
@@ -479,15 +485,15 @@
   {
    "titulo": "Como a onça-pintada caça no Pantanal? #Shorts",
    "quando": "2026-12-17T19:20:21Z",
-   "views": 81,
-   "curtidas": 3,
+   "views": 91,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/17UiyM4d-nA"
   },
   {
    "titulo": "Como a Transpantaneira atravessa o Pantanal alagado? #Shorts",
    "quando": "2026-12-17T18:54:53Z",
-   "views": 63,
+   "views": 80,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TDqK-Pr9kdg"
@@ -495,7 +501,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #Shorts",
    "quando": "2026-12-17T18:36:12Z",
-   "views": 96,
+   "views": 106,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/JVXelBfYxoQ"
@@ -503,8 +509,8 @@
   {
    "titulo": "Como Mato Grosso colhe soja e milho no mesmo ano? #Shorts",
    "quando": "2026-12-17T15:45:14Z",
-   "views": 292,
-   "curtidas": 5,
+   "views": 316,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/7veVgRL9ReY"
   },
@@ -567,7 +573,7 @@
   {
    "titulo": "5 lugares para conhecer em Diamantino, no coração de Mato Grosso #Shorts",
    "quando": "2026-12-13T08:54:01Z",
-   "views": 1051,
+   "views": 1052,
    "curtidas": 15,
    "comentarios": 1,
    "link": "https://youtu.be/sl-ZyEdedXI"
@@ -599,7 +605,7 @@
   {
    "titulo": "Diamantino (MT): a cidade que nasceu do ouro e dos diamantes #Shorts",
    "quando": "2026-12-13T08:45:18Z",
-   "views": 616,
+   "views": 617,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/L4BoqUwPSBY"
@@ -763,37 +769,34 @@
    "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/qdGc6DzNIzw"
-  },
-  {
-   "titulo": "Apiacás (MT): a gigante que leva o nome de um povo #Shorts",
-   "quando": "2026-12-11T18:11:13Z",
-   "views": 224,
-   "curtidas": 2,
-   "comentarios": 3,
-   "link": "https://youtu.be/WxufpedzZFI"
-  },
-  {
-   "titulo": "Planalto da Serra (MT): a cidade que já se chamou Vinagre #Shorts",
-   "quando": "2026-12-11T17:30:31Z",
-   "views": 64,
-   "curtidas": 2,
-   "comentarios": 2,
-   "link": "https://youtu.be/mlAQmtd2BFI"
-  },
-  {
-   "titulo": "Alto Paraguai (MT): a cidade onde o rio Paraguai nasce #Shorts",
-   "quando": "2026-12-11T17:12:23Z",
-   "views": 93,
-   "curtidas": 7,
-   "comentarios": 1,
-   "link": "https://youtu.be/vI-uj-3lr2Q"
   }
  ],
  "facebook": [
   {
+   "titulo": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #MatoGrossoNoMapa #Araguaia #Turismo",
+   "quando": "2026-12-18T13:48:58+0000",
+   "views": 71,
+   "segundos": 72,
+   "link": "https://www.facebook.com/reel/1714125856768519/"
+  },
+  {
+   "titulo": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #MatoGrossoNoMapa #Pantanal #Turismo",
+   "quando": "2026-12-18T13:22:38+0000",
+   "views": 142,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/1420355443319291/"
+  },
+  {
+   "titulo": "Nobres: a piscina natural de 6 metros que parece um aquário #MatoGrossoNoMapa #Nobres #Turismo",
+   "quando": "2026-12-18T13:08:54+0000",
+   "views": 1,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/1895010708433589/"
+  },
+  {
    "titulo": "Como o cerrado de Mato Grosso guarda água para a seca? #MatoGrossoNoMapa #Cerrado #Água",
    "quando": "2026-12-17T19:36:25+0000",
-   "views": 223,
+   "views": 228,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1761547315394270/"
   },
@@ -814,7 +817,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #MatoGrossoNoMapa #Rios #Pantanal",
    "quando": "2026-12-17T18:33:50+0000",
-   "views": 10,
+   "views": 11,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1646622746655727/"
   },
@@ -828,7 +831,7 @@
   {
    "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #MatoGrossoNoMapa #Tuiuiú #Pantanal",
    "quando": "2026-12-17T13:39:49+0000",
-   "views": 220,
+   "views": 222,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/2075763793110533/"
   },
@@ -1048,37 +1051,16 @@
    "views": 43,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/1152455764077699/"
-  },
-  {
-   "titulo": "Confresa (MT): a cidade que nasceu de um projeto no papel #MatoGrossoNoMapa #Confresa #MatoGrosso",
-   "quando": "2026-12-11T19:55:25+0000",
-   "views": 40,
-   "segundos": 132,
-   "link": "https://www.facebook.com/reel/2720419941731117/"
-  },
-  {
-   "titulo": "Apiacás (MT): a gigante que leva o nome de um povo #MatoGrossoNoMapa #Apiacás #MatoGrosso",
-   "quando": "2026-12-11T18:07:44+0000",
-   "views": 176,
-   "segundos": 142,
-   "link": "https://www.facebook.com/reel/2174171510138357/"
-  },
-  {
-   "titulo": "Planalto da Serra (MT): a cidade que já se chamou Vinagre #MatoGrossoNoMapa #PlanaltoDaSerra #MatoGrosso",
-   "quando": "2026-12-11T17:42:53+0000",
-   "views": 496,
-   "segundos": 137,
-   "link": "https://www.facebook.com/reel/3487109584824717/"
   }
  ],
  "pagina": {
   "name": "Mato Grosso No Mapa",
-  "followers_count": 1105,
-  "fan_count": 1105
+  "followers_count": 1107,
+  "fan_count": 1107
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3309,
-  "media_count": 116
+  "followers_count": 3311,
+  "media_count": 119
  }
 }

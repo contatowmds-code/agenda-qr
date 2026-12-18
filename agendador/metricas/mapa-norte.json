@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-18T12:52:33+00:00",
+ "conferido": "2026-12-18T15:08:34+00:00",
  "reels": [
   {
    "id": "18588298333079307",
@@ -7,7 +7,7 @@
    "legenda": "Macapá: a única capital do Brasil cortada pelo Equador #NorteNoMapa #Macapá #Amapá",
    "link": "https://www.instagram.com/reel/DhFyYGMTY5_/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 3,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -17,7 +17,7 @@
    "legenda": "Manaus: dois rios que não se misturam por quilômetros #NorteNoMapa #Manaus #Amazonas",
    "link": "https://www.instagram.com/reel/DhFv38ptxwn/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -89,7 +89,7 @@
    "legenda": "Por que você boia no Fervedouro do Jalapão? #NorteNoMapa #Jalapão #Tocantins",
    "link": "https://www.instagram.com/reel/DhDiPJzzENZ/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -367,15 +367,15 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 24,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
   },
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #Shorts",
    "quando": "2026-12-18T12:19:17Z",
-   "views": 0,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/APjV7XOPQRA"
@@ -383,15 +383,15 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 27,
-   "curtidas": 0,
+   "views": 46,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_un9XD6Lo0Y"
   },
   {
    "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #Shorts",
    "quando": "2026-12-18T05:26:57Z",
-   "views": 6,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AQVA90kinqk"
@@ -399,15 +399,15 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 384,
-   "curtidas": 2,
+   "views": 395,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
   },
   {
    "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
    "quando": "2026-12-17T19:55:05Z",
-   "views": 224,
+   "views": 227,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oojI-NA9eBA"
@@ -423,7 +423,7 @@
   {
    "titulo": "Como a floresta amazônica faz chover? #Shorts",
    "quando": "2026-12-17T19:34:55Z",
-   "views": 132,
+   "views": 133,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/SeJG-yaM1SE"
@@ -439,7 +439,7 @@
   {
    "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
    "quando": "2026-12-17T15:51:24Z",
-   "views": 651,
+   "views": 659,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/voDztnjKOcM"
@@ -689,21 +689,21 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #NorteNoMapa #Macapá #Amapá",
    "quando": "2026-12-18T12:48:00+0000",
-   "views": 0,
+   "views": 214,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1592186202747046/"
   },
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #NorteNoMapa #Manaus #Amazonas",
    "quando": "2026-12-18T12:26:09+0000",
-   "views": 14,
+   "views": 215,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1235185152512204/"
   },
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #NorteNoMapa #Parintins #Amazonas",
    "quando": "2026-12-18T11:10:01+0000",
-   "views": 17,
+   "views": 182,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1637003741022376/"
   },
@@ -717,7 +717,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #NorteNoMapa #VitóriaRégia #Amazônia",
    "quando": "2026-12-17T20:05:15+0000",
-   "views": 272,
+   "views": 273,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1645312196808311/"
   },
@@ -969,8 +969,8 @@
  ],
  "pagina": {
   "name": "Norte No Mapa",
-  "followers_count": 10,
-  "fan_count": 10
+  "followers_count": 11,
+  "fan_count": 11
  },
  "instagram_conta": {
   "username": "nortenomapa",

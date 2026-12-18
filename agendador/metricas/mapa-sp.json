@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-18T12:52:33+00:00",
+ "conferido": "2026-12-18T15:08:34+00:00",
  "reels": [
+  {
+   "id": "18135915517889375",
+   "quando": "2026-12-18T13:03:56+0000",
+   "legenda": "Brotas: a capital da aventura que significa nascente #PaulistaNoMapa #Brotas #Aventura #Turismo",
+   "link": "https://www.instagram.com/reel/DhF0L2LJ-VJ/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17961993348338204",
    "quando": "2026-12-18T11:32:45+0000",
    "legenda": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "link": "https://www.instagram.com/reel/DhFpx7zhPIC/",
    "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 9,
+   "comentarios": 0
   },
   {
    "id": "18150445582586730",
@@ -357,45 +366,37 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "17980825266150432",
-   "quando": "2026-12-12T02:51:35+0000",
-   "legenda": "Presidente Prudente: a cidade que nasceu numa trilha de boiadeiro em 1917 #PaulistaNoMapa #PresidentePrudente #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg1RVO_gMVZ/",
-   "tipo": "REELS",
-   "curtidas": 47,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Martinopolis",
-    "Presidente  Bernardes",
-    "Faz de Guareí,por favor,ela já foi a capital da melancia"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
+   "quando": "2026-12-18T13:02:38Z",
+   "views": 195,
+   "curtidas": 3,
+   "comentarios": 0,
+   "link": "https://youtu.be/_wvBVKM7-YY"
+  },
+  {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 55,
-   "curtidas": 1,
+   "views": 136,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
   },
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 341,
-   "curtidas": 6,
+   "views": 475,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
   },
   {
    "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
    "quando": "2026-12-17T18:46:21Z",
-   "views": 227,
+   "views": 229,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/eew-rx_IF_U"
@@ -403,7 +404,7 @@
   {
    "titulo": "Como o Butantan faz soro contra cobra? #Shorts",
    "quando": "2026-12-17T18:05:17Z",
-   "views": 475,
+   "views": 479,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/OMTdKuKJrsY"
@@ -411,15 +412,15 @@
   {
    "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #Shorts",
    "quando": "2026-12-17T17:36:03Z",
-   "views": 142,
-   "curtidas": 3,
+   "views": 143,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/B6vdPHdJTXE"
   },
   {
    "titulo": "Como a Embraer faz um avião em São José dos Campos? #Shorts",
    "quando": "2026-12-17T17:06:15Z",
-   "views": 198,
+   "views": 203,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9Oo-hhZHTdo"
@@ -427,7 +428,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 397,
+   "views": 406,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -435,7 +436,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 544,
+   "views": 545,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -523,7 +524,7 @@
   {
    "titulo": "Ubatuba antes das praias: aldeia, Anchieta e porto de café #Shorts",
    "quando": "2026-12-13T20:53:11Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5hG_L44u7OU"
@@ -539,7 +540,7 @@
   {
    "titulo": "Como o azulejo é feito? #Shorts",
    "quando": "2026-12-13T20:49:24Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/i8sq5XL5iMw"
@@ -571,7 +572,7 @@
   {
    "titulo": "São Sebastião: antes da fama, o caminho do Medina em 7 passos #Shorts",
    "quando": "2026-12-13T20:47:47Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/E4Q-tqnd_cg"
@@ -579,7 +580,7 @@
   {
    "titulo": "Como uma ponte estaiada fica de pé? #Shorts",
    "quando": "2026-12-13T08:39:36Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eQPmP03vORU"
@@ -603,7 +604,7 @@
   {
    "titulo": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #Shorts",
    "quando": "2026-12-13T08:30:57Z",
-   "views": 401,
+   "views": 402,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/flHuaQ6VbKI"
@@ -679,28 +680,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b9GhCfnDWC0"
-  },
-  {
-   "titulo": "Como a cana vira etanol no interior paulista? #Shorts",
-   "quando": "2026-12-12T05:15:28Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/o93sCLfkLfQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Brotas: a capital da aventura que significa nascente #PaulistaNoMapa #Brotas #Aventura #Turismo",
+   "quando": "2026-12-18T13:20:14+0000",
+   "views": 59,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1821075742487344/"
+  },
+  {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "quando": "2026-12-18T11:58:09+0000",
-   "views": 14,
+   "views": 57,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1111508355236492/"
   },
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #PaulistaNoMapa #CamposDoJordão #Turismo #Frio",
    "quando": "2026-12-18T10:56:17+0000",
-   "views": 204,
+   "views": 206,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/2066308777338510/"
   },
@@ -962,13 +962,6 @@
    "views": 0,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1193685623105644/"
-  },
-  {
-   "titulo": "Bertioga: a cidade com a primeira fortaleza do Brasil, de 1547 #PaulistaNoMapa #Bertioga #SãoPaulo",
-   "quando": "2026-12-12T03:13:49+0000",
-   "views": 0,
-   "segundos": 110,
-   "link": "https://www.facebook.com/reel/1820597465894677/"
   }
  ],
  "pagina": {
@@ -978,7 +971,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 189,
-  "media_count": 121
+  "followers_count": 190,
+  "media_count": 122
  }
 }
