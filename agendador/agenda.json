@@ -950,5 +950,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-bento-b.mp4",
   "gh_asset": 899333222,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4304408 Você sabia? Canela é a Capital Nacional dos ",
+  "arquivo": "videos/mapa-rs-4304408-v2.mp4",
+  "legenda": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Canela #GauchoNoMapa #RS",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-18T01:29:20-03:00",
+  "drive_id": "1ijVpp_5uCAGbaz5Yhzie56NnxK8V1U5T",
+  "tamanho": 128935263,
+  "ia": true,
+  "sha256": "b316980a886ce1e789024ce4f5d85e1bd0765d6d49fae55d42b6dbd910fdda97"
  }
 ]
