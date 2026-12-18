@@ -1,15 +1,42 @@
 {
- "conferido": "2026-12-18T09:31:21+00:00",
+ "conferido": "2026-12-18T12:52:33+00:00",
  "reels": [
+  {
+   "id": "18588298333079307",
+   "quando": "2026-12-18T12:47:52+0000",
+   "legenda": "Macapá: a única capital do Brasil cortada pelo Equador #NorteNoMapa #Macapá #Amapá",
+   "link": "https://www.instagram.com/reel/DhFyYGMTY5_/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18122072633167356",
+   "quando": "2026-12-18T12:26:02+0000",
+   "legenda": "Manaus: dois rios que não se misturam por quilômetros #NorteNoMapa #Manaus #Amazonas",
+   "link": "https://www.instagram.com/reel/DhFv38ptxwn/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18117449756241835",
+   "quando": "2026-12-18T11:09:53+0000",
+   "legenda": "Parintins: a cidade que para por dois bois, o vermelho e o azul #NorteNoMapa #Parintins #Amazonas",
+   "link": "https://www.instagram.com/reel/DhFnH4ZyHbJ/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18479722720186717",
    "quando": "2026-12-18T05:20:23+0000",
    "legenda": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #ChapadaDeAreia #Tocantins #NorteNoMapa",
    "link": "https://www.instagram.com/reel/DhE_IgTRZbi/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18352877467281021",
@@ -334,50 +361,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18078879191591437",
-   "quando": "2026-12-12T00:54:15+0000",
-   "legenda": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #NorteNoMapa #JiParaná #Rondônia",
-   "link": "https://www.instagram.com/reel/Dg1D6Z6vwOm/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Minha cidade😍❤️🔥"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18116785637137580",
-   "quando": "2026-12-11T19:24:17+0000",
-   "legenda": "Itaubal: a cidade com mais búfalos que bois #NorteNoMapa #Itaubal #Amapá",
-   "link": "https://www.instagram.com/reel/Dg0eGnUov_Y/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "17961685257021769",
-   "quando": "2026-12-11T17:38:27+0000",
-   "legenda": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #NorteNoMapa #SenaMadureira #Acre",
-   "link": "https://www.instagram.com/reel/Dg0SCT5p5pd/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Primeiro, faz Arapoema Tocantins por favor"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
+   "quando": "2026-12-18T12:50:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Zc4RdWcsR90"
+  },
+  {
+   "titulo": "Manaus: dois rios que não se misturam por quilômetros #Shorts",
+   "quando": "2026-12-18T12:19:17Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/APjV7XOPQRA"
+  },
+  {
+   "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
+   "quando": "2026-12-18T11:07:24Z",
+   "views": 27,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_un9XD6Lo0Y"
+  },
+  {
    "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #Shorts",
    "quando": "2026-12-18T05:26:57Z",
-   "views": 2,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AQVA90kinqk"
@@ -385,8 +399,8 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 370,
-   "curtidas": 1,
+   "views": 384,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
   },
@@ -394,7 +408,7 @@
    "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
    "quando": "2026-12-17T19:55:05Z",
    "views": 224,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oojI-NA9eBA"
   },
@@ -669,33 +683,30 @@
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/qsFvOJffEcc"
-  },
-  {
-   "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #Shorts",
-   "quando": "2026-12-12T00:55:56Z",
-   "views": 328,
-   "curtidas": 8,
-   "comentarios": 0,
-   "link": "https://youtu.be/6s0PuQ3eLZI"
-  },
-  {
-   "titulo": "Itaubal: a cidade com mais búfalos que bois #Shorts",
-   "quando": "2026-12-11T19:25:52Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/358Mv6TDTH0"
-  },
-  {
-   "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #Shorts",
-   "quando": "2026-12-11T17:40:03Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/eQiyhvKWZBw"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #NorteNoMapa #Macapá #Amapá",
+   "quando": "2026-12-18T12:48:00+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1592186202747046/"
+  },
+  {
+   "titulo": "Manaus: dois rios que não se misturam por quilômetros #NorteNoMapa #Manaus #Amazonas",
+   "quando": "2026-12-18T12:26:09+0000",
+   "views": 14,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/1235185152512204/"
+  },
+  {
+   "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #NorteNoMapa #Parintins #Amazonas",
+   "quando": "2026-12-18T11:10:01+0000",
+   "views": 17,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/1637003741022376/"
+  },
   {
    "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #ChapadaDeAreia #Tocantins #NorteNoMapa",
    "quando": "2026-12-18T05:20:29+0000",
@@ -706,7 +717,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #NorteNoMapa #VitóriaRégia #Amazônia",
    "quando": "2026-12-17T20:05:15+0000",
-   "views": 271,
+   "views": 272,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1645312196808311/"
   },
@@ -741,7 +752,7 @@
   {
    "titulo": "Por que você boia no Fervedouro do Jalapão? #NorteNoMapa #Jalapão #Tocantins",
    "quando": "2026-12-17T15:48:50+0000",
-   "views": 206,
+   "views": 208,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/925734960567000/"
   },
@@ -954,27 +965,6 @@
    "views": 5,
    "segundos": 131,
    "link": "https://www.facebook.com/reel/1746562660231758/"
-  },
-  {
-   "titulo": "Ji-Paraná: a cidade que leva o nome de um rio que já mudou de nome #NorteNoMapa #JiParaná #Rondônia",
-   "quando": "2026-12-12T00:54:22+0000",
-   "views": 4,
-   "segundos": 139,
-   "link": "https://www.facebook.com/reel/1181526881485140/"
-  },
-  {
-   "titulo": "Itaubal: a cidade com mais búfalos que bois #NorteNoMapa #Itaubal #Amapá",
-   "quando": "2026-12-11T19:24:24+0000",
-   "views": 0,
-   "segundos": 113,
-   "link": "https://www.facebook.com/reel/3338773502990337/"
-  },
-  {
-   "titulo": "Sena Madureira (AC): a cidade que nasceu de 74 dias de viagem de barco #NorteNoMapa #SenaMadureira #Acre",
-   "quando": "2026-12-11T17:39:29+0000",
-   "views": 0,
-   "segundos": 148,
-   "link": "https://www.facebook.com/reel/3012003372511171/"
   }
  ],
  "pagina": {
@@ -985,6 +975,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 112
+  "media_count": 115
  }
 }
