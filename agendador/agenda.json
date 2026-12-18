@@ -1051,7 +1051,10 @@
   "sha256": "3c9e8876fa24f21c2efe33cbb3b768665f768e0c7625fa3e32f4a37685cee4fc",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-brotas.mp4",
   "gh_asset": 901100024,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "_wvBVKM7-YY"
+  }
  },
  {
   "id": "mapa-mt construtor-nobres Nobres: a piscina natural de 6 met",
