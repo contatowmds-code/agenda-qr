@@ -917,7 +917,10 @@
   "drive_id": "1te1tW7cLG2_YU01707VwNBp08iKI0Rx5",
   "tamanho": 71478238,
   "ia": true,
-  "sha256": "2535fcf021075fad656ebeb189738a5709dc955092c96a1143074d8afb323b41"
+  "sha256": "2535fcf021075fad656ebeb189738a5709dc955092c96a1143074d8afb323b41",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-ubatuba.mp4",
+  "gh_asset": 902639366,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 1712260101 Como a Hering faz malha? Da fábrica de Bl",
