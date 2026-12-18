@@ -1072,11 +1072,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-18T09:29:22-03:00",
+  "quando": "2026-12-18T09:53:57-03:00",
   "drive_id": "1LOrLNRahxByuBlbmGD0ntlZbgafcgqCk",
   "tamanho": 69194082,
   "ia": true,
-  "sha256": "3c9e8876fa24f21c2efe33cbb3b768665f768e0c7625fa3e32f4a37685cee4fc"
+  "sha256": "3c9e8876fa24f21c2efe33cbb3b768665f768e0c7625fa3e32f4a37685cee4fc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-brotas.mp4",
+  "gh_asset": 901100024,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt construtor-nobres Nobres: a piscina natural de 6 met",
