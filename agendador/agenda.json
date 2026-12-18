@@ -1051,5 +1051,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-tiradentes.mp4",
   "gh_asset": 901683065,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1600501 Oiapoque: a única cidade do Brasil ligada",
+  "arquivo": "videos/mapa-norte-1600501.mp4",
+  "legenda": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #NorteNoMapa #Oiapoque #Amapá",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-18T12:21:23-03:00",
+  "drive_id": "1YWoaBhrrvMARG4xl2WYp5a_SifaMDZt9",
+  "tamanho": 180633306,
+  "ia": true,
+  "sha256": "fb0b8fb3f609f46d5deeaf1dc1cec32bdefc785856becc24f4bb07f7e958263b"
  }
 ]
