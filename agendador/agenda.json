@@ -1097,5 +1097,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-construtor-nobres.mp4",
   "gh_asset": 901099310,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt construtor-pocone Poconé: estrada com mais de 100 po",
+  "arquivo": "videos/mapa-mt-construtor-pocone.mp4",
+  "legenda": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #MatoGrossoNoMapa #Pantanal #Turismo",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-18T09:53:55-03:00",
+  "drive_id": "1y2XCdDaMfJGOTjbvLP2OD0xFdpfLrWvQ",
+  "tamanho": 118917370,
+  "ia": true,
+  "sha256": "b73549377935af40883e210636450b5931d35b8f60d75e38460aa310b3341d55"
  }
 ]
