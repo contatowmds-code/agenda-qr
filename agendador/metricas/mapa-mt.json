@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-18T15:08:34+00:00",
+ "conferido": "2026-12-18T18:12:44+00:00",
  "reels": [
+  {
+   "id": "18103815959450790",
+   "quando": "2026-12-18T17:03:16+0000",
+   "legenda": "Fiagril: 4 mitos sobre a empresa de Lucas do Rio Verde #MatoGrossoNoMapa #Fiagril",
+   "link": "https://www.instagram.com/reel/DhGPlhRh1bb/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18407833693203725",
    "quando": "2026-12-18T13:48:51+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhF5W5JqGQW/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17923741950546764",
@@ -35,7 +44,7 @@
    "legenda": "Como o cerrado de Mato Grosso guarda água para a seca? #MatoGrossoNoMapa #Cerrado #Água",
    "link": "https://www.instagram.com/reel/DhD8UMkBOm4/",
    "tipo": "REELS",
-   "curtidas": 16,
+   "curtidas": 18,
    "comentarios": 0
   },
   {
@@ -53,7 +62,7 @@
    "legenda": "Como a Transpantaneira atravessa o Pantanal alagado? #MatoGrossoNoMapa #Pantanal #Estrada",
    "link": "https://www.instagram.com/reel/DhD3VI1OFR8/",
    "tipo": "REELS",
-   "curtidas": 31,
+   "curtidas": 36,
    "comentarios": 0
   },
   {
@@ -182,7 +191,7 @@
    "legenda": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
    "link": "https://www.instagram.com/reel/Dg3q7Hpqthz/",
    "tipo": "REELS",
-   "curtidas": 586,
+   "curtidas": 587,
    "comentarios": 22,
    "comentarios_top": [
     "Aqui é muito feio em Diamantino ,tem buracos ,mas a arquitetura da igreja e outras coisas são bonitas ,sou morador de  Diamantino",
@@ -431,53 +440,45 @@
    ],
    "comentarios_lidos": 10,
    "mapa_nos_comentarios": 3
-  },
-  {
-   "id": "18178173406413091",
-   "quando": "2026-12-11T20:34:24+0000",
-   "legenda": "Alto Taquari (MT): onde nasceu o primeiro pé de soja do estado #MatoGrossoNoMapa #AltoTaquari #MatoGrosso",
-   "link": "https://www.instagram.com/reel/Dg0mLJuB8Sy/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Indiavai,se n vou parar de seguir",
-    "Indiavai por favor",
-    "Santa Elvira"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Fiagril: 4 mitos sobre a empresa de Lucas do Rio Verde #Shorts",
+   "quando": "2026-12-18T17:00:30Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ibQJzT7JoCA"
+  },
+  {
    "titulo": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #Shorts",
    "quando": "2026-12-18T13:45:56Z",
-   "views": 27,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 101,
+   "curtidas": 6,
+   "comentarios": 3,
    "link": "https://youtu.be/VR7FKZONH4w"
   },
   {
    "titulo": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #Shorts",
    "quando": "2026-12-18T13:24:58Z",
-   "views": 4,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 19,
+   "curtidas": 3,
+   "comentarios": 1,
    "link": "https://youtu.be/RRlDFRELBaE"
   },
   {
    "titulo": "Nobres: a piscina natural de 6 metros que parece um aquário #Shorts",
    "quando": "2026-12-18T13:06:38Z",
-   "views": 79,
-   "curtidas": 1,
-   "comentarios": 1,
+   "views": 123,
+   "curtidas": 5,
+   "comentarios": 2,
    "link": "https://youtu.be/6PNX0D2HSjw"
   },
   {
    "titulo": "Como o cerrado de Mato Grosso guarda água para a seca? #Shorts",
    "quando": "2026-12-17T19:38:44Z",
-   "views": 57,
+   "views": 69,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NZLp1n9ruiQ"
@@ -485,7 +486,7 @@
   {
    "titulo": "Como a onça-pintada caça no Pantanal? #Shorts",
    "quando": "2026-12-17T19:20:21Z",
-   "views": 91,
+   "views": 120,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/17UiyM4d-nA"
@@ -501,7 +502,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #Shorts",
    "quando": "2026-12-17T18:36:12Z",
-   "views": 106,
+   "views": 114,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/JVXelBfYxoQ"
@@ -509,7 +510,7 @@
   {
    "titulo": "Como Mato Grosso colhe soja e milho no mesmo ano? #Shorts",
    "quando": "2026-12-17T15:45:14Z",
-   "views": 316,
+   "views": 381,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/7veVgRL9ReY"
@@ -637,7 +638,7 @@
   {
    "titulo": "Como o milho do Mato Grosso vira combustível? #Shorts",
    "quando": "2026-12-12T11:57:07Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/tm6VaBwn04Y"
@@ -709,7 +710,7 @@
   {
    "titulo": "Como a energia do rio chega na sua casa? #Shorts",
    "quando": "2026-12-12T08:22:36Z",
-   "views": 266,
+   "views": 267,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/JUAR49WmhD0"
@@ -717,7 +718,7 @@
   {
    "titulo": "Se você já comeu frango, talvez a soja veio de MT #Shorts",
    "quando": "2026-12-12T08:05:17Z",
-   "views": 107,
+   "views": 108,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/FRM0iXlQedc"
@@ -725,7 +726,7 @@
   {
    "titulo": "Como a soja vira carga no Mato Grosso? #Shorts",
    "quando": "2026-12-12T05:21:29Z",
-   "views": 1148,
+   "views": 1149,
    "curtidas": 48,
    "comentarios": 0,
    "link": "https://youtu.be/g-KdO47OFaA"
@@ -733,7 +734,7 @@
   {
    "titulo": "Como o Pantanal enche e esvazia? #Shorts",
    "quando": "2026-12-12T04:48:06Z",
-   "views": 119,
+   "views": 120,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/RNla5-cX9RQ"
@@ -749,7 +750,7 @@
   {
    "titulo": "Aripuanã (MT): a cidade da água de pedra #Shorts",
    "quando": "2026-12-12T02:09:46Z",
-   "views": 254,
+   "views": 257,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/AycFvL67MPk"
@@ -761,28 +762,27 @@
    "curtidas": 31,
    "comentarios": 4,
    "link": "https://youtu.be/uIOfMIPIqIQ"
-  },
-  {
-   "titulo": "Confresa (MT): a cidade que nasceu de um projeto no papel #Shorts",
-   "quando": "2026-12-11T19:57:53Z",
-   "views": 251,
-   "curtidas": 6,
-   "comentarios": 4,
-   "link": "https://youtu.be/qdGc6DzNIzw"
   }
  ],
  "facebook": [
   {
+   "titulo": "Fiagril: 4 mitos sobre a empresa de Lucas do Rio Verde #MatoGrossoNoMapa #Fiagril",
+   "quando": "2026-12-18T17:03:22+0000",
+   "views": 95,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1543692681152615/"
+  },
+  {
    "titulo": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #MatoGrossoNoMapa #Araguaia #Turismo",
    "quando": "2026-12-18T13:48:58+0000",
-   "views": 71,
+   "views": 209,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1714125856768519/"
   },
   {
    "titulo": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #MatoGrossoNoMapa #Pantanal #Turismo",
    "quando": "2026-12-18T13:22:38+0000",
-   "views": 142,
+   "views": 212,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1420355443319291/"
   },
@@ -796,7 +796,7 @@
   {
    "titulo": "Como o cerrado de Mato Grosso guarda água para a seca? #MatoGrossoNoMapa #Cerrado #Água",
    "quando": "2026-12-17T19:36:25+0000",
-   "views": 228,
+   "views": 232,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1761547315394270/"
   },
@@ -817,7 +817,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #MatoGrossoNoMapa #Rios #Pantanal",
    "quando": "2026-12-17T18:33:50+0000",
-   "views": 11,
+   "views": 12,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1646622746655727/"
   },
@@ -1044,23 +1044,16 @@
    "views": 48,
    "segundos": 140,
    "link": "https://www.facebook.com/reel/2037109210303728/"
-  },
-  {
-   "titulo": "Alto Taquari (MT): onde nasceu o primeiro pé de soja do estado #MatoGrossoNoMapa #AltoTaquari #MatoGrosso",
-   "quando": "2026-12-11T20:34:30+0000",
-   "views": 43,
-   "segundos": 136,
-   "link": "https://www.facebook.com/reel/1152455764077699/"
   }
  ],
  "pagina": {
   "name": "Mato Grosso No Mapa",
-  "followers_count": 1107,
-  "fan_count": 1107
+  "followers_count": 1108,
+  "fan_count": 1108
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
   "followers_count": 3311,
-  "media_count": 119
+  "media_count": 120
  }
 }

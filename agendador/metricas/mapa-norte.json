@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-18T15:08:34+00:00",
+ "conferido": "2026-12-18T18:12:44+00:00",
  "reels": [
+  {
+   "id": "17945511534399809",
+   "quando": "2026-12-18T17:59:46+0000",
+   "legenda": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #NorteNoMapa #Óbidos #Pará",
+   "link": "https://www.instagram.com/reel/DhGWFtLu38h/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18136209604613688",
+   "quando": "2026-12-18T15:44:13+0000",
+   "legenda": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #NorteNoMapa #Oiapoque #Amapá",
+   "link": "https://www.instagram.com/reel/DhGGjZHsZXt/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18588298333079307",
    "quando": "2026-12-18T12:47:52+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhFyYGMTY5_/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18122072633167356",
@@ -343,31 +361,13 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "17868260172696125",
-   "quando": "2026-12-12T02:36:57+0000",
-   "legenda": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil moradores #NorteNoMapa #ParaísoDoT",
-   "link": "https://www.instagram.com/reel/Dg1Pp_ZpBKh/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18119591024159213",
-   "quando": "2026-12-12T01:52:08+0000",
-   "legenda": "Normandia (RR): a cidade com nome de região da França no lavrado #NorteNoMapa #Normandia #Roraima",
-   "link": "https://www.instagram.com/reel/Dg1KiNQolNx/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 24,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -375,7 +375,7 @@
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #Shorts",
    "quando": "2026-12-18T12:19:17Z",
-   "views": 32,
+   "views": 69,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/APjV7XOPQRA"
@@ -383,15 +383,15 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 46,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 63,
+   "curtidas": 3,
+   "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
   },
   {
    "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #Shorts",
    "quando": "2026-12-18T05:26:57Z",
-   "views": 5,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AQVA90kinqk"
@@ -399,7 +399,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 395,
+   "views": 455,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
@@ -407,7 +407,7 @@
   {
    "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
    "quando": "2026-12-17T19:55:05Z",
-   "views": 227,
+   "views": 242,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oojI-NA9eBA"
@@ -415,7 +415,7 @@
   {
    "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
    "quando": "2026-12-17T19:43:15Z",
-   "views": 83,
+   "views": 86,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DYhrG1C4gLw"
@@ -431,7 +431,7 @@
   {
    "titulo": "Como o boto enxerga no escuro? #Shorts",
    "quando": "2026-12-17T19:29:36Z",
-   "views": 168,
+   "views": 171,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MNJ809RHqtQ"
@@ -439,7 +439,7 @@
   {
    "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
    "quando": "2026-12-17T15:51:24Z",
-   "views": 659,
+   "views": 718,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/voDztnjKOcM"
@@ -639,7 +639,7 @@
   {
    "titulo": "Pororoca não é onda do mar: o choque que sobe o rio #Shorts",
    "quando": "2026-12-12T08:16:16Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8uaYyrH9t6w"
@@ -671,8 +671,8 @@
   {
    "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
    "quando": "2026-12-12T02:34:27Z",
-   "views": 286,
-   "curtidas": 7,
+   "views": 287,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/RJXsFSR6Do4"
   },
@@ -687,23 +687,37 @@
  ],
  "facebook": [
   {
+   "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #NorteNoMapa #Óbidos #Pará",
+   "quando": "2026-12-18T17:59:52+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/2051587238846012/"
+  },
+  {
+   "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #NorteNoMapa #Oiapoque #Amapá",
+   "quando": "2026-12-18T15:44:23+0000",
+   "views": 223,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/2198982070702624/"
+  },
+  {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #NorteNoMapa #Macapá #Amapá",
    "quando": "2026-12-18T12:48:00+0000",
-   "views": 214,
+   "views": 220,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1592186202747046/"
   },
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #NorteNoMapa #Manaus #Amazonas",
    "quando": "2026-12-18T12:26:09+0000",
-   "views": 215,
+   "views": 216,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1235185152512204/"
   },
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #NorteNoMapa #Parintins #Amazonas",
    "quando": "2026-12-18T11:10:01+0000",
-   "views": 182,
+   "views": 204,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1637003741022376/"
   },
@@ -951,20 +965,6 @@
    "views": 2,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1545147090760224/"
-  },
-  {
-   "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil moradores #NorteNoMapa #ParaísoDoT",
-   "quando": "2026-12-12T02:37:02+0000",
-   "views": 2,
-   "segundos": 130,
-   "link": "https://www.facebook.com/reel/2195531284412567/"
-  },
-  {
-   "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #NorteNoMapa #Normandia #Roraima",
-   "quando": "2026-12-12T01:52:14+0000",
-   "views": 5,
-   "segundos": 131,
-   "link": "https://www.facebook.com/reel/1746562660231758/"
   }
  ],
  "pagina": {
@@ -975,6 +975,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 115
+  "media_count": 117
  }
 }

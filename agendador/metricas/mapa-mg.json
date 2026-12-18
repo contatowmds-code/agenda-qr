@@ -1,6 +1,39 @@
 {
- "conferido": "2026-12-18T15:08:34+00:00",
+ "conferido": "2026-12-18T18:12:44+00:00",
  "reels": [
+  {
+   "id": "18102698918479907",
+   "quando": "2026-12-18T17:16:41+0000",
+   "legenda": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #MineiroNoMapa #Serro #Queijo",
+   "link": "https://www.instagram.com/reel/DhGRGXUop9P/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18215297803318750",
+   "quando": "2026-12-18T16:39:01+0000",
+   "legenda": "Fiat: 5 passos da chapa de aço até o carro novo #MineiroNoMapa #Fiat #Betim",
+   "link": "https://www.instagram.com/reel/DhGMygKQEoJ/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
+  {
+   "id": "18506951383111955",
+   "quando": "2026-12-18T15:29:52+0000",
+   "legenda": "Tiradentes: a vila que trocou de nome em 1889 #MineiroNoMapa #Tiradentes #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhGE5ZcSAyP/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Fazer passos mg"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18065157719804093",
    "quando": "2026-12-17T19:02:34+0000",
@@ -8,8 +41,7 @@
    "link": "https://www.instagram.com/reel/DhD4dYmtHD_/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18135085562487740",
@@ -372,52 +404,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18115382474351770",
-   "quando": "2026-12-12T02:47:28+0000",
-   "legenda": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #MineiroNoMapa #CampoDoMeio #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg1Q286TbA8/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Vou até parar de seguir pedi um monte de vezes são João del rei",
-    "Faz são João del rei",
-    "😍😍😍😍"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18458993866121310",
-   "quando": "2026-12-12T01:35:57+0000",
-   "legenda": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #CampoFlorido #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/Dg1Io2gg7in/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18117845486605575",
-   "quando": "2026-12-12T00:44:14+0000",
-   "legenda": "Poços de Caldas (MG): a cidade das águas quentes #PocosdeCaldas #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/Dg1CwTnsHjp/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Ipaba"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #Shorts",
+   "quando": "2026-12-18T17:19:01Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Lr937nTB-OU"
+  },
+  {
+   "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #Shorts",
+   "quando": "2026-12-18T16:41:26Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/m05K16HJC6g"
+  },
+  {
+   "titulo": "Tiradentes: a vila que trocou de nome em 1889 #Shorts",
+   "quando": "2026-12-18T15:27:26Z",
+   "views": 16,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/CqNKGQB8FJM"
+  },
+  {
    "titulo": "Como Aleijadinho esculpiu os Profetas? #Shorts",
    "quando": "2026-12-17T19:05:18Z",
-   "views": 57,
+   "views": 59,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/8li6vuig2Ts"
@@ -425,7 +442,7 @@
   {
    "titulo": "Como nasceram as cavernas do Peruaçu? #Shorts",
    "quando": "2026-12-17T18:40:55Z",
-   "views": 84,
+   "views": 87,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/O2-MjpiciNo"
@@ -433,7 +450,7 @@
   {
    "titulo": "Como nasceu Inhotim, em Brumadinho? #Shorts",
    "quando": "2026-12-17T17:20:08Z",
-   "views": 80,
+   "views": 85,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/i-_NH528YgQ"
@@ -441,7 +458,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 137,
+   "views": 147,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -449,7 +466,7 @@
   {
    "titulo": "De onde vem o feijão tropeiro? #Shorts",
    "quando": "2026-12-17T15:23:44Z",
-   "views": 164,
+   "views": 178,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/u0BC3g4wP4U"
@@ -457,7 +474,7 @@
   {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #Shorts",
    "quando": "2026-12-17T13:09:07Z",
-   "views": 180,
+   "views": 196,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/oUI2AEXNMQk"
@@ -709,33 +726,30 @@
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/R9oSJugVEdk"
-  },
-  {
-   "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #Shorts",
-   "quando": "2026-12-12T01:38:21Z",
-   "views": 227,
-   "curtidas": 10,
-   "comentarios": 0,
-   "link": "https://youtu.be/iWylG1-3RZE"
-  },
-  {
-   "titulo": "Poços de Caldas (MG): a cidade das águas quentes #Shorts",
-   "quando": "2026-12-12T00:45:41Z",
-   "views": 227,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/mEeBB4-RcDE"
-  },
-  {
-   "titulo": "Buenópolis (MG): a cidade que nasceu com o trem da Central do Brasil #Shorts",
-   "quando": "2026-12-11T18:29:09Z",
-   "views": 220,
-   "curtidas": 3,
-   "comentarios": 2,
-   "link": "https://youtu.be/wa6B4MujyPc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #MineiroNoMapa #Serro #Queijo",
+   "quando": "2026-12-18T17:16:47+0000",
+   "views": 0,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/2271596587034307/"
+  },
+  {
+   "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #MineiroNoMapa #Fiat #Betim",
+   "quando": "2026-12-18T16:39:09+0000",
+   "views": 1,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/2230298467888998/"
+  },
+  {
+   "titulo": "Tiradentes: a vila que trocou de nome em 1889 #MineiroNoMapa #Tiradentes #MinasGerais",
+   "quando": "2026-12-18T15:29:58+0000",
+   "views": 86,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/1228375483013609/"
+  },
   {
    "titulo": "Como Aleijadinho esculpiu os Profetas? #MineiroNoMapa #Aleijadinho #Congonhas",
    "quando": "2026-12-17T19:02:40+0000",
@@ -994,27 +1008,6 @@
    "views": 0,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1477243580544854/"
-  },
-  {
-   "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #MineiroNoMapa #CampoDoMeio #MinasGerais",
-   "quando": "2026-12-12T02:47:32+0000",
-   "views": 1,
-   "segundos": 155,
-   "link": "https://www.facebook.com/reel/1167439062881035/"
-  },
-  {
-   "titulo": "Campo Florido (MG): a cidade onde a cana-de-açúcar manda na lavoura #CampoFlorido #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-12T01:36:03+0000",
-   "views": 7,
-   "segundos": 158,
-   "link": "https://www.facebook.com/reel/2380918615997598/"
-  },
-  {
-   "titulo": "Poços de Caldas (MG): a cidade das águas quentes #PocosdeCaldas #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-12T00:44:21+0000",
-   "views": 0,
-   "segundos": 158,
-   "link": "https://www.facebook.com/reel/2235257434012177/"
   }
  ],
  "pagina": {
@@ -1024,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3085,
-  "media_count": 123
+  "followers_count": 3088,
+  "media_count": 126
  }
 }
