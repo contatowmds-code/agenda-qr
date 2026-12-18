@@ -1025,7 +1025,10 @@
   "drive_id": "1xdTudkk8R5vN9UKwvualZ1phPN2UwN8N",
   "tamanho": 123056638,
   "ia": true,
-  "sha256": "7ac2113f4ca5fc401664c83c2834d07274b2405015e5fb4c3db49b7033844ee6"
+  "sha256": "7ac2113f4ca5fc401664c83c2834d07274b2405015e5fb4c3db49b7033844ee6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-7812130102.mp4",
+  "gh_asset": 901005549,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1600303 Macapá: a única capital do Brasil cortada",
