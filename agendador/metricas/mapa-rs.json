@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-18T20:48:51+00:00",
+ "conferido": "2026-12-18T23:56:21+00:00",
  "reels": [
   {
    "id": "18354150391281971",
@@ -7,7 +7,7 @@
    "legenda": "Tramontina: da ferraria em Carlos Barbosa ao mundo, passo a passo #GauchoNoMapa #Tramontina #CarlosBarbosa",
    "link": "https://www.instagram.com/reel/DhGo0wJstUh/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -45,7 +45,7 @@
    "legenda": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Canela #GauchoNoMapa #RS",
    "link": "https://www.instagram.com/reel/DhE7_dTIia8/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 20,
    "comentarios": 2,
    "comentarios_top": [
     "Nao e sanela e canela",
@@ -348,7 +348,7 @@
    "legenda": "3 mitos sobre a Xuxa, a rainha dos baixinhos de Santa Rosa #GauchoNoMapa #SantaRosa #Xuxa",
    "link": "https://www.instagram.com/reel/Dg2MKAWBnmT/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -401,7 +401,7 @@
   {
    "titulo": "Tramontina: da ferraria em Carlos Barbosa ao mundo, passo a passo #Shorts",
    "quando": "2026-12-18T20:41:39Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AxY2JXJQfoc"
@@ -409,7 +409,7 @@
   {
    "titulo": "Canela em 3 coisas: brasão, Caminho das Graças e Árvore dos Parques #Shorts",
    "quando": "2026-12-18T05:52:26Z",
-   "views": 95,
+   "views": 101,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/UiruQFFjl7w"
@@ -481,7 +481,7 @@
   {
    "titulo": "Como nasce o charque? As charqueadas de Pelotas #Shorts",
    "quando": "2026-12-17T17:59:40Z",
-   "views": 52,
+   "views": 53,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MfjdGg4AkSk"
@@ -529,7 +529,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
    "quando": "2026-12-15T00:40:43Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0ysCGiJCCVA"
@@ -705,7 +705,7 @@
   {
    "titulo": "4 mitos do churrasco gaúcho que você acredita #Shorts",
    "quando": "2026-12-12T08:21:43Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1B4U7z-jzV8"
@@ -723,7 +723,7 @@
   {
    "titulo": "Tramontina: da ferraria em Carlos Barbosa ao mundo, passo a passo #GauchoNoMapa #Tramontina #CarlosBarbosa",
    "quando": "2026-12-18T20:43:51+0000",
-   "views": 0,
+   "views": 141,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1149964567814101/"
   },
@@ -1008,7 +1008,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2026,
+  "followers_count": 2027,
   "media_count": 168
  }
 }

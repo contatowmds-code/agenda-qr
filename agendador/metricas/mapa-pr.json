@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-18T20:48:51+00:00",
+ "conferido": "2026-12-18T23:56:21+00:00",
  "reels": [
+  {
+   "id": "17948997684392081",
+   "quando": "2026-12-18T22:05:14+0000",
+   "legenda": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #ParanaenseNoMapa #Madero #Paraná",
+   "link": "https://www.instagram.com/reel/DhGyKD7ncJ6/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18122336668812865",
    "quando": "2026-12-18T16:33:52+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhGMJUFzi7v/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18140233772496912",
@@ -369,25 +378,17 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18181326595443402",
-   "quando": "2026-12-11T21:39:11+0000",
-   "legenda": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
-   "link": "https://www.instagram.com/reel/Dg0tldjBsY5/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Faz santa cruz de monte castelooo",
-    "Por favor",
-    "Faz Assis Chateaubriand"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
+   "quando": "2026-12-18T22:02:56Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/7XBvrYD4RvY"
+  },
   {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #Shorts",
    "quando": "2026-12-18T16:36:15Z",
@@ -399,7 +400,7 @@
   {
    "titulo": "Como funciona o Jardim Botânico de Curitiba? #Shorts",
    "quando": "2026-12-17T19:24:48Z",
-   "views": 407,
+   "views": 410,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CSKQIz4HByc"
@@ -407,7 +408,7 @@
   {
    "titulo": "Onde três países se encontram em Foz do Iguaçu? #Shorts",
    "quando": "2026-12-17T18:50:32Z",
-   "views": 358,
+   "views": 359,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/E40d3m5NlFY"
@@ -463,7 +464,7 @@
   {
    "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #Shorts",
    "quando": "2026-12-13T15:21:32Z",
-   "views": 484,
+   "views": 485,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/GEznV9uFN7o"
@@ -471,7 +472,7 @@
   {
    "titulo": "Como funciona o ônibus-tubo de Curitiba? #Shorts",
    "quando": "2026-12-13T13:16:34Z",
-   "views": 200,
+   "views": 201,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/ToLQUP7IIPg"
@@ -567,7 +568,7 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T12:29:39Z",
-   "views": 26,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y5IrdID8L9c"
@@ -699,21 +700,20 @@
    "curtidas": 6,
    "comentarios": 4,
    "link": "https://youtu.be/GSK-mK1P7Sg"
-  },
-  {
-   "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #Shorts",
-   "quando": "2026-12-11T21:36:42Z",
-   "views": 132,
-   "curtidas": 4,
-   "comentarios": 2,
-   "link": "https://youtu.be/WaPD3UwgXrw"
   }
  ],
  "facebook": [
   {
+   "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #ParanaenseNoMapa #Madero #Paraná",
+   "quando": "2026-12-18T22:05:21+0000",
+   "views": 1,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/2371939773603802/"
+  },
+  {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #ParanaenseNoMapa #Madero #Paraná",
    "quando": "2026-12-18T16:33:42+0000",
-   "views": 4,
+   "views": 6,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1880622483154276/"
   },
@@ -727,7 +727,7 @@
   {
    "titulo": "Onde três países se encontram em Foz do Iguaçu? #ParanaenseNoMapa #FozDoIguaçu #Paraná",
    "quando": "2026-12-17T18:48:02+0000",
-   "views": 200,
+   "views": 202,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/1523748756320755/"
   },
@@ -982,13 +982,6 @@
    "views": 176,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1707316224373657/"
-  },
-  {
-   "titulo": "Cascavel (PR): a cidade do Show Rural com 430 mil visitantes #ParanaenseNoMapa #Cascavel #Paraná",
-   "quando": "2026-12-11T21:39:16+0000",
-   "views": 189,
-   "segundos": 127,
-   "link": "https://www.facebook.com/reel/1134442606127512/"
   }
  ],
  "pagina": {
@@ -999,6 +992,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 214,
-  "media_count": 129
+  "media_count": 130
  }
 }

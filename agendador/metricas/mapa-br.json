@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-18T20:48:51+00:00",
+ "conferido": "2026-12-18T23:56:21+00:00",
  "reels": [
+  {
+   "id": "17920100640507797",
+   "quando": "2026-12-18T22:14:41+0000",
+   "legenda": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
+   "link": "https://www.instagram.com/reel/DhGzPNxBmdX/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18224457880356138",
    "quando": "2026-12-17T19:56:21+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhD-nZkCbUU/",
    "tipo": "REELS",
    "curtidas": 47,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17970169713236990",
@@ -383,18 +392,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18153969838566335",
-   "quando": "2026-12-11T01:13:50+0000",
-   "legenda": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #BrasilNoMapa #Paracuru #Ceará",
-   "link": "https://www.instagram.com/reel/DgyhWz9RDOu/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #Shorts",
+   "quando": "2026-12-18T22:17:28Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mB5UN7mfB14"
+  },
   {
    "titulo": "Como Fernando de Noronha nasceu do fundo do mar? #Shorts",
    "quando": "2026-12-17T19:58:40Z",
@@ -478,7 +486,7 @@
   {
    "titulo": "5 passos de um jato Embraer, da tela à pista #Shorts",
    "quando": "2026-12-14T08:05:58Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/xNjXDcym4rQ"
@@ -486,7 +494,7 @@
   {
    "titulo": "Embraer: 5 mitos sobre como o avião é feito #Shorts",
    "quando": "2026-12-14T08:05:43Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/JloahCtROsE"
@@ -494,7 +502,7 @@
   {
    "titulo": "Como a Embraer faz um avião? #Shorts",
    "quando": "2026-12-14T08:05:34Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UQItaZk7PhQ"
@@ -662,7 +670,7 @@
   {
    "titulo": "Dourados (MS): a lavoura passa de 2 bilhões de reais #Shorts",
    "quando": "2026-12-12T00:37:19Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ICexIX_kRCQ"
@@ -706,21 +714,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bkwZAKsW55E"
-  },
-  {
-   "titulo": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #Shorts",
-   "quando": "2026-12-11T01:12:08Z",
-   "views": 15,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/bYqHQgfVXFo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
+   "quando": "2026-12-18T22:18:01+0000",
+   "views": 39,
+   "segundos": 91,
+   "link": "https://www.facebook.com/reel/2352293325337934/"
+  },
+  {
    "titulo": "Como Fernando de Noronha nasceu do fundo do mar? #BrasilNoMapa #Noronha #Pernambuco",
    "quando": "2026-12-17T20:19:57+0000",
-   "views": 236,
+   "views": 237,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1428474932433716/"
   },
@@ -989,13 +996,6 @@
    "views": 0,
    "segundos": 147,
    "link": "https://www.facebook.com/reel/1218690867389512/"
-  },
-  {
-   "titulo": "Guajará (AM): maior que o Distrito Federal e com só 14 mil moradores #BrasilNoMapa #Guajará #Amazonas",
-   "quando": "2026-12-11T00:57:11+0000",
-   "views": 21,
-   "segundos": 135,
-   "link": "https://www.facebook.com/reel/1940229216958954/"
   }
  ],
  "pagina": {
@@ -1005,7 +1005,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 99,
-  "media_count": 105
+  "followers_count": 101,
+  "media_count": 106
  }
 }
