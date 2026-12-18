@@ -1081,5 +1081,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-4812102.mp4",
   "gh_asset": 902027390,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg construtor-serro Serro: da Vila do Príncipe ao queij",
+  "arquivo": "videos/mapa-mg-construtor-serro.mp4",
+  "legenda": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #MineiroNoMapa #Serro #Queijo",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-18T13:47:08-03:00",
+  "drive_id": "1ZBLSJ6vEAwUgsO5IIwzzxA07aofEYY_i",
+  "tamanho": 139054450,
+  "ia": true,
+  "sha256": "c8fd017d735d319903d3ebce1f819704d143228e941a94a9f6e04f4927fd356b"
  }
 ]
