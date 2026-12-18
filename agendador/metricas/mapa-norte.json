@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-18T18:12:44+00:00",
+ "conferido": "2026-12-18T20:48:51+00:00",
  "reels": [
+  {
+   "id": "18229498354337117",
+   "quando": "2026-12-18T19:56:05+0000",
+   "legenda": "Como a MRN tira bauxita da floresta? #NorteNoMapa #Bauxita #Pará",
+   "link": "https://www.instagram.com/reel/DhGjYvEq_OI/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17945511534399809",
    "quando": "2026-12-18T17:59:46+0000",
    "legenda": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #NorteNoMapa #Óbidos #Pará",
    "link": "https://www.instagram.com/reel/DhGWFtLu38h/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18136209604613688",
@@ -352,30 +361,45 @@
    "tipo": "REELS",
    "curtidas": 30,
    "comentarios": 0
-  },
-  {
-   "id": "18121712264007772",
-   "quando": "2026-12-12T05:40:54+0000",
-   "legenda": "Pororoca: por que o rio da Amazônia anda pra trás? #NorteNoMapa #Pororoca #Amapá",
-   "link": "https://www.instagram.com/reel/Dg1kxlvOiD7/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a MRN tira bauxita da floresta? #Shorts",
+   "quando": "2026-12-18T19:58:35Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/LGgriOgweNQ"
+  },
+  {
+   "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
+   "quando": "2026-12-18T18:55:40Z",
+   "views": 68,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/pdfQrwUMKdg"
+  },
+  {
+   "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
+   "quando": "2026-12-18T18:54:36Z",
+   "views": 25,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/IjQ17fQrYSs"
+  },
+  {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 41,
-   "curtidas": 1,
+   "views": 86,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
   },
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #Shorts",
    "quando": "2026-12-18T12:19:17Z",
-   "views": 69,
+   "views": 85,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/APjV7XOPQRA"
@@ -383,7 +407,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 63,
+   "views": 82,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -391,7 +415,7 @@
   {
    "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #Shorts",
    "quando": "2026-12-18T05:26:57Z",
-   "views": 9,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AQVA90kinqk"
@@ -399,15 +423,15 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 455,
-   "curtidas": 3,
+   "views": 477,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
   },
   {
    "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
    "quando": "2026-12-17T19:55:05Z",
-   "views": 242,
+   "views": 254,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oojI-NA9eBA"
@@ -415,7 +439,7 @@
   {
    "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
    "quando": "2026-12-17T19:43:15Z",
-   "views": 86,
+   "views": 88,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DYhrG1C4gLw"
@@ -423,7 +447,7 @@
   {
    "titulo": "Como a floresta amazônica faz chover? #Shorts",
    "quando": "2026-12-17T19:34:55Z",
-   "views": 133,
+   "views": 135,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/SeJG-yaM1SE"
@@ -431,7 +455,7 @@
   {
    "titulo": "Como o boto enxerga no escuro? #Shorts",
    "quando": "2026-12-17T19:29:36Z",
-   "views": 171,
+   "views": 175,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MNJ809RHqtQ"
@@ -439,7 +463,7 @@
   {
    "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
    "quando": "2026-12-17T15:51:24Z",
-   "views": 718,
+   "views": 749,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/voDztnjKOcM"
@@ -599,7 +623,7 @@
   {
    "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #Shorts",
    "quando": "2026-12-13T08:38:52Z",
-   "views": 62,
+   "views": 64,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PV8hrmNmZIs"
@@ -607,7 +631,7 @@
   {
    "titulo": "Como a Samsung faz celular em Manaus? #Shorts",
    "quando": "2026-12-13T08:30:04Z",
-   "views": 140,
+   "views": 142,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FulPkP2FwoI"
@@ -659,37 +683,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/90MlhLlDoFY"
-  },
-  {
-   "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #Shorts",
-   "quando": "2026-12-12T05:21:09Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/IYz7ssajd4I"
-  },
-  {
-   "titulo": "Paraíso do Tocantins: a cidade que nasceu ao lado da Belém-Brasília e hoje tem 56 mil mora #Shorts",
-   "quando": "2026-12-12T02:34:27Z",
-   "views": 287,
-   "curtidas": 8,
-   "comentarios": 0,
-   "link": "https://youtu.be/RJXsFSR6Do4"
-  },
-  {
-   "titulo": "Normandia (RR): a cidade com nome de região da França no lavrado #Shorts",
-   "quando": "2026-12-12T01:54:18Z",
-   "views": 412,
-   "curtidas": 11,
-   "comentarios": 0,
-   "link": "https://youtu.be/qsFvOJffEcc"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a MRN tira bauxita da floresta? #NorteNoMapa #Bauxita #Pará",
+   "quando": "2026-12-18T19:56:10+0000",
+   "views": 0,
+   "segundos": 97,
+   "link": "https://www.facebook.com/reel/4606856746310185/"
+  },
+  {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #NorteNoMapa #Óbidos #Pará",
    "quando": "2026-12-18T17:59:52+0000",
-   "views": 0,
+   "views": 223,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/2051587238846012/"
   },
@@ -703,7 +710,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #NorteNoMapa #Macapá #Amapá",
    "quando": "2026-12-18T12:48:00+0000",
-   "views": 220,
+   "views": 221,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1592186202747046/"
   },
@@ -717,7 +724,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #NorteNoMapa #Parintins #Amazonas",
    "quando": "2026-12-18T11:10:01+0000",
-   "views": 204,
+   "views": 205,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1637003741022376/"
   },
@@ -958,13 +965,6 @@
    "views": 1,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1587880919770803/"
-  },
-  {
-   "titulo": "Pororoca: por que o rio da Amazônia anda pra trás? #NorteNoMapa #Pororoca #Amapá",
-   "quando": "2026-12-12T05:41:00+0000",
-   "views": 2,
-   "segundos": 66,
-   "link": "https://www.facebook.com/reel/1545147090760224/"
   }
  ],
  "pagina": {
@@ -975,6 +975,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 117
+  "media_count": 118
  }
 }

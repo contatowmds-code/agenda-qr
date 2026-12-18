@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-18T18:12:44+00:00",
+ "conferido": "2026-12-18T20:48:51+00:00",
  "reels": [
+  {
+   "id": "18039537812909668",
+   "quando": "2026-12-18T19:33:45+0000",
+   "legenda": "Como a Hering faz malha? Da fábrica de Blumenau à loja #CatarinenseNoMapa #Hering #Blumenau",
+   "link": "https://www.instagram.com/reel/DhGg0ktKBrr/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18041825567853411",
    "quando": "2026-12-18T16:27:54+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhGLg48uwNW/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18100603544688689",
@@ -49,7 +58,7 @@
    "legenda": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #CatarinenseNoMapa #SaoJoseDoCedro #SantaCatari",
    "link": "https://www.instagram.com/reel/DhE8wZgCOaj/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 9,
    "comentarios": 3,
    "comentarios_top": [
     "Finalmente!!!! Obrigadoooo",
@@ -436,22 +445,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18117267299464027",
-   "quando": "2026-12-15T23:31:49+0000",
-   "legenda": "O segredo dos 4 olhais de aço da Ponte Hercílio Luz (1926)! #florianopolis #santacatarina #catarinensenomapa",
-   "link": "https://www.instagram.com/reel/Dg_Np8YuEMB/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a Hering faz malha? Da fábrica de Blumenau à loja #Shorts",
+   "quando": "2026-12-18T19:35:13Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/fu-OGc4WHRk"
+  },
+  {
    "titulo": "5 passos para dimensionar o compressor de um freezer #Shorts",
    "quando": "2026-12-18T16:25:19Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UJdVVktO48A"
@@ -459,7 +467,7 @@
   {
    "titulo": "Embraco: 3 mitos sobre o frio da sua geladeira #Shorts",
    "quando": "2026-12-18T12:45:18Z",
-   "views": 4,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lPD25EUWMTo"
@@ -467,7 +475,7 @@
   {
    "titulo": "Você sabia? Em Lages, o campo vale menos de 2% do PIB #Shorts",
    "quando": "2026-12-18T07:11:58Z",
-   "views": 167,
+   "views": 187,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/sujuKgosk5g"
@@ -483,7 +491,7 @@
   {
    "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #Shorts",
    "quando": "2026-12-18T04:56:58Z",
-   "views": 27,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FrlSfGOk06Q"
@@ -491,15 +499,15 @@
   {
    "titulo": "Lages: 5 lugares que só quem é de lá conhece #Shorts",
    "quando": "2026-12-18T04:17:05Z",
-   "views": 152,
-   "curtidas": 5,
+   "views": 208,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/fYCtBeVSc1Y"
   },
   {
    "titulo": "As barragens de SC feitas pra ficar vazias, em José Boiteux #Shorts",
    "quando": "2026-12-18T04:08:04Z",
-   "views": 67,
+   "views": 69,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/OEp_vXlraeY"
@@ -507,7 +515,7 @@
   {
    "titulo": "Urubici (SC): estrada dentro de uma rocha de 90 m #Shorts",
    "quando": "2026-12-18T03:46:11Z",
-   "views": 107,
+   "views": 124,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/igobubSyXJg"
@@ -515,7 +523,7 @@
   {
    "titulo": "Leoberto Leal (SC): 71% da lavoura vem de uma só planta #Shorts",
    "quando": "2026-12-17T20:21:15Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/dWrVyr_HKO8"
@@ -563,7 +571,7 @@
   {
    "titulo": "São Joaquim (SC): a cidade onde a maçã rende mais de R$ 1 bilhão #Shorts",
    "quando": "2026-12-17T17:36:56Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/E58-1xIJGnQ"
@@ -587,7 +595,7 @@
   {
    "titulo": "Por que a baleia-franca vem a Santa Catarina? #Shorts",
    "quando": "2026-12-17T16:57:02Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/QSwGLbPR1KY"
@@ -595,7 +603,7 @@
   {
    "titulo": "Como nasce o vinho de altitude em SC? #Shorts",
    "quando": "2026-12-17T16:51:42Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NwK90y0qHVg"
@@ -603,7 +611,7 @@
   {
    "titulo": "São Cristóvão do Sul (SC): a cidade que nasceu de um cruzamento de tropeiros #Shorts",
    "quando": "2026-12-17T16:34:16Z",
-   "views": 801,
+   "views": 804,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/iibVsNhcQls"
@@ -675,7 +683,7 @@
   {
    "titulo": "Orleans: a cidade das Esculturas do Paredão e do Conde d'Eu #Shorts",
    "quando": "2026-12-16T21:51:41Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TimArTNDnxk"
@@ -691,7 +699,7 @@
   {
    "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #Shorts",
    "quando": "2026-12-16T18:30:29Z",
-   "views": 82,
+   "views": 83,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BfwRtLGefyk"
@@ -699,7 +707,7 @@
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
    "quando": "2026-12-16T16:38:14Z",
-   "views": 60,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/55QOKuNKeVI"
@@ -715,7 +723,7 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
    "quando": "2026-12-16T13:08:27Z",
-   "views": 55,
+   "views": 56,
    "curtidas": 3,
    "comentarios": 4,
    "link": "https://youtu.be/b4fYdTprmqM"
@@ -759,21 +767,20 @@
    "curtidas": 18,
    "comentarios": 5,
    "link": "https://youtu.be/wN21MX_ZnwE"
-  },
-  {
-   "titulo": "Mito ou verdade: a maçã de SC precisa de frio de verdade? #Shorts",
-   "quando": "2026-12-15T03:53:55Z",
-   "views": 43,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/QNjmNNnhths"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a Hering faz malha? Da fábrica de Blumenau à loja #CatarinenseNoMapa #Hering #Blumenau",
+   "quando": "2026-12-18T19:33:54+0000",
+   "views": 15,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/28816671751339418/"
+  },
+  {
    "titulo": "5 passos para dimensionar o compressor de um freezer #CatarinenseNoMapa #Embraco #Joinville",
    "quando": "2026-12-18T16:28:00+0000",
-   "views": 5,
+   "views": 10,
    "segundos": 93,
    "link": "https://www.facebook.com/reel/1045076951970468/"
   },
@@ -801,7 +808,7 @@
   {
    "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #CatarinenseNoMapa #SaoJoseDoCedro #SantaCatari",
    "quando": "2026-12-18T04:59:40+0000",
-   "views": 1,
+   "views": 3,
    "segundos": 152,
    "link": "https://www.facebook.com/reel/1483221966663903/"
   },
@@ -850,7 +857,7 @@
   {
    "titulo": "Araranguá (SC): do Caminho dos Conventos aos 77 mil moradores #CatarinenseNoMapa #Ararangua #SantaCatarina",
    "quando": "2026-12-17T18:18:16+0000",
-   "views": 4,
+   "views": 6,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1483279696693496/"
   },
@@ -934,7 +941,7 @@
   {
    "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #catarinensenomapa #santacatarina #governadorcel",
    "quando": "2026-12-17T09:38:22+0000",
-   "views": 224,
+   "views": 225,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/2405397293605720/"
   },
@@ -1004,7 +1011,7 @@
   {
    "titulo": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
    "quando": "2026-12-16T13:10:44+0000",
-   "views": 159,
+   "views": 160,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1613846217175906/"
   },
@@ -1042,13 +1049,6 @@
    "views": 0,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/29126132983754429/"
-  },
-  {
-   "titulo": "O segredo dos 4 olhais de aço da Ponte Hercílio Luz (1926)! #florianopolis #santacatarina #catarinensenomapa",
-   "quando": "2026-12-15T23:31:51+0000",
-   "views": 1,
-   "segundos": 71,
-   "link": "https://www.facebook.com/reel/1473778214881156/"
   }
  ],
  "pagina": {
@@ -1058,7 +1058,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13634,
-  "media_count": 208
+  "followers_count": 13633,
+  "media_count": 209
  }
 }

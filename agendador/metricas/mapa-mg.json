@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-18T18:12:44+00:00",
+ "conferido": "2026-12-18T20:48:51+00:00",
  "reels": [
+  {
+   "id": "17956304607347008",
+   "quando": "2026-12-18T19:48:47+0000",
+   "legenda": "Como a Cooxupé leva o café do pé à xícara? #MineiroNoMapa #Café #Guaxupé",
+   "link": "https://www.instagram.com/reel/DhGiiglhRJg/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18125225711070402",
+   "quando": "2026-12-18T18:58:15+0000",
+   "legenda": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
+   "link": "https://www.instagram.com/reel/DhGcvpni1rc/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18102698918479907",
    "quando": "2026-12-18T17:16:41+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhGRGXUop9P/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18215297803318750",
@@ -386,39 +404,37 @@
    "tipo": "REELS",
    "curtidas": 25,
    "comentarios": 0
-  },
-  {
-   "id": "18111065609333706",
-   "quando": "2026-12-12T05:26:44+0000",
-   "legenda": "Queijo minas artesanal: o segredo do pingo que dá o sabor #MineiroNoMapa #QueijoMinas #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg1jIt7qBAM/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "17958244050083426",
-   "quando": "2026-12-12T05:07:39+0000",
-   "legenda": "Como é feito o queijo minas artesanal? #MineiroNoMapa #QueijoMinas #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg1g7lJhS2g/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #Shorts",
-   "quando": "2026-12-18T17:19:01Z",
+   "titulo": "Como a Cooxupé leva o café do pé à xícara? #Shorts",
+   "quando": "2026-12-18T19:50:18Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/fdxTQQ9yB7g"
+  },
+  {
+   "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #Shorts",
+   "quando": "2026-12-18T18:55:54Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/n48T4BHXpj8"
+  },
+  {
+   "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #Shorts",
+   "quando": "2026-12-18T17:19:01Z",
+   "views": 10,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Lr937nTB-OU"
   },
   {
    "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #Shorts",
    "quando": "2026-12-18T16:41:26Z",
-   "views": 0,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/m05K16HJC6g"
@@ -426,7 +442,7 @@
   {
    "titulo": "Tiradentes: a vila que trocou de nome em 1889 #Shorts",
    "quando": "2026-12-18T15:27:26Z",
-   "views": 16,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/CqNKGQB8FJM"
@@ -434,7 +450,7 @@
   {
    "titulo": "Como Aleijadinho esculpiu os Profetas? #Shorts",
    "quando": "2026-12-17T19:05:18Z",
-   "views": 59,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/8li6vuig2Ts"
@@ -442,7 +458,7 @@
   {
    "titulo": "Como nasceram as cavernas do Peruaçu? #Shorts",
    "quando": "2026-12-17T18:40:55Z",
-   "views": 87,
+   "views": 93,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/O2-MjpiciNo"
@@ -450,7 +466,7 @@
   {
    "titulo": "Como nasceu Inhotim, em Brumadinho? #Shorts",
    "quando": "2026-12-17T17:20:08Z",
-   "views": 85,
+   "views": 88,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/i-_NH528YgQ"
@@ -458,7 +474,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 147,
+   "views": 157,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -466,7 +482,7 @@
   {
    "titulo": "De onde vem o feijão tropeiro? #Shorts",
    "quando": "2026-12-17T15:23:44Z",
-   "views": 178,
+   "views": 184,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/u0BC3g4wP4U"
@@ -498,7 +514,7 @@
   {
    "titulo": "Como a Maria Fumaça de Minas anda? #Shorts",
    "quando": "2026-12-13T16:42:22Z",
-   "views": 1012,
+   "views": 1013,
    "curtidas": 19,
    "comentarios": 3,
    "link": "https://youtu.be/GrNJC5LrlQs"
@@ -594,7 +610,7 @@
   {
    "titulo": "Antes da fama: o que a Emilly Vick fazia em Lagoa Santa #Shorts",
    "quando": "2026-12-12T17:02:55Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Y__ChnPhWQo"
@@ -710,43 +726,41 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/FL9zDSQEX70"
-  },
-  {
-   "titulo": "Como é feito o queijo minas artesanal? #Shorts",
-   "quando": "2026-12-12T05:05:36Z",
-   "views": 590,
-   "curtidas": 7,
-   "comentarios": 1,
-   "link": "https://youtu.be/JsMAV9GMstg"
-  },
-  {
-   "titulo": "Campo do Meio (MG): o café arábica rende R$ 206 milhões por ano #Shorts",
-   "quando": "2026-12-12T02:44:21Z",
-   "views": 197,
-   "curtidas": 4,
-   "comentarios": 1,
-   "link": "https://youtu.be/R9oSJugVEdk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a Cooxupé leva o café do pé à xícara? #MineiroNoMapa #Café #Guaxupé",
+   "quando": "2026-12-18T19:48:55+0000",
+   "views": 5,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1495389482542178/"
+  },
+  {
+   "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
+   "quando": "2026-12-18T18:58:23+0000",
+   "views": 20,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/2282556015622967/"
+  },
+  {
    "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #MineiroNoMapa #Serro #Queijo",
    "quando": "2026-12-18T17:16:47+0000",
-   "views": 0,
+   "views": 116,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2271596587034307/"
   },
   {
    "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #MineiroNoMapa #Fiat #Betim",
    "quando": "2026-12-18T16:39:09+0000",
-   "views": 1,
+   "views": 70,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2230298467888998/"
   },
   {
    "titulo": "Tiradentes: a vila que trocou de nome em 1889 #MineiroNoMapa #Tiradentes #MinasGerais",
    "quando": "2026-12-18T15:29:58+0000",
-   "views": 86,
+   "views": 163,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1228375483013609/"
   },
@@ -994,30 +1008,16 @@
    "views": 1,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/1923652925740209/"
-  },
-  {
-   "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #MineiroNoMapa #QueijoMinas #MinasGerais",
-   "quando": "2026-12-12T05:26:48+0000",
-   "views": 0,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/2205530293378756/"
-  },
-  {
-   "titulo": "Como é feito o queijo minas artesanal? #MineiroNoMapa #QueijoMinas #MinasGerais",
-   "quando": "2026-12-12T05:07:43+0000",
-   "views": 0,
-   "segundos": 71,
-   "link": "https://www.facebook.com/reel/1477243580544854/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 25,
-  "fan_count": 25
+  "followers_count": 26,
+  "fan_count": 26
  },
  "instagram_conta": {
   "username": "mineironomapa",
   "followers_count": 3088,
-  "media_count": 126
+  "media_count": 128
  }
 }

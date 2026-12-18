@@ -1,6 +1,34 @@
 {
- "conferido": "2026-12-18T18:12:44+00:00",
+ "conferido": "2026-12-18T20:48:51+00:00",
  "reels": [
+  {
+   "id": "17924369025535850",
+   "quando": "2026-12-18T19:52:26+0000",
+   "legenda": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #PaulistaNoMapa #Citrosuco #Laranja",
+   "link": "https://www.instagram.com/reel/DhGi9ieqG0I/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18110211886995606",
+   "quando": "2026-12-18T19:30:10+0000",
+   "legenda": "Ubatuba: 102 praias em 106 km de costa #PaulistaNoMapa #Ubatuba #Praias #Turismo",
+   "link": "https://www.instagram.com/reel/DhGgaN1OiS2/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18132049324918728",
+   "quando": "2026-12-18T18:23:29+0000",
+   "legenda": "Aparecida: a cidade que nasceu de uma rede de pesca #PaulistaNoMapa #Aparecida #Fé #Turismo",
+   "link": "https://www.instagram.com/reel/DhGYyuIxl3u/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18135915517889375",
    "quando": "2026-12-18T13:03:56+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/DhF0L2LJ-VJ/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17961993348338204",
@@ -339,56 +366,53 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18117169640173309",
-   "quando": "2026-12-12T06:25:47+0000",
-   "legenda": "O Porto de Santos fica em São Paulo? Mito ou verdade #PaulistaNoMapa #Santos #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg1p5IpT3K_/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "17898245412432805",
-   "quando": "2026-12-12T06:23:12+0000",
-   "legenda": "Como um navio chega ao cais de Santos? 3 passos #PaulistaNoMapa #PortoDeSantos #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg1pk7jBpdJ/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18086478356361783",
-   "quando": "2026-12-12T05:17:28+0000",
-   "legenda": "Como a cana vira etanol no interior paulista? #PaulistaNoMapa #Etanol #Cana #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg1iEYCh8jM/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
+   "quando": "2026-12-18T19:54:42Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/KOc2MlpIIEQ"
+  },
+  {
+   "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
+   "quando": "2026-12-18T19:29:00Z",
+   "views": 16,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/pezEgxbDbOw"
+  },
+  {
+   "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
+   "quando": "2026-12-18T18:21:37Z",
+   "views": 186,
+   "curtidas": 4,
+   "comentarios": 2,
+   "link": "https://youtu.be/nMFJk0RySK0"
+  },
+  {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 223,
-   "curtidas": 4,
+   "views": 251,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
   },
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 149,
-   "curtidas": 1,
+   "views": 174,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
   },
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 535,
+   "views": 541,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -396,7 +420,7 @@
   {
    "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
    "quando": "2026-12-17T18:46:21Z",
-   "views": 233,
+   "views": 235,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/eew-rx_IF_U"
@@ -412,7 +436,7 @@
   {
    "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #Shorts",
    "quando": "2026-12-17T17:36:03Z",
-   "views": 150,
+   "views": 155,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/B6vdPHdJTXE"
@@ -420,7 +444,7 @@
   {
    "titulo": "Como a Embraer faz um avião em São José dos Campos? #Shorts",
    "quando": "2026-12-17T17:06:15Z",
-   "views": 219,
+   "views": 223,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9Oo-hhZHTdo"
@@ -428,7 +452,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 412,
+   "views": 425,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -436,7 +460,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 545,
+   "views": 554,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -468,7 +492,7 @@
   {
    "titulo": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-14T19:15:43Z",
-   "views": 367,
+   "views": 368,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/ecUYVesiqE8"
@@ -500,7 +524,7 @@
   {
    "titulo": "Bastidores da Faber-Castell: da ripa ao lápis #Shorts",
    "quando": "2026-12-13T20:54:00Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KSTz0MS0k2M"
@@ -508,7 +532,7 @@
   {
    "titulo": "Como a Faber-Castell faz lápis em São Carlos #Shorts",
    "quando": "2026-12-13T20:53:35Z",
-   "views": 38,
+   "views": 39,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TcD5z5ymD_Y"
@@ -540,7 +564,7 @@
   {
    "titulo": "Como o azulejo é feito? #Shorts",
    "quando": "2026-12-13T20:49:24Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/i8sq5XL5iMw"
@@ -556,7 +580,7 @@
   {
    "titulo": "Mitos e verdades da Citrosuco: 6 mitos do suco de laranja #Shorts",
    "quando": "2026-12-13T20:49:09Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/U6TbpCs3fas"
@@ -564,7 +588,7 @@
   {
    "titulo": "Como a Citrosuco faz suco de laranja em Matão? #Shorts",
    "quando": "2026-12-13T20:48:56Z",
-   "views": 26,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GYoAXHq7QpY"
@@ -572,7 +596,7 @@
   {
    "titulo": "São Sebastião: antes da fama, o caminho do Medina em 7 passos #Shorts",
    "quando": "2026-12-13T20:47:47Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/E4Q-tqnd_cg"
@@ -604,7 +628,7 @@
   {
    "titulo": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #Shorts",
    "quando": "2026-12-13T08:30:57Z",
-   "views": 402,
+   "views": 405,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/flHuaQ6VbKI"
@@ -656,44 +680,41 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4AzJOVVo7Cw"
-  },
-  {
-   "titulo": "Mito ou verdade: a água da torneira vem de um rio só? #Shorts",
-   "quando": "2026-12-12T08:12:23Z",
-   "views": 7,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/POdzBJ4UYZ8"
-  },
-  {
-   "titulo": "De onde vem a água da torneira em São Paulo? #Shorts",
-   "quando": "2026-12-12T08:03:28Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/oPhLWNRsw5k"
-  },
-  {
-   "titulo": "Como o café chega na sua xícara? #Shorts",
-   "quando": "2026-12-12T06:39:41Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/b9GhCfnDWC0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #PaulistaNoMapa #Citrosuco #Laranja",
+   "quando": "2026-12-18T20:11:55+0000",
+   "views": 2,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1170096879191168/"
+  },
+  {
+   "titulo": "Ubatuba: 102 praias em 106 km de costa #PaulistaNoMapa #Ubatuba #Praias #Turismo",
+   "quando": "2026-12-18T19:46:24+0000",
+   "views": 4,
+   "segundos": 69,
+   "link": "https://www.facebook.com/reel/943249975445177/"
+  },
+  {
+   "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #PaulistaNoMapa #Aparecida #Fé #Turismo",
+   "quando": "2026-12-18T18:34:35+0000",
+   "views": 156,
+   "segundos": 71,
+   "link": "https://www.facebook.com/reel/1640876533939852/"
+  },
+  {
    "titulo": "Brotas: a capital da aventura que significa nascente #PaulistaNoMapa #Brotas #Aventura #Turismo",
    "quando": "2026-12-18T13:20:14+0000",
-   "views": 142,
+   "views": 202,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1821075742487344/"
   },
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "quando": "2026-12-18T11:58:09+0000",
-   "views": 81,
+   "views": 121,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1111508355236492/"
   },
@@ -941,27 +962,6 @@
    "views": 0,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/2274406983143861/"
-  },
-  {
-   "titulo": "De onde vem a água da torneira em São Paulo? #PaulistaNoMapa #Água #SãoPaulo",
-   "quando": "2026-12-12T06:48:56+0000",
-   "views": 0,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/1420915903454852/"
-  },
-  {
-   "titulo": "Como um navio chega ao cais de Santos? 3 passos #PaulistaNoMapa #PortoDeSantos #SãoPaulo",
-   "quando": "2026-12-12T06:23:59+0000",
-   "views": 0,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/1924828085169448/"
-  },
-  {
-   "titulo": "Como a cana vira etanol no interior paulista? #PaulistaNoMapa #Etanol #Cana #SãoPaulo",
-   "quando": "2026-12-12T05:50:49+0000",
-   "views": 0,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1193685623105644/"
   }
  ],
  "pagina": {
@@ -972,6 +972,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 190,
-  "media_count": 122
+  "media_count": 125
  }
 }
