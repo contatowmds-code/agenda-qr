@@ -906,5 +906,22 @@
   "tamanho": 110276066,
   "ia": true,
   "sha256": "9ae1c8412067457024d211f4a283fbbe50ad69ab3c2cfc42593a684ac8eea5f3"
+ },
+ {
+  "id": "mapa-br explica-fazendariogrande-20261219-1 Fazenda Rio Gran",
+  "arquivo": "videos/mapa-br-explica-fazendariogrande-20261219-1.mp4",
+  "legenda": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-18T23:42:10-03:00",
+  "drive_id": "12lYMCdbPnBGUvY8U8HprQgVGgWeVRFWh",
+  "tamanho": 155532080,
+  "ia": true,
+  "sha256": "8b7fed2fe219338a775adbfb5dba2b4102e2d5340710abbe6b1fcf7853c5a651"
  }
 ]
