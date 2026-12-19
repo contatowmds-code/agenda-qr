@@ -1289,7 +1289,10 @@
   "sha256": "c4a1e551425d070ae0429f5e2e55f6f9e20307354ec54713f1937d756af7d359",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-guarai-20261219-6.mp4",
   "gh_asset": 908040471,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "vIE9pIbvXDc"
+  }
  },
  {
   "id": "mapa-mt explica-colniza-20261219-6 Colniza é maior que Sergi",
