@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-19T07:55:02+00:00",
+ "conferido": "2026-12-19T10:57:49+00:00",
  "reels": [
+  {
+   "id": "18355541935287353",
+   "quando": "2026-12-19T10:27:47+0000",
+   "legenda": "Natal: a capital com um parque de dunas no meio da cidade #BrasilNoMapa #Turismo #Natal",
+   "link": "https://www.instagram.com/reel/DhIHIUhByR-/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18057225290814812",
+   "quando": "2026-12-19T08:55:21+0000",
+   "legenda": "Bonito: o rio onde você flutua num aquário a céu aberto #BrasilNoMapa #Turismo #Bonito",
+   "link": "https://www.instagram.com/reel/DhH8jdNNvfD/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18105179786444258",
    "quando": "2026-12-19T06:43:01+0000",
    "legenda": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
    "link": "https://www.instagram.com/reel/DhHtaIruIym/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18153495256486140",
@@ -353,37 +371,25 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18362196856216994",
-   "quando": "2026-12-12T00:39:50+0000",
-   "legenda": "Dourados (MS): a lavoura passa de 2 bilhões de reais #BrasilNoMapa #Dourados #MatoGrossoDoSul",
-   "link": "https://www.instagram.com/reel/Dg1CRZXB7A7/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Anápolis Goiás"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18059967404663646",
-   "quando": "2026-12-11T23:55:32+0000",
-   "legenda": "André da Rocha é a menor cidade do RS #BrasilNoMapa #AndréDaRocha #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg09MF1RcbV/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Itaperuçu"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Natal: a capital com um parque de dunas no meio da cidade #Shorts",
+   "quando": "2026-12-19T10:26:38Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/uYnfLwK8nrY"
+  },
+  {
+   "titulo": "Bonito: o rio onde você flutua num aquário a céu aberto #Shorts",
+   "quando": "2026-12-19T08:53:35Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/dVDtMtnnvUU"
+  },
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #Shorts",
    "quando": "2026-12-19T06:41:55Z",
@@ -687,29 +693,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VxSiCo1ulI4"
-  },
-  {
-   "titulo": "Dourados (MS): a lavoura passa de 2 bilhões de reais #Shorts",
-   "quando": "2026-12-12T00:37:19Z",
-   "views": 18,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/ICexIX_kRCQ"
-  },
-  {
-   "titulo": "André da Rocha é a menor cidade do RS #Shorts",
-   "quando": "2026-12-11T23:52:54Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/aJJe01ceEyU"
   }
  ],
  "facebook": [
   {
+   "titulo": "Natal: a capital com um parque de dunas no meio da cidade #BrasilNoMapa #Turismo #Natal",
+   "quando": "2026-12-19T10:49:55+0000",
+   "views": 0,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1947725989724007/"
+  },
+  {
+   "titulo": "Bonito: o rio onde você flutua num aquário a céu aberto #BrasilNoMapa #Turismo #Bonito",
+   "quando": "2026-12-19T09:17:10+0000",
+   "views": 0,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/1056827407463965/"
+  },
+  {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
    "quando": "2026-12-19T07:05:33+0000",
-   "views": 2,
+   "views": 102,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2302523646987916/"
   },
@@ -723,21 +727,21 @@
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
    "quando": "2026-12-19T03:16:23+0000",
-   "views": 113,
+   "views": 149,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1206041719046537/"
   },
   {
    "titulo": "Gramado parece um vilarejo da Europa, mas fica no Brasil #BrasilNoMapa #Gramado #RioGrandeDoSul",
    "quando": "2026-12-19T02:25:10+0000",
-   "views": 99,
+   "views": 158,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1154191427417764/"
   },
   {
    "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
    "quando": "2026-12-18T22:18:01+0000",
-   "views": 207,
+   "views": 208,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/2352293325337934/"
   },
@@ -971,20 +975,6 @@
    "views": 49,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1458964413056566/"
-  },
-  {
-   "titulo": "Dourados (MS): a lavoura passa de 2 bilhões de reais #BrasilNoMapa #Dourados #MatoGrossoDoSul",
-   "quando": "2026-12-12T01:00:45+0000",
-   "views": 48,
-   "segundos": 127,
-   "link": "https://www.facebook.com/reel/1477788263729138/"
-  },
-  {
-   "titulo": "São Paulo (SP): a maior cidade do Brasil nasceu num colégio de padres #BrasilNoMapa #SãoPaulo #SãoPaulo",
-   "quando": "2026-12-11T15:47:02+0000",
-   "views": 1,
-   "segundos": 150,
-   "link": "https://www.facebook.com/reel/1800042557775840/"
   }
  ],
  "pagina": {
@@ -995,6 +985,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 102,
-  "media_count": 110
+  "media_count": 112
  }
 }

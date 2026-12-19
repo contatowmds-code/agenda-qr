@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T07:55:02+00:00",
+ "conferido": "2026-12-19T10:57:49+00:00",
  "reels": [
+  {
+   "id": "17887681731628812",
+   "quando": "2026-12-19T10:37:55+0000",
+   "legenda": "Antonina: já teve o 4º porto do Brasil #ParanaenseNoMapa #Turismo #Paraná",
+   "link": "https://www.instagram.com/reel/DhIIP-CBYPH/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18120763820024154",
    "quando": "2026-12-19T04:27:05+0000",
    "legenda": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "link": "https://www.instagram.com/reel/DhHd3MshQxN/",
    "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 15,
+   "comentarios": 0
   },
   {
    "id": "18161000830458953",
@@ -352,22 +361,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18108380606345947",
-   "quando": "2026-12-12T05:02:32+0000",
-   "legenda": "Como Itaipu gera energia? Do rio à lâmpada #ParanaenseNoMapa #Itaipu #Paraná",
-   "link": "https://www.instagram.com/reel/Dg1gWWFt-ul/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
+   "quando": "2026-12-19T10:34:29Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/RvGW5vDyko4"
+  },
+  {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 18,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
@@ -375,8 +383,8 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 279,
-   "curtidas": 9,
+   "views": 318,
+   "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
   },
@@ -675,35 +683,34 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/b2pVs3bJ3yo"
-  },
-  {
-   "titulo": "Como Itaipu gera energia? Do rio à lâmpada #Shorts",
-   "quando": "2026-12-12T05:00:36Z",
-   "views": 999,
-   "curtidas": 16,
-   "comentarios": 0,
-   "link": "https://youtu.be/9EYpCCG0z5I"
   }
  ],
  "facebook": [
   {
+   "titulo": "Antonina: já teve o 4º porto do Brasil #ParanaenseNoMapa #Turismo #Paraná",
+   "quando": "2026-12-19T10:37:47+0000",
+   "views": 0,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/1131724136580152/"
+  },
+  {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T04:27:11+0000",
-   "views": 62,
+   "views": 217,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2266575234295699/"
   },
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #ParanaenseNoMapa #Colombo #Paraná",
    "quando": "2026-12-19T03:09:20+0000",
-   "views": 14,
+   "views": 15,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1430078935867015/"
   },
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #ParanaenseNoMapa #Renault #Paraná",
    "quando": "2026-12-19T00:37:50+0000",
-   "views": 91,
+   "views": 110,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/30194230866873857/"
   },
@@ -958,13 +965,6 @@
    "views": 1,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/1728160888869399/"
-  },
-  {
-   "titulo": "Como Itaipu gera energia? Do rio à lâmpada #ParanaenseNoMapa #Itaipu #Paraná",
-   "quando": "2026-12-12T05:02:37+0000",
-   "views": 0,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/1648968493937533/"
   }
  ],
  "pagina": {
@@ -974,7 +974,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 217,
-  "media_count": 133
+  "followers_count": 216,
+  "media_count": 134
  }
 }

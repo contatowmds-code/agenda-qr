@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-19T07:55:02+00:00",
+ "conferido": "2026-12-19T10:57:49+00:00",
  "reels": [
   {
    "id": "18129662749709583",
@@ -94,7 +94,7 @@
    "legenda": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #CatarinenseNoMapa #SaoJoseDoCedro #SantaCatari",
    "link": "https://www.instagram.com/reel/DhE8wZgCOaj/",
    "tipo": "REELS",
-   "curtidas": 12,
+   "curtidas": 13,
    "comentarios": 4,
    "comentarios_top": [
     "Finalmente!!!! Obrigadoooo",
@@ -218,7 +218,7 @@
    "legenda": "São Joaquim (SC): a cidade onde a maçã rende mais de R$ 1 bilhão #CatarinenseNoMapa #SaoJoaquim #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhDu7z7AbAI/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 1,
    "comentarios_top": [
     "Faz de São José do Cedro!! Por favor"
@@ -452,40 +452,40 @@
   {
    "titulo": "Nova Veneza: a gôndola no meio de SC #Shorts",
    "quando": "2026-12-19T07:22:46Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 45,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
   },
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 48,
-   "curtidas": 3,
+   "views": 83,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
   },
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 73,
-   "curtidas": 4,
+   "views": 93,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/Q2OSFP2MuGI"
   },
   {
    "titulo": "Criciúma: a única mina de carvão visitável da América Latina #Shorts",
    "quando": "2026-12-19T01:46:42Z",
-   "views": 38,
-   "curtidas": 3,
+   "views": 52,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/XJR1KPO3F28"
   },
   {
    "titulo": "Como a Hering faz malha? Da fábrica de Blumenau à loja #Shorts",
    "quando": "2026-12-18T19:35:13Z",
-   "views": 16,
-   "curtidas": 0,
+   "views": 18,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fu-OGc4WHRk"
   },
@@ -516,7 +516,7 @@
   {
    "titulo": "Você sabia? São Martinho já se chamou Praia Redonda #Shorts",
    "quando": "2026-12-18T05:31:44Z",
-   "views": 1010,
+   "views": 1020,
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/Gyz4bmmLTkM"
@@ -540,7 +540,7 @@
   {
    "titulo": "As barragens de SC feitas pra ficar vazias, em José Boiteux #Shorts",
    "quando": "2026-12-18T04:08:04Z",
-   "views": 73,
+   "views": 74,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/OEp_vXlraeY"
@@ -580,7 +580,7 @@
   {
    "titulo": "Araranguá (SC): do Caminho dos Conventos aos 77 mil moradores #Shorts",
    "quando": "2026-12-17T18:20:34Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4S7KYXdmQzA"
@@ -684,7 +684,7 @@
   {
    "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #Shorts",
    "quando": "2026-12-17T03:52:28Z",
-   "views": 69,
+   "views": 70,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WMpD7EjLdVA"
@@ -740,7 +740,7 @@
   {
    "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
    "quando": "2026-12-16T16:38:14Z",
-   "views": 61,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/55QOKuNKeVI"
@@ -781,7 +781,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #CatarinenseNoMapa #Turismo #SantaCatarina",
    "quando": "2026-12-19T04:32:04+0000",
-   "views": 9,
+   "views": 10,
    "segundos": 90,
    "link": "https://www.facebook.com/reel/1898732341256720/"
   },
@@ -1054,8 +1054,8 @@
  ],
  "pagina": {
   "name": "Vale Ofertas",
-  "followers_count": 48,
-  "fan_count": 48
+  "followers_count": 49,
+  "fan_count": 49
  },
  "instagram_conta": {
   "username": "catarinensenomapa",

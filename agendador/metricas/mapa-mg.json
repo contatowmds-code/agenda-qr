@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T07:55:02+00:00",
+ "conferido": "2026-12-19T10:57:49+00:00",
  "reels": [
+  {
+   "id": "17986747347134980",
+   "quando": "2026-12-19T10:08:27+0000",
+   "legenda": "Carrancas: só 4.049 moradores e a terra das cachoeiras #MineiroNoMapa #Turismo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhIE67-hvfX/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18104978456081379",
    "quando": "2026-12-19T04:43:28+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhHfwDqhWBH/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18235052533327897",
@@ -26,7 +35,7 @@
    "legenda": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
    "link": "https://www.instagram.com/reel/DhHRXR9hyIh/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -395,22 +404,21 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18132095705476710",
-   "quando": "2026-12-12T08:08:48+0000",
-   "legenda": "5 mitos do queijo minas artesanal que você ainda acredita #MineiroNoMapa #QueijoMinas #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg11qXzuWf2/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #Shorts",
+   "quando": "2026-12-19T10:06:22Z",
+   "views": 0,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/m1SpUI-qKGw"
+  },
+  {
    "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-19T04:40:55Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ORcaXRdt32c"
@@ -419,15 +427,15 @@
    "titulo": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #Shorts",
    "quando": "2026-12-19T02:56:30Z",
    "views": 37,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/628SgEWH90Y"
   },
   {
    "titulo": "Lavras: o ipê floresce dentro da universidade #Shorts",
    "quando": "2026-12-19T02:35:07Z",
-   "views": 29,
-   "curtidas": 0,
+   "views": 31,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TMnn_41mp2A"
   },
@@ -483,7 +491,7 @@
    "titulo": "Como nasceram as cavernas do Peruaçu? #Shorts",
    "quando": "2026-12-17T18:40:55Z",
    "views": 102,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/O2-MjpiciNo"
   },
@@ -498,7 +506,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 177,
+   "views": 178,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -718,21 +726,20 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/uyj8Aq49vi8"
-  },
-  {
-   "titulo": "Como nasce a cachaça de Salinas? #Shorts",
-   "quando": "2026-12-12T08:20:36Z",
-   "views": 1253,
-   "curtidas": 17,
-   "comentarios": 0,
-   "link": "https://youtu.be/Zs0xZdcI77Y"
   }
  ],
  "facebook": [
   {
+   "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #MineiroNoMapa #Turismo #MinasGerais",
+   "quando": "2026-12-19T10:08:33+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1738105958029063/"
+  },
+  {
    "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-19T04:43:36+0000",
-   "views": 0,
+   "views": 2,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1038326265341026/"
   },
@@ -746,7 +753,7 @@
   {
    "titulo": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
    "quando": "2026-12-19T02:38:18+0000",
-   "views": 141,
+   "views": 143,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1435834561694195/"
   },
@@ -760,7 +767,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
    "quando": "2026-12-18T18:58:23+0000",
-   "views": 161,
+   "views": 164,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2282556015622967/"
   },
@@ -1001,13 +1008,6 @@
    "views": 0,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/4693528667460342/"
-  },
-  {
-   "titulo": "5 mitos do queijo minas artesanal que você ainda acredita #MineiroNoMapa #QueijoMinas #MinasGerais",
-   "quando": "2026-12-12T08:08:53+0000",
-   "views": 98,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/4496484100566834/"
   }
  ],
  "pagina": {
@@ -1018,6 +1018,6 @@
  "instagram_conta": {
   "username": "mineironomapa",
   "followers_count": 3098,
-  "media_count": 131
+  "media_count": 132
  }
 }

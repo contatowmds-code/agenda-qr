@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-19T07:55:02+00:00",
+ "conferido": "2026-12-19T10:57:49+00:00",
  "reels": [
+  {
+   "id": "17998146303024784",
+   "quando": "2026-12-19T10:20:08+0000",
+   "legenda": "Campinas: a cidade que completou 250 anos em 2024 #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhIGQZxMydx/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18114311762630403",
+   "quando": "2026-12-19T08:59:51+0000",
+   "legenda": "Campos do Jordão: a cidade a 1.628 metros de altitude #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhH9EOItx4j/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0
+  },
   {
    "id": "17985594870130749",
    "quando": "2026-12-19T06:50:04+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhHuN5ipK85/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18136628725698167",
@@ -348,39 +366,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18129948778914765",
-   "quando": "2026-12-12T08:36:54+0000",
-   "legenda": "Como uma hidrelétrica gera luz? #PaulistaNoMapa #Tietê #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg145lwBUgf/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18173918887486795",
-   "quando": "2026-12-12T08:13:32+0000",
-   "legenda": "Mito ou verdade: a água da torneira vem de um rio só? #PaulistaNoMapa #SãoPaulo #Represas",
-   "link": "https://www.instagram.com/reel/Dg12M_kMmtU/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
-   "quando": "2026-12-19T06:48:57Z",
+   "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
+   "quando": "2026-12-19T10:19:01Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UV_tQKR_ISE"
+  },
+  {
+   "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
+   "quando": "2026-12-19T08:57:50Z",
+   "views": 30,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/wfwObxiO1e4"
+  },
+  {
+   "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
+   "quando": "2026-12-19T06:48:57Z",
+   "views": 47,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
   },
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 27,
+   "views": 46,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -388,15 +404,15 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 319,
-   "curtidas": 11,
+   "views": 341,
+   "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
   },
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 492,
+   "views": 496,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
@@ -412,7 +428,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 244,
+   "views": 246,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -428,7 +444,7 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 329,
+   "views": 345,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -444,7 +460,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 556,
+   "views": 558,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -452,7 +468,7 @@
   {
    "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
    "quando": "2026-12-17T18:46:21Z",
-   "views": 262,
+   "views": 263,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/eew-rx_IF_U"
@@ -460,7 +476,7 @@
   {
    "titulo": "Como o Butantan faz soro contra cobra? #Shorts",
    "quando": "2026-12-17T18:05:17Z",
-   "views": 488,
+   "views": 489,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/OMTdKuKJrsY"
@@ -484,7 +500,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 450,
+   "views": 452,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -664,25 +680,23 @@
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/flHuaQ6VbKI"
-  },
-  {
-   "titulo": "Como um navio chega ao cais de Santos? 3 passos #Shorts",
-   "quando": "2026-12-13T06:19:43Z",
-   "views": 261,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Tic4CraT6mw"
-  },
-  {
-   "titulo": "O Porto de Santos fica em São Paulo? Mito ou verdade #Shorts",
-   "quando": "2026-12-12T22:18:36Z",
-   "views": 20,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/aGS4tmci-zc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Campinas: a cidade que completou 250 anos em 2024 #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-19T10:43:03+0000",
+   "views": 25,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/2934581296921760/"
+  },
+  {
+   "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-19T09:17:43+0000",
+   "views": 164,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/2076192833336662/"
+  },
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T07:15:11+0000",
@@ -714,7 +728,7 @@
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #PaulistaNoMapa #Citrosuco #Laranja",
    "quando": "2026-12-18T20:11:55+0000",
-   "views": 238,
+   "views": 243,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1170096879191168/"
   },
@@ -735,14 +749,14 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #PaulistaNoMapa #Brotas #Aventura #Turismo",
    "quando": "2026-12-18T13:20:14+0000",
-   "views": 202,
+   "views": 203,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1821075742487344/"
   },
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "quando": "2026-12-18T11:58:09+0000",
-   "views": 205,
+   "views": 206,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1111508355236492/"
   },
@@ -777,7 +791,7 @@
   {
    "titulo": "Como a Embraer faz um avião em São José dos Campos? #PaulistaNoMapa #Embraer #Avião",
    "quando": "2026-12-17T17:06:32+0000",
-   "views": 221,
+   "views": 222,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/2487933565314478/"
   },
@@ -948,20 +962,6 @@
    "views": 206,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1148157261359493/"
-  },
-  {
-   "titulo": "Mito ou verdade: a água da torneira vem de um rio só? #PaulistaNoMapa #SãoPaulo #Represas",
-   "quando": "2026-12-12T10:24:09+0000",
-   "views": 0,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/2747140332385171/"
-  },
-  {
-   "titulo": "Como o café chega na sua xícara? #PaulistaNoMapa #Café #SãoPaulo",
-   "quando": "2026-12-12T09:44:17+0000",
-   "views": 0,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/1571514854816123/"
   }
  ],
  "pagina": {
@@ -972,6 +972,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 194,
-  "media_count": 129
+  "media_count": 131
  }
 }

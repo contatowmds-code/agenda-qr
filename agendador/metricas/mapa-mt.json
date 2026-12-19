@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T07:55:02+00:00",
+ "conferido": "2026-12-19T10:57:49+00:00",
  "reels": [
+  {
+   "id": "18140589967783725",
+   "quando": "2026-12-19T09:07:41+0000",
+   "legenda": "Cáceres: o maior festival de pesca do mundo no rio Paraguai #MatoGrossoNoMapa #Turismo #MatoGrosso",
+   "link": "https://www.instagram.com/reel/DhH9-WZBa9v/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17947898490098244",
    "quando": "2026-12-19T07:12:44+0000",
    "legenda": "Chapada dos Guimarães: a cachoeira de 86 metros no cerrado #MatoGrossoNoMapa #Turismo #MatoGrosso",
    "link": "https://www.instagram.com/reel/DhHw0WMvke_/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18154090435555403",
@@ -17,7 +26,7 @@
    "legenda": "Cuiabá: a ponte de cabos de aço no centro da América do Sul #MatoGrossoNoMapa #Turismo #MatoGrosso",
    "link": "https://www.instagram.com/reel/DhHhEpSCiHi/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -67,7 +76,7 @@
    "legenda": "Caverna que chora e cachoeiras: isso é Jaciara! #matogrossonomapa #matogrosso #jaciara",
    "link": "https://www.instagram.com/reel/DhGxpWGxN8j/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 2,
    "comentarios_top": [
     "Mapa"
@@ -264,7 +273,7 @@
    "legenda": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
    "link": "https://www.instagram.com/reel/Dg3q7Hpqthz/",
    "tipo": "REELS",
-   "curtidas": 594,
+   "curtidas": 595,
    "comentarios": 22,
    "comentarios_top": [
     "Aqui é muito feio em Diamantino ,tem buracos ,mas a arquitetura da igreja e outras coisas são bonitas ,sou morador de  Diamantino",
@@ -424,38 +433,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18073218377641552",
-   "quando": "2026-12-12T06:14:55+0000",
-   "legenda": "Como o algodão do Mato Grosso vira camiseta? #MatoGrossoNoMapa #Algodão #MatoGrosso",
-   "link": "https://www.instagram.com/reel/Dg1ooxThZXV/",
-   "tipo": "REELS",
-   "curtidas": 45,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Cáceres: o maior festival de pesca do mundo no rio Paraguai #Shorts",
+   "quando": "2026-12-19T09:05:41Z",
+   "views": 16,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_9J9o82EEYM"
+  },
+  {
    "titulo": "Chapada dos Guimarães: a cachoeira de 86 metros no cerrado #Shorts",
    "quando": "2026-12-19T07:10:03Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 43,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/SibsXEF0ERg"
   },
   {
    "titulo": "Cuiabá: a ponte de cabos de aço no centro da América do Sul #Shorts",
    "quando": "2026-12-19T04:53:06Z",
-   "views": 45,
-   "curtidas": 3,
+   "views": 77,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/TDdnXLGcPtQ"
   },
   {
    "titulo": "O que ver em Cuiabá? 5 lugares da capital que valem a visita #Shorts",
    "quando": "2026-12-19T02:26:31Z",
-   "views": 136,
+   "views": 172,
    "curtidas": 8,
    "comentarios": 5,
    "link": "https://youtu.be/6CXNfzWwsTg"
@@ -463,15 +471,15 @@
   {
    "titulo": "A castanheira que fez a estrada dar a volta! #Shorts",
    "quando": "2026-12-18T23:48:25Z",
-   "views": 240,
-   "curtidas": 4,
+   "views": 247,
+   "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/W6RRJqaoQ2I"
   },
   {
    "titulo": "5 bastidores da Fiagril, da lavoura ao armazém #Shorts",
    "quando": "2026-12-18T22:12:21Z",
-   "views": 18,
+   "views": 21,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/JD9GBnoObko"
@@ -479,7 +487,7 @@
   {
    "titulo": "Caverna que chora e cachoeiras: isso é Jaciara! #Shorts",
    "quando": "2026-12-18T21:58:15Z",
-   "views": 184,
+   "views": 199,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/SeE6OXPSDgk"
@@ -495,7 +503,7 @@
   {
    "titulo": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #Shorts",
    "quando": "2026-12-18T13:45:56Z",
-   "views": 211,
+   "views": 214,
    "curtidas": 8,
    "comentarios": 4,
    "link": "https://youtu.be/VR7FKZONH4w"
@@ -503,7 +511,7 @@
   {
    "titulo": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #Shorts",
    "quando": "2026-12-18T13:24:58Z",
-   "views": 37,
+   "views": 40,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/RRlDFRELBaE"
@@ -551,7 +559,7 @@
   {
    "titulo": "Como Mato Grosso colhe soja e milho no mesmo ano? #Shorts",
    "quando": "2026-12-17T15:45:14Z",
-   "views": 584,
+   "views": 586,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/7veVgRL9ReY"
@@ -559,8 +567,8 @@
   {
    "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #Shorts",
    "quando": "2026-12-17T13:42:04Z",
-   "views": 888,
-   "curtidas": 6,
+   "views": 912,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/RtPoo7hmJC4"
   },
@@ -647,7 +655,7 @@
   {
    "titulo": "Diamantino (MT): a cidade que nasceu do ouro e dos diamantes #Shorts",
    "quando": "2026-12-13T08:45:18Z",
-   "views": 620,
+   "views": 621,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/L4BoqUwPSBY"
@@ -743,46 +751,45 @@
   {
    "titulo": "Mito ou verdade: a soja de Mato Grosso sai pelo mar? #Shorts",
    "quando": "2026-12-12T08:24:59Z",
-   "views": 144,
+   "views": 146,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hyOGAGyh3LE"
-  },
-  {
-   "titulo": "Como a energia do rio chega na sua casa? #Shorts",
-   "quando": "2026-12-12T08:22:36Z",
-   "views": 268,
-   "curtidas": 6,
-   "comentarios": 0,
-   "link": "https://youtu.be/JUAR49WmhD0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Cáceres: o maior festival de pesca do mundo no rio Paraguai #MatoGrossoNoMapa #Turismo #MatoGrosso",
+   "quando": "2026-12-19T09:07:49+0000",
+   "views": 3,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1482556074029952/"
+  },
+  {
    "titulo": "Chapada dos Guimarães: a cachoeira de 86 metros no cerrado #MatoGrossoNoMapa #Turismo #MatoGrosso",
    "quando": "2026-12-19T07:12:51+0000",
-   "views": 0,
+   "views": 3,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1483335393304994/"
   },
   {
    "titulo": "Cuiabá: a ponte de cabos de aço no centro da América do Sul #MatoGrossoNoMapa #Turismo #MatoGrosso",
    "quando": "2026-12-19T04:55:18+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1672496121000165/"
   },
   {
    "titulo": "O que ver em Cuiabá? 5 lugares da capital que valem a visita #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "quando": "2026-12-19T02:32:30+0000",
-   "views": 4,
+   "views": 8,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1179870964748805/"
   },
   {
    "titulo": "A castanheira que fez a estrada dar a volta! #matogrossonomapa #matogrosso #castanheira",
    "quando": "2026-12-18T23:51:31+0000",
-   "views": 37,
+   "views": 49,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1045976247803269/"
   },
@@ -796,21 +803,21 @@
   {
    "titulo": "Caverna que chora e cachoeiras: isso é Jaciara! #matogrossonomapa #matogrosso #jaciara",
    "quando": "2026-12-18T22:01:00+0000",
-   "views": 25,
+   "views": 27,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1825327992022262/"
   },
   {
    "titulo": "Fiagril: 4 mitos sobre a empresa de Lucas do Rio Verde #MatoGrossoNoMapa #Fiagril",
    "quando": "2026-12-18T17:03:22+0000",
-   "views": 222,
+   "views": 227,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1543692681152615/"
   },
   {
    "titulo": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #MatoGrossoNoMapa #Araguaia #Turismo",
    "quando": "2026-12-18T13:48:58+0000",
-   "views": 221,
+   "views": 223,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1714125856768519/"
   },
@@ -1030,13 +1037,6 @@
    "views": 10,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1141579348744597/"
-  },
-  {
-   "titulo": "Como o algodão do Mato Grosso vira camiseta? #MatoGrossoNoMapa #Algodão #MatoGrosso",
-   "quando": "2026-12-12T06:15:02+0000",
-   "views": 6,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1867232757747775/"
   }
  ],
  "pagina": {
@@ -1046,7 +1046,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3315,
-  "media_count": 126
+  "followers_count": 3317,
+  "media_count": 127
  }
 }

@@ -1,6 +1,34 @@
 {
- "conferido": "2026-12-19T07:55:02+00:00",
+ "conferido": "2026-12-19T10:57:49+00:00",
  "reels": [
+  {
+   "id": "18000578247116836",
+   "quando": "2026-12-19T10:54:31+0000",
+   "legenda": "Cruzeiro do Sul: a capital da farinha de mandioca #NorteNoMapa #Acre #Turismo",
+   "link": "https://www.instagram.com/reel/DhIKMTuKj1P/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17982481656144936",
+   "quando": "2026-12-19T09:32:03+0000",
+   "legenda": "Tefé: já foi o maior município do mundo #NorteNoMapa #Amazonas #Turismo",
+   "link": "https://www.instagram.com/reel/DhIAw26B4_2/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
+  {
+   "id": "18044060666850289",
+   "quando": "2026-12-19T08:09:03+0000",
+   "legenda": "Marabá: a cidade em forma de Y, onde dois rios se encontram #NorteNoMapa #Pará #Turismo",
+   "link": "https://www.instagram.com/reel/DhH3RZXRjIK/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0
+  },
   {
    "id": "17931980718439696",
    "quando": "2026-12-19T06:54:21+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/DhHusNSsQKX/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18091451345358960",
@@ -334,36 +361,33 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18078773816487355",
-   "quando": "2026-12-12T08:17:23+0000",
-   "legenda": "Pororoca não é onda do mar: o choque que sobe o rio #NorteNoMapa #Pororoca #Amazônia",
-   "link": "https://www.instagram.com/reel/Dg12pgJAuhW/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18031605794696724",
-   "quando": "2026-12-12T07:11:47+0000",
-   "legenda": "3 segredos da pororoca, a onda que sobe o rio #NorteNoMapa #Pororoca #Pará",
-   "link": "https://www.instagram.com/reel/Dg1vJGopnzh/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18027981089933594",
-   "quando": "2026-12-12T06:40:48+0000",
-   "legenda": "Açaí: de onde ele vem de verdade? #NorteNoMapa #Açaí #Pará",
-   "link": "https://www.instagram.com/reel/Dg1rluQhdBt/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #Shorts",
+   "quando": "2026-12-19T10:53:22Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/KKzMFvWvbjs"
+  },
+  {
+   "titulo": "Tefé: já foi o maior município do mundo #Shorts",
+   "quando": "2026-12-19T09:30:30Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/t6riMeJTOo8"
+  },
+  {
+   "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
+   "quando": "2026-12-19T08:07:15Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/5japFaId2tg"
+  },
   {
    "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #Shorts",
    "quando": "2026-12-19T06:52:26Z",
@@ -375,15 +399,15 @@
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #Shorts",
    "quando": "2026-12-19T04:21:40Z",
-   "views": 16,
-   "curtidas": 0,
+   "views": 21,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/bGbqYtkrPOk"
   },
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #Shorts",
    "quando": "2026-12-19T03:14:27Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sAu2bxOmGt0"
@@ -431,7 +455,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 161,
+   "views": 164,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -447,7 +471,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 555,
+   "views": 556,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
@@ -463,7 +487,7 @@
   {
    "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
    "quando": "2026-12-17T19:43:15Z",
-   "views": 91,
+   "views": 93,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DYhrG1C4gLw"
@@ -659,33 +683,30 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FulPkP2FwoI"
-  },
-  {
-   "titulo": "Açaí não é doce? 6 mitos que todo mundo acredita #Shorts",
-   "quando": "2026-12-12T08:39:32Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/1vv_orSG7IM"
-  },
-  {
-   "titulo": "3 segredos da pororoca, a onda que sobe o rio #Shorts",
-   "quando": "2026-12-12T08:23:39Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/hFKRQeT6weU"
-  },
-  {
-   "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #Shorts",
-   "quando": "2026-12-12T08:23:34Z",
-   "views": 8,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/8jZ3O3MIvBo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #NorteNoMapa #Acre #Turismo",
+   "quando": "2026-12-19T10:54:38+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1727858348711949/"
+  },
+  {
+   "titulo": "Tefé: já foi o maior município do mundo #NorteNoMapa #Amazonas #Turismo",
+   "quando": "2026-12-19T09:32:11+0000",
+   "views": 238,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1658651099348806/"
+  },
+  {
+   "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #NorteNoMapa #Pará #Turismo",
+   "quando": "2026-12-19T08:09:09+0000",
+   "views": 314,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/1176799925328077/"
+  },
   {
    "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #NorteNoMapa #Rondonia #Turismo",
    "quando": "2026-12-19T06:54:11+0000",
@@ -703,7 +724,7 @@
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #NorteNoMapa #Manacapuru #Ciranda",
    "quando": "2026-12-19T03:13:12+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/30200844386168256/"
   },
@@ -717,7 +738,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #NorteNoMapa #Óbidos #Pará",
    "quando": "2026-12-18T17:59:52+0000",
-   "views": 225,
+   "views": 226,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/2051587238846012/"
   },
@@ -944,27 +965,6 @@
    "views": 0,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/3543635455817159/"
-  },
-  {
-   "titulo": "Pororoca não é onda do mar: o choque que sobe o rio #NorteNoMapa #Pororoca #Amazônia",
-   "quando": "2026-12-12T08:17:31+0000",
-   "views": 0,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/1163448676089692/"
-  },
-  {
-   "titulo": "3 segredos da pororoca, a onda que sobe o rio #NorteNoMapa #Pororoca #Pará",
-   "quando": "2026-12-12T07:11:56+0000",
-   "views": 5,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/30198033269781414/"
-  },
-  {
-   "titulo": "Açaí: de onde ele vem de verdade? #NorteNoMapa #Açaí #Pará",
-   "quando": "2026-12-12T06:40:53+0000",
-   "views": 1,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1481798044059537/"
   }
  ],
  "pagina": {
@@ -974,7 +974,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 37,
-  "media_count": 121
+  "followers_count": 39,
+  "media_count": 124
  }
 }
