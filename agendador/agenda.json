@@ -1269,5 +1269,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-construtor-guaratuba.mp4",
   "gh_asset": 907978874,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp construtor-cananeia Cananéia: portugueses chegaram a",
+  "arquivo": "videos/mapa-sp-construtor-cananeia.mp4",
+  "legenda": "Cananéia: portugueses chegaram aqui em 1531 #PaulistaNoMapa #Turismo #SãoPaulo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-19T19:31:34-03:00",
+  "drive_id": "1NgvqutYzY_Q0OKqcYuDOjXP6pdxTpeoc",
+  "tamanho": 90797519,
+  "ia": true,
+  "sha256": "d3265699a3e6bc9ffc34b18bc23baf7813fecc053ac9b1472b472acbcf568093"
  }
 ]
