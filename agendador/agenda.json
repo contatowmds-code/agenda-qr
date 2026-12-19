@@ -1242,7 +1242,10 @@
   "sha256": "6f4131ff206d42e6784dc837f6e3ff7784376149f368e6545b30fe38acc08624",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-itapema.mp4",
   "gh_asset": 907957448,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "mK-jmrbbq9Q"
+  }
  },
  {
   "id": "mapa-pr construtor-guaratuba Guaratuba: a serra, a baía e o ",
