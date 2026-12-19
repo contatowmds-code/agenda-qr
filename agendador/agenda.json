@@ -1314,7 +1314,10 @@
   "sha256": "f3a64ca6ea2fbc48626cabd62507ba13bad59bda83dd70ed1881006ba01614a1",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-laranjal-paulista-20261219-6.mp4",
   "gh_asset": 908096530,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "Z6YWw_XDwOE"
+  }
  },
  {
   "id": "mapa-mt construtor-alta-floresta Alta Floresta: o avião DC-3",
