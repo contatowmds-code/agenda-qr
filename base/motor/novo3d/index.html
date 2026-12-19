@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#000;overflow:hidden}
+#c{display:block}
+#sub{position:absolute;left:0;right:0;bottom:24%;text-align:center;font:900 12.5vw/1 'Helvetica Neue',Arial,sans-serif;text-transform:uppercase;letter-spacing:-2px;color:#fff;-webkit-text-stroke:0;paint-order:stroke fill;text-shadow:0 5px 0 rgba(0,0,0,.55),0 0 18px rgba(0,0,0,.75),0 0 3px #000;white-space:nowrap;transform-origin:50% 60%;opacity:0}
+#sub.key{color:#ffd23a}
+#wm{position:absolute;top:4%;right:5%;font:600 26px Arial;color:rgba(255,255,255,.55);letter-spacing:1px}
+@font-face{font-family:Oswald;font-weight:700;src:url('/assets/Oswald-700.ttf')}
+#cover{position:absolute;inset:0;display:none;overflow:hidden;font-family:Oswald,'Arial Narrow',sans-serif}
+#cover .bgfx{position:absolute;inset:0;-webkit-mask-image:radial-gradient(circle at 25.2% 58.85%,transparent 0 19.5vw,#000 20vw);mask-image:radial-gradient(circle at 25.2% 58.85%,transparent 0 19.5vw,#000 20vw);background:radial-gradient(ellipse at 50% 45%,color-mix(in srgb,var(--c) 16%,transparent),transparent 65%),radial-gradient(circle,rgba(255,255,255,.5) 0 .12vw,transparent .2vw) 0 0/9vw 9vw,radial-gradient(circle,rgba(255,255,255,.3) 0 .1vw,transparent .2vw) 4vw 5vw/13vw 13vw}
+#cover canvas{position:absolute;inset:0;width:100%;height:100%}
+#cover .lens{position:absolute;left:6.2vw;top:85.6vw;width:38vw;height:38vw;border-radius:50%;box-shadow:0 0 0 400vmax #05070a}
+#cover .top{position:absolute;left:0;right:0;top:7vw;text-align:center;font-size:5vw;letter-spacing:.9vw;color:var(--c);text-transform:uppercase}
+#cover .ttl{position:absolute;left:4vw;right:4vw;top:15vw;text-align:center;color:#fff;text-transform:uppercase;font-weight:700;line-height:1.02;text-shadow:0 .6vw 0 rgba(0,0,0,.6)}
+#cover .plate{position:absolute;left:0;right:0;top:133vw;text-align:center}
+#cover .plate small{display:block;font-size:3.6vw;letter-spacing:1.1vw;color:#fff;text-transform:uppercase;margin-bottom:1.6vw}
+#cover .plate span{display:inline-block;padding:1vw 5vw 1.6vw;background:var(--c);color:var(--k);text-transform:uppercase;font-weight:700;line-height:1.05;white-space:nowrap;box-shadow:0 0 5vw color-mix(in srgb,var(--c) 60%,transparent)}
+#cta{position:absolute;left:5%;right:5%;top:7%;display:none;flex-direction:column;align-items:center;gap:2.2vw;padding:4vw 4vw 3.6vw;border-radius:6vw;background:rgba(9,12,22,.9);border:.7vw solid var(--c);box-shadow:0 2vw 8vw rgba(0,0,0,.6),0 0 10vw color-mix(in srgb,var(--c) 45%,transparent);color:#fff;font-family:'Helvetica Neue',Arial,sans-serif}
+#cta .ttl{font:900 6.4vw/1.02 'Helvetica Neue',Arial,sans-serif;text-transform:uppercase;text-align:center;color:var(--c);letter-spacing:-.1vw}
+#cta #ctalogo{width:34vw;height:34vw;border-radius:50%;object-fit:cover;border:1vw solid var(--c);box-shadow:0 0 0 .5vw #000,0 0 9vw var(--c)}
+#cta .nm{font:900 5.8vw Arial;text-align:center}#cta .at2{font:700 4vw Arial;text-align:center;opacity:.75;margin-top:.4vw}
+#cta .btn{margin-top:.8vw;min-width:58vw;text-align:center;padding:2.6vw 6vw;border-radius:3.6vw;background:var(--c);color:var(--k);font:900 7vw Arial;box-shadow:0 1.2vw 0 rgba(0,0,0,.45)}
+#cta .btn.on{background:#2a3040;color:#fff;border:.5vw solid rgba(255,255,255,.35)}
+#cta .finger{position:absolute;right:14%;top:73%;font-size:12vw;filter:drop-shadow(0 1vw 1.5vw #000);opacity:0}
+#cta #ctacm{width:100%;display:none;margin-top:1vw}
+#cta .inp{display:flex;align-items:center;gap:2vw;background:#f2f3f6;color:#12151f;border-radius:7vw;padding:2.2vw 2.4vw 2.2vw 4.4vw;font:700 5.4vw Arial;min-height:10vw}
+#cta .inp>span{flex:1;white-space:nowrap;overflow:hidden}#cta #ctaph{color:#8a90a0;font-weight:600}
+#cta .caret{display:inline-block;width:.7vw;height:6vw;background:#12151f;margin-left:.5vw;vertical-align:middle}
+#cta .send{width:10vw;height:10vw;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--k);font-size:5vw;background:#3a4152}
+#cta .bub{display:none;align-items:center;gap:2vw;margin-top:2.4vw;background:#1d2434;border-radius:5vw;padding:2.4vw 3.6vw;font:800 5vw Arial}
+#cta .bub img{width:8vw;height:8vw;border-radius:50%}#cta .bub .heart{margin-left:auto;font-size:6vw}
+#cta .chip{display:none;margin-top:1.6vw;padding:1.6vw 4.4vw;border-radius:9vw;background:var(--c);color:var(--k);font:900 4.6vw Arial;text-transform:uppercase}
+</style><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><script>window.ready=new Promise(r=>window.__ok=r)</script><canvas id="c"></canvas><div id="sub"></div><div id="cover"><div class="lens"></div><div class="bgfx"></div><canvas id="cvmap" width="1080" height="1920"></canvas><div class="top" id="cvtop"></div><div class="ttl" id="cvsub"></div><div class="plate"><small>Vídeo de hoje</small><span id="cvcity"></span></div></div><div id="cta"><div class="ttl" id="ctattl"></div><img id="ctalogo"><div><div class="nm" id="ctanm"></div><div class="at2" id="ctaat"></div></div><div class="btn" id="ctabtn">Seguir</div><div id="ctacm"><div class="inp"><span><i id="ctaph">Comente o nome da tua cidade…</i><b id="ctatype"></b><i class="caret" id="ctacaret"></i></span><div class="send" id="ctasend">➤</div></div><div class="bub" id="ctabub"><img src="/assets/logo.png"><span id="ctabubt"></span><span class="heart" id="ctaheart">❤️</span></div></div><div class="chip" id="ctachip"></div><div class="finger" id="ctafing">👆</div></div><div id="wm"></div><script type="module" src="/scene.js"></script></body></html>

@@ -1,0 +1,572 @@
+{
+ "world": {
+  "terrain": "rural",
+  "inland": true,
+  "boats": false,
+  "gulls": false,
+  "buoys": false,
+  "traffic": false,
+  "props": [
+   "mata"
+  ],
+  "seed": 3,
+  "clear": [
+   [
+    -420,
+    -60,
+    140
+   ],
+   [
+    0,
+    0,
+    170
+   ],
+   [
+    380,
+    40,
+    150
+   ]
+  ],
+  "conifer": true,
+  "bridge": false
+ },
+ "mode": [
+  [
+   "day",
+   0
+  ],
+  [
+   "gold",
+   "b2"
+  ],
+  [
+   "day",
+   "b4"
+  ],
+  [
+   "gold",
+   "b5"
+  ],
+  [
+   "day",
+   "b7"
+  ],
+  [
+   "gold",
+   "b12"
+  ]
+ ],
+ "cues": {
+  "queda": "b2",
+  "enterra": "b3"
+ },
+ "key": [
+  "pedra",
+  "árvores",
+  "floresta",
+  "troncos",
+  "madeira",
+  "anéis",
+  "veios",
+  "jardim",
+  "paleobotânico",
+  "fósseis",
+  "duzentos",
+  "milhões",
+  "1980",
+  "planeta",
+  "tombado",
+  "pequena",
+  "calçada",
+  "escadarias",
+  "mata"
+ ],
+ "shots": [
+  {
+   "at": "b0",
+   "off": 0.0,
+   "pos": [
+    "@praca -18 -0.8 30",
+    "@praca 8 -0.7 24"
+   ],
+   "tgt": [
+    "@praca 0 1 0",
+    "@praca 0 1.5 0"
+   ],
+   "fov": [
+    50,
+    46
+   ],
+   "roll": [
+    0,
+    1
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b0",
+   "off": 2.7,
+   "pos": [
+    "@monumento -13 -1.5 9",
+    "@monumento -2 -1 15",
+    "@monumento 12 -1.5 8"
+   ],
+   "tgt": [
+    "@monumento 0 0.5 0"
+   ],
+   "fov": [
+    46,
+    40
+   ],
+   "roll": [
+    1,
+    -1
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b1",
+   "off": 0.2,
+   "pos": [
+    "@escada 4 -1.3 14",
+    "@escada 2 -0.6 7"
+   ],
+   "tgt": [
+    "@escada 0 -0.4 -1",
+    "@escada 0 0.4 -2"
+   ],
+   "fov": [
+    52,
+    44
+   ],
+   "roll": [
+    0,
+    0
+   ],
+   "shake": 0.08,
+   "ease": "out",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b2",
+   "off": 0.0,
+   "pos": [
+    "@floresta 0 -12 125",
+    "@floresta 18 6 96"
+   ],
+   "tgt": [
+    "@floresta 0 -2 0",
+    "@floresta 0 4 0"
+   ],
+   "fov": [
+    44,
+    50
+   ],
+   "roll": [
+    0,
+    1
+   ],
+   "shake": 0.08,
+   "ease": "out",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b2",
+   "off": 3.0,
+   "pos": [
+    "@floresta -100 -7 70",
+    "@floresta 40 -5 72"
+   ],
+   "tgt": [
+    "@floresta -10 -2 0",
+    "@floresta 10 -3 0"
+   ],
+   "fov": [
+    48,
+    44
+   ],
+   "roll": [
+    1,
+    -1
+   ],
+   "shake": 0.08,
+   "ease": "lin",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b3",
+   "off": 0.0,
+   "pos": [
+    "@floresta 70 28 80",
+    "@floresta 45 -3 42"
+   ],
+   "tgt": [
+    "@floresta 0 -6 0",
+    "@floresta 0 -8 0"
+   ],
+   "fov": [
+    46,
+    42
+   ],
+   "roll": [
+    0,
+    0
+   ],
+   "shake": 0.08,
+   "ease": "in",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b4",
+   "off": 0.0,
+   "pos": [
+    "@anel -6.6 0.6 2.4",
+    "@anel -3.2 0.2 1.2"
+   ],
+   "tgt": [
+    "@anel 0 -0.35 0"
+   ],
+   "fov": [
+    52,
+    40
+   ],
+   "roll": [
+    0,
+    0
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b4",
+   "off": 3.6,
+   "pos": [
+    "@tronco -8 1 6.5",
+    "@tronco 5 1.2 7"
+   ],
+   "tgt": [
+    "@tronco 0 0.3 0"
+   ],
+   "fov": [
+    46,
+    44
+   ],
+   "roll": [
+    0,
+    -1
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b5",
+   "off": 0.0,
+   "pos": [
+    "@cidade -40 -2 72",
+    "@cidade -80 16 125"
+   ],
+   "tgt": [
+    "@cidade 0 -1 0"
+   ],
+   "fov": [
+    44,
+    50
+   ],
+   "roll": [
+    0,
+    1
+   ],
+   "shake": 0.08,
+   "ease": "out",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b6",
+   "off": 0.0,
+   "pos": [
+    "@escada -22 -1.5 9",
+    "@escada -13 -0.9 5"
+   ],
+   "tgt": [
+    "@escada 0 0 -1",
+    "@escada 0 0.4 -1"
+   ],
+   "fov": [
+    52,
+    46
+   ],
+   "roll": [
+    1,
+    0
+   ],
+   "shake": 0.08,
+   "ease": "lin",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b6",
+   "off": 2.9,
+   "pos": [
+    "@praca -24 -0.5 -3",
+    "@praca -12 0.2 6"
+   ],
+   "tgt": [
+    "@praca -18 -0.9 -10",
+    "@praca -18 -0.9 -8"
+   ],
+   "fov": [
+    48,
+    42
+   ],
+   "roll": [
+    0,
+    1
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b7",
+   "off": 0.0,
+   "pos": [
+    "@jardim -80 -0.2 12",
+    "@jardim 15 -0.6 6"
+   ],
+   "tgt": [
+    "@jardim 0 -1.4 0",
+    "@jardim 30 -1.2 -4"
+   ],
+   "fov": [
+    52,
+    46
+   ],
+   "roll": [
+    0,
+    0
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b8",
+   "off": 0.0,
+   "pos": [
+    "@jardim -20 52 46",
+    "@jardim 26 48 14"
+   ],
+   "tgt": [
+    "@jardim 0 -2 0",
+    "@jardim 6 -2 0"
+   ],
+   "fov": [
+    56,
+    54
+   ],
+   "roll": [
+    0,
+    2
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b9",
+   "off": 0.0,
+   "pos": [
+    "@abrigo -24 0 8",
+    "@abrigo 0 2 24",
+    "@abrigo 24 0 6"
+   ],
+   "tgt": [
+    "@abrigo 0 -0.5 0"
+   ],
+   "fov": [
+    46,
+    42
+   ],
+   "roll": [
+    1,
+    -1
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b10",
+   "off": 0.0,
+   "pos": [
+    "@jardim -125 8 62",
+    "@jardim -96 58 92"
+   ],
+   "tgt": [
+    "@jardim 0 0 0",
+    "@jardim 0 -2 0"
+   ],
+   "fov": [
+    44,
+    50
+   ],
+   "roll": [
+    0,
+    1
+   ],
+   "shake": 0.08,
+   "ease": "out",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b11",
+   "off": 0.0,
+   "pos": [
+    "@cidade -95 70 85",
+    "@cidade 62 82 64"
+   ],
+   "tgt": [
+    "@cidade 0 -4 0"
+   ],
+   "fov": [
+    46,
+    44
+   ],
+   "roll": [
+    1,
+    0
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b12",
+   "off": 0.0,
+   "pos": [
+    "@praca -6 -1.25 21",
+    "@praca 7 -1.25 19.5"
+   ],
+   "tgt": [
+    "@praca -2 -1.55 15",
+    "@praca 9 -1.55 14"
+   ],
+   "fov": [
+    50,
+    46
+   ],
+   "roll": [
+    0,
+    1
+   ],
+   "shake": 0.08,
+   "ease": "lin",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b13",
+   "off": 0.0,
+   "pos": [
+    "@monumento -6 -3.2 9",
+    "@monumento -22 4 36"
+   ],
+   "tgt": [
+    "@monumento 0 1 0",
+    "@monumento 0 -1 0"
+   ],
+   "fov": [
+    46,
+    52
+   ],
+   "roll": [
+    0,
+    1
+   ],
+   "shake": 0.08,
+   "ease": "out",
+   "blur": 0.04,
+   "flash": 0
+  },
+  {
+   "at": "b14",
+   "off": 0.0,
+   "pos": [
+    "@monumento 14 -1 22",
+    "@monumento 4 1 28"
+   ],
+   "tgt": [
+    "@monumento 0 0.8 0"
+   ],
+   "fov": [
+    46,
+    48
+   ],
+   "roll": [
+    0,
+    0
+   ],
+   "shake": 0.08,
+   "ease": "sm",
+   "blur": 0.04,
+   "flash": 0
+  }
+ ],
+ "cover": {
+  "city": "MATA",
+  "subject": "FLORESTA DE PEDRA",
+  "hero": 20.0,
+  "cam": {
+   "pos": "@anel -7.4 0.7 2.6",
+   "tgt": "@anel 0 -0.3 0",
+   "fov": 50
+  },
+  "lonlat": [
+   -53.458,
+   -29.565
+  ],
+  "lens": {
+   "fx": 50,
+   "fy": 50,
+   "zoom": 1.0
+  }
+ },
+ "ctas": [
+  {
+   "at": "b1",
+   "kind": "seguir",
+   "off": 0.3
+  },
+  {
+   "at": "b14",
+   "kind": "completo",
+   "proxima": "Gramado",
+   "text": "Qual cidade vem agora?",
+   "off": -1.8,
+   "dur": 6.3
+  }
+ ],
+ "_nota": "EXEMPLO só da ESTRUTURA do json. NUNCA copie mundo, câmeras ou cenas: cada cidade tem 3D original (módulo novo3d/worlds/<slug>.js)."
+}
