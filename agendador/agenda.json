@@ -976,7 +976,10 @@
   "drive_id": "1ayaAnS4jmYAQwf34V1RNgAsiemvjuAwm",
   "tamanho": 183682105,
   "ia": true,
-  "sha256": "9c2b146429aa2e816ca50e1555596deec21d95edfe23c50ef5eec1df23d56e77"
+  "sha256": "9c2b146429aa2e816ca50e1555596deec21d95edfe23c50ef5eec1df23d56e77",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-explica-colombo-20261219-1.mp4",
+  "gh_asset": 904156846,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte explica-manacapuru-20261219-1 Manacapuru: a cidad",
