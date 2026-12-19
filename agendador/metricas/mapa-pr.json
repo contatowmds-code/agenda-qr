@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T13:26:00+00:00",
+ "conferido": "2026-12-19T16:26:13+00:00",
  "reels": [
+  {
+   "id": "17880647790585072",
+   "quando": "2026-12-19T15:29:24+0000",
+   "legenda": "6 passos de um Kwid, do aço à estrada #ParanaenseNoMapa #Renault #Paraná",
+   "link": "https://www.instagram.com/reel/DhIpjroq4OL/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18118402115578310",
    "quando": "2026-12-19T11:17:03+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhIMkOFBwkG/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17887681731628812",
@@ -26,7 +35,7 @@
    "legenda": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "link": "https://www.instagram.com/reel/DhHd3MshQxN/",
    "tipo": "REELS",
-   "curtidas": 27,
+   "curtidas": 28,
    "comentarios": 0
   },
   {
@@ -352,54 +361,53 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18141359155638502",
-   "quando": "2026-12-12T07:27:06+0000",
-   "legenda": "Pinhão é fruta? 7 mitos sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
-   "link": "https://www.instagram.com/reel/Dg1w4-WO7Jt/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
+   "quando": "2026-12-19T15:26:09Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/uaLeuUevBII"
+  },
+  {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 6,
-   "curtidas": 2,
+   "views": 12,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
   },
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 293,
-   "curtidas": 9,
-   "comentarios": 0,
+   "views": 564,
+   "curtidas": 23,
+   "comentarios": 1,
    "link": "https://youtu.be/RvGW5vDyko4"
   },
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 45,
-   "curtidas": 1,
+   "views": 84,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
   },
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 343,
-   "curtidas": 12,
+   "views": 375,
+   "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
   },
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
    "quando": "2026-12-19T00:34:51Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3Ci_VMgYYhE"
@@ -407,7 +415,7 @@
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 5,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -423,7 +431,7 @@
   {
    "titulo": "Como funciona o Jardim Botânico de Curitiba? #Shorts",
    "quando": "2026-12-17T19:24:48Z",
-   "views": 411,
+   "views": 412,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CSKQIz4HByc"
@@ -439,7 +447,7 @@
   {
    "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #Shorts",
    "quando": "2026-12-17T18:25:34Z",
-   "views": 718,
+   "views": 719,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/sDKoqSJBYas"
@@ -447,7 +455,7 @@
   {
    "titulo": "Lixo que não é lixo: como Curitiba recicla #Shorts",
    "quando": "2026-12-17T17:55:25Z",
-   "views": 63,
+   "views": 65,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/anvtkAYp7KI"
@@ -471,7 +479,7 @@
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
    "quando": "2026-12-13T18:36:26Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wRbB3AkHaZ8"
@@ -487,7 +495,7 @@
   {
    "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #Shorts",
    "quando": "2026-12-13T15:21:32Z",
-   "views": 487,
+   "views": 489,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/GEznV9uFN7o"
@@ -543,7 +551,7 @@
   {
    "titulo": "Como o Boticário funciona? Do laboratório à loja #Shorts",
    "quando": "2026-12-13T08:52:58Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/rPYZ6l8ujTQ"
@@ -551,7 +559,7 @@
   {
    "titulo": "Como nasceram as Cataratas do Iguaçu? #Shorts",
    "quando": "2026-12-13T08:46:28Z",
-   "views": 999,
+   "views": 1000,
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/DDQDyMWEVIg"
@@ -559,7 +567,7 @@
   {
    "titulo": "Como a soja do Paraná chega ao mundo? #Shorts",
    "quando": "2026-12-13T08:41:12Z",
-   "views": 390,
+   "views": 392,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/5ZiOpJFUyMA"
@@ -567,7 +575,7 @@
   {
    "titulo": "Como a Coamo funciona? Do grão ao óleo no Paraná #Shorts",
    "quando": "2026-12-12T18:45:18Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/5Reqx6UhiEU"
@@ -575,7 +583,7 @@
   {
    "titulo": "Curitiba: antes da fama, o que a Kéfera fazia por aqui #Shorts",
    "quando": "2026-12-12T16:44:48Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/CP2__U7ofO4"
@@ -583,7 +591,7 @@
   {
    "titulo": "Como Morretes nasceu entre os morros: ouro, porto e erva-mate #Shorts",
    "quando": "2026-12-12T15:05:11Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4f6OH7IMjeE"
@@ -591,7 +599,7 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T12:29:39Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y5IrdID8L9c"
@@ -675,17 +683,16 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_WFGH4Dnw7k"
-  },
-  {
-   "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #Shorts",
-   "quando": "2026-12-12T08:26:38Z",
-   "views": 421,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/ZJKtut6NUIo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "6 passos de um Kwid, do aço à estrada #ParanaenseNoMapa #Renault #Paraná",
+   "quando": "2026-12-19T15:29:31+0000",
+   "views": 0,
+   "segundos": 100,
+   "link": "https://www.facebook.com/reel/1838013334101940/"
+  },
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #ParanaenseNoMapa #Renault #Paraná",
    "quando": "2026-12-19T11:16:55+0000",
@@ -703,7 +710,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T04:27:11+0000",
-   "views": 219,
+   "views": 222,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2266575234295699/"
   },
@@ -717,7 +724,7 @@
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #ParanaenseNoMapa #Renault #Paraná",
    "quando": "2026-12-19T00:37:50+0000",
-   "views": 125,
+   "views": 126,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/30194230866873857/"
   },
@@ -958,13 +965,6 @@
    "views": 0,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/2462718274261721/"
-  },
-  {
-   "titulo": "Pinhão é fruta? 7 mitos sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
-   "quando": "2026-12-12T07:27:13+0000",
-   "views": 0,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/2408725449534125/"
   }
  ],
  "pagina": {
@@ -975,6 +975,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 217,
-  "media_count": 135
+  "media_count": 136
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T13:26:00+00:00",
+ "conferido": "2026-12-19T16:26:13+00:00",
  "reels": [
+  {
+   "id": "18120858134097565",
+   "quando": "2026-12-19T15:04:10+0000",
+   "legenda": "Ribeirão Preto: a Capital Brasileira do Agronegócio #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhImuKGhpWj/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17878902105636903",
    "quando": "2026-12-19T12:30:07+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhIVIeZtPb3/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17998146303024784",
@@ -26,7 +35,7 @@
    "legenda": "Campos do Jordão: a cidade a 1.628 metros de altitude #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhH9EOItx4j/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -35,7 +44,7 @@
    "legenda": "Holambra: a cidade que nasceu de Holanda, América e Brasil #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhHuN5ipK85/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -44,7 +53,7 @@
    "legenda": "São Paulo: o Mercadão e seus vitrais gigantes #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhHfRYxPzhi/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -357,46 +366,37 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18133380934897343",
-   "quando": "2026-12-12T10:45:22+0000",
-   "legenda": "Cacau Show: 3 mitos derrubados em Itapevi #PaulistaNoMapa #CacauShow #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg2HlRDOimu/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 51,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
   },
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 96,
-   "curtidas": 1,
+   "views": 110,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
   },
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 64,
-   "curtidas": 0,
+   "views": 87,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
   },
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 58,
+   "views": 77,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
@@ -404,7 +404,7 @@
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 47,
+   "views": 51,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -412,8 +412,8 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 358,
-   "curtidas": 12,
+   "views": 401,
+   "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
   },
@@ -428,7 +428,7 @@
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
    "quando": "2026-12-18T19:54:42Z",
-   "views": 47,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KOc2MlpIIEQ"
@@ -436,7 +436,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 247,
+   "views": 256,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -444,7 +444,7 @@
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 861,
+   "views": 856,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -452,7 +452,7 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 357,
+   "views": 353,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -460,7 +460,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 242,
+   "views": 238,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -476,7 +476,7 @@
   {
    "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
    "quando": "2026-12-17T18:46:21Z",
-   "views": 264,
+   "views": 266,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/eew-rx_IF_U"
@@ -492,7 +492,7 @@
   {
    "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #Shorts",
    "quando": "2026-12-17T17:36:03Z",
-   "views": 170,
+   "views": 174,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/B6vdPHdJTXE"
@@ -500,7 +500,7 @@
   {
    "titulo": "Como a Embraer faz um avião em São José dos Campos? #Shorts",
    "quando": "2026-12-17T17:06:15Z",
-   "views": 242,
+   "views": 245,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9Oo-hhZHTdo"
@@ -508,7 +508,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 453,
+   "views": 455,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -516,7 +516,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 572,
+   "views": 576,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -668,7 +668,7 @@
   {
    "titulo": "Como a laranja vira suco? #Shorts",
    "quando": "2026-12-13T08:38:56Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qLTYszrGL1w"
@@ -692,6 +692,13 @@
  ],
  "facebook": [
   {
+   "titulo": "Ribeirão Preto: a Capital Brasileira do Agronegócio #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-19T15:06:11+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/1138241445934966/"
+  },
+  {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T12:52:29+0000",
    "views": 0,
@@ -701,14 +708,14 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T10:43:03+0000",
-   "views": 204,
+   "views": 206,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2934581296921760/"
   },
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T09:17:43+0000",
-   "views": 187,
+   "views": 198,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2076192833336662/"
   },
@@ -806,7 +813,7 @@
   {
    "titulo": "Como a Embraer faz um avião em São José dos Campos? #PaulistaNoMapa #Embraer #Avião",
    "quando": "2026-12-17T17:06:32+0000",
-   "views": 222,
+   "views": 223,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/2487933565314478/"
   },
@@ -963,13 +970,6 @@
    "views": 0,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/2213928805855441/"
-  },
-  {
-   "titulo": "Bastidores da Cacau Show: do cacau ao armazém #PaulistaNoMapa #Chocolate #Itapevi",
-   "quando": "2026-12-12T11:22:03+0000",
-   "views": 168,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1450340023754962/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 195,
-  "media_count": 132
+  "media_count": 133
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T13:26:00+00:00",
+ "conferido": "2026-12-19T16:26:13+00:00",
  "reels": [
+  {
+   "id": "17946296403390844",
+   "quando": "2026-12-19T14:46:39+0000",
+   "legenda": "Itajubá: a cidade que coordena a astronomia do Brasil #MineiroNoMapa #Turismo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhIku83hS6S/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17987861892136925",
    "quando": "2026-12-19T11:50:54+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhIQpSrBtBb/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17986747347134980",
@@ -395,30 +404,29 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18457372858120398",
-   "quando": "2026-12-12T09:47:02+0000",
-   "legenda": "De onde vem o aço? A rota do minério de ferro em Minas #MineiroNoMapa #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg2A7BGM0U8/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
-   "quando": "2026-12-19T11:48:53Z",
+   "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #Shorts",
+   "quando": "2026-12-19T14:43:11Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/5SxQPJ7lEJA"
+  },
+  {
+   "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
+   "quando": "2026-12-19T11:48:53Z",
+   "views": 4,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TgRl9z68KtA"
   },
   {
    "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #Shorts",
    "quando": "2026-12-19T10:06:22Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1SpUI-qKGw"
@@ -426,7 +434,7 @@
   {
    "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-19T04:40:55Z",
-   "views": 18,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ORcaXRdt32c"
@@ -442,7 +450,7 @@
   {
    "titulo": "Lavras: o ipê floresce dentro da universidade #Shorts",
    "quando": "2026-12-19T02:35:07Z",
-   "views": 31,
+   "views": 35,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TMnn_41mp2A"
@@ -451,14 +459,14 @@
    "titulo": "Como a Cooxupé leva o café do pé à xícara? #Shorts",
    "quando": "2026-12-18T19:50:18Z",
    "views": 24,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fdxTQQ9yB7g"
   },
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #Shorts",
    "quando": "2026-12-18T18:55:54Z",
-   "views": 75,
+   "views": 83,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/n48T4BHXpj8"
@@ -466,8 +474,8 @@
   {
    "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #Shorts",
    "quando": "2026-12-18T17:19:01Z",
-   "views": 28,
-   "curtidas": 1,
+   "views": 30,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Lr937nTB-OU"
   },
@@ -498,7 +506,7 @@
   {
    "titulo": "Como nasceram as cavernas do Peruaçu? #Shorts",
    "quando": "2026-12-17T18:40:55Z",
-   "views": 102,
+   "views": 103,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/O2-MjpiciNo"
@@ -514,7 +522,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 178,
+   "views": 179,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -523,14 +531,14 @@
    "titulo": "De onde vem o feijão tropeiro? #Shorts",
    "quando": "2026-12-17T15:23:44Z",
    "views": 208,
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/u0BC3g4wP4U"
   },
   {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #Shorts",
    "quando": "2026-12-17T13:09:07Z",
-   "views": 240,
+   "views": 241,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/oUI2AEXNMQk"
@@ -554,7 +562,7 @@
   {
    "titulo": "Como a Maria Fumaça de Minas anda? #Shorts",
    "quando": "2026-12-13T16:42:22Z",
-   "views": 1018,
+   "views": 1019,
    "curtidas": 19,
    "comentarios": 3,
    "link": "https://youtu.be/GrNJC5LrlQs"
@@ -610,7 +618,7 @@
   {
    "titulo": "Como a Cemig leva luz até você? #Shorts",
    "quando": "2026-12-13T08:51:41Z",
-   "views": 215,
+   "views": 218,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/wfnZyROWutc"
@@ -718,21 +726,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yBSgz0cakas"
-  },
-  {
-   "titulo": "Como a chuva vira o rio São Francisco? #Shorts",
-   "quando": "2026-12-12T09:05:15Z",
-   "views": 1360,
-   "curtidas": 20,
-   "comentarios": 0,
-   "link": "https://youtu.be/_tjpSrgXgOQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #MineiroNoMapa #Turismo #MinasGerais",
+   "quando": "2026-12-19T14:46:46+0000",
+   "views": 0,
+   "segundos": 90,
+   "link": "https://www.facebook.com/reel/1180702461084849/"
+  },
+  {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-19T11:51:00+0000",
-   "views": 43,
+   "views": 163,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1180927834346763/"
   },
@@ -760,7 +767,7 @@
   {
    "titulo": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
    "quando": "2026-12-19T02:38:18+0000",
-   "views": 148,
+   "views": 149,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1435834561694195/"
   },
@@ -781,7 +788,7 @@
   {
    "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #MineiroNoMapa #Serro #Queijo",
    "quando": "2026-12-18T17:16:47+0000",
-   "views": 136,
+   "views": 138,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2271596587034307/"
   },
@@ -844,7 +851,7 @@
   {
    "titulo": "As minas de MARIANA #mariana #ᴍɪɴᴀsɢᴇʀᴀɪs #mineironomapa",
    "quando": "2026-12-15T21:29:15+0000",
-   "views": 136,
+   "views": 137,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1957626785606035/"
   },
@@ -1001,13 +1008,6 @@
    "views": 80,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/2339112980214732/"
-  },
-  {
-   "titulo": "De onde vem o aço? A rota do minério de ferro em Minas #MineiroNoMapa #MinasGerais",
-   "quando": "2026-12-12T09:47:11+0000",
-   "views": 44,
-   "segundos": 65,
-   "link": "https://www.facebook.com/reel/1168656229222232/"
   }
  ],
  "pagina": {
@@ -1017,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3098,
-  "media_count": 133
+  "followers_count": 3103,
+  "media_count": 134
  }
 }

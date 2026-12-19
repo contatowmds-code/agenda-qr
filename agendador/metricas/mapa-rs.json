@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T13:26:00+00:00",
+ "conferido": "2026-12-19T16:26:13+00:00",
  "reels": [
+  {
+   "id": "18654615808051174",
+   "quando": "2026-12-19T14:36:16+0000",
+   "legenda": "Jaguarão: a cidade de fronteira com 800 imóveis históricos #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DhIjkQdhbsU/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18110074571009961",
    "quando": "2026-12-19T12:39:58+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhIWQv-hYRL/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18196440172406318",
@@ -17,7 +26,7 @@
    "legenda": "Torres: torres de pedra nascem direto do mar #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhIJRC9zqLa/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -53,7 +62,7 @@
    "legenda": "Cambará do Sul: o abismo de 700 m que ninguém esquece #gauchonomapa #riograndedosul #cambaradosul",
    "link": "https://www.instagram.com/reel/DhHPF1_BYpg/",
    "tipo": "REELS",
-   "curtidas": 23,
+   "curtidas": 27,
    "comentarios": 0
   },
   {
@@ -62,7 +71,7 @@
    "legenda": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "link": "https://www.instagram.com/reel/DhHI1XLuQ71/",
    "tipo": "REELS",
-   "curtidas": 18,
+   "curtidas": 25,
    "comentarios": 0
   },
   {
@@ -386,54 +395,53 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18028369718943769",
-   "quando": "2026-12-12T12:22:16+0000",
-   "legenda": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #GauchoNoMapa #SantaRosa #Xuxa",
-   "link": "https://www.instagram.com/reel/Dg2Sq7RzEMH/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Jaguarão: a cidade de fronteira com 800 imóveis históricos #Shorts",
+   "quando": "2026-12-19T14:33:56Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/CylRR8AB5y4"
+  },
+  {
    "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #Shorts",
    "quando": "2026-12-19T12:37:49Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 20,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FtKAtrZdgdM"
   },
   {
    "titulo": "Torres: torres de pedra nascem direto do mar #Shorts",
    "quando": "2026-12-19T10:44:16Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 90,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/EQaLRNUcyNk"
   },
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 687,
-   "curtidas": 14,
+   "views": 1003,
+   "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
   },
   {
    "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #Shorts",
    "quando": "2026-12-19T04:46:58Z",
-   "views": 127,
-   "curtidas": 1,
+   "views": 200,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/MLTt-OyyuY0"
   },
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #Shorts",
    "quando": "2026-12-19T02:59:26Z",
-   "views": 148,
+   "views": 157,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/WYyvGJjxgq8"
@@ -441,23 +449,23 @@
   {
    "titulo": "Cambará do Sul: o abismo de 700 m que ninguém esquece #Shorts",
    "quando": "2026-12-19T02:20:11Z",
-   "views": 129,
-   "curtidas": 4,
-   "comentarios": 1,
+   "views": 165,
+   "curtidas": 5,
+   "comentarios": 2,
    "link": "https://youtu.be/zJRZiBygaI0"
   },
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #Shorts",
    "quando": "2026-12-19T01:24:43Z",
-   "views": 152,
-   "curtidas": 4,
+   "views": 203,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/jJLYlD_OWVw"
   },
   {
    "titulo": "Mata RS: a cidade onde a floresta virou pedra #Shorts",
    "quando": "2026-12-19T01:16:42Z",
-   "views": 84,
+   "views": 87,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/-gdUbfFeIH0"
@@ -465,7 +473,7 @@
   {
    "titulo": "Tramontina: da ferraria em Carlos Barbosa ao mundo, passo a passo #Shorts",
    "quando": "2026-12-18T20:41:39Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AxY2JXJQfoc"
@@ -473,7 +481,7 @@
   {
    "titulo": "Canela em 3 coisas: brasão, Caminho das Graças e Árvore dos Parques #Shorts",
    "quando": "2026-12-18T05:52:26Z",
-   "views": 108,
+   "views": 110,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/UiruQFFjl7w"
@@ -481,7 +489,7 @@
   {
    "titulo": "Por que União da Serra é assim? Nasceu de dois lugares #Shorts",
    "quando": "2026-12-18T05:16:35Z",
-   "views": 41,
+   "views": 43,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/azkIA79pZZQ"
@@ -489,7 +497,7 @@
   {
    "titulo": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Shorts",
    "quando": "2026-12-18T04:55:11Z",
-   "views": 26,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/_z7pfzvOX74"
@@ -497,7 +505,7 @@
   {
    "titulo": "Bento Gonçalves não nasceu com esse nome! 6 mitos x verdades #Shorts",
    "quando": "2026-12-18T04:37:12Z",
-   "views": 34,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/1lilqmHVaXU"
@@ -513,7 +521,7 @@
   {
    "titulo": "Bento Gonçalves: 1ª região do vinho com selo de origem #Shorts",
    "quando": "2026-12-18T03:22:20Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/AHzZ1Y7FYsA"
@@ -521,7 +529,7 @@
   {
    "titulo": "Mata (RS): a cidade da pedra que já foi madeira #Shorts",
    "quando": "2026-12-17T19:46:19Z",
-   "views": 944,
+   "views": 994,
    "curtidas": 12,
    "comentarios": 4,
    "link": "https://youtu.be/aAH2zo0KKZM"
@@ -537,7 +545,7 @@
   {
    "titulo": "Como a azeitona vira azeite no pampa gaúcho? #Shorts",
    "quando": "2026-12-17T18:09:58Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HqJCOBgcvtw"
@@ -593,7 +601,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
    "quando": "2026-12-15T00:40:43Z",
-   "views": 47,
+   "views": 48,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0ysCGiJCCVA"
@@ -617,7 +625,7 @@
   {
    "titulo": "Como fazer churrasco gaúcho? #Shorts",
    "quando": "2026-12-13T13:21:22Z",
-   "views": 245,
+   "views": 246,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/lLlJS3S5OB4"
@@ -665,7 +673,7 @@
   {
    "titulo": "Como a Marcopolo faz um ônibus em Caxias do Sul? #Shorts",
    "quando": "2026-12-12T16:57:05Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/rwZ8BEXbsy4"
@@ -705,46 +713,45 @@
   {
    "titulo": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #Shorts",
    "quando": "2026-12-12T12:19:31Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/EvzTwe-K3Yw"
-  },
-  {
-   "titulo": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #Shorts",
-   "quando": "2026-12-12T11:34:18Z",
-   "views": 34,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/4d29fV_aV7I"
   }
  ],
  "facebook": [
   {
+   "titulo": "Jaguarão: a cidade de fronteira com 800 imóveis históricos #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "quando": "2026-12-19T14:36:24+0000",
+   "views": 18,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1231396359422049/"
+  },
+  {
    "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T12:40:06+0000",
-   "views": 1,
+   "views": 202,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/2373067006802327/"
   },
   {
    "titulo": "Torres: torres de pedra nascem direto do mar #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T10:46:34+0000",
-   "views": 79,
+   "views": 104,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1046015834527607/"
   },
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T08:40:48+0000",
-   "views": 239,
+   "views": 245,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1187847330364010/"
   },
   {
    "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #GauchoNoMapa #Turismo #Gramado",
    "quando": "2026-12-19T04:48:46+0000",
-   "views": 87,
+   "views": 112,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1720861659437746/"
   },
@@ -758,7 +765,7 @@
   {
    "titulo": "Cambará do Sul: o abismo de 700 m que ninguém esquece #gauchonomapa #riograndedosul #cambaradosul",
    "quando": "2026-12-19T02:18:25+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 143,
    "link": "https://www.facebook.com/reel/1020689097779919/"
   },
@@ -779,7 +786,7 @@
   {
    "titulo": "Tramontina: da ferraria em Carlos Barbosa ao mundo, passo a passo #GauchoNoMapa #Tramontina #CarlosBarbosa",
    "quando": "2026-12-18T20:43:51+0000",
-   "views": 211,
+   "views": 213,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1149964567814101/"
   },
@@ -992,13 +999,6 @@
    "views": 0,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1455663052921471/"
-  },
-  {
-   "titulo": "Antes da fama: Xuxa em Santa Rosa, em 5 passos até a TV #GauchoNoMapa #SantaRosa #Xuxa",
-   "quando": "2026-12-12T12:22:23+0000",
-   "views": 2,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1803051850987567/"
   }
  ],
  "pagina": {
@@ -1008,7 +1008,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2060,
-  "media_count": 184
+  "followers_count": 2065,
+  "media_count": 186
  }
 }

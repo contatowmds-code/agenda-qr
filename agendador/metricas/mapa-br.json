@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T13:26:00+00:00",
+ "conferido": "2026-12-19T16:26:13+00:00",
  "reels": [
+  {
+   "id": "17946290925396658",
+   "quando": "2026-12-19T13:33:11+0000",
+   "legenda": "Jericoacoara: a vila de ruas de areia onde carro não passa #BrasilNoMapa #Turismo #Jericoacoara",
+   "link": "https://www.instagram.com/reel/DhIcVFkuBV5/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18200768305402006",
    "quando": "2026-12-19T12:07:32+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhISjg3i1wX/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18355541935287353",
@@ -357,18 +366,17 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18592974349074777",
-   "quando": "2026-12-12T05:36:28+0000",
-   "legenda": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #BrasilNoMapa #Biomas #Brasil",
-   "link": "https://www.instagram.com/reel/Dg1kOxYSN-j/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #Shorts",
+   "quando": "2026-12-19T13:31:09Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/FnJDVuY7Qn4"
+  },
   {
    "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #Shorts",
    "quando": "2026-12-19T12:06:15Z",
@@ -380,7 +388,7 @@
   {
    "titulo": "Natal: a capital com um parque de dunas no meio da cidade #Shorts",
    "quando": "2026-12-19T10:26:38Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uYnfLwK8nrY"
@@ -412,7 +420,7 @@
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #Shorts",
    "quando": "2026-12-19T03:06:00Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/LGuVoE0N_MA"
@@ -452,7 +460,7 @@
   {
    "titulo": "Como nasce o rio Amazonas? O Encontro das Águas #Shorts",
    "quando": "2026-12-17T19:10:55Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4013dgIAXvI"
@@ -604,7 +612,7 @@
   {
    "titulo": "Canindé de São Francisco: cânion, museu e forró em 5 passos #Shorts",
    "quando": "2026-12-13T08:31:09Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fuW9jZf7X5c"
@@ -680,17 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UVxEQDBbLGI"
-  },
-  {
-   "titulo": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #Shorts",
-   "quando": "2026-12-12T06:42:05Z",
-   "views": 14,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/RYtZmGIXE0s"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #BrasilNoMapa #Turismo #Jericoacoara",
+   "quando": "2026-12-19T13:54:43+0000",
+   "views": 19,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1144903258357115/"
+  },
   {
    "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #BrasilNoMapa #Turismo #Parintins",
    "quando": "2026-12-19T12:34:24+0000",
@@ -715,7 +722,7 @@
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
    "quando": "2026-12-19T07:05:33+0000",
-   "views": 147,
+   "views": 200,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2302523646987916/"
   },
@@ -729,7 +736,7 @@
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
    "quando": "2026-12-19T03:16:23+0000",
-   "views": 163,
+   "views": 169,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1206041719046537/"
   },
@@ -743,7 +750,7 @@
   {
    "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
    "quando": "2026-12-18T22:18:01+0000",
-   "views": 208,
+   "views": 209,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/2352293325337934/"
   },
@@ -963,13 +970,6 @@
    "views": 0,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/3040141846335425/"
-  },
-  {
-   "titulo": "Quantos biomas tem o Brasil? São 6, e a Amazônia ocupa quase metade #BrasilNoMapa #Biomas #Brasil",
-   "quando": "2026-12-12T05:51:21+0000",
-   "views": 0,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/1617258440169360/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 101,
-  "media_count": 113
+  "media_count": 114
  }
 }
