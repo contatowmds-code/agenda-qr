@@ -1315,6 +1315,9 @@
   "drive_id": "1SW7Ax_hFIGsUz7fGIpxfJMF0LuFLEMHq",
   "tamanho": 85206742,
   "ia": true,
-  "sha256": "d06801afc036fb9986881b71d69504c9e33f5a9cf303c8c45fc2811ed6063ef3"
+  "sha256": "d06801afc036fb9986881b71d69504c9e33f5a9cf303c8c45fc2811ed6063ef3",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-santa-cruz-do-sul.mp4",
+  "gh_asset": 907467801,
+  "drive_apagado": true
  }
 ]
