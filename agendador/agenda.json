@@ -1084,6 +1084,9 @@
   "drive_id": "1UXu1jvHU0ERIMGhoCevNvTMmrrA_Hld0",
   "tamanho": 86762275,
   "ia": true,
-  "sha256": "8f5e8edb51291ec7034347808247bf53350e9ab71101af010b8cce1dbf97aa78"
+  "sha256": "8f5e8edb51291ec7034347808247bf53350e9ab71101af010b8cce1dbf97aa78",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-foz-do-iguacu.mp4",
+  "gh_asset": 904540154,
+  "drive_apagado": true
  }
 ]
