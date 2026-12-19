@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-19T02:23:53+00:00",
+ "conferido": "2026-12-19T05:28:47+00:00",
  "reels": [
+  {
+   "id": "18091451345358960",
+   "quando": "2026-12-19T04:23:24+0000",
+   "legenda": "Novo Airão: a cidade dos botos e de 400 ilhas #NorteNoMapa #Amazonas #Turismo",
+   "link": "https://www.instagram.com/reel/DhHdbB6oT0c/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18014951207780006",
+   "quando": "2026-12-19T03:13:06+0000",
+   "legenda": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #NorteNoMapa #Manacapuru #Ciranda",
+   "link": "https://www.instagram.com/reel/DhHVZHpzY3R/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18229498354337117",
    "quando": "2026-12-18T19:56:05+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhGjYvEq_OI/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17945511534399809",
@@ -343,31 +361,29 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18067833329797934",
-   "quando": "2026-12-12T06:11:18+0000",
-   "legenda": "Como o açaí chega do açaizal à sua tigela? #NorteNoMapa #Açaí #Pará",
-   "link": "https://www.instagram.com/reel/Dg1oPDfh4vF/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18103316492676481",
-   "quando": "2026-12-12T05:59:04+0000",
-   "legenda": "Como o pirarucu do Amazonas chega ao seu prato? #NorteNoMapa #Pirarucu #Amazonas",
-   "link": "https://www.instagram.com/reel/Dg1m28azt8N/",
-   "tipo": "REELS",
-   "curtidas": 30,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #Shorts",
+   "quando": "2026-12-19T04:21:40Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/bGbqYtkrPOk"
+  },
+  {
+   "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #Shorts",
+   "quando": "2026-12-19T03:14:27Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/sAu2bxOmGt0"
+  },
+  {
    "titulo": "Como a MRN tira bauxita da floresta? #Shorts",
    "quando": "2026-12-18T19:58:35Z",
-   "views": 17,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/LGgriOgweNQ"
@@ -375,7 +391,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
    "quando": "2026-12-18T18:55:40Z",
-   "views": 126,
+   "views": 145,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/pdfQrwUMKdg"
@@ -383,7 +399,7 @@
   {
    "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
    "quando": "2026-12-18T18:54:36Z",
-   "views": 98,
+   "views": 126,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IjQ17fQrYSs"
@@ -391,7 +407,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 150,
+   "views": 179,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -399,7 +415,7 @@
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #Shorts",
    "quando": "2026-12-18T12:19:17Z",
-   "views": 103,
+   "views": 112,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/APjV7XOPQRA"
@@ -407,7 +423,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 123,
+   "views": 158,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -415,7 +431,7 @@
   {
    "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #Shorts",
    "quando": "2026-12-18T05:26:57Z",
-   "views": 17,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AQVA90kinqk"
@@ -423,7 +439,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 542,
+   "views": 554,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
@@ -431,7 +447,7 @@
   {
    "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
    "quando": "2026-12-17T19:55:05Z",
-   "views": 292,
+   "views": 311,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oojI-NA9eBA"
@@ -439,7 +455,7 @@
   {
    "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
    "quando": "2026-12-17T19:43:15Z",
-   "views": 89,
+   "views": 91,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DYhrG1C4gLw"
@@ -455,7 +471,7 @@
   {
    "titulo": "Como o boto enxerga no escuro? #Shorts",
    "quando": "2026-12-17T19:29:36Z",
-   "views": 177,
+   "views": 178,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MNJ809RHqtQ"
@@ -463,7 +479,7 @@
   {
    "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
    "quando": "2026-12-17T15:51:24Z",
-   "views": 791,
+   "views": 821,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/voDztnjKOcM"
@@ -495,7 +511,7 @@
   {
    "titulo": "Como a casa de palafita aguenta a cheia do rio? #Shorts",
    "quando": "2026-12-14T10:49:50Z",
-   "views": 880,
+   "views": 881,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/_630MkJwJMI"
@@ -583,7 +599,7 @@
   {
    "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #Shorts",
    "quando": "2026-12-13T08:43:35Z",
-   "views": 196,
+   "views": 197,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KEpKNqjMQDE"
@@ -607,7 +623,7 @@
   {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
    "quando": "2026-12-13T08:40:55Z",
-   "views": 945,
+   "views": 946,
    "curtidas": 18,
    "comentarios": 7,
    "link": "https://youtu.be/qJbV0bVw4Zs"
@@ -667,25 +683,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8uaYyrH9t6w"
-  },
-  {
-   "titulo": "Como o açaí chega do açaizal à sua tigela? #Shorts",
-   "quando": "2026-12-12T08:06:28Z",
-   "views": 22,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/8bO77aJ4zkQ"
-  },
-  {
-   "titulo": "Açaí: de onde ele vem de verdade? #Shorts",
-   "quando": "2026-12-12T06:42:12Z",
-   "views": 14,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/90MlhLlDoFY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #NorteNoMapa #Amazonas #Turismo",
+   "quando": "2026-12-19T04:23:31+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1194440436441270/"
+  },
+  {
+   "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #NorteNoMapa #Manacapuru #Ciranda",
+   "quando": "2026-12-19T03:13:12+0000",
+   "views": 0,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/30200844386168256/"
+  },
   {
    "titulo": "Como a MRN tira bauxita da floresta? #NorteNoMapa #Bauxita #Pará",
    "quando": "2026-12-18T19:56:10+0000",
@@ -710,21 +724,21 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #NorteNoMapa #Macapá #Amapá",
    "quando": "2026-12-18T12:48:00+0000",
-   "views": 224,
+   "views": 225,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1592186202747046/"
   },
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #NorteNoMapa #Manaus #Amazonas",
    "quando": "2026-12-18T12:26:09+0000",
-   "views": 216,
+   "views": 217,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1235185152512204/"
   },
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #NorteNoMapa #Parintins #Amazonas",
    "quando": "2026-12-18T11:10:01+0000",
-   "views": 206,
+   "views": 207,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1637003741022376/"
   },
@@ -801,7 +815,7 @@
   {
    "titulo": "Como a energia de Tucuruí chega à sua tomada? #NorteNoMapa #Energia #Pará",
    "quando": "2026-12-13T15:56:51+0000",
-   "views": 247,
+   "views": 248,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/2041228463214209/"
   },
@@ -951,20 +965,6 @@
    "views": 0,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/3494120360776208/"
-  },
-  {
-   "titulo": "Como o açaí chega do açaizal à sua tigela? #NorteNoMapa #Açaí #Pará",
-   "quando": "2026-12-12T06:11:24+0000",
-   "views": 0,
-   "segundos": 67,
-   "link": "https://www.facebook.com/reel/1510730234327115/"
-  },
-  {
-   "titulo": "Como o pirarucu do Amazonas chega ao seu prato? #NorteNoMapa #Pirarucu #Amazonas",
-   "quando": "2026-12-12T05:59:08+0000",
-   "views": 1,
-   "segundos": 66,
-   "link": "https://www.facebook.com/reel/1587880919770803/"
   }
  ],
  "pagina": {
@@ -975,6 +975,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 118
+  "media_count": 120
  }
 }

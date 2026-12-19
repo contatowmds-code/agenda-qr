@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-19T02:23:53+00:00",
+ "conferido": "2026-12-19T05:28:47+00:00",
  "reels": [
+  {
+   "id": "18136628725698167",
+   "quando": "2026-12-19T04:39:22+0000",
+   "legenda": "São Paulo: o Mercadão e seus vitrais gigantes #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhHfRYxPzhi/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18236479681328283",
+   "quando": "2026-12-19T02:44:50+0000",
+   "legenda": "Osasco: a cidade que nasceu de uma estação de trem #PaulistaNoMapa #Osasco #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhHSJ9fB9or/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0
+  },
   {
    "id": "18362616652175019",
    "quando": "2026-12-19T00:53:03+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhHFWlsiktz/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17924369025535850",
@@ -53,7 +71,7 @@
    "legenda": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "link": "https://www.instagram.com/reel/DhFpx7zhPIC/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 13,
    "comentarios": 0
   },
   {
@@ -348,39 +366,37 @@
    "tipo": "REELS",
    "curtidas": 55,
    "comentarios": 0
-  },
-  {
-   "id": "18119272601140780",
-   "quando": "2026-12-12T06:59:02+0000",
-   "legenda": "Como funciona o Porto de Santos? #PaulistaNoMapa #PortoDeSantos #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg1tsIwKtnf/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17975746914194812",
-   "quando": "2026-12-12T06:48:02+0000",
-   "legenda": "De onde vem a água da torneira em São Paulo? #PaulistaNoMapa #Água #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg1saj0TxTl/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
+   "quando": "2026-12-19T04:38:12Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/AqSITY5fgaQ"
+  },
+  {
+   "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
+   "quando": "2026-12-19T02:42:52Z",
+   "views": 233,
+   "curtidas": 9,
+   "comentarios": 1,
+   "link": "https://youtu.be/4PQTj8Ji9VM"
+  },
+  {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 46,
-   "curtidas": 6,
+   "views": 391,
+   "curtidas": 22,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
   },
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
    "quando": "2026-12-18T19:54:42Z",
-   "views": 36,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KOc2MlpIIEQ"
@@ -388,15 +404,15 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 182,
-   "curtidas": 7,
+   "views": 214,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
   },
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 641,
+   "views": 858,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -404,7 +420,7 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 284,
+   "views": 305,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -412,7 +428,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 220,
+   "views": 235,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -420,7 +436,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 550,
+   "views": 552,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -428,7 +444,7 @@
   {
    "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
    "quando": "2026-12-17T18:46:21Z",
-   "views": 250,
+   "views": 259,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/eew-rx_IF_U"
@@ -436,7 +452,7 @@
   {
    "titulo": "Como o Butantan faz soro contra cobra? #Shorts",
    "quando": "2026-12-17T18:05:17Z",
-   "views": 484,
+   "views": 487,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/OMTdKuKJrsY"
@@ -444,7 +460,7 @@
   {
    "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #Shorts",
    "quando": "2026-12-17T17:36:03Z",
-   "views": 162,
+   "views": 168,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/B6vdPHdJTXE"
@@ -452,7 +468,7 @@
   {
    "titulo": "Como a Embraer faz um avião em São José dos Campos? #Shorts",
    "quando": "2026-12-17T17:06:15Z",
-   "views": 232,
+   "views": 242,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9Oo-hhZHTdo"
@@ -460,15 +476,15 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 434,
-   "curtidas": 10,
+   "views": 439,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
   },
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 567,
+   "views": 569,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -476,7 +492,7 @@
   {
    "titulo": "Ubatuba não é só praia: mais de 80% é parque! #Shorts",
    "quando": "2026-12-14T19:16:32Z",
-   "views": 384,
+   "views": 385,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/W5PjrD8HPGc"
@@ -516,7 +532,7 @@
   {
    "titulo": "Cacau Show: 3 mitos derrubados em Itapevi #Shorts",
    "quando": "2026-12-14T19:14:53Z",
-   "views": 295,
+   "views": 296,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/aTUSJk9HULA"
@@ -532,7 +548,7 @@
   {
    "titulo": "Bastidores da Faber-Castell: da ripa ao lápis #Shorts",
    "quando": "2026-12-13T20:54:00Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KSTz0MS0k2M"
@@ -664,25 +680,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Qg-2oHd4WGc"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta sobre a água da torneira #Shorts",
-   "quando": "2026-12-12T20:16:15Z",
-   "views": 8,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/ZFX18QUQxvA"
-  },
-  {
-   "titulo": "Como o metrô de São Paulo funciona? #Shorts",
-   "quando": "2026-12-12T20:15:29Z",
-   "views": 55,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/XvkyEPtBy_A"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-19T05:02:14+0000",
+   "views": 0,
+   "segundos": 86,
+   "link": "https://www.facebook.com/reel/29520351444323782/"
+  },
+  {
+   "titulo": "Osasco: a cidade que nasceu de uma estação de trem #PaulistaNoMapa #Osasco #SãoPaulo",
+   "quando": "2026-12-19T03:02:16+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/2617114425434713/"
+  },
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #PaulistaNoMapa #Magalu #Franca",
    "quando": "2026-12-19T00:55:14+0000",
@@ -693,14 +707,14 @@
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #PaulistaNoMapa #Citrosuco #Laranja",
    "quando": "2026-12-18T20:11:55+0000",
-   "views": 237,
+   "views": 238,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1170096879191168/"
   },
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #PaulistaNoMapa #Ubatuba #Praias #Turismo",
    "quando": "2026-12-18T19:46:24+0000",
-   "views": 230,
+   "views": 232,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/943249975445177/"
   },
@@ -749,7 +763,7 @@
   {
    "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #PaulistaNoMapa #Sirius #Campinas",
    "quando": "2026-12-17T17:35:41+0000",
-   "views": 195,
+   "views": 196,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/3068964483476766/"
   },
@@ -784,7 +798,7 @@
   {
    "titulo": "Como o azulejo é feito? #PaulistaNoMapa #Azulejo #SãoPaulo",
    "quando": "2026-12-13T17:33:39+0000",
-   "views": 225,
+   "views": 226,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1166300396327262/"
   },
@@ -948,20 +962,6 @@
    "views": 214,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1908671166808960/"
-  },
-  {
-   "titulo": "Como funciona o Porto de Santos? #PaulistaNoMapa #PortoDeSantos #SãoPaulo",
-   "quando": "2026-12-12T08:15:18+0000",
-   "views": 0,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/1924364692056119/"
-  },
-  {
-   "titulo": "Como o metrô de São Paulo funciona? #PaulistaNoMapa #Metrô #SãoPaulo",
-   "quando": "2026-12-12T07:51:02+0000",
-   "views": 0,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/2214879896121195/"
   }
  ],
  "pagina": {
@@ -971,7 +971,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 192,
-  "media_count": 126
+  "followers_count": 194,
+  "media_count": 128
  }
 }

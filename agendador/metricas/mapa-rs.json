@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-19T02:23:53+00:00",
+ "conferido": "2026-12-19T05:28:47+00:00",
  "reels": [
+  {
+   "id": "18117211658608188",
+   "quando": "2026-12-19T04:48:39+0000",
+   "legenda": "Gramado: a cidade da serra gaúcha com clima europeu #GauchoNoMapa #Turismo #Gramado",
+   "link": "https://www.instagram.com/reel/DhHgVpUvgER/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18129362545911539",
+   "quando": "2026-12-19T02:57:58+0000",
+   "legenda": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #GauchoNoMapa #RioGrandeDoSul #Cachoeirinha",
+   "link": "https://www.instagram.com/reel/DhHTsbwOqzg/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18144915370615910",
    "quando": "2026-12-19T02:18:35+0000",
    "legenda": "Cambará do Sul: o abismo de 700 m que ninguém esquece #gauchonomapa #riograndedosul #cambaradosul",
    "link": "https://www.instagram.com/reel/DhHPF1_BYpg/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 16,
+   "comentarios": 0
   },
   {
    "id": "18451935304197032",
@@ -17,7 +35,7 @@
    "legenda": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "link": "https://www.instagram.com/reel/DhHI1XLuQ71/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -26,7 +44,7 @@
    "legenda": "Mata RS: a cidade onde a floresta virou pedra #GauchoNoMapa #Mata #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhHIVP7vhpp/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 23,
    "comentarios": 0
   },
   {
@@ -72,7 +90,7 @@
    "legenda": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Canela #GauchoNoMapa #RS",
    "link": "https://www.instagram.com/reel/DhE7_dTIia8/",
    "tipo": "REELS",
-   "curtidas": 23,
+   "curtidas": 25,
    "comentarios": 2,
    "comentarios_top": [
     "Nao e sanela e canela",
@@ -377,55 +395,53 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18194753371406603",
-   "quando": "2026-12-12T10:15:08+0000",
-   "legenda": "Como a soja gaúcha chega ao navio? #GauchoNoMapa #Soja #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg2EJu3hyj9/",
-   "tipo": "REELS",
-   "curtidas": 68,
-   "comentarios": 0
-  },
-  {
-   "id": "18485695501119415",
-   "quando": "2026-12-12T08:57:41+0000",
-   "legenda": "Quantos passos levam a soja gaúcha até o navio? #GauchoNoMapa #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg17QlAhwUQ/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #Shorts",
+   "quando": "2026-12-19T04:46:58Z",
+   "views": 5,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/MLTt-OyyuY0"
+  },
+  {
+   "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #Shorts",
+   "quando": "2026-12-19T02:59:26Z",
+   "views": 58,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/WYyvGJjxgq8"
+  },
+  {
    "titulo": "Cambará do Sul: o abismo de 700 m que ninguém esquece #Shorts",
    "quando": "2026-12-19T02:20:11Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 68,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/zJRZiBygaI0"
   },
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #Shorts",
    "quando": "2026-12-19T01:24:43Z",
-   "views": 13,
-   "curtidas": 1,
+   "views": 70,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/jJLYlD_OWVw"
   },
   {
    "titulo": "Mata RS: a cidade onde a floresta virou pedra #Shorts",
    "quando": "2026-12-19T01:16:42Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 41,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/-gdUbfFeIH0"
   },
   {
    "titulo": "Tramontina: da ferraria em Carlos Barbosa ao mundo, passo a passo #Shorts",
    "quando": "2026-12-18T20:41:39Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AxY2JXJQfoc"
@@ -433,7 +449,7 @@
   {
    "titulo": "Canela em 3 coisas: brasão, Caminho das Graças e Árvore dos Parques #Shorts",
    "quando": "2026-12-18T05:52:26Z",
-   "views": 105,
+   "views": 106,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/UiruQFFjl7w"
@@ -441,7 +457,7 @@
   {
    "titulo": "Por que União da Serra é assim? Nasceu de dois lugares #Shorts",
    "quando": "2026-12-18T05:16:35Z",
-   "views": 37,
+   "views": 39,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/azkIA79pZZQ"
@@ -481,7 +497,7 @@
   {
    "titulo": "Mata (RS): a cidade da pedra que já foi madeira #Shorts",
    "quando": "2026-12-17T19:46:19Z",
-   "views": 938,
+   "views": 939,
    "curtidas": 12,
    "comentarios": 4,
    "link": "https://youtu.be/aAH2zo0KKZM"
@@ -593,7 +609,7 @@
   {
    "titulo": "Como a Randon faz uma carreta? Do motor ao freio #Shorts",
    "quando": "2026-12-13T09:02:01Z",
-   "views": 547,
+   "views": 548,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/UXGdSWkaHiQ"
@@ -673,7 +689,7 @@
   {
    "titulo": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #Shorts",
    "quando": "2026-12-12T11:34:18Z",
-   "views": 31,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4d29fV_aV7I"
@@ -701,50 +717,48 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7rYS3dmMYPM"
-  },
-  {
-   "titulo": "Quantos passos levam a soja gaúcha até o navio? #Shorts",
-   "quando": "2026-12-12T08:58:57Z",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/ZkCAUBNPfaE"
-  },
-  {
-   "titulo": "O maior porto gaúcho não fica em Porto Alegre: 4 mitos do porto #Shorts",
-   "quando": "2026-12-12T08:55:29Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/5i8bQ3iGoVo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #GauchoNoMapa #Turismo #Gramado",
+   "quando": "2026-12-19T04:48:46+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1720861659437746/"
+  },
+  {
+   "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #GauchoNoMapa #RioGrandeDoSul #Cachoeirinha",
+   "quando": "2026-12-19T02:58:04+0000",
+   "views": 233,
+   "segundos": 65,
+   "link": "https://www.facebook.com/reel/30165367313152058/"
+  },
+  {
    "titulo": "Cambará do Sul: o abismo de 700 m que ninguém esquece #gauchonomapa #riograndedosul #cambaradosul",
    "quando": "2026-12-19T02:18:25+0000",
-   "views": 0,
+   "views": 166,
    "segundos": 143,
    "link": "https://www.facebook.com/reel/1020689097779919/"
   },
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "quando": "2026-12-19T01:23:09+0000",
-   "views": 14,
+   "views": 123,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/1191788369974337/"
   },
   {
    "titulo": "Mata RS: a cidade onde a floresta virou pedra #GauchoNoMapa #Mata #RioGrandeDoSul",
    "quando": "2026-12-19T01:18:58+0000",
-   "views": 17,
+   "views": 207,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1064393693348601/"
   },
   {
    "titulo": "Tramontina: da ferraria em Carlos Barbosa ao mundo, passo a passo #GauchoNoMapa #Tramontina #CarlosBarbosa",
    "quando": "2026-12-18T20:43:51+0000",
-   "views": 208,
+   "views": 211,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1149964567814101/"
   },
@@ -772,21 +786,21 @@
   {
    "titulo": "Bento Gonçalves não nasceu com esse nome! 6 mitos x verdades #GauchoNoMapa #BentoGonçalves",
    "quando": "2026-12-18T04:39:21+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1732148228463504/"
   },
   {
    "titulo": "3 lugares de Canela que só quem é de lá conhece #Canela #GauchoNoMapa #SerraGaucha",
    "quando": "2026-12-18T03:53:10+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 154,
    "link": "https://www.facebook.com/reel/2215979015622002/"
   },
   {
    "titulo": "Bento Gonçalves: 1ª região do vinho com selo de origem #GauchoNoMapa #BentoGonçalves #Vinho",
    "quando": "2026-12-18T03:24:27+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1147721294726994/"
   },
@@ -985,30 +999,16 @@
    "views": 141,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/1133963492808136/"
-  },
-  {
-   "titulo": "Como a soja gaúcha chega ao navio? #GauchoNoMapa #Soja #RioGrandeDoSul",
-   "quando": "2026-12-12T10:15:14+0000",
-   "views": 138,
-   "segundos": 69,
-   "link": "https://www.facebook.com/reel/1516852093697436/"
-  },
-  {
-   "titulo": "Quantos passos levam a soja gaúcha até o navio? #GauchoNoMapa #RioGrandeDoSul",
-   "quando": "2026-12-12T08:57:48+0000",
-   "views": 0,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/1721933579727014/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 26,
-  "fan_count": 26
+  "followers_count": 30,
+  "fan_count": 30
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2033,
-  "media_count": 174
+  "followers_count": 2045,
+  "media_count": 178
  }
 }

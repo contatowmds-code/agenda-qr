@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-19T02:23:53+00:00",
+ "conferido": "2026-12-19T05:28:47+00:00",
  "reels": [
+  {
+   "id": "18120763820024154",
+   "quando": "2026-12-19T04:27:05+0000",
+   "legenda": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
+   "link": "https://www.instagram.com/reel/DhHd3MshQxN/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18161000830458953",
+   "quando": "2026-12-19T03:09:25+0000",
+   "legenda": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #ParanaenseNoMapa #Colombo #Paraná",
+   "link": "https://www.instagram.com/reel/DhHU2Q1Ipkz/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18046451348814640",
    "quando": "2026-12-19T00:37:44+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhHDiorhhD4/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17948997684392081",
@@ -343,48 +361,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18109407650629672",
-   "quando": "2026-12-12T01:55:39+0000",
-   "legenda": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #ParanaenseNoMapa #Cambira #Paraná",
-   "link": "https://www.instagram.com/reel/Dg1K7UGTeAW/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Faz a cidade guairaça",
-    "Missal",
-    "Roncador"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17971903257212985",
-   "quando": "2026-12-12T00:58:43+0000",
-   "legenda": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
-   "link": "https://www.instagram.com/reel/Dg1Ea0PhFf-/",
-   "tipo": "REELS",
-   "curtidas": 85,
-   "comentarios": 6,
-   "comentarios_top": [
-    "Eu sou de uniao",
-    "❤️❤️ união da vitória minha cidade",
-    "Guairaçá",
-    "União da vitória minha cidade",
-    "Carlópolis",
-    "Faz de general carneiro a cidade mais fria do parana"
-   ],
-   "comentarios_lidos": 6,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
+   "quando": "2026-12-19T04:24:57Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/CjWReXiCnnY"
+  },
+  {
+   "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
+   "quando": "2026-12-19T03:10:47Z",
+   "views": 192,
+   "curtidas": 3,
+   "comentarios": 0,
+   "link": "https://youtu.be/gCYUTSLB6RI"
+  },
+  {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
    "quando": "2026-12-19T00:34:51Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3Ci_VMgYYhE"
@@ -448,7 +447,7 @@
   {
    "titulo": "Como o trem desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T15:33:18Z",
-   "views": 113,
+   "views": 114,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
@@ -684,29 +683,27 @@
    "curtidas": 16,
    "comentarios": 0,
    "link": "https://youtu.be/9EYpCCG0z5I"
-  },
-  {
-   "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #Shorts",
-   "quando": "2026-12-12T01:56:58Z",
-   "views": 484,
-   "curtidas": 12,
-   "comentarios": 5,
-   "link": "https://youtu.be/CjJGgqmc-2k"
-  },
-  {
-   "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #Shorts",
-   "quando": "2026-12-12T01:00:18Z",
-   "views": 952,
-   "curtidas": 20,
-   "comentarios": 2,
-   "link": "https://youtu.be/w2HzbEbhidw"
   }
  ],
  "facebook": [
   {
+   "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
+   "quando": "2026-12-19T04:27:11+0000",
+   "views": 2,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/2266575234295699/"
+  },
+  {
+   "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #ParanaenseNoMapa #Colombo #Paraná",
+   "quando": "2026-12-19T03:09:20+0000",
+   "views": 0,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1430078935867015/"
+  },
+  {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #ParanaenseNoMapa #Renault #Paraná",
    "quando": "2026-12-19T00:37:50+0000",
-   "views": 30,
+   "views": 84,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/30194230866873857/"
   },
@@ -968,20 +965,6 @@
    "views": 0,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1648968493937533/"
-  },
-  {
-   "titulo": "Cambira (PR): a cidade com nome de cipó e 1 milhão de aves #ParanaenseNoMapa #Cambira #Paraná",
-   "quando": "2026-12-12T01:55:44+0000",
-   "views": 5,
-   "segundos": 109,
-   "link": "https://www.facebook.com/reel/2306762316537131/"
-  },
-  {
-   "titulo": "União da Vitória (PR): a cidade cortada ao meio por um trem #ParanaenseNoMapa #UniãoDaVitória #Paraná",
-   "quando": "2026-12-12T00:58:49+0000",
-   "views": 2,
-   "segundos": 108,
-   "link": "https://www.facebook.com/reel/1800585744338711/"
   }
  ],
  "pagina": {
@@ -992,6 +975,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 215,
-  "media_count": 131
+  "media_count": 133
  }
 }

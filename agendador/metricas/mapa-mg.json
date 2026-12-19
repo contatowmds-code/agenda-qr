@@ -1,6 +1,34 @@
 {
- "conferido": "2026-12-19T02:23:53+00:00",
+ "conferido": "2026-12-19T05:28:47+00:00",
  "reels": [
+  {
+   "id": "18104978456081379",
+   "quando": "2026-12-19T04:43:28+0000",
+   "legenda": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #MineiroNoMapa #Turismo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhHfwDqhWBH/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18235052533327897",
+   "quando": "2026-12-19T02:54:50+0000",
+   "legenda": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #MineiroNoMapa #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhHTTpEBYws/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
+  {
+   "id": "18647815321002734",
+   "quando": "2026-12-19T02:38:11+0000",
+   "legenda": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhHRXR9hyIh/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17956304607347008",
    "quando": "2026-12-18T19:48:47+0000",
@@ -8,8 +36,7 @@
    "link": "https://www.instagram.com/reel/DhGiiglhRJg/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18125225711070402",
@@ -377,36 +404,33 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18088306583754189",
-   "quando": "2026-12-12T07:23:52+0000",
-   "legenda": "3 coisas que ninguém te conta sobre o queijo minas #MineiroNoMapa #QueijoMinas #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg1wikQNdF2/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "17918138127489186",
-   "quando": "2026-12-12T07:05:39+0000",
-   "legenda": "Como nasce a cachaça de Salinas? #MineiroNoMapa #Cachaça #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg1udP3hdb6/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17932940217186330",
-   "quando": "2026-12-12T05:29:57+0000",
-   "legenda": "Como o café vira cafezinho em Minas? #MineiroNoMapa #CaféMineiro #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg1jg-_gVuW/",
-   "tipo": "REELS",
-   "curtidas": 25,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #Shorts",
+   "quando": "2026-12-19T04:40:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ORcaXRdt32c"
+  },
+  {
+   "titulo": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #Shorts",
+   "quando": "2026-12-19T02:56:30Z",
+   "views": 28,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/628SgEWH90Y"
+  },
+  {
+   "titulo": "Lavras: o ipê floresce dentro da universidade #Shorts",
+   "quando": "2026-12-19T02:35:07Z",
+   "views": 16,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TMnn_41mp2A"
+  },
   {
    "titulo": "Como a Cooxupé leva o café do pé à xícara? #Shorts",
    "quando": "2026-12-18T19:50:18Z",
@@ -418,15 +442,15 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #Shorts",
    "quando": "2026-12-18T18:55:54Z",
-   "views": 54,
-   "curtidas": 3,
+   "views": 64,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/n48T4BHXpj8"
   },
   {
    "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #Shorts",
    "quando": "2026-12-18T17:19:01Z",
-   "views": 18,
+   "views": 23,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Lr937nTB-OU"
@@ -434,7 +458,7 @@
   {
    "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #Shorts",
    "quando": "2026-12-18T16:41:26Z",
-   "views": 49,
+   "views": 60,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/m05K16HJC6g"
@@ -442,7 +466,7 @@
   {
    "titulo": "Tiradentes: a vila que trocou de nome em 1889 #Shorts",
    "quando": "2026-12-18T15:27:26Z",
-   "views": 42,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/CqNKGQB8FJM"
@@ -450,7 +474,7 @@
   {
    "titulo": "Como Aleijadinho esculpiu os Profetas? #Shorts",
    "quando": "2026-12-17T19:05:18Z",
-   "views": 62,
+   "views": 67,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/8li6vuig2Ts"
@@ -458,7 +482,7 @@
   {
    "titulo": "Como nasceram as cavernas do Peruaçu? #Shorts",
    "quando": "2026-12-17T18:40:55Z",
-   "views": 95,
+   "views": 102,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/O2-MjpiciNo"
@@ -466,7 +490,7 @@
   {
    "titulo": "Como nasceu Inhotim, em Brumadinho? #Shorts",
    "quando": "2026-12-17T17:20:08Z",
-   "views": 90,
+   "views": 91,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/i-_NH528YgQ"
@@ -474,7 +498,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 169,
+   "views": 176,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -482,7 +506,7 @@
   {
    "titulo": "De onde vem o feijão tropeiro? #Shorts",
    "quando": "2026-12-17T15:23:44Z",
-   "views": 196,
+   "views": 206,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/u0BC3g4wP4U"
@@ -490,7 +514,7 @@
   {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #Shorts",
    "quando": "2026-12-17T13:09:07Z",
-   "views": 226,
+   "views": 235,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/oUI2AEXNMQk"
@@ -498,7 +522,7 @@
   {
    "titulo": "Como a árvore vira móvel em Ubá? #Shorts",
    "quando": "2026-12-13T20:33:18Z",
-   "views": 15,
+   "views": 20,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/R8MoN3jtA6Q"
@@ -506,7 +530,7 @@
   {
    "titulo": "Como nasce a cerâmica do Jequitinhonha? #Shorts",
    "quando": "2026-12-13T18:50:38Z",
-   "views": 11,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Nr-91ywd4H4"
@@ -514,7 +538,7 @@
   {
    "titulo": "Como a Maria Fumaça de Minas anda? #Shorts",
    "quando": "2026-12-13T16:42:22Z",
-   "views": 1013,
+   "views": 1017,
    "curtidas": 19,
    "comentarios": 3,
    "link": "https://youtu.be/GrNJC5LrlQs"
@@ -522,7 +546,7 @@
   {
    "titulo": "Como nasce o pão de queijo mineiro? #Shorts",
    "quando": "2026-12-13T15:17:20Z",
-   "views": 897,
+   "views": 902,
    "curtidas": 26,
    "comentarios": 1,
    "link": "https://youtu.be/Re6_a6QeScY"
@@ -530,7 +554,7 @@
   {
    "titulo": "4 mitos da fábrica da Fiat em Betim #Shorts",
    "quando": "2026-12-13T13:11:49Z",
-   "views": 946,
+   "views": 950,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/N6kNrfnfUMM"
@@ -538,7 +562,7 @@
   {
    "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #Shorts",
    "quando": "2026-12-13T11:27:28Z",
-   "views": 872,
+   "views": 876,
    "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/DUG7Vs5qDyI"
@@ -546,7 +570,7 @@
   {
    "titulo": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #Shorts",
    "quando": "2026-12-13T09:57:08Z",
-   "views": 897,
+   "views": 901,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/nP1Z7RqLpWg"
@@ -554,7 +578,7 @@
   {
    "titulo": "Cemig: 5 passos da barragem à sua tomada #Shorts",
    "quando": "2026-12-13T09:00:49Z",
-   "views": 154,
+   "views": 156,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/tiQlH8Es98s"
@@ -562,7 +586,7 @@
   {
    "titulo": "4 mitos sobre a luz da Cemig #Shorts",
    "quando": "2026-12-13T08:56:07Z",
-   "views": 204,
+   "views": 209,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/AowBVWEi3kA"
@@ -570,7 +594,7 @@
   {
    "titulo": "Como a Cemig leva luz até você? #Shorts",
    "quando": "2026-12-13T08:51:41Z",
-   "views": 213,
+   "views": 215,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/wfnZyROWutc"
@@ -578,7 +602,7 @@
   {
    "titulo": "Como nasce a panela de pedra-sabão? #Shorts",
    "quando": "2026-12-13T08:42:32Z",
-   "views": 978,
+   "views": 980,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/FyrpyVl3Ep0"
@@ -586,7 +610,7 @@
   {
    "titulo": "Diamantina: 5 mitos sobre o trabalho da cidade #Shorts",
    "quando": "2026-12-13T08:28:32Z",
-   "views": 356,
+   "views": 359,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/at4w2vXHN38"
@@ -594,7 +618,7 @@
   {
    "titulo": "Mito ou verdade? 4 mitos sobre o ferro de Minas #Shorts",
    "quando": "2026-12-12T22:17:58Z",
-   "views": 12,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZwXUuaa0nes"
@@ -602,7 +626,7 @@
   {
    "titulo": "Diamantina nasceu do garimpo de diamante e virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-12T18:32:29Z",
-   "views": 19,
+   "views": 24,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/ql4JOQXC8hk"
@@ -610,7 +634,7 @@
   {
    "titulo": "Antes da fama: o que a Emilly Vick fazia em Lagoa Santa #Shorts",
    "quando": "2026-12-12T17:02:55Z",
-   "views": 21,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Y__ChnPhWQo"
@@ -618,7 +642,7 @@
   {
    "titulo": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #Shorts",
    "quando": "2026-12-12T15:15:13Z",
-   "views": 35,
+   "views": 38,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qlMan-lm4_w"
@@ -626,7 +650,7 @@
   {
    "titulo": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #Shorts",
    "quando": "2026-12-12T13:08:12Z",
-   "views": 28,
+   "views": 30,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/SQYru7uOGyY"
@@ -634,7 +658,7 @@
   {
    "titulo": "5 passos da pedra ao aço na Usiminas #Shorts",
    "quando": "2026-12-12T11:38:14Z",
-   "views": 22,
+   "views": 27,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/aTk5wi7eSs8"
@@ -642,7 +666,7 @@
   {
    "titulo": "5 mitos do aço da Usiminas #Shorts",
    "quando": "2026-12-12T10:04:19Z",
-   "views": 26,
+   "views": 33,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/cgAC2XAz9H8"
@@ -650,7 +674,7 @@
   {
    "titulo": "Como o ouro virou Ouro Preto? #Shorts",
    "quando": "2026-12-12T09:57:04Z",
-   "views": 34,
+   "views": 39,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/S6iWOCEWNhY"
@@ -658,7 +682,7 @@
   {
    "titulo": "Como a Usiminas faz aço? #Shorts",
    "quando": "2026-12-12T09:52:40Z",
-   "views": 15,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/AqvigULTRFs"
@@ -666,7 +690,7 @@
   {
    "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #Shorts",
    "quando": "2026-12-12T09:48:26Z",
-   "views": 20,
+   "views": 24,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/KO58JIaO3Ms"
@@ -674,7 +698,7 @@
   {
    "titulo": "De onde vem o aço? A rota do minério de ferro em Minas #Shorts",
    "quando": "2026-12-12T09:45:32Z",
-   "views": 27,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yBSgz0cakas"
@@ -682,7 +706,7 @@
   {
    "titulo": "Como a chuva vira o rio São Francisco? #Shorts",
    "quando": "2026-12-12T09:05:15Z",
-   "views": 1357,
+   "views": 1360,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/_tjpSrgXgOQ"
@@ -702,58 +726,55 @@
    "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/Zs0xZdcI77Y"
-  },
-  {
-   "titulo": "5 mitos do queijo minas artesanal que você ainda acredita #Shorts",
-   "quando": "2026-12-12T08:11:21Z",
-   "views": 102,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/d_MA3gRYUos"
-  },
-  {
-   "titulo": "Como o café vira cafezinho em Minas? #Shorts",
-   "quando": "2026-12-12T05:28:05Z",
-   "views": 1064,
-   "curtidas": 29,
-   "comentarios": 0,
-   "link": "https://youtu.be/BkThUr-XjpI"
-  },
-  {
-   "titulo": "Queijo minas artesanal: o segredo do pingo que dá o sabor #Shorts",
-   "quando": "2026-12-12T05:24:51Z",
-   "views": 131,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/FL9zDSQEX70"
   }
  ],
  "facebook": [
   {
+   "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #MineiroNoMapa #Turismo #MinasGerais",
+   "quando": "2026-12-19T04:43:36+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1038326265341026/"
+  },
+  {
+   "titulo": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #MineiroNoMapa #MinasGerais",
+   "quando": "2026-12-19T02:54:55+0000",
+   "views": 0,
+   "segundos": 95,
+   "link": "https://www.facebook.com/reel/1509319847796444/"
+  },
+  {
+   "titulo": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
+   "quando": "2026-12-19T02:38:18+0000",
+   "views": 139,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/1435834561694195/"
+  },
+  {
    "titulo": "Como a Cooxupé leva o café do pé à xícara? #MineiroNoMapa #Café #Guaxupé",
    "quando": "2026-12-18T19:48:55+0000",
-   "views": 204,
+   "views": 205,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1495389482542178/"
   },
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
    "quando": "2026-12-18T18:58:23+0000",
-   "views": 88,
+   "views": 134,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2282556015622967/"
   },
   {
    "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #MineiroNoMapa #Serro #Queijo",
    "quando": "2026-12-18T17:16:47+0000",
-   "views": 127,
+   "views": 136,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2271596587034307/"
   },
   {
    "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #MineiroNoMapa #Fiat #Betim",
    "quando": "2026-12-18T16:39:09+0000",
-   "views": 90,
+   "views": 97,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2230298467888998/"
   },
@@ -802,7 +823,7 @@
   {
    "titulo": "Como nasceu a Pampulha de Niemeyer? #MineiroNoMapa #Pampulha #BeloHorizonte",
    "quando": "2026-12-17T13:11:01+0000",
-   "views": 225,
+   "views": 226,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1632811198157499/"
   },
@@ -987,37 +1008,16 @@
    "views": 98,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/4496484100566834/"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta sobre o queijo minas #MineiroNoMapa #QueijoMinas #MinasGerais",
-   "quando": "2026-12-12T07:23:57+0000",
-   "views": 1,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/4702846299999083/"
-  },
-  {
-   "titulo": "Como nasce a cachaça de Salinas? #MineiroNoMapa #Cachaça #MinasGerais",
-   "quando": "2026-12-12T07:05:43+0000",
-   "views": 1,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/1734078018318824/"
-  },
-  {
-   "titulo": "Como o café vira cafezinho em Minas? #MineiroNoMapa #CaféMineiro #MinasGerais",
-   "quando": "2026-12-12T05:30:01+0000",
-   "views": 1,
-   "segundos": 67,
-   "link": "https://www.facebook.com/reel/1923652925740209/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 27,
-  "fan_count": 27
+  "followers_count": 28,
+  "fan_count": 28
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3095,
-  "media_count": 128
+  "followers_count": 3097,
+  "media_count": 131
  }
 }

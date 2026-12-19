@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-19T02:23:53+00:00",
+ "conferido": "2026-12-19T05:28:47+00:00",
  "reels": [
+  {
+   "id": "18153495256486140",
+   "quando": "2026-12-19T05:23:42+0000",
+   "legenda": "Foz do Iguaçu: onde 3 países se olham de frente #BrasilNoMapa #Turismo #Brasil",
+   "link": "https://www.instagram.com/reel/DhHkVZMBP1-/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18389373943242253",
+   "quando": "2026-12-19T03:04:42+0000",
+   "legenda": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
+   "link": "https://www.instagram.com/reel/DhHUbwKyAKJ/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18001259976021131",
    "quando": "2026-12-19T02:14:04+0000",
    "legenda": "Gramado parece um vilarejo da Europa, mas fica no Brasil #BrasilNoMapa #Gramado #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhHOo-sNsm9/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "17920100640507797",
@@ -369,36 +387,29 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18130948154515409",
-   "quando": "2026-12-11T13:14:54+0000",
-   "legenda": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #BrasilNoMapa #VitóriaDoJari #Amapá",
-   "link": "https://www.instagram.com/reel/Dgzz1gnT62U/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz parauapebas mano"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17936061087163732",
-   "quando": "2026-12-11T10:09:30+0000",
-   "legenda": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #BrasilNoMapa #Pirenópolis #Goiás",
-   "link": "https://www.instagram.com/reel/DgzeqNWANmz/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Foz do Iguaçu: onde 3 países se olham de frente #Shorts",
+   "quando": "2026-12-19T05:22:42Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/OgmJqJOjzrg"
+  },
+  {
+   "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #Shorts",
+   "quando": "2026-12-19T03:06:00Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/LGuVoE0N_MA"
+  },
+  {
    "titulo": "Gramado parece um vilarejo da Europa, mas fica no Brasil #Shorts",
    "quando": "2026-12-19T02:11:55Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/9_KA-3bkHpI"
@@ -406,7 +417,7 @@
   {
    "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #Shorts",
    "quando": "2026-12-18T22:17:28Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mB5UN7mfB14"
@@ -414,7 +425,7 @@
   {
    "titulo": "Como Fernando de Noronha nasceu do fundo do mar? #Shorts",
    "quando": "2026-12-17T19:58:40Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TreN-X2EZs0"
@@ -422,7 +433,7 @@
   {
    "titulo": "Como a Ponte Rio-Niterói foi construída? #Shorts",
    "quando": "2026-12-17T19:51:31Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_SM_gze1sHU"
@@ -430,7 +441,7 @@
   {
    "titulo": "Como nasce o rio Amazonas? O Encontro das Águas #Shorts",
    "quando": "2026-12-17T19:10:55Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4013dgIAXvI"
@@ -698,25 +709,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2Ls6j1bO68k"
-  },
-  {
-   "titulo": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #Shorts",
-   "quando": "2026-12-11T13:11:44Z",
-   "views": 17,
-   "curtidas": 1,
-   "comentarios": 2,
-   "link": "https://youtu.be/9baWGzLmHcs"
-  },
-  {
-   "titulo": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #Shorts",
-   "quando": "2026-12-11T10:06:58Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/qwjrpc9Chc8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
+   "quando": "2026-12-19T03:16:23+0000",
+   "views": 65,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1206041719046537/"
+  },
+  {
+   "titulo": "Gramado parece um vilarejo da Europa, mas fica no Brasil #BrasilNoMapa #Gramado #RioGrandeDoSul",
+   "quando": "2026-12-19T02:25:10+0000",
+   "views": 66,
+   "segundos": 73,
+   "link": "https://www.facebook.com/reel/1154191427417764/"
+  },
   {
    "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
    "quando": "2026-12-18T22:18:01+0000",
@@ -982,20 +991,6 @@
    "views": 0,
    "segundos": 144,
    "link": "https://www.facebook.com/reel/2241219916802558/"
-  },
-  {
-   "titulo": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #BrasilNoMapa #SantiagoDoSul #SantaCatar",
-   "quando": "2026-12-11T02:16:18+0000",
-   "views": 43,
-   "segundos": 142,
-   "link": "https://www.facebook.com/reel/1202372008886594/"
-  },
-  {
-   "titulo": "Paracuru (CE): a cidade do lagarto do mar, das dunas e do vento #BrasilNoMapa #Paracuru #Ceará",
-   "quando": "2026-12-11T01:37:17+0000",
-   "views": 0,
-   "segundos": 147,
-   "link": "https://www.facebook.com/reel/1218690867389512/"
   }
  ],
  "pagina": {
@@ -1006,6 +1001,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 101,
-  "media_count": 107
+  "media_count": 109
  }
 }
