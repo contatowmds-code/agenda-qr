@@ -1344,7 +1344,10 @@
   "sha256": "2bc91d636f951f291008376be45da516eb3b0dfc49b3eff33a8a416be0fd4fbe",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-capitolio.mp4",
   "gh_asset": 906889038,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "Q8peq2J8ggI"
+  }
  },
  {
   "id": "mapa-rs construtor-passo-fundo Passo Fundo: a única Capital ",
