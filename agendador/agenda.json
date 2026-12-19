@@ -1158,7 +1158,10 @@
   "drive_id": "1vOYi0K_UiLUAscAYweEkMNXrcTKoY1LG",
   "tamanho": 79597842,
   "ia": true,
-  "sha256": "dcf84cf4efe412e88af31ff8bcdf11f2cf87bb1f6cb13d1747b773ac16498634"
+  "sha256": "dcf84cf4efe412e88af31ff8bcdf11f2cf87bb1f6cb13d1747b773ac16498634",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-bonito.mp4",
+  "gh_asset": 905167269,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp construtor-campos-do-jordao Campos do Jordão: a cida",
