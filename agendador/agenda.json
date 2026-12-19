@@ -1343,6 +1343,9 @@
   "sha256": "7ee45d9c201dd4da020fa772c3b6facf5f84223339572c7f5cdff576f83c07af",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-atibaia.mp4",
   "gh_asset": 906814041,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 19/12 14:48 (limite de envios do canal)"
+  }
  }
 ]
