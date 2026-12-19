@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T18:57:02+00:00",
+ "conferido": "2026-12-19T22:00:50+00:00",
  "reels": [
+  {
+   "id": "17921598507520190",
+   "quando": "2026-12-19T19:54:14+0000",
+   "legenda": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DhJH9aWA2G5/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18119491388150574",
    "quando": "2026-12-19T17:21:50+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhI2hE4osWJ/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18654615808051174",
@@ -71,7 +80,7 @@
    "legenda": "Cambará do Sul: o abismo de 700 m que ninguém esquece #gauchonomapa #riograndedosul #cambaradosul",
    "link": "https://www.instagram.com/reel/DhHPF1_BYpg/",
    "tipo": "REELS",
-   "curtidas": 27,
+   "curtidas": 28,
    "comentarios": 0
   },
   {
@@ -80,7 +89,7 @@
    "legenda": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "link": "https://www.instagram.com/reel/DhHI1XLuQ71/",
    "tipo": "REELS",
-   "curtidas": 28,
+   "curtidas": 30,
    "comentarios": 0
   },
   {
@@ -220,7 +229,7 @@
    "legenda": "Como o balão de ar quente sobe? Voo em Torres, RS #GauchoNoMapa #Torres #Balão",
    "link": "https://www.instagram.com/reel/DhDtGsIBXLH/",
    "tipo": "REELS",
-   "curtidas": 17,
+   "curtidas": 18,
    "comentarios": 0
   },
   {
@@ -386,30 +395,29 @@
    "tipo": "REELS",
    "curtidas": 40,
    "comentarios": 0
-  },
-  {
-   "id": "18138353332750437",
-   "quando": "2026-12-12T12:51:35+0000",
-   "legenda": "Como uma oficina de Caxias do Sul chegou a 140 países #GauchoNoMapa #Marcopolo",
-   "link": "https://www.instagram.com/reel/Dg2WBw1upfO/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #Shorts",
+   "quando": "2026-12-19T19:52:04Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/NeRaI6NwG1A"
+  },
+  {
    "titulo": "Passo Fundo: a única Capital Nacional da Literatura #Shorts",
    "quando": "2026-12-19T17:19:43Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 136,
+   "curtidas": 4,
+   "comentarios": 1,
    "link": "https://youtu.be/c1cvcZTKKMM"
   },
   {
    "titulo": "Jaguarão: a cidade de fronteira com 800 imóveis históricos #Shorts",
    "quando": "2026-12-19T14:33:56Z",
-   "views": 21,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/CylRR8AB5y4"
@@ -417,7 +425,7 @@
   {
    "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #Shorts",
    "quando": "2026-12-19T12:37:49Z",
-   "views": 21,
+   "views": 28,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/FtKAtrZdgdM"
@@ -425,7 +433,7 @@
   {
    "titulo": "Torres: torres de pedra nascem direto do mar #Shorts",
    "quando": "2026-12-19T10:44:16Z",
-   "views": 105,
+   "views": 113,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/EQaLRNUcyNk"
@@ -433,7 +441,7 @@
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 1078,
+   "views": 1105,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
@@ -441,16 +449,16 @@
   {
    "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #Shorts",
    "quando": "2026-12-19T04:46:58Z",
-   "views": 243,
-   "curtidas": 4,
+   "views": 249,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/MLTt-OyyuY0"
   },
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #Shorts",
    "quando": "2026-12-19T02:59:26Z",
-   "views": 159,
-   "curtidas": 1,
+   "views": 190,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/WYyvGJjxgq8"
   },
@@ -465,9 +473,9 @@
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #Shorts",
    "quando": "2026-12-19T01:24:43Z",
-   "views": 219,
-   "curtidas": 6,
-   "comentarios": 1,
+   "views": 223,
+   "curtidas": 7,
+   "comentarios": 2,
    "link": "https://youtu.be/jJLYlD_OWVw"
   },
   {
@@ -569,7 +577,7 @@
   {
    "titulo": "Como o balão de ar quente sobe? Voo em Torres, RS #Shorts",
    "quando": "2026-12-17T17:25:43Z",
-   "views": 103,
+   "views": 104,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/izHXbHvieDg"
@@ -593,7 +601,7 @@
   {
    "titulo": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #Shorts",
    "quando": "2026-12-15T03:49:22Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JqKAmUFseu4"
@@ -649,7 +657,7 @@
   {
    "titulo": "Como a Randon faz uma carreta? Do motor ao freio #Shorts",
    "quando": "2026-12-13T09:02:01Z",
-   "views": 550,
+   "views": 551,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/UXGdSWkaHiQ"
@@ -665,7 +673,7 @@
   {
    "titulo": "Os 5 passos da Randon: da oficina ao mundo #Shorts",
    "quando": "2026-12-13T08:35:20Z",
-   "views": 133,
+   "views": 134,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/AWFO15CkBU0"
@@ -673,7 +681,7 @@
   {
    "titulo": "4 mitos sobre a Randon: o que é verdade? #Shorts",
    "quando": "2026-12-13T08:32:31Z",
-   "views": 78,
+   "views": 79,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XNEJXn_xEM8"
@@ -697,7 +705,7 @@
   {
    "titulo": "Como o vento vira luz no litoral gaúcho? #Shorts",
    "quando": "2026-12-12T12:54:08Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DHPB_nfvBLI"
@@ -709,28 +717,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3igz5C0vwPU"
-  },
-  {
-   "titulo": "5 mitos sobre a Marcopolo, de Caxias do Sul #Shorts",
-   "quando": "2026-12-12T12:44:52Z",
-   "views": 7,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/EYxOMhlbWLQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "quando": "2026-12-19T19:54:22+0000",
+   "views": 5,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/2189010178672297/"
+  },
+  {
    "titulo": "Passo Fundo: a única Capital Nacional da Literatura #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T17:21:55+0000",
-   "views": 14,
+   "views": 198,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1478576730474365/"
   },
   {
    "titulo": "Jaguarão: a cidade de fronteira com 800 imóveis históricos #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T14:36:24+0000",
-   "views": 177,
+   "views": 184,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1231396359422049/"
   },
@@ -744,14 +751,14 @@
   {
    "titulo": "Torres: torres de pedra nascem direto do mar #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T10:46:34+0000",
-   "views": 123,
+   "views": 132,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1046015834527607/"
   },
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T08:40:48+0000",
-   "views": 246,
+   "views": 248,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1187847330364010/"
   },
@@ -786,7 +793,7 @@
   {
    "titulo": "Mata RS: a cidade onde a floresta virou pedra #GauchoNoMapa #Mata #RioGrandeDoSul",
    "quando": "2026-12-19T01:18:58+0000",
-   "views": 211,
+   "views": 213,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1064393693348601/"
   },
@@ -884,7 +891,7 @@
   {
    "titulo": "Como o carvão de Candiota vira luz? #GauchoNoMapa #Candiota #RioGrandeDoSul",
    "quando": "2026-12-17T13:15:18+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/2276489646246632/"
   },
@@ -992,13 +999,6 @@
    "views": 1,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1760187649010238/"
-  },
-  {
-   "titulo": "Como uma oficina de Caxias do Sul chegou a 140 países #GauchoNoMapa #Marcopolo",
-   "quando": "2026-12-12T12:51:42+0000",
-   "views": 0,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1638641227382787/"
   }
  ],
  "pagina": {
@@ -1008,7 +1008,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2068,
-  "media_count": 188
+  "followers_count": 2071,
+  "media_count": 190
  }
 }

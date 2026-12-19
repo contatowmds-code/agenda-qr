@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T18:57:02+00:00",
+ "conferido": "2026-12-19T22:00:50+00:00",
  "reels": [
+  {
+   "id": "17959825038282593",
+   "quando": "2026-12-19T20:13:58+0000",
+   "legenda": "Tibagi: onde fica o mais longo cânion do Brasil #ParanaenseNoMapa #Turismo #Paraná",
+   "link": "https://www.instagram.com/reel/DhJKLY_hgKu/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18111820556207938",
    "quando": "2026-12-19T16:43:24+0000",
    "legenda": "Lapa: a cidade que resistiu 26 dias a um cerco #ParanaenseNoMapa #Turismo #Paraná",
    "link": "https://www.instagram.com/reel/DhIyFFeyBlR/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "17880647790585072",
@@ -44,7 +53,7 @@
    "legenda": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "link": "https://www.instagram.com/reel/DhHd3MshQxN/",
    "tipo": "REELS",
-   "curtidas": 28,
+   "curtidas": 29,
    "comentarios": 0
   },
   {
@@ -352,22 +361,21 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18124464868767974",
-   "quando": "2026-12-12T08:40:38+0000",
-   "legenda": "Itaipu gasta água? 8 mitos e verdades sobre a usina #ParanaenseNoMapa #Itaipu #Paraná",
-   "link": "https://www.instagram.com/reel/Dg15Tm7hy_T/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
+   "quando": "2026-12-19T20:11:24Z",
+   "views": 340,
+   "curtidas": 10,
+   "comentarios": 0,
+   "link": "https://youtu.be/qQoutGpxbHQ"
+  },
+  {
    "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #Shorts",
    "quando": "2026-12-19T16:40:48Z",
-   "views": 0,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3uSojWppavg"
@@ -375,7 +383,7 @@
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 4,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
@@ -383,7 +391,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -391,7 +399,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 717,
+   "views": 743,
    "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -399,7 +407,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 108,
+   "views": 132,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
@@ -407,7 +415,7 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 446,
+   "views": 474,
    "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -423,7 +431,7 @@
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 9,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -431,7 +439,7 @@
   {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #Shorts",
    "quando": "2026-12-18T16:36:15Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g1Q8VLxdsco"
@@ -495,7 +503,7 @@
   {
    "titulo": "Como o café do Paraná vira a sua xícara? #Shorts",
    "quando": "2026-12-13T16:59:40Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_xVwJSGSSZs"
@@ -675,17 +683,16 @@
    "curtidas": 30,
    "comentarios": 0,
    "link": "https://youtu.be/ajHjrW8E2xQ"
-  },
-  {
-   "titulo": "Itaipu gasta água? 8 mitos e verdades sobre a usina #Shorts",
-   "quando": "2026-12-12T08:41:52Z",
-   "views": 139,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/3ngqaiBt0u0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #ParanaenseNoMapa #Turismo #Paraná",
+   "quando": "2026-12-19T20:14:05+0000",
+   "views": 0,
+   "segundos": 93,
+   "link": "https://www.facebook.com/reel/1968793091198243/"
+  },
   {
    "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T16:43:31+0000",
@@ -766,7 +773,7 @@
   {
    "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #ParanaenseNoMapa #IlhaDoMel #Paraná",
    "quando": "2026-12-17T18:23:53+0000",
-   "views": 49,
+   "views": 50,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/2347408086109350/"
   },
@@ -958,23 +965,16 @@
    "views": 153,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1741091547581724/"
-  },
-  {
-   "titulo": "Itaipu gasta água? 8 mitos e verdades sobre a usina #ParanaenseNoMapa #Itaipu #Paraná",
-   "quando": "2026-12-12T08:40:46+0000",
-   "views": 0,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/2180637235875503/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 26,
-  "fan_count": 26
+  "followers_count": 27,
+  "fan_count": 27
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 217,
-  "media_count": 137
+  "followers_count": 219,
+  "media_count": 138
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T18:57:02+00:00",
+ "conferido": "2026-12-19T22:00:50+00:00",
  "reels": [
+  {
+   "id": "18030220013944587",
+   "quando": "2026-12-19T19:05:30+0000",
+   "legenda": "Sorocaba: onde ficava a maior feira de mulas do Império #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhJCWo0BFYS/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17912726559599998",
    "quando": "2026-12-19T17:09:58+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhI1KJZpr8C/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18120858134097565",
@@ -357,38 +366,53 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17879694009587572",
-   "quando": "2026-12-12T11:08:52+0000",
-   "legenda": "Bastidores da Faber-Castell: da ripa ao lápis #PaulistaNoMapa #Lápis #SãoCarlos",
-   "link": "https://www.instagram.com/reel/Dg2KRJchpTs/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
+   "quando": "2026-12-19T19:03:35Z",
+   "views": 46,
+   "curtidas": 4,
+   "comentarios": 0,
+   "link": "https://youtu.be/4AQeqbCp610"
+  },
+  {
+   "titulo": "Atibaia: a Capital Nacional do Morango #Shorts",
+   "quando": "2026-12-19T18:59:47Z",
+   "views": 51,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/hziFz1qE8T8"
+  },
+  {
+   "titulo": "Ribeirão Preto: a Capital Brasileira do Agronegócio #Shorts",
+   "quando": "2026-12-19T18:58:38Z",
+   "views": 28,
+   "curtidas": 3,
+   "comentarios": 0,
+   "link": "https://youtu.be/ryGr8mmDFmY"
+  },
+  {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 56,
-   "curtidas": 2,
+   "views": 116,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
   },
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 111,
-   "curtidas": 3,
+   "views": 153,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
   },
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 87,
+   "views": 107,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
@@ -396,15 +420,15 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 82,
-   "curtidas": 1,
+   "views": 99,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
   },
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 51,
+   "views": 62,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -412,23 +436,23 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 413,
-   "curtidas": 13,
+   "views": 440,
+   "curtidas": 15,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
   },
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 505,
-   "curtidas": 20,
+   "views": 510,
+   "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
   },
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
    "quando": "2026-12-18T19:54:42Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KOc2MlpIIEQ"
@@ -436,15 +460,15 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 256,
-   "curtidas": 9,
+   "views": 275,
+   "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
   },
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 856,
+   "views": 857,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -452,23 +476,23 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 353,
-   "curtidas": 5,
+   "views": 359,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
   },
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 238,
-   "curtidas": 3,
+   "views": 241,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
   },
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 560,
+   "views": 563,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -476,7 +500,7 @@
   {
    "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
    "quando": "2026-12-17T18:46:21Z",
-   "views": 266,
+   "views": 269,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/eew-rx_IF_U"
@@ -484,7 +508,7 @@
   {
    "titulo": "Como o Butantan faz soro contra cobra? #Shorts",
    "quando": "2026-12-17T18:05:17Z",
-   "views": 509,
+   "views": 549,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/OMTdKuKJrsY"
@@ -500,7 +524,7 @@
   {
    "titulo": "Como a Embraer faz um avião em São José dos Campos? #Shorts",
    "quando": "2026-12-17T17:06:15Z",
-   "views": 245,
+   "views": 247,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9Oo-hhZHTdo"
@@ -516,7 +540,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 576,
+   "views": 585,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -524,7 +548,7 @@
   {
    "titulo": "Ubatuba não é só praia: mais de 80% é parque! #Shorts",
    "quando": "2026-12-14T19:16:32Z",
-   "views": 385,
+   "views": 386,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/W5PjrD8HPGc"
@@ -664,37 +688,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eQPmP03vORU"
-  },
-  {
-   "titulo": "Como a laranja vira suco? #Shorts",
-   "quando": "2026-12-13T08:38:56Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/qLTYszrGL1w"
-  },
-  {
-   "titulo": "Como a Cacau Show faz chocolate em Itapevi? #Shorts",
-   "quando": "2026-12-13T08:38:42Z",
-   "views": 327,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/10KB3Gvm5Xs"
-  },
-  {
-   "titulo": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #Shorts",
-   "quando": "2026-12-13T08:30:57Z",
-   "views": 407,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/flHuaQ6VbKI"
   }
  ],
  "facebook": [
   {
+   "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-19T19:27:26+0000",
+   "views": 219,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/2266955634246692/"
+  },
+  {
    "titulo": "Atibaia: a Capital Nacional do Morango #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T17:18:16+0000",
-   "views": 49,
+   "views": 213,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/40698021319846510/"
   },
@@ -708,7 +715,7 @@
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T12:52:29+0000",
-   "views": 0,
+   "views": 3,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1169221185724354/"
   },
@@ -729,7 +736,7 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T07:15:11+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1150671371103829/"
   },
@@ -792,7 +799,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #PaulistaNoMapa #CamposDoJordão #Turismo #Frio",
    "quando": "2026-12-18T10:56:17+0000",
-   "views": 207,
+   "views": 208,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/2066308777338510/"
   },
@@ -869,7 +876,7 @@
   {
    "titulo": "Como a Citrosuco faz suco de laranja em Matão? #PaulistaNoMapa #Citrosuco #Laranja",
    "quando": "2026-12-13T11:58:20+0000",
-   "views": 6,
+   "views": 7,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4747452688857298/"
   },
@@ -963,23 +970,16 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1211245501335709/"
-  },
-  {
-   "titulo": "Como a laranja vira suco? #PaulistaNoMapa #Laranja #SãoPaulo",
-   "quando": "2026-12-12T12:14:18+0000",
-   "views": 0,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/1166248122935759/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 30,
-  "fan_count": 30
+  "followers_count": 31,
+  "fan_count": 31
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 195,
-  "media_count": 134
+  "media_count": 135
  }
 }

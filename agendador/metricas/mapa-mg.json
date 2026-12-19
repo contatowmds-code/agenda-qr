@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T18:57:02+00:00",
+ "conferido": "2026-12-19T22:00:50+00:00",
  "reels": [
+  {
+   "id": "18139052197740298",
+   "quando": "2026-12-19T19:41:48+0000",
+   "legenda": "Cataguases: a cidade mineira da arquitetura moderna #MineiroNoMapa #Turismo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhJGiYph5Fq/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18188500732426068",
    "quando": "2026-12-19T17:14:27+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhI1q93o4gs/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17946296403390844",
@@ -35,7 +44,7 @@
    "legenda": "Carrancas: só 4.049 moradores e a terra das cachoeiras #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhIE67-hvfX/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -395,22 +404,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18128969716787409",
-   "quando": "2026-12-12T09:54:37+0000",
-   "legenda": "Como a Usiminas faz aço? #MineiroNoMapa #Usiminas #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg2BxgbBY7e/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Cataguases: a cidade mineira da arquitetura moderna #Shorts",
+   "quando": "2026-12-19T19:39:26Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/hdQYsYL6OyU"
+  },
+  {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
    "quando": "2026-12-19T17:11:38Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Q8peq2J8ggI"
@@ -426,7 +434,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
    "quando": "2026-12-19T11:48:53Z",
-   "views": 5,
+   "views": 10,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/TgRl9z68KtA"
@@ -442,7 +450,7 @@
   {
    "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-19T04:40:55Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ORcaXRdt32c"
@@ -450,7 +458,7 @@
   {
    "titulo": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #Shorts",
    "quando": "2026-12-19T02:56:30Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/628SgEWH90Y"
@@ -466,7 +474,7 @@
   {
    "titulo": "Como a Cooxupé leva o café do pé à xícara? #Shorts",
    "quando": "2026-12-18T19:50:18Z",
-   "views": 27,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fdxTQQ9yB7g"
@@ -474,7 +482,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #Shorts",
    "quando": "2026-12-18T18:55:54Z",
-   "views": 85,
+   "views": 86,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/n48T4BHXpj8"
@@ -498,7 +506,7 @@
   {
    "titulo": "Tiradentes: a vila que trocou de nome em 1889 #Shorts",
    "quando": "2026-12-18T15:27:26Z",
-   "views": 56,
+   "views": 57,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/CqNKGQB8FJM"
@@ -586,7 +594,7 @@
   {
    "titulo": "4 mitos da fábrica da Fiat em Betim #Shorts",
    "quando": "2026-12-13T13:11:49Z",
-   "views": 950,
+   "views": 949,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/N6kNrfnfUMM"
@@ -626,7 +634,7 @@
   {
    "titulo": "Como a Cemig leva luz até você? #Shorts",
    "quando": "2026-12-13T08:51:41Z",
-   "views": 219,
+   "views": 221,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/wfnZyROWutc"
@@ -674,7 +682,7 @@
   {
    "titulo": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #Shorts",
    "quando": "2026-12-12T15:15:13Z",
-   "views": 38,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qlMan-lm4_w"
@@ -682,7 +690,7 @@
   {
    "titulo": "Lagoa Santa: 3 mitos sobre a youtuber Emilly Vick #Shorts",
    "quando": "2026-12-12T13:08:12Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/SQYru7uOGyY"
@@ -718,21 +726,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/AqvigULTRFs"
-  },
-  {
-   "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #Shorts",
-   "quando": "2026-12-12T09:48:26Z",
-   "views": 24,
-   "curtidas": 2,
-   "comentarios": 2,
-   "link": "https://youtu.be/KO58JIaO3Ms"
   }
  ],
  "facebook": [
   {
+   "titulo": "Cataguases: a cidade mineira da arquitetura moderna #MineiroNoMapa #Turismo #MinasGerais",
+   "quando": "2026-12-19T19:41:55+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/1611379227427843/"
+  },
+  {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-19T17:14:34+0000",
-   "views": 8,
+   "views": 42,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1819309609370861/"
   },
@@ -746,7 +753,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-19T11:51:00+0000",
-   "views": 179,
+   "views": 196,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1180927834346763/"
   },
@@ -1001,13 +1008,6 @@
    "views": 89,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1063116523469054/"
-  },
-  {
-   "titulo": "Como a Usiminas faz aço? #MineiroNoMapa #Usiminas #MinasGerais",
-   "quando": "2026-12-12T09:54:45+0000",
-   "views": 22,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1702495531602741/"
   }
  ],
  "pagina": {
@@ -1017,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3105,
-  "media_count": 135
+  "followers_count": 3110,
+  "media_count": 136
  }
 }
