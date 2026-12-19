@@ -1391,7 +1391,10 @@
   "sha256": "a6137435f73b86fee40f72ca5eee1068e2bc67476dc1a68a01514386bc5d97c8",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-itajuba.mp4",
   "gh_asset": 906352416,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "5SxQPJ7lEJA"
+  }
  },
  {
   "id": "mapa-sp construtor-ribeirao-preto Ribeirão Preto: a Capital ",
