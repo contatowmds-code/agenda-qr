@@ -1260,7 +1260,10 @@
   "drive_id": "1mZ-sycKDXK9hXEIEFT3B6eplk_eYLg57",
   "tamanho": 80286065,
   "ia": true,
-  "sha256": "c6053d431ffdde22a013903b534c7792d3dac6ec999ea4bb560a081de41aa33a"
+  "sha256": "c6053d431ffdde22a013903b534c7792d3dac6ec999ea4bb560a081de41aa33a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-erechim.mp4",
+  "gh_asset": 908039998,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte explica-guarai-20261219-6 Guaraí (TO): a melancia",
