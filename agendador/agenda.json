@@ -1242,7 +1242,10 @@
   "sha256": "3b45637442bbb549b398a04897bde0fd872411b666e8a34c91481d08b0e64ece",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-nova-santa-rita-20261219-6.mp4",
   "gh_asset": 907914542,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "uPsbwPiMjSI"
+  }
  },
  {
   "id": "mapa-mg explica-bambui-20261219-6 Queijo da Canastra é julga",
