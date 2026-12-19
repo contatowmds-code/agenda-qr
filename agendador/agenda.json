@@ -1243,5 +1243,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-itapema.mp4",
   "gh_asset": 907957448,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr construtor-guaratuba Guaratuba: a serra, a baía e o ",
+  "arquivo": "videos/mapa-pr-construtor-guaratuba.mp4",
+  "legenda": "Guaratuba: a serra, a baía e o mar numa só cidade #ParanaenseNoMapa #Turismo #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-19T19:24:32-03:00",
+  "drive_id": "1yo6NQBR_wVkf5rmg6FE1r-ra7ccQ1rxL",
+  "tamanho": 84737593,
+  "ia": true,
+  "sha256": "574f932567162aad88cd193e5cde050710cc0cd8edb6709b9860d6da8aaf7852"
  }
 ]
