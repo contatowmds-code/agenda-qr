@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T16:26:13+00:00",
+ "conferido": "2026-12-19T18:57:02+00:00",
  "reels": [
+  {
+   "id": "18188500732426068",
+   "quando": "2026-12-19T17:14:27+0000",
+   "legenda": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhI1q93o4gs/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17946296403390844",
    "quando": "2026-12-19T14:46:39+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhIku83hS6S/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17987861892136925",
@@ -395,38 +404,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18000342381053742",
-   "quando": "2026-12-12T09:50:03+0000",
-   "legenda": "Como a pedra vira aço? 3 etapas do minério de Minas #MineiroNoMapa #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg2BQAshb5u/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #Shorts",
-   "quando": "2026-12-19T14:43:11Z",
+   "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
+   "quando": "2026-12-19T17:11:38Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/Q8peq2J8ggI"
+  },
+  {
+   "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #Shorts",
+   "quando": "2026-12-19T14:43:11Z",
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/5SxQPJ7lEJA"
   },
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
    "quando": "2026-12-19T11:48:53Z",
-   "views": 4,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 5,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/TgRl9z68KtA"
   },
   {
    "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #Shorts",
    "quando": "2026-12-19T10:06:22Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1SpUI-qKGw"
@@ -434,8 +442,8 @@
   {
    "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-19T04:40:55Z",
-   "views": 20,
-   "curtidas": 0,
+   "views": 24,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ORcaXRdt32c"
   },
@@ -450,7 +458,7 @@
   {
    "titulo": "Lavras: o ipê floresce dentro da universidade #Shorts",
    "quando": "2026-12-19T02:35:07Z",
-   "views": 35,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TMnn_41mp2A"
@@ -458,7 +466,7 @@
   {
    "titulo": "Como a Cooxupé leva o café do pé à xícara? #Shorts",
    "quando": "2026-12-18T19:50:18Z",
-   "views": 24,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fdxTQQ9yB7g"
@@ -466,7 +474,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #Shorts",
    "quando": "2026-12-18T18:55:54Z",
-   "views": 83,
+   "views": 85,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/n48T4BHXpj8"
@@ -530,7 +538,7 @@
   {
    "titulo": "De onde vem o feijão tropeiro? #Shorts",
    "quando": "2026-12-17T15:23:44Z",
-   "views": 208,
+   "views": 209,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/u0BC3g4wP4U"
@@ -546,7 +554,7 @@
   {
    "titulo": "Como a árvore vira móvel em Ubá? #Shorts",
    "quando": "2026-12-13T20:33:18Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/R8MoN3jtA6Q"
@@ -618,7 +626,7 @@
   {
    "titulo": "Como a Cemig leva luz até você? #Shorts",
    "quando": "2026-12-13T08:51:41Z",
-   "views": 218,
+   "views": 219,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/wfnZyROWutc"
@@ -718,17 +726,16 @@
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/KO58JIaO3Ms"
-  },
-  {
-   "titulo": "De onde vem o aço? A rota do minério de ferro em Minas #Shorts",
-   "quando": "2026-12-12T09:45:32Z",
-   "views": 31,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/yBSgz0cakas"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
+   "quando": "2026-12-19T17:14:34+0000",
+   "views": 8,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1819309609370861/"
+  },
   {
    "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-19T14:46:46+0000",
@@ -739,7 +746,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-19T11:51:00+0000",
-   "views": 163,
+   "views": 179,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1180927834346763/"
   },
@@ -767,7 +774,7 @@
   {
    "titulo": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
    "quando": "2026-12-19T02:38:18+0000",
-   "views": 149,
+   "views": 150,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1435834561694195/"
   },
@@ -781,7 +788,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
    "quando": "2026-12-18T18:58:23+0000",
-   "views": 166,
+   "views": 168,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2282556015622967/"
   },
@@ -1001,23 +1008,16 @@
    "views": 22,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1702495531602741/"
-  },
-  {
-   "titulo": "Como a pedra vira aço? 3 etapas do minério de Minas #MineiroNoMapa #MinasGerais",
-   "quando": "2026-12-12T09:50:08+0000",
-   "views": 80,
-   "segundos": 69,
-   "link": "https://www.facebook.com/reel/2339112980214732/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 29,
-  "fan_count": 29
+  "followers_count": 30,
+  "fan_count": 30
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3103,
-  "media_count": 134
+  "followers_count": 3105,
+  "media_count": 135
  }
 }

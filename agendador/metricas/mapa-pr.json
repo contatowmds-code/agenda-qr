@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T16:26:13+00:00",
+ "conferido": "2026-12-19T18:57:02+00:00",
  "reels": [
+  {
+   "id": "18111820556207938",
+   "quando": "2026-12-19T16:43:24+0000",
+   "legenda": "Lapa: a cidade que resistiu 26 dias a um cerco #ParanaenseNoMapa #Turismo #Paraná",
+   "link": "https://www.instagram.com/reel/DhIyFFeyBlR/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17880647790585072",
    "quando": "2026-12-19T15:29:24+0000",
    "legenda": "6 passos de um Kwid, do aço à estrada #ParanaenseNoMapa #Renault #Paraná",
    "link": "https://www.instagram.com/reel/DhIpjroq4OL/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18118402115578310",
@@ -352,22 +361,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "17879833980594070",
-   "quando": "2026-12-12T07:29:53+0000",
-   "legenda": "3 coisas que ninguém te conta sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
-   "link": "https://www.instagram.com/reel/Dg1xN0pz7sV/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #Shorts",
+   "quando": "2026-12-19T16:40:48Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3uSojWppavg"
+  },
+  {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
@@ -375,7 +383,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -383,23 +391,23 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 564,
-   "curtidas": 23,
+   "views": 717,
+   "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/RvGW5vDyko4"
   },
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 84,
-   "curtidas": 3,
+   "views": 108,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
   },
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 375,
+   "views": 446,
    "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -407,7 +415,7 @@
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
    "quando": "2026-12-19T00:34:51Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3Ci_VMgYYhE"
@@ -415,7 +423,7 @@
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 7,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -423,7 +431,7 @@
   {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #Shorts",
    "quando": "2026-12-18T16:36:15Z",
-   "views": 3,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g1Q8VLxdsco"
@@ -447,7 +455,7 @@
   {
    "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #Shorts",
    "quando": "2026-12-17T18:25:34Z",
-   "views": 719,
+   "views": 720,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/sDKoqSJBYas"
@@ -455,7 +463,7 @@
   {
    "titulo": "Lixo que não é lixo: como Curitiba recicla #Shorts",
    "quando": "2026-12-17T17:55:25Z",
-   "views": 65,
+   "views": 70,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/anvtkAYp7KI"
@@ -543,7 +551,7 @@
   {
    "titulo": "Boticário: 5 mitos e verdades sobre a fábrica #Shorts",
    "quando": "2026-12-13T08:55:05Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/04QTs5sQFjw"
@@ -675,17 +683,16 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3ngqaiBt0u0"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta sobre a araucária #Shorts",
-   "quando": "2026-12-12T08:27:36Z",
-   "views": 169,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/_WFGH4Dnw7k"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #ParanaenseNoMapa #Turismo #Paraná",
+   "quando": "2026-12-19T16:43:31+0000",
+   "views": 1,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1823428008921876/"
+  },
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #ParanaenseNoMapa #Renault #Paraná",
    "quando": "2026-12-19T15:29:31+0000",
@@ -703,14 +710,14 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T10:37:47+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1131724136580152/"
   },
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T04:27:11+0000",
-   "views": 222,
+   "views": 223,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2266575234295699/"
   },
@@ -958,13 +965,6 @@
    "views": 0,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2180637235875503/"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta sobre a araucária #ParanaenseNoMapa #Araucária #Paraná",
-   "quando": "2026-12-12T07:29:59+0000",
-   "views": 0,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/2462718274261721/"
   }
  ],
  "pagina": {
@@ -975,6 +975,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 217,
-  "media_count": 136
+  "media_count": 137
  }
 }
