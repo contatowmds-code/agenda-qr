@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T10:57:49+00:00",
+ "conferido": "2026-12-19T13:26:00+00:00",
  "reels": [
+  {
+   "id": "17987861892136925",
+   "quando": "2026-12-19T11:50:54+0000",
+   "legenda": "São João del Rei: o trem a vapor de 1881 que ainda roda #MineiroNoMapa #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhIQpSrBtBb/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17986747347134980",
    "quando": "2026-12-19T10:08:27+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhIE67-hvfX/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18104978456081379",
@@ -44,7 +53,7 @@
    "legenda": "Como a Cooxupé leva o café do pé à xícara? #MineiroNoMapa #Café #Guaxupé",
    "link": "https://www.instagram.com/reel/DhGiiglhRJg/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -395,22 +404,21 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18126917285281189",
-   "quando": "2026-12-12T09:03:03+0000",
-   "legenda": "Como a chuva vira o rio São Francisco? #MineiroNoMapa #VelhoChico #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg174W8p7FO/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
+   "quando": "2026-12-19T11:48:53Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TgRl9z68KtA"
+  },
+  {
    "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #Shorts",
    "quando": "2026-12-19T10:06:22Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1SpUI-qKGw"
@@ -426,9 +434,9 @@
   {
    "titulo": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #Shorts",
    "quando": "2026-12-19T02:56:30Z",
-   "views": 37,
+   "views": 40,
    "curtidas": 2,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/628SgEWH90Y"
   },
   {
@@ -718,17 +726,16 @@
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/_tjpSrgXgOQ"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta sobre o queijo minas #Shorts",
-   "quando": "2026-12-12T08:25:46Z",
-   "views": 122,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/uyj8Aq49vi8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #MineiroNoMapa #MinasGerais",
+   "quando": "2026-12-19T11:51:00+0000",
+   "views": 43,
+   "segundos": 92,
+   "link": "https://www.facebook.com/reel/1180927834346763/"
+  },
   {
    "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-19T10:08:33+0000",
@@ -753,7 +760,7 @@
   {
    "titulo": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
    "quando": "2026-12-19T02:38:18+0000",
-   "views": 143,
+   "views": 148,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1435834561694195/"
   },
@@ -767,7 +774,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
    "quando": "2026-12-18T18:58:23+0000",
-   "views": 164,
+   "views": 166,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2282556015622967/"
   },
@@ -1001,13 +1008,6 @@
    "views": 44,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/1168656229222232/"
-  },
-  {
-   "titulo": "Como a chuva vira o rio São Francisco? #MineiroNoMapa #VelhoChico #MinasGerais",
-   "quando": "2026-12-12T09:03:10+0000",
-   "views": 0,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/4693528667460342/"
   }
  ],
  "pagina": {
@@ -1018,6 +1018,6 @@
  "instagram_conta": {
   "username": "mineironomapa",
   "followers_count": 3098,
-  "media_count": 132
+  "media_count": 133
  }
 }

@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T10:57:49+00:00",
+ "conferido": "2026-12-19T13:26:00+00:00",
  "reels": [
+  {
+   "id": "18200768305402006",
+   "quando": "2026-12-19T12:07:32+0000",
+   "legenda": "Parintins: a cidade dividida entre o vermelho e o azul #BrasilNoMapa #Turismo #Parintins",
+   "link": "https://www.instagram.com/reel/DhISjg3i1wX/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18355541935287353",
    "quando": "2026-12-19T10:27:47+0000",
    "legenda": "Natal: a capital com um parque de dunas no meio da cidade #BrasilNoMapa #Turismo #Natal",
    "link": "https://www.instagram.com/reel/DhIHIUhByR-/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18057225290814812",
@@ -357,23 +366,17 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18057798140815802",
-   "quando": "2026-12-12T01:31:07+0000",
-   "legenda": "Urupá (RO): o café conilon vale 61% da lavoura #BrasilNoMapa #Urupá #Rondônia",
-   "link": "https://www.instagram.com/reel/Dg1IIAshGIa/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Quem e de Goianésia??❤️❤️"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #Shorts",
+   "quando": "2026-12-19T12:06:15Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/PCwgSHtugic"
+  },
   {
    "titulo": "Natal: a capital com um parque de dunas no meio da cidade #Shorts",
    "quando": "2026-12-19T10:26:38Z",
@@ -409,7 +412,7 @@
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #Shorts",
    "quando": "2026-12-19T03:06:00Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/LGuVoE0N_MA"
@@ -685,17 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RYtZmGIXE0s"
-  },
-  {
-   "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #Shorts",
-   "quando": "2026-12-12T01:28:19Z",
-   "views": 7,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/VxSiCo1ulI4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #BrasilNoMapa #Turismo #Parintins",
+   "quando": "2026-12-19T12:34:24+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/2262948011101972/"
+  },
   {
    "titulo": "Natal: a capital com um parque de dunas no meio da cidade #BrasilNoMapa #Turismo #Natal",
    "quando": "2026-12-19T10:49:55+0000",
@@ -713,7 +715,7 @@
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
    "quando": "2026-12-19T07:05:33+0000",
-   "views": 102,
+   "views": 147,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2302523646987916/"
   },
@@ -727,14 +729,14 @@
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
    "quando": "2026-12-19T03:16:23+0000",
-   "views": 149,
+   "views": 163,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1206041719046537/"
   },
   {
    "titulo": "Gramado parece um vilarejo da Europa, mas fica no Brasil #BrasilNoMapa #Gramado #RioGrandeDoSul",
    "quando": "2026-12-19T02:25:10+0000",
-   "views": 158,
+   "views": 200,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1154191427417764/"
   },
@@ -968,13 +970,6 @@
    "views": 0,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1617258440169360/"
-  },
-  {
-   "titulo": "Urupá (RO): o café conilon vale 61% da lavoura #BrasilNoMapa #Urupá #Rondônia",
-   "quando": "2026-12-12T01:57:14+0000",
-   "views": 49,
-   "segundos": 139,
-   "link": "https://www.facebook.com/reel/1458964413056566/"
   }
  ],
  "pagina": {
@@ -984,7 +979,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 102,
-  "media_count": 112
+  "followers_count": 101,
+  "media_count": 113
  }
 }

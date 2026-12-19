@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T10:57:49+00:00",
+ "conferido": "2026-12-19T13:26:00+00:00",
  "reels": [
+  {
+   "id": "18110074571009961",
+   "quando": "2026-12-19T12:39:58+0000",
+   "legenda": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DhIWQv-hYRL/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18196440172406318",
    "quando": "2026-12-19T10:46:43+0000",
    "legenda": "Torres: torres de pedra nascem direto do mar #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhIJRC9zqLa/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18139388951500381",
@@ -26,7 +35,7 @@
    "legenda": "Gramado: a cidade da serra gaúcha com clima europeu #GauchoNoMapa #Turismo #Gramado",
    "link": "https://www.instagram.com/reel/DhHgVpUvgER/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -53,7 +62,7 @@
    "legenda": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "link": "https://www.instagram.com/reel/DhHI1XLuQ71/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 18,
    "comentarios": 0
   },
   {
@@ -62,7 +71,7 @@
    "legenda": "Mata RS: a cidade onde a floresta virou pedra #GauchoNoMapa #Mata #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhHIVP7vhpp/",
    "tipo": "REELS",
-   "curtidas": 23,
+   "curtidas": 24,
    "comentarios": 0
   },
   {
@@ -386,22 +395,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "17929920783449979",
-   "quando": "2026-12-12T11:36:16+0000",
-   "legenda": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #GauchoNoMapa #SantaRosa #Xuxa",
-   "link": "https://www.instagram.com/reel/Dg2NaBSRTOf/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #Shorts",
+   "quando": "2026-12-19T12:37:49Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/FtKAtrZdgdM"
+  },
+  {
    "titulo": "Torres: torres de pedra nascem direto do mar #Shorts",
    "quando": "2026-12-19T10:44:16Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/EQaLRNUcyNk"
@@ -409,23 +417,23 @@
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 84,
-   "curtidas": 2,
-   "comentarios": 1,
+   "views": 687,
+   "curtidas": 14,
+   "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
   },
   {
    "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #Shorts",
    "quando": "2026-12-19T04:46:58Z",
-   "views": 56,
+   "views": 127,
    "curtidas": 1,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/MLTt-OyyuY0"
   },
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #Shorts",
    "quando": "2026-12-19T02:59:26Z",
-   "views": 145,
+   "views": 148,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/WYyvGJjxgq8"
@@ -433,17 +441,17 @@
   {
    "titulo": "Cambará do Sul: o abismo de 700 m que ninguém esquece #Shorts",
    "quando": "2026-12-19T02:20:11Z",
-   "views": 109,
-   "curtidas": 3,
-   "comentarios": 0,
+   "views": 129,
+   "curtidas": 4,
+   "comentarios": 1,
    "link": "https://youtu.be/zJRZiBygaI0"
   },
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #Shorts",
    "quando": "2026-12-19T01:24:43Z",
-   "views": 102,
-   "curtidas": 3,
-   "comentarios": 0,
+   "views": 152,
+   "curtidas": 4,
+   "comentarios": 1,
    "link": "https://youtu.be/jJLYlD_OWVw"
   },
   {
@@ -709,56 +717,55 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4d29fV_aV7I"
-  },
-  {
-   "titulo": "Como a lã vira poncho gaúcho? #Shorts",
-   "quando": "2026-12-12T11:26:46Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/8lS13MrZEv8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "quando": "2026-12-19T12:40:06+0000",
+   "views": 1,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/2373067006802327/"
+  },
+  {
    "titulo": "Torres: torres de pedra nascem direto do mar #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T10:46:34+0000",
-   "views": 0,
+   "views": 79,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1046015834527607/"
   },
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T08:40:48+0000",
-   "views": 238,
+   "views": 239,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1187847330364010/"
   },
   {
    "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #GauchoNoMapa #Turismo #Gramado",
    "quando": "2026-12-19T04:48:46+0000",
-   "views": 62,
+   "views": 87,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1720861659437746/"
   },
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #GauchoNoMapa #RioGrandeDoSul #Cachoeirinha",
    "quando": "2026-12-19T02:58:04+0000",
-   "views": 234,
+   "views": 235,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/30165367313152058/"
   },
   {
    "titulo": "Cambará do Sul: o abismo de 700 m que ninguém esquece #gauchonomapa #riograndedosul #cambaradosul",
    "quando": "2026-12-19T02:18:25+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 143,
    "link": "https://www.facebook.com/reel/1020689097779919/"
   },
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "quando": "2026-12-19T01:23:09+0000",
-   "views": 159,
+   "views": 171,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/1191788369974337/"
   },
@@ -992,13 +999,6 @@
    "views": 2,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1803051850987567/"
-  },
-  {
-   "titulo": "Santa Rosa: a cidade onde nasceu a Xuxa e você nem sabia #GauchoNoMapa #SantaRosa #Xuxa",
-   "quando": "2026-12-12T11:36:23+0000",
-   "views": 1,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1016966498155447/"
   }
  ],
  "pagina": {
@@ -1008,7 +1008,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2052,
-  "media_count": 182
+  "followers_count": 2060,
+  "media_count": 184
  }
 }

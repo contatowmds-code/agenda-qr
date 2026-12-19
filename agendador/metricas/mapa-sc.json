@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-19T10:57:49+00:00",
+ "conferido": "2026-12-19T13:26:00+00:00",
  "reels": [
+  {
+   "id": "17919683766576347",
+   "quando": "2026-12-19T13:08:04+0000",
+   "legenda": "Ilhota: a cidade que nasceu numa ilha que sumiu #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DhIZdCOB-4u/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18102973958113196",
+   "quando": "2026-12-19T11:08:03+0000",
+   "legenda": "Gaspar: a cidade que veste a moda infantil do Brasil #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DhILtUkgeO5/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18129662749709583",
    "quando": "2026-12-19T07:24:47+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhHyMVmBicp/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17883766845635758",
@@ -44,7 +62,7 @@
    "legenda": "Como a Hering faz malha? Da fábrica de Blumenau à loja #CatarinenseNoMapa #Hering #Blumenau",
    "link": "https://www.instagram.com/reel/DhGg0ktKBrr/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -94,7 +112,7 @@
    "legenda": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #CatarinenseNoMapa #SaoJoseDoCedro #SantaCatari",
    "link": "https://www.instagram.com/reel/DhE8wZgCOaj/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 14,
    "comentarios": 4,
    "comentarios_top": [
     "Finalmente!!!! Obrigadoooo",
@@ -218,7 +236,7 @@
    "legenda": "São Joaquim (SC): a cidade onde a maçã rende mais de R$ 1 bilhão #CatarinenseNoMapa #SaoJoaquim #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhDu7z7AbAI/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 9,
    "comentarios": 1,
    "comentarios_top": [
     "Faz de São José do Cedro!! Por favor"
@@ -423,36 +441,29 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18111943172262323",
-   "quando": "2026-12-16T13:10:38+0000",
-   "legenda": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
-   "link": "https://www.instagram.com/reel/DhArZFHAolY/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz de São José do Cedro!!"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18349999714285346",
-   "quando": "2026-12-16T11:23:03+0000",
-   "legenda": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
-   "link": "https://www.instagram.com/reel/DhAfEyfPkJL/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
+   "quando": "2026-12-19T13:05:57Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/xSW1s4-OV0Q"
+  },
+  {
+   "titulo": "Gaspar: a cidade que veste a moda infantil do Brasil #Shorts",
+   "quando": "2026-12-19T11:05:30Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/nPg_DydBIZ8"
+  },
+  {
    "titulo": "Nova Veneza: a gôndola no meio de SC #Shorts",
    "quando": "2026-12-19T07:22:46Z",
-   "views": 45,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
@@ -460,7 +471,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 83,
+   "views": 81,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -468,17 +479,17 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 93,
-   "curtidas": 6,
-   "comentarios": 0,
+   "views": 176,
+   "curtidas": 7,
+   "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
   },
   {
    "titulo": "Criciúma: a única mina de carvão visitável da América Latina #Shorts",
    "quando": "2026-12-19T01:46:42Z",
-   "views": 52,
-   "curtidas": 5,
-   "comentarios": 2,
+   "views": 112,
+   "curtidas": 7,
+   "comentarios": 4,
    "link": "https://youtu.be/XJR1KPO3F28"
   },
   {
@@ -492,7 +503,7 @@
   {
    "titulo": "5 passos para dimensionar o compressor de um freezer #Shorts",
    "quando": "2026-12-18T16:25:19Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UJdVVktO48A"
@@ -516,8 +527,8 @@
   {
    "titulo": "Você sabia? São Martinho já se chamou Praia Redonda #Shorts",
    "quando": "2026-12-18T05:31:44Z",
-   "views": 1020,
-   "curtidas": 15,
+   "views": 1029,
+   "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/Gyz4bmmLTkM"
   },
@@ -565,7 +576,7 @@
    "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #Shorts",
    "quando": "2026-12-17T20:02:30Z",
    "views": 27,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/1t16a89Mp4c"
   },
@@ -752,25 +763,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PDhh_A31N2c"
-  },
-  {
-   "titulo": "Bombinhas: 39 praias em apenas 35 km² #Shorts",
-   "quando": "2026-12-16T13:08:27Z",
-   "views": 56,
-   "curtidas": 3,
-   "comentarios": 4,
-   "link": "https://youtu.be/b4fYdTprmqM"
-  },
-  {
-   "titulo": "Treze Tílias: o Tirol Brasileiro em SC #Shorts",
-   "quando": "2026-12-16T11:20:54Z",
-   "views": 225,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/zbX1lSpv27A"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "quando": "2026-12-19T13:08:10+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1741447857583462/"
+  },
+  {
+   "titulo": "Gaspar: a cidade que veste a moda infantil do Brasil #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "quando": "2026-12-19T11:08:11+0000",
+   "views": 45,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1898314364738525/"
+  },
   {
    "titulo": "Nova Veneza: a gôndola no meio de SC #CatarinenseNoMapa #Turismo #SantaCatarina",
    "quando": "2026-12-19T07:24:55+0000",
@@ -1036,20 +1045,6 @@
    "views": 198,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/1915319032992598/"
-  },
-  {
-   "titulo": "Bombinhas: 39 praias em apenas 35 km² #catarinensenomapa #santacatarina #bombinhas",
-   "quando": "2026-12-16T13:10:44+0000",
-   "views": 160,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1613846217175906/"
-  },
-  {
-   "titulo": "Treze Tílias: o Tirol Brasileiro em SC #catarinensenomapa #santacatarina #trezetilias",
-   "quando": "2026-12-16T11:23:11+0000",
-   "views": 186,
-   "segundos": 90,
-   "link": "https://www.facebook.com/reel/1524748466200086/"
   }
  ],
  "pagina": {
@@ -1059,7 +1054,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13629,
-  "media_count": 213
+  "followers_count": 13623,
+  "media_count": 215
  }
 }

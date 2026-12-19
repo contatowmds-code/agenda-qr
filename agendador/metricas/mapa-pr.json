@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T10:57:49+00:00",
+ "conferido": "2026-12-19T13:26:00+00:00",
  "reels": [
+  {
+   "id": "18118402115578310",
+   "quando": "2026-12-19T11:17:03+0000",
+   "legenda": "Renault no Paraná: 5 mitos sobre a fábrica #ParanaenseNoMapa #Renault #Paraná",
+   "link": "https://www.instagram.com/reel/DhIMkOFBwkG/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17887681731628812",
    "quando": "2026-12-19T10:37:55+0000",
    "legenda": "Antonina: já teve o 4º porto do Brasil #ParanaenseNoMapa #Turismo #Paraná",
    "link": "https://www.instagram.com/reel/DhIIP-CBYPH/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18120763820024154",
@@ -17,7 +26,7 @@
    "legenda": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "link": "https://www.instagram.com/reel/DhHd3MshQxN/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 27,
    "comentarios": 0
   },
   {
@@ -26,7 +35,7 @@
    "legenda": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #ParanaenseNoMapa #Colombo #Paraná",
    "link": "https://www.instagram.com/reel/DhHU2Q1Ipkz/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -352,38 +361,37 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17955189162055111",
-   "quando": "2026-12-12T05:46:36+0000",
-   "legenda": "De onde vem o pinhão que você come no frio? #ParanaenseNoMapa #Pinhão #Paraná",
-   "link": "https://www.instagram.com/reel/Dg1laFku4vH/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
+   "quando": "2026-12-19T11:12:59Z",
+   "views": 6,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/-xO2tMbpucQ"
+  },
+  {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 2,
-   "curtidas": 0,
+   "views": 293,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/RvGW5vDyko4"
   },
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 25,
-   "curtidas": 0,
+   "views": 45,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
   },
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 318,
+   "views": 343,
    "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -399,7 +407,7 @@
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -407,7 +415,7 @@
   {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #Shorts",
    "quando": "2026-12-18T16:36:15Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g1Q8VLxdsco"
@@ -487,7 +495,7 @@
   {
    "titulo": "Como funciona o ônibus-tubo de Curitiba? #Shorts",
    "quando": "2026-12-13T13:16:34Z",
-   "views": 201,
+   "views": 203,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/ToLQUP7IIPg"
@@ -583,7 +591,7 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-12T12:29:39Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y5IrdID8L9c"
@@ -631,7 +639,7 @@
   {
    "titulo": "Coamo: 6 mitos e verdades que você nunca ouviu #Shorts",
    "quando": "2026-12-12T09:32:44Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6a6SAzP6uT8"
@@ -675,17 +683,16 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ZJKtut6NUIo"
-  },
-  {
-   "titulo": "De onde vem o pinhão que você come no frio? #Shorts",
-   "quando": "2026-12-12T08:19:32Z",
-   "views": 286,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/b2pVs3bJ3yo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #ParanaenseNoMapa #Renault #Paraná",
+   "quando": "2026-12-19T11:16:55+0000",
+   "views": 0,
+   "segundos": 90,
+   "link": "https://www.facebook.com/reel/1861301745207819/"
+  },
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T10:37:47+0000",
@@ -696,28 +703,28 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T04:27:11+0000",
-   "views": 217,
+   "views": 219,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2266575234295699/"
   },
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #ParanaenseNoMapa #Colombo #Paraná",
    "quando": "2026-12-19T03:09:20+0000",
-   "views": 15,
+   "views": 16,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1430078935867015/"
   },
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #ParanaenseNoMapa #Renault #Paraná",
    "quando": "2026-12-19T00:37:50+0000",
-   "views": 110,
+   "views": 125,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/30194230866873857/"
   },
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #ParanaenseNoMapa #Madero #Paraná",
    "quando": "2026-12-18T22:05:21+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2371939773603802/"
   },
@@ -958,23 +965,16 @@
    "views": 0,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/2408725449534125/"
-  },
-  {
-   "titulo": "De onde vem o pinhão que você come no frio? #ParanaenseNoMapa #Pinhão #Paraná",
-   "quando": "2026-12-12T05:46:44+0000",
-   "views": 1,
-   "segundos": 66,
-   "link": "https://www.facebook.com/reel/1728160888869399/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 25,
-  "fan_count": 25
+  "followers_count": 26,
+  "fan_count": 26
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 216,
-  "media_count": 134
+  "followers_count": 217,
+  "media_count": 135
  }
 }

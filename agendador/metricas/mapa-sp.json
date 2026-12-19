@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T10:57:49+00:00",
+ "conferido": "2026-12-19T13:26:00+00:00",
  "reels": [
+  {
+   "id": "17878902105636903",
+   "quando": "2026-12-19T12:30:07+0000",
+   "legenda": "Socorro: a cidade onde o rio vira pista de aventura #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhIVIeZtPb3/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17998146303024784",
    "quando": "2026-12-19T10:20:08+0000",
    "legenda": "Campinas: a cidade que completou 250 anos em 2024 #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhIGQZxMydx/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18114311762630403",
@@ -98,7 +107,7 @@
    "legenda": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "link": "https://www.instagram.com/reel/DhFpx7zhPIC/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 14,
    "comentarios": 0
   },
   {
@@ -357,30 +366,29 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18137757217767383",
-   "quando": "2026-12-12T08:47:38+0000",
-   "legenda": "Como a Cacau Show faz chocolate em Itapevi? #PaulistaNoMapa #CacauShow #Chocolate",
-   "link": "https://www.instagram.com/reel/Dg16IHTuNr9/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
-   "quando": "2026-12-19T10:19:01Z",
+   "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
+   "quando": "2026-12-19T12:28:46Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/CDYnjk2KdLE"
+  },
+  {
+   "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
+   "quando": "2026-12-19T10:19:01Z",
+   "views": 96,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
   },
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 30,
+   "views": 64,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
@@ -388,7 +396,7 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 47,
+   "views": 58,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
@@ -396,7 +404,7 @@
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 46,
+   "views": 47,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -404,7 +412,7 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 341,
+   "views": 358,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
@@ -412,7 +420,7 @@
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 496,
+   "views": 499,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
@@ -420,7 +428,7 @@
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
    "quando": "2026-12-18T19:54:42Z",
-   "views": 44,
+   "views": 47,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KOc2MlpIIEQ"
@@ -428,15 +436,15 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 246,
-   "curtidas": 8,
+   "views": 247,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
   },
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 859,
+   "views": 861,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -444,7 +452,7 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 345,
+   "views": 357,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -460,7 +468,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 558,
+   "views": 560,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -468,7 +476,7 @@
   {
    "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
    "quando": "2026-12-17T18:46:21Z",
-   "views": 263,
+   "views": 264,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/eew-rx_IF_U"
@@ -500,7 +508,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 452,
+   "views": 453,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -676,7 +684,7 @@
   {
    "titulo": "Ubatuba em 5 passos: surf, cachoeira, trilha e tainha na brasa #Shorts",
    "quando": "2026-12-13T08:30:57Z",
-   "views": 405,
+   "views": 407,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/flHuaQ6VbKI"
@@ -684,16 +692,23 @@
  ],
  "facebook": [
   {
+   "titulo": "Socorro: a cidade onde o rio vira pista de aventura #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-19T12:52:29+0000",
+   "views": 0,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/1169221185724354/"
+  },
+  {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T10:43:03+0000",
-   "views": 25,
+   "views": 204,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2934581296921760/"
   },
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T09:17:43+0000",
-   "views": 164,
+   "views": 187,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2076192833336662/"
   },
@@ -742,7 +757,7 @@
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #PaulistaNoMapa #Aparecida #Fé #Turismo",
    "quando": "2026-12-18T18:34:35+0000",
-   "views": 218,
+   "views": 219,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1640876533939852/"
   },
@@ -756,7 +771,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "quando": "2026-12-18T11:58:09+0000",
-   "views": 206,
+   "views": 207,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1111508355236492/"
   },
@@ -955,13 +970,6 @@
    "views": 168,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1450340023754962/"
-  },
-  {
-   "titulo": "Como a Cacau Show faz chocolate em Itapevi? #PaulistaNoMapa #CacauShow #Chocolate",
-   "quando": "2026-12-12T10:54:35+0000",
-   "views": 206,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1148157261359493/"
   }
  ],
  "pagina": {
@@ -971,7 +979,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 194,
-  "media_count": 131
+  "followers_count": 195,
+  "media_count": 132
  }
 }
