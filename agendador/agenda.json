@@ -1388,6 +1388,9 @@
   "drive_id": "1pypGUen0xBWf9LwwAzGQtQHLETLIcjM0",
   "tamanho": 87866776,
   "ia": true,
-  "sha256": "fc48a7acf730986c21a02e021fc8ae1a79906a7f1ee6bda62f0a6433b63eca70"
+  "sha256": "fc48a7acf730986c21a02e021fc8ae1a79906a7f1ee6bda62f0a6433b63eca70",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-jaguarao.mp4",
+  "gh_asset": 906319425,
+  "drive_apagado": true
  }
 ]
