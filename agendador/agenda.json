@@ -873,7 +873,10 @@
   "drive_id": "1TyQrJBrFbX8dsBal8c4PWgEvHf3yMKL0",
   "tamanho": 268892228,
   "ia": true,
-  "sha256": "cac12484e54bd29117e28f140e5a2cd15bfa89a999cdc2713b65cd413c072f06"
+  "sha256": "cac12484e54bd29117e28f140e5a2cd15bfa89a999cdc2713b65cd413c072f06",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4303608.mp4",
+  "gh_asset": 903992313,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt explica-cuiaba-20261219-1 O que ver em Cuiabá? 5 lug",
