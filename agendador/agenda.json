@@ -1341,5 +1341,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-capitolio.mp4",
   "gh_asset": 906889038,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs construtor-passo-fundo Passo Fundo: a única Capital ",
+  "arquivo": "videos/mapa-rs-construtor-passo-fundo.mp4",
+  "legenda": "Passo Fundo: a única Capital Nacional da Literatura #GauchoNoMapa #Turismo #RioGrandeDoSul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-19T14:08:31-03:00",
+  "drive_id": "1hBM8maXNZrCx_aCXvvAEqi3WY6KnxImo",
+  "tamanho": 85118062,
+  "ia": true,
+  "sha256": "3b44ad77f46999f0cb55257e5a56755e3baf951a374fff08ea35a449ccc44f55"
  }
 ]
