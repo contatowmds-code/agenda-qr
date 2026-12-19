@@ -1028,6 +1028,9 @@
   "drive_id": "1ywR-K38YM-OQ2DBTlOozMjLvvPtNDk32",
   "tamanho": 84620193,
   "ia": true,
-  "sha256": "a4ddf025dafc5cccc3aa02cc6ea5d9dde950cb92d770f6f908c0ee81861add80"
+  "sha256": "a4ddf025dafc5cccc3aa02cc6ea5d9dde950cb92d770f6f908c0ee81861add80",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-belo-horizonte.mp4",
+  "gh_asset": 904417486,
+  "drive_apagado": true
  }
 ]
