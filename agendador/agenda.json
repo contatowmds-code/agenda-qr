@@ -1011,7 +1011,10 @@
   "sha256": "86aae92f0061ffc26eb83c993a469889bbd491e9a2c13d5435647500da3fa90a",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-sao-paulo.mp4",
   "gh_asset": 904416976,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "AqSITY5fgaQ"
+  }
  },
  {
   "id": "mapa-mg construtor-belo-horizonte Belo Horizonte: o lago art",
