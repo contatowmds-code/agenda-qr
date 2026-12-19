@@ -956,7 +956,10 @@
   "drive_id": "12lYMCdbPnBGUvY8U8HprQgVGgWeVRFWh",
   "tamanho": 155532080,
   "ia": true,
-  "sha256": "8b7fed2fe219338a775adbfb5dba2b4102e2d5340710abbe6b1fcf7853c5a651"
+  "sha256": "8b7fed2fe219338a775adbfb5dba2b4102e2d5340710abbe6b1fcf7853c5a651",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-fazendariogrande-20261219-1.mp4",
+  "gh_asset": 904156145,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr explica-colombo-20261219-1 Colombo, PR: gruta, vinho",
