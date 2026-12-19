@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T05:28:47+00:00",
+ "conferido": "2026-12-19T07:55:02+00:00",
  "reels": [
+  {
+   "id": "17985594870130749",
+   "quando": "2026-12-19T06:50:04+0000",
+   "legenda": "Holambra: a cidade que nasceu de Holanda, América e Brasil #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhHuN5ipK85/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18136628725698167",
    "quando": "2026-12-19T04:39:22+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhHfRYxPzhi/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18236479681328283",
@@ -357,22 +366,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18444381598181440",
-   "quando": "2026-12-12T07:02:22+0000",
-   "legenda": "Como o metrô de São Paulo funciona? #PaulistaNoMapa #Metrô #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg1uEYqvcT8/",
-   "tipo": "REELS",
-   "curtidas": 55,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
+   "quando": "2026-12-19T06:48:57Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Q1gIiZe-Ic8"
+  },
+  {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 0,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -380,23 +388,23 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 233,
-   "curtidas": 9,
+   "views": 319,
+   "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
   },
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 391,
-   "curtidas": 22,
+   "views": 492,
+   "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
   },
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
    "quando": "2026-12-18T19:54:42Z",
-   "views": 42,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KOc2MlpIIEQ"
@@ -404,7 +412,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 214,
+   "views": 244,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -412,7 +420,7 @@
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 858,
+   "views": 859,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -420,15 +428,15 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 305,
-   "curtidas": 4,
+   "views": 329,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
   },
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 235,
+   "views": 242,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -436,7 +444,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 552,
+   "views": 556,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -444,7 +452,7 @@
   {
    "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
    "quando": "2026-12-17T18:46:21Z",
-   "views": 259,
+   "views": 262,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/eew-rx_IF_U"
@@ -452,7 +460,7 @@
   {
    "titulo": "Como o Butantan faz soro contra cobra? #Shorts",
    "quando": "2026-12-17T18:05:17Z",
-   "views": 487,
+   "views": 488,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/OMTdKuKJrsY"
@@ -460,7 +468,7 @@
   {
    "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #Shorts",
    "quando": "2026-12-17T17:36:03Z",
-   "views": 168,
+   "views": 170,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/B6vdPHdJTXE"
@@ -476,7 +484,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 439,
+   "views": 450,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -484,7 +492,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 569,
+   "views": 572,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -672,17 +680,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/aGS4tmci-zc"
-  },
-  {
-   "titulo": "Como uma hidrelétrica gera luz? #Shorts",
-   "quando": "2026-12-12T20:16:24Z",
-   "views": 12,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Qg-2oHd4WGc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-19T07:15:11+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1150671371103829/"
+  },
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T05:02:14+0000",
@@ -735,7 +742,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "quando": "2026-12-18T11:58:09+0000",
-   "views": 204,
+   "views": 205,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1111508355236492/"
   },
@@ -955,13 +962,6 @@
    "views": 0,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1571514854816123/"
-  },
-  {
-   "titulo": "Como uma hidrelétrica gera luz? #PaulistaNoMapa #Tietê #SãoPaulo",
-   "quando": "2026-12-12T08:38:34+0000",
-   "views": 214,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/1908671166808960/"
   }
  ],
  "pagina": {
@@ -972,6 +972,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 194,
-  "media_count": 128
+  "media_count": 129
  }
 }

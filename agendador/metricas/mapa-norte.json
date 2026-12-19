@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T05:28:47+00:00",
+ "conferido": "2026-12-19T07:55:02+00:00",
  "reels": [
+  {
+   "id": "17931980718439696",
+   "quando": "2026-12-19T06:54:21+0000",
+   "legenda": "Vilhena: a cidade nascida de um posto de telégrafo #NorteNoMapa #Rondonia #Turismo",
+   "link": "https://www.instagram.com/reel/DhHusNSsQKX/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18091451345358960",
    "quando": "2026-12-19T04:23:24+0000",
    "legenda": "Novo Airão: a cidade dos botos e de 400 ilhas #NorteNoMapa #Amazonas #Turismo",
    "link": "https://www.instagram.com/reel/DhHdbB6oT0c/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18014951207780006",
@@ -17,7 +26,7 @@
    "legenda": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #NorteNoMapa #Manacapuru #Ciranda",
    "link": "https://www.instagram.com/reel/DhHVZHpzY3R/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -352,22 +361,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18143974741680589",
-   "quando": "2026-12-12T06:20:50+0000",
-   "legenda": "Açaí não é doce? 6 mitos que todo mundo acredita #NorteNoMapa #Açaí #Norte",
-   "link": "https://www.instagram.com/reel/Dg1pTvEoFQ0/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #Shorts",
+   "quando": "2026-12-19T06:52:26Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UQ-XzxOjPzU"
+  },
+  {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #Shorts",
    "quando": "2026-12-19T04:21:40Z",
-   "views": 0,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bGbqYtkrPOk"
@@ -375,7 +383,7 @@
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #Shorts",
    "quando": "2026-12-19T03:14:27Z",
-   "views": 3,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sAu2bxOmGt0"
@@ -383,7 +391,7 @@
   {
    "titulo": "Como a MRN tira bauxita da floresta? #Shorts",
    "quando": "2026-12-18T19:58:35Z",
-   "views": 25,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/LGgriOgweNQ"
@@ -391,7 +399,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
    "quando": "2026-12-18T18:55:40Z",
-   "views": 145,
+   "views": 147,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/pdfQrwUMKdg"
@@ -399,7 +407,7 @@
   {
    "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
    "quando": "2026-12-18T18:54:36Z",
-   "views": 126,
+   "views": 128,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IjQ17fQrYSs"
@@ -423,7 +431,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 158,
+   "views": 161,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -439,7 +447,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 554,
+   "views": 555,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
@@ -447,7 +455,7 @@
   {
    "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
    "quando": "2026-12-17T19:55:05Z",
-   "views": 311,
+   "views": 314,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oojI-NA9eBA"
@@ -479,7 +487,7 @@
   {
    "titulo": "Por que você boia no Fervedouro do Jalapão? #Shorts",
    "quando": "2026-12-17T15:51:24Z",
-   "views": 821,
+   "views": 825,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/voDztnjKOcM"
@@ -675,17 +683,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8jZ3O3MIvBo"
-  },
-  {
-   "titulo": "Pororoca não é onda do mar: o choque que sobe o rio #Shorts",
-   "quando": "2026-12-12T08:16:16Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/8uaYyrH9t6w"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #NorteNoMapa #Rondonia #Turismo",
+   "quando": "2026-12-19T06:54:11+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1736679611353059/"
+  },
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #NorteNoMapa #Amazonas #Turismo",
    "quando": "2026-12-19T04:23:31+0000",
@@ -710,7 +717,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #NorteNoMapa #Óbidos #Pará",
    "quando": "2026-12-18T17:59:52+0000",
-   "views": 224,
+   "views": 225,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/2051587238846012/"
   },
@@ -958,13 +965,6 @@
    "views": 1,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1481798044059537/"
-  },
-  {
-   "titulo": "Açaí não é doce? 6 mitos que todo mundo acredita #NorteNoMapa #Açaí #Norte",
-   "quando": "2026-12-12T06:20:56+0000",
-   "views": 0,
-   "segundos": 97,
-   "link": "https://www.facebook.com/reel/3494120360776208/"
   }
  ],
  "pagina": {
@@ -975,6 +975,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 37,
-  "media_count": 120
+  "media_count": 121
  }
 }

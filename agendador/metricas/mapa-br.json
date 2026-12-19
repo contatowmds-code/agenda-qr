@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T05:28:47+00:00",
+ "conferido": "2026-12-19T07:55:02+00:00",
  "reels": [
+  {
+   "id": "18105179786444258",
+   "quando": "2026-12-19T06:43:01+0000",
+   "legenda": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
+   "link": "https://www.instagram.com/reel/DhHtaIruIym/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18153495256486140",
    "quando": "2026-12-19T05:23:42+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhHkVZMBP1-/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18389373943242253",
@@ -372,24 +381,17 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18109690490564413",
-   "quando": "2026-12-11T15:25:55+0000",
-   "legenda": "São Paulo (SP): a maior cidade do Brasil nasceu num colégio de padres #BrasilNoMapa #SãoPaulo #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg0C3vosdKK/",
-   "tipo": "REELS",
-   "curtidas": 12,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Belém do Pará",
-    "GOIANÉSIA ❤️❤️"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #Shorts",
+   "quando": "2026-12-19T06:41:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ppiAfu3vJiY"
+  },
   {
    "titulo": "Foz do Iguaçu: onde 3 países se olham de frente #Shorts",
    "quando": "2026-12-19T05:22:42Z",
@@ -401,9 +403,9 @@
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #Shorts",
    "quando": "2026-12-19T03:06:00Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/LGuVoE0N_MA"
   },
   {
@@ -701,28 +703,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/aJJe01ceEyU"
-  },
-  {
-   "titulo": "São Paulo (SP): a maior cidade do Brasil nasceu num colégio de padres #Shorts",
-   "quando": "2026-12-11T15:23:55Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/2Ls6j1bO68k"
   }
  ],
  "facebook": [
   {
+   "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
+   "quando": "2026-12-19T07:05:33+0000",
+   "views": 2,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/2302523646987916/"
+  },
+  {
+   "titulo": "Foz do Iguaçu: onde 3 países se olham de frente #BrasilNoMapa #Turismo #Brasil",
+   "quando": "2026-12-19T05:46:31+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1653241729134789/"
+  },
+  {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
    "quando": "2026-12-19T03:16:23+0000",
-   "views": 65,
+   "views": 113,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1206041719046537/"
   },
   {
    "titulo": "Gramado parece um vilarejo da Europa, mas fica no Brasil #BrasilNoMapa #Gramado #RioGrandeDoSul",
    "quando": "2026-12-19T02:25:10+0000",
-   "views": 66,
+   "views": 99,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1154191427417764/"
   },
@@ -743,7 +751,7 @@
   {
    "titulo": "Como a Ponte Rio-Niterói foi construída? #BrasilNoMapa #RioDeJaneiro #Niterói",
    "quando": "2026-12-17T19:51:13+0000",
-   "views": 249,
+   "views": 250,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/4581157298769672/"
   },
@@ -977,20 +985,6 @@
    "views": 1,
    "segundos": 150,
    "link": "https://www.facebook.com/reel/1800042557775840/"
-  },
-  {
-   "titulo": "Vitória do Jari (AP): a cidade das palafitas, com mais búfalos do que bois #BrasilNoMapa #VitóriaDoJari #Amapá",
-   "quando": "2026-12-11T13:25:20+0000",
-   "views": 19,
-   "segundos": 144,
-   "link": "https://www.facebook.com/reel/1192717037008709/"
-  },
-  {
-   "titulo": "Pirenópolis (GO): a cidade colonial do ouro, das Cavalhadas e de 80 cachoeiras #BrasilNoMapa #Pirenópolis #Goiás",
-   "quando": "2026-12-11T10:18:35+0000",
-   "views": 0,
-   "segundos": 144,
-   "link": "https://www.facebook.com/reel/2241219916802558/"
   }
  ],
  "pagina": {
@@ -1000,7 +994,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 101,
-  "media_count": 109
+  "followers_count": 102,
+  "media_count": 110
  }
 }
