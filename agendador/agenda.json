@@ -903,11 +903,14 @@
    "youtube",
    "tiktok"
   ],
-  "quando": "2026-12-18T23:03:25-03:00",
+  "quando": "2026-12-18T23:25:10-03:00",
   "drive_id": "1Cdcpk6hW3BaWjsvN2d7ok5w_JjLYu59L",
   "tamanho": 128166184,
   "ia": true,
-  "sha256": "795fa60880137873b91c1b921fc0ea6e64ef9af11baae1b05ba6aef2bfd07b12"
+  "sha256": "795fa60880137873b91c1b921fc0ea6e64ef9af11baae1b05ba6aef2bfd07b12",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-cuiaba-20261219-1.mp4",
+  "gh_asset": 904051271,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3138203 Lavras: o ipê floresce dentro da universidad",
