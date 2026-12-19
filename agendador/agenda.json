@@ -874,7 +874,10 @@
   "drive_id": "1glg_-V3r_7hO2MvgGxkRrhCl6-0nby39",
   "tamanho": 134522198,
   "ia": true,
-  "sha256": "cb4362bddf08c103e4e3b38f04e21d078da385226665facc85b7af2d558bc4a4"
+  "sha256": "cb4362bddf08c103e4e3b38f04e21d078da385226665facc85b7af2d558bc4a4",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-brusque-20261219-1.mp4",
+  "gh_asset": 904099711,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg explica-juizdefora-20261219-1 Usina de Marmelos: Jui",
