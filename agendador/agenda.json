@@ -914,7 +914,10 @@
   "drive_id": "13HvtQ9QX3m0p9OhaMGL9nFT3vJ7PVgyK",
   "tamanho": 110276066,
   "ia": true,
-  "sha256": "9ae1c8412067457024d211f4a283fbbe50ad69ab3c2cfc42593a684ac8eea5f3"
+  "sha256": "9ae1c8412067457024d211f4a283fbbe50ad69ab3c2cfc42593a684ac8eea5f3",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-cachoeirinha-20261219-1.mp4",
+  "gh_asset": 904100223,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br explica-fazendariogrande-20261219-1 Fazenda Rio Gran",
