@@ -932,7 +932,10 @@
   "drive_id": "1OjaH4G4gMi2ZoLYckoR3GvmakhHvuBvo",
   "tamanho": 99700788,
   "ia": true,
-  "sha256": "a36789c34c854d8b5989323d4c577b4aa48f26debfa3cf6fb7df100e13b9fb3a"
+  "sha256": "a36789c34c854d8b5989323d4c577b4aa48f26debfa3cf6fb7df100e13b9fb3a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-explica-mata-20261219-v2.mp4",
+  "gh_asset": 903828972,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4302105 Bento Gonçalves: a capital do vinho no coraç",
