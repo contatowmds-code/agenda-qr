@@ -1058,6 +1058,9 @@
   "drive_id": "1E_UW_wyPNPL6y0Aemqj_dkmp5QiUkhvI",
   "tamanho": 86438117,
   "ia": true,
-  "sha256": "a3c3d0ac8a787a5e6c72d5cf81415814d60b64cd35562068feed1a474dae20a4"
+  "sha256": "a3c3d0ac8a787a5e6c72d5cf81415814d60b64cd35562068feed1a474dae20a4",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-gramado.mp4",
+  "gh_asset": 904440394,
+  "drive_apagado": true
  }
 ]
