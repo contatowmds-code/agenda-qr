@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-18T23:56:21+00:00",
+ "conferido": "2026-12-19T02:23:53+00:00",
  "reels": [
+  {
+   "id": "18001259976021131",
+   "quando": "2026-12-19T02:14:04+0000",
+   "legenda": "Gramado parece um vilarejo da Europa, mas fica no Brasil #BrasilNoMapa #Gramado #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DhHOo-sNsm9/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17920100640507797",
    "quando": "2026-12-18T22:14:41+0000",
    "legenda": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
    "link": "https://www.instagram.com/reel/DhGzPNxBmdX/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18224457880356138",
@@ -383,18 +392,17 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "17980335942159842",
-   "quando": "2026-12-11T01:54:48+0000",
-   "legenda": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #BrasilNoMapa #SantiagoDoSul #SantaCatar",
-   "link": "https://www.instagram.com/reel/DgymCmJqrFo/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Gramado parece um vilarejo da Europa, mas fica no Brasil #Shorts",
+   "quando": "2026-12-19T02:11:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/9_KA-3bkHpI"
+  },
   {
    "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #Shorts",
    "quando": "2026-12-18T22:17:28Z",
@@ -582,7 +590,7 @@
   {
    "titulo": "Canindé de São Francisco: 5 mitos do sertão derrubados #Shorts",
    "quando": "2026-12-13T08:29:39Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WS8sBvgbgcU"
@@ -706,21 +714,13 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qwjrpc9Chc8"
-  },
-  {
-   "titulo": "Santiago do Sul (SC): a 3ª menor cidade de Santa Catarina nasceu de um quilombo #Shorts",
-   "quando": "2026-12-11T01:52:03Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/bkwZAKsW55E"
   }
  ],
  "facebook": [
   {
    "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
    "quando": "2026-12-18T22:18:01+0000",
-   "views": 39,
+   "views": 207,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/2352293325337934/"
   },
@@ -895,7 +895,7 @@
   {
    "titulo": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
    "quando": "2026-12-12T11:16:56+0000",
-   "views": 159,
+   "views": 160,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1884616822662402/"
   },
@@ -1006,6 +1006,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 101,
-  "media_count": 106
+  "media_count": 107
  }
 }

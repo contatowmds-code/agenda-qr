@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-18T23:56:21+00:00",
+ "conferido": "2026-12-19T02:23:53+00:00",
  "reels": [
+  {
+   "id": "18046451348814640",
+   "quando": "2026-12-19T00:37:44+0000",
+   "legenda": "Como a Renault faz um carro por minuto no Paraná? #ParanaenseNoMapa #Renault #Paraná",
+   "link": "https://www.instagram.com/reel/DhHDiorhhD4/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17948997684392081",
    "quando": "2026-12-18T22:05:14+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhGyKD7ncJ6/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18122336668812865",
@@ -369,22 +378,21 @@
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17915159322665342",
-   "quando": "2026-12-11T23:59:55+0000",
-   "legenda": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
-   "link": "https://www.instagram.com/reel/Dg09tVTi1I3/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
+   "quando": "2026-12-19T00:34:51Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3Ci_VMgYYhE"
+  },
+  {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -448,7 +456,7 @@
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
    "quando": "2026-12-13T18:36:26Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wRbB3AkHaZ8"
@@ -464,7 +472,7 @@
   {
    "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #Shorts",
    "quando": "2026-12-13T15:21:32Z",
-   "views": 485,
+   "views": 487,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/GEznV9uFN7o"
@@ -692,21 +700,20 @@
    "curtidas": 20,
    "comentarios": 2,
    "link": "https://youtu.be/w2HzbEbhidw"
-  },
-  {
-   "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #Shorts",
-   "quando": "2026-12-12T00:01:40Z",
-   "views": 382,
-   "curtidas": 6,
-   "comentarios": 4,
-   "link": "https://youtu.be/GSK-mK1P7Sg"
   }
  ],
  "facebook": [
   {
+   "titulo": "Como a Renault faz um carro por minuto no Paraná? #ParanaenseNoMapa #Renault #Paraná",
+   "quando": "2026-12-19T00:37:50+0000",
+   "views": 30,
+   "segundos": 75,
+   "link": "https://www.facebook.com/reel/30194230866873857/"
+  },
+  {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #ParanaenseNoMapa #Madero #Paraná",
    "quando": "2026-12-18T22:05:21+0000",
-   "views": 1,
+   "views": 5,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2371939773603802/"
   },
@@ -975,13 +982,6 @@
    "views": 2,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1800585744338711/"
-  },
-  {
-   "titulo": "General Carneiro (PR): a cidade fria com festa de carneiro recheado #ParanaenseNoMapa #GeneralCarneiro #Paraná",
-   "quando": "2026-12-12T00:00:00+0000",
-   "views": 176,
-   "segundos": 126,
-   "link": "https://www.facebook.com/reel/1707316224373657/"
   }
  ],
  "pagina": {
@@ -991,7 +991,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 214,
-  "media_count": 130
+  "followers_count": 215,
+  "media_count": 131
  }
 }
