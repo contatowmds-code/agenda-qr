@@ -960,7 +960,10 @@
   "sha256": "36b10b7fb6ed1ac962ae8efff8e0832171d08c981f6c7269d40c379c63253970",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-novo-airao.mp4",
   "gh_asset": 904372640,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "bGbqYtkrPOk"
+  }
  },
  {
   "id": "mapa-pr construtor-foz-do-iguacu Foz do Iguaçu: 275 quedas d",
