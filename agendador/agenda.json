@@ -1287,6 +1287,9 @@
   "drive_id": "1_lAhxlznzmhcVs5kWD3yKRJZvG-g_7lw",
   "tamanho": 90159628,
   "ia": true,
-  "sha256": "5fc008ac2202acb1503d2710a308ae5d8f4d3b91c1b64364e876eb29fded3dd2"
+  "sha256": "5fc008ac2202acb1503d2710a308ae5d8f4d3b91c1b64364e876eb29fded3dd2",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-sorocaba.mp4",
+  "gh_asset": 907306092,
+  "drive_apagado": true
  }
 ]
