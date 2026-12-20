@@ -1798,7 +1798,10 @@
   "sha256": "5c0483650fb57388ee849c55ab1cf39b1188ae30b079eb0e00dfc6e3ad508745",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-explica-sinop-20261220-1.mp4",
   "gh_asset": 909936483,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "r5EYvjwyiLw"
+  }
  },
  {
   "id": "mapa-pr explica-piraquara-20261220-1 Onde nasce o Iguaçu? Pi",
