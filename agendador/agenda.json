@@ -1848,7 +1848,10 @@
   "sha256": "16ba37fee58ba4008122975a372eef1bfa410bde28c437b1a72b935247b92523",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-explica-caruaru-20261220-1.mp4",
   "gh_asset": 909971870,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "_xW9lkcgOsI"
+  }
  },
  {
   "id": "mapa-rs 4309258-v2 Guabiju: a Capital Nacional do Guabiju!",
