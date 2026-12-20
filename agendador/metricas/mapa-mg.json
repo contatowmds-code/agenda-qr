@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T22:00:50+00:00",
+ "conferido": "2026-12-20T00:27:35+00:00",
  "reels": [
+  {
+   "id": "18130397012055227",
+   "quando": "2026-12-19T22:19:04+0000",
+   "legenda": "Queijo da Canastra é julgado em Bambuí: veja como #MineiroNoMapa #Bambuí #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhJYiTAv0ux/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18139052197740298",
    "quando": "2026-12-19T19:41:48+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhJGiYph5Fq/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18188500732426068",
@@ -35,7 +44,7 @@
    "legenda": "São João del Rei: o trem a vapor de 1881 que ainda roda #MineiroNoMapa #MinasGerais",
    "link": "https://www.instagram.com/reel/DhIQpSrBtBb/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -395,30 +404,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18128873849319456",
-   "quando": "2026-12-12T09:58:55+0000",
-   "legenda": "Como o ouro virou Ouro Preto? #MineiroNoMapa #OuroPreto #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg2CSXBIm27/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Queijo da Canastra é julgado em Bambuí: veja como #Shorts",
+   "quando": "2026-12-19T22:16:41Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/eFWjeQA6SbQ"
+  },
+  {
    "titulo": "Cataguases: a cidade mineira da arquitetura moderna #Shorts",
    "quando": "2026-12-19T19:39:26Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 2,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/hdQYsYL6OyU"
   },
   {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
    "quando": "2026-12-19T17:11:38Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Q8peq2J8ggI"
@@ -434,7 +442,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
    "quando": "2026-12-19T11:48:53Z",
-   "views": 10,
+   "views": 12,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/TgRl9z68KtA"
@@ -450,7 +458,7 @@
   {
    "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-19T04:40:55Z",
-   "views": 25,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ORcaXRdt32c"
@@ -475,7 +483,7 @@
    "titulo": "Como a Cooxupé leva o café do pé à xícara? #Shorts",
    "quando": "2026-12-18T19:50:18Z",
    "views": 29,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/fdxTQQ9yB7g"
   },
@@ -490,8 +498,8 @@
   {
    "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #Shorts",
    "quando": "2026-12-18T17:19:01Z",
-   "views": 30,
-   "curtidas": 2,
+   "views": 31,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Lr937nTB-OU"
   },
@@ -499,7 +507,7 @@
    "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #Shorts",
    "quando": "2026-12-18T16:41:26Z",
    "views": 61,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m05K16HJC6g"
   },
@@ -538,7 +546,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 179,
+   "views": 181,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -682,7 +690,7 @@
   {
    "titulo": "Lagoa Santa: a youtuber Emilly Vick é daqui e você nem sabia #Shorts",
    "quando": "2026-12-12T15:15:13Z",
-   "views": 39,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/qlMan-lm4_w"
@@ -718,17 +726,16 @@
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/S6iWOCEWNhY"
-  },
-  {
-   "titulo": "Como a Usiminas faz aço? #Shorts",
-   "quando": "2026-12-12T09:52:40Z",
-   "views": 22,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/AqvigULTRFs"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Queijo da Canastra é julgado em Bambuí: veja como #MineiroNoMapa #Bambuí #MinasGerais",
+   "quando": "2026-12-19T22:19:11+0000",
+   "views": 7,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/1693986865466026/"
+  },
   {
    "titulo": "Cataguases: a cidade mineira da arquitetura moderna #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-19T19:41:55+0000",
@@ -739,7 +746,7 @@
   {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-19T17:14:34+0000",
-   "views": 42,
+   "views": 43,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1819309609370861/"
   },
@@ -753,7 +760,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-19T11:51:00+0000",
-   "views": 196,
+   "views": 199,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1180927834346763/"
   },
@@ -788,7 +795,7 @@
   {
    "titulo": "Como a Cooxupé leva o café do pé à xícara? #MineiroNoMapa #Café #Guaxupé",
    "quando": "2026-12-18T19:48:55+0000",
-   "views": 205,
+   "views": 206,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1495389482542178/"
   },
@@ -1001,13 +1008,6 @@
    "views": 0,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1203169205611419/"
-  },
-  {
-   "titulo": "Como o ouro virou Ouro Preto? #MineiroNoMapa #OuroPreto #MinasGerais",
-   "quando": "2026-12-12T09:59:03+0000",
-   "views": 89,
-   "segundos": 71,
-   "link": "https://www.facebook.com/reel/1063116523469054/"
   }
  ],
  "pagina": {
@@ -1017,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3110,
-  "media_count": 136
+  "followers_count": 3117,
+  "media_count": 137
  }
 }

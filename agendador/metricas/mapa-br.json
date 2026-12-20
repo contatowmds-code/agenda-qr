@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T22:00:50+00:00",
+ "conferido": "2026-12-20T00:27:35+00:00",
  "reels": [
+  {
+   "id": "18621828568070576",
+   "quando": "2026-12-20T00:21:07+0000",
+   "legenda": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
+   "link": "https://www.instagram.com/reel/DhJmgcoIEkg/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17946290925396658",
    "quando": "2026-12-19T13:33:11+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhIcVFkuBV5/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18200768305402006",
@@ -357,18 +366,17 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18139519483804869",
-   "quando": "2026-12-12T06:51:36+0000",
-   "legenda": "Como Itaipu gera luz? De rio a tomada em 5 passos #BrasilNoMapa #Itaipu #Energia",
-   "link": "https://www.instagram.com/reel/Dg1s05CRj_N/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
+   "quando": "2026-12-20T00:18:21Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Xd731vNzTRI"
+  },
   {
    "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #Shorts",
    "quando": "2026-12-19T13:31:09Z",
@@ -380,7 +388,7 @@
   {
    "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #Shorts",
    "quando": "2026-12-19T12:06:15Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PCwgSHtugic"
@@ -388,7 +396,7 @@
   {
    "titulo": "Natal: a capital com um parque de dunas no meio da cidade #Shorts",
    "quando": "2026-12-19T10:26:38Z",
-   "views": 5,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uYnfLwK8nrY"
@@ -396,7 +404,7 @@
   {
    "titulo": "Bonito: o rio onde você flutua num aquário a céu aberto #Shorts",
    "quando": "2026-12-19T08:53:35Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dVDtMtnnvUU"
@@ -508,7 +516,7 @@
   {
    "titulo": "Como a erva-mate vira chimarrão? #Shorts",
    "quando": "2026-12-14T08:14:44Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NUYyqNHGFJc"
@@ -680,21 +688,13 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ARjQQjoJVew"
-  },
-  {
-   "titulo": "Como Itaipu gera luz? De rio a tomada em 5 passos #Shorts",
-   "quando": "2026-12-12T08:04:21Z",
-   "views": 2,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/UVxEQDBbLGI"
   }
  ],
  "facebook": [
   {
    "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #BrasilNoMapa #Turismo #Jericoacoara",
    "quando": "2026-12-19T13:54:43+0000",
-   "views": 80,
+   "views": 121,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1144903258357115/"
   },
@@ -729,14 +729,14 @@
   {
    "titulo": "Foz do Iguaçu: onde 3 países se olham de frente #BrasilNoMapa #Turismo #Brasil",
    "quando": "2026-12-19T05:46:31+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1653241729134789/"
   },
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
    "quando": "2026-12-19T03:16:23+0000",
-   "views": 170,
+   "views": 171,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1206041719046537/"
   },
@@ -750,7 +750,7 @@
   {
    "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
    "quando": "2026-12-18T22:18:01+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/2352293325337934/"
   },
@@ -806,7 +806,7 @@
   {
    "titulo": "Como a cana vira etanol e açúcar? #BrasilNoMapa #Cana #SãoPaulo",
    "quando": "2026-12-13T17:37:57+0000",
-   "views": 168,
+   "views": 169,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/2064069314291691/"
   },
@@ -974,12 +974,12 @@
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 19,
-  "fan_count": 19
+  "followers_count": 20,
+  "fan_count": 20
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 101,
-  "media_count": 114
+  "media_count": 115
  }
 }

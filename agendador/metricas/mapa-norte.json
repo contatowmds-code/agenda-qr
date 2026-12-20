@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-19T22:00:50+00:00",
+ "conferido": "2026-12-20T00:27:35+00:00",
  "reels": [
+  {
+   "id": "18111935698979868",
+   "quando": "2026-12-19T22:59:55+0000",
+   "legenda": "Guaraí (TO): a melancia que viaja até a Argentina #NorteNoMapa #Tocantins #Guaraí",
+   "link": "https://www.instagram.com/reel/DhJdLegsBbk/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17903555079610745",
    "quando": "2026-12-19T13:17:15+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhIaiKsBYLr/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18000578247116836",
@@ -357,22 +366,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18086012270752519",
-   "quando": "2026-12-12T09:40:54+0000",
-   "legenda": "Como a seringueira da Amazônia vira pneu? #NorteNoMapa #Borracha #Amazônia",
-   "link": "https://www.instagram.com/reel/Dg2APlWsOG_/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #Shorts",
+   "quando": "2026-12-19T22:57:12Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vIE9pIbvXDc"
+  },
+  {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #Shorts",
    "quando": "2026-12-19T13:15:09Z",
-   "views": 1,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7x4j8th74DU"
@@ -380,7 +388,7 @@
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #Shorts",
    "quando": "2026-12-19T10:53:22Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KKzMFvWvbjs"
@@ -388,7 +396,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -396,7 +404,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
@@ -404,7 +412,7 @@
   {
    "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #Shorts",
    "quando": "2026-12-19T06:52:26Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UQ-XzxOjPzU"
@@ -412,7 +420,7 @@
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #Shorts",
    "quando": "2026-12-19T04:21:40Z",
-   "views": 22,
+   "views": 24,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/bGbqYtkrPOk"
@@ -420,8 +428,8 @@
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #Shorts",
    "quando": "2026-12-19T03:14:27Z",
-   "views": 10,
-   "curtidas": 0,
+   "views": 11,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sAu2bxOmGt0"
   },
@@ -452,7 +460,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 181,
+   "views": 185,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -468,7 +476,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 184,
+   "views": 194,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -484,7 +492,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 561,
+   "views": 583,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
@@ -644,7 +652,7 @@
   {
    "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #Shorts",
    "quando": "2026-12-13T08:43:35Z",
-   "views": 197,
+   "views": 198,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KEpKNqjMQDE"
@@ -668,7 +676,7 @@
   {
    "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
    "quando": "2026-12-13T08:40:55Z",
-   "views": 950,
+   "views": 952,
    "curtidas": 18,
    "comentarios": 8,
    "link": "https://youtu.be/qJbV0bVw4Zs"
@@ -680,28 +688,27 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gVxwGsgjYdo"
-  },
-  {
-   "titulo": "Do pé de açaí à tigela: 5 passos que ninguém mostra #Shorts",
-   "quando": "2026-12-13T08:38:52Z",
-   "views": 64,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/PV8hrmNmZIs"
   }
  ],
  "facebook": [
   {
+   "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #NorteNoMapa #Tocantins #Guaraí",
+   "quando": "2026-12-19T22:59:47+0000",
+   "views": 74,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1162194936693730/"
+  },
+  {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T13:17:21+0000",
-   "views": 122,
+   "views": 176,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4453425228288387/"
   },
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T10:54:38+0000",
-   "views": 245,
+   "views": 247,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1727858348711949/"
   },
@@ -736,7 +743,7 @@
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #NorteNoMapa #Manacapuru #Ciranda",
    "quando": "2026-12-19T03:13:12+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/30200844386168256/"
   },
@@ -963,13 +970,6 @@
    "views": 1,
    "segundos": 66,
    "link": "https://www.facebook.com/reel/2516577902084626/"
-  },
-  {
-   "titulo": "Como a seringueira da Amazônia vira pneu? #NorteNoMapa #Borracha #Amazônia",
-   "quando": "2026-12-12T09:41:01+0000",
-   "views": 258,
-   "segundos": 64,
-   "link": "https://www.facebook.com/reel/2354679352041653/"
   }
  ],
  "pagina": {
@@ -979,7 +979,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 40,
-  "media_count": 125
+  "followers_count": 41,
+  "media_count": 126
  }
 }

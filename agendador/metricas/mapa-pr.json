@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-19T22:00:50+00:00",
+ "conferido": "2026-12-20T00:27:35+00:00",
  "reels": [
+  {
+   "id": "18237943387332413",
+   "quando": "2026-12-19T22:46:41+0000",
+   "legenda": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #ParanaenseNoMapa #Paraná",
+   "link": "https://www.instagram.com/reel/DhJbqewBPW-/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17937143856166647",
+   "quando": "2026-12-19T22:34:20+0000",
+   "legenda": "Guaratuba: a serra, a baía e o mar numa só cidade #ParanaenseNoMapa #Turismo #Paraná",
+   "link": "https://www.instagram.com/reel/DhJaQ2LyhDI/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17959825038282593",
    "quando": "2026-12-19T20:13:58+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhJKLY_hgKu/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18111820556207938",
@@ -343,39 +361,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18111897859952434",
-   "quando": "2026-12-12T09:26:25+0000",
-   "legenda": "A viagem do grão na Coamo: 6 passos do campo ao silo #ParanaenseNoMapa #Coamo #Paraná",
-   "link": "https://www.instagram.com/reel/Dg1-gl5txU9/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17884964826543305",
-   "quando": "2026-12-12T09:13:03+0000",
-   "legenda": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
-   "link": "https://www.instagram.com/reel/Dg19BToIjw0/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #Shorts",
+   "quando": "2026-12-19T22:43:28Z",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_OdvzkIhdcQ"
+  },
+  {
+   "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #Shorts",
+   "quando": "2026-12-19T22:31:57Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/T9w0NAivgV8"
+  },
+  {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 340,
-   "curtidas": 10,
+   "views": 341,
+   "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/qQoutGpxbHQ"
   },
   {
    "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #Shorts",
    "quando": "2026-12-19T16:40:48Z",
-   "views": 7,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3uSojWppavg"
@@ -383,7 +399,7 @@
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 10,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
@@ -391,7 +407,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 15,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -399,7 +415,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 743,
+   "views": 767,
    "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -407,7 +423,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 132,
+   "views": 148,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
@@ -415,7 +431,7 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 474,
+   "views": 493,
    "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -511,7 +527,7 @@
   {
    "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #Shorts",
    "quando": "2026-12-13T15:21:32Z",
-   "views": 489,
+   "views": 490,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/GEznV9uFN7o"
@@ -667,25 +683,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6a6SAzP6uT8"
-  },
-  {
-   "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #Shorts",
-   "quando": "2026-12-12T09:27:54Z",
-   "views": 213,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/Q5-Y23lkGTE"
-  },
-  {
-   "titulo": "Como o trigo vira pão? Do campo à mesa #Shorts",
-   "quando": "2026-12-12T09:14:34Z",
-   "views": 1047,
-   "curtidas": 30,
-   "comentarios": 0,
-   "link": "https://youtu.be/ajHjrW8E2xQ"
   }
  ],
  "facebook": [
+  {
+   "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #ParanaenseNoMapa #Paraná",
+   "quando": "2026-12-19T22:46:30+0000",
+   "views": 0,
+   "segundos": 121,
+   "link": "https://www.facebook.com/reel/3004080349945648/"
+  },
+  {
+   "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #ParanaenseNoMapa #Turismo #Paraná",
+   "quando": "2026-12-19T22:34:10+0000",
+   "views": 60,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1832485971306173/"
+  },
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T20:14:05+0000",
@@ -696,7 +710,7 @@
   {
    "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T16:43:31+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1823428008921876/"
   },
@@ -724,7 +738,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T04:27:11+0000",
-   "views": 223,
+   "views": 224,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2266575234295699/"
   },
@@ -951,20 +965,6 @@
    "views": 134,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1608856540914880/"
-  },
-  {
-   "titulo": "A viagem do grão na Coamo: 6 passos do campo ao silo #ParanaenseNoMapa #Coamo #Paraná",
-   "quando": "2026-12-12T09:26:30+0000",
-   "views": 157,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1806976657659706/"
-  },
-  {
-   "titulo": "Como o trigo vira pão? Do campo à mesa #ParanaenseNoMapa #Trigo #Paraná",
-   "quando": "2026-12-12T09:13:11+0000",
-   "views": 153,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/1741091547581724/"
   }
  ],
  "pagina": {
@@ -975,6 +975,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 219,
-  "media_count": 138
+  "media_count": 140
  }
 }

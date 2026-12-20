@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-19T22:00:50+00:00",
+ "conferido": "2026-12-20T00:27:35+00:00",
  "reels": [
+  {
+   "id": "18139279894706680",
+   "quando": "2026-12-19T22:27:06+0000",
+   "legenda": "Itapema: o mirante de 26 m e a Meia Praia #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DhJZbfzug5w/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17962370451335893",
    "quando": "2026-12-19T21:57:26+0000",
    "legenda": "Navegantes: da vila de pescadores ao porto e ao aeroporto #CatarinenseNoMapa #Navegantes #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhJWBpzNtvx/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "17919683766576347",
@@ -432,38 +441,37 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18087044492739423",
-   "quando": "2026-12-16T16:40:33+0000",
-   "legenda": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
-   "link": "https://www.instagram.com/reel/DhBDYEro29O/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Itapema: o mirante de 26 m e a Meia Praia #Shorts",
+   "quando": "2026-12-19T22:24:43Z",
+   "views": 30,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/mK-jmrbbq9Q"
+  },
+  {
    "titulo": "Navegantes: da vila de pescadores ao porto e ao aeroporto #Shorts",
    "quando": "2026-12-19T21:54:42Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 80,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/nMXhUu8Zlpg"
   },
   {
    "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
    "quando": "2026-12-19T13:05:57Z",
-   "views": 48,
-   "curtidas": 3,
+   "views": 55,
+   "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/xSW1s4-OV0Q"
   },
   {
    "titulo": "Gaspar: a cidade que veste a moda infantil do Brasil #Shorts",
    "quando": "2026-12-19T11:05:30Z",
-   "views": 36,
+   "views": 38,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/nPg_DydBIZ8"
@@ -471,7 +479,7 @@
   {
    "titulo": "Nova Veneza: a gôndola no meio de SC #Shorts",
    "quando": "2026-12-19T07:22:46Z",
-   "views": 229,
+   "views": 240,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
@@ -479,7 +487,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 152,
+   "views": 155,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -487,7 +495,7 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 353,
+   "views": 360,
    "curtidas": 12,
    "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
@@ -495,15 +503,15 @@
   {
    "titulo": "Criciúma: a única mina de carvão visitável da América Latina #Shorts",
    "quando": "2026-12-19T01:46:42Z",
-   "views": 260,
-   "curtidas": 12,
+   "views": 289,
+   "curtidas": 13,
    "comentarios": 6,
    "link": "https://youtu.be/XJR1KPO3F28"
   },
   {
    "titulo": "Como a Hering faz malha? Da fábrica de Blumenau à loja #Shorts",
    "quando": "2026-12-18T19:35:13Z",
-   "views": 31,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fu-OGc4WHRk"
@@ -695,7 +703,7 @@
   {
    "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #Shorts",
    "quando": "2026-12-17T09:35:51Z",
-   "views": 302,
+   "views": 303,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/gVV7aTlpbUg"
@@ -755,21 +763,20 @@
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/BfwRtLGefyk"
-  },
-  {
-   "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #Shorts",
-   "quando": "2026-12-16T16:38:14Z",
-   "views": 66,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/55QOKuNKeVI"
   }
  ],
  "facebook": [
   {
+   "titulo": "Itapema: o mirante de 26 m e a Meia Praia #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "quando": "2026-12-19T22:27:14+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1197118366584020/"
+  },
+  {
    "titulo": "Navegantes: da vila de pescadores ao porto e ao aeroporto #CatarinenseNoMapa #Navegantes #SantaCatarina",
    "quando": "2026-12-19T21:57:17+0000",
-   "views": 1,
+   "views": 17,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/2319733475588166/"
   },
@@ -874,7 +881,7 @@
   {
    "titulo": "Urubici (SC): estrada dentro de uma rocha de 90 m #CatarinenseNoMapa #Urubici #SantaCatarina",
    "quando": "2026-12-18T03:48:22+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1022606737075708/"
   },
@@ -1038,13 +1045,6 @@
    "views": 202,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1837242270699883/"
-  },
-  {
-   "titulo": "Joaçaba: 8ª melhor cidade do Brasil e Carnaval gigante #catarinensenomapa #santacatarina #joacaba",
-   "quando": "2026-12-16T16:40:40+0000",
-   "views": 208,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/1028321746408236/"
   }
  ],
  "pagina": {
@@ -1055,6 +1055,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13621,
-  "media_count": 216
+  "media_count": 217
  }
 }
