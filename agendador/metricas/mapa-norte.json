@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-20T00:27:35+00:00",
+ "conferido": "2026-12-20T03:32:56+00:00",
  "reels": [
+  {
+   "id": "18000054807061723",
+   "quando": "2026-12-20T03:29:07+0000",
+   "legenda": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #NorteNoMapa #Turismo #Amazonia",
+   "link": "https://www.instagram.com/reel/DhJ7-7_Ns9B/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18031195016939816",
+   "quando": "2026-12-20T02:24:38+0000",
+   "legenda": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #NorteNoMapa #Turismo #Amazonas",
+   "link": "https://www.instagram.com/reel/DhJ0pd9i18e/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18111935698979868",
    "quando": "2026-12-19T22:59:55+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhJdLegsBbk/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17903555079610745",
@@ -53,8 +71,13 @@
    "legenda": "Vilhena: a cidade nascida de um posto de telégrafo #NorteNoMapa #Rondonia #Turismo",
    "link": "https://www.instagram.com/reel/DhHusNSsQKX/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Que rio e esse no meio da cidade..?? Quando morei lá não tinha..."
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18091451345358960",
@@ -348,39 +371,37 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18150679654590782",
-   "quando": "2026-12-12T12:02:38+0000",
-   "legenda": "Como a castanha-do-pará chega da floresta à sua mesa? #NorteNoMapa #Castanha #Pará",
-   "link": "https://www.instagram.com/reel/Dg2QbfniEGN/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18132961400481024",
-   "quando": "2026-12-12T11:05:33+0000",
-   "legenda": "Como o guaraná de Maués vira bastão e chega ao seu copo? #NorteNoMapa #Guaraná",
-   "link": "https://www.instagram.com/reel/Dg2J44swHuL/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #Shorts",
-   "quando": "2026-12-19T22:57:12Z",
+   "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #Shorts",
+   "quando": "2026-12-20T03:27:40Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/pzGE55xF92c"
+  },
+  {
+   "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #Shorts",
+   "quando": "2026-12-20T02:21:54Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/j4C1Qb6PRi4"
+  },
+  {
+   "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #Shorts",
+   "quando": "2026-12-19T22:57:12Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/vIE9pIbvXDc"
   },
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #Shorts",
    "quando": "2026-12-19T13:15:09Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7x4j8th74DU"
@@ -396,7 +417,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -404,7 +425,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
@@ -420,7 +441,7 @@
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #Shorts",
    "quando": "2026-12-19T04:21:40Z",
-   "views": 24,
+   "views": 31,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/bGbqYtkrPOk"
@@ -452,7 +473,7 @@
   {
    "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
    "quando": "2026-12-18T18:54:36Z",
-   "views": 131,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IjQ17fQrYSs"
@@ -461,7 +482,7 @@
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
    "views": 185,
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
   },
@@ -476,8 +497,8 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 194,
-   "curtidas": 5,
+   "views": 200,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
   },
@@ -548,7 +569,7 @@
   {
    "titulo": "Como o cupuaçu vira suco e chocolate? #Shorts",
    "quando": "2026-12-14T10:50:12Z",
-   "views": 233,
+   "views": 234,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sQshc-b4sbo"
@@ -668,47 +689,45 @@
   {
    "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #Shorts",
    "quando": "2026-12-13T08:42:12Z",
-   "views": 361,
+   "views": 362,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7Zpq3MXL1v0"
-  },
-  {
-   "titulo": "Como Parintins foi construída: da ilha ribeirinha ao Bumbódromo #Shorts",
-   "quando": "2026-12-13T08:40:55Z",
-   "views": 952,
-   "curtidas": 18,
-   "comentarios": 8,
-   "link": "https://youtu.be/qJbV0bVw4Zs"
-  },
-  {
-   "titulo": "Como o tacacá chega do pé de mandioca à cuia? #Shorts",
-   "quando": "2026-12-13T08:39:15Z",
-   "views": 326,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/gVxwGsgjYdo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #NorteNoMapa #Turismo #Amazonia",
+   "quando": "2026-12-20T03:28:59+0000",
+   "views": 0,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1562951858993311/"
+  },
+  {
+   "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #NorteNoMapa #Turismo #Amazonas",
+   "quando": "2026-12-20T02:24:44+0000",
+   "views": 31,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1854194269034700/"
+  },
+  {
    "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #NorteNoMapa #Tocantins #Guaraí",
    "quando": "2026-12-19T22:59:47+0000",
-   "views": 74,
+   "views": 223,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1162194936693730/"
   },
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T13:17:21+0000",
-   "views": 176,
+   "views": 197,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4453425228288387/"
   },
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T10:54:38+0000",
-   "views": 247,
+   "views": 250,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1727858348711949/"
   },
@@ -722,21 +741,21 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #NorteNoMapa #Pará #Turismo",
    "quando": "2026-12-19T08:09:09+0000",
-   "views": 317,
+   "views": 318,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1176799925328077/"
   },
   {
    "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #NorteNoMapa #Rondonia #Turismo",
    "quando": "2026-12-19T06:54:11+0000",
-   "views": 0,
+   "views": 2,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1736679611353059/"
   },
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #NorteNoMapa #Amazonas #Turismo",
    "quando": "2026-12-19T04:23:31+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1194440436441270/"
   },
@@ -956,30 +975,16 @@
    "views": 247,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1173444008394859/"
-  },
-  {
-   "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #NorteNoMapa #Castanha #Pará",
-   "quando": "2026-12-12T12:02:46+0000",
-   "views": 0,
-   "segundos": 65,
-   "link": "https://www.facebook.com/reel/4684742945074315/"
-  },
-  {
-   "titulo": "Como o guaraná de Maués vira bastão e chega ao seu copo? #NorteNoMapa #Guaraná",
-   "quando": "2026-12-12T11:05:40+0000",
-   "views": 1,
-   "segundos": 66,
-   "link": "https://www.facebook.com/reel/2516577902084626/"
   }
  ],
  "pagina": {
   "name": "Norte No Mapa",
-  "followers_count": 14,
-  "fan_count": 14
+  "followers_count": 18,
+  "fan_count": 18
  },
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 41,
-  "media_count": 126
+  "media_count": 128
  }
 }

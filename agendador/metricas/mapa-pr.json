@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-20T00:27:35+00:00",
+ "conferido": "2026-12-20T03:32:56+00:00",
  "reels": [
+  {
+   "id": "18143019553648054",
+   "quando": "2026-12-20T03:07:04+0000",
+   "legenda": "Guaíra: onde ficava a maior cachoeira do mundo #ParanaenseNoMapa #Turismo #Paraná",
+   "link": "https://www.instagram.com/reel/DhJ5fqKtPrq/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17997654330076649",
+   "quando": "2026-12-20T01:27:11+0000",
+   "legenda": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #ParanaenseNoMapa #Turismo #Paraná",
+   "link": "https://www.instagram.com/reel/DhJuB8hhO2M/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18237943387332413",
    "quando": "2026-12-19T22:46:41+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhJbqewBPW-/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17937143856166647",
@@ -343,31 +361,29 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18649973434026521",
-   "quando": "2026-12-12T10:18:43+0000",
-   "legenda": "Como o pinus vira papel? Do Paraná à sua mão #ParanaenseNoMapa #Papel #Paraná",
-   "link": "https://www.instagram.com/reel/Dg2EiFDhaSF/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18657182149019265",
-   "quando": "2026-12-12T09:30:28+0000",
-   "legenda": "Coamo: 6 mitos e verdades que você nunca ouviu #ParanaenseNoMapa #Coamo #Paraná",
-   "link": "https://www.instagram.com/reel/Dg1_A2KoTLR/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
+   "quando": "2026-12-20T03:04:55Z",
+   "views": 7,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/5yxjS1N-sl4"
+  },
+  {
+   "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
+   "quando": "2026-12-20T01:24:46Z",
+   "views": 376,
+   "curtidas": 18,
+   "comentarios": 1,
+   "link": "https://youtu.be/dfdr7kdQoSo"
+  },
+  {
    "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #Shorts",
    "quando": "2026-12-19T22:43:28Z",
-   "views": 5,
+   "views": 67,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_OdvzkIhdcQ"
@@ -375,7 +391,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #Shorts",
    "quando": "2026-12-19T22:31:57Z",
-   "views": 4,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/T9w0NAivgV8"
@@ -383,8 +399,8 @@
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 341,
-   "curtidas": 15,
+   "views": 547,
+   "curtidas": 25,
    "comentarios": 0,
    "link": "https://youtu.be/qQoutGpxbHQ"
   },
@@ -399,7 +415,7 @@
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 12,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
@@ -407,7 +423,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -415,7 +431,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 767,
+   "views": 791,
    "curtidas": 24,
    "comentarios": 1,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -423,7 +439,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 148,
+   "views": 164,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
@@ -447,7 +463,7 @@
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 11,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -455,7 +471,7 @@
   {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #Shorts",
    "quando": "2026-12-18T16:36:15Z",
-   "views": 3,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g1Q8VLxdsco"
@@ -463,7 +479,7 @@
   {
    "titulo": "Como funciona o Jardim Botânico de Curitiba? #Shorts",
    "quando": "2026-12-17T19:24:48Z",
-   "views": 412,
+   "views": 413,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CSKQIz4HByc"
@@ -479,8 +495,8 @@
   {
    "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #Shorts",
    "quando": "2026-12-17T18:25:34Z",
-   "views": 720,
-   "curtidas": 7,
+   "views": 722,
+   "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/sDKoqSJBYas"
   },
@@ -495,7 +511,7 @@
   {
    "titulo": "Como o vento esculpiu Vila Velha? #Shorts",
    "quando": "2026-12-17T17:50:51Z",
-   "views": 199,
+   "views": 200,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NiNNrs1MH-c"
@@ -503,7 +519,7 @@
   {
    "titulo": "Como o trem desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T15:33:18Z",
-   "views": 114,
+   "views": 115,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
@@ -511,7 +527,7 @@
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
    "quando": "2026-12-13T18:36:26Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wRbB3AkHaZ8"
@@ -519,7 +535,7 @@
   {
    "titulo": "Como o café do Paraná vira a sua xícara? #Shorts",
    "quando": "2026-12-13T16:59:40Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_xVwJSGSSZs"
@@ -527,7 +543,7 @@
   {
    "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #Shorts",
    "quando": "2026-12-13T15:21:32Z",
-   "views": 490,
+   "views": 492,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/GEznV9uFN7o"
@@ -535,7 +551,7 @@
   {
    "titulo": "Como funciona o ônibus-tubo de Curitiba? #Shorts",
    "quando": "2026-12-13T13:16:34Z",
-   "views": 203,
+   "views": 205,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/ToLQUP7IIPg"
@@ -543,7 +559,7 @@
   {
    "titulo": "Como o Madero funciona? Da cozinha central ao prato #Shorts",
    "quando": "2026-12-13T11:36:15Z",
-   "views": 185,
+   "views": 187,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/VwMAhjY8eZM"
@@ -607,7 +623,7 @@
   {
    "titulo": "Como a Coamo funciona? Do grão ao óleo no Paraná #Shorts",
    "quando": "2026-12-12T18:45:18Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/5Reqx6UhiEU"
@@ -667,25 +683,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/-PY2s0LSHMI"
-  },
-  {
-   "titulo": "Como o pinus vira papel? Do Paraná à sua mão #Shorts",
-   "quando": "2026-12-12T10:21:01Z",
-   "views": 16,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/fAGBLYnhR8Q"
-  },
-  {
-   "titulo": "Coamo: 6 mitos e verdades que você nunca ouviu #Shorts",
-   "quando": "2026-12-12T09:32:44Z",
-   "views": 12,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/6a6SAzP6uT8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #ParanaenseNoMapa #Turismo #Paraná",
+   "quando": "2026-12-20T03:07:12+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/2071256346901792/"
+  },
+  {
+   "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #ParanaenseNoMapa #Turismo #Paraná",
+   "quando": "2026-12-20T01:27:03+0000",
+   "views": 5,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/2414106312669767/"
+  },
   {
    "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-19T22:46:30+0000",
@@ -696,7 +710,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T22:34:10+0000",
-   "views": 60,
+   "views": 221,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1832485971306173/"
   },
@@ -864,7 +878,7 @@
   {
    "titulo": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #ParanaenseNoMapa #Morretes",
    "quando": "2026-12-13T02:20:36+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/4799698566982441/"
   },
@@ -951,20 +965,6 @@
    "views": 0,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1189056573667453/"
-  },
-  {
-   "titulo": "Como o pinus vira papel? Do Paraná à sua mão #ParanaenseNoMapa #Papel #Paraná",
-   "quando": "2026-12-12T10:18:49+0000",
-   "views": 239,
-   "segundos": 69,
-   "link": "https://www.facebook.com/reel/952281621183676/"
-  },
-  {
-   "titulo": "Coamo: 6 mitos e verdades que você nunca ouviu #ParanaenseNoMapa #Coamo #Paraná",
-   "quando": "2026-12-12T09:30:34+0000",
-   "views": 134,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1608856540914880/"
   }
  ],
  "pagina": {
@@ -975,6 +975,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 219,
-  "media_count": 140
+  "media_count": 142
  }
 }

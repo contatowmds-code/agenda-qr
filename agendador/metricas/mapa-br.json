@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-20T00:27:35+00:00",
+ "conferido": "2026-12-20T03:32:56+00:00",
  "reels": [
+  {
+   "id": "18121141325466070",
+   "quando": "2026-12-20T03:26:17+0000",
+   "legenda": "Domingos Martins: a pedra de 1.822 metros que muda de cor #BrasilNoMapa #Turismo #Capixaba",
+   "link": "https://www.instagram.com/reel/DhJ7sR2B9XG/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18140278885677600",
+   "quando": "2026-12-20T02:01:53+0000",
+   "legenda": "Olinda: o centro histórico com 1.500 imóveis em 1,2 km² #BrasilNoMapa #Turismo #Pernambuco",
+   "link": "https://www.instagram.com/reel/DhJyCLYBCgL/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18621828568070576",
    "quando": "2026-12-20T00:21:07+0000",
    "legenda": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
    "link": "https://www.instagram.com/reel/DhJmgcoIEkg/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "17946290925396658",
@@ -348,27 +366,25 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18667620355033343",
-   "quando": "2026-12-12T07:18:06+0000",
-   "legenda": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #BrasilNoMapa #Biomas #Mitos",
-   "link": "https://www.instagram.com/reel/Dg1v3LOT3xN/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "17907427698608617",
-   "quando": "2026-12-12T06:55:42+0000",
-   "legenda": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #BrasilNoMapa #HorárioDeVerão #Brasil",
-   "link": "https://www.instagram.com/reel/Dg1tSs8hSsh/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Domingos Martins: a pedra de 1.822 metros que muda de cor #Shorts",
+   "quando": "2026-12-20T03:25:07Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NBr38PuyOkM"
+  },
+  {
+   "titulo": "Olinda: o centro histórico com 1.500 imóveis em 1,2 km² #Shorts",
+   "quando": "2026-12-20T01:59:57Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/RlgXM6un8Tc"
+  },
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
    "quando": "2026-12-20T00:18:21Z",
@@ -388,7 +404,7 @@
   {
    "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #Shorts",
    "quando": "2026-12-19T12:06:15Z",
-   "views": 5,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PCwgSHtugic"
@@ -396,7 +412,7 @@
   {
    "titulo": "Natal: a capital com um parque de dunas no meio da cidade #Shorts",
    "quando": "2026-12-19T10:26:38Z",
-   "views": 9,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uYnfLwK8nrY"
@@ -404,7 +420,7 @@
   {
    "titulo": "Bonito: o rio onde você flutua num aquário a céu aberto #Shorts",
    "quando": "2026-12-19T08:53:35Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dVDtMtnnvUU"
@@ -412,7 +428,7 @@
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #Shorts",
    "quando": "2026-12-19T06:41:55Z",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ppiAfu3vJiY"
@@ -420,7 +436,7 @@
   {
    "titulo": "Foz do Iguaçu: onde 3 países se olham de frente #Shorts",
    "quando": "2026-12-19T05:22:42Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/OgmJqJOjzrg"
@@ -428,7 +444,7 @@
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #Shorts",
    "quando": "2026-12-19T03:06:00Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/LGuVoE0N_MA"
@@ -672,29 +688,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_QfE3joaUNQ"
-  },
-  {
-   "titulo": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #Shorts",
-   "quando": "2026-12-12T08:24:39Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/ZmYpjH0YusI"
-  },
-  {
-   "titulo": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #Shorts",
-   "quando": "2026-12-12T08:12:11Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/ARjQQjoJVew"
   }
  ],
  "facebook": [
   {
+   "titulo": "Olinda: o centro histórico com 1.500 imóveis em 1,2 km² #BrasilNoMapa #Turismo #Pernambuco",
+   "quando": "2026-12-20T02:28:00+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/2115445262467148/"
+  },
+  {
+   "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
+   "quando": "2026-12-20T00:41:18+0000",
+   "views": 144,
+   "segundos": 80,
+   "link": "https://www.facebook.com/reel/1639922474026647/"
+  },
+  {
    "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #BrasilNoMapa #Turismo #Jericoacoara",
    "quando": "2026-12-19T13:54:43+0000",
-   "views": 121,
+   "views": 143,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1144903258357115/"
   },
@@ -722,7 +736,7 @@
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
    "quando": "2026-12-19T07:05:33+0000",
-   "views": 206,
+   "views": 207,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2302523646987916/"
   },
@@ -736,7 +750,7 @@
   {
    "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
    "quando": "2026-12-19T03:16:23+0000",
-   "views": 171,
+   "views": 172,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1206041719046537/"
   },
@@ -956,20 +970,6 @@
    "views": 0,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/2211997713036948/"
-  },
-  {
-   "titulo": "Mito ou verdade: o que quase todo mundo erra sobre os biomas do Brasil #BrasilNoMapa #Biomas #Mitos",
-   "quando": "2026-12-12T07:18:59+0000",
-   "views": 2,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1014551265054178/"
-  },
-  {
-   "titulo": "Como Itaipu gera luz? De rio a tomada em 5 passos #BrasilNoMapa #Itaipu #Energia",
-   "quando": "2026-12-12T06:53:22+0000",
-   "views": 0,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/3040141846335425/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 101,
-  "media_count": 115
+  "media_count": 117
  }
 }

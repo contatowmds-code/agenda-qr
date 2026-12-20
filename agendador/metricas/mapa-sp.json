@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-20T00:27:35+00:00",
+ "conferido": "2026-12-20T03:32:56+00:00",
  "reels": [
+  {
+   "id": "18138905536662934",
+   "quando": "2026-12-20T02:33:01+0000",
+   "legenda": "Marília: fósseis de titanossauros de 65 milhões de anos #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhJ1lrAiJjH/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18122293711812529",
    "quando": "2026-12-19T23:10:45+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhJedWPOdcN/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18021726923968476",
@@ -357,22 +366,21 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18361407268169831",
-   "quando": "2026-12-12T12:43:21+0000",
-   "legenda": "Como a Faber-Castell faz lápis em São Carlos #PaulistaNoMapa #FaberCastell #Lápis",
-   "link": "https://www.instagram.com/reel/Dg2VFcTB8Uw/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #Shorts",
+   "quando": "2026-12-20T02:30:49Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/z3LO2RKZils"
+  },
+  {
    "titulo": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #Shorts",
    "quando": "2026-12-19T23:09:06Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Z6YWw_XDwOE"
@@ -380,7 +388,7 @@
   {
    "titulo": "Cananéia: portugueses chegaram aqui em 1531 #Shorts",
    "quando": "2026-12-19T22:39:09Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HU9dT2rHxtg"
@@ -388,23 +396,23 @@
   {
    "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
    "quando": "2026-12-19T19:03:35Z",
-   "views": 80,
-   "curtidas": 6,
+   "views": 127,
+   "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/4AQeqbCp610"
   },
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #Shorts",
    "quando": "2026-12-19T18:59:47Z",
-   "views": 88,
-   "curtidas": 2,
+   "views": 102,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hziFz1qE8T8"
   },
   {
    "titulo": "Ribeirão Preto: a Capital Brasileira do Agronegócio #Shorts",
    "quando": "2026-12-19T18:58:38Z",
-   "views": 45,
+   "views": 52,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/ryGr8mmDFmY"
@@ -412,7 +420,7 @@
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 136,
+   "views": 153,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
@@ -420,7 +428,7 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 172,
+   "views": 204,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
@@ -428,7 +436,7 @@
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 121,
+   "views": 141,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
@@ -436,15 +444,15 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 98,
-   "curtidas": 3,
+   "views": 117,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
   },
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 66,
+   "views": 73,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -452,15 +460,15 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 462,
-   "curtidas": 15,
+   "views": 488,
+   "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
   },
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 516,
+   "views": 522,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
@@ -468,7 +476,7 @@
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
    "quando": "2026-12-18T19:54:42Z",
-   "views": 47,
+   "views": 49,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KOc2MlpIIEQ"
@@ -476,7 +484,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 282,
+   "views": 286,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -484,7 +492,7 @@
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 859,
+   "views": 863,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -492,7 +500,7 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 363,
+   "views": 399,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -500,7 +508,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 244,
+   "views": 254,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -508,7 +516,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 566,
+   "views": 577,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -548,7 +556,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 459,
+   "views": 460,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -556,7 +564,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 588,
+   "views": 590,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -564,7 +572,7 @@
   {
    "titulo": "Ubatuba não é só praia: mais de 80% é parque! #Shorts",
    "quando": "2026-12-14T19:16:32Z",
-   "views": 387,
+   "views": 388,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/W5PjrD8HPGc"
@@ -580,7 +588,7 @@
   {
    "titulo": "Mito ou verdade: a Bauducco nasceu numa fábrica gigante? #Shorts",
    "quando": "2026-12-14T19:15:54Z",
-   "views": 499,
+   "views": 500,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/2SWtKOadmls"
@@ -588,7 +596,7 @@
   {
    "titulo": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-14T19:15:43Z",
-   "views": 371,
+   "views": 372,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/ecUYVesiqE8"
@@ -604,7 +612,7 @@
   {
    "titulo": "Cacau Show: 3 mitos derrubados em Itapevi #Shorts",
    "quando": "2026-12-14T19:14:53Z",
-   "views": 297,
+   "views": 298,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/aTUSJk9HULA"
@@ -660,7 +668,7 @@
   {
    "titulo": "Como o azulejo é feito? #Shorts",
    "quando": "2026-12-13T20:49:24Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/i8sq5XL5iMw"
@@ -680,17 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/U6TbpCs3fas"
-  },
-  {
-   "titulo": "Como a Citrosuco faz suco de laranja em Matão? #Shorts",
-   "quando": "2026-12-13T20:48:56Z",
-   "views": 29,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/GYoAXHq7QpY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-20T02:54:15+0000",
+   "views": 0,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/2368701307196208/"
+  },
   {
    "titulo": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #PaulistaNoMapa #SãoPaulo",
    "quando": "2026-12-19T23:28:52+0000",
@@ -715,7 +722,7 @@
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T17:18:16+0000",
-   "views": 214,
+   "views": 215,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/40698021319846510/"
   },
@@ -757,7 +764,7 @@
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T05:02:14+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/29520351444323782/"
   },
@@ -813,7 +820,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #PaulistaNoMapa #CamposDoJordão #Turismo #Frio",
    "quando": "2026-12-18T10:56:17+0000",
-   "views": 208,
+   "views": 209,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/2066308777338510/"
   },
@@ -963,13 +970,6 @@
    "views": 0,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/2244859606070347/"
-  },
-  {
-   "titulo": "Cacau Show: 3 mitos derrubados em Itapevi #PaulistaNoMapa #CacauShow #SãoPaulo",
-   "quando": "2026-12-12T13:22:39+0000",
-   "views": 0,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/2181619582454033/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 195,
-  "media_count": 137
+  "media_count": 138
  }
 }

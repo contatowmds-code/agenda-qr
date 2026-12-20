@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-20T00:27:35+00:00",
+ "conferido": "2026-12-20T03:32:56+00:00",
  "reels": [
+  {
+   "id": "18143028148646420",
+   "quando": "2026-12-20T02:16:41+0000",
+   "legenda": "Novo Hamburgo: o bairro de casarões enxaimel de 1800 #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DhJzsKBPB5m/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17885403774548935",
    "quando": "2026-12-20T00:01:09+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhJkJDyN9Ts/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18041919971895196",
@@ -17,7 +26,7 @@
    "legenda": "Erechim: o maior estádio do interior gaúcho #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhJckgXNNP3/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -42,7 +51,7 @@
    "legenda": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhJH9aWA2G5/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 19,
    "comentarios": 0
   },
   {
@@ -123,7 +132,7 @@
    "legenda": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "link": "https://www.instagram.com/reel/DhHI1XLuQ71/",
    "tipo": "REELS",
-   "curtidas": 31,
+   "curtidas": 32,
    "comentarios": 0
   },
   {
@@ -393,22 +402,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18150112102596379",
-   "quando": "2026-12-12T18:57:57+0000",
-   "legenda": "Como nasce a geada no pampa gaúcho? #GauchoNoMapa #Geada #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg2_81iBtFt/",
-   "tipo": "REELS",
-   "curtidas": 46,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Novo Hamburgo: o bairro de casarões enxaimel de 1800 #Shorts",
+   "quando": "2026-12-20T02:14:35Z",
+   "views": 19,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Jl-mFj0kyHU"
+  },
+  {
    "titulo": "São Vendelino: 2.251 moradores e 170 anos de história 🌲 #Shorts",
    "quando": "2026-12-19T23:57:40Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1mnQCs8b-Ok"
@@ -440,15 +448,15 @@
   {
    "titulo": "Passo Fundo: a única Capital Nacional da Literatura #Shorts",
    "quando": "2026-12-19T17:19:43Z",
-   "views": 228,
-   "curtidas": 4,
+   "views": 240,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/c1cvcZTKKMM"
   },
   {
    "titulo": "Jaguarão: a cidade de fronteira com 800 imóveis históricos #Shorts",
    "quando": "2026-12-19T14:33:56Z",
-   "views": 24,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/CylRR8AB5y4"
@@ -456,7 +464,7 @@
   {
    "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #Shorts",
    "quando": "2026-12-19T12:37:49Z",
-   "views": 29,
+   "views": 34,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/FtKAtrZdgdM"
@@ -464,7 +472,7 @@
   {
    "titulo": "Torres: torres de pedra nascem direto do mar #Shorts",
    "quando": "2026-12-19T10:44:16Z",
-   "views": 122,
+   "views": 128,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/EQaLRNUcyNk"
@@ -472,15 +480,15 @@
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 1115,
-   "curtidas": 13,
+   "views": 1120,
+   "curtidas": 14,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
   },
   {
    "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #Shorts",
    "quando": "2026-12-19T04:46:58Z",
-   "views": 257,
+   "views": 265,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/MLTt-OyyuY0"
@@ -488,15 +496,15 @@
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #Shorts",
    "quando": "2026-12-19T02:59:26Z",
-   "views": 196,
-   "curtidas": 2,
+   "views": 200,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/WYyvGJjxgq8"
   },
   {
    "titulo": "Cambará do Sul: o abismo de 700 m que ninguém esquece #Shorts",
    "quando": "2026-12-19T02:20:11Z",
-   "views": 169,
+   "views": 171,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/zJRZiBygaI0"
@@ -576,7 +584,7 @@
   {
    "titulo": "Mata (RS): a cidade da pedra que já foi madeira #Shorts",
    "quando": "2026-12-17T19:46:19Z",
-   "views": 995,
+   "views": 996,
    "curtidas": 12,
    "comentarios": 4,
    "link": "https://youtu.be/aAH2zo0KKZM"
@@ -648,7 +656,7 @@
   {
    "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
    "quando": "2026-12-15T00:40:43Z",
-   "views": 49,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0ysCGiJCCVA"
@@ -716,17 +724,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XNEJXn_xEM8"
-  },
-  {
-   "titulo": "Como a Marcopolo faz um ônibus em Caxias do Sul? #Shorts",
-   "quando": "2026-12-12T16:57:05Z",
-   "views": 45,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/rwZ8BEXbsy4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Novo Hamburgo: o bairro de casarões enxaimel de 1800 #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "quando": "2026-12-20T02:16:48+0000",
+   "views": 1,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1509612727795863/"
+  },
   {
    "titulo": "São Vendelino: 2.251 moradores e 170 anos de história 🌲 #gauchonomapa #riograndedosul #saovendelino",
    "quando": "2026-12-20T00:01:15+0000",
@@ -751,7 +758,7 @@
   {
    "titulo": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T19:54:22+0000",
-   "views": 132,
+   "views": 169,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2189010178672297/"
   },
@@ -772,14 +779,14 @@
   {
    "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T12:40:06+0000",
-   "views": 203,
+   "views": 205,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/2373067006802327/"
   },
   {
    "titulo": "Torres: torres de pedra nascem direto do mar #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T10:46:34+0000",
-   "views": 153,
+   "views": 154,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1046015834527607/"
   },
@@ -793,28 +800,28 @@
   {
    "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #GauchoNoMapa #Turismo #Gramado",
    "quando": "2026-12-19T04:48:46+0000",
-   "views": 128,
+   "views": 129,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1720861659437746/"
   },
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #GauchoNoMapa #RioGrandeDoSul #Cachoeirinha",
    "quando": "2026-12-19T02:58:04+0000",
-   "views": 235,
+   "views": 236,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/30165367313152058/"
   },
   {
    "titulo": "Cambará do Sul: o abismo de 700 m que ninguém esquece #gauchonomapa #riograndedosul #cambaradosul",
    "quando": "2026-12-19T02:18:25+0000",
-   "views": 203,
+   "views": 204,
    "segundos": 143,
    "link": "https://www.facebook.com/reel/1020689097779919/"
   },
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "quando": "2026-12-19T01:23:09+0000",
-   "views": 172,
+   "views": 173,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/1191788369974337/"
   },
@@ -999,13 +1006,6 @@
    "views": 2,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1804371550863404/"
-  },
-  {
-   "titulo": "Como nasce a geada no pampa gaúcho? #GauchoNoMapa #Geada #RioGrandeDoSul",
-   "quando": "2026-12-12T18:58:03+0000",
-   "views": 1,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/1889704558692879/"
   }
  ],
  "pagina": {
@@ -1015,7 +1015,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2075,
-  "media_count": 196
+  "followers_count": 2081,
+  "media_count": 198
  }
 }
