@@ -2390,7 +2390,10 @@
   "drive_id": "1ThuONX727aSeBdOsi5Qf1xx8ZKvQ-oFx",
   "tamanho": 150595043,
   "ia": true,
-  "sha256": "f511c7b400ebb1ee0582bc02bc6c99a0e3549c3cdf76c666932520b22c7a3ebc"
+  "sha256": "f511c7b400ebb1ee0582bc02bc6c99a0e3549c3cdf76c666932520b22c7a3ebc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-melgaco-20261220-6.mp4",
+  "gh_asset": 912748485,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc explica-capinzal-20261220-6 Capinzal: a ponte pênsil",
