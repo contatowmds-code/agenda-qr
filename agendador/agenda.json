@@ -2417,7 +2417,10 @@
   "sha256": "24fc2657e6445a96713553d004f94aed1205617ca55ac2353c7490aaee28b3ec",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-explica-capinzal-20261220-6.mp4",
   "gh_asset": 912747741,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "51Sh3qtvgcs"
+  }
  },
  {
   "id": "mapa-mg explica-pirapora-20261220-6 Pirapora: o vapor de 191",
