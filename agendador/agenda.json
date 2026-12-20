@@ -2101,5 +2101,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4322608-v2.mp4",
   "gh_asset": 910493086,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4204194 Cachoeira de uns 90 m com caverna na base!",
+  "arquivo": "videos/mapa-sc-4204194.mp4",
+  "legenda": "Cachoeira de uns 90 m com caverna na base! #catarinensenomapa #santacatarina #chapadaodolageado",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-20T09:09:06-03:00",
+  "drive_id": "1SxjrixxgQuuXyIVpHVmsdoeKR7pFAP_p",
+  "tamanho": 197006969,
+  "ia": true,
+  "sha256": "9a0563d3071e1ed496c07223049d01483f993ed2574582dc86c66e3e26dfca90"
  }
 ]
