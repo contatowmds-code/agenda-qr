@@ -1787,7 +1787,10 @@
   "drive_id": "1O81j9dV4hpSt3vDF8wKy87PYCVxNsHR_",
   "tamanho": 81852519,
   "ia": true,
-  "sha256": "135540954fdd05de69dcc7b7867de782f77ca62357cc2cf1f8d99b970eaa1abb"
+  "sha256": "135540954fdd05de69dcc7b7867de782f77ca62357cc2cf1f8d99b970eaa1abb",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-construtor-balneario-picarras.mp4",
+  "gh_asset": 909894710,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg explica-uberaba-20261220-1 Uberaba: do dinossauro Tr",
