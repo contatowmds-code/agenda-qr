@@ -1908,5 +1908,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-construtor-sete-lagoas.mp4",
   "gh_asset": 910008397,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr construtor-carambei Carambeí: um pedacinho da Holand",
+  "arquivo": "videos/mapa-pr-construtor-carambei.mp4",
+  "legenda": "Carambeí: um pedacinho da Holanda no Paraná #ParanaenseNoMapa #Turismo #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-20T06:53:30-03:00",
+  "drive_id": "10PrTI167U1m5FAlBGgfsGghVqhtgvcj9",
+  "tamanho": 79789210,
+  "ia": true,
+  "sha256": "fb38b492dc3519038a5436d72579cd1a902fddcb558f923824fc830402bef4d8"
  }
 ]
