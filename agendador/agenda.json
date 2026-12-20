@@ -1923,6 +1923,9 @@
   "drive_id": "1mF4OhzVfIDNP94WWo0eQzN5tOwtR4Kr9",
   "tamanho": 129901617,
   "ia": true,
-  "sha256": "3779a43dc39e3900508b4e5965ecae442e63a2ddaf85b5705b6e151c72eb403e"
+  "sha256": "3779a43dc39e3900508b4e5965ecae442e63a2ddaf85b5705b6e151c72eb403e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-funilandia-20261220-2.mp4",
+  "gh_asset": 910256368,
+  "drive_apagado": true
  }
 ]
