@@ -1942,7 +1942,10 @@
   "drive_id": "1KjjidQHH7w2ZuBXRIymigNWtnhR_iQrq",
   "tamanho": 110037075,
   "ia": true,
-  "sha256": "be4a239c8ef0f1e0f66dd909dc4ab6bcc977b109a9621fbc78e588452254a2ba"
+  "sha256": "be4a239c8ef0f1e0f66dd909dc4ab6bcc977b109a9621fbc78e588452254a2ba",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-sjponta-20261220-2.mp4",
+  "gh_asset": 910291988,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc explica-xavantina-20261220-2 Xavantina: a cidade com",
