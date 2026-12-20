@@ -1668,7 +1668,10 @@
   "sha256": "3adabac48855cc586f1acf1c10e91d3f56a15ea89e3954d7f18ec1db05fd9e5e",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-barreirinhas.mp4",
   "gh_asset": 909807306,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "IbdqnQwmWmY"
+  }
  },
  {
   "id": "mapa-mt construtor-campo-verde Campo Verde: o cânion escondi",
