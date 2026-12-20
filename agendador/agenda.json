@@ -2316,5 +2316,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4305439.mp4",
   "gh_asset": 911270431,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3162609-v2 São João do Oriente (MG): a cidade que pe",
+  "arquivo": "videos/mapa-mg-3162609-v2.mp4",
+  "legenda": "São João do Oriente (MG): a cidade que perdeu a sede #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-20T12:28:12-03:00",
+  "drive_id": "1fUIy2tVAxYs2YN5LMdmJ1DnI4ecPxdeZ",
+  "tamanho": 161867628,
+  "ia": true,
+  "sha256": "1c35db6be77aa8551cc14e1fa86ac849759515d0f6176f5936df94c1ec3bf809"
  }
 ]
