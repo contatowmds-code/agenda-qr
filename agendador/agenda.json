@@ -2315,7 +2315,10 @@
   "sha256": "e87c65a46690aeff29699d9e578c0b91c6de697ef37a80ef3f2591a728ef4dbb",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-marituba-20261220-4.mp4",
   "gh_asset": 911474037,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+  }
  },
  {
   "id": "mapa-sp explica-aracatuba-20261220-4 Araçatuba: a Capital do",
