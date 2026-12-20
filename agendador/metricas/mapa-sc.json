@@ -1,15 +1,38 @@
 {
- "conferido": "2026-12-20T11:32:41+00:00",
+ "conferido": "2026-12-20T14:33:50+00:00",
  "reels": [
+  {
+   "id": "18142488988654293",
+   "quando": "2026-12-20T14:29:44+0000",
+   "legenda": "Concórdia: a cidade das 400 tecnologias pro campo #CatarinenseNoMapa #Concórdia #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DhLHnR4hBr3/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18130544930485503",
+   "quando": "2026-12-20T12:20:47+0000",
+   "legenda": "Cachoeira de uns 90 m com caverna na base! #catarinensenomapa #santacatarina #chapadaodolageado",
+   "link": "https://www.instagram.com/reel/DhK4153TDF0/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Já fui nessa cidade"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18136472602765069",
    "quando": "2026-12-20T11:20:11+0000",
    "legenda": "Xavantina: a cidade com 75 porcos por morador #CatarinenseNoMapa #Xavantina #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhKx7Zvumfg/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18405316516160344",
@@ -403,76 +426,69 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18106626035542877",
-   "quando": "2026-12-17T09:38:16+0000",
-   "legenda": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #catarinensenomapa #santacatarina #governadorcel",
-   "link": "https://www.instagram.com/reel/DhC336ysuKA/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18081962030440982",
-   "quando": "2026-12-17T03:55:37+0000",
-   "legenda": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #catarinensenomapa #santacatarina #santoamaro",
-   "link": "https://www.instagram.com/reel/DhCQqdYSNsW/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz Fraiburgo"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Concórdia: a cidade das 400 tecnologias pro campo #Shorts",
+   "quando": "2026-12-20T14:27:24Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gPgjCi11_Kw"
+  },
+  {
+   "titulo": "Cachoeira de uns 90 m com caverna na base! #Shorts",
+   "quando": "2026-12-20T12:17:50Z",
+   "views": 9,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/T7rxxfB-drE"
+  },
+  {
    "titulo": "Xavantina: a cidade com 75 porcos por morador #Shorts",
    "quando": "2026-12-20T11:17:56Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 58,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/qIvPwLOE8AU"
   },
   {
    "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #Shorts",
    "quando": "2026-12-20T10:47:20Z",
-   "views": 2,
-   "curtidas": 0,
+   "views": 94,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/sikcBaaJ6ik"
   },
   {
    "titulo": "Piçarras: 6 km de orla com Bandeira Azul #Shorts",
    "quando": "2026-12-20T09:23:03Z",
-   "views": 48,
-   "curtidas": 3,
-   "comentarios": 1,
+   "views": 72,
+   "curtidas": 5,
+   "comentarios": 2,
    "link": "https://youtu.be/Po7WVIFU5iY"
   },
   {
    "titulo": "Palhoça: a cidade que nasceu de cabanas de palha #Shorts",
    "quando": "2026-12-20T09:14:48Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 186,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/efOTxloKpRA"
   },
   {
    "titulo": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #Shorts",
    "quando": "2026-12-20T05:53:09Z",
-   "views": 14,
-   "curtidas": 0,
+   "views": 100,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LMoJayatDBM"
   },
   {
    "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #Shorts",
    "quando": "2026-12-20T04:20:59Z",
-   "views": 24,
+   "views": 39,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/sPSyKzlqHNc"
@@ -480,23 +496,23 @@
   {
    "titulo": "Itapema: o mirante de 26 m e a Meia Praia #Shorts",
    "quando": "2026-12-19T22:24:43Z",
-   "views": 135,
-   "curtidas": 4,
+   "views": 160,
+   "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/mK-jmrbbq9Q"
   },
   {
    "titulo": "Navegantes: da vila de pescadores ao porto e ao aeroporto #Shorts",
    "quando": "2026-12-19T21:54:42Z",
-   "views": 246,
-   "curtidas": 13,
+   "views": 252,
+   "curtidas": 14,
    "comentarios": 4,
    "link": "https://youtu.be/nMXhUu8Zlpg"
   },
   {
    "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
    "quando": "2026-12-19T13:05:57Z",
-   "views": 92,
+   "views": 101,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/xSW1s4-OV0Q"
@@ -504,7 +520,7 @@
   {
    "titulo": "Gaspar: a cidade que veste a moda infantil do Brasil #Shorts",
    "quando": "2026-12-19T11:05:30Z",
-   "views": 58,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/nPg_DydBIZ8"
@@ -512,7 +528,7 @@
   {
    "titulo": "Nova Veneza: a gôndola no meio de SC #Shorts",
    "quando": "2026-12-19T07:22:46Z",
-   "views": 366,
+   "views": 378,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
@@ -520,7 +536,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 162,
+   "views": 163,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -528,16 +544,16 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 560,
-   "curtidas": 13,
+   "views": 575,
+   "curtidas": 15,
    "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
   },
   {
    "titulo": "Criciúma: a única mina de carvão visitável da América Latina #Shorts",
    "quando": "2026-12-19T01:46:42Z",
-   "views": 451,
-   "curtidas": 15,
+   "views": 468,
+   "curtidas": 14,
    "comentarios": 6,
    "link": "https://youtu.be/XJR1KPO3F28"
   },
@@ -625,7 +641,7 @@
    "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #Shorts",
    "quando": "2026-12-17T20:02:30Z",
    "views": 35,
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/1t16a89Mp4c"
   },
@@ -680,7 +696,7 @@
   {
    "titulo": "Rancho Queimado (SC): mais da metade da lavoura é morango #Shorts",
    "quando": "2026-12-17T17:07:45Z",
-   "views": 18,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/EUDBV0wEqq4"
@@ -732,25 +748,23 @@
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/1wk-HIJePn8"
-  },
-  {
-   "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #Shorts",
-   "quando": "2026-12-17T09:35:51Z",
-   "views": 303,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/gVV7aTlpbUg"
-  },
-  {
-   "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #Shorts",
-   "quando": "2026-12-17T03:52:28Z",
-   "views": 70,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/WMpD7EjLdVA"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Concórdia: a cidade das 400 tecnologias pro campo #CatarinenseNoMapa #Concórdia #SantaCatarina",
+   "quando": "2026-12-20T14:29:50+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/3023442477991359/"
+  },
+  {
+   "titulo": "Cachoeira de uns 90 m com caverna na base! #catarinensenomapa #santacatarina #chapadaodolageado",
+   "quando": "2026-12-20T12:20:55+0000",
+   "views": 6,
+   "segundos": 137,
+   "link": "https://www.facebook.com/reel/1580117447556838/"
+  },
   {
    "titulo": "Xavantina: a cidade com 75 porcos por morador #CatarinenseNoMapa #Xavantina #SantaCatarina",
    "quando": "2026-12-20T11:20:18+0000",
@@ -761,7 +775,7 @@
   {
    "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #CatarinenseNoMapa #Turismo #SantaCatarina",
    "quando": "2026-12-20T10:49:12+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1888322068911865/"
   },
@@ -929,7 +943,7 @@
   {
    "titulo": "Salete (SC): a cidade com nome de santa e mais de 81 mil suínos #CatarinenseNoMapa #Salete #SantaCatarina",
    "quando": "2026-12-17T19:13:10+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/2204473353794582/"
   },
@@ -1016,20 +1030,6 @@
    "views": 167,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1748431673516088/"
-  },
-  {
-   "titulo": "Governador Celso Ramos: Baía dos Golfinhos e a Fortaleza de Anhatomirim #catarinensenomapa #santacatarina #governadorcel",
-   "quando": "2026-12-17T09:38:22+0000",
-   "views": 226,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/2405397293605720/"
-  },
-  {
-   "titulo": "Santo Amaro da Imperatriz: a 1ª estância termal do Brasil #catarinensenomapa #santacatarina #santoamaro",
-   "quando": "2026-12-17T03:55:44+0000",
-   "views": 0,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/4653349998245861/"
   }
  ],
  "pagina": {
@@ -1039,7 +1039,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13621,
-  "media_count": 223
+  "followers_count": 13615,
+  "media_count": 225
  }
 }

@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-20T11:32:41+00:00",
+ "conferido": "2026-12-20T14:33:50+00:00",
  "reels": [
+  {
+   "id": "18515833684098123",
+   "quando": "2026-12-20T14:18:27+0000",
+   "legenda": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhLGVHio9KV/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18120340958142700",
+   "quando": "2026-12-20T11:41:27+0000",
+   "legenda": "Curvelo: a terra do ouro branco e a estação que virou museu #MineiroNoMapa #Turismo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhK0VXyMFxD/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18126813857053922",
    "quando": "2026-12-20T11:06:48+0000",
    "legenda": "Funilândia: a trilha com caverna, cânion e nascente #MineiroNoMapa #Funilândia #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKwZKTBmK6/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 7,
+   "comentarios": 0
   },
   {
    "id": "17919553353584836",
@@ -17,7 +35,7 @@
    "legenda": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKpcr8SQ0u/",
    "tipo": "REELS",
-   "curtidas": 18,
+   "curtidas": 50,
    "comentarios": 0
   },
   {
@@ -26,7 +44,7 @@
    "legenda": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKlUitBnZG/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -44,7 +62,7 @@
    "legenda": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKT8pqvm2Q/",
    "tipo": "REELS",
-   "curtidas": 33,
+   "curtidas": 42,
    "comentarios": 0
   },
   {
@@ -89,7 +107,7 @@
    "legenda": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhI1q93o4gs/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -188,7 +206,7 @@
    "legenda": "Tiradentes: a vila que trocou de nome em 1889 #MineiroNoMapa #Tiradentes #MinasGerais",
    "link": "https://www.instagram.com/reel/DhGE5ZcSAyP/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1,
    "comentarios_top": [
     "Fazer passos mg"
@@ -372,32 +390,30 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18020636190000535",
-   "quando": "2026-12-12T23:52:09+0000",
-   "legenda": "Como a Cemig leva luz até você? #MineiroNoMapa #Cemig #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg3hluhtwcH/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18142535893637686",
-   "quando": "2026-12-12T22:16:50+0000",
-   "legenda": "Mito ou verdade? 4 mitos sobre o ferro de Minas #MineiroNoMapa #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg3WuIZuyQz/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Funilândia: a trilha com caverna, cânion e nascente #Shorts",
-   "quando": "2026-12-20T11:04:49Z",
+   "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #Shorts",
+   "quando": "2026-12-20T14:16:04Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/8D89DYiWX6Q"
+  },
+  {
+   "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #Shorts",
+   "quando": "2026-12-20T11:39:10Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/D3M5G0mb3KU"
+  },
+  {
+   "titulo": "Funilândia: a trilha com caverna, cânion e nascente #Shorts",
+   "quando": "2026-12-20T11:04:49Z",
+   "views": 2,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/L8HxRr-FBFo"
   },
@@ -412,15 +428,15 @@
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #Shorts",
    "quando": "2026-12-20T09:26:53Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 1,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/SNPBNbIM67o"
   },
   {
    "titulo": "Lima Duarte: parque de 1.488 hectares com grutas e picos #Shorts",
    "quando": "2026-12-20T08:12:53Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GN3WwWhL1DU"
@@ -436,7 +452,7 @@
   {
    "titulo": "Catas Altas: 5 mil moradores e o maior PIB por pessoa do Brasil #Shorts",
    "quando": "2026-12-20T04:38:16Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/HKAcAz_VUKg"
@@ -444,7 +460,7 @@
   {
    "titulo": "Mariana: a mina de ouro de 120 m de profundidade #Shorts",
    "quando": "2026-12-20T01:39:43Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/n0G_Kxewx74"
@@ -468,7 +484,7 @@
   {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
    "quando": "2026-12-19T17:11:38Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q8peq2J8ggI"
@@ -476,7 +492,7 @@
   {
    "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #Shorts",
    "quando": "2026-12-19T14:43:11Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/5SxQPJ7lEJA"
@@ -516,7 +532,7 @@
   {
    "titulo": "Lavras: o ipê floresce dentro da universidade #Shorts",
    "quando": "2026-12-19T02:35:07Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TMnn_41mp2A"
@@ -532,7 +548,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #Shorts",
    "quando": "2026-12-18T18:55:54Z",
-   "views": 95,
+   "views": 96,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/n48T4BHXpj8"
@@ -696,50 +712,48 @@
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/FyrpyVl3Ep0"
-  },
-  {
-   "titulo": "Diamantina: 5 mitos sobre o trabalho da cidade #Shorts",
-   "quando": "2026-12-13T08:28:32Z",
-   "views": 359,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/at4w2vXHN38"
-  },
-  {
-   "titulo": "Mito ou verdade? 4 mitos sobre o ferro de Minas #Shorts",
-   "quando": "2026-12-12T22:17:58Z",
-   "views": 17,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/ZwXUuaa0nes"
   }
  ],
  "facebook": [
   {
+   "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
+   "quando": "2026-12-20T14:18:34+0000",
+   "views": 0,
+   "segundos": 95,
+   "link": "https://www.facebook.com/reel/30244153835274490/"
+  },
+  {
+   "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #MineiroNoMapa #Turismo #MinasGerais",
+   "quando": "2026-12-20T11:41:35+0000",
+   "views": 2,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/4694506767462878/"
+  },
+  {
    "titulo": "Funilândia: a trilha com caverna, cânion e nascente #MineiroNoMapa #Funilândia #MinasGerais",
    "quando": "2026-12-20T11:06:55+0000",
-   "views": 0,
+   "views": 85,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1119242164479226/"
   },
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-20T10:06:13+0000",
-   "views": 45,
+   "views": 220,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1192272123244440/"
   },
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "quando": "2026-12-20T09:30:09+0000",
-   "views": 169,
+   "views": 197,
    "segundos": 93,
    "link": "https://www.facebook.com/reel/1173216735328848/"
   },
   {
    "titulo": "Lima Duarte: parque de 1.488 hectares com grutas e picos #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-20T08:15:00+0000",
-   "views": 106,
+   "views": 109,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1860879441713741/"
   },
@@ -837,7 +851,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
    "quando": "2026-12-18T18:58:23+0000",
-   "views": 169,
+   "views": 173,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2282556015622967/"
   },
@@ -858,7 +872,7 @@
   {
    "titulo": "Tiradentes: a vila que trocou de nome em 1889 #MineiroNoMapa #Tiradentes #MinasGerais",
    "quando": "2026-12-18T15:29:58+0000",
-   "views": 194,
+   "views": 195,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1228375483013609/"
   },
@@ -980,30 +994,16 @@
    "views": 0,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2349819815810307/"
-  },
-  {
-   "titulo": "Como a Cemig leva luz até você? #MineiroNoMapa #Cemig #MinasGerais",
-   "quando": "2026-12-12T23:52:15+0000",
-   "views": 0,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/4256727671293203/"
-  },
-  {
-   "titulo": "Mito ou verdade? 4 mitos sobre o ferro de Minas #MineiroNoMapa #MinasGerais",
-   "quando": "2026-12-12T22:16:56+0000",
-   "views": 1,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/2378803179586493/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 30,
-  "fan_count": 30
+  "followers_count": 31,
+  "fan_count": 31
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3138,
-  "media_count": 144
+  "followers_count": 3157,
+  "media_count": 146
  }
 }

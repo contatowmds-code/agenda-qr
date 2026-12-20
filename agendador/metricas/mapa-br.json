@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-20T11:32:41+00:00",
+ "conferido": "2026-12-20T14:33:50+00:00",
  "reels": [
+  {
+   "id": "17996583686865291",
+   "quando": "2026-12-20T13:14:53+0000",
+   "legenda": "Brasília: a ponte de 1.200 metros com arcos de aço #BrasilNoMapa #Turismo #DistritoFederal",
+   "link": "https://www.instagram.com/reel/DhK_DJbBNff/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18110838530262543",
+   "quando": "2026-12-20T12:03:34+0000",
+   "legenda": "Terra Boa: a cidade que ganhou o nome da terra vermelha #BrasilNoMapa #TerraBoa #Paraná",
+   "link": "https://www.instagram.com/reel/DhK23lJSqn7/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17921987763264525",
    "quando": "2026-12-20T10:57:37+0000",
    "legenda": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
    "link": "https://www.instagram.com/reel/DhKvWN_qXQl/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 18,
+   "comentarios": 0
   },
   {
    "id": "18002538093023226",
@@ -343,31 +361,29 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "18122506091004178",
-   "quando": "2026-12-12T11:54:27+0000",
-   "legenda": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #BrasilNoMapa #FusoHorário",
-   "link": "https://www.instagram.com/reel/Dg2PfIaA0zs/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17879842785638086",
-   "quando": "2026-12-12T11:51:21+0000",
-   "legenda": "Por que o relógio do Acre marca 2 horas a menos que o de Brasília? #BrasilNoMapa #FusoHorário",
-   "link": "https://www.instagram.com/reel/Dg2PIMnRX4x/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Brasília: a ponte de 1.200 metros com arcos de aço #Shorts",
+   "quando": "2026-12-20T13:13:31Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/EBlXM9mjdQQ"
+  },
+  {
+   "titulo": "Terra Boa: a cidade que ganhou o nome da terra vermelha #Shorts",
+   "quando": "2026-12-20T12:00:36Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/uEeXTgJW6dA"
+  },
+  {
    "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #Shorts",
    "quando": "2026-12-20T10:56:26Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b0Fhv4lrdio"
@@ -463,7 +479,7 @@
   {
    "titulo": "Foz do Iguaçu: onde 3 países se olham de frente #Shorts",
    "quando": "2026-12-19T05:22:42Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/OgmJqJOjzrg"
@@ -667,43 +683,41 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fuW9jZf7X5c"
-  },
-  {
-   "titulo": "Canindé de São Francisco: 5 mitos do sertão derrubados #Shorts",
-   "quando": "2026-12-13T08:29:39Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/WS8sBvgbgcU"
-  },
-  {
-   "titulo": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #Shorts",
-   "quando": "2026-12-13T06:18:24Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/QVJt1l_mKT8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Brasília: a ponte de 1.200 metros com arcos de aço #BrasilNoMapa #Turismo #DistritoFederal",
+   "quando": "2026-12-20T13:36:47+0000",
+   "views": 0,
+   "segundos": 88,
+   "link": "https://www.facebook.com/reel/2282408746015643/"
+  },
+  {
+   "titulo": "Terra Boa: a cidade que ganhou o nome da terra vermelha #BrasilNoMapa #TerraBoa #Paraná",
+   "quando": "2026-12-20T12:30:25+0000",
+   "views": 113,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1160694940192150/"
+  },
+  {
    "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
    "quando": "2026-12-20T11:23:55+0000",
-   "views": 0,
+   "views": 107,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/4792514347649391/"
   },
   {
    "titulo": "Caruaru: o bairro onde o barro vira arte, feira e forró #BrasilNoMapa #Caruaru #Pernambuco",
    "quando": "2026-12-20T10:10:39+0000",
-   "views": 104,
+   "views": 115,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1146271414877812/"
   },
   {
    "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #BrasilNoMapa #Turismo #Maranhão",
    "quando": "2026-12-20T09:21:42+0000",
-   "views": 115,
+   "views": 202,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2610019679484714/"
   },
@@ -731,7 +745,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
    "quando": "2026-12-20T00:41:18+0000",
-   "views": 171,
+   "views": 203,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1639922474026647/"
   },
@@ -951,20 +965,6 @@
    "views": 0,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1579863224187598/"
-  },
-  {
-   "titulo": "Quantos horários cabem numa viagem pelo Brasil? Faça em 4 passos #BrasilNoMapa #FusoHorário",
-   "quando": "2026-12-12T12:36:01+0000",
-   "views": 196,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1731694458372838/"
-  },
-  {
-   "titulo": "Por que o relógio do Acre marca 2 horas a menos que o de Brasília? #BrasilNoMapa #FusoHorário",
-   "quando": "2026-12-12T11:52:09+0000",
-   "views": 0,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/1695137815327482/"
   }
  ],
  "pagina": {
@@ -974,7 +974,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 101,
-  "media_count": 121
+  "followers_count": 102,
+  "media_count": 123
  }
 }
