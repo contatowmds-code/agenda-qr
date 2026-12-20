@@ -1922,7 +1922,10 @@
   "drive_id": "1oLZPmN5WkPIIrPsdCheVPiUPpdoai3xz",
   "tamanho": 71471194,
   "ia": true,
-  "sha256": "3a69e0c1d7e3c9b70d36a308a8d6b4456412adf34205a27cfc163653903d9e53"
+  "sha256": "3a69e0c1d7e3c9b70d36a308a8d6b4456412adf34205a27cfc163653903d9e53",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-ouroeste-20261220-2.mp4",
+  "gh_asset": 910291564,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte explica-sjponta-20261220-2 São João da Ponta (PA)",
