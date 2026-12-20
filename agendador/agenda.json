@@ -2132,6 +2132,9 @@
   "sha256": "9a349f166536a158874aec146da71ad37dc1c462b083007c9313186997713703",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-americana.mp4",
   "gh_asset": 910617074,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 20/12 11:34 (limite de envios do canal)"
+  }
  }
 ]
