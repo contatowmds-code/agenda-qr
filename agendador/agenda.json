@@ -2338,6 +2338,9 @@
   "sha256": "d730bbb875a996ad34ed1e9af38904c870afe60abc3f84ae13427c8fc782ff7d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-aracatuba-20261220-4.mp4",
   "gh_asset": 911475856,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 20/12 14:34 (limite de envios do canal)"
+  }
  }
 ]
