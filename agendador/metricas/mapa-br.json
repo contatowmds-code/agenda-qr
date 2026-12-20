@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-20T03:32:56+00:00",
+ "conferido": "2026-12-20T06:00:11+00:00",
  "reels": [
+  {
+   "id": "18352038136164914",
+   "quando": "2026-12-20T05:47:22+0000",
+   "legenda": "Mateiros: a cidade das águas onde é impossível afundar #BrasilNoMapa #Turismo #Tocantins",
+   "link": "https://www.instagram.com/reel/DhKL2OQiCIF/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18121141325466070",
    "quando": "2026-12-20T03:26:17+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhJ7sR2B9XG/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18140278885677600",
@@ -357,18 +366,17 @@
    "tipo": "REELS",
    "curtidas": 26,
    "comentarios": 0
-  },
-  {
-   "id": "18145043404619160",
-   "quando": "2026-12-12T08:43:53+0000",
-   "legenda": "3 coisas que ninguém te conta sobre os biomas do Brasil #BrasilNoMapa #Biomas #Pantanal",
-   "link": "https://www.instagram.com/reel/Dg15sKcTfPU/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Mateiros: a cidade das águas onde é impossível afundar #Shorts",
+   "quando": "2026-12-20T05:46:10Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/jICW5JKOpnY"
+  },
   {
    "titulo": "Domingos Martins: a pedra de 1.822 metros que muda de cor #Shorts",
    "quando": "2026-12-20T03:25:07Z",
@@ -396,7 +404,7 @@
   {
    "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #Shorts",
    "quando": "2026-12-19T13:31:09Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FnJDVuY7Qn4"
@@ -420,7 +428,7 @@
   {
    "titulo": "Bonito: o rio onde você flutua num aquário a céu aberto #Shorts",
    "quando": "2026-12-19T08:53:35Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dVDtMtnnvUU"
@@ -564,7 +572,7 @@
   {
    "titulo": "Como a Embraer faz um avião? #Shorts",
    "quando": "2026-12-14T08:05:34Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UQItaZk7PhQ"
@@ -680,17 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qG2xvXQNwto"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #Shorts",
-   "quando": "2026-12-12T08:45:16Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/_QfE3joaUNQ"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Domingos Martins: a pedra de 1.822 metros que muda de cor #BrasilNoMapa #Turismo #Capixaba",
+   "quando": "2026-12-20T03:48:57+0000",
+   "views": 0,
+   "segundos": 74,
+   "link": "https://www.facebook.com/reel/1872038707207468/"
+  },
   {
    "titulo": "Olinda: o centro histórico com 1.500 imóveis em 1,2 km² #BrasilNoMapa #Turismo #Pernambuco",
    "quando": "2026-12-20T02:28:00+0000",
@@ -701,7 +708,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
    "quando": "2026-12-20T00:41:18+0000",
-   "views": 144,
+   "views": 146,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1639922474026647/"
   },
@@ -736,7 +743,7 @@
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
    "quando": "2026-12-19T07:05:33+0000",
-   "views": 207,
+   "views": 210,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2302523646987916/"
   },
@@ -963,13 +970,6 @@
    "views": 170,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1194681949582417/"
-  },
-  {
-   "titulo": "Mito ou verdade: o Brasil inteiro vive na mesma hora? #BrasilNoMapa #HorárioDeVerão #Brasil",
-   "quando": "2026-12-12T07:40:45+0000",
-   "views": 0,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/2211997713036948/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 101,
-  "media_count": 117
+  "media_count": 118
  }
 }

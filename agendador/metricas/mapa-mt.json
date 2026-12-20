@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T03:32:56+00:00",
+ "conferido": "2026-12-20T06:00:11+00:00",
  "reels": [
+  {
+   "id": "18105209075392903",
+   "quando": "2026-12-20T04:49:55+0000",
+   "legenda": "Vila Bela: a primeira capital de Mato Grosso, fundada em 1752 #MatoGrossoNoMapa #Historia #Turismo",
+   "link": "https://www.instagram.com/reel/DhKFQzqtny3/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17925237069460808",
    "quando": "2026-12-20T01:50:19+0000",
    "legenda": "Sorriso: a cidade que mais produz soja do mundo #MatoGrossoNoMapa #Turismo #Agro",
    "link": "https://www.instagram.com/reel/DhJwtjKQ8CX/",
    "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "18406228084207864",
@@ -42,7 +51,7 @@
    "legenda": "Cáceres: o maior festival de pesca do mundo no rio Paraguai #MatoGrossoNoMapa #Turismo #MatoGrosso",
    "link": "https://www.instagram.com/reel/DhH9-WZBa9v/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -51,7 +60,7 @@
    "legenda": "Chapada dos Guimarães: a cachoeira de 86 metros no cerrado #MatoGrossoNoMapa #Turismo #MatoGrosso",
    "link": "https://www.instagram.com/reel/DhHw0WMvke_/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -60,7 +69,7 @@
    "legenda": "Cuiabá: a ponte de cabos de aço no centro da América do Sul #MatoGrossoNoMapa #Turismo #MatoGrosso",
    "link": "https://www.instagram.com/reel/DhHhEpSCiHi/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -148,7 +157,7 @@
    "legenda": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #MatoGrossoNoMapa #Pantanal #Turismo",
    "link": "https://www.instagram.com/reel/DhF2VdShT1X/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 9,
    "comentarios": 0
   },
   {
@@ -313,7 +322,7 @@
    "legenda": "Diamantino não é só soja: 5 mitos e verdades da cidade #MatoGrossoNoMapa #Diamantino",
    "link": "https://www.instagram.com/reel/Dg3q7Hpqthz/",
    "tipo": "REELS",
-   "curtidas": 602,
+   "curtidas": 604,
    "comentarios": 22,
    "comentarios_top": [
     "Aqui é muito feio em Diamantino ,tem buracos ,mas a arquitetura da igreja e outras coisas são bonitas ,sou morador de  Diamantino",
@@ -437,30 +446,29 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18118752137142688",
-   "quando": "2026-12-12T07:32:50+0000",
-   "legenda": "Mito ou verdade: 8 coisas sobre o algodão de Mato Grosso #MatoGrossoNoMapa #Algodão #MatoGrosso",
-   "link": "https://www.instagram.com/reel/Dg1xkUuTBSV/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Vila Bela: a primeira capital de Mato Grosso, fundada em 1752 #Shorts",
+   "quando": "2026-12-20T04:47:05Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/A3zdxDBuv70"
+  },
+  {
    "titulo": "Sorriso: a cidade que mais produz soja do mundo #Shorts",
    "quando": "2026-12-20T01:48:12Z",
-   "views": 100,
-   "curtidas": 2,
+   "views": 139,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/8GTFsCgYifM"
   },
   {
    "titulo": "Alta Floresta: o avião DC-3 que virou ponto turístico #Shorts",
    "quando": "2026-12-19T23:14:25Z",
-   "views": 84,
+   "views": 94,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/BNFfbTlUOnk"
@@ -468,7 +476,7 @@
   {
    "titulo": "Colniza é maior que Sergipe? O gigante de Mato Grosso #Shorts",
    "quando": "2026-12-19T23:05:08Z",
-   "views": 116,
+   "views": 133,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/8FwuNyhiv7Q"
@@ -476,7 +484,7 @@
   {
    "titulo": "Cáceres: o maior festival de pesca do mundo no rio Paraguai #Shorts",
    "quando": "2026-12-19T09:05:41Z",
-   "views": 84,
+   "views": 99,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_9J9o82EEYM"
@@ -484,7 +492,7 @@
   {
    "titulo": "Chapada dos Guimarães: a cachoeira de 86 metros no cerrado #Shorts",
    "quando": "2026-12-19T07:10:03Z",
-   "views": 355,
+   "views": 452,
    "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/SibsXEF0ERg"
@@ -492,7 +500,7 @@
   {
    "titulo": "Cuiabá: a ponte de cabos de aço no centro da América do Sul #Shorts",
    "quando": "2026-12-19T04:53:06Z",
-   "views": 686,
+   "views": 866,
    "curtidas": 33,
    "comentarios": 2,
    "link": "https://youtu.be/TDdnXLGcPtQ"
@@ -500,7 +508,7 @@
   {
    "titulo": "O que ver em Cuiabá? 5 lugares da capital que valem a visita #Shorts",
    "quando": "2026-12-19T02:26:31Z",
-   "views": 622,
+   "views": 617,
    "curtidas": 26,
    "comentarios": 7,
    "link": "https://youtu.be/6CXNfzWwsTg"
@@ -508,7 +516,7 @@
   {
    "titulo": "A castanheira que fez a estrada dar a volta! #Shorts",
    "quando": "2026-12-18T23:48:25Z",
-   "views": 424,
+   "views": 454,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/W6RRJqaoQ2I"
@@ -516,7 +524,7 @@
   {
    "titulo": "5 bastidores da Fiagril, da lavoura ao armazém #Shorts",
    "quando": "2026-12-18T22:12:21Z",
-   "views": 33,
+   "views": 37,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/JD9GBnoObko"
@@ -524,15 +532,15 @@
   {
    "titulo": "Caverna que chora e cachoeiras: isso é Jaciara! #Shorts",
    "quando": "2026-12-18T21:58:15Z",
-   "views": 343,
-   "curtidas": 12,
-   "comentarios": 3,
+   "views": 381,
+   "curtidas": 14,
+   "comentarios": 4,
    "link": "https://youtu.be/SeE6OXPSDgk"
   },
   {
    "titulo": "Fiagril: 4 mitos sobre a empresa de Lucas do Rio Verde #Shorts",
    "quando": "2026-12-18T17:00:30Z",
-   "views": 23,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ibQJzT7JoCA"
@@ -540,7 +548,7 @@
   {
    "titulo": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #Shorts",
    "quando": "2026-12-18T13:45:56Z",
-   "views": 255,
+   "views": 257,
    "curtidas": 10,
    "comentarios": 4,
    "link": "https://youtu.be/VR7FKZONH4w"
@@ -548,7 +556,7 @@
   {
    "titulo": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #Shorts",
    "quando": "2026-12-18T13:24:58Z",
-   "views": 54,
+   "views": 59,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/RRlDFRELBaE"
@@ -556,7 +564,7 @@
   {
    "titulo": "Nobres: a piscina natural de 6 metros que parece um aquário #Shorts",
    "quando": "2026-12-18T13:06:38Z",
-   "views": 372,
+   "views": 394,
    "curtidas": 13,
    "comentarios": 4,
    "link": "https://youtu.be/6PNX0D2HSjw"
@@ -580,7 +588,7 @@
   {
    "titulo": "Como a Transpantaneira atravessa o Pantanal alagado? #Shorts",
    "quando": "2026-12-17T18:54:53Z",
-   "views": 95,
+   "views": 97,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TDqK-Pr9kdg"
@@ -588,7 +596,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #Shorts",
    "quando": "2026-12-17T18:36:12Z",
-   "views": 128,
+   "views": 130,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/JVXelBfYxoQ"
@@ -596,7 +604,7 @@
   {
    "titulo": "Como Mato Grosso colhe soja e milho no mesmo ano? #Shorts",
    "quando": "2026-12-17T15:45:14Z",
-   "views": 761,
+   "views": 780,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/7veVgRL9ReY"
@@ -604,7 +612,7 @@
   {
    "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #Shorts",
    "quando": "2026-12-17T13:42:04Z",
-   "views": 1074,
+   "views": 1075,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/RtPoo7hmJC4"
@@ -612,7 +620,7 @@
   {
    "titulo": "Como o boi do Mato Grosso vira carne? #Shorts",
    "quando": "2026-12-13T17:04:24Z",
-   "views": 28,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1FqUiXVPxjk"
@@ -620,7 +628,7 @@
   {
    "titulo": "Como o peixe do tanque chega no seu prato? #Shorts",
    "quando": "2026-12-13T15:26:20Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/xlfjkbaoLzM"
@@ -636,7 +644,7 @@
   {
    "titulo": "5 passos do algodão da Bom Futuro, da semente ao caroço #Shorts",
    "quando": "2026-12-13T11:22:45Z",
-   "views": 1099,
+   "views": 1100,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/INUHw1jPaC0"
@@ -644,7 +652,7 @@
   {
    "titulo": "Bom Futuro: 4 mitos e 4 verdades sobre a gigante do agro #Shorts",
    "quando": "2026-12-13T09:51:45Z",
-   "views": 1200,
+   "views": 1201,
    "curtidas": 38,
    "comentarios": 1,
    "link": "https://youtu.be/cip_TNkhc-E"
@@ -652,7 +660,7 @@
   {
    "titulo": "Como a Bom Futuro funciona? Da semente à energia #Shorts",
    "quando": "2026-12-13T08:58:38Z",
-   "views": 1210,
+   "views": 1211,
    "curtidas": 46,
    "comentarios": 0,
    "link": "https://youtu.be/-9Y3qYV1HSs"
@@ -660,7 +668,7 @@
   {
    "titulo": "5 lugares para conhecer em Diamantino, no coração de Mato Grosso #Shorts",
    "quando": "2026-12-13T08:54:01Z",
-   "views": 1060,
+   "views": 1061,
    "curtidas": 15,
    "comentarios": 1,
    "link": "https://youtu.be/sl-ZyEdedXI"
@@ -668,7 +676,7 @@
   {
    "titulo": "Diamantino não é só soja: 5 mitos e verdades da cidade #Shorts",
    "quando": "2026-12-13T08:50:32Z",
-   "views": 1013,
+   "views": 1014,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/y9NxpJGBq_Y"
@@ -684,7 +692,7 @@
   {
    "titulo": "5 passos da Amaggi, do adubo ao navio #Shorts",
    "quando": "2026-12-13T08:47:33Z",
-   "views": 236,
+   "views": 237,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KYx3lDdzSJ4"
@@ -740,7 +748,7 @@
   {
    "titulo": "Quantas etapas vão da flor do algodão até a sua roupa? #Shorts",
    "quando": "2026-12-12T09:19:03Z",
-   "views": 23,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qZtKWYIUO9c"
@@ -748,7 +756,7 @@
   {
    "titulo": "Como nasce uma cachoeira na Chapada dos Guimarães? #Shorts",
    "quando": "2026-12-12T09:08:26Z",
-   "views": 32,
+   "views": 34,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/NYHLt4vUw0o"
@@ -760,35 +768,34 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/4P5XBkAlP5U"
-  },
-  {
-   "titulo": "Como o algodão de Mato Grosso vira camiseta? #Shorts",
-   "quando": "2026-12-12T08:52:15Z",
-   "views": 348,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/Ebw2PrGCBcc"
   }
  ],
  "facebook": [
   {
+   "titulo": "Vila Bela: a primeira capital de Mato Grosso, fundada em 1752 #MatoGrossoNoMapa #Historia #Turismo",
+   "quando": "2026-12-20T04:50:01+0000",
+   "views": 2,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/2444644199688776/"
+  },
+  {
    "titulo": "Sorriso: a cidade que mais produz soja do mundo #MatoGrossoNoMapa #Turismo #Agro",
    "quando": "2026-12-20T01:50:25+0000",
-   "views": 208,
+   "views": 214,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1619717953256753/"
   },
   {
    "titulo": "Alta Floresta: o avião DC-3 que virou ponto turístico #MatoGrossoNoMapa #Turismo #Amazonia",
    "quando": "2026-12-19T23:16:54+0000",
-   "views": 239,
+   "views": 241,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1169083622573399/"
   },
   {
    "titulo": "Colniza é maior que Sergipe? O gigante de Mato Grosso #MatoGrossoNoMapa #Colniza #MatoGrosso",
    "quando": "2026-12-19T23:03:47+0000",
-   "views": 284,
+   "views": 290,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/4729550237315882/"
   },
@@ -816,7 +823,7 @@
   {
    "titulo": "O que ver em Cuiabá? 5 lugares da capital que valem a visita #MatoGrossoNoMapa #Cuiabá #MatoGrosso",
    "quando": "2026-12-19T02:32:30+0000",
-   "views": 25,
+   "views": 26,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1179870964748805/"
   },
@@ -830,7 +837,7 @@
   {
    "titulo": "5 bastidores da Fiagril, da lavoura ao armazém #MatoGrossoNoMapa #Fiagril #Soja",
    "quando": "2026-12-18T22:10:00+0000",
-   "views": 237,
+   "views": 238,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/3526169307763050/"
   },
@@ -1043,13 +1050,6 @@
    "views": 454,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/2165491600836620/"
-  },
-  {
-   "titulo": "Mito ou verdade: 8 coisas sobre o algodão de Mato Grosso #MatoGrossoNoMapa #Algodão #MatoGrosso",
-   "quando": "2026-12-12T07:32:55+0000",
-   "views": 6,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/29381143708161291/"
   }
  ],
  "pagina": {
@@ -1059,7 +1059,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3327,
-  "media_count": 130
+  "followers_count": 3329,
+  "media_count": 131
  }
 }

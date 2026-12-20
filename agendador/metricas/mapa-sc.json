@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-20T03:32:56+00:00",
+ "conferido": "2026-12-20T06:00:11+00:00",
  "reels": [
+  {
+   "id": "18112232921193598",
+   "quando": "2026-12-20T05:55:23+0000",
+   "legenda": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DhKMwV_O0Z6/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17970367947248650",
+   "quando": "2026-12-20T04:23:20+0000",
+   "legenda": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "link": "https://www.instagram.com/reel/DhKCOwdTcMY/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18139279894706680",
    "quando": "2026-12-19T22:27:06+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhJZbfzug5w/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17962370451335893",
@@ -418,44 +436,37 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18129477884013192",
-   "quando": "2026-12-16T20:24:26+0000",
-   "legenda": "Urussanga: a Capital do Vinho Goethe premiado em NY #catarinensenomapa #santacatarina #urussanga",
-   "link": "https://www.instagram.com/reel/DhBdCDJOBV6/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 2,
-   "comentarios_top": [
-    "e incrível como vc é insistente nos vídeos! sucesso irmão!!"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18095502644243722",
-   "quando": "2026-12-16T18:31:39+0000",
-   "legenda": "Nova Trento: 2º maior polo de turismo religioso do Brasil #catarinensenomapa #santacatarina #novatrento",
-   "link": "https://www.instagram.com/reel/DhBQJz-hlhz/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #Shorts",
+   "quando": "2026-12-20T05:53:09Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/LMoJayatDBM"
+  },
+  {
+   "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #Shorts",
+   "quando": "2026-12-20T04:20:59Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 2,
+   "link": "https://youtu.be/sPSyKzlqHNc"
+  },
+  {
    "titulo": "Itapema: o mirante de 26 m e a Meia Praia #Shorts",
    "quando": "2026-12-19T22:24:43Z",
-   "views": 96,
-   "curtidas": 3,
-   "comentarios": 0,
+   "views": 120,
+   "curtidas": 4,
+   "comentarios": 3,
    "link": "https://youtu.be/mK-jmrbbq9Q"
   },
   {
    "titulo": "Navegantes: da vila de pescadores ao porto e ao aeroporto #Shorts",
    "quando": "2026-12-19T21:54:42Z",
-   "views": 158,
+   "views": 186,
    "curtidas": 11,
    "comentarios": 4,
    "link": "https://youtu.be/nMXhUu8Zlpg"
@@ -463,7 +474,7 @@
   {
    "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
    "quando": "2026-12-19T13:05:57Z",
-   "views": 71,
+   "views": 78,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/xSW1s4-OV0Q"
@@ -471,7 +482,7 @@
   {
    "titulo": "Gaspar: a cidade que veste a moda infantil do Brasil #Shorts",
    "quando": "2026-12-19T11:05:30Z",
-   "views": 45,
+   "views": 52,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/nPg_DydBIZ8"
@@ -479,7 +490,7 @@
   {
    "titulo": "Nova Veneza: a gôndola no meio de SC #Shorts",
    "quando": "2026-12-19T07:22:46Z",
-   "views": 283,
+   "views": 312,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
@@ -487,7 +498,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 157,
+   "views": 158,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -495,15 +506,15 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 478,
-   "curtidas": 12,
+   "views": 495,
+   "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
   },
   {
    "titulo": "Criciúma: a única mina de carvão visitável da América Latina #Shorts",
    "quando": "2026-12-19T01:46:42Z",
-   "views": 341,
+   "views": 379,
    "curtidas": 14,
    "comentarios": 6,
    "link": "https://youtu.be/XJR1KPO3F28"
@@ -511,7 +522,7 @@
   {
    "titulo": "Como a Hering faz malha? Da fábrica de Blumenau à loja #Shorts",
    "quando": "2026-12-18T19:35:13Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fu-OGc4WHRk"
@@ -527,7 +538,7 @@
   {
    "titulo": "Embraco: 3 mitos sobre o frio da sua geladeira #Shorts",
    "quando": "2026-12-18T12:45:18Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lPD25EUWMTo"
@@ -535,7 +546,7 @@
   {
    "titulo": "Você sabia? Em Lages, o campo vale menos de 2% do PIB #Shorts",
    "quando": "2026-12-18T07:11:58Z",
-   "views": 262,
+   "views": 264,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/sujuKgosk5g"
@@ -567,7 +578,7 @@
   {
    "titulo": "As barragens de SC feitas pra ficar vazias, em José Boiteux #Shorts",
    "quando": "2026-12-18T04:08:04Z",
-   "views": 78,
+   "views": 84,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/OEp_vXlraeY"
@@ -591,7 +602,7 @@
   {
    "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #Shorts",
    "quando": "2026-12-17T20:02:30Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/1t16a89Mp4c"
@@ -599,7 +610,7 @@
   {
    "titulo": "Salete (SC): a cidade com nome de santa e mais de 81 mil suínos #Shorts",
    "quando": "2026-12-17T19:15:35Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/p4IpY0iCzeY"
@@ -607,7 +618,7 @@
   {
    "titulo": "Araranguá (SC): do Caminho dos Conventos aos 77 mil moradores #Shorts",
    "quando": "2026-12-17T18:20:34Z",
-   "views": 24,
+   "views": 26,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4S7KYXdmQzA"
@@ -719,7 +730,7 @@
   {
    "titulo": "Rancho Queimado: a Capital Catarinense do Morango #Shorts",
    "quando": "2026-12-17T02:00:41Z",
-   "views": 210,
+   "views": 211,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hkhSVdaDnEM"
@@ -747,25 +758,23 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/TimArTNDnxk"
-  },
-  {
-   "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #Shorts",
-   "quando": "2026-12-16T20:22:25Z",
-   "views": 89,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/TaUqrtr7h5o"
-  },
-  {
-   "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #Shorts",
-   "quando": "2026-12-16T18:30:29Z",
-   "views": 90,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/BfwRtLGefyk"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "quando": "2026-12-20T05:55:30+0000",
+   "views": 0,
+   "segundos": 77,
+   "link": "https://www.facebook.com/reel/1571934248187756/"
+  },
+  {
+   "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #CatarinenseNoMapa #Turismo #SantaCatarina",
+   "quando": "2026-12-20T04:23:27+0000",
+   "views": 3,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1133331016190182/"
+  },
   {
    "titulo": "Itapema: o mirante de 26 m e a Meia Praia #CatarinenseNoMapa #Turismo #SantaCatarina",
    "quando": "2026-12-19T22:27:14+0000",
@@ -1031,20 +1040,6 @@
    "views": 2,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/3554100484763629/"
-  },
-  {
-   "titulo": "Urussanga: a Capital do Vinho Goethe premiado em NY #catarinensenomapa #santacatarina #urussanga",
-   "quando": "2026-12-16T20:24:33+0000",
-   "views": 1,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/1199378842661842/"
-  },
-  {
-   "titulo": "Nova Trento: 2º maior polo de turismo religioso do Brasil #catarinensenomapa #santacatarina #novatrento",
-   "quando": "2026-12-16T18:31:46+0000",
-   "views": 202,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/1837242270699883/"
   }
  ],
  "pagina": {
@@ -1054,7 +1049,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13621,
-  "media_count": 217
+  "followers_count": 13620,
+  "media_count": 219
  }
 }

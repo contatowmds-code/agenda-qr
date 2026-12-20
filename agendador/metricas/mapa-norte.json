@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-20T03:32:56+00:00",
+ "conferido": "2026-12-20T06:00:11+00:00",
  "reels": [
+  {
+   "id": "17899130118654059",
+   "quando": "2026-12-20T05:07:48+0000",
+   "legenda": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #NorteNoMapa #Turismo #AM",
+   "link": "https://www.instagram.com/reel/DhKHU3gRZTW/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18000054807061723",
    "quando": "2026-12-20T03:29:07+0000",
    "legenda": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #NorteNoMapa #Turismo #Amazonia",
    "link": "https://www.instagram.com/reel/DhJ7-7_Ns9B/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Minas cidade 😍"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18031195016939816",
@@ -362,18 +376,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18079727180759503",
-   "quando": "2026-12-12T13:25:57+0000",
-   "legenda": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
-   "link": "https://www.instagram.com/reel/Dg2Z8vKKsCf/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #Shorts",
+   "quando": "2026-12-20T05:06:47Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Ht5v1O7t4UE"
+  },
   {
    "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #Shorts",
    "quando": "2026-12-20T03:27:40Z",
@@ -393,7 +406,7 @@
   {
    "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #Shorts",
    "quando": "2026-12-19T22:57:12Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/vIE9pIbvXDc"
@@ -433,7 +446,7 @@
   {
    "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #Shorts",
    "quando": "2026-12-19T06:52:26Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UQ-XzxOjPzU"
@@ -449,7 +462,7 @@
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #Shorts",
    "quando": "2026-12-19T03:14:27Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sAu2bxOmGt0"
@@ -465,7 +478,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
    "quando": "2026-12-18T18:55:40Z",
-   "views": 149,
+   "views": 150,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/pdfQrwUMKdg"
@@ -481,8 +494,8 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 185,
-   "curtidas": 6,
+   "views": 187,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
   },
@@ -497,7 +510,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 200,
+   "views": 210,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -685,17 +698,16 @@
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/ka1oprv6n8I"
-  },
-  {
-   "titulo": "Como a castanha-do-pará chega da floresta à sua mesa? #Shorts",
-   "quando": "2026-12-13T08:42:12Z",
-   "views": 362,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/7Zpq3MXL1v0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #NorteNoMapa #Turismo #AM",
+   "quando": "2026-12-20T05:07:55+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1562769245906662/"
+  },
   {
    "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #NorteNoMapa #Turismo #Amazonia",
    "quando": "2026-12-20T03:28:59+0000",
@@ -706,7 +718,7 @@
   {
    "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #NorteNoMapa #Turismo #Amazonas",
    "quando": "2026-12-20T02:24:44+0000",
-   "views": 31,
+   "views": 239,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1854194269034700/"
   },
@@ -720,7 +732,7 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T13:17:21+0000",
-   "views": 197,
+   "views": 199,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4453425228288387/"
   },
@@ -968,13 +980,6 @@
    "views": 0,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1002225292538871/"
-  },
-  {
-   "titulo": "Como a Honda faz moto em Manaus? #NorteNoMapa #Honda #Manaus",
-   "quando": "2026-12-12T13:26:02+0000",
-   "views": 247,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1173444008394859/"
   }
  ],
  "pagina": {
@@ -985,6 +990,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 41,
-  "media_count": 128
+  "media_count": 129
  }
 }

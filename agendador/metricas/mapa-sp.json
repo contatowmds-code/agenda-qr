@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-20T03:32:56+00:00",
+ "conferido": "2026-12-20T06:00:11+00:00",
  "reels": [
+  {
+   "id": "17975415147196099",
+   "quando": "2026-12-20T05:38:20+0000",
+   "legenda": "Olímpia: procuravam petróleo e acharam água quente #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhKK0v9MKVp/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18128030453316071",
+   "quando": "2026-12-20T04:11:04+0000",
+   "legenda": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhKA069Buia/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18138905536662934",
    "quando": "2026-12-20T02:33:01+0000",
    "legenda": "Marília: fósseis de titanossauros de 65 milhões de anos #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhJ1lrAiJjH/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18122293711812529",
@@ -348,31 +366,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18144247180740358",
-   "quando": "2026-12-12T15:51:27+0000",
-   "legenda": "3 coisas que ninguém te conta sobre a água da torneira #PaulistaNoMapa #SãoPaulo #Cantareira",
-   "link": "https://www.instagram.com/reel/Dg2qmuyhoty/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18106540679532766",
-   "quando": "2026-12-12T13:45:00+0000",
-   "legenda": "Mitos e verdades do lápis Faber-Castell #PaulistaNoMapa #Lápis #SãoCarlos",
-   "link": "https://www.instagram.com/reel/Dg2cItGtDQP/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Olímpia: procuravam petróleo e acharam água quente #Shorts",
+   "quando": "2026-12-20T05:37:32Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Wv03NkafdC4"
+  },
+  {
+   "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #Shorts",
+   "quando": "2026-12-20T04:09:28Z",
+   "views": 35,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/GPY6qnuN2Jk"
+  },
+  {
    "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #Shorts",
    "quando": "2026-12-20T02:30:49Z",
-   "views": 0,
+   "views": 50,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/z3LO2RKZils"
@@ -396,7 +412,7 @@
   {
    "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
    "quando": "2026-12-19T19:03:35Z",
-   "views": 127,
+   "views": 136,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/4AQeqbCp610"
@@ -404,7 +420,7 @@
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #Shorts",
    "quando": "2026-12-19T18:59:47Z",
-   "views": 102,
+   "views": 121,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hziFz1qE8T8"
@@ -412,7 +428,7 @@
   {
    "titulo": "Ribeirão Preto: a Capital Brasileira do Agronegócio #Shorts",
    "quando": "2026-12-19T18:58:38Z",
-   "views": 52,
+   "views": 62,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/ryGr8mmDFmY"
@@ -420,15 +436,15 @@
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 153,
-   "curtidas": 4,
+   "views": 166,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
   },
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 204,
+   "views": 227,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
@@ -436,7 +452,7 @@
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 141,
+   "views": 148,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
@@ -444,7 +460,7 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 117,
+   "views": 127,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
@@ -452,7 +468,7 @@
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 73,
+   "views": 81,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -460,7 +476,7 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 488,
+   "views": 513,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
@@ -468,7 +484,7 @@
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 522,
+   "views": 532,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
@@ -476,7 +492,7 @@
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
    "quando": "2026-12-18T19:54:42Z",
-   "views": 49,
+   "views": 52,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KOc2MlpIIEQ"
@@ -484,7 +500,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 286,
+   "views": 293,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -492,7 +508,7 @@
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 863,
+   "views": 865,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -501,14 +517,14 @@
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
    "views": 399,
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
   },
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 254,
+   "views": 260,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -516,7 +532,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 577,
+   "views": 581,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -556,7 +572,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 460,
+   "views": 461,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -564,7 +580,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 590,
+   "views": 594,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -596,7 +612,7 @@
   {
    "titulo": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-14T19:15:43Z",
-   "views": 372,
+   "views": 378,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/ecUYVesiqE8"
@@ -672,25 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/i8sq5XL5iMw"
-  },
-  {
-   "titulo": "Como o pão francês nasce na padaria? #Shorts",
-   "quando": "2026-12-13T20:49:23Z",
-   "views": 23,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/UBE2O5TsgIQ"
-  },
-  {
-   "titulo": "Mitos e verdades da Citrosuco: 6 mitos do suco de laranja #Shorts",
-   "quando": "2026-12-13T20:49:09Z",
-   "views": 14,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/U6TbpCs3fas"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-20T04:35:33+0000",
+   "views": 1,
+   "segundos": 82,
+   "link": "https://www.facebook.com/reel/1501904362143603/"
+  },
   {
    "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-20T02:54:15+0000",
@@ -963,13 +970,6 @@
    "views": 0,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/2442625552811228/"
-  },
-  {
-   "titulo": "Mitos e verdades do lápis Faber-Castell #PaulistaNoMapa #Lápis #SãoCarlos",
-   "quando": "2026-12-12T13:47:16+0000",
-   "views": 0,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/2244859606070347/"
   }
  ],
  "pagina": {
@@ -979,7 +979,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 195,
-  "media_count": 138
+  "followers_count": 196,
+  "media_count": 140
  }
 }
