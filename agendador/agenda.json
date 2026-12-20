@@ -1870,7 +1870,10 @@
   "drive_id": "1NXrThbleraobSP9T53xwvWJ1jjh1aAF6",
   "tamanho": 191350292,
   "ia": true,
-  "sha256": "f2c05817d4bc694eacfd04a2be7bf3a11e763ba25d6b106a8e07ae508be1be02"
+  "sha256": "f2c05817d4bc694eacfd04a2be7bf3a11e763ba25d6b106a8e07ae508be1be02",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4309258-v2.mp4",
+  "gh_asset": 910009771,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs explica-gravatai-20261220-1 Gravataí: o morro menino",
