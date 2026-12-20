@@ -2123,6 +2123,9 @@
   "drive_id": "1ipsB5HVkVYJVyc6gwSCslPLBhRpkm8Zr",
   "tamanho": 88560421,
   "ia": true,
-  "sha256": "507b7bdaeea6306baf8e6756344ecee0fea6989ec17dcfeac708f7d9a47a5cd9"
+  "sha256": "507b7bdaeea6306baf8e6756344ecee0fea6989ec17dcfeac708f7d9a47a5cd9",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-antonio-prado.mp4",
+  "gh_asset": 910558057,
+  "drive_apagado": true
  }
 ]
