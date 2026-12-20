@@ -1669,5 +1669,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-barreirinhas.mp4",
   "gh_asset": 909807306,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt construtor-campo-verde Campo Verde: o cânion escondi",
+  "arquivo": "videos/mapa-mt-construtor-campo-verde.mp4",
+  "legenda": "Campo Verde: o cânion escondido no cerrado de Mato Grosso #MatoGrossoNoMapa #Turismo #Cerrado",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-20T05:54:56-03:00",
+  "drive_id": "16ladejDw7bx1L79Nyfvro5aYRhVlaEWg",
+  "tamanho": 82576740,
+  "ia": true,
+  "sha256": "f80e46b07675ab1ed91af08be9f14e5fe451487d65b5c0b9592c45549e0d918e"
  }
 ]
