@@ -1365,6 +1365,9 @@
   "drive_id": "1WAIbA75vlxcE9M5WVnyaIg3IvNdMTmsu",
   "tamanho": 82109837,
   "ia": true,
-  "sha256": "de5a6ac332f13243f8c73c1e8d077545f8f832750a8dd7b800b40ef6002f0282"
+  "sha256": "de5a6ac332f13243f8c73c1e8d077545f8f832750a8dd7b800b40ef6002f0282",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-presidente-figueiredo.mp4",
+  "gh_asset": 908673910,
+  "drive_apagado": true
  }
 ]
