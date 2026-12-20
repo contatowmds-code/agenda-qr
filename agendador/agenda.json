@@ -1640,6 +1640,9 @@
   "drive_id": "13mx208wtdtiFR9GUpga98T-lOSxqKvto",
   "tamanho": 89162130,
   "ia": true,
-  "sha256": "a8198a6d17f5ab36a35f86fa923fa46e09714c1871e9caca749474c85a80fe1b"
+  "sha256": "a8198a6d17f5ab36a35f86fa923fa46e09714c1871e9caca749474c85a80fe1b",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-iguape.mp4",
+  "gh_asset": 909769780,
+  "drive_apagado": true
  }
 ]
