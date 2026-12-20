@@ -1391,6 +1391,9 @@
   "drive_id": "1uxnLrF64SWD9ObZIxvUzDevrZ8a_StgK",
   "tamanho": 81144371,
   "ia": true,
-  "sha256": "f492538c7d0cdca2dc469d5ba61cb13ebc87aef7b474e8a5d6503eb0439e0a6a"
+  "sha256": "f492538c7d0cdca2dc469d5ba61cb13ebc87aef7b474e8a5d6503eb0439e0a6a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-marilia.mp4",
+  "gh_asset": 908698956,
+  "drive_apagado": true
  }
 ]
