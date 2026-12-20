@@ -2182,7 +2182,10 @@
   "drive_id": "1F8W-64IuHOEYqItm8Cyfjuw70SNvFESR",
   "tamanho": 128019846,
   "ia": true,
-  "sha256": "9a56abcac10fdbbd9702dc2087a09a290bb80ba96ac682a2e9ac70b74fc20dc9"
+  "sha256": "9a56abcac10fdbbd9702dc2087a09a290bb80ba96ac682a2e9ac70b74fc20dc9",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-corinto-20261220-3.mp4",
+  "gh_asset": 910981674,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte explica-bagre-20261220-3 Bagre (PA): o açaí que s",
