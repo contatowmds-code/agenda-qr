@@ -2258,7 +2258,10 @@
   "drive_id": "1CTJhhuvhm-ThxRrwxJ1h1hS6_Hkpmgh4",
   "tamanho": 81224178,
   "ia": true,
-  "sha256": "0ff41d78f1aaa405809d3743bbbe65af1811a0a3b29b1227e454a29575c3d837"
+  "sha256": "0ff41d78f1aaa405809d3743bbbe65af1811a0a3b29b1227e454a29575c3d837",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-potim-20261220-3.mp4",
+  "gh_asset": 911056456,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr explica-matinhos-20261220-3 Matinhos tem uma ilha qu",
