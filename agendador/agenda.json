@@ -1489,6 +1489,9 @@
   "drive_id": "1a62w8Rdz2mb4pp1ZLrte0s9-He7QcQr-",
   "tamanho": 87820317,
   "ia": true,
-  "sha256": "35f70b8bff14ffbd3b901ce78d491bb799b99abbeaa6e885533c25a8d1238546"
+  "sha256": "35f70b8bff14ffbd3b901ce78d491bb799b99abbeaa6e885533c25a8d1238546",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-construtor-veranopolis.mp4",
+  "gh_asset": 909386090,
+  "drive_apagado": true
  }
 ]
