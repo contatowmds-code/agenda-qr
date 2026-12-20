@@ -1820,7 +1820,10 @@
   "drive_id": "1Sc2RdUWZuciVJvuZWZdk7E4TEotWsFEM",
   "tamanho": 207537211,
   "ia": true,
-  "sha256": "6edd762aae046c19fe2c12670197e7978dbf7c36eec449be5fc0a3129c31f414"
+  "sha256": "6edd762aae046c19fe2c12670197e7978dbf7c36eec449be5fc0a3129c31f414",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-explica-piraquara-20261220-1.mp4",
+  "gh_asset": 909972405,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br explica-caruaru-20261220-1 Caruaru: o bairro onde o ",
