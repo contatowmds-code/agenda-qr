@@ -2342,7 +2342,10 @@
   "sha256": "9d6198e384af545dde03e1a81ce7a06a0f8701549d7c2b35a38c3fbe6736c69b",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-gastaovidigal-20261220-5.mp4",
   "gh_asset": 912191003,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 20/12 17:04 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-pr explica-senges-20261220-5 Sengés: a cidade com mais ",
