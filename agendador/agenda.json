@@ -2321,7 +2321,10 @@
   "sha256": "8042c46f3d0bc168f308aa79cf549cbe8a6c6cec44397a4511d3b757758e024d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-manciolima-20261220-5.mp4",
   "gh_asset": 912158625,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 20/12 17:05 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mg explica-cordisburgo-20261220-5 Cordisburgo: mito ou ",
