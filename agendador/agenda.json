@@ -2126,6 +2126,9 @@
   "drive_id": "1Z0ee3HR8Xwimi8kCkE4TnJXiAcSfUWCv",
   "tamanho": 71175263,
   "ia": true,
-  "sha256": "29e3045a2c9d7785668954441c285cc1bf4929698c9c0c9b003bc24f05aea3f6"
+  "sha256": "29e3045a2c9d7785668954441c285cc1bf4929698c9c0c9b003bc24f05aea3f6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-construtor-alenquer.mp4",
+  "gh_asset": 910689394,
+  "drive_apagado": true
  }
 ]
