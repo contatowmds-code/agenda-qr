@@ -1389,6 +1389,9 @@
   "drive_id": "1Bod7LCVijdcwG3N4nQY4qPupZ5zyUv4v",
   "tamanho": 84876661,
   "ia": true,
-  "sha256": "30dd54486e2e80bbfd2d72d9ced9a2956d40f0942108ff2dbb406641a1fbbb88"
+  "sha256": "30dd54486e2e80bbfd2d72d9ced9a2956d40f0942108ff2dbb406641a1fbbb88",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-carapicuiba.mp4",
+  "gh_asset": 908968873,
+  "drive_apagado": true
  }
 ]
