@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T06:00:11+00:00",
+ "conferido": "2026-12-20T09:01:37+00:00",
  "reels": [
+  {
+   "id": "18680387788002611",
+   "quando": "2026-12-20T08:57:27+0000",
+   "legenda": "Barreirinhas: o deserto de dunas que se enche de lagoas #BrasilNoMapa #Turismo #Maranhão",
+   "link": "https://www.instagram.com/reel/DhKhlolgbzb/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18352038136164914",
    "quando": "2026-12-20T05:47:22+0000",
    "legenda": "Mateiros: a cidade das águas onde é impossível afundar #BrasilNoMapa #Turismo #Tocantins",
    "link": "https://www.instagram.com/reel/DhKL2OQiCIF/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18121141325466070",
@@ -357,18 +366,17 @@
    "tipo": "REELS",
    "curtidas": 59,
    "comentarios": 0
-  },
-  {
-   "id": "18086307536718589",
-   "quando": "2026-12-12T09:34:49+0000",
-   "legenda": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
-   "link": "https://www.instagram.com/reel/Dg1_gfYMwbB/",
-   "tipo": "REELS",
-   "curtidas": 26,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #Shorts",
+   "quando": "2026-12-20T08:55:23Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/IbdqnQwmWmY"
+  },
   {
    "titulo": "Mateiros: a cidade das águas onde é impossível afundar #Shorts",
    "quando": "2026-12-20T05:46:10Z",
@@ -396,7 +404,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
    "quando": "2026-12-20T00:18:21Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Xd731vNzTRI"
@@ -436,7 +444,7 @@
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #Shorts",
    "quando": "2026-12-19T06:41:55Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ppiAfu3vJiY"
@@ -680,17 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VB_jwkwUlNU"
-  },
-  {
-   "titulo": "Como a soja do Mato Grosso chega ao mundo? #Shorts",
-   "quando": "2026-12-12T09:36:05Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/qG2xvXQNwto"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Mateiros: a cidade das águas onde é impossível afundar #BrasilNoMapa #Turismo #Tocantins",
+   "quando": "2026-12-20T06:09:37+0000",
+   "views": 0,
+   "segundos": 83,
+   "link": "https://www.facebook.com/reel/1747576246795156/"
+  },
   {
    "titulo": "Domingos Martins: a pedra de 1.822 metros que muda de cor #BrasilNoMapa #Turismo #Capixaba",
    "quando": "2026-12-20T03:48:57+0000",
@@ -963,13 +970,6 @@
    "views": 190,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/4648896268682068/"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta sobre os biomas do Brasil #BrasilNoMapa #Biomas #Pantanal",
-   "quando": "2026-12-12T08:44:44+0000",
-   "views": 170,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/1194681949582417/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 101,
-  "media_count": 118
+  "media_count": 119
  }
 }

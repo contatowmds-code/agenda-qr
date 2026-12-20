@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-20T06:00:11+00:00",
+ "conferido": "2026-12-20T09:01:37+00:00",
  "reels": [
+  {
+   "id": "18083326166406627",
+   "quando": "2026-12-20T08:44:58+0000",
+   "legenda": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhKgLX4BgnQ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18151549060499239",
+   "quando": "2026-12-20T07:16:41+0000",
+   "legenda": "Limeira: capital nacional da joia folheada e da laranja #PaulistaNoMapa #Turismo #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhKWDp_Bvx8/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "17975415147196099",
    "quando": "2026-12-20T05:38:20+0000",
    "legenda": "Olímpia: procuravam petróleo e acharam água quente #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKK0v9MKVp/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 8,
+   "comentarios": 0
   },
   {
    "id": "18128030453316071",
@@ -348,39 +366,37 @@
    "tipo": "REELS",
    "curtidas": 17,
    "comentarios": 0
-  },
-  {
-   "id": "18116693642270041",
-   "quando": "2026-12-12T19:07:10+0000",
-   "legenda": "Como a Bauducco faz panetone? #PaulistaNoMapa #Bauducco #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg3BBbMxbB2/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18039058325884905",
-   "quando": "2026-12-12T17:16:30+0000",
-   "legenda": "Como uma ponte estaiada fica de pé? #PaulistaNoMapa #Ponte #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg20VTMI-Av/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Olímpia: procuravam petróleo e acharam água quente #Shorts",
-   "quando": "2026-12-20T05:37:32Z",
+   "titulo": "Iguape: a maior cidade de São Paulo em território #Shorts",
+   "quando": "2026-12-20T08:43:30Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/RQOHWDbZpt8"
+  },
+  {
+   "titulo": "Limeira: capital nacional da joia folheada e da laranja #Shorts",
+   "quando": "2026-12-20T07:14:40Z",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/4eUKcPn0G3k"
+  },
+  {
+   "titulo": "Olímpia: procuravam petróleo e acharam água quente #Shorts",
+   "quando": "2026-12-20T05:37:32Z",
+   "views": 16,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Wv03NkafdC4"
   },
   {
    "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #Shorts",
    "quando": "2026-12-20T04:09:28Z",
-   "views": 35,
+   "views": 84,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GPY6qnuN2Jk"
@@ -388,7 +404,7 @@
   {
    "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #Shorts",
    "quando": "2026-12-20T02:30:49Z",
-   "views": 50,
+   "views": 53,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/z3LO2RKZils"
@@ -396,7 +412,7 @@
   {
    "titulo": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #Shorts",
    "quando": "2026-12-19T23:09:06Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Z6YWw_XDwOE"
@@ -404,7 +420,7 @@
   {
    "titulo": "Cananéia: portugueses chegaram aqui em 1531 #Shorts",
    "quando": "2026-12-19T22:39:09Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HU9dT2rHxtg"
@@ -412,7 +428,7 @@
   {
    "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
    "quando": "2026-12-19T19:03:35Z",
-   "views": 136,
+   "views": 160,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/4AQeqbCp610"
@@ -420,7 +436,7 @@
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #Shorts",
    "quando": "2026-12-19T18:59:47Z",
-   "views": 121,
+   "views": 132,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hziFz1qE8T8"
@@ -428,7 +444,7 @@
   {
    "titulo": "Ribeirão Preto: a Capital Brasileira do Agronegócio #Shorts",
    "quando": "2026-12-19T18:58:38Z",
-   "views": 62,
+   "views": 68,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/ryGr8mmDFmY"
@@ -436,7 +452,7 @@
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 166,
+   "views": 172,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
@@ -444,7 +460,7 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 227,
+   "views": 242,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
@@ -452,7 +468,7 @@
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 148,
+   "views": 161,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
@@ -460,7 +476,7 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 127,
+   "views": 132,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
@@ -468,7 +484,7 @@
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 81,
+   "views": 88,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -476,7 +492,7 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 513,
+   "views": 534,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
@@ -484,7 +500,7 @@
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 532,
+   "views": 534,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
@@ -500,7 +516,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 293,
+   "views": 296,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -508,15 +524,15 @@
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 865,
-   "curtidas": 13,
+   "views": 866,
+   "curtidas": 14,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
   },
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 399,
+   "views": 417,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -524,7 +540,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 260,
+   "views": 263,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -532,7 +548,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 581,
+   "views": 584,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -572,7 +588,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 461,
+   "views": 466,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -580,7 +596,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 594,
+   "views": 600,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -672,25 +688,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5hG_L44u7OU"
-  },
-  {
-   "titulo": "Como um avião decola de Guarulhos? #Shorts",
-   "quando": "2026-12-13T20:49:54Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/-ug5sgGke04"
-  },
-  {
-   "titulo": "Como o azulejo é feito? #Shorts",
-   "quando": "2026-12-13T20:49:24Z",
-   "views": 23,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/i8sq5XL5iMw"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Limeira: capital nacional da joia folheada e da laranja #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-20T07:38:46+0000",
+   "views": 0,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/1484770589775764/"
+  },
+  {
+   "titulo": "Olímpia: procuravam petróleo e acharam água quente #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-20T06:01:20+0000",
+   "views": 0,
+   "segundos": 85,
+   "link": "https://www.facebook.com/reel/1898277394631411/"
+  },
   {
    "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-20T04:35:33+0000",
@@ -729,7 +743,7 @@
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T17:18:16+0000",
-   "views": 215,
+   "views": 216,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/40698021319846510/"
   },
@@ -750,7 +764,7 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T10:43:03+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/2934581296921760/"
   },
@@ -911,7 +925,7 @@
   {
    "titulo": "São Sebastião: antes da fama, o caminho do Medina em 7 passos #PaulistaNoMapa #SãoSebastião #Surf",
    "quando": "2026-12-13T10:32:22+0000",
-   "views": 452,
+   "views": 454,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1092474457148559/"
   },
@@ -956,20 +970,6 @@
    "views": 0,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1680456510333412/"
-  },
-  {
-   "titulo": "Como uma ponte estaiada fica de pé? #PaulistaNoMapa #Ponte #SãoPaulo",
-   "quando": "2026-12-12T17:18:51+0000",
-   "views": 0,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/1499187372183436/"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta sobre a água da torneira #PaulistaNoMapa #SãoPaulo #Cantareira",
-   "quando": "2026-12-12T15:53:13+0000",
-   "views": 0,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/2442625552811228/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 196,
-  "media_count": 140
+  "media_count": 142
  }
 }

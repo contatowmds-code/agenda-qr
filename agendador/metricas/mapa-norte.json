@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T06:00:11+00:00",
+ "conferido": "2026-12-20T09:01:37+00:00",
  "reels": [
+  {
+   "id": "18099126236662701",
+   "quando": "2026-12-20T07:53:25+0000",
+   "legenda": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
+   "link": "https://www.instagram.com/reel/DhKaQt-hM3N/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17899130118654059",
    "quando": "2026-12-20T05:07:48+0000",
    "legenda": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #NorteNoMapa #Turismo #AM",
    "link": "https://www.instagram.com/reel/DhKHU3gRZTW/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18000054807061723",
@@ -367,18 +376,17 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18115697750169840",
-   "quando": "2026-12-12T15:45:54+0000",
-   "legenda": "5 passos para fazer uma Honda em Manaus #NorteNoMapa #Honda #Manaus",
-   "link": "https://www.instagram.com/reel/Dg2p-pWq-OF/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
+   "quando": "2026-12-20T07:51:25Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/33F7MKc_aco"
+  },
   {
    "titulo": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #Shorts",
    "quando": "2026-12-20T05:06:47Z",
@@ -414,7 +422,7 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #Shorts",
    "quando": "2026-12-19T13:15:09Z",
-   "views": 8,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7x4j8th74DU"
@@ -422,7 +430,7 @@
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #Shorts",
    "quando": "2026-12-19T10:53:22Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KKzMFvWvbjs"
@@ -430,7 +438,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -494,7 +502,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 187,
+   "views": 189,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -510,7 +518,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 210,
+   "views": 211,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -526,7 +534,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #Shorts",
    "quando": "2026-12-17T20:07:39Z",
-   "views": 583,
+   "views": 585,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
@@ -630,7 +638,7 @@
   {
    "titulo": "Belém: 3 mitos sobre a cantora Gaby Amarantos #Shorts",
    "quando": "2026-12-14T10:40:59Z",
-   "views": 115,
+   "views": 116,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dqZrfQWXsms"
@@ -690,17 +698,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KEpKNqjMQDE"
-  },
-  {
-   "titulo": "Como a seringueira da Amazônia vira pneu? #Shorts",
-   "quando": "2026-12-13T08:42:21Z",
-   "views": 324,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/ka1oprv6n8I"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
+   "quando": "2026-12-20T07:53:31+0000",
+   "views": 0,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1656430215497486/"
+  },
   {
    "titulo": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #NorteNoMapa #Turismo #AM",
    "quando": "2026-12-20T05:07:55+0000",
@@ -767,7 +774,7 @@
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #NorteNoMapa #Amazonas #Turismo",
    "quando": "2026-12-19T04:23:31+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1194440436441270/"
   },
@@ -973,13 +980,6 @@
    "views": 0,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1828001375315750/"
-  },
-  {
-   "titulo": "5 passos para fazer uma Honda em Manaus #NorteNoMapa #Honda #Manaus",
-   "quando": "2026-12-12T15:46:02+0000",
-   "views": 0,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/1002225292538871/"
   }
  ],
  "pagina": {
@@ -989,7 +989,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 41,
-  "media_count": 129
+  "followers_count": 42,
+  "media_count": 130
  }
 }
