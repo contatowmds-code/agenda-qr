@@ -1,15 +1,50 @@
 {
- "conferido": "2026-12-20T09:01:37+00:00",
+ "conferido": "2026-12-20T11:32:41+00:00",
  "reels": [
+  {
+   "id": "18198951532403861",
+   "quando": "2026-12-20T10:17:43+0000",
+   "legenda": "Uruguaiana: a ponte por onde passam 600 caminhões por dia #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DhKqwNTA31j/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17882038815572434",
+   "quando": "2026-12-20T10:03:05+0000",
+   "legenda": "Gravataí: o morro menino de pedra e a cidade das montadoras #GauchoNoMapa #Gravatai #RioGrandeDoSul",
+   "link": "https://www.instagram.com/reel/DhKpE88paOB/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0
+  },
+  {
+   "id": "18127469113917949",
+   "quando": "2026-12-20T09:57:50+0000",
+   "legenda": "Guabiju: a Capital Nacional do Guabiju! #gauchonomapa #riograndedosul #guabiju",
+   "link": "https://www.instagram.com/reel/DhKob0UNGg5/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18152070778577861",
    "quando": "2026-12-20T07:07:55+0000",
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 67,
+   "comentarios": 4,
+   "comentarios_top": [
+    "Sananduva RS",
+    "Nova Bréscia 📍",
+    "Bossoroca 📍",
+    "Lajeado RS"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18104250632425572",
@@ -78,7 +113,7 @@
    "legenda": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhJH9aWA2G5/",
    "tipo": "REELS",
-   "curtidas": 31,
+   "curtidas": 38,
    "comentarios": 1,
    "comentarios_top": [],
    "comentarios_lidos": 0,
@@ -378,49 +413,46 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18130361372292499",
-   "quando": "2026-12-13T15:32:25+0000",
-   "legenda": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #GauchoNoMapa #NovaPetrópolis",
-   "link": "https://www.instagram.com/reel/Dg5NOzvgpjq/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "18016811327779028",
-   "quando": "2026-12-13T13:23:25+0000",
-   "legenda": "Como fazer churrasco gaúcho? #GauchoNoMapa #Churrasco #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg4-fHGBREU/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18018230987996363",
-   "quando": "2026-12-13T11:39:58+0000",
-   "legenda": "Como nasce a ametista gaúcha? #GauchoNoMapa #Ametista #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/Dg4yo5yOO31/",
-   "tipo": "REELS",
-   "curtidas": 42,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Uruguaiana: a ponte por onde passam 600 caminhões por dia #Shorts",
+   "quando": "2026-12-20T10:19:59Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/zCcG2jcukQA"
+  },
+  {
+   "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #Shorts",
+   "quando": "2026-12-20T10:00:37Z",
+   "views": 76,
+   "curtidas": 3,
+   "comentarios": 0,
+   "link": "https://youtu.be/yIi25HfpDO8"
+  },
+  {
+   "titulo": "Guabiju: a Capital Nacional do Guabiju! #Shorts",
+   "quando": "2026-12-20T09:54:57Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/WsOysj8oXMA"
+  },
+  {
    "titulo": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #Shorts",
    "quando": "2026-12-20T07:05:18Z",
-   "views": 16,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 497,
+   "curtidas": 19,
+   "comentarios": 1,
    "link": "https://youtu.be/m1BQE-iBBk4"
   },
   {
    "titulo": "Veranópolis: a ponte de arcos sobre o rio das Antas #Shorts",
    "quando": "2026-12-20T06:34:57Z",
-   "views": 131,
-   "curtidas": 0,
+   "views": 364,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/Afj5lxHGEMM"
   },
@@ -435,8 +467,8 @@
   {
    "titulo": "Novo Hamburgo: o bairro de casarões enxaimel de 1800 #Shorts",
    "quando": "2026-12-20T02:14:35Z",
-   "views": 98,
-   "curtidas": 2,
+   "views": 112,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Jl-mFj0kyHU"
   },
@@ -451,8 +483,8 @@
   {
    "titulo": "Erechim: o maior estádio do interior gaúcho #Shorts",
    "quando": "2026-12-19T22:51:56Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 2,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LCcbE84_NOw"
   },
@@ -703,33 +735,30 @@
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/3EmMUNwglgI"
-  },
-  {
-   "titulo": "Como fazer churrasco gaúcho? #Shorts",
-   "quando": "2026-12-13T13:21:22Z",
-   "views": 246,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/lLlJS3S5OB4"
-  },
-  {
-   "titulo": "Como nasce a ametista gaúcha? #Shorts",
-   "quando": "2026-12-13T11:37:21Z",
-   "views": 995,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/_dNOyeFvCPE"
-  },
-  {
-   "titulo": "Como a Randon faz uma carreta? Do motor ao freio #Shorts",
-   "quando": "2026-12-13T09:02:01Z",
-   "views": 553,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/UXGdSWkaHiQ"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Uruguaiana: a ponte por onde passam 600 caminhões por dia #GauchoNoMapa #Turismo #RioGrandeDoSul",
+   "quando": "2026-12-20T10:17:33+0000",
+   "views": 118,
+   "segundos": 84,
+   "link": "https://www.facebook.com/reel/1457348446553909/"
+  },
+  {
+   "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #GauchoNoMapa #Gravatai #RioGrandeDoSul",
+   "quando": "2026-12-20T10:02:55+0000",
+   "views": 202,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1491194149148041/"
+  },
+  {
+   "titulo": "Guabiju: a Capital Nacional do Guabiju! #gauchonomapa #riograndedosul #guabiju",
+   "quando": "2026-12-20T09:57:40+0000",
+   "views": 21,
+   "segundos": 133,
+   "link": "https://www.facebook.com/reel/3123446057989125/"
+  },
   {
    "titulo": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "quando": "2026-12-20T07:08:01+0000",
@@ -747,7 +776,7 @@
   {
    "titulo": "Cruz Alta: a cidade onde nasceu Érico Veríssimo #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-20T04:31:56+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1528558555792630/"
   },
@@ -796,7 +825,7 @@
   {
    "titulo": "Jaguarão: a cidade de fronteira com 800 imóveis históricos #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-19T14:36:24+0000",
-   "views": 206,
+   "views": 207,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1231396359422049/"
   },
@@ -845,7 +874,7 @@
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "quando": "2026-12-19T01:23:09+0000",
-   "views": 173,
+   "views": 174,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/1191788369974337/"
   },
@@ -988,27 +1017,6 @@
    "views": 163,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1729938378716847/"
-  },
-  {
-   "titulo": "Como Nova Petrópolis nasceu: lotes, estrada e escola na serra #GauchoNoMapa #NovaPetrópolis",
-   "quando": "2026-12-13T15:32:33+0000",
-   "views": 193,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/3335752969955504/"
-  },
-  {
-   "titulo": "Como fazer churrasco gaúcho? #GauchoNoMapa #Churrasco #RioGrandeDoSul",
-   "quando": "2026-12-13T13:23:31+0000",
-   "views": 2,
-   "segundos": 71,
-   "link": "https://www.facebook.com/reel/1683992816248723/"
-  },
-  {
-   "titulo": "Como nasce a ametista gaúcha? #GauchoNoMapa #Ametista #RioGrandeDoSul",
-   "quando": "2026-12-13T11:40:04+0000",
-   "views": 167,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/2176013283040989/"
   }
  ],
  "pagina": {
@@ -1018,7 +1026,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2087,
-  "media_count": 204
+  "followers_count": 2115,
+  "media_count": 210
  }
 }

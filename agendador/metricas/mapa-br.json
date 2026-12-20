@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-20T09:01:37+00:00",
+ "conferido": "2026-12-20T11:32:41+00:00",
  "reels": [
+  {
+   "id": "17921987763264525",
+   "quando": "2026-12-20T10:57:37+0000",
+   "legenda": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
+   "link": "https://www.instagram.com/reel/DhKvWN_qXQl/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18002538093023226",
+   "quando": "2026-12-20T09:50:19+0000",
+   "legenda": "Caruaru: o bairro onde o barro vira arte, feira e forró #BrasilNoMapa #Caruaru #Pernambuco",
+   "link": "https://www.instagram.com/reel/DhKnpEbB_qW/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18680387788002611",
    "quando": "2026-12-20T08:57:27+0000",
    "legenda": "Barreirinhas: o deserto de dunas que se enche de lagoas #BrasilNoMapa #Turismo #Maranhão",
    "link": "https://www.instagram.com/reel/DhKhlolgbzb/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18352038136164914",
@@ -343,32 +361,25 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18653265964024363",
-   "quando": "2026-12-12T11:15:53+0000",
-   "legenda": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
-   "link": "https://www.instagram.com/reel/Dg2LEy3NzY0/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Petrolina Pernambuco"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18135661141919787",
-   "quando": "2026-12-12T10:26:21+0000",
-   "legenda": "Como o Pantanal vira uma esponja gigante? #BrasilNoMapa #Pantanal #Natureza",
-   "link": "https://www.instagram.com/reel/Dg2FZ5zBN5D/",
-   "tipo": "REELS",
-   "curtidas": 59,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #Shorts",
+   "quando": "2026-12-20T10:56:26Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/b0Fhv4lrdio"
+  },
+  {
+   "titulo": "Caruaru: o bairro onde o barro vira arte, feira e forró #Shorts",
+   "quando": "2026-12-20T09:49:03Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_xW9lkcgOsI"
+  },
   {
    "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #Shorts",
    "quando": "2026-12-20T08:55:23Z",
@@ -672,25 +683,30 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QVJt1l_mKT8"
-  },
-  {
-   "titulo": "Por que o relógio do Acre marca 2 horas a menos que o de Brasília? #Shorts",
-   "quando": "2026-12-13T00:45:57Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/31p1fTG0K1Q"
-  },
-  {
-   "titulo": "Como o Pantanal vira uma esponja gigante? #Shorts",
-   "quando": "2026-12-12T10:25:12Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/VB_jwkwUlNU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
+   "quando": "2026-12-20T11:23:55+0000",
+   "views": 0,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/4792514347649391/"
+  },
+  {
+   "titulo": "Caruaru: o bairro onde o barro vira arte, feira e forró #BrasilNoMapa #Caruaru #Pernambuco",
+   "quando": "2026-12-20T10:10:39+0000",
+   "views": 104,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/1146271414877812/"
+  },
+  {
+   "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #BrasilNoMapa #Turismo #Maranhão",
+   "quando": "2026-12-20T09:21:42+0000",
+   "views": 115,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/2610019679484714/"
+  },
   {
    "titulo": "Mateiros: a cidade das águas onde é impossível afundar #BrasilNoMapa #Turismo #Tocantins",
    "quando": "2026-12-20T06:09:37+0000",
@@ -715,7 +731,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
    "quando": "2026-12-20T00:41:18+0000",
-   "views": 146,
+   "views": 171,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1639922474026647/"
   },
@@ -949,37 +965,16 @@
    "views": 0,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1695137815327482/"
-  },
-  {
-   "titulo": "Canindé de São Francisco (SE) nasceu de um curtume #BrasilNoMapa #Sergipe",
-   "quando": "2026-12-12T11:16:56+0000",
-   "views": 160,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1884616822662402/"
-  },
-  {
-   "titulo": "Como o Pantanal vira uma esponja gigante? #BrasilNoMapa #Pantanal #Natureza",
-   "quando": "2026-12-12T10:53:51+0000",
-   "views": 0,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/1180671461117776/"
-  },
-  {
-   "titulo": "Como a soja do Mato Grosso chega ao mundo? #BrasilNoMapa #Soja #Brasil",
-   "quando": "2026-12-12T09:35:41+0000",
-   "views": 190,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/4648896268682068/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 20,
-  "fan_count": 20
+  "followers_count": 21,
+  "fan_count": 21
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 101,
-  "media_count": 119
+  "media_count": 121
  }
 }

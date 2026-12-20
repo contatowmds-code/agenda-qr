@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-20T09:01:37+00:00",
+ "conferido": "2026-12-20T11:32:41+00:00",
  "reels": [
+  {
+   "id": "18119165750196201",
+   "quando": "2026-12-20T10:13:51+0000",
+   "legenda": "Carambeí: um pedacinho da Holanda no Paraná #ParanaenseNoMapa #Turismo #Paraná",
+   "link": "https://www.instagram.com/reel/DhKqWfNhrNq/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18433382230154403",
+   "quando": "2026-12-20T09:47:34+0000",
+   "legenda": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #ParanaenseNoMapa #Paraná",
+   "link": "https://www.instagram.com/reel/DhKnNw0RO5J/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18103827008095489",
    "quando": "2026-12-20T08:06:10+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhKbr4uRGT0/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18343087732274938",
@@ -343,47 +361,45 @@
    "tipo": "REELS",
    "curtidas": 54,
    "comentarios": 0
-  },
-  {
-   "id": "18646496638001683",
-   "quando": "2026-12-12T12:27:25+0000",
-   "legenda": "Curitiba: 3 mitos sobre a Kéfera, a youtuber curitibana #ParanaenseNoMapa #Curitiba",
-   "link": "https://www.instagram.com/reel/Dg2TPbzRjHc/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18258541186310756",
-   "quando": "2026-12-12T12:08:10+0000",
-   "legenda": "Curitiba: a youtuber Kéfera nasceu aqui e você nem sabia #ParanaenseNoMapa #Curitiba #Kefera",
-   "link": "https://www.instagram.com/reel/Dg2RDSwoLGa/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
-   "quando": "2026-12-20T08:03:48Z",
+   "titulo": "Carambeí: um pedacinho da Holanda no Paraná #Shorts",
+   "quando": "2026-12-20T10:11:57Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/jq8LpsY4nYE"
+  },
+  {
+   "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #Shorts",
+   "quando": "2026-12-20T09:44:23Z",
+   "views": 130,
+   "curtidas": 4,
+   "comentarios": 0,
+   "link": "https://youtu.be/W02AFeji8LE"
+  },
+  {
+   "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
+   "quando": "2026-12-20T08:03:48Z",
+   "views": 367,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/9l0bRxXqS2Y"
   },
   {
    "titulo": "Cerro Azul: grutas gigantes perto de Curitiba #Shorts",
    "quando": "2026-12-20T04:55:38Z",
-   "views": 214,
-   "curtidas": 11,
+   "views": 350,
+   "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/dc8UZYTSbiM"
   },
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 149,
+   "views": 179,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -391,15 +407,15 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 606,
-   "curtidas": 26,
+   "views": 818,
+   "curtidas": 27,
    "comentarios": 1,
    "link": "https://youtu.be/dfdr7kdQoSo"
   },
   {
    "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #Shorts",
    "quando": "2026-12-19T22:43:28Z",
-   "views": 95,
+   "views": 116,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_OdvzkIhdcQ"
@@ -407,7 +423,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #Shorts",
    "quando": "2026-12-19T22:31:57Z",
-   "views": 109,
+   "views": 125,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/T9w0NAivgV8"
@@ -415,15 +431,15 @@
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 917,
-   "curtidas": 26,
+   "views": 927,
+   "curtidas": 25,
    "comentarios": 0,
    "link": "https://youtu.be/qQoutGpxbHQ"
   },
   {
    "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #Shorts",
    "quando": "2026-12-19T16:40:48Z",
-   "views": 39,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3uSojWppavg"
@@ -431,7 +447,7 @@
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 22,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
@@ -439,7 +455,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 27,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -447,7 +463,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 810,
+   "views": 812,
    "curtidas": 25,
    "comentarios": 1,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -455,7 +471,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 169,
+   "views": 170,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
@@ -463,7 +479,7 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 523,
+   "views": 526,
    "curtidas": 15,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -471,7 +487,7 @@
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
    "quando": "2026-12-19T00:34:51Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3Ci_VMgYYhE"
@@ -503,7 +519,7 @@
   {
    "titulo": "Onde três países se encontram em Foz do Iguaçu? #Shorts",
    "quando": "2026-12-17T18:50:32Z",
-   "views": 364,
+   "views": 365,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/E40d3m5NlFY"
@@ -511,7 +527,7 @@
   {
    "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #Shorts",
    "quando": "2026-12-17T18:25:34Z",
-   "views": 726,
+   "views": 727,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/sDKoqSJBYas"
@@ -527,7 +543,7 @@
   {
    "titulo": "Como o vento esculpiu Vila Velha? #Shorts",
    "quando": "2026-12-17T17:50:51Z",
-   "views": 205,
+   "views": 206,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NiNNrs1MH-c"
@@ -535,7 +551,7 @@
   {
    "titulo": "Como o trem desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T15:33:18Z",
-   "views": 120,
+   "views": 121,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
@@ -543,7 +559,7 @@
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
    "quando": "2026-12-13T18:36:26Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wRbB3AkHaZ8"
@@ -551,7 +567,7 @@
   {
    "titulo": "Como o café do Paraná vira a sua xícara? #Shorts",
    "quando": "2026-12-13T16:59:40Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_xVwJSGSSZs"
@@ -567,7 +583,7 @@
   {
    "titulo": "Como funciona o ônibus-tubo de Curitiba? #Shorts",
    "quando": "2026-12-13T13:16:34Z",
-   "views": 207,
+   "views": 208,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/ToLQUP7IIPg"
@@ -575,7 +591,7 @@
   {
    "titulo": "Como o Madero funciona? Da cozinha central ao prato #Shorts",
    "quando": "2026-12-13T11:36:15Z",
-   "views": 189,
+   "views": 191,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/VwMAhjY8eZM"
@@ -583,7 +599,7 @@
   {
    "titulo": "5 passos de um creme Boticário, da ideia à loja #Shorts",
    "quando": "2026-12-13T09:40:07Z",
-   "views": 48,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Nx8QRHH68_M"
@@ -591,7 +607,7 @@
   {
    "titulo": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #Shorts",
    "quando": "2026-12-13T08:59:36Z",
-   "views": 114,
+   "views": 115,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/AXPXC644q5I"
@@ -599,7 +615,7 @@
   {
    "titulo": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #Shorts",
    "quando": "2026-12-13T08:57:17Z",
-   "views": 201,
+   "views": 202,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/98MYG1s1xGo"
@@ -607,7 +623,7 @@
   {
    "titulo": "Boticário: 5 mitos e verdades sobre a fábrica #Shorts",
    "quando": "2026-12-13T08:55:05Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/04QTs5sQFjw"
@@ -615,7 +631,7 @@
   {
    "titulo": "Como o Boticário funciona? Do laboratório à loja #Shorts",
    "quando": "2026-12-13T08:52:58Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/rPYZ6l8ujTQ"
@@ -631,7 +647,7 @@
   {
    "titulo": "Como a soja do Paraná chega ao mundo? #Shorts",
    "quando": "2026-12-13T08:41:12Z",
-   "views": 393,
+   "views": 394,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/5ZiOpJFUyMA"
@@ -667,29 +683,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y5IrdID8L9c"
-  },
-  {
-   "titulo": "Curitiba: 3 mitos sobre a Kéfera, a youtuber curitibana #Shorts",
-   "quando": "2026-12-12T12:25:15Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/E3tsVXTtWAQ"
-  },
-  {
-   "titulo": "Curitiba: a youtuber Kéfera nasceu aqui e você nem sabia #Shorts",
-   "quando": "2026-12-12T12:05:11Z",
-   "views": 7,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/kQjnrvBD5gw"
   }
  ],
  "facebook": [
   {
+   "titulo": "Carambeí: um pedacinho da Holanda no Paraná #ParanaenseNoMapa #Turismo #Paraná",
+   "quando": "2026-12-20T10:13:58+0000",
+   "views": 10,
+   "segundos": 78,
+   "link": "https://www.facebook.com/reel/1195864769614452/"
+  },
+  {
+   "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #ParanaenseNoMapa #Paraná",
+   "quando": "2026-12-20T09:47:24+0000",
+   "views": 129,
+   "segundos": 116,
+   "link": "https://www.facebook.com/reel/1875342186990992/"
+  },
+  {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T08:06:00+0000",
-   "views": 9,
+   "views": 146,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1208622141517899/"
   },
@@ -724,7 +738,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T22:34:10+0000",
-   "views": 222,
+   "views": 223,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1832485971306173/"
   },
@@ -773,7 +787,7 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #ParanaenseNoMapa #Colombo #Paraná",
    "quando": "2026-12-19T03:09:20+0000",
-   "views": 16,
+   "views": 17,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1430078935867015/"
   },
@@ -951,20 +965,6 @@
    "views": 0,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1041034925215081/"
-  },
-  {
-   "titulo": "Curitiba: 3 mitos sobre a Kéfera, a youtuber curitibana #ParanaenseNoMapa #Curitiba",
-   "quando": "2026-12-12T12:27:30+0000",
-   "views": 0,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1480533983490424/"
-  },
-  {
-   "titulo": "Curitiba: a youtuber Kéfera nasceu aqui e você nem sabia #ParanaenseNoMapa #Curitiba #Kefera",
-   "quando": "2026-12-12T12:08:16+0000",
-   "views": 0,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/2439134450163877/"
   }
  ],
  "pagina": {
@@ -974,7 +974,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 219,
-  "media_count": 144
+  "followers_count": 221,
+  "media_count": 146
  }
 }

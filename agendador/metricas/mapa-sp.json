@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T09:01:37+00:00",
+ "conferido": "2026-12-20T11:32:41+00:00",
  "reels": [
+  {
+   "id": "18101159105679413",
+   "quando": "2026-12-20T09:35:45+0000",
+   "legenda": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
+   "link": "https://www.instagram.com/reel/DhKl-sUIw6I/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18083326166406627",
    "quando": "2026-12-20T08:44:58+0000",
    "legenda": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKgLX4BgnQ/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 44,
+   "comentarios": 0
   },
   {
    "id": "18151549060499239",
@@ -26,7 +35,7 @@
    "legenda": "Olímpia: procuravam petróleo e acharam água quente #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKK0v9MKVp/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 15,
    "comentarios": 0
   },
   {
@@ -357,38 +366,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17930147349442303",
-   "quando": "2026-12-12T20:52:19+0000",
-   "legenda": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
-   "link": "https://www.instagram.com/reel/Dg3NCeTPavD/",
-   "tipo": "REELS",
-   "curtidas": 17,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Iguape: a maior cidade de São Paulo em território #Shorts",
    "quando": "2026-12-20T08:43:30Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 24,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/RQOHWDbZpt8"
   },
   {
    "titulo": "Limeira: capital nacional da joia folheada e da laranja #Shorts",
    "quando": "2026-12-20T07:14:40Z",
-   "views": 6,
-   "curtidas": 0,
+   "views": 35,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4eUKcPn0G3k"
   },
   {
    "titulo": "Olímpia: procuravam petróleo e acharam água quente #Shorts",
    "quando": "2026-12-20T05:37:32Z",
-   "views": 16,
+   "views": 52,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Wv03NkafdC4"
@@ -396,15 +396,15 @@
   {
    "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #Shorts",
    "quando": "2026-12-20T04:09:28Z",
-   "views": 84,
-   "curtidas": 1,
+   "views": 104,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/GPY6qnuN2Jk"
   },
   {
    "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #Shorts",
    "quando": "2026-12-20T02:30:49Z",
-   "views": 53,
+   "views": 52,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/z3LO2RKZils"
@@ -428,15 +428,15 @@
   {
    "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
    "quando": "2026-12-19T19:03:35Z",
-   "views": 160,
-   "curtidas": 8,
+   "views": 172,
+   "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/4AQeqbCp610"
   },
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #Shorts",
    "quando": "2026-12-19T18:59:47Z",
-   "views": 132,
+   "views": 134,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hziFz1qE8T8"
@@ -444,7 +444,7 @@
   {
    "titulo": "Ribeirão Preto: a Capital Brasileira do Agronegócio #Shorts",
    "quando": "2026-12-19T18:58:38Z",
-   "views": 68,
+   "views": 62,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/ryGr8mmDFmY"
@@ -452,7 +452,7 @@
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 172,
+   "views": 165,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
@@ -460,7 +460,7 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 242,
+   "views": 237,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
@@ -468,7 +468,7 @@
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 161,
+   "views": 154,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
@@ -476,7 +476,7 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 132,
+   "views": 134,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
@@ -492,7 +492,7 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 534,
+   "views": 543,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
@@ -500,7 +500,7 @@
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 534,
+   "views": 535,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
@@ -516,7 +516,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 296,
+   "views": 297,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -525,14 +525,14 @@
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
    "views": 866,
-   "curtidas": 14,
+   "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
   },
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 417,
+   "views": 418,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -540,7 +540,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 263,
+   "views": 266,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -549,7 +549,7 @@
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
    "views": 584,
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
   },
@@ -588,7 +588,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 466,
+   "views": 461,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -596,7 +596,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 600,
+   "views": 601,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -692,6 +692,20 @@
  ],
  "facebook": [
   {
+   "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
+   "quando": "2026-12-20T09:36:49+0000",
+   "views": 60,
+   "segundos": 99,
+   "link": "https://www.facebook.com/reel/1310770537918157/"
+  },
+  {
+   "titulo": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-20T09:09:09+0000",
+   "views": 209,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/2475880739816653/"
+  },
+  {
    "titulo": "Limeira: capital nacional da joia folheada e da laranja #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-20T07:38:46+0000",
    "views": 0,
@@ -743,7 +757,7 @@
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T17:18:16+0000",
-   "views": 216,
+   "views": 217,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/40698021319846510/"
   },
@@ -771,7 +785,7 @@
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-19T09:17:43+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2076192833336662/"
   },
@@ -956,30 +970,16 @@
    "views": 1,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1960152161621400/"
-  },
-  {
-   "titulo": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #PaulistaNoMapa #SãoSebastião",
-   "quando": "2026-12-12T20:54:08+0000",
-   "views": 0,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/2946484145726311/"
-  },
-  {
-   "titulo": "Como a Bauducco faz panetone? #PaulistaNoMapa #Bauducco #SãoPaulo",
-   "quando": "2026-12-12T19:09:02+0000",
-   "views": 0,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/1680456510333412/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 31,
-  "fan_count": 31
+  "followers_count": 32,
+  "fan_count": 32
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 196,
-  "media_count": 142
+  "followers_count": 210,
+  "media_count": 143
  }
 }
