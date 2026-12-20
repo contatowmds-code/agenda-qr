@@ -2341,6 +2341,9 @@
   "sha256": "e8b6403fea8dd5d1f59dad748d13a31d5415f9bffc6698164c2ccf1a42f53a04",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1101468-v2.mp4",
   "gh_asset": 912550371,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 20/12 20:07 (limite de envios do canal)"
+  }
  }
 ]
