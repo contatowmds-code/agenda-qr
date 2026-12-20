@@ -2342,5 +2342,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-cordisburgo-20261220-5.mp4",
   "gh_asset": 912158064,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp explica-gastaovidigal-20261220-5 Gastão Vidigal: a c",
+  "arquivo": "videos/mapa-sp-explica-gastaovidigal-20261220-5.mp4",
+  "legenda": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #PaulistaNoMapa",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-20T16:16:00-03:00",
+  "drive_id": "17IoeHutHuU3Z14sww8EIKQlrURYu4zIM",
+  "tamanho": 87521312,
+  "ia": true,
+  "sha256": "9d6198e384af545dde03e1a81ce7a06a0f8701549d7c2b35a38c3fbe6736c69b"
  }
 ]
