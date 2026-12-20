@@ -1767,7 +1767,10 @@
   "drive_id": "1TIBRbNp7e8CHwyi2KlAybvH2ZN6EWs9h",
   "tamanho": 75153037,
   "ia": true,
-  "sha256": "469cfccb82cc643c947e93b46d17ec64f25b788051768f108c90b939b1eb5e78"
+  "sha256": "469cfccb82cc643c947e93b46d17ec64f25b788051768f108c90b939b1eb5e78",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-itatiba-20261220-1.mp4",
+  "gh_asset": 909894022,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc construtor-balneario-picarras Piçarras: 6 km de orla",
