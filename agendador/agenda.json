@@ -2369,5 +2369,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4219507-v2.mp4",
   "gh_asset": 912664832,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3115607-v2 Cedro do Abaeté: a cidade com nome de árv",
+  "arquivo": "videos/mapa-mg-3115607-v2.mp4",
+  "legenda": "Cedro do Abaeté: a cidade com nome de árvore #mineironomapa #minasgerais #cedrodoabaete",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-20T18:40:00-03:00",
+  "drive_id": "1P3H-jhgQmW3INKzVvkz4SQ4Ief_qWMAC",
+  "tamanho": 165284081,
+  "ia": true,
+  "sha256": "9b29dcbea04ba924c8b01b3323873ec661fe0e0608f045b01e1c83519dc5ec8e"
  }
 ]
