@@ -2292,7 +2292,10 @@
   "sha256": "c3291d5f0fd777ef76f4a5b15c50c38d8aa72ccfeaee916c87d945ed8e748e59",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-peruibe.mp4",
   "gh_asset": 911475429,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 20/12 14:34 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-norte explica-marituba-20261220-4 Marituba (PA): a cida",
