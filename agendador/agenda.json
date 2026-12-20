@@ -1565,6 +1565,9 @@
   "drive_id": "1FtwRzAI0PA9LMjL2MKDxXLSl7vMIQTUa",
   "tamanho": 82438355,
   "ia": true,
-  "sha256": "5cd9e504b926448493d06b60be00ae6bc07079c2febcdb60a166b4d4b5c7b9d6"
+  "sha256": "5cd9e504b926448493d06b60be00ae6bc07079c2febcdb60a166b4d4b5c7b9d6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-limeira.mp4",
+  "gh_asset": 909495874,
+  "drive_apagado": true
  }
 ]
