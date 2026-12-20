@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T17:03:39+00:00",
+ "conferido": "2026-12-20T20:04:03+00:00",
  "reels": [
+  {
+   "id": "17917140720582962",
+   "quando": "2026-12-20T19:37:00+0000",
+   "legenda": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #NorteNoMapa #Acre #MâncioLima",
+   "link": "https://www.instagram.com/reel/DhLqyAMMiFH/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18107971265550172",
    "quando": "2026-12-20T16:41:19+0000",
    "legenda": "Marituba (PA): a cidade que nasceu de um trem #NorteNoMapa #Marituba #Pará",
    "link": "https://www.instagram.com/reel/DhLWrrIAVDn/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "17994001655874564",
@@ -62,7 +71,7 @@
    "legenda": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
    "link": "https://www.instagram.com/reel/DhKaQt-hM3N/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -367,22 +376,13 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18092961776292252",
-   "quando": "2026-12-13T02:24:18+0000",
-   "legenda": "Belém: 3 mitos sobre a cantora Gaby Amarantos #NorteNoMapa #Belém #Pará",
-   "link": "https://www.instagram.com/reel/Dg3zDYuN5TO/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #Shorts",
    "quando": "2026-12-20T14:20:58Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_X4eZifbmdk"
@@ -414,7 +414,7 @@
   {
    "titulo": "Breves (PA): a Capital das Ilhas do Marajó #Shorts",
    "quando": "2026-12-20T09:10:22Z",
-   "views": 6,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p4hUnMz8INw"
@@ -422,7 +422,7 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
    "quando": "2026-12-20T07:51:25Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/33F7MKc_aco"
@@ -438,7 +438,7 @@
   {
    "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #Shorts",
    "quando": "2026-12-20T03:27:40Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pzGE55xF92c"
@@ -446,7 +446,7 @@
   {
    "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #Shorts",
    "quando": "2026-12-20T02:21:54Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/j4C1Qb6PRi4"
@@ -470,7 +470,7 @@
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #Shorts",
    "quando": "2026-12-19T10:53:22Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KKzMFvWvbjs"
@@ -478,7 +478,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -486,7 +486,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 8,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
@@ -526,7 +526,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
    "quando": "2026-12-18T18:55:40Z",
-   "views": 150,
+   "views": 154,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/pdfQrwUMKdg"
@@ -534,7 +534,7 @@
   {
    "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
    "quando": "2026-12-18T18:54:36Z",
-   "views": 132,
+   "views": 135,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IjQ17fQrYSs"
@@ -550,7 +550,7 @@
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #Shorts",
    "quando": "2026-12-18T12:19:17Z",
-   "views": 112,
+   "views": 113,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/APjV7XOPQRA"
@@ -646,7 +646,7 @@
   {
    "titulo": "Como a casa de palafita aguenta a cheia do rio? #Shorts",
    "quando": "2026-12-14T10:49:50Z",
-   "views": 883,
+   "views": 885,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/_630MkJwJMI"
@@ -662,7 +662,7 @@
   {
    "titulo": "Samsung em Manaus: 5 mitos e verdades #Shorts",
    "quando": "2026-12-14T10:49:14Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/F0-tJpb3kGk"
@@ -702,30 +702,37 @@
  ],
  "facebook": [
   {
+   "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #NorteNoMapa #Acre #MâncioLima",
+   "quando": "2026-12-20T19:37:09+0000",
+   "views": 0,
+   "segundos": 94,
+   "link": "https://www.facebook.com/reel/2368625687011447/"
+  },
+  {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #NorteNoMapa #Marituba #Pará",
    "quando": "2026-12-20T16:41:26+0000",
-   "views": 0,
+   "views": 207,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1926833518330745/"
   },
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #NorteNoMapa #Marajó #Açaí",
    "quando": "2026-12-20T14:22:52+0000",
-   "views": 187,
+   "views": 210,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1884645359442141/"
   },
   {
    "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #NorteNoMapa #Turismo #Pará",
    "quando": "2026-12-20T13:06:05+0000",
-   "views": 116,
+   "views": 154,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/2332392600946571/"
   },
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #NorteNoMapa #Pará #Manguezal",
    "quando": "2026-12-20T11:15:45+0000",
-   "views": 212,
+   "views": 217,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/29505480599062433/"
   },
@@ -781,21 +788,21 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T13:17:21+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4453425228288387/"
   },
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T10:54:38+0000",
-   "views": 253,
+   "views": 256,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1727858348711949/"
   },
   {
    "titulo": "Tefé: já foi o maior município do mundo #NorteNoMapa #Amazonas #Turismo",
    "quando": "2026-12-19T09:32:11+0000",
-   "views": 240,
+   "views": 241,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1658651099348806/"
   },
@@ -823,7 +830,7 @@
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #NorteNoMapa #Manacapuru #Ciranda",
    "quando": "2026-12-19T03:13:12+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/30200844386168256/"
   },
@@ -844,7 +851,7 @@
   {
    "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #NorteNoMapa #Oiapoque #Amapá",
    "quando": "2026-12-18T15:44:23+0000",
-   "views": 224,
+   "views": 225,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/2198982070702624/"
   },
@@ -879,7 +886,7 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #NorteNoMapa #VitóriaRégia #Amazônia",
    "quando": "2026-12-17T20:05:15+0000",
-   "views": 273,
+   "views": 275,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1645312196808311/"
   },
@@ -973,13 +980,6 @@
    "views": 1,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/29500972379559439/"
-  },
-  {
-   "titulo": "Belém: 3 mitos sobre a cantora Gaby Amarantos #NorteNoMapa #Belém #Pará",
-   "quando": "2026-12-13T02:24:23+0000",
-   "views": 0,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/1172257332118499/"
   }
  ],
  "pagina": {
@@ -989,7 +989,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 45,
-  "media_count": 136
+  "followers_count": 46,
+  "media_count": 137
  }
 }

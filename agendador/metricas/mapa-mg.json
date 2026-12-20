@@ -1,15 +1,38 @@
 {
- "conferido": "2026-12-20T17:03:39+00:00",
+ "conferido": "2026-12-20T20:04:03+00:00",
  "reels": [
+  {
+   "id": "17899426512616990",
+   "quando": "2026-12-20T19:20:38+0000",
+   "legenda": "Cordisburgo: mito ou verdade? Gruta, Rosa e uma casa elefante #MineiroNoMapa #Cordisburgo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhLo6B7KBZS/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17998754772026147",
+   "quando": "2026-12-20T18:32:33+0000",
+   "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0
+  },
   {
    "id": "18152435134605000",
    "quando": "2026-12-20T16:51:25+0000",
    "legenda": "Araxá: água quente e a maior reserva de nióbio do mundo #mineironomapa #minasgerais #araxa",
    "link": "https://www.instagram.com/reel/DhLXy0HQ8Kr/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Tapira"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18112878242361714",
@@ -17,7 +40,7 @@
    "legenda": "Contagem: a casa de 1716 e o nome que nasceu do imposto #MineiroNoMapa #Contagem #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLUU1sM0x-/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -35,7 +58,7 @@
    "legenda": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLK6ZJCxTj/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 13,
    "comentarios": 1,
    "comentarios_top": [
     "Minha cidade ❤️"
@@ -49,13 +72,15 @@
    "legenda": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLGVHio9KV/",
    "tipo": "REELS",
-   "curtidas": 16,
-   "comentarios": 2,
+   "curtidas": 30,
+   "comentarios": 4,
    "comentarios_top": [
+    "Indianópolis mg",
     "eu moro em corinto ❤️",
-    "Indianópolis mg"
+    "Faz de Augusto de Lima",
+    "@maironasm"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
   },
   {
@@ -82,7 +107,7 @@
    "legenda": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKpcr8SQ0u/",
    "tipo": "REELS",
-   "curtidas": 52,
+   "curtidas": 54,
    "comentarios": 0
   },
   {
@@ -91,7 +116,7 @@
    "legenda": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKlUitBnZG/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 16,
    "comentarios": 0
   },
   {
@@ -109,7 +134,7 @@
    "legenda": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKT8pqvm2Q/",
    "tipo": "REELS",
-   "curtidas": 44,
+   "curtidas": 46,
    "comentarios": 0
   },
   {
@@ -127,7 +152,7 @@
    "legenda": "Mariana: a mina de ouro de 120 m de profundidade #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhJv1DeBORi/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -154,7 +179,7 @@
    "legenda": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhI1q93o4gs/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -378,31 +403,29 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18120725312043321",
-   "quando": "2026-12-13T13:14:09+0000",
-   "legenda": "4 mitos da fábrica da Fiat em Betim #MineiroNoMapa #Fiat #Betim",
-   "link": "https://www.instagram.com/reel/Dg49Z3ltk8S/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18066038828540458",
-   "quando": "2026-12-13T11:29:46+0000",
-   "legenda": "Como a Fiat faz um carro? Da chapa ao cegonha #MineiroNoMapa #Fiat #Betim",
-   "link": "https://www.instagram.com/reel/Dg4xdZUOW7M/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Cordisburgo: mito ou verdade? Gruta, Rosa e uma casa elefante #Shorts",
+   "quando": "2026-12-20T19:18:10Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/wgk6iffGUTs"
+  },
+  {
+   "titulo": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #Shorts",
+   "quando": "2026-12-20T18:30:20Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/l9c6xnDER2o"
+  },
+  {
    "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #Shorts",
    "quando": "2026-12-20T16:48:30Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WD_Q6qu49Nk"
@@ -410,7 +433,7 @@
   {
    "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #Shorts",
    "quando": "2026-12-20T16:18:17Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/rZY3b0KxrwM"
@@ -418,15 +441,15 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
    "quando": "2026-12-20T15:36:58Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 2,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/x9BtUK3x-t0"
   },
   {
    "titulo": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #Shorts",
    "quando": "2026-12-20T14:56:16Z",
-   "views": 0,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kncPQDnGJRE"
@@ -434,7 +457,7 @@
   {
    "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #Shorts",
    "quando": "2026-12-20T14:16:04Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8D89DYiWX6Q"
@@ -458,7 +481,7 @@
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #Shorts",
    "quando": "2026-12-20T10:07:40Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/G45zDLM-Jzw"
@@ -474,7 +497,7 @@
   {
    "titulo": "Lima Duarte: parque de 1.488 hectares com grutas e picos #Shorts",
    "quando": "2026-12-20T08:12:53Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GN3WwWhL1DU"
@@ -482,7 +505,7 @@
   {
    "titulo": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #Shorts",
    "quando": "2026-12-20T06:56:12Z",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_xGzIo6x1Bs"
@@ -498,7 +521,7 @@
   {
    "titulo": "Mariana: a mina de ouro de 120 m de profundidade #Shorts",
    "quando": "2026-12-20T01:39:43Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/n0G_Kxewx74"
@@ -506,7 +529,7 @@
   {
    "titulo": "Queijo da Canastra é julgado em Bambuí: veja como #Shorts",
    "quando": "2026-12-19T22:16:41Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eFWjeQA6SbQ"
@@ -522,7 +545,7 @@
   {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
    "quando": "2026-12-19T17:11:38Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q8peq2J8ggI"
@@ -530,7 +553,7 @@
   {
    "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #Shorts",
    "quando": "2026-12-19T14:43:11Z",
-   "views": 5,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/5SxQPJ7lEJA"
@@ -538,7 +561,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
    "quando": "2026-12-19T11:48:53Z",
-   "views": 16,
+   "views": 19,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/TgRl9z68KtA"
@@ -562,7 +585,7 @@
   {
    "titulo": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #Shorts",
    "quando": "2026-12-19T02:56:30Z",
-   "views": 41,
+   "views": 40,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/628SgEWH90Y"
@@ -578,7 +601,7 @@
   {
    "titulo": "Como a Cooxupé leva o café do pé à xícara? #Shorts",
    "quando": "2026-12-18T19:50:18Z",
-   "views": 30,
+   "views": 29,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/fdxTQQ9yB7g"
@@ -634,7 +657,7 @@
   {
    "titulo": "Como nasceu Inhotim, em Brumadinho? #Shorts",
    "quando": "2026-12-17T17:20:08Z",
-   "views": 92,
+   "views": 93,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/i-_NH528YgQ"
@@ -682,7 +705,7 @@
   {
    "titulo": "Como a Maria Fumaça de Minas anda? #Shorts",
    "quando": "2026-12-13T16:42:22Z",
-   "views": 1021,
+   "views": 1024,
    "curtidas": 19,
    "comentarios": 3,
    "link": "https://youtu.be/GrNJC5LrlQs"
@@ -698,33 +721,31 @@
   {
    "titulo": "4 mitos da fábrica da Fiat em Betim #Shorts",
    "quando": "2026-12-13T13:11:49Z",
-   "views": 949,
+   "views": 950,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/N6kNrfnfUMM"
-  },
-  {
-   "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #Shorts",
-   "quando": "2026-12-13T11:27:28Z",
-   "views": 876,
-   "curtidas": 17,
-   "comentarios": 0,
-   "link": "https://youtu.be/DUG7Vs5qDyI"
-  },
-  {
-   "titulo": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #Shorts",
-   "quando": "2026-12-13T09:57:08Z",
-   "views": 901,
-   "curtidas": 8,
-   "comentarios": 1,
-   "link": "https://youtu.be/nP1Z7RqLpWg"
   }
  ],
  "facebook": [
   {
+   "titulo": "Cordisburgo: mito ou verdade? Gruta, Rosa e uma casa elefante #MineiroNoMapa #Cordisburgo #MinasGerais",
+   "quando": "2026-12-20T19:20:43+0000",
+   "views": 0,
+   "segundos": 89,
+   "link": "https://www.facebook.com/reel/1152573124258538/"
+  },
+  {
+   "titulo": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
+   "quando": "2026-12-20T18:32:40+0000",
+   "views": 2,
+   "segundos": 79,
+   "link": "https://www.facebook.com/reel/1956191705545270/"
+  },
+  {
    "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #mineironomapa #minasgerais #araxa",
    "quando": "2026-12-20T16:51:31+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1203346072029436/"
   },
@@ -738,7 +759,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-20T15:40:15+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1684769363117219/"
   },
@@ -752,21 +773,21 @@
   {
    "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
    "quando": "2026-12-20T14:18:34+0000",
-   "views": 163,
+   "views": 193,
    "segundos": 95,
    "link": "https://www.facebook.com/reel/30244153835274490/"
   },
   {
    "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-20T11:41:35+0000",
-   "views": 81,
+   "views": 84,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/4694506767462878/"
   },
   {
    "titulo": "Funilândia: a trilha com caverna, cânion e nascente #MineiroNoMapa #Funilândia #MinasGerais",
    "quando": "2026-12-20T11:06:55+0000",
-   "views": 117,
+   "views": 157,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1119242164479226/"
   },
@@ -780,7 +801,7 @@
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "quando": "2026-12-20T09:30:09+0000",
-   "views": 198,
+   "views": 201,
    "segundos": 93,
    "link": "https://www.facebook.com/reel/1173216735328848/"
   },
@@ -843,7 +864,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #MineiroNoMapa #MinasGerais",
    "quando": "2026-12-19T11:51:00+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1180927834346763/"
   },
@@ -986,20 +1007,6 @@
    "views": 12,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1643553073597981/"
-  },
-  {
-   "titulo": "4 mitos da fábrica da Fiat em Betim #MineiroNoMapa #Fiat #Betim",
-   "quando": "2026-12-13T13:14:17+0000",
-   "views": 20,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1723778589375104/"
-  },
-  {
-   "titulo": "Como a Fiat faz um carro? Da chapa ao cegonha #MineiroNoMapa #Fiat #Betim",
-   "quando": "2026-12-13T11:29:52+0000",
-   "views": 200,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1179307551158453/"
   }
  ],
  "pagina": {
@@ -1009,7 +1016,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3175,
-  "media_count": 150
+  "followers_count": 3188,
+  "media_count": 152
  }
 }

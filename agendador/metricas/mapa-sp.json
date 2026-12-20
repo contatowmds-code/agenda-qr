@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T17:03:39+00:00",
+ "conferido": "2026-12-20T20:04:03+00:00",
  "reels": [
+  {
+   "id": "18158157700544547",
+   "quando": "2026-12-20T19:39:40+0000",
+   "legenda": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #PaulistaNoMapa",
+   "link": "https://www.instagram.com/reel/DhLrFrdN5tf/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18105755606537942",
    "quando": "2026-12-20T16:45:17+0000",
    "legenda": "Araçatuba: a Capital do Boi Gordo, onde uma praça fixava o preço do boi #PaulistaNoMapa",
    "link": "https://www.instagram.com/reel/DhLXIFPBLbX/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "17902946580682920",
@@ -26,7 +35,7 @@
    "legenda": "Potim: a cidade com nome de camarão que virou a Terra do Artesanato #PaulistaNoMapa #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhLJ5VmSOzG/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -35,7 +44,7 @@
    "legenda": "Americana: fundada por americanos que fugiram da guerra #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhK9elTA9Ql/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -44,14 +53,18 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 44,
-   "comentarios": 2,
+   "curtidas": 75,
+   "comentarios": 6,
    "comentarios_top": [
     "São roque  por favor foi onde eu nasci terra do vinho.",
+    "Botucatu amo minha cidade",
+    "Mapa",
+    "Faz indiapora sp",
+    "Cidade maravilhosa ❤️🙌",
     "Jaboticabal"
    ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
+   "comentarios_lidos": 6,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "17952476520074281",
@@ -68,7 +81,7 @@
    "legenda": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKl-sUIw6I/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -77,7 +90,7 @@
    "legenda": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKgLX4BgnQ/",
    "tipo": "REELS",
-   "curtidas": 71,
+   "curtidas": 79,
    "comentarios": 0
   },
   {
@@ -95,7 +108,7 @@
    "legenda": "Olímpia: procuravam petróleo e acharam água quente #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKK0v9MKVp/",
    "tipo": "REELS",
-   "curtidas": 38,
+   "curtidas": 40,
    "comentarios": 0
   },
   {
@@ -113,7 +126,7 @@
    "legenda": "Marília: fósseis de titanossauros de 65 milhões de anos #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhJ1lrAiJjH/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -140,7 +153,7 @@
    "legenda": "Sorocaba: onde ficava a maior feira de mulas do Império #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhJCWo0BFYS/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -212,7 +225,7 @@
    "legenda": "Osasco: a cidade que nasceu de uma estação de trem #PaulistaNoMapa #Osasco #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhHSJ9fB9or/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -275,7 +288,7 @@
    "legenda": "Campos do Jordão: a cidade mais alta do Brasil #PaulistaNoMapa #CamposDoJordão #Turismo #Frio",
    "link": "https://www.instagram.com/reel/DhFlJgbsuAD/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -358,30 +371,21 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18402729124165189",
-   "quando": "2026-12-13T13:45:07+0000",
-   "legenda": "Mitos e verdades da Citrosuco: 6 mitos do suco de laranja #PaulistaNoMapa #Citrosuco #Matão",
-   "link": "https://www.instagram.com/reel/Dg5A88ygo-w/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Iguape: a maior cidade de São Paulo em território #Shorts",
    "quando": "2026-12-20T08:43:30Z",
-   "views": 123,
-   "curtidas": 5,
+   "views": 188,
+   "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/RQOHWDbZpt8"
   },
   {
    "titulo": "Limeira: capital nacional da joia folheada e da laranja #Shorts",
    "quando": "2026-12-20T07:14:40Z",
-   "views": 56,
+   "views": 66,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/4eUKcPn0G3k"
@@ -389,23 +393,23 @@
   {
    "titulo": "Olímpia: procuravam petróleo e acharam água quente #Shorts",
    "quando": "2026-12-20T05:37:32Z",
-   "views": 86,
-   "curtidas": 2,
+   "views": 149,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Wv03NkafdC4"
   },
   {
    "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #Shorts",
    "quando": "2026-12-20T04:09:28Z",
-   "views": 168,
-   "curtidas": 7,
+   "views": 207,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/GPY6qnuN2Jk"
   },
   {
    "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #Shorts",
    "quando": "2026-12-20T02:30:49Z",
-   "views": 69,
+   "views": 77,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/z3LO2RKZils"
@@ -413,15 +417,15 @@
   {
    "titulo": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #Shorts",
    "quando": "2026-12-19T23:09:06Z",
-   "views": 4,
-   "curtidas": 1,
+   "views": 6,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Z6YWw_XDwOE"
   },
   {
    "titulo": "Cananéia: portugueses chegaram aqui em 1531 #Shorts",
    "quando": "2026-12-19T22:39:09Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HU9dT2rHxtg"
@@ -429,7 +433,7 @@
   {
    "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
    "quando": "2026-12-19T19:03:35Z",
-   "views": 179,
+   "views": 188,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/4AQeqbCp610"
@@ -437,7 +441,7 @@
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #Shorts",
    "quando": "2026-12-19T18:59:47Z",
-   "views": 139,
+   "views": 144,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hziFz1qE8T8"
@@ -445,7 +449,7 @@
   {
    "titulo": "Ribeirão Preto: a Capital Brasileira do Agronegócio #Shorts",
    "quando": "2026-12-19T18:58:38Z",
-   "views": 74,
+   "views": 80,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/ryGr8mmDFmY"
@@ -453,7 +457,7 @@
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 175,
+   "views": 178,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
@@ -461,7 +465,7 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 254,
+   "views": 261,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
@@ -469,7 +473,7 @@
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 167,
+   "views": 176,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
@@ -477,7 +481,7 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 137,
+   "views": 143,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
@@ -485,7 +489,7 @@
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -493,7 +497,7 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 555,
+   "views": 563,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/4PQTj8Ji9VM"
@@ -501,7 +505,7 @@
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 532,
+   "views": 533,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
@@ -509,7 +513,7 @@
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
    "quando": "2026-12-18T19:54:42Z",
-   "views": 52,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KOc2MlpIIEQ"
@@ -517,7 +521,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 299,
+   "views": 303,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -525,7 +529,7 @@
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 1016,
+   "views": 1017,
    "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -533,7 +537,7 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 461,
+   "views": 497,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -541,7 +545,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 267,
+   "views": 270,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -549,7 +553,7 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 618,
+   "views": 621,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
@@ -581,7 +585,7 @@
   {
    "titulo": "Como a Embraer faz um avião em São José dos Campos? #Shorts",
    "quando": "2026-12-17T17:06:15Z",
-   "views": 248,
+   "views": 250,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9Oo-hhZHTdo"
@@ -589,7 +593,7 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
    "quando": "2026-12-17T15:19:13Z",
-   "views": 467,
+   "views": 468,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/DbWushY6hmU"
@@ -597,7 +601,7 @@
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T13:28:31Z",
-   "views": 603,
+   "views": 610,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/NsuoQxbht_w"
@@ -629,7 +633,7 @@
   {
    "titulo": "São Sebastião: o surfista Gabriel Medina nasceu aqui e você nem sabia #Shorts",
    "quando": "2026-12-14T19:15:43Z",
-   "views": 378,
+   "views": 380,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/ecUYVesiqE8"
@@ -637,7 +641,7 @@
   {
    "titulo": "Como a Bauducco faz panetone? #Shorts",
    "quando": "2026-12-14T19:15:32Z",
-   "views": 306,
+   "views": 307,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CtfTlUXg5Zw"
@@ -693,6 +697,20 @@
  ],
  "facebook": [
   {
+   "titulo": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #PaulistaNoMapa",
+   "quando": "2026-12-20T19:43:20+0000",
+   "views": 0,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/1641098741152383/"
+  },
+  {
+   "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #PaulistaNoMapa #Turismo #SãoPaulo",
+   "quando": "2026-12-20T17:08:19+0000",
+   "views": 1,
+   "segundos": 81,
+   "link": "https://www.facebook.com/reel/1211179991585453/"
+  },
+  {
    "titulo": "Araçatuba: a Capital do Boi Gordo, onde uma praça fixava o preço do boi #PaulistaNoMapa",
    "quando": "2026-12-20T16:47:13+0000",
    "views": 0,
@@ -709,7 +727,7 @@
   {
    "titulo": "Americana: fundada por americanos que fugiram da guerra #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-20T13:10:16+0000",
-   "views": 211,
+   "views": 218,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1541139789079024/"
   },
@@ -723,21 +741,21 @@
   {
    "titulo": "Ouroeste: a cidade nova no papel com museu de 9 mil anos de história #PaulistaNoMapa #SãoPaulo",
    "quando": "2026-12-20T11:37:48+0000",
-   "views": 209,
+   "views": 210,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1697552172034031/"
   },
   {
    "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
    "quando": "2026-12-20T09:36:49+0000",
-   "views": 236,
+   "views": 237,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1310770537918157/"
   },
   {
    "titulo": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-20T09:09:09+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2475880739816653/"
   },
@@ -926,14 +944,14 @@
   {
    "titulo": "Como o petróleo do pré-sal chega a SP? #PaulistaNoMapa #PréSal #Santos",
    "quando": "2026-12-17T16:01:08+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/2388347278684058/"
   },
   {
    "titulo": "Como a Imigrantes desce a Serra do Mar? #PaulistaNoMapa #Imigrantes #SãoPaulo",
    "quando": "2026-12-17T13:53:20+0000",
-   "views": 207,
+   "views": 208,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/2588152751667371/"
   },
@@ -957,20 +975,6 @@
    "views": 195,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1706067754229230/"
-  },
-  {
-   "titulo": "Mitos e verdades da Citrosuco: 6 mitos do suco de laranja #PaulistaNoMapa #Citrosuco #Matão",
-   "quando": "2026-12-13T13:47:06+0000",
-   "views": 4,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1845115363421821/"
-  },
-  {
-   "titulo": "Como a Citrosuco faz suco de laranja em Matão? #PaulistaNoMapa #Citrosuco #Laranja",
-   "quando": "2026-12-13T11:58:20+0000",
-   "views": 7,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/4747452688857298/"
   }
  ],
  "pagina": {
@@ -980,7 +984,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 235,
-  "media_count": 149
+  "followers_count": 247,
+  "media_count": 150
  }
 }
