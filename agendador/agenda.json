@@ -2370,5 +2370,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-explica-gastaovidigal-20261220-5.mp4",
   "gh_asset": 912191003,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr explica-senges-20261220-5 Sengés: a cidade com mais ",
+  "arquivo": "videos/mapa-pr-explica-senges-20261220-5.mp4",
+  "legenda": "Sengés: a cidade com mais de 60 cachoeiras e nome de engenheiro #ParanaenseNoMapa #Paraná",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-20T16:24:41-03:00",
+  "drive_id": "1xOfq1C_AcAg6rilOdxHBy60pBp3P7Shy",
+  "tamanho": 194463956,
+  "ia": true,
+  "sha256": "77498c5ce471e7fb60a72049de27a1258ae4a8e398b76f04452c0edb3b9182a5"
  }
 ]
