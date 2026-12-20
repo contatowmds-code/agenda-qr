@@ -2210,7 +2210,10 @@
   "sha256": "a530a5f614600f290a1ffd3f6148428331d2527f876114be4294875c4244bd29",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-bagre-20261220-3.mp4",
   "gh_asset": 910982324,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "_X4eZifbmdk"
+  }
  },
  {
   "id": "mapa-sc explica-concordia-20261220-3 Concórdia: a cidade das",
