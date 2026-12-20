@@ -2418,7 +2418,10 @@
   "sha256": "63e8661aa8583f9a01e9d35353767771ee8453e09a0f0d99febbd36b908f25a4",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-explica-pirapora-20261220-6.mp4",
   "gh_asset": 912776148,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "sPnKUIheZsM"
+  }
  },
  {
   "id": "mapa-sp explica-santarosadeviterbo-20261220-6 Santa Rosa de ",
