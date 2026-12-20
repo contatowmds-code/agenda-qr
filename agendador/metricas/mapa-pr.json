@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-20T20:04:03+00:00",
+ "conferido": "2026-12-20T22:38:54+00:00",
  "reels": [
+  {
+   "id": "18004883613045101",
+   "quando": "2026-12-20T22:35:20+0000",
+   "legenda": "Bandeirantes tem um castelo italiano de 50 mil pedras de arenito #ParanaenseNoMapa #Paraná",
+   "link": "https://www.instagram.com/reel/DhL_FAVwLHF/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18017824343989061",
+   "quando": "2026-12-20T20:14:56+0000",
+   "legenda": "Barra do Jacaré: cidade batizada pelo encontro de dois rios #paranaensenomapa #parana #barradojacare",
+   "link": "https://www.instagram.com/reel/DhLu_tshzsA/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18118219367144041",
    "quando": "2026-12-20T19:31:44+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhLqGwhqnm6/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18116503268242888",
@@ -17,7 +35,7 @@
    "legenda": "Por que Londrina tem esse nome? Homenagem às filhas de Londres #ParanaenseNoMapa #Paraná",
    "link": "https://www.instagram.com/reel/DhLVVrlhPhm/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -35,7 +53,7 @@
    "legenda": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #paranaensenomapa #parana #vitorino",
    "link": "https://www.instagram.com/reel/DhLFLqOpvYZ/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 1,
    "comentarios_top": [
     "Grandes rios"
@@ -348,31 +366,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18114971228104985",
-   "quando": "2026-12-12T23:54:50+0000",
-   "legenda": "Como o Boticário funciona? Do laboratório à loja #ParanaenseNoMapa #Boticário #Paraná",
-   "link": "https://www.instagram.com/reel/Dg3h8D-hlIP/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17959725576037021",
-   "quando": "2026-12-12T22:08:29+0000",
-   "legenda": "Como a soja do Paraná chega ao mundo? #ParanaenseNoMapa #Soja #Paraná",
-   "link": "https://www.instagram.com/reel/Dg3VuiTyAYj/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Bandeirantes tem um castelo italiano de 50 mil pedras de arenito #Shorts",
+   "quando": "2026-12-20T22:31:55Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/a4j6mVVb_xs"
+  },
+  {
+   "titulo": "Barra do Jacaré: cidade batizada pelo encontro de dois rios #Shorts",
+   "quando": "2026-12-20T20:11:26Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/WdV0ovnulAE"
+  },
+  {
    "titulo": "Sengés: a cidade com mais de 60 cachoeiras e nome de engenheiro #Shorts",
    "quando": "2026-12-20T19:28:55Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/-4vpQL9UZaM"
@@ -380,31 +396,31 @@
   {
    "titulo": "Por que Londrina tem esse nome? Homenagem às filhas de Londres #Shorts",
    "quando": "2026-12-20T16:26:57Z",
-   "views": 98,
-   "curtidas": 4,
+   "views": 147,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/HyOk6fr6TRo"
   },
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #Shorts",
    "quando": "2026-12-20T14:36:01Z",
-   "views": 42,
-   "curtidas": 2,
+   "views": 74,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/p0y3PYjjKbw"
   },
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 463,
-   "curtidas": 18,
+   "views": 619,
+   "curtidas": 20,
    "comentarios": 7,
    "link": "https://youtu.be/dJpyr7htDhU"
   },
   {
    "titulo": "Guaraqueçaba: Mata Atlântica preservada que só se alcança de barco #Shorts",
    "quando": "2026-12-20T11:43:53Z",
-   "views": 277,
+   "views": 317,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/8LkTD6iQTeI"
@@ -412,39 +428,39 @@
   {
    "titulo": "Carambeí: um pedacinho da Holanda no Paraná #Shorts",
    "quando": "2026-12-20T10:11:57Z",
-   "views": 140,
-   "curtidas": 6,
-   "comentarios": 1,
+   "views": 196,
+   "curtidas": 7,
+   "comentarios": 2,
    "link": "https://youtu.be/jq8LpsY4nYE"
   },
   {
    "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #Shorts",
    "quando": "2026-12-20T09:44:23Z",
-   "views": 683,
-   "curtidas": 24,
+   "views": 712,
+   "curtidas": 25,
    "comentarios": 0,
    "link": "https://youtu.be/W02AFeji8LE"
   },
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
    "quando": "2026-12-20T08:03:48Z",
-   "views": 595,
-   "curtidas": 16,
+   "views": 694,
+   "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/9l0bRxXqS2Y"
   },
   {
    "titulo": "Cerro Azul: grutas gigantes perto de Curitiba #Shorts",
    "quando": "2026-12-20T04:55:38Z",
-   "views": 725,
-   "curtidas": 25,
+   "views": 796,
+   "curtidas": 26,
    "comentarios": 1,
    "link": "https://youtu.be/dc8UZYTSbiM"
   },
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 315,
+   "views": 313,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -452,15 +468,15 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 909,
-   "curtidas": 29,
+   "views": 949,
+   "curtidas": 30,
    "comentarios": 1,
    "link": "https://youtu.be/dfdr7kdQoSo"
   },
   {
    "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #Shorts",
    "quando": "2026-12-19T22:43:28Z",
-   "views": 143,
+   "views": 172,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_OdvzkIhdcQ"
@@ -468,15 +484,15 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #Shorts",
    "quando": "2026-12-19T22:31:57Z",
-   "views": 151,
-   "curtidas": 2,
+   "views": 202,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/T9w0NAivgV8"
   },
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 945,
+   "views": 957,
    "curtidas": 25,
    "comentarios": 0,
    "link": "https://youtu.be/qQoutGpxbHQ"
@@ -484,7 +500,7 @@
   {
    "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #Shorts",
    "quando": "2026-12-19T16:40:48Z",
-   "views": 45,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3uSojWppavg"
@@ -492,7 +508,7 @@
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 32,
+   "views": 36,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
@@ -500,7 +516,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 34,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -508,7 +524,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 818,
+   "views": 827,
    "curtidas": 26,
    "comentarios": 1,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -516,7 +532,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 172,
+   "views": 178,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
@@ -524,7 +540,7 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 533,
+   "views": 540,
    "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -532,7 +548,7 @@
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
    "quando": "2026-12-19T00:34:51Z",
-   "views": 20,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3Ci_VMgYYhE"
@@ -540,7 +556,7 @@
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 24,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -548,7 +564,7 @@
   {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #Shorts",
    "quando": "2026-12-18T16:36:15Z",
-   "views": 13,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g1Q8VLxdsco"
@@ -556,7 +572,7 @@
   {
    "titulo": "Como funciona o Jardim Botânico de Curitiba? #Shorts",
    "quando": "2026-12-17T19:24:48Z",
-   "views": 422,
+   "views": 425,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CSKQIz4HByc"
@@ -564,7 +580,7 @@
   {
    "titulo": "Onde três países se encontram em Foz do Iguaçu? #Shorts",
    "quando": "2026-12-17T18:50:32Z",
-   "views": 372,
+   "views": 374,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/E40d3m5NlFY"
@@ -572,7 +588,7 @@
   {
    "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #Shorts",
    "quando": "2026-12-17T18:25:34Z",
-   "views": 732,
+   "views": 737,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/sDKoqSJBYas"
@@ -580,7 +596,7 @@
   {
    "titulo": "Lixo que não é lixo: como Curitiba recicla #Shorts",
    "quando": "2026-12-17T17:55:25Z",
-   "views": 82,
+   "views": 86,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/anvtkAYp7KI"
@@ -588,7 +604,7 @@
   {
    "titulo": "Como o vento esculpiu Vila Velha? #Shorts",
    "quando": "2026-12-17T17:50:51Z",
-   "views": 208,
+   "views": 215,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NiNNrs1MH-c"
@@ -596,7 +612,7 @@
   {
    "titulo": "Como o trem desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T15:33:18Z",
-   "views": 125,
+   "views": 130,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
@@ -604,7 +620,7 @@
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
    "quando": "2026-12-13T18:36:26Z",
-   "views": 25,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wRbB3AkHaZ8"
@@ -612,7 +628,7 @@
   {
    "titulo": "Como o café do Paraná vira a sua xícara? #Shorts",
    "quando": "2026-12-13T16:59:40Z",
-   "views": 12,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_xVwJSGSSZs"
@@ -620,7 +636,7 @@
   {
    "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #Shorts",
    "quando": "2026-12-13T15:21:32Z",
-   "views": 497,
+   "views": 501,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/GEznV9uFN7o"
@@ -628,7 +644,7 @@
   {
    "titulo": "Como funciona o ônibus-tubo de Curitiba? #Shorts",
    "quando": "2026-12-13T13:16:34Z",
-   "views": 209,
+   "views": 214,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/ToLQUP7IIPg"
@@ -636,7 +652,7 @@
   {
    "titulo": "Como o Madero funciona? Da cozinha central ao prato #Shorts",
    "quando": "2026-12-13T11:36:15Z",
-   "views": 192,
+   "views": 195,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/VwMAhjY8eZM"
@@ -644,7 +660,7 @@
   {
    "titulo": "5 passos de um creme Boticário, da ideia à loja #Shorts",
    "quando": "2026-12-13T09:40:07Z",
-   "views": 51,
+   "views": 52,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Nx8QRHH68_M"
@@ -652,7 +668,7 @@
   {
    "titulo": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #Shorts",
    "quando": "2026-12-13T08:59:36Z",
-   "views": 115,
+   "views": 120,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/AXPXC644q5I"
@@ -660,7 +676,7 @@
   {
    "titulo": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #Shorts",
    "quando": "2026-12-13T08:57:17Z",
-   "views": 204,
+   "views": 207,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/98MYG1s1xGo"
@@ -668,33 +684,31 @@
   {
    "titulo": "Boticário: 5 mitos e verdades sobre a fábrica #Shorts",
    "quando": "2026-12-13T08:55:05Z",
-   "views": 19,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/04QTs5sQFjw"
-  },
-  {
-   "titulo": "Como o Boticário funciona? Do laboratório à loja #Shorts",
-   "quando": "2026-12-13T08:52:58Z",
-   "views": 34,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/rPYZ6l8ujTQ"
-  },
-  {
-   "titulo": "Como nasceram as Cataratas do Iguaçu? #Shorts",
-   "quando": "2026-12-13T08:46:28Z",
-   "views": 1002,
-   "curtidas": 16,
-   "comentarios": 0,
-   "link": "https://youtu.be/DDQDyMWEVIg"
   }
  ],
  "facebook": [
   {
+   "titulo": "Bandeirantes tem um castelo italiano de 50 mil pedras de arenito #ParanaenseNoMapa #Paraná",
+   "quando": "2026-12-20T22:35:26+0000",
+   "views": 0,
+   "segundos": 125,
+   "link": "https://www.facebook.com/reel/1480754498462632/"
+  },
+  {
+   "titulo": "Barra do Jacaré: cidade batizada pelo encontro de dois rios #paranaensenomapa #parana #barradojacare",
+   "quando": "2026-12-20T20:14:48+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/2623213131531053/"
+  },
+  {
    "titulo": "Sengés: a cidade com mais de 60 cachoeiras e nome de engenheiro #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T19:31:51+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1040625139087245/"
   },
@@ -708,7 +722,7 @@
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T14:39:21+0000",
-   "views": 116,
+   "views": 125,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1182395154346373/"
   },
@@ -722,7 +736,7 @@
   {
    "titulo": "Guaraqueçaba: Mata Atlântica preservada que só se alcança de barco #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T11:46:03+0000",
-   "views": 125,
+   "views": 154,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1824222015504537/"
   },
@@ -736,14 +750,14 @@
   {
    "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T09:47:24+0000",
-   "views": 197,
+   "views": 201,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1875342186990992/"
   },
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T08:06:00+0000",
-   "views": 194,
+   "views": 197,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1208622141517899/"
   },
@@ -778,7 +792,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #ParanaenseNoMapa #Turismo #Paraná",
    "quando": "2026-12-19T22:34:10+0000",
-   "views": 226,
+   "views": 227,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1832485971306173/"
   },
@@ -956,20 +970,6 @@
    "views": 0,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1464082735809437/"
-  },
-  {
-   "titulo": "Como o Boticário funciona? Do laboratório à loja #ParanaenseNoMapa #Boticário #Paraná",
-   "quando": "2026-12-12T23:54:55+0000",
-   "views": 1,
-   "segundos": 90,
-   "link": "https://www.facebook.com/reel/1644375010122860/"
-  },
-  {
-   "titulo": "Como a soja do Paraná chega ao mundo? #ParanaenseNoMapa #Soja #Paraná",
-   "quando": "2026-12-12T22:08:21+0000",
-   "views": 0,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/1167258789599485/"
   }
  ],
  "pagina": {
@@ -979,7 +979,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 224,
-  "media_count": 151
+  "followers_count": 226,
+  "media_count": 153
  }
 }

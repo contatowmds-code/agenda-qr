@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-20T20:04:03+00:00",
+ "conferido": "2026-12-20T22:38:54+00:00",
  "reels": [
+  {
+   "id": "18145019689555444",
+   "quando": "2026-12-20T22:26:19+0000",
+   "legenda": "Melgaço (PA): a floresta de Caxiuanã no Marajó #NorteNoMapa #Marajó #Caxiuanã",
+   "link": "https://www.instagram.com/reel/DhL-H1wzNGj/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18140358985708846",
+   "quando": "2026-12-20T21:26:14+0000",
+   "legenda": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #nortenomapa #norte #pimenteirasdooeste",
+   "link": "https://www.instagram.com/reel/DhL3S4cO_K3/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "17917140720582962",
    "quando": "2026-12-20T19:37:00+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhLqyAMMiFH/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18107971265550172",
@@ -71,7 +89,7 @@
    "legenda": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
    "link": "https://www.instagram.com/reel/DhKaQt-hM3N/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -358,31 +376,13 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18213452647370878",
-   "quando": "2026-12-13T10:18:15+0000",
-   "legenda": "Belém: antes da fama, o caminho da Gaby Amarantos em 5 passos #NorteNoMapa #Belém",
-   "link": "https://www.instagram.com/reel/Dg4pRu1RSLQ/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "17979661677173204",
-   "quando": "2026-12-13T04:31:25+0000",
-   "legenda": "Como a Samsung faz celular em Manaus? #NorteNoMapa #Samsung #Manaus",
-   "link": "https://www.instagram.com/reel/Dg4Bld5hmBg/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #Shorts",
    "quando": "2026-12-20T14:20:58Z",
-   "views": 6,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_X4eZifbmdk"
@@ -390,7 +390,7 @@
   {
    "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #Shorts",
    "quando": "2026-12-20T13:03:58Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KmiNXiiNHTw"
@@ -422,7 +422,7 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
    "quando": "2026-12-20T07:51:25Z",
-   "views": 6,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/33F7MKc_aco"
@@ -438,7 +438,7 @@
   {
    "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #Shorts",
    "quando": "2026-12-20T03:27:40Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pzGE55xF92c"
@@ -446,7 +446,7 @@
   {
    "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #Shorts",
    "quando": "2026-12-20T02:21:54Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/j4C1Qb6PRi4"
@@ -454,7 +454,7 @@
   {
    "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #Shorts",
    "quando": "2026-12-19T22:57:12Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/vIE9pIbvXDc"
@@ -486,7 +486,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
@@ -542,7 +542,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 189,
+   "views": 190,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -558,7 +558,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 212,
+   "views": 214,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -582,7 +582,7 @@
   {
    "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
    "quando": "2026-12-17T19:55:05Z",
-   "views": 317,
+   "views": 318,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oojI-NA9eBA"
@@ -630,7 +630,7 @@
   {
    "titulo": "Como o cupuaçu vira suco e chocolate? #Shorts",
    "quando": "2026-12-14T10:50:12Z",
-   "views": 234,
+   "views": 238,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sQshc-b4sbo"
@@ -646,7 +646,7 @@
   {
    "titulo": "Como a casa de palafita aguenta a cheia do rio? #Shorts",
    "quando": "2026-12-14T10:49:50Z",
-   "views": 885,
+   "views": 886,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/_630MkJwJMI"
@@ -702,6 +702,20 @@
  ],
  "facebook": [
   {
+   "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #NorteNoMapa #Marajó #Caxiuanã",
+   "quando": "2026-12-20T22:26:26+0000",
+   "views": 0,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/2313220722583885/"
+  },
+  {
+   "titulo": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #nortenomapa #norte #pimenteirasdooeste",
+   "quando": "2026-12-20T21:26:22+0000",
+   "views": 0,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/4586890081550046/"
+  },
+  {
    "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #NorteNoMapa #Acre #MâncioLima",
    "quando": "2026-12-20T19:37:09+0000",
    "views": 0,
@@ -711,7 +725,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #NorteNoMapa #Marituba #Pará",
    "quando": "2026-12-20T16:41:26+0000",
-   "views": 207,
+   "views": 209,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1926833518330745/"
   },
@@ -725,14 +739,14 @@
   {
    "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #NorteNoMapa #Turismo #Pará",
    "quando": "2026-12-20T13:06:05+0000",
-   "views": 154,
+   "views": 159,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/2332392600946571/"
   },
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #NorteNoMapa #Pará #Manguezal",
    "quando": "2026-12-20T11:15:45+0000",
-   "views": 217,
+   "views": 220,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/29505480599062433/"
   },
@@ -816,7 +830,7 @@
   {
    "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #NorteNoMapa #Rondonia #Turismo",
    "quando": "2026-12-19T06:54:11+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1736679611353059/"
   },
@@ -966,20 +980,6 @@
    "views": 1,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1185286480640155/"
-  },
-  {
-   "titulo": "Belém: antes da fama, o caminho da Gaby Amarantos em 5 passos #NorteNoMapa #Belém",
-   "quando": "2026-12-13T10:18:21+0000",
-   "views": 239,
-   "segundos": 96,
-   "link": "https://www.facebook.com/reel/2273918859833245/"
-  },
-  {
-   "titulo": "Como a Samsung faz celular em Manaus? #NorteNoMapa #Samsung #Manaus",
-   "quando": "2026-12-13T04:31:31+0000",
-   "views": 1,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/29500972379559439/"
   }
  ],
  "pagina": {
@@ -989,7 +989,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 46,
-  "media_count": 137
+  "followers_count": 49,
+  "media_count": 139
  }
 }
