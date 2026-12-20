@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T14:33:50+00:00",
+ "conferido": "2026-12-20T17:03:39+00:00",
  "reels": [
+  {
+   "id": "18128845444920001",
+   "quando": "2026-12-20T15:31:17+0000",
+   "legenda": "Chuí: a cidade onde uma avenida separa o Brasil do Uruguai #gauchonomapa #riograndedosul #chui",
+   "link": "https://www.instagram.com/reel/DhLOpLJgNEW/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18108876800640920",
    "quando": "2026-12-20T12:34:05+0000",
    "legenda": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhK6ZpbBd20/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 16,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz  FREDERICO WESTPHALEN"
    ],
@@ -31,8 +40,13 @@
    "legenda": "Uruguaiana: a ponte por onde passam 600 caminhões por dia #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhKqwNTA31j/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
+   "curtidas": 4,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Me surpreendeu! Cidade muito bonita e acolhedora 👏"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17882038815572434",
@@ -40,7 +54,7 @@
    "legenda": "Gravataí: o morro menino de pedra e a cidade das montadoras #GauchoNoMapa #Gravatai #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhKpE88paOB/",
    "tipo": "REELS",
-   "curtidas": 28,
+   "curtidas": 29,
    "comentarios": 0
   },
   {
@@ -58,20 +72,20 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 147,
-   "comentarios": 11,
+   "curtidas": 210,
+   "comentarios": 17,
    "comentarios_top": [
     "Nova Bréscia 📍",
-    "Sananduva RS",
-    "Mapa",
     "Panpa Gaúcho Frontera Argentina Itaqui RS 🌾🌾🍚 uruguaiana RS 🌾🌾🍚 Terra Arroz 🌾🍚",
-    "Minha linda cidade Natal ❤️ que saudades ❤️",
     "Essa é minha uruguaiana RGS",
     "Mapa - Eu sou de Uruguaiana",
-    "Bossoroca 📍"
+    "Sananduva RS",
+    "Faxinal do Soturno RS",
+    "Mapa",
+    "Alegrete"
    ],
-   "comentarios_lidos": 9,
-   "mapa_nos_comentarios": 2
+   "comentarios_lidos": 14,
+   "mapa_nos_comentarios": 3
   },
   {
    "id": "18104250632425572",
@@ -140,7 +154,7 @@
    "legenda": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhJH9aWA2G5/",
    "tipo": "REELS",
-   "curtidas": 41,
+   "curtidas": 42,
    "comentarios": 1,
    "comentarios_top": [],
    "comentarios_lidos": 0,
@@ -413,38 +427,37 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18106265693546509",
-   "quando": "2026-12-15T02:10:06+0000",
-   "legenda": "4 mitos sobre a Lagoa dos Patos que quase todo mundo acredita #GauchoNoMapa #LagoaDosPatos",
-   "link": "https://www.instagram.com/reel/Dg87AjKTEix/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #Shorts",
-   "quando": "2026-12-20T12:31:56Z",
+   "titulo": "Chuí: a cidade onde uma avenida separa o Brasil do Uruguai #Shorts",
+   "quando": "2026-12-20T15:28:54Z",
    "views": 1,
    "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/OZGfbtbKs6U"
+  },
+  {
+   "titulo": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #Shorts",
+   "quando": "2026-12-20T12:31:56Z",
+   "views": 43,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/QOVuubp5gKg"
   },
   {
    "titulo": "Venâncio Aires: a cidade da maior mateada do mundo! #Shorts",
    "quando": "2026-12-20T12:09:28Z",
-   "views": 78,
-   "curtidas": 2,
-   "comentarios": 1,
+   "views": 113,
+   "curtidas": 5,
+   "comentarios": 2,
    "link": "https://youtu.be/HcfEC-okgbk"
   },
   {
    "titulo": "Uruguaiana: a ponte por onde passam 600 caminhões por dia #Shorts",
    "quando": "2026-12-20T10:19:59Z",
-   "views": 27,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/zCcG2jcukQA"
@@ -452,31 +465,31 @@
   {
    "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #Shorts",
    "quando": "2026-12-20T10:00:37Z",
-   "views": 259,
-   "curtidas": 9,
+   "views": 349,
+   "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/yIi25HfpDO8"
   },
   {
    "titulo": "Guabiju: a Capital Nacional do Guabiju! #Shorts",
    "quando": "2026-12-20T09:54:57Z",
-   "views": 66,
-   "curtidas": 1,
+   "views": 86,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/WsOysj8oXMA"
   },
   {
    "titulo": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #Shorts",
    "quando": "2026-12-20T07:05:18Z",
-   "views": 733,
-   "curtidas": 33,
+   "views": 1103,
+   "curtidas": 34,
    "comentarios": 4,
    "link": "https://youtu.be/m1BQE-iBBk4"
   },
   {
    "titulo": "Veranópolis: a ponte de arcos sobre o rio das Antas #Shorts",
    "quando": "2026-12-20T06:34:57Z",
-   "views": 481,
+   "views": 775,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/Afj5lxHGEMM"
@@ -484,8 +497,8 @@
   {
    "titulo": "Cruz Alta: a cidade onde nasceu Érico Veríssimo #Shorts",
    "quando": "2026-12-20T04:29:41Z",
-   "views": 76,
-   "curtidas": 2,
+   "views": 83,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/IM_vSBfRLE8"
   },
@@ -500,7 +513,7 @@
   {
    "titulo": "São Vendelino: 2.251 moradores e 170 anos de história 🌲 #Shorts",
    "quando": "2026-12-19T23:57:40Z",
-   "views": 15,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1mnQCs8b-Ok"
@@ -524,7 +537,7 @@
   {
    "titulo": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #Shorts",
    "quando": "2026-12-19T19:52:04Z",
-   "views": 12,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/NeRaI6NwG1A"
@@ -532,7 +545,7 @@
   {
    "titulo": "Passo Fundo: a única Capital Nacional da Literatura #Shorts",
    "quando": "2026-12-19T17:19:43Z",
-   "views": 401,
+   "views": 413,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/c1cvcZTKKMM"
@@ -540,7 +553,7 @@
   {
    "titulo": "Jaguarão: a cidade de fronteira com 800 imóveis históricos #Shorts",
    "quando": "2026-12-19T14:33:56Z",
-   "views": 39,
+   "views": 48,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/CylRR8AB5y4"
@@ -548,7 +561,7 @@
   {
    "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #Shorts",
    "quando": "2026-12-19T12:37:49Z",
-   "views": 42,
+   "views": 52,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/FtKAtrZdgdM"
@@ -564,7 +577,7 @@
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 1151,
+   "views": 1158,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
@@ -660,7 +673,7 @@
   {
    "titulo": "Bento Gonçalves: 1ª região do vinho com selo de origem #Shorts",
    "quando": "2026-12-18T03:22:20Z",
-   "views": 30,
+   "views": 36,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/AHzZ1Y7FYsA"
@@ -668,7 +681,7 @@
   {
    "titulo": "Mata (RS): a cidade da pedra que já foi madeira #Shorts",
    "quando": "2026-12-17T19:46:19Z",
-   "views": 996,
+   "views": 1003,
    "curtidas": 12,
    "comentarios": 4,
    "link": "https://youtu.be/aAH2zo0KKZM"
@@ -736,35 +749,34 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZZGggsKzYNo"
-  },
-  {
-   "titulo": "Como funciona a Lagoa dos Patos no Rio Grande do Sul? #Shorts",
-   "quando": "2026-12-15T00:40:43Z",
-   "views": 52,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/0ysCGiJCCVA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Chuí: a cidade onde uma avenida separa o Brasil do Uruguai #gauchonomapa #riograndedosul #chui",
+   "quando": "2026-12-20T15:31:24+0000",
+   "views": 0,
+   "segundos": 120,
+   "link": "https://www.facebook.com/reel/1171236505680568/"
+  },
+  {
    "titulo": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-20T12:34:11+0000",
-   "views": 32,
+   "views": 155,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1851521899445224/"
   },
   {
    "titulo": "Venâncio Aires: a cidade da maior mateada do mundo! #gauchonomapa #riograndedosul #venancioaires",
    "quando": "2026-12-20T12:12:44+0000",
-   "views": 40,
+   "views": 107,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/2929877274053258/"
   },
   {
    "titulo": "Uruguaiana: a ponte por onde passam 600 caminhões por dia #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-20T10:17:33+0000",
-   "views": 218,
+   "views": 219,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1457348446553909/"
   },
@@ -778,7 +790,7 @@
   {
    "titulo": "Guabiju: a Capital Nacional do Guabiju! #gauchonomapa #riograndedosul #guabiju",
    "quando": "2026-12-20T09:57:40+0000",
-   "views": 103,
+   "views": 109,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/3123446057989125/"
   },
@@ -799,14 +811,14 @@
   {
    "titulo": "Cruz Alta: a cidade onde nasceu Érico Veríssimo #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-20T04:31:56+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1528558555792630/"
   },
   {
    "titulo": "Novo Hamburgo: o bairro de casarões enxaimel de 1800 #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "quando": "2026-12-20T02:16:48+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1509612727795863/"
   },
@@ -883,7 +895,7 @@
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #GauchoNoMapa #RioGrandeDoSul #Cachoeirinha",
    "quando": "2026-12-19T02:58:04+0000",
-   "views": 237,
+   "views": 238,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/30165367313152058/"
   },
@@ -1019,13 +1031,6 @@
    "views": 1,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/1182165384260035/"
-  },
-  {
-   "titulo": "4 mitos sobre a Lagoa dos Patos que quase todo mundo acredita #GauchoNoMapa #LagoaDosPatos",
-   "quando": "2026-12-15T02:10:12+0000",
-   "views": 0,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/1794758821628195/"
   }
  ],
  "pagina": {
@@ -1035,7 +1040,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2161,
-  "media_count": 214
+  "followers_count": 2189,
+  "media_count": 216
  }
 }

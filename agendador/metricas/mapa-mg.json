@@ -1,15 +1,62 @@
 {
- "conferido": "2026-12-20T14:33:50+00:00",
+ "conferido": "2026-12-20T17:03:39+00:00",
  "reels": [
+  {
+   "id": "18152435134605000",
+   "quando": "2026-12-20T16:51:25+0000",
+   "legenda": "Araxá: água quente e a maior reserva de nióbio do mundo #mineironomapa #minasgerais #araxa",
+   "link": "https://www.instagram.com/reel/DhLXy0HQ8Kr/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18112878242361714",
+   "quando": "2026-12-20T16:20:41+0000",
+   "legenda": "Contagem: a casa de 1716 e o nome que nasceu do imposto #MineiroNoMapa #Contagem #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhLUU1sM0x-/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "18138945853772045",
+   "quando": "2026-12-20T15:40:23+0000",
+   "legenda": "São João do Oriente (MG): a cidade que perdeu a sede #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
+   "link": "https://www.instagram.com/reel/DhLPmLaR4US/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  {
+   "id": "18125931823978972",
+   "quando": "2026-12-20T14:58:51+0000",
+   "legenda": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #MineiroNoMapa #Turismo #MinasGerais",
+   "link": "https://www.instagram.com/reel/DhLK6ZJCxTj/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Minha cidade ❤️"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18515833684098123",
    "quando": "2026-12-20T14:18:27+0000",
    "legenda": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLGVHio9KV/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 16,
+   "comentarios": 2,
+   "comentarios_top": [
+    "eu moro em corinto ❤️",
+    "Indianópolis mg"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18120340958142700",
@@ -35,7 +82,7 @@
    "legenda": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKpcr8SQ0u/",
    "tipo": "REELS",
-   "curtidas": 50,
+   "curtidas": 52,
    "comentarios": 0
   },
   {
@@ -44,7 +91,7 @@
    "legenda": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKlUitBnZG/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 10,
    "comentarios": 0
   },
   {
@@ -62,7 +109,7 @@
    "legenda": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKT8pqvm2Q/",
    "tipo": "REELS",
-   "curtidas": 42,
+   "curtidas": 44,
    "comentarios": 0
   },
   {
@@ -80,7 +127,7 @@
    "legenda": "Mariana: a mina de ouro de 120 m de profundidade #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhJv1DeBORi/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -349,50 +396,41 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18124790120055064",
-   "quando": "2026-12-13T09:58:50+0000",
-   "legenda": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #MineiroNoMapa #Diamantina",
-   "link": "https://www.instagram.com/reel/Dg4nEsTBSWl/",
-   "tipo": "REELS",
-   "curtidas": 9,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Lassance"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18089886734519982",
-   "quando": "2026-12-13T04:06:34+0000",
-   "legenda": "Diamantina: 5 mitos sobre o trabalho da cidade #MineiroNoMapa #Diamantina",
-   "link": "https://www.instagram.com/reel/Dg3-vLsBcDF/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18105714605536539",
-   "quando": "2026-12-13T02:11:52+0000",
-   "legenda": "Cemig: 5 passos da barragem à sua tomada #MineiroNoMapa #Cemig #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg3xnXgTW0Q/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17932930341430751",
-   "quando": "2026-12-13T00:57:24+0000",
-   "legenda": "4 mitos sobre a luz da Cemig #MineiroNoMapa #Cemig #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg3pGWwS3ZV/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #Shorts",
+   "quando": "2026-12-20T16:48:30Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/WD_Q6qu49Nk"
+  },
+  {
+   "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #Shorts",
+   "quando": "2026-12-20T16:18:17Z",
+   "views": 1,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/rZY3b0KxrwM"
+  },
+  {
+   "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
+   "quando": "2026-12-20T15:36:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/x9BtUK3x-t0"
+  },
+  {
+   "titulo": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #Shorts",
+   "quando": "2026-12-20T14:56:16Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/kncPQDnGJRE"
+  },
   {
    "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #Shorts",
    "quando": "2026-12-20T14:16:04Z",
@@ -404,8 +442,8 @@
   {
    "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #Shorts",
    "quando": "2026-12-20T11:39:10Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 3,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/D3M5G0mb3KU"
   },
@@ -680,59 +718,55 @@
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/nP1Z7RqLpWg"
-  },
-  {
-   "titulo": "Cemig: 5 passos da barragem à sua tomada #Shorts",
-   "quando": "2026-12-13T09:00:49Z",
-   "views": 158,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/tiQlH8Es98s"
-  },
-  {
-   "titulo": "4 mitos sobre a luz da Cemig #Shorts",
-   "quando": "2026-12-13T08:56:07Z",
-   "views": 209,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/AowBVWEi3kA"
-  },
-  {
-   "titulo": "Como a Cemig leva luz até você? #Shorts",
-   "quando": "2026-12-13T08:51:41Z",
-   "views": 221,
-   "curtidas": 9,
-   "comentarios": 1,
-   "link": "https://youtu.be/wfnZyROWutc"
-  },
-  {
-   "titulo": "Como nasce a panela de pedra-sabão? #Shorts",
-   "quando": "2026-12-13T08:42:32Z",
-   "views": 980,
-   "curtidas": 19,
-   "comentarios": 0,
-   "link": "https://youtu.be/FyrpyVl3Ep0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #mineironomapa #minasgerais #araxa",
+   "quando": "2026-12-20T16:51:31+0000",
+   "views": 0,
+   "segundos": 122,
+   "link": "https://www.facebook.com/reel/1203346072029436/"
+  },
+  {
+   "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #MineiroNoMapa #Contagem #MinasGerais",
+   "quando": "2026-12-20T16:20:47+0000",
+   "views": 0,
+   "segundos": 95,
+   "link": "https://www.facebook.com/reel/1210087888366220/"
+  },
+  {
+   "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
+   "quando": "2026-12-20T15:40:15+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1684769363117219/"
+  },
+  {
+   "titulo": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #MineiroNoMapa #Turismo #MinasGerais",
+   "quando": "2026-12-20T14:58:58+0000",
+   "views": 0,
+   "segundos": 87,
+   "link": "https://www.facebook.com/reel/2356038494969772/"
+  },
+  {
    "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
    "quando": "2026-12-20T14:18:34+0000",
-   "views": 0,
+   "views": 163,
    "segundos": 95,
    "link": "https://www.facebook.com/reel/30244153835274490/"
   },
   {
    "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-20T11:41:35+0000",
-   "views": 2,
+   "views": 81,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/4694506767462878/"
   },
   {
    "titulo": "Funilândia: a trilha com caverna, cânion e nascente #MineiroNoMapa #Funilândia #MinasGerais",
    "quando": "2026-12-20T11:06:55+0000",
-   "views": 85,
+   "views": 117,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1119242164479226/"
   },
@@ -746,7 +780,7 @@
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "quando": "2026-12-20T09:30:09+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 93,
    "link": "https://www.facebook.com/reel/1173216735328848/"
   },
@@ -795,7 +829,7 @@
   {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-19T17:14:34+0000",
-   "views": 43,
+   "views": 44,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1819309609370861/"
   },
@@ -851,7 +885,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
    "quando": "2026-12-18T18:58:23+0000",
-   "views": 173,
+   "views": 174,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2282556015622967/"
   },
@@ -966,44 +1000,16 @@
    "views": 200,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1179307551158453/"
-  },
-  {
-   "titulo": "Diamantina: 4 lugares para conhecer, da gruta à cozinha da roça #MineiroNoMapa #Diamantina",
-   "quando": "2026-12-13T09:58:55+0000",
-   "views": 0,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/4606767689544713/"
-  },
-  {
-   "titulo": "Diamantina: 5 mitos sobre o trabalho da cidade #MineiroNoMapa #Diamantina",
-   "quando": "2026-12-13T04:06:41+0000",
-   "views": 1,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1789754959822490/"
-  },
-  {
-   "titulo": "Cemig: 5 passos da barragem à sua tomada #MineiroNoMapa #Cemig #MinasGerais",
-   "quando": "2026-12-13T02:11:58+0000",
-   "views": 4,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/1309106544750551/"
-  },
-  {
-   "titulo": "4 mitos sobre a luz da Cemig #MineiroNoMapa #Cemig #MinasGerais",
-   "quando": "2026-12-13T00:57:30+0000",
-   "views": 0,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/2349819815810307/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 31,
-  "fan_count": 31
+  "followers_count": 32,
+  "fan_count": 32
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3157,
-  "media_count": 146
+  "followers_count": 3175,
+  "media_count": 150
  }
 }

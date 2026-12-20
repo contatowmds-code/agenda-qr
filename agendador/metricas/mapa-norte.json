@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T14:33:50+00:00",
+ "conferido": "2026-12-20T17:03:39+00:00",
  "reels": [
+  {
+   "id": "18107971265550172",
+   "quando": "2026-12-20T16:41:19+0000",
+   "legenda": "Marituba (PA): a cidade que nasceu de um trem #NorteNoMapa #Marituba #Pará",
+   "link": "https://www.instagram.com/reel/DhLWrrIAVDn/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17994001655874564",
    "quando": "2026-12-20T14:22:45+0000",
    "legenda": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #NorteNoMapa #Marajó #Açaí",
    "link": "https://www.instagram.com/reel/DhLGzcOB1SG/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18128539960733257",
@@ -17,7 +26,7 @@
    "legenda": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #NorteNoMapa #Turismo #Pará",
    "link": "https://www.instagram.com/reel/DhK-B10IeDP/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -53,7 +62,7 @@
    "legenda": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
    "link": "https://www.instagram.com/reel/DhKaQt-hM3N/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -367,22 +376,13 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18071880659790511",
-   "quando": "2026-12-13T01:16:46+0000",
-   "legenda": "Belém: a cantora Gaby Amarantos nasceu aqui e você nem sabia #NorteNoMapa #Belém #Pará",
-   "link": "https://www.instagram.com/reel/Dg3rTyaqVGB/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #Shorts",
    "quando": "2026-12-20T14:20:58Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_X4eZifbmdk"
@@ -390,7 +390,7 @@
   {
    "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #Shorts",
    "quando": "2026-12-20T13:03:58Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KmiNXiiNHTw"
@@ -414,7 +414,7 @@
   {
    "titulo": "Breves (PA): a Capital das Ilhas do Marajó #Shorts",
    "quando": "2026-12-20T09:10:22Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p4hUnMz8INw"
@@ -422,7 +422,7 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
    "quando": "2026-12-20T07:51:25Z",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/33F7MKc_aco"
@@ -534,7 +534,7 @@
   {
    "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
    "quando": "2026-12-18T18:54:36Z",
-   "views": 133,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IjQ17fQrYSs"
@@ -590,7 +590,7 @@
   {
    "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
    "quando": "2026-12-17T19:43:15Z",
-   "views": 93,
+   "views": 94,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DYhrG1C4gLw"
@@ -702,37 +702,44 @@
  ],
  "facebook": [
   {
+   "titulo": "Marituba (PA): a cidade que nasceu de um trem #NorteNoMapa #Marituba #Pará",
+   "quando": "2026-12-20T16:41:26+0000",
+   "views": 0,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/1926833518330745/"
+  },
+  {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #NorteNoMapa #Marajó #Açaí",
    "quando": "2026-12-20T14:22:52+0000",
-   "views": 0,
+   "views": 187,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1884645359442141/"
   },
   {
    "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #NorteNoMapa #Turismo #Pará",
    "quando": "2026-12-20T13:06:05+0000",
-   "views": 107,
+   "views": 116,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/2332392600946571/"
   },
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #NorteNoMapa #Pará #Manguezal",
    "quando": "2026-12-20T11:15:45+0000",
-   "views": 209,
+   "views": 212,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/29505480599062433/"
   },
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #NorteNoMapa #Turismo #Rondônia",
    "quando": "2026-12-20T10:27:44+0000",
-   "views": 210,
+   "views": 212,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1459930336210054/"
   },
   {
    "titulo": "Breves (PA): a Capital das Ilhas do Marajó #NorteNoMapa #Marajó #Breves",
    "quando": "2026-12-20T09:12:24+0000",
-   "views": 178,
+   "views": 206,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1814522730095226/"
   },
@@ -760,28 +767,28 @@
   {
    "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #NorteNoMapa #Turismo #Amazonas",
    "quando": "2026-12-20T02:24:44+0000",
-   "views": 240,
+   "views": 241,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1854194269034700/"
   },
   {
    "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #NorteNoMapa #Tocantins #Guaraí",
    "quando": "2026-12-19T22:59:47+0000",
-   "views": 227,
+   "views": 230,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1162194936693730/"
   },
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T13:17:21+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4453425228288387/"
   },
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T10:54:38+0000",
-   "views": 252,
+   "views": 253,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1727858348711949/"
   },
@@ -928,14 +935,14 @@
   {
    "titulo": "Como a casa de palafita aguenta a cheia do rio? #NorteNoMapa #Palafita #Amazônia",
    "quando": "2026-12-13T17:27:52+0000",
-   "views": 348,
+   "views": 349,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1020501757246076/"
   },
   {
    "titulo": "Como a energia de Tucuruí chega à sua tomada? #NorteNoMapa #Energia #Pará",
    "quando": "2026-12-13T15:56:51+0000",
-   "views": 248,
+   "views": 249,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/2041228463214209/"
   },
@@ -973,13 +980,6 @@
    "views": 0,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1172257332118499/"
-  },
-  {
-   "titulo": "Belém: a cantora Gaby Amarantos nasceu aqui e você nem sabia #NorteNoMapa #Belém #Pará",
-   "quando": "2026-12-13T01:16:52+0000",
-   "views": 0,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/2358956984644611/"
   }
  ],
  "pagina": {
@@ -990,6 +990,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 45,
-  "media_count": 135
+  "media_count": 136
  }
 }
