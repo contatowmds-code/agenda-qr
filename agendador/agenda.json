@@ -1715,7 +1715,10 @@
   "drive_id": "1j7t_V3ZFOD4suL_VCnR5UMgiCpS8SoQd",
   "tamanho": 156936565,
   "ia": true,
-  "sha256": "75337ccf3d6b0d552c8bae0ef4bf8e4abb0062c6d44fe24b109feb0f613bf8b4"
+  "sha256": "75337ccf3d6b0d552c8bae0ef4bf8e4abb0062c6d44fe24b109feb0f613bf8b4",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-explica-breves-20261220-1.mp4",
+  "gh_asset": 909852815,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc explica-palhoca-20261220-1 Palhoça: a cidade que nas",
