@@ -1417,7 +1417,10 @@
   "drive_id": "1dB30N8CTAc5Hn4Cy48IhwQ0OR_znFAFx",
   "tamanho": 76511072,
   "ia": true,
-  "sha256": "179a51f86765c0131190207b85956b3ad88baee018c6bbb197df5c3a04b66f0b"
+  "sha256": "179a51f86765c0131190207b85956b3ad88baee018c6bbb197df5c3a04b66f0b",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-construtor-domingos-martins.mp4",
+  "gh_asset": 908849846,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte construtor-monte-alegre Monte Alegre: pinturas de",
