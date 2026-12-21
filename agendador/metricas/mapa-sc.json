@@ -1,6 +1,15 @@
 {
- "conferido": "2026-12-21T12:45:10+00:00",
+ "conferido": "2026-12-21T15:17:17+00:00",
  "reels": [
+  {
+   "id": "18115411145196048",
+   "quando": "2026-12-21T13:58:09+0000",
+   "legenda": "",
+   "link": "https://www.instagram.com/p/DhNo5ERpWLy/",
+   "tipo": "FEED",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18118338785262131",
    "quando": "2026-12-21T04:17:37+0000",
@@ -385,7 +394,7 @@
    "legenda": "São Joaquim (SC): a cidade onde a maçã rende mais de R$ 1 bilhão #CatarinenseNoMapa #SaoJoaquim #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhDu7z7AbAI/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 16,
    "comentarios": 1,
    "comentarios_top": [
     "Faz de São José do Cedro!! Por favor"
@@ -401,28 +410,13 @@
    "tipo": "REELS",
    "curtidas": 11,
    "comentarios": 0
-  },
-  {
-   "id": "17923772082495763",
-   "quando": "2026-12-17T17:10:24+0000",
-   "legenda": "Rancho Queimado (SC): mais da metade da lavoura é morango #CatarinenseNoMapa #RanchoQueimado #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhDrj_dPDL4/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Chapecó-sc",
-    "Faz de São José do Cedro!!! Por favor"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Trombudo Central, terra da ardósia #Shorts",
    "quando": "2026-12-21T04:14:52Z",
-   "views": 19,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/8Ibg_8McQyg"
@@ -438,7 +432,7 @@
   {
    "titulo": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #Shorts",
    "quando": "2026-12-20T21:41:12Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XieKGAtW0a4"
@@ -478,7 +472,7 @@
   {
    "titulo": "Cachoeira de uns 90 m com caverna na base! #Shorts",
    "quando": "2026-12-20T12:17:50Z",
-   "views": 72,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/T7rxxfB-drE"
@@ -510,7 +504,7 @@
   {
    "titulo": "Palhoça: a cidade que nasceu de cabanas de palha #Shorts",
    "quando": "2026-12-20T09:14:48Z",
-   "views": 427,
+   "views": 429,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/efOTxloKpRA"
@@ -574,7 +568,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 170,
+   "views": 171,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -582,7 +576,7 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 626,
+   "views": 625,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
@@ -622,7 +616,7 @@
   {
    "titulo": "Você sabia? Em Lages, o campo vale menos de 2% do PIB #Shorts",
    "quando": "2026-12-18T07:11:58Z",
-   "views": 277,
+   "views": 278,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/sujuKgosk5g"
@@ -678,7 +672,7 @@
   {
    "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #Shorts",
    "quando": "2026-12-17T20:02:30Z",
-   "views": 43,
+   "views": 45,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/1t16a89Mp4c"
@@ -702,7 +696,7 @@
   {
    "titulo": "Como nascem as dunas da Joaquina, em Floripa? #Shorts",
    "quando": "2026-12-17T18:14:03Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HKYrK77o50g"
@@ -968,7 +962,7 @@
   {
    "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #CatarinenseNoMapa #Maravilha #SantaCatarina",
    "quando": "2026-12-17T20:00:07+0000",
-   "views": 1,
+   "views": 3,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/1031420290020349/"
   },
@@ -1023,13 +1017,13 @@
   }
  ],
  "pagina": {
-  "name": "Vale Ofertas",
+  "name": "Catarinense No Mapa",
   "followers_count": 49,
   "fan_count": 49
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13619,
-  "media_count": 231
+  "followers_count": 13618,
+  "media_count": 232
  }
 }
