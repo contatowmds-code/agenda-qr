@@ -2338,7 +2338,10 @@
   "sha256": "86d04bfe442ba9a2f1e5e5b8242c1e504b28fcc909e11a3c5858467b239a3824",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1400100.mp4",
   "gh_asset": 913910663,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "y3602-b2ldo"
+  }
  },
  {
   "id": "mapa-sc 4218608 Trombudo Central, terra da ardósia",
