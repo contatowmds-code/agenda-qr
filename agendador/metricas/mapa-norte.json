@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-21T04:12:18+00:00",
+ "conferido": "2026-12-21T07:12:46+00:00",
  "reels": [
   {
    "id": "18346791922273168",
@@ -7,7 +7,7 @@
    "legenda": "Rodrigues Alves: a balsa, o Juruá e o murmuru #nortenomapa #norte #rodriguesalves",
    "link": "https://www.instagram.com/reel/DhMiZGPsGSF/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 5,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -17,7 +17,7 @@
    "legenda": "Já imaginou praia no cerrado? Conheça Palmas #nortenomapa #norte #palmas",
    "link": "https://www.instagram.com/reel/DhMgeR6hRTN/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -44,7 +44,7 @@
    "legenda": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #nortenomapa #norte #pimenteirasdooeste",
    "link": "https://www.instagram.com/reel/DhL3S4cO_K3/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -116,7 +116,7 @@
    "legenda": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
    "link": "https://www.instagram.com/reel/DhKaQt-hM3N/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 11,
    "comentarios": 0
   },
   {
@@ -382,23 +382,23 @@
   {
    "titulo": "Rodrigues Alves: a balsa, o Juruá e o murmuru #Shorts",
    "quando": "2026-12-21T03:40:44Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 14,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/z1TXKfByV1M"
   },
   {
    "titulo": "Já imaginou praia no cerrado? Conheça Palmas #Shorts",
    "quando": "2026-12-21T03:24:32Z",
-   "views": 8,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 144,
+   "curtidas": 10,
+   "comentarios": 1,
    "link": "https://youtu.be/1qj5ADGSxhE"
   },
   {
    "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #Shorts",
    "quando": "2026-12-21T01:43:39Z",
-   "views": 5,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/DMMpu4TxwZU"
@@ -406,7 +406,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #Shorts",
    "quando": "2026-12-21T01:43:33Z",
-   "views": 26,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/hzMDWpngwT4"
@@ -414,7 +414,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 42,
+   "views": 45,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -422,15 +422,15 @@
   {
    "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #Shorts",
    "quando": "2026-12-21T01:43:20Z",
-   "views": 60,
+   "views": 97,
    "curtidas": 2,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/0NZHOFHl5Cw"
   },
   {
    "titulo": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #Shorts",
    "quando": "2026-12-21T01:40:35Z",
-   "views": 52,
+   "views": 63,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YKteMT4m0Mo"
@@ -438,7 +438,7 @@
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #Shorts",
    "quando": "2026-12-20T14:20:58Z",
-   "views": 12,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_X4eZifbmdk"
@@ -462,7 +462,7 @@
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #Shorts",
    "quando": "2026-12-20T10:26:07Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/x22XZrFEchk"
@@ -542,7 +542,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 18,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
@@ -590,7 +590,7 @@
   {
    "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
    "quando": "2026-12-18T18:54:36Z",
-   "views": 135,
+   "views": 136,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IjQ17fQrYSs"
@@ -606,7 +606,7 @@
   {
    "titulo": "Manaus: dois rios que não se misturam por quilômetros #Shorts",
    "quando": "2026-12-18T12:19:17Z",
-   "views": 113,
+   "views": 115,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/APjV7XOPQRA"
@@ -614,7 +614,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 218,
+   "views": 220,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -767,7 +767,7 @@
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #NorteNoMapa #Pará #Manguezal",
    "quando": "2026-12-20T11:15:45+0000",
-   "views": 220,
+   "views": 222,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/29505480599062433/"
   },

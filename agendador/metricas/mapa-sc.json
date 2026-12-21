@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-21T04:12:18+00:00",
+ "conferido": "2026-12-21T07:12:46+00:00",
  "reels": [
+  {
+   "id": "18118338785262131",
+   "quando": "2026-12-21T04:17:37+0000",
+   "legenda": "Trombudo Central, terra da ardósia #catarinensenomapa #santacatarina #trombudocentral",
+   "link": "https://www.instagram.com/reel/DhMmS8byfDD/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18123102986002215",
    "quando": "2026-12-20T22:07:12+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhL790qqgkl/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18126607198944387",
@@ -407,30 +416,29 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17943175671124704",
-   "quando": "2026-12-17T16:59:11+0000",
-   "legenda": "Por que a baleia-franca vem a Santa Catarina? #CatarinenseNoMapa #BaleiaFranca #Garopaba",
-   "link": "https://www.instagram.com/reel/DhDqVZfBn4U/",
-   "tipo": "REELS",
-   "curtidas": 17,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Trombudo Central, terra da ardósia #Shorts",
+   "quando": "2026-12-21T04:14:52Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 2,
+   "link": "https://youtu.be/8Ibg_8McQyg"
+  },
+  {
    "titulo": "Capinzal: a ponte pênsil de 1932 sobre o Rio do Peixe #Shorts",
    "quando": "2026-12-20T22:05:10Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 3,
+   "curtidas": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/51Sh3qtvgcs"
   },
   {
    "titulo": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #Shorts",
    "quando": "2026-12-20T21:41:12Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XieKGAtW0a4"
@@ -438,7 +446,7 @@
   {
    "titulo": "Praia Grande: a Capital dos Cânions #Shorts",
    "quando": "2026-12-20T19:06:06Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zT2tKsJtO_4"
@@ -446,15 +454,15 @@
   {
    "titulo": "Biguaçu: os arcos de pedra tombados perto da capital #Shorts",
    "quando": "2026-12-20T16:08:06Z",
-   "views": 107,
-   "curtidas": 1,
+   "views": 153,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PXS0ERV_eK8"
   },
   {
    "titulo": "Água quente saindo da terra? #Shorts",
    "quando": "2026-12-20T15:14:34Z",
-   "views": 42,
+   "views": 54,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/VsYuWIkiGQE"
@@ -462,7 +470,7 @@
   {
    "titulo": "Concórdia: a cidade das 400 tecnologias pro campo #Shorts",
    "quando": "2026-12-20T14:27:24Z",
-   "views": 82,
+   "views": 100,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/gPgjCi11_Kw"
@@ -470,7 +478,7 @@
   {
    "titulo": "Cachoeira de uns 90 m com caverna na base! #Shorts",
    "quando": "2026-12-20T12:17:50Z",
-   "views": 66,
+   "views": 72,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/T7rxxfB-drE"
@@ -478,7 +486,7 @@
   {
    "titulo": "Xavantina: a cidade com 75 porcos por morador #Shorts",
    "quando": "2026-12-20T11:17:56Z",
-   "views": 164,
+   "views": 168,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/qIvPwLOE8AU"
@@ -486,7 +494,7 @@
   {
    "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #Shorts",
    "quando": "2026-12-20T10:47:20Z",
-   "views": 194,
+   "views": 196,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/sikcBaaJ6ik"
@@ -494,7 +502,7 @@
   {
    "titulo": "Piçarras: 6 km de orla com Bandeira Azul #Shorts",
    "quando": "2026-12-20T09:23:03Z",
-   "views": 191,
+   "views": 192,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/Po7WVIFU5iY"
@@ -510,15 +518,15 @@
   {
    "titulo": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #Shorts",
    "quando": "2026-12-20T05:53:09Z",
-   "views": 233,
-   "curtidas": 3,
+   "views": 254,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/LMoJayatDBM"
   },
   {
    "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #Shorts",
    "quando": "2026-12-20T04:20:59Z",
-   "views": 105,
+   "views": 106,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/sPSyKzlqHNc"
@@ -526,7 +534,7 @@
   {
    "titulo": "Itapema: o mirante de 26 m e a Meia Praia #Shorts",
    "quando": "2026-12-19T22:24:43Z",
-   "views": 211,
+   "views": 212,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/mK-jmrbbq9Q"
@@ -534,7 +542,7 @@
   {
    "titulo": "Navegantes: da vila de pescadores ao porto e ao aeroporto #Shorts",
    "quando": "2026-12-19T21:54:42Z",
-   "views": 364,
+   "views": 368,
    "curtidas": 16,
    "comentarios": 4,
    "link": "https://youtu.be/nMXhUu8Zlpg"
@@ -542,7 +550,7 @@
   {
    "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
    "quando": "2026-12-19T13:05:57Z",
-   "views": 111,
+   "views": 113,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/xSW1s4-OV0Q"
@@ -550,7 +558,7 @@
   {
    "titulo": "Gaspar: a cidade que veste a moda infantil do Brasil #Shorts",
    "quando": "2026-12-19T11:05:30Z",
-   "views": 74,
+   "views": 76,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/nPg_DydBIZ8"
@@ -558,7 +566,7 @@
   {
    "titulo": "Nova Veneza: a gôndola no meio de SC #Shorts",
    "quando": "2026-12-19T07:22:46Z",
-   "views": 398,
+   "views": 400,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
@@ -566,7 +574,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 168,
+   "views": 170,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -574,7 +582,7 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 614,
+   "views": 619,
    "curtidas": 15,
    "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
@@ -630,7 +638,7 @@
   {
    "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #Shorts",
    "quando": "2026-12-18T04:56:58Z",
-   "views": 50,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FrlSfGOk06Q"
@@ -646,7 +654,7 @@
   {
    "titulo": "As barragens de SC feitas pra ficar vazias, em José Boiteux #Shorts",
    "quando": "2026-12-18T04:08:04Z",
-   "views": 101,
+   "views": 102,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/OEp_vXlraeY"
@@ -730,17 +738,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/EUDBV0wEqq4"
-  },
-  {
-   "titulo": "Por que a baleia-franca vem a Santa Catarina? #Shorts",
-   "quando": "2026-12-17T16:57:02Z",
-   "views": 27,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/QSwGLbPR1KY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Trombudo Central, terra da ardósia #catarinensenomapa #santacatarina #trombudocentral",
+   "quando": "2026-12-21T04:17:31+0000",
+   "views": 1,
+   "segundos": 122,
+   "link": "https://www.facebook.com/reel/2927908364251306/"
+  },
   {
    "titulo": "Capinzal: a ponte pênsil de 1932 sobre o Rio do Peixe #CatarinenseNoMapa #Capinzal #SantaCatarina",
    "quando": "2026-12-20T22:07:17+0000",
@@ -1013,13 +1020,6 @@
    "views": 3,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/2533090783881408/"
-  },
-  {
-   "titulo": "Por que a baleia-franca vem a Santa Catarina? #CatarinenseNoMapa #BaleiaFranca #Garopaba",
-   "quando": "2026-12-17T16:59:18+0000",
-   "views": 0,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/2614287112402423/"
   }
  ],
  "pagina": {
@@ -1029,7 +1029,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13610,
-  "media_count": 230
+  "followers_count": 13608,
+  "media_count": 231
  }
 }

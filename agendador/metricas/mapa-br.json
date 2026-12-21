@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-21T04:12:18+00:00",
+ "conferido": "2026-12-21T07:12:46+00:00",
  "reels": [
   {
    "id": "17907031269377740",
@@ -7,7 +7,7 @@
    "legenda": "Boa Vista (RR): a capital inteira acima do Equador #brasilnomapa #brasil #boavista",
    "link": "https://www.instagram.com/reel/DhMlM8CI8gl/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 5,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -44,7 +44,7 @@
    "legenda": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
    "link": "https://www.instagram.com/reel/DhKvWN_qXQl/",
    "tipo": "REELS",
-   "curtidas": 65,
+   "curtidas": 66,
    "comentarios": 1,
    "comentarios_top": [
     "24 mil habitantes"
@@ -476,7 +476,7 @@
   {
    "titulo": "Natal: a capital com um parque de dunas no meio da cidade #Shorts",
    "quando": "2026-12-19T10:26:38Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uYnfLwK8nrY"
@@ -692,9 +692,16 @@
  ],
  "facebook": [
   {
+   "titulo": "Boa Vista (RR): a capital inteira acima do Equador #brasilnomapa #brasil #boavista",
+   "quando": "2026-12-21T04:26:47+0000",
+   "views": 0,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/1966415411203530/"
+  },
+  {
    "titulo": "Acari (RN): o açude que vira cachoeira no sertão #BrasilNoMapa #Brasil #Acari",
    "quando": "2026-12-21T03:20:59+0000",
-   "views": 22,
+   "views": 139,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1169394409015632/"
   },
@@ -963,13 +970,6 @@
    "views": 0,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/30102882209399489/"
-  },
-  {
-   "titulo": "Embraer: 5 mitos sobre como o avião é feito #BrasilNoMapa #Embraer #Brasil",
-   "quando": "2026-12-12T13:52:40+0000",
-   "views": 2,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1158902873724638/"
   }
  ],
  "pagina": {

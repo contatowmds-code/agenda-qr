@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-21T04:12:18+00:00",
+ "conferido": "2026-12-21T07:12:46+00:00",
  "reels": [
+  {
+   "id": "18096715247226086",
+   "quando": "2026-12-21T04:23:07+0000",
+   "legenda": "Já imaginou ficar 2 anos isolado? Barão do Triunfo #gauchonomapa #riograndedosul #baraodotriunfo",
+   "link": "https://www.instagram.com/reel/DhMm7GlhDeN/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18128138591285424",
    "quando": "2026-12-20T18:55:13+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 35,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Farroupilha",
     "Gravataí"
@@ -32,7 +41,7 @@
    "legenda": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhK6ZpbBd20/",
    "tipo": "REELS",
-   "curtidas": 37,
+   "curtidas": 39,
    "comentarios": 1,
    "comentarios_top": [
     "Faz  FREDERICO WESTPHALEN"
@@ -93,8 +102,8 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 573,
-   "comentarios": 35,
+   "curtidas": 613,
+   "comentarios": 36,
    "comentarios_top": [
     "Panpa Gaúcho Frontera Argentina Itaqui RS 🌾🌾🍚 uruguaiana RS 🌾🌾🍚 Terra Arroz 🌾🍚",
     "Minha linda cidade Natal ❤️ que saudades ❤️",
@@ -105,7 +114,7 @@
     "Nasci no Alegrete ,hj eu moro na ilha do Amor São Luís Ma.",
     "Minha cidade Natal.😍"
    ],
-   "comentarios_lidos": 29,
+   "comentarios_lidos": 30,
    "mapa_nos_comentarios": 7
   },
   {
@@ -123,7 +132,7 @@
    "legenda": "Cruz Alta: a cidade onde nasceu Érico Veríssimo #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhKDOr8uXvZ/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -424,24 +433,17 @@
    "tipo": "REELS",
    "curtidas": 31,
    "comentarios": 0
-  },
-  {
-   "id": "18152866930588624",
-   "quando": "2026-12-15T06:54:33+0000",
-   "legenda": "A ponte de Vespasiano Corrêa #vespasianocorrea #ponte #gauchonomapa",
-   "link": "https://www.instagram.com/reel/Dg9bj03B48l/",
-   "tipo": "REELS",
-   "curtidas": 32,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Pasei muito neste viaduto",
-    "Flores da Cunha"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Já imaginou ficar 2 anos isolado? Barão do Triunfo #Shorts",
+   "quando": "2026-12-21T04:20:26Z",
+   "views": 36,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/wPJdB3BjPKw"
+  },
   {
    "titulo": "Já imaginou 4 irmãos donos de uma fazenda enorme? #Shorts",
    "quando": "2026-12-20T18:52:26Z",
@@ -461,8 +463,8 @@
   {
    "titulo": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #Shorts",
    "quando": "2026-12-20T12:31:56Z",
-   "views": 148,
-   "curtidas": 5,
+   "views": 150,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/QOVuubp5gKg"
   },
@@ -485,8 +487,8 @@
   {
    "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #Shorts",
    "quando": "2026-12-20T10:00:37Z",
-   "views": 717,
-   "curtidas": 18,
+   "views": 748,
+   "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/yIi25HfpDO8"
   },
@@ -557,7 +559,7 @@
   {
    "titulo": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #Shorts",
    "quando": "2026-12-19T19:52:04Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/NeRaI6NwG1A"
@@ -565,7 +567,7 @@
   {
    "titulo": "Passo Fundo: a única Capital Nacional da Literatura #Shorts",
    "quando": "2026-12-19T17:19:43Z",
-   "views": 432,
+   "views": 434,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/c1cvcZTKKMM"
@@ -581,7 +583,7 @@
   {
    "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #Shorts",
    "quando": "2026-12-19T12:37:49Z",
-   "views": 61,
+   "views": 62,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/FtKAtrZdgdM"
@@ -597,7 +599,7 @@
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 1194,
+   "views": 1198,
    "curtidas": 14,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
@@ -753,17 +755,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qvJPX5hLdic"
-  },
-  {
-   "titulo": "5 etapas que explicam a Lagoa dos Patos do Guaíba ao mar #Shorts",
-   "quando": "2026-12-15T03:49:22Z",
-   "views": 76,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/JqKAmUFseu4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Já imaginou ficar 2 anos isolado? Barão do Triunfo #gauchonomapa #riograndedosul #baraodotriunfo",
+   "quando": "2026-12-21T04:22:57+0000",
+   "views": 1,
+   "segundos": 143,
+   "link": "https://www.facebook.com/reel/1898846827781151/"
+  },
   {
    "titulo": "Já imaginou 4 irmãos donos de uma fazenda enorme? #gauchonomapa #riograndedosul #quatroirmaos",
    "quando": "2026-12-20T18:55:20+0000",
@@ -788,7 +789,7 @@
   {
    "titulo": "Venâncio Aires: a cidade da maior mateada do mundo! #gauchonomapa #riograndedosul #venancioaires",
    "quando": "2026-12-20T12:12:44+0000",
-   "views": 160,
+   "views": 161,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/2929877274053258/"
   },
@@ -1036,13 +1037,6 @@
    "views": 5,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/2276489646246632/"
-  },
-  {
-   "titulo": "A ponte de Vespasiano Corrêa #vespasianocorrea #ponte #gauchonomapa",
-   "quando": "2026-12-15T06:54:36+0000",
-   "views": 240,
-   "segundos": 98,
-   "link": "https://www.facebook.com/reel/1046261257726272/"
   }
  ],
  "pagina": {
@@ -1052,7 +1046,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2371,
-  "media_count": 218
+  "followers_count": 2384,
+  "media_count": 220
  }
 }
