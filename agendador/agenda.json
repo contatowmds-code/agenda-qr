@@ -2339,5 +2339,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1400100.mp4",
   "gh_asset": 913910663,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4218608 Trombudo Central, terra da ardósia",
+  "arquivo": "videos/mapa-sc-4218608.mp4",
+  "legenda": "Trombudo Central, terra da ardósia #catarinensenomapa #santacatarina #trombudocentral",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-21T01:05:43-03:00",
+  "drive_id": "1g0Vhl-6pdxR-kk9o4uZ9Q_0jxLBQ2-Z6",
+  "tamanho": 179167055,
+  "ia": true,
+  "sha256": "6525c26af97e2ccea09026cb061022cbadbc613259d8b433fbbd583e828cb2da"
  }
 ]
