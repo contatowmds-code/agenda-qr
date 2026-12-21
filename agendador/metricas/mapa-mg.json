@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-21T01:38:59+00:00",
+ "conferido": "2026-12-21T04:12:18+00:00",
  "reels": [
+  {
+   "id": "18485383198191355",
+   "quando": "2026-12-21T03:55:34+0000",
+   "legenda": "Santa Juliana: batata, cana e usina no Rio Araguari #mineironomapa #minasgerais #santajuliana",
+   "link": "https://www.instagram.com/reel/DhMjyLcPefB/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18659614114040696",
    "quando": "2026-12-20T22:15:04+0000",
    "legenda": "Pirapora: o vapor de 1913 que voltou a navegar #MineiroNoMapa #Pirapora #MinasGerais",
    "link": "https://www.instagram.com/reel/DhL85KczfBs/",
    "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18120639020607571",
@@ -42,7 +51,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 80,
+   "curtidas": 108,
    "comentarios": 3,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -89,7 +98,7 @@
    "legenda": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLK6ZJCxTj/",
    "tipo": "REELS",
-   "curtidas": 61,
+   "curtidas": 65,
    "comentarios": 1,
    "comentarios_top": [
     "Minha cidade ❤️"
@@ -103,11 +112,11 @@
    "legenda": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLGVHio9KV/",
    "tipo": "REELS",
-   "curtidas": 39,
+   "curtidas": 46,
    "comentarios": 6,
    "comentarios_top": [
-    "Indianópolis mg",
     "eu moro em corinto ❤️",
+    "Indianópolis mg",
     "Eu moro tambem em corinto mimha cidade favorita",
     "Faz de Augusto de Lima",
     "@maironasm"
@@ -135,7 +144,7 @@
    "legenda": "Funilândia: a trilha com caverna, cânion e nascente #MineiroNoMapa #Funilândia #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKwZKTBmK6/",
    "tipo": "REELS",
-   "curtidas": 15,
+   "curtidas": 17,
    "comentarios": 0
   },
   {
@@ -153,7 +162,7 @@
    "legenda": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKlUitBnZG/",
    "tipo": "REELS",
-   "curtidas": 18,
+   "curtidas": 20,
    "comentarios": 0
   },
   {
@@ -171,7 +180,7 @@
    "legenda": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKT8pqvm2Q/",
    "tipo": "REELS",
-   "curtidas": 51,
+   "curtidas": 52,
    "comentarios": 0
   },
   {
@@ -216,7 +225,7 @@
    "legenda": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhI1q93o4gs/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -403,23 +412,17 @@
    ],
    "comentarios_lidos": 5,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18116752915887511",
-   "quando": "2026-12-13T18:52:41+0000",
-   "legenda": "Como nasce a cerâmica do Jequitinhonha? #MineiroNoMapa #Cerâmica #MinasGerais",
-   "link": "https://www.instagram.com/reel/Dg5kJR2u9Rf/",
-   "tipo": "REELS",
-   "curtidas": 25,
-   "comentarios": 1,
-   "comentarios_top": [
-    "É Minas!"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
+   "quando": "2026-12-21T03:52:22Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Lvx5LjE20B8"
+  },
   {
    "titulo": "Pirapora: o vapor de 1913 que voltou a navegar #Shorts",
    "quando": "2026-12-20T22:12:57Z",
@@ -439,7 +442,7 @@
   {
    "titulo": "Cordisburgo: mito ou verdade? Gruta, Rosa e uma casa elefante #Shorts",
    "quando": "2026-12-20T19:18:10Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/wgk6iffGUTs"
@@ -471,7 +474,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
    "quando": "2026-12-20T15:36:58Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/x9BtUK3x-t0"
@@ -511,7 +514,7 @@
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #Shorts",
    "quando": "2026-12-20T10:07:40Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/G45zDLM-Jzw"
@@ -543,7 +546,7 @@
   {
    "titulo": "Catas Altas: 5 mil moradores e o maior PIB por pessoa do Brasil #Shorts",
    "quando": "2026-12-20T04:38:16Z",
-   "views": 6,
+   "views": 9,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/HKAcAz_VUKg"
@@ -551,7 +554,7 @@
   {
    "titulo": "Mariana: a mina de ouro de 120 m de profundidade #Shorts",
    "quando": "2026-12-20T01:39:43Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/n0G_Kxewx74"
@@ -575,7 +578,7 @@
   {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
    "quando": "2026-12-19T17:11:38Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q8peq2J8ggI"
@@ -583,7 +586,7 @@
   {
    "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #Shorts",
    "quando": "2026-12-19T14:43:11Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/5SxQPJ7lEJA"
@@ -599,7 +602,7 @@
   {
    "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #Shorts",
    "quando": "2026-12-19T10:06:22Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1SpUI-qKGw"
@@ -695,7 +698,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 182,
+   "views": 183,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -731,17 +734,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Nr-91ywd4H4"
-  },
-  {
-   "titulo": "Como a Maria Fumaça de Minas anda? #Shorts",
-   "quando": "2026-12-13T16:42:22Z",
-   "views": 1026,
-   "curtidas": 19,
-   "comentarios": 3,
-   "link": "https://youtu.be/GrNJC5LrlQs"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #mineironomapa #minasgerais #santajuliana",
+   "quando": "2026-12-21T03:55:28+0000",
+   "views": 0,
+   "segundos": 120,
+   "link": "https://www.facebook.com/reel/987445527578314/"
+  },
   {
    "titulo": "Pirapora: o vapor de 1913 que voltou a navegar #MineiroNoMapa #Pirapora #MinasGerais",
    "quando": "2026-12-20T22:15:08+0000",
@@ -808,7 +810,7 @@
   {
    "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-20T11:41:35+0000",
-   "views": 97,
+   "views": 98,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/4694506767462878/"
   },
@@ -822,7 +824,7 @@
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-20T10:06:13+0000",
-   "views": 220,
+   "views": 221,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1192272123244440/"
   },
@@ -1014,13 +1016,6 @@
    "views": 0,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/1516398930337800/"
-  },
-  {
-   "titulo": "Como nasce a cerâmica do Jequitinhonha? #MineiroNoMapa #Cerâmica #MinasGerais",
-   "quando": "2026-12-13T18:52:46+0000",
-   "views": 126,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/2724932901271594/"
   }
  ],
  "pagina": {
@@ -1030,7 +1025,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3236,
-  "media_count": 154
+  "followers_count": 3243,
+  "media_count": 155
  }
 }

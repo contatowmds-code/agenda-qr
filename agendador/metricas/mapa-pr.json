@@ -1,6 +1,22 @@
 {
- "conferido": "2026-12-21T01:38:59+00:00",
+ "conferido": "2026-12-21T04:12:18+00:00",
  "reels": [
+  {
+   "id": "18056226146821722",
+   "quando": "2026-12-21T02:51:36+0000",
+   "legenda": "Já imaginou tropa de porcos na estrada? #paranaensenomapa #parana #santamariadooeste",
+   "link": "https://www.instagram.com/reel/DhMccSDhckH/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Nem pra fazer minha cidade, suave",
+    "Faz o de guairaça"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18004883613045101",
    "quando": "2026-12-20T22:35:20+0000",
@@ -9,7 +25,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Oba faz guairaça"
    ],
@@ -362,18 +377,17 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18020114171992201",
-   "quando": "2026-12-13T01:19:52+0000",
-   "legenda": "Boticário: 5 mitos e verdades sobre a fábrica #ParanaenseNoMapa #Boticário #Paraná",
-   "link": "https://www.instagram.com/reel/Dg3rqHhBLuG/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Já imaginou tropa de porcos na estrada? #Shorts",
+   "quando": "2026-12-21T02:48:41Z",
+   "views": 0,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/w7ySpH_uA1U"
+  },
   {
    "titulo": "Bandeirantes tem um castelo italiano de 50 mil pedras de arenito #Shorts",
    "quando": "2026-12-20T22:31:55Z",
@@ -401,8 +415,8 @@
   {
    "titulo": "Por que Londrina tem esse nome? Homenagem às filhas de Londres #Shorts",
    "quando": "2026-12-20T16:26:57Z",
-   "views": 213,
-   "curtidas": 6,
+   "views": 256,
+   "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/HyOk6fr6TRo"
   },
@@ -417,9 +431,9 @@
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 698,
-   "curtidas": 22,
-   "comentarios": 7,
+   "views": 718,
+   "curtidas": 24,
+   "comentarios": 9,
    "link": "https://youtu.be/dJpyr7htDhU"
   },
   {
@@ -441,16 +455,16 @@
   {
    "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #Shorts",
    "quando": "2026-12-20T09:44:23Z",
-   "views": 755,
-   "curtidas": 26,
+   "views": 767,
+   "curtidas": 27,
    "comentarios": 0,
    "link": "https://youtu.be/W02AFeji8LE"
   },
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
    "quando": "2026-12-20T08:03:48Z",
-   "views": 694,
-   "curtidas": 17,
+   "views": 739,
+   "curtidas": 18,
    "comentarios": 0,
    "link": "https://youtu.be/9l0bRxXqS2Y"
   },
@@ -465,7 +479,7 @@
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 377,
+   "views": 380,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -473,8 +487,8 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 963,
-   "curtidas": 31,
+   "views": 974,
+   "curtidas": 35,
    "comentarios": 1,
    "link": "https://youtu.be/dfdr7kdQoSo"
   },
@@ -497,8 +511,8 @@
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 962,
-   "curtidas": 25,
+   "views": 963,
+   "curtidas": 28,
    "comentarios": 0,
    "link": "https://youtu.be/qQoutGpxbHQ"
   },
@@ -529,7 +543,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 829,
+   "views": 832,
    "curtidas": 26,
    "comentarios": 1,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -685,17 +699,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/98MYG1s1xGo"
-  },
-  {
-   "titulo": "Boticário: 5 mitos e verdades sobre a fábrica #Shorts",
-   "quando": "2026-12-13T08:55:05Z",
-   "views": 23,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/04QTs5sQFjw"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Já imaginou tropa de porcos na estrada? #paranaensenomapa #parana #santamariadooeste",
+   "quando": "2026-12-21T02:51:42+0000",
+   "views": 0,
+   "segundos": 141,
+   "link": "https://www.facebook.com/reel/1471819245020760/"
+  },
   {
    "titulo": "Bandeirantes tem um castelo italiano de 50 mil pedras de arenito #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T22:35:26+0000",
@@ -727,7 +740,7 @@
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T14:39:21+0000",
-   "views": 154,
+   "views": 160,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1182395154346373/"
   },
@@ -741,7 +754,7 @@
   {
    "titulo": "Guaraqueçaba: Mata Atlântica preservada que só se alcança de barco #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T11:46:03+0000",
-   "views": 174,
+   "views": 175,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1824222015504537/"
   },
@@ -968,13 +981,6 @@
    "views": 2,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/4799698566982441/"
-  },
-  {
-   "titulo": "Boticário: 5 mitos e verdades sobre a fábrica #ParanaenseNoMapa #Boticário #Paraná",
-   "quando": "2026-12-13T01:19:59+0000",
-   "views": 0,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1464082735809437/"
   }
  ],
  "pagina": {
@@ -984,7 +990,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 228,
-  "media_count": 153
+  "followers_count": 229,
+  "media_count": 154
  }
 }

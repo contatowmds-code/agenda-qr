@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-21T01:38:59+00:00",
+ "conferido": "2026-12-21T04:12:18+00:00",
  "reels": [
+  {
+   "id": "17907031269377740",
+   "quando": "2026-12-21T04:07:48+0000",
+   "legenda": "Boa Vista (RR): a capital inteira acima do Equador #brasilnomapa #brasil #boavista",
+   "link": "https://www.instagram.com/reel/DhMlM8CI8gl/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18184436506436540",
+   "quando": "2026-12-21T02:59:46+0000",
+   "legenda": "Acari (RN): o açude que vira cachoeira no sertão #BrasilNoMapa #Brasil #Acari",
+   "link": "https://www.instagram.com/reel/DhMdagQum-4/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17996583686865291",
    "quando": "2026-12-20T13:14:53+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhK_DJbBNff/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18110838530262543",
@@ -26,8 +44,13 @@
    "legenda": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
    "link": "https://www.instagram.com/reel/DhKvWN_qXQl/",
    "tipo": "REELS",
-   "curtidas": 64,
-   "comentarios": 0
+   "curtidas": 65,
+   "comentarios": 1,
+   "comentarios_top": [
+    "24 mil habitantes"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18002538093023226",
@@ -62,7 +85,7 @@
    "legenda": "Domingos Martins: a pedra de 1.822 metros que muda de cor #BrasilNoMapa #Turismo #Capixaba",
    "link": "https://www.instagram.com/reel/DhJ7sR2B9XG/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -343,27 +366,25 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "17958912336319846",
-   "quando": "2026-12-12T13:34:02+0000",
-   "legenda": "Embraer: 5 mitos sobre como o avião é feito #BrasilNoMapa #Embraer #Brasil",
-   "link": "https://www.instagram.com/reel/Dg2a2DgxlM2/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18080477753781059",
-   "quando": "2026-12-12T13:29:29+0000",
-   "legenda": "Como a Embraer faz um avião? #BrasilNoMapa #Embraer #Brasil",
-   "link": "https://www.instagram.com/reel/Dg2aV7KxYdr/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Boa Vista (RR): a capital inteira acima do Equador #Shorts",
+   "quando": "2026-12-21T04:06:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/y3602-b2ldo"
+  },
+  {
+   "titulo": "Acari (RN): o açude que vira cachoeira no sertão #Shorts",
+   "quando": "2026-12-21T02:57:28Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/KvzStg1ovlQ"
+  },
   {
    "titulo": "Brasília: a ponte de 1.200 metros com arcos de aço #Shorts",
    "quando": "2026-12-20T13:13:31Z",
@@ -407,7 +428,7 @@
   {
    "titulo": "Mateiros: a cidade das águas onde é impossível afundar #Shorts",
    "quando": "2026-12-20T05:46:10Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jICW5JKOpnY"
@@ -431,7 +452,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
    "quando": "2026-12-20T00:18:21Z",
-   "views": 6,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Xd731vNzTRI"
@@ -439,7 +460,7 @@
   {
    "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #Shorts",
    "quando": "2026-12-19T13:31:09Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FnJDVuY7Qn4"
@@ -447,7 +468,7 @@
   {
    "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #Shorts",
    "quando": "2026-12-19T12:06:15Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PCwgSHtugic"
@@ -463,7 +484,7 @@
   {
    "titulo": "Bonito: o rio onde você flutua num aquário a céu aberto #Shorts",
    "quando": "2026-12-19T08:53:35Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dVDtMtnnvUU"
@@ -567,7 +588,7 @@
   {
    "titulo": "Como a cana vira etanol e açúcar? #Shorts",
    "quando": "2026-12-14T08:15:07Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6IwFdrW--xg"
@@ -667,25 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ejUF71hWNi0"
-  },
-  {
-   "titulo": "Como a Natura faz um sabonete? Da Amazônia ao Pará #Shorts",
-   "quando": "2026-12-13T08:33:46Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/PipMh57pFM4"
-  },
-  {
-   "titulo": "Canindé de São Francisco: cânion, museu e forró em 5 passos #Shorts",
-   "quando": "2026-12-13T08:31:09Z",
-   "views": 22,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/fuW9jZf7X5c"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Acari (RN): o açude que vira cachoeira no sertão #BrasilNoMapa #Brasil #Acari",
+   "quando": "2026-12-21T03:20:59+0000",
+   "views": 22,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1169394409015632/"
+  },
   {
    "titulo": "Brasília: a ponte de 1.200 metros com arcos de aço #BrasilNoMapa #Turismo #DistritoFederal",
    "quando": "2026-12-20T13:36:47+0000",
@@ -717,7 +729,7 @@
   {
    "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #BrasilNoMapa #Turismo #Maranhão",
    "quando": "2026-12-20T09:21:42+0000",
-   "views": 204,
+   "views": 205,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2610019679484714/"
   },
@@ -731,7 +743,7 @@
   {
    "titulo": "Domingos Martins: a pedra de 1.822 metros que muda de cor #BrasilNoMapa #Turismo #Capixaba",
    "quando": "2026-12-20T03:48:57+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1872038707207468/"
   },
@@ -752,7 +764,7 @@
   {
    "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #BrasilNoMapa #Turismo #Jericoacoara",
    "quando": "2026-12-19T13:54:43+0000",
-   "views": 143,
+   "views": 144,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1144903258357115/"
   },
@@ -780,7 +792,7 @@
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
    "quando": "2026-12-19T07:05:33+0000",
-   "views": 221,
+   "views": 223,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2302523646987916/"
   },
@@ -958,13 +970,6 @@
    "views": 2,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1158902873724638/"
-  },
-  {
-   "titulo": "Como a Embraer faz um avião? #BrasilNoMapa #Embraer #Brasil",
-   "quando": "2026-12-12T13:31:36+0000",
-   "views": 0,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1579863224187598/"
   }
  ],
  "pagina": {
@@ -975,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 123
+  "media_count": 125
  }
 }

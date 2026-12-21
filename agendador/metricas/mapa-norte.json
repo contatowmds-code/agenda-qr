@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-21T01:38:59+00:00",
+ "conferido": "2026-12-21T04:12:18+00:00",
  "reels": [
+  {
+   "id": "18346791922273168",
+   "quando": "2026-12-21T03:43:47+0000",
+   "legenda": "Rodrigues Alves: a balsa, o Juruá e o murmuru #nortenomapa #norte #rodriguesalves",
+   "link": "https://www.instagram.com/reel/DhMiZGPsGSF/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18036333410880261",
+   "quando": "2026-12-21T03:26:28+0000",
+   "legenda": "Já imaginou praia no cerrado? Conheça Palmas #nortenomapa #norte #palmas",
+   "link": "https://www.instagram.com/reel/DhMgeR6hRTN/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18122098520102733",
    "quando": "2026-12-20T23:14:23+0000",
    "legenda": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #nortenomapa #norte #pimenteirasdooeste",
    "link": "https://www.instagram.com/reel/DhMDn9xORvD/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18145019689555444",
@@ -26,7 +44,7 @@
    "legenda": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #nortenomapa #norte #pimenteirasdooeste",
    "link": "https://www.instagram.com/reel/DhL3S4cO_K3/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -98,7 +116,7 @@
    "legenda": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
    "link": "https://www.instagram.com/reel/DhKaQt-hM3N/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 10,
    "comentarios": 0
   },
   {
@@ -358,27 +376,65 @@
    "tipo": "REELS",
    "curtidas": 32,
    "comentarios": 0
-  },
-  {
-   "id": "17920269339501877",
-   "quando": "2026-12-13T15:56:46+0000",
-   "legenda": "Como a energia de Tucuruí chega à sua tomada? #NorteNoMapa #Energia #Pará",
-   "link": "https://www.instagram.com/reel/Dg5QA3fqWJi/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18116877311579606",
-   "quando": "2026-12-13T13:49:35+0000",
-   "legenda": "A TV da Samsung fica pronta em 11 segundos #NorteNoMapa #Samsung #Manaus",
-   "link": "https://www.instagram.com/reel/Dg5BdQeT5bV/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Rodrigues Alves: a balsa, o Juruá e o murmuru #Shorts",
+   "quando": "2026-12-21T03:40:44Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/z1TXKfByV1M"
+  },
+  {
+   "titulo": "Já imaginou praia no cerrado? Conheça Palmas #Shorts",
+   "quando": "2026-12-21T03:24:32Z",
+   "views": 8,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/1qj5ADGSxhE"
+  },
+  {
+   "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #Shorts",
+   "quando": "2026-12-21T01:43:39Z",
+   "views": 5,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/DMMpu4TxwZU"
+  },
+  {
+   "titulo": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #Shorts",
+   "quando": "2026-12-21T01:43:33Z",
+   "views": 26,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/hzMDWpngwT4"
+  },
+  {
+   "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
+   "quando": "2026-12-21T01:43:32Z",
+   "views": 42,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/W5ambR9ol80"
+  },
+  {
+   "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #Shorts",
+   "quando": "2026-12-21T01:43:20Z",
+   "views": 60,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/0NZHOFHl5Cw"
+  },
+  {
+   "titulo": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #Shorts",
+   "quando": "2026-12-21T01:40:35Z",
+   "views": 52,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/YKteMT4m0Mo"
+  },
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #Shorts",
    "quando": "2026-12-20T14:20:58Z",
@@ -406,7 +462,7 @@
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #Shorts",
    "quando": "2026-12-20T10:26:07Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/x22XZrFEchk"
@@ -414,7 +470,7 @@
   {
    "titulo": "Breves (PA): a Capital das Ilhas do Marajó #Shorts",
    "quando": "2026-12-20T09:10:22Z",
-   "views": 15,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p4hUnMz8INw"
@@ -422,7 +478,7 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
    "quando": "2026-12-20T07:51:25Z",
-   "views": 15,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/33F7MKc_aco"
@@ -438,7 +494,7 @@
   {
    "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #Shorts",
    "quando": "2026-12-20T03:27:40Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pzGE55xF92c"
@@ -470,7 +526,7 @@
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #Shorts",
    "quando": "2026-12-19T10:53:22Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KKzMFvWvbjs"
@@ -486,8 +542,8 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 14,
-   "curtidas": 0,
+   "views": 18,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
   },
@@ -526,7 +582,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
    "quando": "2026-12-18T18:55:40Z",
-   "views": 154,
+   "views": 155,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/pdfQrwUMKdg"
@@ -542,7 +598,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 192,
+   "views": 193,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -638,69 +694,27 @@
   {
    "titulo": "Como a energia de Tucuruí chega à sua tomada? #Shorts",
    "quando": "2026-12-14T10:49:57Z",
-   "views": 74,
+   "views": 75,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fKf056MN1x4"
-  },
-  {
-   "titulo": "Como a casa de palafita aguenta a cheia do rio? #Shorts",
-   "quando": "2026-12-14T10:49:50Z",
-   "views": 886,
-   "curtidas": 8,
-   "comentarios": 0,
-   "link": "https://youtu.be/_630MkJwJMI"
-  },
-  {
-   "titulo": "A TV da Samsung fica pronta em 11 segundos #Shorts",
-   "quando": "2026-12-14T10:49:23Z",
-   "views": 64,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/B3UgILmj4Zo"
-  },
-  {
-   "titulo": "Samsung em Manaus: 5 mitos e verdades #Shorts",
-   "quando": "2026-12-14T10:49:14Z",
-   "views": 64,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/F0-tJpb3kGk"
-  },
-  {
-   "titulo": "Belém: antes da fama, o caminho da Gaby Amarantos em 5 passos #Shorts",
-   "quando": "2026-12-14T10:48:58Z",
-   "views": 106,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/aHffUbg7-fU"
-  },
-  {
-   "titulo": "Belém: 3 mitos sobre a cantora Gaby Amarantos #Shorts",
-   "quando": "2026-12-14T10:40:59Z",
-   "views": 116,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/dqZrfQWXsms"
-  },
-  {
-   "titulo": "Belém: a cantora Gaby Amarantos nasceu aqui e você nem sabia #Shorts",
-   "quando": "2026-12-14T10:40:34Z",
-   "views": 247,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/jZi5fSpeSZg"
-  },
-  {
-   "titulo": "3 coisas que ninguém te conta de Parintins, a cidade do boi #Shorts",
-   "quando": "2026-12-14T10:40:19Z",
-   "views": 134,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/NQL9HXkgjm8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Rodrigues Alves: a balsa, o Juruá e o murmuru #nortenomapa #norte #rodriguesalves",
+   "quando": "2026-12-21T03:43:42+0000",
+   "views": 0,
+   "segundos": 141,
+   "link": "https://www.facebook.com/reel/1709632254046693/"
+  },
+  {
+   "titulo": "Já imaginou praia no cerrado? Conheça Palmas #nortenomapa #norte #palmas",
+   "quando": "2026-12-21T03:26:35+0000",
+   "views": 0,
+   "segundos": 121,
+   "link": "https://www.facebook.com/reel/1469822928649455/"
+  },
   {
    "titulo": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #nortenomapa #norte #pimenteirasdooeste",
    "quando": "2026-12-20T23:14:29+0000",
@@ -732,14 +746,14 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #NorteNoMapa #Marituba #Pará",
    "quando": "2026-12-20T16:41:26+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1926833518330745/"
   },
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #NorteNoMapa #Marajó #Açaí",
    "quando": "2026-12-20T14:22:52+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1884645359442141/"
   },
@@ -774,7 +788,7 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
    "quando": "2026-12-20T07:53:31+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1656430215497486/"
   },
@@ -809,7 +823,7 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T13:17:21+0000",
-   "views": 203,
+   "views": 204,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4453425228288387/"
   },
@@ -966,20 +980,6 @@
    "views": 349,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1020501757246076/"
-  },
-  {
-   "titulo": "Como a energia de Tucuruí chega à sua tomada? #NorteNoMapa #Energia #Pará",
-   "quando": "2026-12-13T15:56:51+0000",
-   "views": 249,
-   "segundos": 67,
-   "link": "https://www.facebook.com/reel/2041228463214209/"
-  },
-  {
-   "titulo": "A TV da Samsung fica pronta em 11 segundos #NorteNoMapa #Samsung #Manaus",
-   "quando": "2026-12-13T13:49:41+0000",
-   "views": 197,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1590295956194161/"
   }
  ],
  "pagina": {
@@ -990,6 +990,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 49,
-  "media_count": 140
+  "media_count": 142
  }
 }
