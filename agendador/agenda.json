@@ -2315,5 +2315,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3157708.mp4",
   "gh_asset": 913868862,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5103205-v2 Já imaginou? Colíder tem nome de empresa!",
+  "arquivo": "videos/mapa-mt-5103205-v2.mp4",
+  "legenda": "Já imaginou? Colíder tem nome de empresa! #matogrossonomapa #matogrosso #colider",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-21T00:51:45-03:00",
+  "drive_id": "1i7nMwsO21x8HiXumnbaSkcnHKjwYLLpz",
+  "tamanho": 154584775,
+  "ia": true,
+  "sha256": "1f7ebaa5e824d61cb331234fde94a8d928e7b54189207850981906c7643238d0"
  }
 ]
