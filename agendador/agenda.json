@@ -2385,6 +2385,9 @@
   "drive_id": "1FzqQjkl0RR68UhrgE18KF1VfOTPjUvI5",
   "tamanho": 178266039,
   "ia": true,
-  "sha256": "d5ba16c2e5c33b174030567fca318427bb32c09d4e3a8cf29d0d3a2a5719f317"
+  "sha256": "d5ba16c2e5c33b174030567fca318427bb32c09d4e3a8cf29d0d3a2a5719f317",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3515806-v2.mp4",
+  "gh_asset": 913977388,
+  "drive_apagado": true
  }
 ]
