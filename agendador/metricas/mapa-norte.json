@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-20T22:38:54+00:00",
+ "conferido": "2026-12-21T01:38:59+00:00",
  "reels": [
+  {
+   "id": "18122098520102733",
+   "quando": "2026-12-20T23:14:23+0000",
+   "legenda": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #nortenomapa #norte #pimenteirasdooeste",
+   "link": "https://www.instagram.com/reel/DhMDn9xORvD/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18145019689555444",
    "quando": "2026-12-20T22:26:19+0000",
    "legenda": "Melgaço (PA): a floresta de Caxiuanã no Marajó #NorteNoMapa #Marajó #Caxiuanã",
    "link": "https://www.instagram.com/reel/DhL-H1wzNGj/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18140358985708846",
@@ -89,7 +98,7 @@
    "legenda": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #NorteNoMapa #Turismo #Tocantins",
    "link": "https://www.instagram.com/reel/DhKaQt-hM3N/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -367,22 +376,13 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18082300907760539",
-   "quando": "2026-12-13T12:01:01+0000",
-   "legenda": "Samsung em Manaus: 5 mitos e verdades #NorteNoMapa #Samsung #Manaus",
-   "link": "https://www.instagram.com/reel/Dg41CKETDEB/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #Shorts",
    "quando": "2026-12-20T14:20:58Z",
-   "views": 9,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_X4eZifbmdk"
@@ -398,7 +398,7 @@
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #Shorts",
    "quando": "2026-12-20T11:14:34Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4uYe28pI84A"
@@ -406,7 +406,7 @@
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #Shorts",
    "quando": "2026-12-20T10:26:07Z",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/x22XZrFEchk"
@@ -414,7 +414,7 @@
   {
    "titulo": "Breves (PA): a Capital das Ilhas do Marajó #Shorts",
    "quando": "2026-12-20T09:10:22Z",
-   "views": 9,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p4hUnMz8INw"
@@ -422,15 +422,15 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
    "quando": "2026-12-20T07:51:25Z",
-   "views": 10,
-   "curtidas": 0,
+   "views": 15,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/33F7MKc_aco"
   },
   {
    "titulo": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #Shorts",
    "quando": "2026-12-20T05:06:47Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Ht5v1O7t4UE"
@@ -438,7 +438,7 @@
   {
    "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #Shorts",
    "quando": "2026-12-20T03:27:40Z",
-   "views": 4,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pzGE55xF92c"
@@ -462,7 +462,7 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #Shorts",
    "quando": "2026-12-19T13:15:09Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7x4j8th74DU"
@@ -478,7 +478,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -486,7 +486,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
@@ -494,7 +494,7 @@
   {
    "titulo": "Vilhena: a cidade nascida de um posto de telégrafo #Shorts",
    "quando": "2026-12-19T06:52:26Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UQ-XzxOjPzU"
@@ -502,7 +502,7 @@
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #Shorts",
    "quando": "2026-12-19T04:21:40Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/bGbqYtkrPOk"
@@ -542,7 +542,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 190,
+   "views": 192,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -558,7 +558,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 214,
+   "views": 218,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -630,7 +630,7 @@
   {
    "titulo": "Como o cupuaçu vira suco e chocolate? #Shorts",
    "quando": "2026-12-14T10:50:12Z",
-   "views": 238,
+   "views": 239,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sQshc-b4sbo"
@@ -694,13 +694,20 @@
   {
    "titulo": "3 coisas que ninguém te conta de Parintins, a cidade do boi #Shorts",
    "quando": "2026-12-14T10:40:19Z",
-   "views": 133,
+   "views": 134,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/NQL9HXkgjm8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #nortenomapa #norte #pimenteirasdooeste",
+   "quando": "2026-12-20T23:14:29+0000",
+   "views": 0,
+   "segundos": 126,
+   "link": "https://www.facebook.com/reel/1129363100170349/"
+  },
   {
    "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #NorteNoMapa #Marajó #Caxiuanã",
    "quando": "2026-12-20T22:26:26+0000",
@@ -725,7 +732,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #NorteNoMapa #Marituba #Pará",
    "quando": "2026-12-20T16:41:26+0000",
-   "views": 209,
+   "views": 210,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1926833518330745/"
   },
@@ -739,7 +746,7 @@
   {
    "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #NorteNoMapa #Turismo #Pará",
    "quando": "2026-12-20T13:06:05+0000",
-   "views": 159,
+   "views": 210,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/2332392600946571/"
   },
@@ -753,7 +760,7 @@
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #NorteNoMapa #Turismo #Rondônia",
    "quando": "2026-12-20T10:27:44+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1459930336210054/"
   },
@@ -802,14 +809,14 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T13:17:21+0000",
-   "views": 201,
+   "views": 203,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/4453425228288387/"
   },
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #NorteNoMapa #Acre #Turismo",
    "quando": "2026-12-19T10:54:38+0000",
-   "views": 256,
+   "views": 257,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1727858348711949/"
   },
@@ -823,7 +830,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #NorteNoMapa #Pará #Turismo",
    "quando": "2026-12-19T08:09:09+0000",
-   "views": 318,
+   "views": 319,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1176799925328077/"
   },
@@ -837,7 +844,7 @@
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #NorteNoMapa #Amazonas #Turismo",
    "quando": "2026-12-19T04:23:31+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1194440436441270/"
   },
@@ -886,7 +893,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #NorteNoMapa #Parintins #Amazonas",
    "quando": "2026-12-18T11:10:01+0000",
-   "views": 209,
+   "views": 219,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1637003741022376/"
   },
@@ -973,13 +980,6 @@
    "views": 197,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1590295956194161/"
-  },
-  {
-   "titulo": "Samsung em Manaus: 5 mitos e verdades #NorteNoMapa #Samsung #Manaus",
-   "quando": "2026-12-13T12:01:08+0000",
-   "views": 1,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/1185286480640155/"
   }
  ],
  "pagina": {
@@ -990,6 +990,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 49,
-  "media_count": 139
+  "media_count": 140
  }
 }
