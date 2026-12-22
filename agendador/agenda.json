@@ -1402,7 +1402,10 @@
   "sha256": "e13def3f9cb081eb40eb60b56b88714a6bb082aacb9bdfaeb72db1606123ddff",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4202909-v2.mp4",
   "gh_asset": 922487614,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "cShT3GuVgVI"
+  }
  },
  {
   "id": "mapa-br 2708105 Santana do Mundaú (AL): a terra da laranja-l",
