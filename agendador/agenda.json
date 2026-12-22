@@ -1374,7 +1374,10 @@
   "drive_id": "1JD8QJR_lUiVhHMQ9LSzkzylWTsEglDtF",
   "tamanho": 167335931,
   "ia": true,
-  "sha256": "dbb43f8ee901a3239745bb850b5df9c8bc822e1eb4324f79db32d5e2494be160"
+  "sha256": "dbb43f8ee901a3239745bb850b5df9c8bc822e1eb4324f79db32d5e2494be160",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107792.mp4",
+  "gh_asset": 922417949,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 2307254 Jericoacoara (CE): a vila sem asfalto nem po",
