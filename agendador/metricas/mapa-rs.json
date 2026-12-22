@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-22T18:56:12+00:00",
+ "conferido": "2026-12-22T21:57:39+00:00",
  "reels": [
+  {
+   "id": "18152754970583414",
+   "quando": "2026-12-22T21:11:21+0000",
+   "legenda": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
+   "link": "https://www.instagram.com/reel/DhQ_HCDyw-G/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18131872855907969",
+   "quando": "2026-12-22T20:02:08+0000",
+   "legenda": "São Lourenço do Sul: onde Garibaldi esteve! #gauchonomapa #riograndedosul #saolourencodosul",
+   "link": "https://www.instagram.com/reel/DhQ3LU8hDjs/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17954642247364206",
    "quando": "2026-12-22T16:55:05+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhQhxmphvP5/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18243057814321302",
@@ -68,7 +86,7 @@
    "legenda": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhK6ZpbBd20/",
    "tipo": "REELS",
-   "curtidas": 45,
+   "curtidas": 48,
    "comentarios": 1,
    "comentarios_top": [
     "Faz  FREDERICO WESTPHALEN"
@@ -129,7 +147,7 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 730,
+   "curtidas": 736,
    "comentarios": 47,
    "comentarios_top": [
     "Essa é minha uruguaiana RGS",
@@ -291,7 +309,7 @@
    "legenda": "Cambará do Sul: o abismo de 700 m que ninguém esquece #gauchonomapa #riograndedosul #cambaradosul",
    "link": "https://www.instagram.com/reel/DhHPF1_BYpg/",
    "tipo": "REELS",
-   "curtidas": 30,
+   "curtidas": 31,
    "comentarios": 0
   },
   {
@@ -424,41 +442,39 @@
    "tipo": "REELS",
    "curtidas": 9,
    "comentarios": 0
-  },
-  {
-   "id": "17952774138071625",
-   "quando": "2026-12-17T17:57:15+0000",
-   "legenda": "Como nasce o charque? As charqueadas de Pelotas #GauchoNoMapa #Charque #Pelotas",
-   "link": "https://www.instagram.com/reel/DhDw-14BqUB/",
-   "tipo": "REELS",
-   "curtidas": 19,
-   "comentarios": 0
-  },
-  {
-   "id": "17889724392511805",
-   "quando": "2026-12-17T17:23:35+0000",
-   "legenda": "Como o balão de ar quente sobe? Voo em Torres, RS #GauchoNoMapa #Torres #Balão",
-   "link": "https://www.instagram.com/reel/DhDtGsIBXLH/",
-   "tipo": "REELS",
-   "curtidas": 18,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #Shorts",
-   "quando": "2026-12-22T16:52:01Z",
+   "titulo": "Onde o Brasil, o Uruguai e a Argentina se encontram! #Shorts",
+   "quando": "2026-12-22T21:08:12Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/N8cPkKXdCOY"
+  },
+  {
+   "titulo": "São Lourenço do Sul: onde Garibaldi esteve! #Shorts",
+   "quando": "2026-12-22T19:59:08Z",
    "views": 8,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/y5x2YuOblTw"
+  },
+  {
+   "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #Shorts",
+   "quando": "2026-12-22T16:52:01Z",
+   "views": 16,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/z7Em4VRp0Fo"
   },
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #Shorts",
    "quando": "2026-12-22T16:10:39Z",
-   "views": 28,
-   "curtidas": 2,
-   "comentarios": 0,
+   "views": 82,
+   "curtidas": 5,
+   "comentarios": 1,
    "link": "https://youtu.be/gFm9kPaWqCg"
   },
   {
@@ -480,7 +496,7 @@
   {
    "titulo": "Chuí: a cidade onde uma avenida separa o Brasil do Uruguai #Shorts",
    "quando": "2026-12-20T15:28:54Z",
-   "views": 191,
+   "views": 193,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/OZGfbtbKs6U"
@@ -624,7 +640,7 @@
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 1222,
+   "views": 1224,
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
@@ -640,7 +656,7 @@
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #Shorts",
    "quando": "2026-12-19T02:59:26Z",
-   "views": 235,
+   "views": 236,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/WYyvGJjxgq8"
@@ -748,36 +764,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HqJCOBgcvtw"
-  },
-  {
-   "titulo": "Como nasce o charque? As charqueadas de Pelotas #Shorts",
-   "quando": "2026-12-17T17:59:40Z",
-   "views": 72,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/MfjdGg4AkSk"
-  },
-  {
-   "titulo": "Como o balão de ar quente sobe? Voo em Torres, RS #Shorts",
-   "quando": "2026-12-17T17:25:43Z",
-   "views": 114,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/izHXbHvieDg"
   }
  ],
  "facebook": [
   {
+   "titulo": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
+   "quando": "2026-12-22T21:11:14+0000",
+   "views": 49,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/2440573446698093/"
+  },
+  {
+   "titulo": "São Lourenço do Sul: onde Garibaldi esteve! #gauchonomapa #riograndedosul #saolourencodosul",
+   "quando": "2026-12-22T20:02:15+0000",
+   "views": 0,
+   "segundos": 125,
+   "link": "https://www.facebook.com/reel/1840280770609090/"
+  },
+  {
    "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
    "quando": "2026-12-22T16:54:56+0000",
-   "views": 14,
+   "views": 153,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/1191535686593400/"
   },
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #gauchonomapa #riograndedosul #bentogoncalves",
    "quando": "2026-12-22T16:13:41+0000",
-   "views": 40,
+   "views": 73,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1749384573569522/"
   },
@@ -1032,20 +1046,6 @@
    "views": 198,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1907701567340971/"
-  },
-  {
-   "titulo": "Como nasce o charque? As charqueadas de Pelotas #GauchoNoMapa #Charque #Pelotas",
-   "quando": "2026-12-17T17:57:22+0000",
-   "views": 204,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/3430227827161391/"
-  },
-  {
-   "titulo": "Como o balão de ar quente sobe? Voo em Torres, RS #GauchoNoMapa #Torres #Balão",
-   "quando": "2026-12-17T17:23:27+0000",
-   "views": 197,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/1233239669367859/"
   }
  ],
  "pagina": {
@@ -1055,7 +1055,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2453,
-  "media_count": 222
+  "followers_count": 2456,
+  "media_count": 224
  }
 }

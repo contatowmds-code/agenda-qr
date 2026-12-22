@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-22T18:56:12+00:00",
+ "conferido": "2026-12-22T21:57:39+00:00",
  "reels": [
+  {
+   "id": "17918236242592119",
+   "quando": "2026-12-22T21:02:40+0000",
+   "legenda": "Já imaginou um mar no meio de Minas? Elói Mendes! #mineironomapa #minasgerais #eloimendes",
+   "link": "https://www.instagram.com/reel/DhQ-KkzIwqc/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18126039778743856",
    "quando": "2026-12-22T18:33:45+0000",
    "legenda": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #mineironomapa #minasgerais #paiva",
    "link": "https://www.instagram.com/reel/DhQtGItp2Tw/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18141147301678482",
@@ -17,7 +26,7 @@
    "legenda": "Lassance (MG): onde a doença de Chagas foi descoberta! #mineironomapa #minasgerais #lassance",
    "link": "https://www.instagram.com/reel/DhQkCFxI7AD/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1,
    "comentarios_top": [
     "Sobralia por favor fui o primeiro comentario"
@@ -81,7 +90,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 375,
+   "curtidas": 380,
    "comentarios": 7,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -147,7 +156,7 @@
    "legenda": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLGVHio9KV/",
    "tipo": "REELS",
-   "curtidas": 96,
+   "curtidas": 97,
    "comentarios": 10,
    "comentarios_top": [
     "eu moro em corinto ❤️",
@@ -420,22 +429,21 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18014994668775856",
-   "quando": "2026-12-17T13:10:54+0000",
-   "legenda": "Como nasceu a Pampulha de Niemeyer? #MineiroNoMapa #Pampulha #BeloHorizonte",
-   "link": "https://www.instagram.com/reel/DhDQN0QT6JN/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
+   "quando": "2026-12-22T21:00:29Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/OTznNAoeIx4"
+  },
+  {
    "titulo": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #Shorts",
    "quando": "2026-12-22T18:31:06Z",
-   "views": 3,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gk0gDUg9jO4"
@@ -443,23 +451,23 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 8,
-   "curtidas": 1,
+   "views": 79,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
   },
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
-   "views": 281,
-   "curtidas": 6,
+   "views": 326,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
   },
   {
    "titulo": "Pirapora: o vapor de 1913 que voltou a navegar #Shorts",
    "quando": "2026-12-20T22:12:57Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sPnKUIheZsM"
@@ -467,7 +475,7 @@
   {
    "titulo": "Cedro do Abaeté: a cidade com nome de árvore #Shorts",
    "quando": "2026-12-20T21:49:39Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/58AH1p6LpzA"
@@ -483,7 +491,7 @@
   {
    "titulo": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #Shorts",
    "quando": "2026-12-20T18:30:20Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/l9c6xnDER2o"
@@ -539,7 +547,7 @@
   {
    "titulo": "Funilândia: a trilha com caverna, cânion e nascente #Shorts",
    "quando": "2026-12-20T11:04:49Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/L8HxRr-FBFo"
@@ -555,8 +563,8 @@
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #Shorts",
    "quando": "2026-12-20T09:26:53Z",
-   "views": 7,
-   "curtidas": 1,
+   "views": 9,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/SNPBNbIM67o"
   },
@@ -571,8 +579,8 @@
   {
    "titulo": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #Shorts",
    "quando": "2026-12-20T06:56:12Z",
-   "views": 9,
-   "curtidas": 0,
+   "views": 10,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_xGzIo6x1Bs"
   },
@@ -611,7 +619,7 @@
   {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
    "quando": "2026-12-19T17:11:38Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q8peq2J8ggI"
@@ -731,7 +739,7 @@
   {
    "titulo": "Como o Lago de Furnas virou praia mineira? #Shorts",
    "quando": "2026-12-17T17:15:25Z",
-   "views": 187,
+   "views": 188,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
@@ -743,21 +751,20 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/u0BC3g4wP4U"
-  },
-  {
-   "titulo": "Como nasceu a Pampulha de Niemeyer? #Shorts",
-   "quando": "2026-12-17T13:09:07Z",
-   "views": 243,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/oUI2AEXNMQk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #mineironomapa #minasgerais #eloimendes",
+   "quando": "2026-12-22T21:02:45+0000",
+   "views": 0,
+   "segundos": 118,
+   "link": "https://www.facebook.com/reel/1676090143360301/"
+  },
+  {
    "titulo": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #mineironomapa #minasgerais #paiva",
    "quando": "2026-12-22T18:33:52+0000",
-   "views": 2,
+   "views": 136,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1698766045029409/"
   },
@@ -799,7 +806,7 @@
   {
    "titulo": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-20T18:32:40+0000",
-   "views": 10,
+   "views": 13,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1956191705545270/"
   },
@@ -995,7 +1002,7 @@
   {
    "titulo": "Como Aleijadinho esculpiu os Profetas? #MineiroNoMapa #Aleijadinho #Congonhas",
    "quando": "2026-12-17T19:02:40+0000",
-   "views": 7,
+   "views": 9,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2181182692478962/"
   },
@@ -1026,13 +1033,6 @@
    "views": 1,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1216769744183241/"
-  },
-  {
-   "titulo": "Como nasceu a Pampulha de Niemeyer? #MineiroNoMapa #Pampulha #BeloHorizonte",
-   "quando": "2026-12-17T13:11:01+0000",
-   "views": 227,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1632811198157499/"
   }
  ],
  "pagina": {
@@ -1042,7 +1042,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3354,
-  "media_count": 157
+  "followers_count": 3361,
+  "media_count": 158
  }
 }

@@ -1,15 +1,38 @@
 {
- "conferido": "2026-12-22T18:56:12+00:00",
+ "conferido": "2026-12-22T21:57:39+00:00",
  "reels": [
+  {
+   "id": "18088237382339451",
+   "quando": "2026-12-22T21:23:52+0000",
+   "legenda": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
+   "link": "https://www.instagram.com/reel/DhRAmjKhRj5/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18010156185042239",
+   "quando": "2026-12-22T19:11:31+0000",
+   "legenda": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #paulistanomapa #saopaulo #timburi",
+   "link": "https://www.instagram.com/reel/DhQxR5yTsdf/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Fartura!"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17997509898074219",
    "quando": "2026-12-22T17:27:08+0000",
    "legenda": "Rincão: a cidade que nasceu esperando o trem! #paulistanomapa #saopaulo #rincao",
    "link": "https://www.instagram.com/reel/DhQlfWQuLcK/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18421580416094283",
@@ -17,7 +40,7 @@
    "legenda": "Já imaginou uma gruta com piscinas naturais em Arapeí? #paulistanomapa #saopaulo #arapei",
    "link": "https://www.instagram.com/reel/DhQepScAoLs/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -98,7 +121,7 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 263,
+   "curtidas": 272,
    "comentarios": 18,
    "comentarios_top": [
     "São roque  por favor foi onde eu nasci terra do vinho.",
@@ -137,7 +160,7 @@
    "legenda": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKgLX4BgnQ/",
    "tipo": "REELS",
-   "curtidas": 97,
+   "curtidas": 98,
    "comentarios": 0
   },
   {
@@ -364,31 +387,29 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18097313060493444",
-   "quando": "2026-12-17T17:03:33+0000",
-   "legenda": "Como a Embraer faz um avião em São José dos Campos? #PaulistaNoMapa #Embraer #Avião",
-   "link": "https://www.instagram.com/reel/DhDq1jGuC6K/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17915064786598483",
-   "quando": "2026-12-17T15:20:56+0000",
-   "legenda": "Como o petróleo do pré-sal chega a SP? #PaulistaNoMapa #PréSal #Santos",
-   "link": "https://www.instagram.com/reel/DhDfGoxMVQD/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
+   "quando": "2026-12-22T21:22:28Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/DkHp0Nw2nIU"
+  },
+  {
+   "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #Shorts",
+   "quando": "2026-12-22T19:08:08Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/MO_5Almv2qQ"
+  },
+  {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 4,
+   "views": 24,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
@@ -396,15 +417,15 @@
   {
    "titulo": "Já imaginou uma gruta com piscinas naturais em Arapeí? #Shorts",
    "quando": "2026-12-22T16:23:50Z",
-   "views": 4,
-   "curtidas": 0,
+   "views": 17,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/FofVxQtB5aU"
   },
   {
    "titulo": "Já imaginou uma cidade com menos de 1.500 moradores? #Shorts",
    "quando": "2026-12-21T04:28:12Z",
-   "views": 363,
+   "views": 371,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/sd0thdzlBfc"
@@ -452,7 +473,7 @@
   {
    "titulo": "Americana: fundada por americanos que fugiram da guerra #Shorts",
    "quando": "2026-12-20T20:07:25Z",
-   "views": 281,
+   "views": 282,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Hp9WHAoyPkw"
@@ -468,7 +489,7 @@
   {
    "titulo": "Ouroeste: a cidade nova no papel com museu de 9 mil anos de história #Shorts",
    "quando": "2026-12-20T20:06:42Z",
-   "views": 69,
+   "views": 71,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/iYtjlYgyvTE"
@@ -508,7 +529,7 @@
   {
    "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #Shorts",
    "quando": "2026-12-20T04:09:28Z",
-   "views": 382,
+   "views": 383,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/GPY6qnuN2Jk"
@@ -540,7 +561,7 @@
   {
    "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
    "quando": "2026-12-19T19:03:35Z",
-   "views": 203,
+   "views": 202,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/4AQeqbCp610"
@@ -572,7 +593,7 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 283,
+   "views": 284,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
@@ -604,7 +625,7 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 605,
+   "views": 607,
    "curtidas": 17,
    "comentarios": 2,
    "link": "https://youtu.be/4PQTj8Ji9VM"
@@ -688,36 +709,34 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/B6vdPHdJTXE"
-  },
-  {
-   "titulo": "Como a Embraer faz um avião em São José dos Campos? #Shorts",
-   "quando": "2026-12-17T17:06:15Z",
-   "views": 254,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/9Oo-hhZHTdo"
-  },
-  {
-   "titulo": "Como o petróleo do pré-sal chega a SP? #Shorts",
-   "quando": "2026-12-17T15:19:13Z",
-   "views": 478,
-   "curtidas": 11,
-   "comentarios": 0,
-   "link": "https://youtu.be/DbWushY6hmU"
   }
  ],
  "facebook": [
   {
+   "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
+   "quando": "2026-12-22T21:42:19+0000",
+   "views": 87,
+   "segundos": 92,
+   "link": "https://www.facebook.com/reel/1713930533717483/"
+  },
+  {
+   "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #paulistanomapa #saopaulo #timburi",
+   "quando": "2026-12-22T19:35:51+0000",
+   "views": 116,
+   "segundos": 123,
+   "link": "https://www.facebook.com/reel/4663877450494556/"
+  },
+  {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #paulistanomapa #saopaulo #rincao",
    "quando": "2026-12-22T17:41:31+0000",
-   "views": 26,
+   "views": 174,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1173290861978213/"
   },
   {
    "titulo": "Já imaginou uma gruta com piscinas naturais em Arapeí? #paulistanomapa #saopaulo #arapei",
    "quando": "2026-12-22T16:47:43+0000",
-   "views": 0,
+   "views": 2,
    "segundos": 125,
    "link": "https://www.facebook.com/reel/2252120169045910/"
   },
@@ -913,7 +932,7 @@
   {
    "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #PaulistaNoMapa #Citrosuco #Laranja",
    "quando": "2026-12-18T20:11:55+0000",
-   "views": 246,
+   "views": 247,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1170096879191168/"
   },
@@ -941,7 +960,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #PaulistaNoMapa #Ilhabela #Turismo #Praia",
    "quando": "2026-12-18T11:58:09+0000",
-   "views": 209,
+   "views": 212,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1111508355236492/"
   },
@@ -969,23 +988,9 @@
   {
    "titulo": "Sirius, em Campinas: como a luz enxerga um grão? #PaulistaNoMapa #Sirius #Campinas",
    "quando": "2026-12-17T17:35:41+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/3068964483476766/"
-  },
-  {
-   "titulo": "Como a Embraer faz um avião em São José dos Campos? #PaulistaNoMapa #Embraer #Avião",
-   "quando": "2026-12-17T17:06:32+0000",
-   "views": 224,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/2487933565314478/"
-  },
-  {
-   "titulo": "Como o petróleo do pré-sal chega a SP? #PaulistaNoMapa #PréSal #Santos",
-   "quando": "2026-12-17T16:01:08+0000",
-   "views": 203,
-   "segundos": 71,
-   "link": "https://www.facebook.com/reel/2388347278684058/"
   }
  ],
  "pagina": {
@@ -995,7 +1000,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 343,
-  "media_count": 154
+  "followers_count": 347,
+  "media_count": 156
  }
 }

@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-22T18:56:12+00:00",
+ "conferido": "2026-12-22T21:57:39+00:00",
  "reels": [
+  {
+   "id": "18033680075700139",
+   "quando": "2026-12-22T21:19:58+0000",
+   "legenda": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #nortenomapa #norte #araguaina",
+   "link": "https://www.instagram.com/reel/DhRAJJVizAp/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17917629921581292",
+   "quando": "2026-12-22T19:45:52+0000",
+   "legenda": "Araguaína (TO): a cidade que nasceu de uma estrada #nortenomapa #norte #araguaina",
+   "link": "https://www.instagram.com/reel/DhQ1PODoi4R/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18025868942728181",
    "quando": "2026-12-22T17:51:58+0000",
    "legenda": "Primavera de Rondônia: leite, café e muita água no Norte! #nortenomapa #norte #primaveraderondonia",
    "link": "https://www.instagram.com/reel/DhQoWs1BKV5/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18346791922273168",
@@ -358,31 +376,29 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17919327903591158",
-   "quando": "2026-12-13T21:05:22+0000",
-   "legenda": "Como as fábricas de Manaus montam motos? #NorteNoMapa #Manaus #Motos",
-   "link": "https://www.instagram.com/reel/Dg5zVmxOGeY/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18107347616533134",
-   "quando": "2026-12-13T19:18:54+0000",
-   "legenda": "Como o cupuaçu vira suco e chocolate? #NorteNoMapa #Cupuaçu #Pará",
-   "link": "https://www.instagram.com/reel/Dg5nKeThFd_/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #Shorts",
+   "quando": "2026-12-22T21:18:41Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/n7hyf49VfKU"
+  },
+  {
+   "titulo": "Araguaína (TO): a cidade que nasceu de uma estrada #Shorts",
+   "quando": "2026-12-22T19:42:12Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ZYjO5Lmo93g"
+  },
+  {
    "titulo": "Primavera de Rondônia: leite, café e muita água no Norte! #Shorts",
    "quando": "2026-12-22T17:49:40Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fhYN9qXoC34"
@@ -398,15 +414,15 @@
   {
    "titulo": "Já imaginou praia no cerrado? Conheça Palmas #Shorts",
    "quando": "2026-12-21T03:24:32Z",
-   "views": 505,
+   "views": 525,
    "curtidas": 19,
-   "comentarios": 4,
+   "comentarios": 7,
    "link": "https://youtu.be/1qj5ADGSxhE"
   },
   {
    "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #Shorts",
    "quando": "2026-12-21T01:43:39Z",
-   "views": 26,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/DMMpu4TxwZU"
@@ -414,7 +430,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #Shorts",
    "quando": "2026-12-21T01:43:33Z",
-   "views": 43,
+   "views": 45,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/hzMDWpngwT4"
@@ -422,7 +438,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 781,
+   "views": 791,
    "curtidas": 23,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -430,7 +446,7 @@
   {
    "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #Shorts",
    "quando": "2026-12-21T01:43:20Z",
-   "views": 117,
+   "views": 118,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0NZHOFHl5Cw"
@@ -438,7 +454,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #Shorts",
    "quando": "2026-12-21T01:40:35Z",
-   "views": 82,
+   "views": 83,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/YKteMT4m0Mo"
@@ -462,7 +478,7 @@
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #Shorts",
    "quando": "2026-12-20T11:14:34Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4uYe28pI84A"
@@ -470,7 +486,7 @@
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #Shorts",
    "quando": "2026-12-20T10:26:07Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/x22XZrFEchk"
@@ -494,7 +510,7 @@
   {
    "titulo": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #Shorts",
    "quando": "2026-12-20T05:06:47Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Ht5v1O7t4UE"
@@ -526,7 +542,7 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #Shorts",
    "quando": "2026-12-19T13:15:09Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7x4j8th74DU"
@@ -574,7 +590,7 @@
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #Shorts",
    "quando": "2026-12-19T03:14:27Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sAu2bxOmGt0"
@@ -622,7 +638,7 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 233,
+   "views": 234,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
@@ -646,7 +662,7 @@
   {
    "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
    "quando": "2026-12-17T19:55:05Z",
-   "views": 325,
+   "views": 326,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oojI-NA9eBA"
@@ -654,7 +670,7 @@
   {
    "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
    "quando": "2026-12-17T19:43:15Z",
-   "views": 96,
+   "views": 98,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DYhrG1C4gLw"
@@ -682,29 +698,27 @@
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/voDztnjKOcM"
-  },
-  {
-   "titulo": "Como as fábricas de Manaus montam motos? #Shorts",
-   "quando": "2026-12-15T09:04:11Z",
-   "views": 336,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/m8mhJnP54NU"
-  },
-  {
-   "titulo": "Como o cupuaçu vira suco e chocolate? #Shorts",
-   "quando": "2026-12-14T10:50:12Z",
-   "views": 241,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/sQshc-b4sbo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #nortenomapa #norte #araguaina",
+   "quando": "2026-12-22T21:20:06+0000",
+   "views": 0,
+   "segundos": 99,
+   "link": "https://www.facebook.com/reel/1186187243774868/"
+  },
+  {
+   "titulo": "Araguaína (TO): a cidade que nasceu de uma estrada #nortenomapa #norte #araguaina",
+   "quando": "2026-12-22T19:45:58+0000",
+   "views": 0,
+   "segundos": 136,
+   "link": "https://www.facebook.com/reel/1482684930042903/"
+  },
+  {
    "titulo": "Primavera de Rondônia: leite, café e muita água no Norte! #nortenomapa #norte #primaveraderondonia",
    "quando": "2026-12-22T17:52:05+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/29664938386455880/"
   },
@@ -966,20 +980,6 @@
    "views": 208,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/925734960567000/"
-  },
-  {
-   "titulo": "Como as fábricas de Manaus montam motos? #NorteNoMapa #Manaus #Motos",
-   "quando": "2026-12-13T21:05:29+0000",
-   "views": 1,
-   "segundos": 69,
-   "link": "https://www.facebook.com/reel/1170701925416577/"
-  },
-  {
-   "titulo": "Como o cupuaçu vira suco e chocolate? #NorteNoMapa #Cupuaçu #Pará",
-   "quando": "2026-12-13T19:19:01+0000",
-   "views": 134,
-   "segundos": 68,
-   "link": "https://www.facebook.com/reel/1498131272254011/"
   }
  ],
  "pagina": {
@@ -990,6 +990,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 49,
-  "media_count": 143
+  "media_count": 145
  }
 }

@@ -1,15 +1,45 @@
 {
- "conferido": "2026-12-22T18:56:12+00:00",
+ "conferido": "2026-12-22T21:57:39+00:00",
  "reels": [
+  {
+   "id": "17876622627648900",
+   "quando": "2026-12-22T20:42:29+0000",
+   "legenda": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
+   "link": "https://www.instagram.com/reel/DhQ7yyVCS16/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Cadê guairaça",
+    "Faz de Ibiporã por favor"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18118334896875266",
+   "quando": "2026-12-22T19:31:59+0000",
+   "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
+   "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
+   "tipo": "REELS",
+   "curtidas": 8,
+   "comentarios": 3,
+   "comentarios_top": [
+    "Faz o de guairaça",
+    "Mapa"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 1
+  },
   {
    "id": "18007841633796793",
    "quando": "2026-12-22T17:03:24+0000",
    "legenda": "Esperança Nova, uma das menores cidades do Paraná! #paranaensenomapa #parana #esperancanova",
    "link": "https://www.instagram.com/reel/DhQiwGdFhcT/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 6,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Ninguém lembra de guairaça",
     "Todo mundo não lembra de três barras do Paraná 😢"
@@ -365,31 +395,29 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "18280445065306112",
-   "quando": "2026-12-13T09:42:33+0000",
-   "legenda": "5 passos de um creme Boticário, da ideia à loja #ParanaenseNoMapa #Boticário #Paraná",
-   "link": "https://www.instagram.com/reel/Dg4lKNgzpLX/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18122492636093440",
-   "quando": "2026-12-13T04:18:54+0000",
-   "legenda": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #ParanaenseNoMapa #Morretes",
-   "link": "https://www.instagram.com/reel/Dg4AJidOi4o/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
+   "quando": "2026-12-22T20:39:40Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/m_DZN-9urso"
+  },
+  {
+   "titulo": "Toledo, PR: mais porco que gente! #Shorts",
+   "quando": "2026-12-22T19:28:20Z",
+   "views": 14,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/5GJ2PJMZGBo"
+  },
+  {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #Shorts",
    "quando": "2026-12-22T17:00:19Z",
-   "views": 1,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NB9l_30FN-0"
@@ -405,7 +433,7 @@
   {
    "titulo": "Bandeirantes tem um castelo italiano de 50 mil pedras de arenito #Shorts",
    "quando": "2026-12-20T22:31:55Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/a4j6mVVb_xs"
@@ -445,8 +473,8 @@
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 764,
-   "curtidas": 25,
+   "views": 765,
+   "curtidas": 26,
    "comentarios": 8,
    "link": "https://youtu.be/dJpyr7htDhU"
   },
@@ -469,7 +497,7 @@
   {
    "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #Shorts",
    "quando": "2026-12-20T09:44:23Z",
-   "views": 780,
+   "views": 782,
    "curtidas": 27,
    "comentarios": 0,
    "link": "https://youtu.be/W02AFeji8LE"
@@ -477,7 +505,7 @@
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
    "quando": "2026-12-20T08:03:48Z",
-   "views": 765,
+   "views": 767,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/9l0bRxXqS2Y"
@@ -485,7 +513,7 @@
   {
    "titulo": "Cerro Azul: grutas gigantes perto de Curitiba #Shorts",
    "quando": "2026-12-20T04:55:38Z",
-   "views": 882,
+   "views": 883,
    "curtidas": 28,
    "comentarios": 1,
    "link": "https://youtu.be/dc8UZYTSbiM"
@@ -493,7 +521,7 @@
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 391,
+   "views": 392,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -645,7 +673,7 @@
   {
    "titulo": "Como o trem desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T15:33:18Z",
-   "views": 132,
+   "views": 136,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
@@ -685,33 +713,31 @@
   {
    "titulo": "Como o Madero funciona? Da cozinha central ao prato #Shorts",
    "quando": "2026-12-13T11:36:15Z",
-   "views": 196,
+   "views": 197,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/VwMAhjY8eZM"
-  },
-  {
-   "titulo": "5 passos de um creme Boticário, da ideia à loja #Shorts",
-   "quando": "2026-12-13T09:40:07Z",
-   "views": 53,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/Nx8QRHH68_M"
-  },
-  {
-   "titulo": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #Shorts",
-   "quando": "2026-12-13T08:59:36Z",
-   "views": 120,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/AXPXC644q5I"
   }
  ],
  "facebook": [
   {
+   "titulo": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
+   "quando": "2026-12-22T20:42:36+0000",
+   "views": 7,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1099691206414586/"
+  },
+  {
+   "titulo": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
+   "quando": "2026-12-22T19:32:06+0000",
+   "views": 0,
+   "segundos": 137,
+   "link": "https://www.facebook.com/reel/1079430461874595/"
+  },
+  {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #paranaensenomapa #parana #esperancanova",
    "quando": "2026-12-22T17:03:14+0000",
-   "views": 12,
+   "views": 196,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1537160564991345/"
   },
@@ -973,20 +999,6 @@
    "views": 129,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1684630526437363/"
-  },
-  {
-   "titulo": "5 passos de um creme Boticário, da ideia à loja #ParanaenseNoMapa #Boticário #Paraná",
-   "quando": "2026-12-13T09:42:21+0000",
-   "views": 77,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/29420985190904313/"
-  },
-  {
-   "titulo": "5 segredos de Morretes: Marumbi, Itupava, barreado e festa #ParanaenseNoMapa #Morretes",
-   "quando": "2026-12-13T04:19:01+0000",
-   "views": 0,
-   "segundos": 104,
-   "link": "https://www.facebook.com/reel/941916605673689/"
   }
  ],
  "pagina": {
@@ -996,7 +1008,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 238,
-  "media_count": 155
+  "followers_count": 243,
+  "media_count": 157
  }
 }

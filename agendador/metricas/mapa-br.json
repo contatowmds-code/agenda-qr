@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-22T18:56:12+00:00",
+ "conferido": "2026-12-22T21:57:39+00:00",
  "reels": [
+  {
+   "id": "18133881094637488",
+   "quando": "2026-12-22T19:22:09+0000",
+   "legenda": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #brasilnomapa #brasil #axixa",
+   "link": "https://www.instagram.com/reel/DhQyl5fvEwK/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18112404263566842",
    "quando": "2026-12-22T18:49:01+0000",
    "legenda": "Santa Isabel do Rio Negro: o teto do Brasil #brasilnomapa #brasil #santaisabeldorionegro",
    "link": "https://www.instagram.com/reel/DhQu2TKy9ZB/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18001825947116516",
@@ -357,18 +366,17 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18089187485364781",
-   "quando": "2026-12-12T22:36:18+0000",
-   "legenda": "Canindé de São Francisco: 5 mitos do sertão derrubados #BrasilNoMapa #Sergipe",
-   "link": "https://www.instagram.com/reel/Dg3Y8kuBXvD/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
+   "quando": "2026-12-22T19:19:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/98Cw9_1uKsk"
+  },
   {
    "titulo": "Santa Isabel do Rio Negro: o teto do Brasil #Shorts",
    "quando": "2026-12-22T18:47:24Z",
@@ -396,7 +404,7 @@
   {
    "titulo": "Cidade pequena, história gigante! #Shorts",
    "quando": "2026-12-22T15:29:41Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/iQ7WoyZ3K9o"
@@ -404,7 +412,7 @@
   {
    "titulo": "Boa Vista (RR): a capital inteira acima do Equador #Shorts",
    "quando": "2026-12-21T04:06:24Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y3602-b2ldo"
@@ -412,7 +420,7 @@
   {
    "titulo": "Acari (RN): o açude que vira cachoeira no sertão #Shorts",
    "quando": "2026-12-21T02:57:28Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KvzStg1ovlQ"
@@ -484,7 +492,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
    "quando": "2026-12-20T00:18:21Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Xd731vNzTRI"
@@ -620,7 +628,7 @@
   {
    "titulo": "Como a cana vira etanol e açúcar? #Shorts",
    "quando": "2026-12-14T08:15:07Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6IwFdrW--xg"
@@ -680,17 +688,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/J9N4M0nTVIA"
-  },
-  {
-   "titulo": "Como o petróleo do pré-sal chega ao seu carro? #Shorts",
-   "quando": "2026-12-13T08:43:52Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/FmCFe9hO3SE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #brasilnomapa #brasil #axixa",
+   "quando": "2026-12-22T19:40:54+0000",
+   "views": 145,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/2641122449737920/"
+  },
+  {
+   "titulo": "Santa Isabel do Rio Negro: o teto do Brasil #brasilnomapa #brasil #santaisabeldorionegro",
+   "quando": "2026-12-22T19:15:39+0000",
+   "views": 0,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1205065238697712/"
+  },
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #brasilnomapa #brasil #santanadomundau",
    "quando": "2026-12-22T16:19:10+0000",
@@ -956,20 +970,6 @@
    "views": 0,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2156727918270047/"
-  },
-  {
-   "titulo": "Canindé de São Francisco: 5 mitos do sertão derrubados #BrasilNoMapa #Sergipe",
-   "quando": "2026-12-12T22:37:10+0000",
-   "views": 0,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/2192997944632959/"
-  },
-  {
-   "titulo": "Como o petróleo do pré-sal chega ao seu carro? #BrasilNoMapa #PréSal",
-   "quando": "2026-12-12T21:05:08+0000",
-   "views": 0,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/3096382527381737/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 129
+  "media_count": 130
  }
 }
