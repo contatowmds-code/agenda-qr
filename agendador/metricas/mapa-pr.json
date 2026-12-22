@@ -1,6 +1,22 @@
 {
- "conferido": "2026-12-22T16:32:31+00:00",
+ "conferido": "2026-12-22T18:56:12+00:00",
  "reels": [
+  {
+   "id": "18007841633796793",
+   "quando": "2026-12-22T17:03:24+0000",
+   "legenda": "Esperança Nova, uma das menores cidades do Paraná! #paranaensenomapa #parana #esperancanova",
+   "link": "https://www.instagram.com/reel/DhQiwGdFhcT/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Ninguém lembra de guairaça",
+    "Todo mundo não lembra de três barras do Paraná 😢"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18056226146821722",
    "quando": "2026-12-21T02:51:36+0000",
@@ -9,7 +25,6 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Nem pra fazer minha cidade, suave",
     "Faz o de guairaça"
@@ -368,22 +383,21 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18359179588283459",
-   "quando": "2026-12-13T02:20:28+0000",
-   "legenda": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #ParanaenseNoMapa #Morretes",
-   "link": "https://www.instagram.com/reel/Dg3yltCqU0W/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Esperança Nova, uma das menores cidades do Paraná! #Shorts",
+   "quando": "2026-12-22T17:00:19Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/NB9l_30FN-0"
+  },
+  {
    "titulo": "Já imaginou tropa de porcos na estrada? #Shorts",
    "quando": "2026-12-21T02:48:41Z",
-   "views": 80,
+   "views": 81,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/w7ySpH_uA1U"
@@ -423,7 +437,7 @@
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #Shorts",
    "quando": "2026-12-20T14:36:01Z",
-   "views": 218,
+   "views": 226,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/p0y3PYjjKbw"
@@ -431,7 +445,7 @@
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 760,
+   "views": 764,
    "curtidas": 25,
    "comentarios": 8,
    "link": "https://youtu.be/dJpyr7htDhU"
@@ -439,7 +453,7 @@
   {
    "titulo": "Guaraqueçaba: Mata Atlântica preservada que só se alcança de barco #Shorts",
    "quando": "2026-12-20T11:43:53Z",
-   "views": 347,
+   "views": 348,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/8LkTD6iQTeI"
@@ -479,7 +493,7 @@
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 392,
+   "views": 391,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -487,9 +501,9 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 1139,
-   "curtidas": 37,
-   "comentarios": 1,
+   "views": 1141,
+   "curtidas": 38,
+   "comentarios": 2,
    "link": "https://youtu.be/dfdr7kdQoSo"
   },
   {
@@ -503,7 +517,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #Shorts",
    "quando": "2026-12-19T22:31:57Z",
-   "views": 263,
+   "views": 272,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/T9w0NAivgV8"
@@ -511,7 +525,7 @@
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 1098,
+   "views": 1099,
    "curtidas": 30,
    "comentarios": 1,
    "link": "https://youtu.be/qQoutGpxbHQ"
@@ -543,7 +557,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 845,
+   "views": 847,
    "curtidas": 28,
    "comentarios": 2,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -559,7 +573,7 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 554,
+   "views": 556,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -567,7 +581,7 @@
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
    "quando": "2026-12-19T00:34:51Z",
-   "views": 27,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3Ci_VMgYYhE"
@@ -691,17 +705,16 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/AXPXC644q5I"
-  },
-  {
-   "titulo": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #Shorts",
-   "quando": "2026-12-13T08:57:17Z",
-   "views": 207,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/98MYG1s1xGo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Esperança Nova, uma das menores cidades do Paraná! #paranaensenomapa #parana #esperancanova",
+   "quando": "2026-12-22T17:03:14+0000",
+   "views": 12,
+   "segundos": 119,
+   "link": "https://www.facebook.com/reel/1537160564991345/"
+  },
   {
    "titulo": "Já imaginou tropa de porcos na estrada? #paranaensenomapa #parana #santamariadooeste",
    "quando": "2026-12-21T02:51:42+0000",
@@ -974,13 +987,6 @@
    "views": 0,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/941916605673689/"
-  },
-  {
-   "titulo": "Morretes: cerca de 30% da cachaça do estado e barreado de 8 horas #ParanaenseNoMapa #Morretes",
-   "quando": "2026-12-13T02:20:36+0000",
-   "views": 2,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/4799698566982441/"
   }
  ],
  "pagina": {
@@ -991,6 +997,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 238,
-  "media_count": 154
+  "media_count": 155
  }
 }

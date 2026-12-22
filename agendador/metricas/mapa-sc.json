@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-22T16:32:31+00:00",
+ "conferido": "2026-12-22T18:56:12+00:00",
  "reels": [
+  {
+   "id": "17952985212072373",
+   "quando": "2026-12-22T18:12:48+0000",
+   "legenda": "Ipumirim: o pequeno vale que já se chamou Harmonia! #catarinensenomapa #santacatarina #ipumirim",
+   "link": "https://www.instagram.com/reel/DhQqqzTvOuO/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18136076917702130",
    "quando": "2026-12-22T16:00:27+0000",
    "legenda": "Brusque nasceu de colonos e virou o berço da fiação! #catarinensenomapa #santacatarina #brusque",
    "link": "https://www.instagram.com/reel/DhQbhWLx-c3/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18078045638609470",
@@ -17,7 +26,7 @@
    "legenda": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
    "link": "https://www.instagram.com/reel/DhOJQEqKpYX/",
    "tipo": "REELS",
-   "curtidas": 101,
+   "curtidas": 113,
    "comentarios": 45,
    "comentarios_top": [
     "Corupá",
@@ -408,30 +417,29 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17893049799666341",
-   "quando": "2026-12-17T17:44:09+0000",
-   "legenda": "Como o frango do Oeste catarinense chega ao mundo? #CatarinenseNoMapa #Frango #Chapecó",
-   "link": "https://www.instagram.com/reel/DhDve-ivUoN/",
-   "tipo": "REELS",
-   "curtidas": 22,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #Shorts",
-   "quando": "2026-12-22T15:57:27Z",
+   "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #Shorts",
+   "quando": "2026-12-22T18:09:10Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/zybkqD9_kz4"
+  },
+  {
+   "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #Shorts",
+   "quando": "2026-12-22T15:57:27Z",
+   "views": 19,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/cShT3GuVgVI"
   },
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 95,
+   "views": 105,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -439,7 +447,7 @@
   {
    "titulo": "Trombudo Central, terra da ardósia #Shorts",
    "quando": "2026-12-21T04:14:52Z",
-   "views": 71,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/8Ibg_8McQyg"
@@ -479,7 +487,7 @@
   {
    "titulo": "Água quente saindo da terra? #Shorts",
    "quando": "2026-12-20T15:14:34Z",
-   "views": 70,
+   "views": 71,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/VsYuWIkiGQE"
@@ -567,7 +575,7 @@
   {
    "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
    "quando": "2026-12-19T13:05:57Z",
-   "views": 121,
+   "views": 120,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/xSW1s4-OV0Q"
@@ -687,7 +695,7 @@
   {
    "titulo": "Leoberto Leal (SC): 71% da lavoura vem de uma só planta #Shorts",
    "quando": "2026-12-17T20:21:15Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 3,
    "link": "https://youtu.be/dWrVyr_HKO8"
@@ -731,28 +739,27 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/AHhI13NbjHo"
-  },
-  {
-   "titulo": "São Joaquim (SC): a cidade onde a maçã rende mais de R$ 1 bilhão #Shorts",
-   "quando": "2026-12-17T17:36:56Z",
-   "views": 41,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/E58-1xIJGnQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #catarinensenomapa #santacatarina #ipumirim",
+   "quando": "2026-12-22T18:12:54+0000",
+   "views": 1,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/2193223901320477/"
+  },
+  {
    "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #catarinensenomapa #santacatarina #brusque",
    "quando": "2026-12-22T16:00:17+0000",
-   "views": 1,
+   "views": 10,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2715991768856121/"
   },
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
    "quando": "2026-12-21T18:42:30+0000",
-   "views": 12,
+   "views": 15,
    "segundos": 148,
    "link": "https://www.facebook.com/reel/1833517401039642/"
   },
@@ -1014,13 +1021,6 @@
    "views": 0,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2908702106197033/"
-  },
-  {
-   "titulo": "São Joaquim (SC): a cidade onde a maçã rende mais de R$ 1 bilhão #CatarinenseNoMapa #SaoJoaquim #SantaCatarina",
-   "quando": "2026-12-17T17:39:26+0000",
-   "views": 5,
-   "segundos": 97,
-   "link": "https://www.facebook.com/reel/1547252970651893/"
   }
  ],
  "pagina": {
@@ -1030,7 +1030,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13616,
-  "media_count": 234
+  "followers_count": 13617,
+  "media_count": 235
  }
 }

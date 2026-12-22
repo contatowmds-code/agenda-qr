@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-22T16:32:31+00:00",
+ "conferido": "2026-12-22T18:56:12+00:00",
  "reels": [
+  {
+   "id": "17954642247364206",
+   "quando": "2026-12-22T16:55:05+0000",
+   "legenda": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
+   "link": "https://www.instagram.com/reel/DhQhxmphvP5/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18243057814321302",
    "quando": "2026-12-22T16:13:46+0000",
    "legenda": "Já imaginou um vale de parreirais? É Bento Gonçalves! #gauchonomapa #riograndedosul #bentogoncalves",
    "link": "https://www.instagram.com/reel/DhQdC8BAGLX/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 5,
+   "comentarios_top": [
+    "Por favor",
+    "Vacaria",
+    "Vacaria",
+    "Vacatia",
+    "Vacaria"
+   ],
+   "comentarios_lidos": 5,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18096715247226086",
@@ -50,7 +68,7 @@
    "legenda": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhK6ZpbBd20/",
    "tipo": "REELS",
-   "curtidas": 44,
+   "curtidas": 45,
    "comentarios": 1,
    "comentarios_top": [
     "Faz  FREDERICO WESTPHALEN"
@@ -111,8 +129,8 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 723,
-   "comentarios": 43,
+   "curtidas": 730,
+   "comentarios": 47,
    "comentarios_top": [
     "Essa é minha uruguaiana RGS",
     "Panpa Gaúcho Frontera Argentina Itaqui RS 🌾🌾🍚 uruguaiana RS 🌾🌾🍚 Terra Arroz 🌾🍚",
@@ -123,8 +141,8 @@
     "Minha terra Natal,Uruguaiana!!👏👏👏👏❤️",
     "O maior porto seco e uma cidade totalmente negligenciada por seus políticos 🙄🙄muito triste."
    ],
-   "comentarios_lidos": 37,
-   "mapa_nos_comentarios": 7
+   "comentarios_lidos": 39,
+   "mapa_nos_comentarios": 9
   },
   {
    "id": "18104250632425572",
@@ -424,35 +442,29 @@
    "tipo": "REELS",
    "curtidas": 18,
    "comentarios": 0
-  },
-  {
-   "id": "18119981948134783",
-   "quando": "2026-12-17T15:30:27+0000",
-   "legenda": "Por que a hortênsia fica azul ou rosa? #GauchoNoMapa #Hortênsia #Gramado",
-   "link": "https://www.instagram.com/reel/DhDgMRIBfyI/",
-   "tipo": "REELS",
-   "curtidas": 38,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Errado, tem também roxa, branca, amarela"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #Shorts",
+   "quando": "2026-12-22T16:52:01Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/z7Em4VRp0Fo"
+  },
+  {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #Shorts",
    "quando": "2026-12-22T16:10:39Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 28,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/gFm9kPaWqCg"
   },
   {
    "titulo": "Já imaginou ficar 2 anos isolado? Barão do Triunfo #Shorts",
    "quando": "2026-12-21T04:20:26Z",
-   "views": 262,
+   "views": 264,
    "curtidas": 8,
    "comentarios": 8,
    "link": "https://youtu.be/wPJdB3BjPKw"
@@ -484,7 +496,7 @@
   {
    "titulo": "Venâncio Aires: a cidade da maior mateada do mundo! #Shorts",
    "quando": "2026-12-20T12:09:28Z",
-   "views": 389,
+   "views": 392,
    "curtidas": 12,
    "comentarios": 4,
    "link": "https://youtu.be/HcfEC-okgbk"
@@ -492,7 +504,7 @@
   {
    "titulo": "Uruguaiana: a ponte por onde passam 600 caminhões por dia #Shorts",
    "quando": "2026-12-20T10:19:59Z",
-   "views": 140,
+   "views": 139,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/zCcG2jcukQA"
@@ -500,7 +512,7 @@
   {
    "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #Shorts",
    "quando": "2026-12-20T10:00:37Z",
-   "views": 768,
+   "views": 769,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/yIi25HfpDO8"
@@ -516,7 +528,7 @@
   {
    "titulo": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #Shorts",
    "quando": "2026-12-20T07:05:18Z",
-   "views": 1196,
+   "views": 1198,
    "curtidas": 40,
    "comentarios": 5,
    "link": "https://youtu.be/m1BQE-iBBk4"
@@ -540,7 +552,7 @@
   {
    "titulo": "Novo Hamburgo: o bairro de casarões enxaimel de 1800 #Shorts",
    "quando": "2026-12-20T02:14:35Z",
-   "views": 225,
+   "views": 226,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Jl-mFj0kyHU"
@@ -652,7 +664,7 @@
   {
    "titulo": "Mata RS: a cidade onde a floresta virou pedra #Shorts",
    "quando": "2026-12-19T01:16:42Z",
-   "views": 110,
+   "views": 111,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/-gdUbfFeIH0"
@@ -752,21 +764,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/izHXbHvieDg"
-  },
-  {
-   "titulo": "Por que a hortênsia fica azul ou rosa? #Shorts",
-   "quando": "2026-12-17T15:27:58Z",
-   "views": 597,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/xGiKk6e1dNM"
   }
  ],
  "facebook": [
   {
+   "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
+   "quando": "2026-12-22T16:54:56+0000",
+   "views": 14,
+   "segundos": 136,
+   "link": "https://www.facebook.com/reel/1191535686593400/"
+  },
+  {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #gauchonomapa #riograndedosul #bentogoncalves",
    "quando": "2026-12-22T16:13:41+0000",
-   "views": 1,
+   "views": 40,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1749384573569522/"
   },
@@ -948,7 +959,7 @@
   {
    "titulo": "Mata RS: a cidade onde a floresta virou pedra #GauchoNoMapa #Mata #RioGrandeDoSul",
    "quando": "2026-12-19T01:18:58+0000",
-   "views": 220,
+   "views": 221,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1064393693348601/"
   },
@@ -1035,13 +1046,6 @@
    "views": 197,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1233239669367859/"
-  },
-  {
-   "titulo": "Por que a hortênsia fica azul ou rosa? #GauchoNoMapa #Hortênsia #Gramado",
-   "quando": "2026-12-17T15:30:33+0000",
-   "views": 198,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1031111090067735/"
   }
  ],
  "pagina": {
@@ -1051,7 +1055,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2447,
-  "media_count": 221
+  "followers_count": 2453,
+  "media_count": 222
  }
 }

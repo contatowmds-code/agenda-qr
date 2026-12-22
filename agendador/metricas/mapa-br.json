@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-22T16:32:31+00:00",
+ "conferido": "2026-12-22T18:56:12+00:00",
  "reels": [
+  {
+   "id": "18112404263566842",
+   "quando": "2026-12-22T18:49:01+0000",
+   "legenda": "Santa Isabel do Rio Negro: o teto do Brasil #brasilnomapa #brasil #santaisabeldorionegro",
+   "link": "https://www.instagram.com/reel/DhQu2TKy9ZB/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18001825947116516",
    "quando": "2026-12-22T16:04:57+0000",
    "legenda": "Santana do Mundaú (AL): a terra da laranja-lima! #brasilnomapa #brasil #santanadomundau",
    "link": "https://www.instagram.com/reel/DhQcEH2BqKG/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18353126122255994",
@@ -26,7 +35,7 @@
    "legenda": "Cidade pequena, história gigante! #brasilnomapa #brasil #amparodosaofrancisco",
    "link": "https://www.instagram.com/reel/DhQYVprpSah/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -357,18 +366,17 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "18114446624238324",
-   "quando": "2026-12-12T21:03:24+0000",
-   "legenda": "Como o petróleo do pré-sal chega ao seu carro? #BrasilNoMapa #PréSal",
-   "link": "https://www.instagram.com/reel/Dg3OUxRhe1e/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Santa Isabel do Rio Negro: o teto do Brasil #Shorts",
+   "quando": "2026-12-22T18:47:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/hnD0mPB6HY4"
+  },
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
    "quando": "2026-12-22T16:03:08Z",
@@ -680,14 +688,6 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FmCFe9hO3SE"
-  },
-  {
-   "titulo": "Rios voadores: o rio que corre no céu do Brasil #Shorts",
-   "quando": "2026-12-13T08:41:16Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/hv5Aahml5rk"
   }
  ],
  "facebook": [
@@ -722,7 +722,7 @@
   {
    "titulo": "Acari (RN): o açude que vira cachoeira no sertão #BrasilNoMapa #Brasil #Acari",
    "quando": "2026-12-21T03:20:59+0000",
-   "views": 216,
+   "views": 217,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1169394409015632/"
   },
@@ -757,7 +757,7 @@
   {
    "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #BrasilNoMapa #Turismo #Maranhão",
    "quando": "2026-12-20T09:21:42+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2610019679484714/"
   },
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 128
+  "media_count": 129
  }
 }

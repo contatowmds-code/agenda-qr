@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-22T16:32:31+00:00",
+ "conferido": "2026-12-22T18:56:12+00:00",
  "reels": [
+  {
+   "id": "18106522700531548",
+   "quando": "2026-12-22T17:22:47+0000",
+   "legenda": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #matogrossonomapa #matogrosso #caceres",
+   "link": "https://www.instagram.com/reel/DhQk-6ICOCQ/",
+   "tipo": "REELS",
+   "curtidas": 35,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Eu sou de Cáceres 😍❤️🙌"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18139190053776643",
    "quando": "2026-12-22T15:42:25+0000",
    "legenda": "Pequena na população, gigante na colheita! #matogrossonomapa #matogrosso #santoantoniodoleste",
    "link": "https://www.instagram.com/reel/DhQZfkCNEBH/",
    "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "18211549066384390",
@@ -17,8 +31,13 @@
    "legenda": "Dom Aquino, a terra da água mineral de MT! #matogrossonomapa #matogrosso #domaquino",
    "link": "https://www.instagram.com/reel/DhQXPyEhl92/",
    "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
+   "curtidas": 8,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Cadê Cotriguaçu????"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18007069443014938",
@@ -197,7 +216,7 @@
    "legenda": "Alta Floresta: o avião DC-3 que virou ponto turístico #MatoGrossoNoMapa #Turismo #Amazonia",
    "link": "https://www.instagram.com/reel/DhJfIydOeHU/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 10,
    "comentarios": 3,
    "comentarios_top": [
     "Araputanga-MT pfvr",
@@ -333,7 +352,7 @@
    "legenda": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #MatoGrossoNoMapa #Pantanal #Turismo",
    "link": "https://www.instagram.com/reel/DhF2VdShT1X/",
    "tipo": "REELS",
-   "curtidas": 31,
+   "curtidas": 32,
    "comentarios": 2,
    "comentarios_top": [
     "Lindo",
@@ -473,22 +492,21 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "18010508666795017",
-   "quando": "2026-12-13T04:15:42+0000",
-   "legenda": "Como a Bom Futuro funciona? Da semente à energia #MatoGrossoNoMapa #BomFuturo #Algodão",
-   "link": "https://www.instagram.com/reel/Dg3_ym7h8Yt/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #Shorts",
+   "quando": "2026-12-22T17:19:58Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/MQZelL8_htU"
+  },
+  {
    "titulo": "Pequena na população, gigante na colheita! #Shorts",
    "quando": "2026-12-22T15:39:36Z",
-   "views": 1,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/di2O1VP47G0"
@@ -496,7 +514,7 @@
   {
    "titulo": "Dom Aquino, a terra da água mineral de MT! #Shorts",
    "quando": "2026-12-22T15:20:04Z",
-   "views": 1,
+   "views": 0,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ibuK7mEPbLM"
@@ -504,23 +522,23 @@
   {
    "titulo": "Já imaginou? Nasceu como acampamento de guerra #Shorts",
    "quando": "2026-12-21T04:36:36Z",
-   "views": 153,
-   "curtidas": 9,
+   "views": 185,
+   "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/T1a7kGWrRrk"
   },
   {
    "titulo": "Já imaginou? Colíder tem nome de empresa! #Shorts",
    "quando": "2026-12-21T03:58:59Z",
-   "views": 281,
+   "views": 286,
    "curtidas": 8,
-   "comentarios": 3,
+   "comentarios": 5,
    "link": "https://youtu.be/ODvAbljfkQ8"
   },
   {
    "titulo": "Indiavaí já se chamou Água Suja! #Shorts",
    "quando": "2026-12-20T20:40:49Z",
-   "views": 127,
+   "views": 130,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wp0BUnBEgb4"
@@ -528,7 +546,7 @@
   {
    "titulo": "Alto Taquari, a cidade mais ao sul de Mato Grosso #Shorts",
    "quando": "2026-12-20T18:40:52Z",
-   "views": 186,
+   "views": 192,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/PfkvIHNxgtQ"
@@ -536,7 +554,7 @@
   {
    "titulo": "Lucas do Rio Verde: o parque com lago no coração da cidade #Shorts",
    "quando": "2026-12-20T12:41:08Z",
-   "views": 642,
+   "views": 653,
    "curtidas": 19,
    "comentarios": 4,
    "link": "https://youtu.be/P37x-Sg3oRo"
@@ -544,7 +562,7 @@
   {
    "titulo": "Piscinas de água quente em Mato Grosso? Leverger tem! #Shorts",
    "quando": "2026-12-20T11:51:30Z",
-   "views": 501,
+   "views": 504,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/ttZWMr_XecM"
@@ -560,7 +578,7 @@
   {
    "titulo": "Sinop nasceu planejada, com 20 quadras no 1º dia! #Shorts",
    "quando": "2026-12-20T09:37:50Z",
-   "views": 239,
+   "views": 240,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/r5EYvjwyiLw"
@@ -568,7 +586,7 @@
   {
    "titulo": "Campo Verde: o cânion escondido no cerrado de Mato Grosso #Shorts",
    "quando": "2026-12-20T09:03:36Z",
-   "views": 17,
+   "views": 20,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/qJNYmtDtGhw"
@@ -576,7 +594,7 @@
   {
    "titulo": "Tangará da Serra: a cidade com nome de pássaro #Shorts",
    "quando": "2026-12-20T06:47:37Z",
-   "views": 803,
+   "views": 807,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/jaWUkILGLMA"
@@ -592,7 +610,7 @@
   {
    "titulo": "Sorriso: a cidade que mais produz soja do mundo #Shorts",
    "quando": "2026-12-20T01:48:12Z",
-   "views": 215,
+   "views": 216,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/8GTFsCgYifM"
@@ -608,7 +626,7 @@
   {
    "titulo": "Colniza é maior que Sergipe? O gigante de Mato Grosso #Shorts",
    "quando": "2026-12-19T23:05:08Z",
-   "views": 221,
+   "views": 222,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/8FwuNyhiv7Q"
@@ -616,7 +634,7 @@
   {
    "titulo": "Cáceres: o maior festival de pesca do mundo no rio Paraguai #Shorts",
    "quando": "2026-12-19T09:05:41Z",
-   "views": 119,
+   "views": 120,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_9J9o82EEYM"
@@ -624,7 +642,7 @@
   {
    "titulo": "Chapada dos Guimarães: a cachoeira de 86 metros no cerrado #Shorts",
    "quando": "2026-12-19T07:10:03Z",
-   "views": 701,
+   "views": 702,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/SibsXEF0ERg"
@@ -632,7 +650,7 @@
   {
    "titulo": "Cuiabá: a ponte de cabos de aço no centro da América do Sul #Shorts",
    "quando": "2026-12-19T04:53:06Z",
-   "views": 1020,
+   "views": 1022,
    "curtidas": 36,
    "comentarios": 2,
    "link": "https://youtu.be/TDdnXLGcPtQ"
@@ -640,7 +658,7 @@
   {
    "titulo": "O que ver em Cuiabá? 5 lugares da capital que valem a visita #Shorts",
    "quando": "2026-12-19T02:26:31Z",
-   "views": 986,
+   "views": 988,
    "curtidas": 33,
    "comentarios": 8,
    "link": "https://youtu.be/6CXNfzWwsTg"
@@ -648,7 +666,7 @@
   {
    "titulo": "A castanheira que fez a estrada dar a volta! #Shorts",
    "quando": "2026-12-18T23:48:25Z",
-   "views": 620,
+   "views": 626,
    "curtidas": 9,
    "comentarios": 5,
    "link": "https://youtu.be/W6RRJqaoQ2I"
@@ -656,7 +674,7 @@
   {
    "titulo": "5 bastidores da Fiagril, da lavoura ao armazém #Shorts",
    "quando": "2026-12-18T22:12:21Z",
-   "views": 50,
+   "views": 51,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/JD9GBnoObko"
@@ -696,7 +714,7 @@
   {
    "titulo": "Nobres: a piscina natural de 6 metros que parece um aquário #Shorts",
    "quando": "2026-12-18T13:06:38Z",
-   "views": 439,
+   "views": 440,
    "curtidas": 13,
    "comentarios": 5,
    "link": "https://youtu.be/6PNX0D2HSjw"
@@ -720,7 +738,7 @@
   {
    "titulo": "Como a Transpantaneira atravessa o Pantanal alagado? #Shorts",
    "quando": "2026-12-17T18:54:53Z",
-   "views": 108,
+   "views": 109,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TDqK-Pr9kdg"
@@ -728,7 +746,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #Shorts",
    "quando": "2026-12-17T18:36:12Z",
-   "views": 141,
+   "views": 143,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/JVXelBfYxoQ"
@@ -736,7 +754,7 @@
   {
    "titulo": "Como Mato Grosso colhe soja e milho no mesmo ano? #Shorts",
    "quando": "2026-12-17T15:45:14Z",
-   "views": 844,
+   "views": 845,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/7veVgRL9ReY"
@@ -744,7 +762,7 @@
   {
    "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #Shorts",
    "quando": "2026-12-17T13:42:04Z",
-   "views": 1081,
+   "views": 1082,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/RtPoo7hmJC4"
@@ -776,7 +794,7 @@
   {
    "titulo": "5 passos do algodão da Bom Futuro, da semente ao caroço #Shorts",
    "quando": "2026-12-13T11:22:45Z",
-   "views": 1112,
+   "views": 1114,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/INUHw1jPaC0"
@@ -792,53 +810,52 @@
   {
    "titulo": "Como a Bom Futuro funciona? Da semente à energia #Shorts",
    "quando": "2026-12-13T08:58:38Z",
-   "views": 1225,
+   "views": 1226,
    "curtidas": 46,
    "comentarios": 0,
    "link": "https://youtu.be/-9Y3qYV1HSs"
-  },
-  {
-   "titulo": "5 lugares para conhecer em Diamantino, no coração de Mato Grosso #Shorts",
-   "quando": "2026-12-13T08:54:01Z",
-   "views": 1073,
-   "curtidas": 15,
-   "comentarios": 1,
-   "link": "https://youtu.be/sl-ZyEdedXI"
   }
  ],
  "facebook": [
   {
+   "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #matogrossonomapa #matogrosso #caceres",
+   "quando": "2026-12-22T17:22:55+0000",
+   "views": 9,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/1565222678779240/"
+  },
+  {
    "titulo": "Pequena na população, gigante na colheita! #matogrossonomapa #matogrosso #santoantoniodoleste",
    "quando": "2026-12-22T15:42:32+0000",
-   "views": 14,
+   "views": 36,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1008922565247379/"
   },
   {
    "titulo": "Dom Aquino, a terra da água mineral de MT! #matogrossonomapa #matogrosso #domaquino",
    "quando": "2026-12-22T15:22:56+0000",
-   "views": 15,
+   "views": 24,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1511904751065675/"
   },
   {
    "titulo": "Já imaginou? Nasceu como acampamento de guerra #matogrossonomapa #matogrosso #varzeagrande",
    "quando": "2026-12-21T04:39:03+0000",
-   "views": 42,
+   "views": 43,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/1159091680339489/"
   },
   {
    "titulo": "Já imaginou? Colíder tem nome de empresa! #matogrossonomapa #matogrosso #colider",
    "quando": "2026-12-21T04:01:45+0000",
-   "views": 126,
+   "views": 129,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2318827762022644/"
   },
   {
    "titulo": "Indiavaí já se chamou Água Suja! #matogrossonomapa #matogrosso #indiavai",
    "quando": "2026-12-20T20:43:20+0000",
-   "views": 116,
+   "views": 117,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1650876113472991/"
   },
@@ -852,7 +869,7 @@
   {
    "titulo": "Lucas do Rio Verde: o parque com lago no coração da cidade #MatoGrossoNoMapa #Turismo #MT",
    "quando": "2026-12-20T12:43:46+0000",
-   "views": 470,
+   "views": 471,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/2005682763738422/"
   },
@@ -866,28 +883,28 @@
   {
    "titulo": "Confresa: nome de dois rios, virou nome de empresa! #matogrossonomapa #matogrosso #confresa",
    "quando": "2026-12-20T11:27:43+0000",
-   "views": 600,
+   "views": 606,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1807655076994877/"
   },
   {
    "titulo": "Sinop nasceu planejada, com 20 quadras no 1º dia! #MatoGrossoNoMapa #Sinop #MatoGrosso",
    "quando": "2026-12-20T09:40:19+0000",
-   "views": 314,
+   "views": 316,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1913437073828783/"
   },
   {
    "titulo": "Campo Verde: o cânion escondido no cerrado de Mato Grosso #MatoGrossoNoMapa #Turismo #Cerrado",
    "quando": "2026-12-20T09:05:44+0000",
-   "views": 319,
+   "views": 321,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1236024562109807/"
   },
   {
    "titulo": "Tangará da Serra: a cidade com nome de pássaro #MatoGrossoNoMapa #Turismo #Cerrado",
    "quando": "2026-12-20T06:49:45+0000",
-   "views": 428,
+   "views": 429,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1375705001248114/"
   },
@@ -957,7 +974,7 @@
   {
    "titulo": "5 bastidores da Fiagril, da lavoura ao armazém #MatoGrossoNoMapa #Fiagril #Soja",
    "quando": "2026-12-18T22:10:00+0000",
-   "views": 242,
+   "views": 243,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/3526169307763050/"
   },
@@ -1079,13 +1096,6 @@
    "views": 35,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1138365095703256/"
-  },
-  {
-   "titulo": "Como a Bom Futuro funciona? Da semente à energia #MatoGrossoNoMapa #BomFuturo #Algodão",
-   "quando": "2026-12-13T04:15:48+0000",
-   "views": 20,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1196538546230990/"
   }
  ],
  "pagina": {
@@ -1095,7 +1105,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3467,
-  "media_count": 143
+  "followers_count": 3475,
+  "media_count": 144
  }
 }
