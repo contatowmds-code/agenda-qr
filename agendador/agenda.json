@@ -1421,6 +1421,9 @@
   "drive_id": "1w1dtZcmlmEBGdL9hl4Sa9LpUrCQWV1AN",
   "tamanho": 170949240,
   "ia": true,
-  "sha256": "5c90c3fb87b32b7f7b98806e9984aea80fc96c1a0e8e638379a09bad5d443c96"
+  "sha256": "5c90c3fb87b32b7f7b98806e9984aea80fc96c1a0e8e638379a09bad5d443c96",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3123601.mp4",
+  "gh_asset": 923906490,
+  "drive_apagado": true
  }
 ]
