@@ -75,6 +75,13 @@ if cmd == "reservar":
             sg_ = contas[c_]["sigla"] if len(str(contas[c_].get("sigla", ""))) == 2 and c_ not in ("mapa-norte", "mapa-br") else d_["microrregiao"]["mesorregiao"]["UF"]["sigla"]
             linha = f"{sg_} | 000 | {linha} | {d_['nome']}"
         except Exception as e_: print("RECUSADO: reserve com a linha inteira, no formato SIGLA | EP | CÓDIGO IBGE | Nome da cidade (só o código não vale):", str(e_)[:80]); sys.exit(5)
+    # CIDADE CERTA E SEM REPETIR (22/12/2026): reserva sem código não trava nada (saía "BR | EM PRODUÇÃO") e a mesma cidade não volta em menos de 5 dias no mesmo perfil
+    _cd = re.search(r"\d{7}", linha)
+    if not _cd: print("RECUSADO: reserve com a linha inteira, no formato SIGLA | EP | CÓDIGO IBGE | Nome da cidade"); sys.exit(5)
+    _lim = (dt.datetime.now(ZoneInfo("America/Sao_Paulo")) - dt.timedelta(days=5)).strftime("%Y-%m-%d")
+    for x in ler("agenda.json") + ler("publicados.json"):
+        if x.get("conta") == c_ and not x.get("limpeza") and "-" + _cd.group(0) in str(x.get("arquivo", "")) and str(x.get("quando") or x.get("arquivado_em") or "")[:10] >= _lim:
+            print("JÁ RESERVADA: " + _cd.group(0) + " teve vídeo neste perfil há menos de 5 dias; pegue a próxima da fila"); sys.exit(4)
     # PASSO IGUAL (28/11/2026, pedido do dono: "preciso que todos postem a mesma quantidade de vídeos"). Conta os vídeos de HOJE de cada perfil ativo
     # (publicados + na fila). O dono NÃO quer segurar quem está na frente nem encurtar vídeo (28/11, 14:32): quer TODOS no ritmo do SC.
     # Então aqui só se mostra o placar e, para quem está 2 ou mais atrás, manda trabalhar em esteira de 2 cidades (references/RITMO_SC.md), sem mexer em formato nem qualidade.
@@ -135,7 +142,7 @@ if cmd == "reservar":
         git("add", "agendador/feitas"); git("-c", "user.name=agendador", "-c", "user.email=agendador@users.noreply.github.com", "commit", "-q", "-m", f"reserva {linha[:60]}")
         if git("push", "-q", "origin", "HEAD:main").returncode == 0:
             # tudo numa linha só, e no stdout: as sessões costumam ler só a última linha da resposta (28/11/2026: o quadro VIGIAS no stderr foi ignorado)
-            print("RESERVADA: " + linha + "  ||  Trabalhe em ESTEIRA de 2 cidades (references/RITMO_SC.md)."
+            print("RESERVADA: " + linha + "  ||  Faça só este vídeo nesta execução."
                   f"  ||  REGRAS DE DEZEMBRO (dono, duração atualizada em 10/12/2026): vídeo de 1 min 03 s a 2 min 40 s, nunca mais; FORMATO 3D REALISTA em references/FORMATO_3D_REALISTA.md; 1º bloco do markup = \"doce\" (uns 3 s de 3D antes do sorteio, UMA frase com o fato absurdo, sem dizer a cidade) e só depois o gancho do mapa; distância só POR ESTRADA; sotaque do perfil; marcações de emoção na voz; igreja sem cruz; cenário 3D nunca repetido; título com SEO (Cidade (UF): fato com número + 3 hashtags). Leia references/REGRAS_DEZ.md || MOTOR ATUAL OBRIGATÓRIO (o dono viu vídeo saindo com o GANCHO ANTIGO em 29/11): monte ESTA cidade em pasta NOVA, do zero: git -C ~/mapa-motores pull && bash ~/mapa-motores/{c_}/diorama/setup.sh ~/mapa/<cod>. "
                   "PROIBIDO copiar a pasta, o web/scenes.js, o web/app.js ou o markup.py de um vídeo anterior (é isso que traz o gancho velho). ABERTURA VIGENTE (dono, 21/12/2026): capa só no quadro 0, 3D até ~3 s (bloco doce, sem dizer a cidade), sorteio de 3 a 5 s e, em ~5 s, 'E hoje tu vai conhecer: <Cidade>!' (sem 'mais um episódio'); "
                   "depois o 3D da cidade; CTA do MAPA no MEIO do vídeo sobre a cidade 3D (references/FORMATO_V4.md). Quem usa o pacote nomapa (branch nomapa-plugin) segue o SKILL.md dele, que vale mais que este texto. "
@@ -202,7 +209,7 @@ for tent in range(6):
         x.update(drive_id=drive_id, tamanho=tam, sha256=sha256, legenda=legenda, quando=horario(conta).isoformat(timespec="seconds")); x.pop("erros", None)
         (AQUI / "agenda.json").write_text(json.dumps(ag, ensure_ascii=False, indent=1), encoding="utf-8")
         git("add", "agendador/agenda.json"); git("-c", "user.name=agendador", "-c", "user.email=agendador@users.noreply.github.com", "commit", "-q", "-m", f"mapa: arquivo novo para {conta} {cod} (o antigo estava preso no Drive)")
-        if git("push", "-q", "origin", "HEAD:main").returncode == 0: print("NA FILA (enviado; assumiu o lugar do arquivo antigo que estava preso); o robô publica em: " + ", ".join(x.get("plataformas", redes)) + "  ||  PRÓXIMO PASSO OBRIGATÓRIO (regra do dono, ritmo do SC): NÃO encerre a resposta e NÃO espere a postagem. Se a outra cidade da esteira já está em produção, volte para ela AGORA; e reserve já mais uma (postar.py feitas, fila.py proxima, postar.py reservar) para ter SEMPRE 2 cidades andando: voz e render no fundo com nohup e log, e enquanto rodam, pesquisa e roteiro da seguinte. Nunca 2 renders juntos. Longo e curto alternando, 1080x1920, mesma qualidade."); sys.exit(0)
+        if git("push", "-q", "origin", "HEAD:main").returncode == 0: print("NA FILA (enviado; assumiu o lugar do arquivo antigo que estava preso); o robô publica em: " + ", ".join(x.get("plataformas", redes)) + "  ||  AGORA: rode o conferir e encerre a resposta. Um vídeo por execução; não reserve outra cidade."); sys.exit(0)
         time.sleep(3); atualizar(); continue
     recus = [x for x in ag if x.get("arquivo") == arq and x.get("conta") == conta and sha256 and "RECUSADO 1080" in json.dumps(x.get("erros") or {}, ensure_ascii=False)]
     if recus and not p:
@@ -229,6 +236,6 @@ for tent in range(6):
     (AQUI / "agenda.json").write_text(json.dumps(ag, ensure_ascii=False, indent=1), encoding="utf-8")
     git("add", "agendador/agenda.json"); git("-c", "user.name=agendador", "-c", "user.email=agendador@users.noreply.github.com", "commit", "-q", "-m", f"mapa: publicar agora {conta} {cod}")
     if git("push", "-q", "origin", "HEAD:main").returncode == 0:
-        print("NA FILA (enviado; o robô publica assim que baixar, sem esperar horário) em: " + ", ".join(redes) + "  ||  PRÓXIMO PASSO OBRIGATÓRIO (regra do dono, ritmo do SC): NÃO encerre a resposta e NÃO espere a postagem. Se a outra cidade da esteira já está em produção, volte para ela AGORA; e reserve já mais uma (postar.py feitas, fila.py proxima, postar.py reservar) para ter SEMPRE 2 cidades andando: voz e render no fundo com nohup e log, e enquanto rodam, pesquisa e roteiro da seguinte. Nunca 2 renders juntos. Longo e curto alternando, 1080x1920, mesma qualidade."); sys.exit(0)
+        print("NA FILA (enviado; o robô publica assim que baixar, sem esperar horário) em: " + ", ".join(redes) + "  ||  AGORA: rode o conferir e encerre a resposta. Um vídeo por execução; não reserve outra cidade."); sys.exit(0)
     time.sleep(3); atualizar()
 sys.exit("não consegui gravar na agenda (push recusado)")
