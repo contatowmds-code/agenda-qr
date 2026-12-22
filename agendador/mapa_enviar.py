@@ -124,7 +124,7 @@ if cmd == "reservar":
                       f"O fila.py desta pasta está desatualizado. Faça: git -C ~/mapa-motores pull ; python3 ~/mapa-motores/mapa-{_p}/diorama/postar.py feitas {_u} > feitas.txt ; "
                       f"python3 ~/mapa-motores/mapa-{_p}/diorama/fila.py proxima {_u} 3 feitas.txt ; reserve a 1ª cidade dessa lista com o episódio e o código que aparecem nela (cidade repetida vem com código -vN) "
                       f"e crie o projeto com bash ~/mapa-motores/mapa-{_p}/diorama/setup.sh <pasta nova>, para o vídeo sair com o motor atual (regras novas). Vídeo que já está em produção termina normalmente.")
-                sys.exit(6)
+                print("(dono, 22/12/2026: a reserva com número antigo agora só avisa; seguindo)")   # antes: sys.exit(6)
     except SystemExit: raise
     except Exception: pass
     for tent in range(6):
