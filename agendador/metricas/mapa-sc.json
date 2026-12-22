@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-22T07:52:39+00:00",
+ "conferido": "2026-12-22T10:53:31+00:00",
  "reels": [
   {
    "id": "18078045638609470",
@@ -7,8 +7,8 @@
    "legenda": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
    "link": "https://www.instagram.com/reel/DhOJQEqKpYX/",
    "tipo": "REELS",
-   "curtidas": 32,
-   "comentarios": 18,
+   "curtidas": 54,
+   "comentarios": 35,
    "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Corupa",
@@ -20,7 +20,7 @@
     "Corupa",
     "Corupa"
    ],
-   "comentarios_lidos": 18,
+   "comentarios_lidos": 35,
    "mapa_nos_comentarios": 0
   },
   {
@@ -214,7 +214,7 @@
    "legenda": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #CatarinenseNoMapa #Turismo #SantaCatarina",
    "link": "https://www.instagram.com/reel/DhHeaQaPiqV/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -428,7 +428,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 71,
+   "views": 77,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -436,7 +436,7 @@
   {
    "titulo": "Trombudo Central, terra da ardósia #Shorts",
    "quando": "2026-12-21T04:14:52Z",
-   "views": 68,
+   "views": 69,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/8Ibg_8McQyg"
@@ -468,7 +468,7 @@
   {
    "titulo": "Biguaçu: os arcos de pedra tombados perto da capital #Shorts",
    "quando": "2026-12-20T16:08:06Z",
-   "views": 245,
+   "views": 247,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/PXS0ERV_eK8"
@@ -532,7 +532,7 @@
   {
    "titulo": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #Shorts",
    "quando": "2026-12-20T05:53:09Z",
-   "views": 369,
+   "views": 370,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/LMoJayatDBM"
@@ -540,7 +540,7 @@
   {
    "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #Shorts",
    "quando": "2026-12-20T04:20:59Z",
-   "views": 110,
+   "views": 111,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/sPSyKzlqHNc"
@@ -750,42 +750,42 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
    "quando": "2026-12-21T18:42:30+0000",
-   "views": 8,
+   "views": 10,
    "segundos": 148,
    "link": "https://www.facebook.com/reel/1833517401039642/"
   },
   {
    "titulo": "Trombudo Central, terra da ardósia #catarinensenomapa #santacatarina #trombudocentral",
    "quando": "2026-12-21T04:17:31+0000",
-   "views": 5,
+   "views": 7,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/2927908364251306/"
   },
   {
    "titulo": "Capinzal: a ponte pênsil de 1932 sobre o Rio do Peixe #CatarinenseNoMapa #Capinzal #SantaCatarina",
    "quando": "2026-12-20T22:07:17+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1116397331429887/"
   },
   {
    "titulo": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #catarinensenomapa #santacatarina #xanxere",
    "quando": "2026-12-20T21:43:54+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/1657678158819943/"
   },
   {
    "titulo": "Praia Grande: a Capital dos Cânions #CatarinenseNoMapa #PraiaGrande #SantaCatarina",
    "quando": "2026-12-20T19:08:33+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1863693984888479/"
   },
   {
    "titulo": "Biguaçu: os arcos de pedra tombados perto da capital #CatarinenseNoMapa #Biguaçu #SantaCatarina",
    "quando": "2026-12-20T16:10:32+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/2426841051475743/"
   },
@@ -1030,12 +1030,12 @@
  ],
  "pagina": {
   "name": "Catarinense No Mapa",
-  "followers_count": 49,
-  "fan_count": 49
+  "followers_count": 50,
+  "fan_count": 50
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13614,
+  "followers_count": 13612,
   "media_count": 233
  }
 }
