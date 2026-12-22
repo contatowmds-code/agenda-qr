@@ -1396,7 +1396,10 @@
   "drive_id": "11yuIU8PSsz_1QYl3l53v4h5YKrkpZoB3",
   "tamanho": 154795781,
   "ia": true,
-  "sha256": "5fbfd6b17a1101172ac933842d7a4cf99fabfacf970755c24257b156b175ade8"
+  "sha256": "5fbfd6b17a1101172ac933842d7a4cf99fabfacf970755c24257b156b175ade8",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4128609.mp4",
+  "gh_asset": 923816605,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4217105-v2 A capital catarinense da bolacha artesana",
