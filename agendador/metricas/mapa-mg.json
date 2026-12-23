@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-23T14:32:55+00:00",
+ "conferido": "2026-12-23T17:03:52+00:00",
  "reels": [
+  {
+   "id": "17980650978170691",
+   "quando": "2026-12-23T16:49:52+0000",
+   "legenda": "Paracatu: a maior mina de ouro do Brasil #mineironomapa #minasgerais #paracatu",
+   "link": "https://www.instagram.com/reel/DhTGBTRRmqU/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18004803723051042",
+   "quando": "2026-12-23T15:28:48+0000",
+   "legenda": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #mineironomapa #minasgerais #presidentekubitschek",
+   "link": "https://www.instagram.com/reel/DhS8unztVqK/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18119848082067588",
    "quando": "2026-12-23T12:27:55+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhSoDLiB9L0/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18660955948058237",
@@ -149,7 +167,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 398,
+   "curtidas": 404,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -412,39 +430,37 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18102698918479907",
-   "quando": "2026-12-18T17:16:41+0000",
-   "legenda": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #MineiroNoMapa #Serro #Queijo",
-   "link": "https://www.instagram.com/reel/DhGRGXUop9P/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18215297803318750",
-   "quando": "2026-12-18T16:39:01+0000",
-   "legenda": "Fiat: 5 passos da chapa de aço até o carro novo #MineiroNoMapa #Fiat #Betim",
-   "link": "https://www.instagram.com/reel/DhGMygKQEoJ/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
-   "quando": "2026-12-23T12:24:40Z",
+   "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
+   "quando": "2026-12-23T16:47:33Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/ir9W7-Jrtd0"
+  },
+  {
+   "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
+   "quando": "2026-12-23T15:25:16Z",
+   "views": 15,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/6Mu3LpJ-6cA"
+  },
+  {
+   "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
+   "quando": "2026-12-23T12:24:40Z",
+   "views": 17,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
   },
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
    "quando": "2026-12-23T10:37:05Z",
-   "views": 0,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MLF5SvfGyP0"
@@ -452,7 +468,7 @@
   {
    "titulo": "Prados: a cidade mineira que vive de música desde 1977 #Shorts",
    "quando": "2026-12-23T09:17:20Z",
-   "views": 37,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0rWmvK43sJ0"
@@ -460,7 +476,7 @@
   {
    "titulo": "Paraopeba MG: quase meio milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:42:47Z",
-   "views": 61,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/uuu7vumXzqU"
@@ -468,8 +484,8 @@
   {
    "titulo": "Doresópolis: a sexta menor cidade de Minas #Shorts",
    "quando": "2026-12-23T01:17:42Z",
-   "views": 139,
-   "curtidas": 2,
+   "views": 149,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Ui4o1m6h3-Q"
   },
@@ -484,8 +500,8 @@
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
    "quando": "2026-12-22T21:00:29Z",
-   "views": 210,
-   "curtidas": 9,
+   "views": 219,
+   "curtidas": 10,
    "comentarios": 3,
    "link": "https://youtu.be/OTznNAoeIx4"
   },
@@ -500,7 +516,7 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 140,
+   "views": 150,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
@@ -508,7 +524,7 @@
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
-   "views": 371,
+   "views": 372,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
@@ -516,7 +532,7 @@
   {
    "titulo": "Pirapora: o vapor de 1913 que voltou a navegar #Shorts",
    "quando": "2026-12-20T22:12:57Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sPnKUIheZsM"
@@ -524,7 +540,7 @@
   {
    "titulo": "Cedro do Abaeté: a cidade com nome de árvore #Shorts",
    "quando": "2026-12-20T21:49:39Z",
-   "views": 20,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/58AH1p6LpzA"
@@ -540,7 +556,7 @@
   {
    "titulo": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #Shorts",
    "quando": "2026-12-20T18:30:20Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/l9c6xnDER2o"
@@ -548,8 +564,8 @@
   {
    "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #Shorts",
    "quando": "2026-12-20T16:48:30Z",
-   "views": 15,
-   "curtidas": 1,
+   "views": 16,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/WD_Q6qu49Nk"
   },
@@ -564,7 +580,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
    "quando": "2026-12-20T15:36:58Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/x9BtUK3x-t0"
@@ -572,7 +588,7 @@
   {
    "titulo": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #Shorts",
    "quando": "2026-12-20T14:56:16Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kncPQDnGJRE"
@@ -580,7 +596,7 @@
   {
    "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #Shorts",
    "quando": "2026-12-20T14:16:04Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8D89DYiWX6Q"
@@ -604,7 +620,7 @@
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #Shorts",
    "quando": "2026-12-20T10:07:40Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/G45zDLM-Jzw"
@@ -628,7 +644,7 @@
   {
    "titulo": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #Shorts",
    "quando": "2026-12-20T06:56:12Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_xGzIo6x1Bs"
@@ -636,7 +652,7 @@
   {
    "titulo": "Catas Altas: 5 mil moradores e o maior PIB por pessoa do Brasil #Shorts",
    "quando": "2026-12-20T04:38:16Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/HKAcAz_VUKg"
@@ -736,25 +752,23 @@
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/n48T4BHXpj8"
-  },
-  {
-   "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #Shorts",
-   "quando": "2026-12-18T17:19:01Z",
-   "views": 34,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/Lr937nTB-OU"
-  },
-  {
-   "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #Shorts",
-   "quando": "2026-12-18T16:41:26Z",
-   "views": 65,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/m05K16HJC6g"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Paracatu: a maior mina de ouro do Brasil #mineironomapa #minasgerais #paracatu",
+   "quando": "2026-12-23T16:49:58+0000",
+   "views": 0,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/1174443691857673/"
+  },
+  {
+   "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #mineironomapa #minasgerais #presidentekubitschek",
+   "quando": "2026-12-23T15:28:56+0000",
+   "views": 1,
+   "segundos": 122,
+   "link": "https://www.facebook.com/reel/1233735618981089/"
+  },
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #mineironomapa #minasgerais #saomigueldoanta",
    "quando": "2026-12-23T12:28:01+0000",
@@ -814,7 +828,7 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #mineironomapa #minasgerais #lassance",
    "quando": "2026-12-22T17:15:01+0000",
-   "views": 2,
+   "views": 5,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1695486482347489/"
   },
@@ -842,7 +856,7 @@
   {
    "titulo": "Cordisburgo: mito ou verdade? Gruta, Rosa e uma casa elefante #MineiroNoMapa #Cordisburgo #MinasGerais",
    "quando": "2026-12-20T19:20:43+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/1152573124258538/"
   },
@@ -863,7 +877,7 @@
   {
    "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #MineiroNoMapa #Contagem #MinasGerais",
    "quando": "2026-12-20T16:20:47+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 95,
    "link": "https://www.facebook.com/reel/1210087888366220/"
   },
@@ -954,7 +968,7 @@
   {
    "titulo": "Cataguases: a cidade mineira da arquitetura moderna #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-19T19:41:55+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1611379227427843/"
   },
@@ -1020,20 +1034,6 @@
    "views": 176,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2282556015622967/"
-  },
-  {
-   "titulo": "Serro: da Vila do Príncipe ao queijo que virou patrimônio #MineiroNoMapa #Serro #Queijo",
-   "quando": "2026-12-18T17:16:47+0000",
-   "views": 139,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/2271596587034307/"
-  },
-  {
-   "titulo": "Fiat: 5 passos da chapa de aço até o carro novo #MineiroNoMapa #Fiat #Betim",
-   "quando": "2026-12-18T16:39:09+0000",
-   "views": 99,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/2230298467888998/"
   }
  ],
  "pagina": {
@@ -1043,7 +1043,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3384,
-  "media_count": 164
+  "followers_count": 3389,
+  "media_count": 166
  }
 }

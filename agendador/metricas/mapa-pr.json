@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T14:32:55+00:00",
+ "conferido": "2026-12-23T17:03:52+00:00",
  "reels": [
+  {
+   "id": "18158552812548841",
+   "quando": "2026-12-23T16:58:52+0000",
+   "legenda": "Umuarama tem Torre Eiffel e frango no tijolo #paranaensenomapa #parana #umuarama",
+   "link": "https://www.instagram.com/reel/DhTHAZUqaKN/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18121206290158029",
    "quando": "2026-12-23T14:20:49+0000",
    "legenda": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #paranaensenomapa #parana #portoamazonas",
    "link": "https://www.instagram.com/reel/DhS06YXAU_s/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18029792774944763",
@@ -17,7 +26,7 @@
    "legenda": "Ventania, PR: só 9 mil moradores e maior que Curitiba #paranaensenomapa #parana #ventania",
    "link": "https://www.instagram.com/reel/DhSrdLfTVbW/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -98,7 +107,7 @@
    "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
-   "curtidas": 77,
+   "curtidas": 86,
    "comentarios": 10,
    "comentarios_top": [
     "Faz o de guairaça",
@@ -403,46 +412,45 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "17966671365000715",
-   "quando": "2026-12-17T17:53:07+0000",
-   "legenda": "Lixo que não é lixo: como Curitiba recicla #ParanaenseNoMapa #Reciclagem #Curitiba",
-   "link": "https://www.instagram.com/reel/DhDwfTuOy11/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
-   "quando": "2026-12-23T14:18:03Z",
+   "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #Shorts",
+   "quando": "2026-12-23T16:55:31Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/cF466b-N0mM"
+  },
+  {
+   "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
+   "quando": "2026-12-23T14:18:03Z",
+   "views": 723,
+   "curtidas": 17,
+   "comentarios": 6,
    "link": "https://youtu.be/DmFaQCDcIEQ"
   },
   {
    "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #Shorts",
    "quando": "2026-12-23T12:55:19Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 48,
+   "curtidas": 1,
+   "comentarios": 3,
    "link": "https://youtu.be/BxVcvRmQeLE"
   },
   {
    "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #Shorts",
    "quando": "2026-12-23T10:44:32Z",
-   "views": 693,
-   "curtidas": 39,
+   "views": 983,
+   "curtidas": 38,
    "comentarios": 8,
    "link": "https://youtu.be/MQpMrW8qITg"
   },
   {
    "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
    "quando": "2026-12-23T08:34:47Z",
-   "views": 57,
+   "views": 69,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/mE_ieV07WvE"
@@ -450,7 +458,7 @@
   {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
    "quando": "2026-12-23T03:51:34Z",
-   "views": 68,
+   "views": 96,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/LxqrdFxWC8c"
@@ -458,7 +466,7 @@
   {
    "titulo": "Cornélio Procópio nasceu numa parada de trem #Shorts",
    "quando": "2026-12-23T00:58:15Z",
-   "views": 22,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/E9f_NkZN_3o"
@@ -466,31 +474,31 @@
   {
    "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #Shorts",
    "quando": "2026-12-22T23:29:42Z",
-   "views": 60,
-   "curtidas": 1,
+   "views": 85,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/y-nM6LzDCZ4"
   },
   {
    "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
    "quando": "2026-12-22T20:39:40Z",
-   "views": 325,
-   "curtidas": 11,
+   "views": 382,
+   "curtidas": 12,
    "comentarios": 5,
    "link": "https://youtu.be/m_DZN-9urso"
   },
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 148,
-   "curtidas": 3,
+   "views": 210,
+   "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/5GJ2PJMZGBo"
   },
   {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #Shorts",
    "quando": "2026-12-22T17:00:19Z",
-   "views": 11,
+   "views": 36,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NB9l_30FN-0"
@@ -498,7 +506,7 @@
   {
    "titulo": "Já imaginou tropa de porcos na estrada? #Shorts",
    "quando": "2026-12-21T02:48:41Z",
-   "views": 83,
+   "views": 107,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/w7ySpH_uA1U"
@@ -506,7 +514,7 @@
   {
    "titulo": "Bandeirantes tem um castelo italiano de 50 mil pedras de arenito #Shorts",
    "quando": "2026-12-20T22:31:55Z",
-   "views": 12,
+   "views": 33,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/a4j6mVVb_xs"
@@ -514,7 +522,7 @@
   {
    "titulo": "Barra do Jacaré: cidade batizada pelo encontro de dois rios #Shorts",
    "quando": "2026-12-20T20:11:26Z",
-   "views": 22,
+   "views": 38,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/WdV0ovnulAE"
@@ -522,7 +530,7 @@
   {
    "titulo": "Sengés: a cidade com mais de 60 cachoeiras e nome de engenheiro #Shorts",
    "quando": "2026-12-20T19:28:55Z",
-   "views": 17,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/-4vpQL9UZaM"
@@ -530,7 +538,7 @@
   {
    "titulo": "Por que Londrina tem esse nome? Homenagem às filhas de Londres #Shorts",
    "quando": "2026-12-20T16:26:57Z",
-   "views": 328,
+   "views": 341,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/HyOk6fr6TRo"
@@ -538,15 +546,15 @@
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #Shorts",
    "quando": "2026-12-20T14:36:01Z",
-   "views": 234,
-   "curtidas": 9,
+   "views": 249,
+   "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/p0y3PYjjKbw"
   },
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 767,
+   "views": 771,
    "curtidas": 26,
    "comentarios": 8,
    "link": "https://youtu.be/dJpyr7htDhU"
@@ -554,7 +562,7 @@
   {
    "titulo": "Guaraqueçaba: Mata Atlântica preservada que só se alcança de barco #Shorts",
    "quando": "2026-12-20T11:43:53Z",
-   "views": 350,
+   "views": 364,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/8LkTD6iQTeI"
@@ -562,15 +570,15 @@
   {
    "titulo": "Carambeí: um pedacinho da Holanda no Paraná #Shorts",
    "quando": "2026-12-20T10:11:57Z",
-   "views": 254,
-   "curtidas": 7,
+   "views": 268,
+   "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/jq8LpsY4nYE"
   },
   {
    "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #Shorts",
    "quando": "2026-12-20T09:44:23Z",
-   "views": 788,
+   "views": 795,
    "curtidas": 27,
    "comentarios": 0,
    "link": "https://youtu.be/W02AFeji8LE"
@@ -578,7 +586,7 @@
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
    "quando": "2026-12-20T08:03:48Z",
-   "views": 770,
+   "views": 781,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/9l0bRxXqS2Y"
@@ -586,7 +594,7 @@
   {
    "titulo": "Cerro Azul: grutas gigantes perto de Curitiba #Shorts",
    "quando": "2026-12-20T04:55:38Z",
-   "views": 886,
+   "views": 900,
    "curtidas": 28,
    "comentarios": 1,
    "link": "https://youtu.be/dc8UZYTSbiM"
@@ -594,7 +602,7 @@
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 399,
+   "views": 411,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -602,7 +610,7 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 1156,
+   "views": 1170,
    "curtidas": 38,
    "comentarios": 2,
    "link": "https://youtu.be/dfdr7kdQoSo"
@@ -610,7 +618,7 @@
   {
    "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #Shorts",
    "quando": "2026-12-19T22:43:28Z",
-   "views": 179,
+   "views": 190,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_OdvzkIhdcQ"
@@ -618,7 +626,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #Shorts",
    "quando": "2026-12-19T22:31:57Z",
-   "views": 271,
+   "views": 285,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/T9w0NAivgV8"
@@ -626,7 +634,7 @@
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 1100,
+   "views": 1116,
    "curtidas": 30,
    "comentarios": 1,
    "link": "https://youtu.be/qQoutGpxbHQ"
@@ -634,7 +642,7 @@
   {
    "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #Shorts",
    "quando": "2026-12-19T16:40:48Z",
-   "views": 58,
+   "views": 73,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3uSojWppavg"
@@ -642,15 +650,15 @@
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 40,
-   "curtidas": 0,
+   "views": 54,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
   },
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 46,
+   "views": 53,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -658,7 +666,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 852,
+   "views": 854,
    "curtidas": 28,
    "comentarios": 2,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -666,7 +674,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 184,
+   "views": 193,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
@@ -674,15 +682,15 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 565,
-   "curtidas": 20,
-   "comentarios": 0,
+   "views": 571,
+   "curtidas": 21,
+   "comentarios": 1,
    "link": "https://youtu.be/gCYUTSLB6RI"
   },
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
    "quando": "2026-12-19T00:34:51Z",
-   "views": 30,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3Ci_VMgYYhE"
@@ -690,7 +698,7 @@
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 31,
+   "views": 39,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -698,7 +706,7 @@
   {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #Shorts",
    "quando": "2026-12-18T16:36:15Z",
-   "views": 18,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g1Q8VLxdsco"
@@ -706,7 +714,7 @@
   {
    "titulo": "Como funciona o Jardim Botânico de Curitiba? #Shorts",
    "quando": "2026-12-17T19:24:48Z",
-   "views": 427,
+   "views": 436,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CSKQIz4HByc"
@@ -714,7 +722,7 @@
   {
    "titulo": "Onde três países se encontram em Foz do Iguaçu? #Shorts",
    "quando": "2026-12-17T18:50:32Z",
-   "views": 376,
+   "views": 382,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/E40d3m5NlFY"
@@ -722,39 +730,38 @@
   {
    "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #Shorts",
    "quando": "2026-12-17T18:25:34Z",
-   "views": 746,
+   "views": 750,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/sDKoqSJBYas"
-  },
-  {
-   "titulo": "Lixo que não é lixo: como Curitiba recicla #Shorts",
-   "quando": "2026-12-17T17:55:25Z",
-   "views": 87,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/anvtkAYp7KI"
   }
  ],
  "facebook": [
   {
+   "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #paranaensenomapa #parana #umuarama",
+   "quando": "2026-12-23T16:58:42+0000",
+   "views": 0,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/2786816615104850/"
+  },
+  {
    "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #paranaensenomapa #parana #portoamazonas",
    "quando": "2026-12-23T14:20:41+0000",
-   "views": 0,
+   "views": 16,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1166402886027329/"
   },
   {
    "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #paranaensenomapa #parana #ventania",
    "quando": "2026-12-23T13:23:50+0000",
-   "views": 2,
+   "views": 24,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/4574614726131714/"
   },
   {
    "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #paranaensenomapa #parana #prudentopolis",
    "quando": "2026-12-23T10:47:29+0000",
-   "views": 50,
+   "views": 52,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1911990490216693/"
   },
@@ -789,7 +796,7 @@
   {
    "titulo": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
    "quando": "2026-12-22T20:42:36+0000",
-   "views": 114,
+   "views": 115,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1099691206414586/"
   },
@@ -824,14 +831,14 @@
   {
    "titulo": "Barra do Jacaré: cidade batizada pelo encontro de dois rios #paranaensenomapa #parana #barradojacare",
    "quando": "2026-12-20T20:14:48+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2623213131531053/"
   },
   {
    "titulo": "Sengés: a cidade com mais de 60 cachoeiras e nome de engenheiro #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T19:31:51+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1040625139087245/"
   },
@@ -1009,13 +1016,6 @@
    "views": 50,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/2347408086109350/"
-  },
-  {
-   "titulo": "Lixo que não é lixo: como Curitiba recicla #ParanaenseNoMapa #Reciclagem #Curitiba",
-   "quando": "2026-12-17T17:53:14+0000",
-   "views": 200,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1166707652934618/"
   }
  ],
  "pagina": {
@@ -1025,7 +1025,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 287,
-  "media_count": 164
+  "followers_count": 289,
+  "media_count": 165
  }
 }

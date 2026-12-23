@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-23T14:32:55+00:00",
+ "conferido": "2026-12-23T17:03:52+00:00",
  "reels": [
+  {
+   "id": "17925528414245164",
+   "quando": "2026-12-23T15:47:00+0000",
+   "legenda": "Itaberá: a cidade da pedra brilhante #paulistanomapa #saopaulo #itabera",
+   "link": "https://www.instagram.com/reel/DhS-yUAhYE4/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17920742430480325",
    "quando": "2026-12-23T13:41:08+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhSwZobhjG7/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18140047699739314",
@@ -78,7 +87,7 @@
    "legenda": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
    "link": "https://www.instagram.com/reel/DhRAmjKhRj5/",
    "tipo": "REELS",
-   "curtidas": 55,
+   "curtidas": 61,
    "comentarios": 1,
    "comentarios_top": [
     "falou falou mas nao falou nada"
@@ -196,8 +205,8 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 325,
-   "comentarios": 23,
+   "curtidas": 335,
+   "comentarios": 25,
    "comentarios_top": [
     "São roque  por favor foi onde eu nasci terra do vinho.",
     "Ebaaaaa finalmente minha cidade apareceu",
@@ -208,7 +217,7 @@
     "Laranjal Paulista",
     "Cidade natal😍 amo"
    ],
-   "comentarios_lidos": 23,
+   "comentarios_lidos": 25,
    "mapa_nos_comentarios": 1
   },
   {
@@ -399,30 +408,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18132049324918728",
-   "quando": "2026-12-18T18:23:29+0000",
-   "legenda": "Aparecida: a cidade que nasceu de uma rede de pesca #PaulistaNoMapa #Aparecida #Fé #Turismo",
-   "link": "https://www.instagram.com/reel/DhGYyuIxl3u/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 12,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/MXwV9JBaO5c"
   },
   {
    "titulo": "Turiúba: a Cidade Facho de Luz de SP #Shorts",
    "quando": "2026-12-23T10:32:41Z",
-   "views": 19,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/7ANjeqXcAmA"
@@ -430,7 +430,7 @@
   {
    "titulo": "Duartina: a cidade do café arábica em SP #Shorts",
    "quando": "2026-12-23T08:44:28Z",
-   "views": 20,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SelRBIWQ9g8"
@@ -438,15 +438,15 @@
   {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 36,
-   "curtidas": 1,
+   "views": 41,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
   },
   {
    "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:12:29Z",
-   "views": 82,
+   "views": 93,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/3O_1O5qIGsU"
@@ -454,39 +454,39 @@
   {
    "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
    "quando": "2026-12-22T23:00:48Z",
-   "views": 68,
-   "curtidas": 2,
+   "views": 76,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/izZCjanHPKY"
   },
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 312,
-   "curtidas": 6,
+   "views": 324,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
   },
   {
    "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #Shorts",
    "quando": "2026-12-22T19:08:08Z",
-   "views": 22,
-   "curtidas": 2,
+   "views": 27,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MO_5Almv2qQ"
   },
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 80,
-   "curtidas": 4,
+   "views": 90,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
   },
   {
    "titulo": "Já imaginou uma gruta com piscinas naturais em Arapeí? #Shorts",
    "quando": "2026-12-22T16:23:50Z",
-   "views": 65,
+   "views": 72,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/FofVxQtB5aU"
@@ -494,7 +494,7 @@
   {
    "titulo": "Já imaginou uma cidade com menos de 1.500 moradores? #Shorts",
    "quando": "2026-12-21T04:28:12Z",
-   "views": 383,
+   "views": 385,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/sd0thdzlBfc"
@@ -526,7 +526,7 @@
   {
    "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #Shorts",
    "quando": "2026-12-20T20:07:42Z",
-   "views": 27,
+   "views": 30,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3jj3jZo6ql8"
@@ -534,7 +534,7 @@
   {
    "titulo": "Potim: a cidade com nome de camarão que virou a Terra do Artesanato #Shorts",
    "quando": "2026-12-20T20:07:34Z",
-   "views": 99,
+   "views": 101,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/UX03ua7O7WQ"
@@ -542,7 +542,7 @@
   {
    "titulo": "Americana: fundada por americanos que fugiram da guerra #Shorts",
    "quando": "2026-12-20T20:07:25Z",
-   "views": 289,
+   "views": 290,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Hp9WHAoyPkw"
@@ -550,7 +550,7 @@
   {
    "titulo": "Já imaginou uma cidade chamada vento bom? Botucatu! #Shorts",
    "quando": "2026-12-20T20:07:11Z",
-   "views": 280,
+   "views": 285,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/8Uklf85v6d4"
@@ -558,7 +558,7 @@
   {
    "titulo": "Ouroeste: a cidade nova no papel com museu de 9 mil anos de história #Shorts",
    "quando": "2026-12-20T20:06:42Z",
-   "views": 76,
+   "views": 80,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/iYtjlYgyvTE"
@@ -566,7 +566,7 @@
   {
    "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #Shorts",
    "quando": "2026-12-20T20:05:27Z",
-   "views": 113,
+   "views": 115,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GwW7CzFsJlA"
@@ -574,7 +574,7 @@
   {
    "titulo": "Iguape: a maior cidade de São Paulo em território #Shorts",
    "quando": "2026-12-20T08:43:30Z",
-   "views": 474,
+   "views": 478,
    "curtidas": 18,
    "comentarios": 0,
    "link": "https://youtu.be/RQOHWDbZpt8"
@@ -582,7 +582,7 @@
   {
    "titulo": "Limeira: capital nacional da joia folheada e da laranja #Shorts",
    "quando": "2026-12-20T07:14:40Z",
-   "views": 116,
+   "views": 118,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/4eUKcPn0G3k"
@@ -662,7 +662,7 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 289,
+   "views": 290,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
@@ -686,7 +686,7 @@
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 105,
+   "views": 106,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -694,8 +694,8 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 610,
-   "curtidas": 18,
+   "views": 611,
+   "curtidas": 17,
    "comentarios": 2,
    "link": "https://youtu.be/4PQTj8Ji9VM"
   },
@@ -734,16 +734,23 @@
  ],
  "facebook": [
   {
+   "titulo": "Itaberá: a cidade da pedra brilhante #paulistanomapa #saopaulo #itabera",
+   "quando": "2026-12-23T15:48:55+0000",
+   "views": 17,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1519701863672568/"
+  },
+  {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #paulistanomapa #saopaulo #tupa",
    "quando": "2026-12-23T14:05:08+0000",
-   "views": 0,
+   "views": 135,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1217080110670957/"
   },
   {
    "titulo": "Turiúba: a Cidade Facho de Luz de SP #paulistanomapa #saopaulo #turiuba",
    "quando": "2026-12-23T10:53:03+0000",
-   "views": 153,
+   "views": 167,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1552142426760980/"
   },
@@ -778,7 +785,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
    "quando": "2026-12-22T21:42:19+0000",
-   "views": 246,
+   "views": 250,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1713930533717483/"
   },
@@ -1005,13 +1012,6 @@
    "views": 232,
    "segundos": 69,
    "link": "https://www.facebook.com/reel/943249975445177/"
-  },
-  {
-   "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #PaulistaNoMapa #Aparecida #Fé #Turismo",
-   "quando": "2026-12-18T18:34:35+0000",
-   "views": 223,
-   "segundos": 71,
-   "link": "https://www.facebook.com/reel/1640876533939852/"
   }
  ],
  "pagina": {
@@ -1021,7 +1021,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 383,
-  "media_count": 162
+  "followers_count": 387,
+  "media_count": 163
  }
 }

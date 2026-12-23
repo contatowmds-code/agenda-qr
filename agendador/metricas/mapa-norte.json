@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T14:32:55+00:00",
+ "conferido": "2026-12-23T17:03:52+00:00",
  "reels": [
+  {
+   "id": "18132155273291047",
+   "quando": "2026-12-23T15:36:26+0000",
+   "legenda": "Maraã: a cidade amazonense que pesca 9 mil toneladas #nortenomapa #amazonas #maraa",
+   "link": "https://www.instagram.com/reel/DhS9nBGAjQy/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18127036394517942",
    "quando": "2026-12-23T13:19:31+0000",
    "legenda": "Laranjal do Jari, AP: a cidade do Beiradão sobre palafitas no Rio Jari #nortenomapa #amapa #laranjaldojari",
    "link": "https://www.instagram.com/reel/DhSt7qmBnn7/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18105357647545172",
@@ -44,7 +53,7 @@
    "legenda": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #nortenomapa #tocantins #sucupira",
    "link": "https://www.instagram.com/reel/DhRaZhWzlIZ/",
    "tipo": "REELS",
-   "curtidas": 37,
+   "curtidas": 42,
    "comentarios": 6,
    "comentarios_top": [
     "Mapa",
@@ -63,7 +72,12 @@
    "link": "https://www.instagram.com/reel/DhROsLvhlUA/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "👏👏👏👏👏"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18033680075700139",
@@ -71,7 +85,7 @@
    "legenda": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #nortenomapa #norte #araguaina",
    "link": "https://www.instagram.com/reel/DhRAJJVizAp/",
    "tipo": "REELS",
-   "curtidas": 69,
+   "curtidas": 72,
    "comentarios": 7,
    "comentarios_top": [
     "Pedro Afonso",
@@ -381,22 +395,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18479722720186717",
-   "quando": "2026-12-18T05:20:23+0000",
-   "legenda": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #ChapadaDeAreia #Tocantins #NorteNoMapa",
-   "link": "https://www.instagram.com/reel/DhE_IgTRZbi/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #Shorts",
+   "quando": "2026-12-23T15:34:52Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/W_5uuKBeq_E"
+  },
+  {
    "titulo": "Laranjal do Jari, AP: a cidade do Beiradão sobre palafitas no Rio Jari #Shorts",
    "quando": "2026-12-23T13:17:06Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/H4qD1iDMXN8"
@@ -412,7 +425,7 @@
   {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #Shorts",
    "quando": "2026-12-23T08:54:29Z",
-   "views": 27,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/t1FuDS8Uyrw"
@@ -428,7 +441,7 @@
   {
    "titulo": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #Shorts",
    "quando": "2026-12-23T01:07:04Z",
-   "views": 18,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WH6unIAU1ZA"
@@ -436,7 +449,7 @@
   {
    "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #Shorts",
    "quando": "2026-12-22T23:25:42Z",
-   "views": 60,
+   "views": 64,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d-k-_pbcbqs"
@@ -452,7 +465,7 @@
   {
    "titulo": "Araguaína (TO): a cidade que nasceu de uma estrada #Shorts",
    "quando": "2026-12-22T19:42:12Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZYjO5Lmo93g"
@@ -460,7 +473,7 @@
   {
    "titulo": "Primavera de Rondônia: leite, café e muita água no Norte! #Shorts",
    "quando": "2026-12-22T17:49:40Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fhYN9qXoC34"
@@ -468,7 +481,7 @@
   {
    "titulo": "Rodrigues Alves: a balsa, o Juruá e o murmuru #Shorts",
    "quando": "2026-12-21T03:40:44Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/z1TXKfByV1M"
@@ -484,7 +497,7 @@
   {
    "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #Shorts",
    "quando": "2026-12-21T01:43:39Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/DMMpu4TxwZU"
@@ -492,7 +505,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #Shorts",
    "quando": "2026-12-21T01:43:33Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/hzMDWpngwT4"
@@ -500,7 +513,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 801,
+   "views": 802,
    "curtidas": 24,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -516,7 +529,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #Shorts",
    "quando": "2026-12-21T01:40:35Z",
-   "views": 83,
+   "views": 84,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/YKteMT4m0Mo"
@@ -524,7 +537,7 @@
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #Shorts",
    "quando": "2026-12-20T14:20:58Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_X4eZifbmdk"
@@ -540,7 +553,7 @@
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #Shorts",
    "quando": "2026-12-20T11:14:34Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4uYe28pI84A"
@@ -548,7 +561,7 @@
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #Shorts",
    "quando": "2026-12-20T10:26:07Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/x22XZrFEchk"
@@ -556,7 +569,7 @@
   {
    "titulo": "Breves (PA): a Capital das Ilhas do Marajó #Shorts",
    "quando": "2026-12-20T09:10:22Z",
-   "views": 62,
+   "views": 67,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p4hUnMz8INw"
@@ -564,7 +577,7 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
    "quando": "2026-12-20T07:51:25Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/33F7MKc_aco"
@@ -572,7 +585,7 @@
   {
    "titulo": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #Shorts",
    "quando": "2026-12-20T05:06:47Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Ht5v1O7t4UE"
@@ -580,7 +593,7 @@
   {
    "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #Shorts",
    "quando": "2026-12-20T03:27:40Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pzGE55xF92c"
@@ -588,7 +601,7 @@
   {
    "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #Shorts",
    "quando": "2026-12-20T02:21:54Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/j4C1Qb6PRi4"
@@ -596,7 +609,7 @@
   {
    "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #Shorts",
    "quando": "2026-12-19T22:57:12Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/vIE9pIbvXDc"
@@ -612,7 +625,7 @@
   {
    "titulo": "Cruzeiro do Sul: a capital da farinha de mandioca #Shorts",
    "quando": "2026-12-19T10:53:22Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KKzMFvWvbjs"
@@ -620,7 +633,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -628,8 +641,8 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 25,
-   "curtidas": 1,
+   "views": 27,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
   },
@@ -644,7 +657,7 @@
   {
    "titulo": "Novo Airão: a cidade dos botos e de 400 ilhas #Shorts",
    "quando": "2026-12-19T04:21:40Z",
-   "views": 39,
+   "views": 40,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/bGbqYtkrPOk"
@@ -652,7 +665,7 @@
   {
    "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #Shorts",
    "quando": "2026-12-19T03:14:27Z",
-   "views": 19,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sAu2bxOmGt0"
@@ -660,7 +673,7 @@
   {
    "titulo": "Como a MRN tira bauxita da floresta? #Shorts",
    "quando": "2026-12-18T19:58:35Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/LGgriOgweNQ"
@@ -668,7 +681,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
    "quando": "2026-12-18T18:55:40Z",
-   "views": 165,
+   "views": 166,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/pdfQrwUMKdg"
@@ -676,7 +689,7 @@
   {
    "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
    "quando": "2026-12-18T18:54:36Z",
-   "views": 138,
+   "views": 139,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IjQ17fQrYSs"
@@ -684,7 +697,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 205,
+   "views": 206,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -700,46 +713,45 @@
   {
    "titulo": "Parintins: a cidade que para por dois bois, o vermelho e o azul #Shorts",
    "quando": "2026-12-18T11:07:24Z",
-   "views": 235,
+   "views": 236,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/_un9XD6Lo0Y"
-  },
-  {
-   "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #Shorts",
-   "quando": "2026-12-18T05:26:57Z",
-   "views": 24,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/AQVA90kinqk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #nortenomapa #amazonas #maraa",
+   "quando": "2026-12-23T15:36:17+0000",
+   "views": 85,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/2066839210676936/"
+  },
+  {
    "titulo": "Laranjal do Jari, AP: a cidade do Beiradão sobre palafitas no Rio Jari #nortenomapa #amapa #laranjaldojari",
    "quando": "2026-12-23T13:19:37+0000",
-   "views": 9,
+   "views": 153,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1468813645365021/"
   },
   {
    "titulo": "Castanheiras RO: 3 mil moradores e mais de 111 mil cabeças de gado #nortenomapa #rondonia #castanheiras",
    "quando": "2026-12-23T10:56:21+0000",
-   "views": 159,
+   "views": 198,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/4188710908100173/"
   },
   {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #nortenomapa #para #aguaazuldonorte",
    "quando": "2026-12-23T08:56:45+0000",
-   "views": 209,
+   "views": 212,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1902131857479292/"
   },
   {
    "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #nortenomapa #acre #brasileia",
    "quando": "2026-12-23T04:03:33+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1040271082467664/"
   },
@@ -987,23 +999,16 @@
    "views": 220,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1637003741022376/"
-  },
-  {
-   "titulo": "Você sabia? Só em 2018 o asfalto chegou em Chapada de Areia #ChapadaDeAreia #Tocantins #NorteNoMapa",
-   "quando": "2026-12-18T05:20:29+0000",
-   "views": 1,
-   "segundos": 103,
-   "link": "https://www.facebook.com/reel/1038969908677092/"
   }
  ],
  "pagina": {
   "name": "Norte No Mapa",
-  "followers_count": 18,
-  "fan_count": 18
+  "followers_count": 19,
+  "fan_count": 19
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 64,
-  "media_count": 151
+  "followers_count": 66,
+  "media_count": 152
  }
 }

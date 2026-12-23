@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-23T14:32:55+00:00",
+ "conferido": "2026-12-23T17:03:52+00:00",
  "reels": [
+  {
+   "id": "18125240531076012",
+   "quando": "2026-12-23T16:20:41+0000",
+   "legenda": "Irineópolis, a Capital Nacional do Trator em SC! #catarinensenomapa #santacatarina #irineopolis",
+   "link": "https://www.instagram.com/reel/DhTCqwtC8X5/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17913854892327101",
    "quando": "2026-12-23T13:55:32+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhSyDDIz4ys/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18225347359343745",
@@ -111,7 +120,7 @@
    "legenda": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
    "link": "https://www.instagram.com/reel/DhOJQEqKpYX/",
    "tipo": "REELS",
-   "curtidas": 132,
+   "curtidas": 131,
    "comentarios": 46,
    "comentarios_top": [
     "Campo alegre",
@@ -387,46 +396,37 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18140685337657903",
-   "quando": "2026-12-18T04:59:34+0000",
-   "legenda": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #CatarinenseNoMapa #SaoJoseDoCedro #SantaCatari",
-   "link": "https://www.instagram.com/reel/DhE8wZgCOaj/",
-   "tipo": "REELS",
-   "curtidas": 19,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Finalmente!!!! Obrigadoooo",
-    "Aleluia",
-    "😢😢😢🔥",
-    "Garuva por favor"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
-   "quando": "2026-12-23T13:52:58Z",
-   "views": 0,
+   "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
+   "quando": "2026-12-23T16:16:59Z",
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/33QeXQVtk3s"
+  },
+  {
+   "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
+   "quando": "2026-12-23T13:52:58Z",
+   "views": 14,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/UD4i6opAeRk"
   },
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
    "quando": "2026-12-23T12:13:15Z",
-   "views": 1,
+   "views": 6,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/GrTJ7r5kZ78"
   },
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 4,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
@@ -442,7 +442,7 @@
   {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #Shorts",
    "quando": "2026-12-23T02:26:32Z",
-   "views": 17,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kYFraFGNtU8"
@@ -450,7 +450,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 918,
+   "views": 945,
    "curtidas": 14,
    "comentarios": 1,
    "link": "https://youtu.be/mdjRisR6TTo"
@@ -458,7 +458,7 @@
   {
    "titulo": "Palhoça: nasceu de casas de palha! #Shorts",
    "quando": "2026-12-22T23:49:43Z",
-   "views": 238,
+   "views": 240,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/-zRCK7hVAR8"
@@ -474,7 +474,7 @@
   {
    "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #Shorts",
    "quando": "2026-12-22T18:09:10Z",
-   "views": 69,
+   "views": 71,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zybkqD9_kz4"
@@ -482,7 +482,7 @@
   {
    "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #Shorts",
    "quando": "2026-12-22T15:57:27Z",
-   "views": 112,
+   "views": 113,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cShT3GuVgVI"
@@ -490,7 +490,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 155,
+   "views": 158,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -498,7 +498,7 @@
   {
    "titulo": "Trombudo Central, terra da ardósia #Shorts",
    "quando": "2026-12-21T04:14:52Z",
-   "views": 86,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/8Ibg_8McQyg"
@@ -506,7 +506,7 @@
   {
    "titulo": "Capinzal: a ponte pênsil de 1932 sobre o Rio do Peixe #Shorts",
    "quando": "2026-12-20T22:05:10Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/51Sh3qtvgcs"
@@ -514,7 +514,7 @@
   {
    "titulo": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #Shorts",
    "quando": "2026-12-20T21:41:12Z",
-   "views": 28,
+   "views": 30,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/XieKGAtW0a4"
@@ -522,7 +522,7 @@
   {
    "titulo": "Praia Grande: a Capital dos Cânions #Shorts",
    "quando": "2026-12-20T19:06:06Z",
-   "views": 34,
+   "views": 36,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/zT2tKsJtO_4"
@@ -530,7 +530,7 @@
   {
    "titulo": "Biguaçu: os arcos de pedra tombados perto da capital #Shorts",
    "quando": "2026-12-20T16:08:06Z",
-   "views": 263,
+   "views": 264,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/PXS0ERV_eK8"
@@ -538,7 +538,7 @@
   {
    "titulo": "Água quente saindo da terra? #Shorts",
    "quando": "2026-12-20T15:14:34Z",
-   "views": 77,
+   "views": 78,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/VsYuWIkiGQE"
@@ -546,7 +546,7 @@
   {
    "titulo": "Concórdia: a cidade das 400 tecnologias pro campo #Shorts",
    "quando": "2026-12-20T14:27:24Z",
-   "views": 118,
+   "views": 120,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/gPgjCi11_Kw"
@@ -554,7 +554,7 @@
   {
    "titulo": "Cachoeira de uns 90 m com caverna na base! #Shorts",
    "quando": "2026-12-20T12:17:50Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/T7rxxfB-drE"
@@ -562,7 +562,7 @@
   {
    "titulo": "Xavantina: a cidade com 75 porcos por morador #Shorts",
    "quando": "2026-12-20T11:17:56Z",
-   "views": 174,
+   "views": 175,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/qIvPwLOE8AU"
@@ -571,14 +571,14 @@
    "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #Shorts",
    "quando": "2026-12-20T10:47:20Z",
    "views": 212,
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/sikcBaaJ6ik"
   },
   {
    "titulo": "Piçarras: 6 km de orla com Bandeira Azul #Shorts",
    "quando": "2026-12-20T09:23:03Z",
-   "views": 204,
+   "views": 206,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/Po7WVIFU5iY"
@@ -586,7 +586,7 @@
   {
    "titulo": "Palhoça: a cidade que nasceu de cabanas de palha #Shorts",
    "quando": "2026-12-20T09:14:48Z",
-   "views": 460,
+   "views": 461,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/efOTxloKpRA"
@@ -626,7 +626,7 @@
   {
    "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
    "quando": "2026-12-19T13:05:57Z",
-   "views": 116,
+   "views": 119,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/xSW1s4-OV0Q"
@@ -642,7 +642,7 @@
   {
    "titulo": "Nova Veneza: a gôndola no meio de SC #Shorts",
    "quando": "2026-12-19T07:22:46Z",
-   "views": 414,
+   "views": 415,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
@@ -650,7 +650,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 182,
+   "views": 184,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -666,7 +666,7 @@
   {
    "titulo": "Criciúma: a única mina de carvão visitável da América Latina #Shorts",
    "quando": "2026-12-19T01:46:42Z",
-   "views": 506,
+   "views": 510,
    "curtidas": 15,
    "comentarios": 6,
    "link": "https://youtu.be/XJR1KPO3F28"
@@ -674,7 +674,7 @@
   {
    "titulo": "Como a Hering faz malha? Da fábrica de Blumenau à loja #Shorts",
    "quando": "2026-12-18T19:35:13Z",
-   "views": 53,
+   "views": 56,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fu-OGc4WHRk"
@@ -682,7 +682,7 @@
   {
    "titulo": "5 passos para dimensionar o compressor de um freezer #Shorts",
    "quando": "2026-12-18T16:25:19Z",
-   "views": 41,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UJdVVktO48A"
@@ -706,7 +706,7 @@
   {
    "titulo": "Você sabia? São Martinho já se chamou Praia Redonda #Shorts",
    "quando": "2026-12-18T05:31:44Z",
-   "views": 1133,
+   "views": 1134,
    "curtidas": 17,
    "comentarios": 2,
    "link": "https://youtu.be/Gyz4bmmLTkM"
@@ -714,32 +714,31 @@
   {
    "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #Shorts",
    "quando": "2026-12-18T04:56:58Z",
-   "views": 60,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FrlSfGOk06Q"
-  },
-  {
-   "titulo": "Lages: 5 lugares que só quem é de lá conhece #Shorts",
-   "quando": "2026-12-18T04:17:05Z",
-   "views": 289,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/fYCtBeVSc1Y"
   }
  ],
  "facebook": [
   {
+   "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #catarinensenomapa #santacatarina #irineopolis",
+   "quando": "2026-12-23T16:20:32+0000",
+   "views": 3,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/2960818600959387/"
+  },
+  {
    "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #catarinensenomapa #santacatarina #biguacu",
    "quando": "2026-12-23T13:55:40+0000",
-   "views": 0,
+   "views": 11,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1479432371014226/"
   },
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #catarinensenomapa #santacatarina #treviso",
    "quando": "2026-12-23T12:16:09+0000",
-   "views": 21,
+   "views": 39,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1708256624041208/"
   },
@@ -767,7 +766,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #catarinensenomapa #santacatarina #belavistadotoldo",
    "quando": "2026-12-23T00:19:27+0000",
-   "views": 8,
+   "views": 9,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1695436378630797/"
   },
@@ -1001,13 +1000,6 @@
    "views": 7,
    "segundos": 152,
    "link": "https://www.facebook.com/reel/1483221966663903/"
-  },
-  {
-   "titulo": "Lages: 5 lugares que só quem é de lá conhece #CatarinenseNoMapa #Lages #SantaCatarina",
-   "quando": "2026-12-18T04:14:47+0000",
-   "views": 2,
-   "segundos": 132,
-   "link": "https://www.facebook.com/reel/3424705651258916/"
   }
  ],
  "pagina": {
@@ -1017,7 +1009,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13617,
-  "media_count": 243
+  "followers_count": 13616,
+  "media_count": 244
  }
 }
