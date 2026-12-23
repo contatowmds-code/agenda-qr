@@ -1979,7 +1979,10 @@
   "drive_id": "1ADCTF648B-lqVScS_PPcptfEDrMtV38Y",
   "tamanho": 146024751,
   "ia": true,
-  "sha256": "0f5bd0410465478d0bbc42e53c04f8fe35507b149dcfae512dfb94647589f1ce"
+  "sha256": "0f5bd0410465478d0bbc42e53c04f8fe35507b149dcfae512dfb94647589f1ce",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1302801.mp4",
+  "gh_asset": 928826733,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3521705 Itaberá: a cidade da pedra brilhante",
