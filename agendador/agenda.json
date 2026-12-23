@@ -2061,5 +2061,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107404.mp4",
   "gh_asset": 930122092,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 3304557-v3 Rio de Janeiro: deixou de ser capital e é",
+  "arquivo": "videos/mapa-br-3304557-v3.mp4",
+  "legenda": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-23T16:56:28-03:00",
+  "drive_id": "1lyaeJ27LaYL4AmPzejQA6lgZBvLbByVB",
+  "tamanho": 166636780,
+  "ia": true,
+  "sha256": "1211f0f8dc87911538c9907e37dd7ac27063dcafd9674d37309ecd4c6fb56e98"
  }
 ]
