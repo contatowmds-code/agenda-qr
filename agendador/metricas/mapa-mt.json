@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T03:26:40+00:00",
+ "conferido": "2026-12-23T05:58:09+00:00",
  "reels": [
+  {
+   "id": "17923137426543477",
+   "quando": "2026-12-23T03:37:12+0000",
+   "legenda": "Sapezal MT: a gigante do algodão #matogrossonomapa #matogrosso #sapezal",
+   "link": "https://www.instagram.com/reel/DhRrVJGOMj6/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18201660748349708",
    "quando": "2026-12-23T02:40:17+0000",
    "legenda": "Luciara: safra de 61 milhões no Araguaia #matogrossonomapa #matogrosso #luciara",
    "link": "https://www.instagram.com/reel/DhRkzSmh7Q4/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18130090684714867",
@@ -32,7 +41,7 @@
    "legenda": "Paranatinga, MT: maior que o estado de Sergipe! #matogrossonomapa #matogrosso #paranatinga",
    "link": "https://www.instagram.com/reel/DhRHlM4xgwZ/",
    "tipo": "REELS",
-   "curtidas": 59,
+   "curtidas": 60,
    "comentarios": 5,
    "comentarios_top": [
     "Paranabala 💥💥",
@@ -50,8 +59,8 @@
    "legenda": "Juscimeira: aqui a água sai quente da terra! #matogrossonomapa #matogrosso #juscimeira",
    "link": "https://www.instagram.com/reel/DhQ4qULIKXa/",
    "tipo": "REELS",
-   "curtidas": 78,
-   "comentarios": 4,
+   "curtidas": 94,
+   "comentarios": 3,
    "comentarios_top": [
     "Só esqueceram de dizer nao tem prédio nao tem trabalho cidade so pra trabalhadores públicos e aposentados  algum.s turista e pronto acabou e bonita mas nada",
     "Faz novo progresso para"
@@ -65,13 +74,14 @@
    "legenda": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #matogrossonomapa #matogrosso #caceres",
    "link": "https://www.instagram.com/reel/DhQk-6ICOCQ/",
    "tipo": "REELS",
-   "curtidas": 63,
-   "comentarios": 2,
+   "curtidas": 65,
+   "comentarios": 3,
    "comentarios_top": [
     "Eu tô em caceres",
-    "Eu sou de Cáceres 😍❤️🙌"
+    "Eu sou de Cáceres 😍❤️🙌",
+    "Sou CACERENSE, DE CORPO E ALMA🙌❤️"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -80,7 +90,7 @@
    "legenda": "Pequena na população, gigante na colheita! #matogrossonomapa #matogrosso #santoantoniodoleste",
    "link": "https://www.instagram.com/reel/DhQZfkCNEBH/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 9,
    "comentarios": 0
   },
   {
@@ -225,7 +235,7 @@
    "legenda": "Campo Verde: o cânion escondido no cerrado de Mato Grosso #MatoGrossoNoMapa #Turismo #Cerrado",
    "link": "https://www.instagram.com/reel/DhKihjMBRCG/",
    "tipo": "REELS",
-   "curtidas": 125,
+   "curtidas": 126,
    "comentarios": 4,
    "comentarios_top": [
     "Cânion?",
@@ -492,30 +502,29 @@
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17881270623581794",
-   "quando": "2026-12-13T17:06:37+0000",
-   "legenda": "Como o boi do Mato Grosso vira carne? #MatoGrossoNoMapa #Carne #MatoGrosso",
-   "link": "https://www.instagram.com/reel/Dg5YA1WgUKn/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Sapezal MT: a gigante do algodão #Shorts",
+   "quando": "2026-12-23T03:34:39Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/HzfTlxfV8fc"
+  },
+  {
    "titulo": "Luciara: safra de 61 milhões no Araguaia #Shorts",
    "quando": "2026-12-23T02:37:58Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 26,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/YzcsqMWFlBo"
   },
   {
    "titulo": "Já imaginou 586 mil bois numa cidade? Porto Esperidião, MT #Shorts",
    "quando": "2026-12-23T00:31:43Z",
-   "views": 40,
+   "views": 54,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/5kSUMQvovRY"
@@ -523,7 +532,7 @@
   {
    "titulo": "Paranatinga, MT: maior que o estado de Sergipe! #Shorts",
    "quando": "2026-12-22T22:21:55Z",
-   "views": 52,
+   "views": 66,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/R9yb21MWLj8"
@@ -531,15 +540,15 @@
   {
    "titulo": "Juscimeira: aqui a água sai quente da terra! #Shorts",
    "quando": "2026-12-22T20:12:15Z",
-   "views": 151,
-   "curtidas": 4,
+   "views": 200,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/wKV9ABxt5MI"
   },
   {
    "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #Shorts",
    "quando": "2026-12-22T17:19:58Z",
-   "views": 28,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MQZelL8_htU"
@@ -555,7 +564,7 @@
   {
    "titulo": "Dom Aquino, a terra da água mineral de MT! #Shorts",
    "quando": "2026-12-22T15:20:04Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/ibuK7mEPbLM"
@@ -563,7 +572,7 @@
   {
    "titulo": "Já imaginou? Nasceu como acampamento de guerra #Shorts",
    "quando": "2026-12-21T04:36:36Z",
-   "views": 218,
+   "views": 219,
    "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/T1a7kGWrRrk"
@@ -571,7 +580,7 @@
   {
    "titulo": "Já imaginou? Colíder tem nome de empresa! #Shorts",
    "quando": "2026-12-21T03:58:59Z",
-   "views": 321,
+   "views": 336,
    "curtidas": 8,
    "comentarios": 5,
    "link": "https://youtu.be/ODvAbljfkQ8"
@@ -579,7 +588,7 @@
   {
    "titulo": "Indiavaí já se chamou Água Suja! #Shorts",
    "quando": "2026-12-20T20:40:49Z",
-   "views": 133,
+   "views": 137,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wp0BUnBEgb4"
@@ -587,7 +596,7 @@
   {
    "titulo": "Alto Taquari, a cidade mais ao sul de Mato Grosso #Shorts",
    "quando": "2026-12-20T18:40:52Z",
-   "views": 197,
+   "views": 200,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/PfkvIHNxgtQ"
@@ -595,7 +604,7 @@
   {
    "titulo": "Lucas do Rio Verde: o parque com lago no coração da cidade #Shorts",
    "quando": "2026-12-20T12:41:08Z",
-   "views": 656,
+   "views": 665,
    "curtidas": 19,
    "comentarios": 4,
    "link": "https://youtu.be/P37x-Sg3oRo"
@@ -603,7 +612,7 @@
   {
    "titulo": "Piscinas de água quente em Mato Grosso? Leverger tem! #Shorts",
    "quando": "2026-12-20T11:51:30Z",
-   "views": 506,
+   "views": 509,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/ttZWMr_XecM"
@@ -611,7 +620,7 @@
   {
    "titulo": "Confresa: nome de dois rios, virou nome de empresa! #Shorts",
    "quando": "2026-12-20T11:25:10Z",
-   "views": 199,
+   "views": 200,
    "curtidas": 9,
    "comentarios": 5,
    "link": "https://youtu.be/BwUGhcbTcZc"
@@ -635,7 +644,7 @@
   {
    "titulo": "Tangará da Serra: a cidade com nome de pássaro #Shorts",
    "quando": "2026-12-20T06:47:37Z",
-   "views": 813,
+   "views": 815,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/jaWUkILGLMA"
@@ -651,7 +660,7 @@
   {
    "titulo": "Sorriso: a cidade que mais produz soja do mundo #Shorts",
    "quando": "2026-12-20T01:48:12Z",
-   "views": 223,
+   "views": 227,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/8GTFsCgYifM"
@@ -659,7 +668,7 @@
   {
    "titulo": "Alta Floresta: o avião DC-3 que virou ponto turístico #Shorts",
    "quando": "2026-12-19T23:14:25Z",
-   "views": 161,
+   "views": 164,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/BNFfbTlUOnk"
@@ -667,7 +676,7 @@
   {
    "titulo": "Colniza é maior que Sergipe? O gigante de Mato Grosso #Shorts",
    "quando": "2026-12-19T23:05:08Z",
-   "views": 222,
+   "views": 223,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/8FwuNyhiv7Q"
@@ -683,7 +692,7 @@
   {
    "titulo": "Chapada dos Guimarães: a cachoeira de 86 metros no cerrado #Shorts",
    "quando": "2026-12-19T07:10:03Z",
-   "views": 709,
+   "views": 717,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/SibsXEF0ERg"
@@ -691,7 +700,7 @@
   {
    "titulo": "Cuiabá: a ponte de cabos de aço no centro da América do Sul #Shorts",
    "quando": "2026-12-19T04:53:06Z",
-   "views": 1027,
+   "views": 1031,
    "curtidas": 36,
    "comentarios": 2,
    "link": "https://youtu.be/TDdnXLGcPtQ"
@@ -699,7 +708,7 @@
   {
    "titulo": "O que ver em Cuiabá? 5 lugares da capital que valem a visita #Shorts",
    "quando": "2026-12-19T02:26:31Z",
-   "views": 992,
+   "views": 994,
    "curtidas": 33,
    "comentarios": 8,
    "link": "https://youtu.be/6CXNfzWwsTg"
@@ -755,7 +764,7 @@
   {
    "titulo": "Nobres: a piscina natural de 6 metros que parece um aquário #Shorts",
    "quando": "2026-12-18T13:06:38Z",
-   "views": 442,
+   "views": 443,
    "curtidas": 13,
    "comentarios": 5,
    "link": "https://youtu.be/6PNX0D2HSjw"
@@ -787,7 +796,7 @@
   {
    "titulo": "Para onde vai a chuva de Mato Grosso? São 3 destinos #Shorts",
    "quando": "2026-12-17T18:36:12Z",
-   "views": 144,
+   "views": 145,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/JVXelBfYxoQ"
@@ -795,7 +804,7 @@
   {
    "titulo": "Como Mato Grosso colhe soja e milho no mesmo ano? #Shorts",
    "quando": "2026-12-17T15:45:14Z",
-   "views": 845,
+   "views": 846,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/7veVgRL9ReY"
@@ -803,7 +812,7 @@
   {
    "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #Shorts",
    "quando": "2026-12-17T13:42:04Z",
-   "views": 1083,
+   "views": 1084,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/RtPoo7hmJC4"
@@ -815,17 +824,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1FqUiXVPxjk"
-  },
-  {
-   "titulo": "Como o peixe do tanque chega no seu prato? #Shorts",
-   "quando": "2026-12-13T15:26:20Z",
-   "views": 38,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/xlfjkbaoLzM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Sapezal MT: a gigante do algodão #matogrossonomapa #matogrosso #sapezal",
+   "quando": "2026-12-23T03:37:19+0000",
+   "views": 2,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/3508440992879819/"
+  },
   {
    "titulo": "Luciara: safra de 61 milhões no Araguaia #matogrossonomapa #matogrosso #luciara",
    "quando": "2026-12-23T02:40:22+0000",
@@ -836,7 +844,7 @@
   {
    "titulo": "Já imaginou 586 mil bois numa cidade? Porto Esperidião, MT #matogrossonomapa #matogrosso #portoesperidiao",
    "quando": "2026-12-23T00:34:18+0000",
-   "views": 246,
+   "views": 250,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1205426525782272/"
   },
@@ -857,21 +865,21 @@
   {
    "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #matogrossonomapa #matogrosso #caceres",
    "quando": "2026-12-22T17:22:55+0000",
-   "views": 22,
+   "views": 23,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1565222678779240/"
   },
   {
    "titulo": "Pequena na população, gigante na colheita! #matogrossonomapa #matogrosso #santoantoniodoleste",
    "quando": "2026-12-22T15:42:32+0000",
-   "views": 83,
+   "views": 85,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1008922565247379/"
   },
   {
    "titulo": "Dom Aquino, a terra da água mineral de MT! #matogrossonomapa #matogrosso #domaquino",
    "quando": "2026-12-22T15:22:56+0000",
-   "views": 38,
+   "views": 39,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1511904751065675/"
   },
@@ -1098,13 +1106,6 @@
    "views": 439,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1934646417950362/"
-  },
-  {
-   "titulo": "Como o boi do Mato Grosso vira carne? #MatoGrossoNoMapa #Carne #MatoGrosso",
-   "quando": "2026-12-13T17:06:43+0000",
-   "views": 362,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1159457300206989/"
   }
  ],
  "pagina": {
@@ -1114,7 +1115,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3523,
-  "media_count": 148
+  "followers_count": 3531,
+  "media_count": 149
  }
 }

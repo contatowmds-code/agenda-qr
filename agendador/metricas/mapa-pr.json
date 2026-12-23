@@ -1,6 +1,22 @@
 {
- "conferido": "2026-12-23T03:26:40+00:00",
+ "conferido": "2026-12-23T05:58:09+00:00",
  "reels": [
+  {
+   "id": "17900427393428496",
+   "quando": "2026-12-23T03:54:51+0000",
+   "legenda": "Moreira Sales: 41 milhões de ovos por ano! #paranaensenomapa #parana #moreirasales",
+   "link": "https://www.instagram.com/reel/DhRtPABn0V4/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Pinhão",
+    "Astorga por favor"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18197456818409194",
    "quando": "2026-12-23T01:00:48+0000",
@@ -9,7 +25,6 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz guairaça"
    ],
@@ -31,7 +46,7 @@
    "legenda": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
    "link": "https://www.instagram.com/reel/DhQ7yyVCS16/",
    "tipo": "REELS",
-   "curtidas": 25,
+   "curtidas": 26,
    "comentarios": 2,
    "comentarios_top": [
     "Cadê guairaça",
@@ -46,7 +61,7 @@
    "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
-   "curtidas": 58,
+   "curtidas": 62,
    "comentarios": 7,
    "comentarios_top": [
     "Faz o de guairaça",
@@ -394,22 +409,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18156869572552794",
-   "quando": "2026-12-13T15:23:47+0000",
-   "legenda": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #ParanaenseNoMapa #Paranaguá",
-   "link": "https://www.instagram.com/reel/Dg5MPPgu1v2/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
+   "quando": "2026-12-23T03:51:34Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/LxqrdFxWC8c"
+  },
+  {
    "titulo": "Cornélio Procópio nasceu numa parada de trem #Shorts",
    "quando": "2026-12-23T00:58:15Z",
-   "views": 10,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/E9f_NkZN_3o"
@@ -417,7 +431,7 @@
   {
    "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #Shorts",
    "quando": "2026-12-22T23:29:42Z",
-   "views": 44,
+   "views": 56,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/y-nM6LzDCZ4"
@@ -425,7 +439,7 @@
   {
    "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
    "quando": "2026-12-22T20:39:40Z",
-   "views": 198,
+   "views": 258,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/m_DZN-9urso"
@@ -433,15 +447,15 @@
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 73,
-   "curtidas": 2,
+   "views": 108,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/5GJ2PJMZGBo"
   },
   {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #Shorts",
    "quando": "2026-12-22T17:00:19Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NB9l_30FN-0"
@@ -481,7 +495,7 @@
   {
    "titulo": "Por que Londrina tem esse nome? Homenagem às filhas de Londres #Shorts",
    "quando": "2026-12-20T16:26:57Z",
-   "views": 327,
+   "views": 328,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/HyOk6fr6TRo"
@@ -489,7 +503,7 @@
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #Shorts",
    "quando": "2026-12-20T14:36:01Z",
-   "views": 232,
+   "views": 234,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/p0y3PYjjKbw"
@@ -497,7 +511,7 @@
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 766,
+   "views": 767,
    "curtidas": 26,
    "comentarios": 8,
    "link": "https://youtu.be/dJpyr7htDhU"
@@ -505,7 +519,7 @@
   {
    "titulo": "Guaraqueçaba: Mata Atlântica preservada que só se alcança de barco #Shorts",
    "quando": "2026-12-20T11:43:53Z",
-   "views": 348,
+   "views": 350,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/8LkTD6iQTeI"
@@ -513,7 +527,7 @@
   {
    "titulo": "Carambeí: um pedacinho da Holanda no Paraná #Shorts",
    "quando": "2026-12-20T10:11:57Z",
-   "views": 252,
+   "views": 254,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/jq8LpsY4nYE"
@@ -545,7 +559,7 @@
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 397,
+   "views": 399,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -553,7 +567,7 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 1150,
+   "views": 1156,
    "curtidas": 38,
    "comentarios": 2,
    "link": "https://youtu.be/dfdr7kdQoSo"
@@ -577,7 +591,7 @@
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 1098,
+   "views": 1100,
    "curtidas": 30,
    "comentarios": 1,
    "link": "https://youtu.be/qQoutGpxbHQ"
@@ -657,7 +671,7 @@
   {
    "titulo": "Como funciona o Jardim Botânico de Curitiba? #Shorts",
    "quando": "2026-12-17T19:24:48Z",
-   "views": 425,
+   "views": 426,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CSKQIz4HByc"
@@ -697,7 +711,7 @@
   {
    "titulo": "Como o trem desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T15:33:18Z",
-   "views": 137,
+   "views": 138,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
@@ -717,17 +731,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_xVwJSGSSZs"
-  },
-  {
-   "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #Shorts",
-   "quando": "2026-12-13T15:21:32Z",
-   "views": 508,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/GEznV9uFN7o"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Moreira Sales: 41 milhões de ovos por ano! #paranaensenomapa #parana #moreirasales",
+   "quando": "2026-12-23T03:54:59+0000",
+   "views": 0,
+   "segundos": 132,
+   "link": "https://www.facebook.com/reel/2632506063930983/"
+  },
   {
    "titulo": "Cornélio Procópio nasceu numa parada de trem #paranaensenomapa #parana #cornelioprocopio",
    "quando": "2026-12-23T01:00:54+0000",
@@ -1000,13 +1013,6 @@
    "views": 208,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1171622395279256/"
-  },
-  {
-   "titulo": "Paranaguá, a cidade mais antiga do Paraná: igreja, forte e colégio #ParanaenseNoMapa #Paranaguá",
-   "quando": "2026-12-13T15:23:55+0000",
-   "views": 138,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/1722460465891364/"
   }
  ],
  "pagina": {
@@ -1016,7 +1022,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 270,
-  "media_count": 159
+  "followers_count": 276,
+  "media_count": 160
  }
 }

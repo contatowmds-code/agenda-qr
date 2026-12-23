@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T03:26:40+00:00",
+ "conferido": "2026-12-23T05:58:09+00:00",
  "reels": [
+  {
+   "id": "17928093327221283",
+   "quando": "2026-12-23T04:03:26+0000",
+   "legenda": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #nortenomapa #acre #brasileia",
+   "link": "https://www.instagram.com/reel/DhRuTDstc3P/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18046724945660433",
    "quando": "2026-12-23T01:09:34+0000",
    "legenda": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #nortenomapa #tocantins #sucupira",
    "link": "https://www.instagram.com/reel/DhRaZhWzlIZ/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 11,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Mapa"
    ],
@@ -31,8 +40,11 @@
    "legenda": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #nortenomapa #norte #araguaina",
    "link": "https://www.instagram.com/reel/DhRAJJVizAp/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [],
+   "comentarios_lidos": 0,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17917629921581292",
@@ -49,7 +61,7 @@
    "legenda": "Primavera de Rondônia: leite, café e muita água no Norte! #nortenomapa #norte #primaveraderondonia",
    "link": "https://www.instagram.com/reel/DhQoWs1BKV5/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -367,22 +379,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18656184592032373",
-   "quando": "2026-12-17T19:32:16+0000",
-   "legenda": "Como a floresta amazônica faz chover? #NorteNoMapa #Amazônia #RiosVoadores",
-   "link": "https://www.instagram.com/reel/DhD73aUMPJa/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #Shorts",
+   "quando": "2026-12-23T04:01:49Z",
+   "views": 20,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/PQpPQfZaPU0"
+  },
+  {
    "titulo": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #Shorts",
    "quando": "2026-12-23T01:07:04Z",
-   "views": 9,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/WH6unIAU1ZA"
@@ -390,7 +401,7 @@
   {
    "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #Shorts",
    "quando": "2026-12-22T23:25:42Z",
-   "views": 33,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d-k-_pbcbqs"
@@ -406,7 +417,7 @@
   {
    "titulo": "Araguaína (TO): a cidade que nasceu de uma estrada #Shorts",
    "quando": "2026-12-22T19:42:12Z",
-   "views": 9,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZYjO5Lmo93g"
@@ -414,7 +425,7 @@
   {
    "titulo": "Primavera de Rondônia: leite, café e muita água no Norte! #Shorts",
    "quando": "2026-12-22T17:49:40Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fhYN9qXoC34"
@@ -430,7 +441,7 @@
   {
    "titulo": "Já imaginou praia no cerrado? Conheça Palmas #Shorts",
    "quando": "2026-12-21T03:24:32Z",
-   "views": 545,
+   "views": 568,
    "curtidas": 20,
    "comentarios": 7,
    "link": "https://youtu.be/1qj5ADGSxhE"
@@ -454,7 +465,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 795,
+   "views": 800,
    "curtidas": 24,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -462,7 +473,7 @@
   {
    "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #Shorts",
    "quando": "2026-12-21T01:43:20Z",
-   "views": 118,
+   "views": 119,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0NZHOFHl5Cw"
@@ -494,7 +505,7 @@
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #Shorts",
    "quando": "2026-12-20T11:14:34Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4uYe28pI84A"
@@ -502,7 +513,7 @@
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #Shorts",
    "quando": "2026-12-20T10:26:07Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/x22XZrFEchk"
@@ -510,7 +521,7 @@
   {
    "titulo": "Breves (PA): a Capital das Ilhas do Marajó #Shorts",
    "quando": "2026-12-20T09:10:22Z",
-   "views": 54,
+   "views": 59,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p4hUnMz8INw"
@@ -558,7 +569,7 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #Shorts",
    "quando": "2026-12-19T13:15:09Z",
-   "views": 17,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7x4j8th74DU"
@@ -574,7 +585,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -614,7 +625,7 @@
   {
    "titulo": "Como a MRN tira bauxita da floresta? #Shorts",
    "quando": "2026-12-18T19:58:35Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/LGgriOgweNQ"
@@ -622,7 +633,7 @@
   {
    "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
    "quando": "2026-12-18T18:55:40Z",
-   "views": 164,
+   "views": 165,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/pdfQrwUMKdg"
@@ -638,7 +649,7 @@
   {
    "titulo": "Macapá: a única capital do Brasil cortada pelo Equador #Shorts",
    "quando": "2026-12-18T12:50:11Z",
-   "views": 201,
+   "views": 205,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Zc4RdWcsR90"
@@ -686,21 +697,20 @@
   {
    "titulo": "Como o Ver-o-Peso acorda Belém de madrugada? #Shorts",
    "quando": "2026-12-17T19:43:15Z",
-   "views": 98,
+   "views": 99,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/DYhrG1C4gLw"
-  },
-  {
-   "titulo": "Como a floresta amazônica faz chover? #Shorts",
-   "quando": "2026-12-17T19:34:55Z",
-   "views": 136,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/SeJG-yaM1SE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #nortenomapa #acre #brasileia",
+   "quando": "2026-12-23T04:03:33+0000",
+   "views": 0,
+   "segundos": 137,
+   "link": "https://www.facebook.com/reel/1040271082467664/"
+  },
   {
    "titulo": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #nortenomapa #tocantins #sucupira",
    "quando": "2026-12-23T01:09:40+0000",
@@ -851,7 +861,7 @@
   {
    "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #NorteNoMapa #Tocantins #Guaraí",
    "quando": "2026-12-19T22:59:47+0000",
-   "views": 231,
+   "views": 232,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1162194936693730/"
   },
@@ -973,13 +983,6 @@
    "views": 212,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1665564125048149/"
-  },
-  {
-   "titulo": "Como a floresta amazônica faz chover? #NorteNoMapa #Amazônia #RiosVoadores",
-   "quando": "2026-12-17T19:32:22+0000",
-   "views": 2,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/1949625576225873/"
   }
  ],
  "pagina": {
@@ -989,7 +992,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 50,
-  "media_count": 147
+  "followers_count": 51,
+  "media_count": 148
  }
 }
