@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-22T21:57:39+00:00",
+ "conferido": "2026-12-23T00:26:12+00:00",
  "reels": [
+  {
+   "id": "17900065974426444",
+   "quando": "2026-12-22T23:17:55+0000",
+   "legenda": "Serra dos Aimorés já foi Quilômetro 158! #mineironomapa #minasgerais #serradosaimores",
+   "link": "https://www.instagram.com/reel/DhRNoxpT_hq/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17918236242592119",
    "quando": "2026-12-22T21:02:40+0000",
    "legenda": "Já imaginou um mar no meio de Minas? Elói Mendes! #mineironomapa #minasgerais #eloimendes",
    "link": "https://www.instagram.com/reel/DhQ-KkzIwqc/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18126039778743856",
@@ -90,13 +99,13 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 380,
+   "curtidas": 387,
    "comentarios": 7,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
+    "Gerdal ( Guerdau).",
     "Não é só em ouro branco ela também pertence a congonhas posta a notícia verdadeira!",
     "Obrigado 😍😍 minha cidade",
-    "Gerdal ( Guerdau).",
     "👏👏"
    ],
    "comentarios_lidos": 5,
@@ -420,24 +429,23 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18140331685708699",
-   "quando": "2026-12-17T15:26:16+0000",
-   "legenda": "De onde vem o feijão tropeiro? #MineiroNoMapa #FeijãoTropeiro #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhDfphiBVsl/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
-   "quando": "2026-12-22T21:00:29Z",
-   "views": 0,
+   "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
+   "quando": "2026-12-22T23:15:35Z",
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/B7WwYQg18do"
+  },
+  {
+   "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
+   "quando": "2026-12-22T21:00:29Z",
+   "views": 112,
+   "curtidas": 9,
+   "comentarios": 3,
    "link": "https://youtu.be/OTznNAoeIx4"
   },
   {
@@ -451,15 +459,15 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 79,
-   "curtidas": 5,
+   "views": 97,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
   },
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
-   "views": 326,
+   "views": 337,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
@@ -743,17 +751,16 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/Ks5QnBK1lsI"
-  },
-  {
-   "titulo": "De onde vem o feijão tropeiro? #Shorts",
-   "quando": "2026-12-17T15:23:44Z",
-   "views": 210,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/u0BC3g4wP4U"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Serra dos Aimorés já foi Quilômetro 158! #mineironomapa #minasgerais #serradosaimores",
+   "quando": "2026-12-22T23:18:01+0000",
+   "views": 0,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/1946530610112148/"
+  },
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #mineironomapa #minasgerais #eloimendes",
    "quando": "2026-12-22T21:02:45+0000",
@@ -764,7 +771,7 @@
   {
    "titulo": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #mineironomapa #minasgerais #paiva",
    "quando": "2026-12-22T18:33:52+0000",
-   "views": 136,
+   "views": 149,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1698766045029409/"
   },
@@ -1026,13 +1033,6 @@
    "views": 111,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1880080029852824/"
-  },
-  {
-   "titulo": "De onde vem o feijão tropeiro? #MineiroNoMapa #FeijãoTropeiro #MinasGerais",
-   "quando": "2026-12-17T15:26:06+0000",
-   "views": 1,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/1216769744183241/"
   }
  ],
  "pagina": {
@@ -1042,7 +1042,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3361,
-  "media_count": 158
+  "followers_count": 3364,
+  "media_count": 159
  }
 }

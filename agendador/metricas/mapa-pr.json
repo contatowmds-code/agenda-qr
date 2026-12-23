@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-22T21:57:39+00:00",
+ "conferido": "2026-12-23T00:26:12+00:00",
  "reels": [
+  {
+   "id": "17982899090934568",
+   "quando": "2026-12-22T23:32:46+0000",
+   "legenda": "Já imaginou morar onde um rio divide dois estados? Santa Inês #paranaensenomapa #parana #santaines",
+   "link": "https://www.instagram.com/reel/DhRPTDMho2-/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17876622627648900",
    "quando": "2026-12-22T20:42:29+0000",
    "legenda": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
    "link": "https://www.instagram.com/reel/DhQ7yyVCS16/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 12,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Cadê guairaça",
     "Faz de Ibiporã por favor"
@@ -23,13 +32,14 @@
    "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 3,
+   "curtidas": 35,
+   "comentarios": 4,
    "comentarios_top": [
     "Faz o de guairaça",
+    "Altônia",
     "Mapa"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 1
   },
   {
@@ -384,32 +394,31 @@
    "legenda": "Como funciona o ônibus-tubo de Curitiba? #ParanaenseNoMapa #Curitiba #Ônibus",
    "link": "https://www.instagram.com/reel/Dg498BLBW6u/",
    "tipo": "REELS",
-   "curtidas": 70,
-   "comentarios": 0
-  },
-  {
-   "id": "18001895229015580",
-   "quando": "2026-12-13T11:33:49+0000",
-   "legenda": "Como o Madero funciona? Da cozinha central ao prato #ParanaenseNoMapa #Madero #Paraná",
-   "link": "https://www.instagram.com/reel/Dg4x43JBjTy/",
-   "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 69,
    "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
-   "quando": "2026-12-22T20:39:40Z",
-   "views": 2,
+   "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #Shorts",
+   "quando": "2026-12-22T23:29:42Z",
+   "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/y-nM6LzDCZ4"
+  },
+  {
+   "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
+   "quando": "2026-12-22T20:39:40Z",
+   "views": 116,
+   "curtidas": 5,
+   "comentarios": 2,
    "link": "https://youtu.be/m_DZN-9urso"
   },
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 14,
+   "views": 62,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/5GJ2PJMZGBo"
@@ -417,7 +426,7 @@
   {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #Shorts",
    "quando": "2026-12-22T17:00:19Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NB9l_30FN-0"
@@ -465,7 +474,7 @@
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #Shorts",
    "quando": "2026-12-20T14:36:01Z",
-   "views": 226,
+   "views": 230,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/p0y3PYjjKbw"
@@ -473,7 +482,7 @@
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 765,
+   "views": 766,
    "curtidas": 26,
    "comentarios": 8,
    "link": "https://youtu.be/dJpyr7htDhU"
@@ -505,7 +514,7 @@
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
    "quando": "2026-12-20T08:03:48Z",
-   "views": 767,
+   "views": 768,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/9l0bRxXqS2Y"
@@ -513,7 +522,7 @@
   {
    "titulo": "Cerro Azul: grutas gigantes perto de Curitiba #Shorts",
    "quando": "2026-12-20T04:55:38Z",
-   "views": 883,
+   "views": 884,
    "curtidas": 28,
    "comentarios": 1,
    "link": "https://youtu.be/dc8UZYTSbiM"
@@ -521,7 +530,7 @@
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 392,
+   "views": 396,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -529,7 +538,7 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 1141,
+   "views": 1149,
    "curtidas": 38,
    "comentarios": 2,
    "link": "https://youtu.be/dfdr7kdQoSo"
@@ -545,7 +554,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #Shorts",
    "quando": "2026-12-19T22:31:57Z",
-   "views": 272,
+   "views": 271,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/T9w0NAivgV8"
@@ -553,7 +562,7 @@
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 1099,
+   "views": 1098,
    "curtidas": 30,
    "comentarios": 1,
    "link": "https://youtu.be/qQoutGpxbHQ"
@@ -585,7 +594,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 847,
+   "views": 850,
    "curtidas": 28,
    "comentarios": 2,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -705,25 +714,24 @@
   {
    "titulo": "Como funciona o ônibus-tubo de Curitiba? #Shorts",
    "quando": "2026-12-13T13:16:34Z",
-   "views": 215,
+   "views": 216,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/ToLQUP7IIPg"
-  },
-  {
-   "titulo": "Como o Madero funciona? Da cozinha central ao prato #Shorts",
-   "quando": "2026-12-13T11:36:15Z",
-   "views": 197,
-   "curtidas": 4,
-   "comentarios": 1,
-   "link": "https://youtu.be/VwMAhjY8eZM"
   }
  ],
  "facebook": [
   {
+   "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #paranaensenomapa #parana #santaines",
+   "quando": "2026-12-22T23:32:52+0000",
+   "views": 0,
+   "segundos": 141,
+   "link": "https://www.facebook.com/reel/1214575017758876/"
+  },
+  {
    "titulo": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
    "quando": "2026-12-22T20:42:36+0000",
-   "views": 7,
+   "views": 89,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1099691206414586/"
   },
@@ -737,7 +745,7 @@
   {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #paranaensenomapa #parana #esperancanova",
    "quando": "2026-12-22T17:03:14+0000",
-   "views": 196,
+   "views": 197,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1537160564991345/"
   },
@@ -814,7 +822,7 @@
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T08:06:00+0000",
-   "views": 201,
+   "views": 202,
    "segundos": 86,
    "link": "https://www.facebook.com/reel/1208622141517899/"
   },
@@ -992,13 +1000,6 @@
    "views": 164,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/1149907334290239/"
-  },
-  {
-   "titulo": "Como o Madero funciona? Da cozinha central ao prato #ParanaenseNoMapa #Madero #Paraná",
-   "quando": "2026-12-13T11:33:55+0000",
-   "views": 129,
-   "segundos": 98,
-   "link": "https://www.facebook.com/reel/1684630526437363/"
   }
  ],
  "pagina": {
@@ -1008,7 +1009,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 243,
-  "media_count": 157
+  "followers_count": 254,
+  "media_count": 158
  }
 }

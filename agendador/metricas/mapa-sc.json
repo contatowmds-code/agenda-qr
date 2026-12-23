@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-22T21:57:39+00:00",
+ "conferido": "2026-12-23T00:26:12+00:00",
  "reels": [
+  {
+   "id": "18098929541673340",
+   "quando": "2026-12-23T00:19:21+0000",
+   "legenda": "Bela Vista do Toldo SC nasceu de toldos #catarinensenomapa #santacatarina #belavistadotoldo",
+   "link": "https://www.instagram.com/reel/DhRUpY2MQmk/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18104952689414443",
+   "quando": "2026-12-22T23:52:16+0000",
+   "legenda": "Palhoça: nasceu de casas de palha! #catarinensenomapa #santacatarina #palhoça",
+   "link": "https://www.instagram.com/reel/DhRRjUJBzvq/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17953137015362080",
    "quando": "2026-12-22T20:49:41+0000",
@@ -8,8 +27,15 @@
    "link": "https://www.instagram.com/reel/DhQ8sXOhdtH/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 4,
+   "comentarios_top": [
+    "Trinta",
+    "Arroio",
+    "Arroio Trinta santa Catarina",
+    "Arroio Trinta"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17952985212072373",
@@ -35,7 +61,7 @@
    "legenda": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
    "link": "https://www.instagram.com/reel/DhOJQEqKpYX/",
    "tipo": "REELS",
-   "curtidas": 125,
+   "curtidas": 130,
    "comentarios": 46,
    "comentarios_top": [
     "Campo alegre",
@@ -389,41 +415,29 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18109113485576131",
-   "quando": "2026-12-17T19:13:03+0000",
-   "legenda": "Salete (SC): a cidade com nome de santa e mais de 81 mil suínos #CatarinenseNoMapa #Salete #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhD5pzROHk-/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz de São José do Cedro!! Por favor"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18105100037441764",
-   "quando": "2026-12-17T18:18:10+0000",
-   "legenda": "Araranguá (SC): do Caminho dos Conventos aos 77 mil moradores #CatarinenseNoMapa #Ararangua #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhDzWu3xxsG/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz de São José do Cedro"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
+   "quando": "2026-12-23T00:16:10Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mdjRisR6TTo"
+  },
+  {
+   "titulo": "Palhoça: nasceu de casas de palha! #Shorts",
+   "quando": "2026-12-22T23:49:43Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/-zRCK7hVAR8"
+  },
+  {
    "titulo": "A capital catarinense da bolacha artesanal! #Shorts",
    "quando": "2026-12-22T20:47:40Z",
-   "views": 9,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Od0ws7TdbZE"
@@ -431,7 +445,7 @@
   {
    "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #Shorts",
    "quando": "2026-12-22T18:09:10Z",
-   "views": 16,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zybkqD9_kz4"
@@ -439,7 +453,7 @@
   {
    "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #Shorts",
    "quando": "2026-12-22T15:57:27Z",
-   "views": 58,
+   "views": 61,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cShT3GuVgVI"
@@ -447,7 +461,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 126,
+   "views": 128,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -495,7 +509,7 @@
   {
    "titulo": "Água quente saindo da terra? #Shorts",
    "quando": "2026-12-20T15:14:34Z",
-   "views": 71,
+   "views": 72,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/VsYuWIkiGQE"
@@ -511,7 +525,7 @@
   {
    "titulo": "Cachoeira de uns 90 m com caverna na base! #Shorts",
    "quando": "2026-12-20T12:17:50Z",
-   "views": 85,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/T7rxxfB-drE"
@@ -575,7 +589,7 @@
   {
    "titulo": "Navegantes: da vila de pescadores ao porto e ao aeroporto #Shorts",
    "quando": "2026-12-19T21:54:42Z",
-   "views": 383,
+   "views": 380,
    "curtidas": 16,
    "comentarios": 4,
    "link": "https://youtu.be/nMXhUu8Zlpg"
@@ -583,7 +597,7 @@
   {
    "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
    "quando": "2026-12-19T13:05:57Z",
-   "views": 120,
+   "views": 114,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/xSW1s4-OV0Q"
@@ -591,7 +605,7 @@
   {
    "titulo": "Gaspar: a cidade que veste a moda infantil do Brasil #Shorts",
    "quando": "2026-12-19T11:05:30Z",
-   "views": 78,
+   "views": 76,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/nPg_DydBIZ8"
@@ -607,7 +621,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 173,
+   "views": 172,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -615,7 +629,7 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 651,
+   "views": 653,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
@@ -639,7 +653,7 @@
   {
    "titulo": "5 passos para dimensionar o compressor de um freezer #Shorts",
    "quando": "2026-12-18T16:25:19Z",
-   "views": 39,
+   "views": 38,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UJdVVktO48A"
@@ -647,7 +661,7 @@
   {
    "titulo": "Embraco: 3 mitos sobre o frio da sua geladeira #Shorts",
    "quando": "2026-12-18T12:45:18Z",
-   "views": 30,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lPD25EUWMTo"
@@ -663,7 +677,7 @@
   {
    "titulo": "Você sabia? São Martinho já se chamou Praia Redonda #Shorts",
    "quando": "2026-12-18T05:31:44Z",
-   "views": 1132,
+   "views": 1131,
    "curtidas": 17,
    "comentarios": 2,
    "link": "https://youtu.be/Gyz4bmmLTkM"
@@ -723,36 +737,34 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/p4IpY0iCzeY"
-  },
-  {
-   "titulo": "Araranguá (SC): do Caminho dos Conventos aos 77 mil moradores #Shorts",
-   "quando": "2026-12-17T18:20:34Z",
-   "views": 40,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/4S7KYXdmQzA"
-  },
-  {
-   "titulo": "Como nascem as dunas da Joaquina, em Floripa? #Shorts",
-   "quando": "2026-12-17T18:14:03Z",
-   "views": 23,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/HKYrK77o50g"
   }
  ],
  "facebook": [
   {
+   "titulo": "Bela Vista do Toldo SC nasceu de toldos #catarinensenomapa #santacatarina #belavistadotoldo",
+   "quando": "2026-12-23T00:19:27+0000",
+   "views": 0,
+   "segundos": 120,
+   "link": "https://www.facebook.com/reel/1695436378630797/"
+  },
+  {
+   "titulo": "Palhoça: nasceu de casas de palha! #catarinensenomapa #santacatarina #palhoça",
+   "quando": "2026-12-22T23:52:23+0000",
+   "views": 0,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/2240779819981875/"
+  },
+  {
    "titulo": "A capital catarinense da bolacha artesanal! #catarinensenomapa #santacatarina #saomartinho",
    "quando": "2026-12-22T20:49:47+0000",
-   "views": 10,
+   "views": 11,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1324119939892357/"
   },
   {
    "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #catarinensenomapa #santacatarina #ipumirim",
    "quando": "2026-12-22T18:12:54+0000",
-   "views": 7,
+   "views": 8,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2193223901320477/"
   },
@@ -1007,20 +1019,6 @@
    "views": 2,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/2204473353794582/"
-  },
-  {
-   "titulo": "Araranguá (SC): do Caminho dos Conventos aos 77 mil moradores #CatarinenseNoMapa #Ararangua #SantaCatarina",
-   "quando": "2026-12-17T18:18:16+0000",
-   "views": 8,
-   "segundos": 94,
-   "link": "https://www.facebook.com/reel/1483279696693496/"
-  },
-  {
-   "titulo": "Como nascem as dunas da Joaquina, em Floripa? #CatarinenseNoMapa #Joaquina #Dunas",
-   "quando": "2026-12-17T18:14:51+0000",
-   "views": 0,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1915138279838045/"
   }
  ],
  "pagina": {
@@ -1031,6 +1029,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13616,
-  "media_count": 236
+  "media_count": 238
  }
 }

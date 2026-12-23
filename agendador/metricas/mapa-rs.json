@@ -1,15 +1,37 @@
 {
- "conferido": "2026-12-22T21:57:39+00:00",
+ "conferido": "2026-12-23T00:26:12+00:00",
  "reels": [
+  {
+   "id": "18657072025013495",
+   "quando": "2026-12-22T23:12:34+0000",
+   "legenda": "Flor tropical no frio gaúcho: isso é São José do Sul! #gauchonomapa #riograndedosul #saojosedosul",
+   "link": "https://www.instagram.com/reel/DhRNAwbNBNC/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Mapa"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 1
+  },
   {
    "id": "18152754970583414",
    "quando": "2026-12-22T21:11:21+0000",
    "legenda": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "link": "https://www.instagram.com/reel/DhQ_HCDyw-G/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 49,
+   "comentarios": 5,
+   "comentarios_top": [
+    "Santa Rosa",
+    "Ilha brasileira a princípio é brasileira",
+    "São Borja",
+    "Mapa"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18131872855907969",
@@ -17,7 +39,7 @@
    "legenda": "São Lourenço do Sul: onde Garibaldi esteve! #gauchonomapa #riograndedosul #saolourencodosul",
    "link": "https://www.instagram.com/reel/DhQ3LU8hDjs/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -26,7 +48,7 @@
    "legenda": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
    "link": "https://www.instagram.com/reel/DhQhxmphvP5/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -147,7 +169,7 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 736,
+   "curtidas": 739,
    "comentarios": 47,
    "comentarios_top": [
     "Essa é minha uruguaiana RGS",
@@ -433,30 +455,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18143216266650074",
-   "quando": "2026-12-17T18:07:29+0000",
-   "legenda": "Como a azeitona vira azeite no pampa gaúcho? #GauchoNoMapa #Azeite #Olival",
-   "link": "https://www.instagram.com/reel/DhDyHSBh-WQ/",
-   "tipo": "REELS",
-   "curtidas": 9,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Flor tropical no frio gaúcho: isso é São José do Sul! #Shorts",
+   "quando": "2026-12-22T23:09:37Z",
+   "views": 5,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/SKpChaG7C84"
+  },
+  {
    "titulo": "Onde o Brasil, o Uruguai e a Argentina se encontram! #Shorts",
    "quando": "2026-12-22T21:08:12Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 40,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N8cPkKXdCOY"
   },
   {
    "titulo": "São Lourenço do Sul: onde Garibaldi esteve! #Shorts",
    "quando": "2026-12-22T19:59:08Z",
-   "views": 8,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y5x2YuOblTw"
@@ -464,7 +485,7 @@
   {
    "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #Shorts",
    "quando": "2026-12-22T16:52:01Z",
-   "views": 16,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/z7Em4VRp0Fo"
@@ -472,16 +493,16 @@
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #Shorts",
    "quando": "2026-12-22T16:10:39Z",
-   "views": 82,
-   "curtidas": 5,
+   "views": 101,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/gFm9kPaWqCg"
   },
   {
    "titulo": "Já imaginou ficar 2 anos isolado? Barão do Triunfo #Shorts",
    "quando": "2026-12-21T04:20:26Z",
-   "views": 264,
-   "curtidas": 8,
+   "views": 266,
+   "curtidas": 9,
    "comentarios": 8,
    "link": "https://youtu.be/wPJdB3BjPKw"
   },
@@ -512,7 +533,7 @@
   {
    "titulo": "Venâncio Aires: a cidade da maior mateada do mundo! #Shorts",
    "quando": "2026-12-20T12:09:28Z",
-   "views": 392,
+   "views": 393,
    "curtidas": 12,
    "comentarios": 4,
    "link": "https://youtu.be/HcfEC-okgbk"
@@ -528,7 +549,7 @@
   {
    "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #Shorts",
    "quando": "2026-12-20T10:00:37Z",
-   "views": 769,
+   "views": 774,
    "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/yIi25HfpDO8"
@@ -544,8 +565,8 @@
   {
    "titulo": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #Shorts",
    "quando": "2026-12-20T07:05:18Z",
-   "views": 1198,
-   "curtidas": 40,
+   "views": 1199,
+   "curtidas": 41,
    "comentarios": 5,
    "link": "https://youtu.be/m1BQE-iBBk4"
   },
@@ -560,7 +581,7 @@
   {
    "titulo": "Cruz Alta: a cidade onde nasceu Érico Veríssimo #Shorts",
    "quando": "2026-12-20T04:29:41Z",
-   "views": 171,
+   "views": 173,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/IM_vSBfRLE8"
@@ -584,7 +605,7 @@
   {
    "titulo": "Erechim: o maior estádio do interior gaúcho #Shorts",
    "quando": "2026-12-19T22:51:56Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LCcbE84_NOw"
@@ -592,7 +613,7 @@
   {
    "titulo": "Nova Santa Rita: da capital do melão ao polo logístico #Shorts",
    "quando": "2026-12-19T22:11:44Z",
-   "views": 24,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uPsbwPiMjSI"
@@ -608,7 +629,7 @@
   {
    "titulo": "Passo Fundo: a única Capital Nacional da Literatura #Shorts",
    "quando": "2026-12-19T17:19:43Z",
-   "views": 442,
+   "views": 444,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/c1cvcZTKKMM"
@@ -624,7 +645,7 @@
   {
    "titulo": "Bagé: o forte de 1774 que guarda a fronteira gaúcha #Shorts",
    "quando": "2026-12-19T12:37:49Z",
-   "views": 74,
+   "views": 77,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/FtKAtrZdgdM"
@@ -640,7 +661,7 @@
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 1224,
+   "views": 1225,
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
@@ -656,7 +677,7 @@
   {
    "titulo": "Cachoeirinha ganhou o nome de uma cachoeira dinamitada #Shorts",
    "quando": "2026-12-19T02:59:26Z",
-   "views": 236,
+   "views": 237,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/WYyvGJjxgq8"
@@ -680,7 +701,7 @@
   {
    "titulo": "Mata RS: a cidade onde a floresta virou pedra #Shorts",
    "quando": "2026-12-19T01:16:42Z",
-   "views": 111,
+   "views": 112,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/-gdUbfFeIH0"
@@ -688,7 +709,7 @@
   {
    "titulo": "Tramontina: da ferraria em Carlos Barbosa ao mundo, passo a passo #Shorts",
    "quando": "2026-12-18T20:41:39Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AxY2JXJQfoc"
@@ -756,21 +777,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JF-eR9B-cYQ"
-  },
-  {
-   "titulo": "Como a azeitona vira azeite no pampa gaúcho? #Shorts",
-   "quando": "2026-12-17T18:09:58Z",
-   "views": 44,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/HqJCOBgcvtw"
   }
  ],
  "facebook": [
   {
+   "titulo": "Flor tropical no frio gaúcho: isso é São José do Sul! #gauchonomapa #riograndedosul #saojosedosul",
+   "quando": "2026-12-22T23:12:41+0000",
+   "views": 150,
+   "segundos": 139,
+   "link": "https://www.facebook.com/reel/1647563433339863/"
+  },
+  {
    "titulo": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "quando": "2026-12-22T21:11:14+0000",
-   "views": 49,
+   "views": 202,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2440573446698093/"
   },
@@ -784,14 +804,14 @@
   {
    "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
    "quando": "2026-12-22T16:54:56+0000",
-   "views": 153,
+   "views": 240,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/1191535686593400/"
   },
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #gauchonomapa #riograndedosul #bentogoncalves",
    "quando": "2026-12-22T16:13:41+0000",
-   "views": 73,
+   "views": 124,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1749384573569522/"
   },
@@ -1039,23 +1059,16 @@
    "views": 210,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1170610158846602/"
-  },
-  {
-   "titulo": "Como a azeitona vira azeite no pampa gaúcho? #GauchoNoMapa #Azeite #Olival",
-   "quando": "2026-12-17T18:07:36+0000",
-   "views": 198,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1907701567340971/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 32,
-  "fan_count": 32
+  "followers_count": 34,
+  "fan_count": 34
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2456,
-  "media_count": 224
+  "followers_count": 2468,
+  "media_count": 225
  }
 }
