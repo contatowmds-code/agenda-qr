@@ -2033,7 +2033,10 @@
   "sha256": "bd11bf34b48bfb802338dc49a5638f2c9f0b7fe7fdfde9061b0235117e66d3d5",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2604155.mp4",
   "gh_asset": 928860858,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube em espera até 23/12 13:37 (limite de envios do canal)"
+  }
  },
  {
   "id": "mapa-mt 5101704-v2 Barra do Bugres: só 29 mil moradores e um",
