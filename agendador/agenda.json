@@ -2012,7 +2012,7 @@
   "gh_asset": 928825338,
   "drive_apagado": true,
   "erros": {
-   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+   "youtube": "youtube em espera até 23/12 15:38 (limite de envios do canal)"
   }
  },
  {
