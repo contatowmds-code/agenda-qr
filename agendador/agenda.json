@@ -2006,5 +2006,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4312351-v2.mp4",
   "gh_asset": 929825496,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3101607 Alfenas: o mar doce de Minas e o café arábic",
+  "arquivo": "videos/mapa-mg-3101607.mp4",
+  "legenda": "Alfenas: o mar doce de Minas e o café arábica #mineironomapa #minasgerais #alfenas",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-23T15:53:58-03:00",
+  "drive_id": "1tJkrfhAqgAIZ132FxjwzVqZpMayTYbDN",
+  "tamanho": 171181341,
+  "ia": true,
+  "sha256": "7bbfbf43bf34148f17b792f0b8430966e157ae507457146b61c3f126947ea0d1"
  }
 ]
