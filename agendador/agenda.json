@@ -1900,7 +1900,10 @@
   "drive_id": "1WK70pk5cdBhW-sVR5OWrEIh4Ar9UF2YX",
   "tamanho": 157686085,
   "ia": true,
-  "sha256": "b91f7a018f4b521e99b217c8b1186ef1dfd8b40c115fd14f2ee5b9ac7816e3d4"
+  "sha256": "b91f7a018f4b521e99b217c8b1186ef1dfd8b40c115fd14f2ee5b9ac7816e3d4",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2507507-v2.mp4",
+  "gh_asset": 928235619,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3555000 Tupã, SP: a terra do ovo com parque de águas",
