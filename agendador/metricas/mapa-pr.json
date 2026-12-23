@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-23T00:26:12+00:00",
+ "conferido": "2026-12-23T03:26:40+00:00",
  "reels": [
+  {
+   "id": "18197456818409194",
+   "quando": "2026-12-23T01:00:48+0000",
+   "legenda": "Cornélio Procópio nasceu numa parada de trem #paranaensenomapa #parana #cornelioprocopio",
+   "link": "https://www.instagram.com/reel/DhRZZxSQIyU/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz guairaça"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17982899090934568",
    "quando": "2026-12-22T23:32:46+0000",
@@ -8,8 +23,7 @@
    "link": "https://www.instagram.com/reel/DhRPTDMho2-/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17876622627648900",
@@ -17,7 +31,7 @@
    "legenda": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
    "link": "https://www.instagram.com/reel/DhQ7yyVCS16/",
    "tipo": "REELS",
-   "curtidas": 12,
+   "curtidas": 25,
    "comentarios": 2,
    "comentarios_top": [
     "Cadê guairaça",
@@ -32,15 +46,17 @@
    "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
-   "curtidas": 35,
-   "comentarios": 4,
+   "curtidas": 58,
+   "comentarios": 7,
    "comentarios_top": [
     "Faz o de guairaça",
+    "Entre Rios do oeste ( Pr) tmb conhecido como a cidade da suinocultura e tem a festa nacional do suíno 🥳",
+    "Mapa",
     "Altônia",
     "Mapa"
    ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 1
+   "comentarios_lidos": 5,
+   "mapa_nos_comentarios": 2
   },
   {
    "id": "18007841633796793",
@@ -387,46 +403,45 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17933164983431138",
-   "quando": "2026-12-13T13:18:49+0000",
-   "legenda": "Como funciona o ônibus-tubo de Curitiba? #ParanaenseNoMapa #Curitiba #Ônibus",
-   "link": "https://www.instagram.com/reel/Dg498BLBW6u/",
-   "tipo": "REELS",
-   "curtidas": 69,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Cornélio Procópio nasceu numa parada de trem #Shorts",
+   "quando": "2026-12-23T00:58:15Z",
+   "views": 10,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/E9f_NkZN_3o"
+  },
+  {
    "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #Shorts",
    "quando": "2026-12-22T23:29:42Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 44,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/y-nM6LzDCZ4"
   },
   {
    "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
    "quando": "2026-12-22T20:39:40Z",
-   "views": 116,
-   "curtidas": 5,
-   "comentarios": 2,
+   "views": 198,
+   "curtidas": 9,
+   "comentarios": 3,
    "link": "https://youtu.be/m_DZN-9urso"
   },
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 62,
-   "curtidas": 1,
+   "views": 73,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/5GJ2PJMZGBo"
   },
   {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #Shorts",
    "quando": "2026-12-22T17:00:19Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NB9l_30FN-0"
@@ -434,7 +449,7 @@
   {
    "titulo": "Já imaginou tropa de porcos na estrada? #Shorts",
    "quando": "2026-12-21T02:48:41Z",
-   "views": 81,
+   "views": 82,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/w7ySpH_uA1U"
@@ -466,15 +481,15 @@
   {
    "titulo": "Por que Londrina tem esse nome? Homenagem às filhas de Londres #Shorts",
    "quando": "2026-12-20T16:26:57Z",
-   "views": 326,
-   "curtidas": 8,
+   "views": 327,
+   "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/HyOk6fr6TRo"
   },
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #Shorts",
    "quando": "2026-12-20T14:36:01Z",
-   "views": 230,
+   "views": 232,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/p0y3PYjjKbw"
@@ -514,7 +529,7 @@
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
    "quando": "2026-12-20T08:03:48Z",
-   "views": 768,
+   "views": 770,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/9l0bRxXqS2Y"
@@ -530,7 +545,7 @@
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 396,
+   "views": 397,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -538,7 +553,7 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 1149,
+   "views": 1150,
    "curtidas": 38,
    "comentarios": 2,
    "link": "https://youtu.be/dfdr7kdQoSo"
@@ -610,7 +625,7 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 556,
+   "views": 557,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -682,7 +697,7 @@
   {
    "titulo": "Como o trem desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T15:33:18Z",
-   "views": 136,
+   "views": 137,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
@@ -690,7 +705,7 @@
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
    "quando": "2026-12-13T18:36:26Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wRbB3AkHaZ8"
@@ -710,17 +725,16 @@
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/GEznV9uFN7o"
-  },
-  {
-   "titulo": "Como funciona o ônibus-tubo de Curitiba? #Shorts",
-   "quando": "2026-12-13T13:16:34Z",
-   "views": 216,
-   "curtidas": 6,
-   "comentarios": 0,
-   "link": "https://youtu.be/ToLQUP7IIPg"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Cornélio Procópio nasceu numa parada de trem #paranaensenomapa #parana #cornelioprocopio",
+   "quando": "2026-12-23T01:00:54+0000",
+   "views": 0,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/1979315876781076/"
+  },
   {
    "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #paranaensenomapa #parana #santaines",
    "quando": "2026-12-22T23:32:52+0000",
@@ -731,21 +745,21 @@
   {
    "titulo": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
    "quando": "2026-12-22T20:42:36+0000",
-   "views": 89,
+   "views": 111,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1099691206414586/"
   },
   {
    "titulo": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "quando": "2026-12-22T19:32:06+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1079430461874595/"
   },
   {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #paranaensenomapa #parana #esperancanova",
    "quando": "2026-12-22T17:03:14+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1537160564991345/"
   },
@@ -993,13 +1007,6 @@
    "views": 138,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1722460465891364/"
-  },
-  {
-   "titulo": "Como funciona o ônibus-tubo de Curitiba? #ParanaenseNoMapa #Curitiba #Ônibus",
-   "quando": "2026-12-13T13:18:56+0000",
-   "views": 164,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/1149907334290239/"
   }
  ],
  "pagina": {
@@ -1009,7 +1016,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 254,
-  "media_count": 158
+  "followers_count": 270,
+  "media_count": 159
  }
 }

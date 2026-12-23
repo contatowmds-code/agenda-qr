@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-23T00:26:12+00:00",
+ "conferido": "2026-12-23T03:26:40+00:00",
  "reels": [
+  {
+   "id": "18022689620966586",
+   "quando": "2026-12-23T03:01:16+0000",
+   "legenda": "Um lago azul dentro de uma mina de cobre em Caçapava do Sul! #gauchonomapa #riograndedosul #cacapavadosul",
+   "link": "https://www.instagram.com/reel/DhRnJlMhcQV/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18022080230992106",
+   "quando": "2026-12-23T02:00:20+0000",
+   "legenda": "Pouso Novo RS: 139 mil galinhas e 11 milhões de ovos #gauchonomapa #riograndedosul #pousonovo",
+   "link": "https://www.instagram.com/reel/DhRgNcKBzsE/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18657072025013495",
    "quando": "2026-12-22T23:12:34+0000",
    "legenda": "Flor tropical no frio gaúcho: isso é São José do Sul! #gauchonomapa #riograndedosul #saojosedosul",
    "link": "https://www.instagram.com/reel/DhRNAwbNBNC/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Mapa"
    ],
@@ -22,16 +40,17 @@
    "legenda": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "link": "https://www.instagram.com/reel/DhQ_HCDyw-G/",
    "tipo": "REELS",
-   "curtidas": 49,
-   "comentarios": 5,
+   "curtidas": 59,
+   "comentarios": 7,
    "comentarios_top": [
+    "Mapa",
     "Santa Rosa",
     "Ilha brasileira a princípio é brasileira",
     "São Borja",
     "Mapa"
    ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 1
+   "comentarios_lidos": 5,
+   "mapa_nos_comentarios": 2
   },
   {
    "id": "18131872855907969",
@@ -169,17 +188,17 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 739,
+   "curtidas": 744,
    "comentarios": 47,
    "comentarios_top": [
+    "Minha linda cidade Natal ❤️ que saudades ❤️",
     "Essa é minha uruguaiana RGS",
     "Panpa Gaúcho Frontera Argentina Itaqui RS 🌾🌾🍚 uruguaiana RS 🌾🌾🍚 Terra Arroz 🌾🍚",
-    "Minha linda cidade Natal ❤️ que saudades ❤️",
-    "Nova Bréscia 📍",
-    "Minha cidade Natal.😍",
     "Mapa - Eu sou de Uruguaiana",
-    "Minha terra Natal,Uruguaiana!!👏👏👏👏❤️",
-    "O maior porto seco e uma cidade totalmente negligenciada por seus políticos 🙄🙄muito triste."
+    "Nova Bréscia 📍",
+    "O maior porto seco e uma cidade totalmente negligenciada por seus políticos 🙄🙄muito triste.",
+    "Minha cidade Natal.😍",
+    "Minha terra Natal,Uruguaiana!!👏👏👏👏❤️"
    ],
    "comentarios_lidos": 39,
    "mapa_nos_comentarios": 9
@@ -430,54 +449,45 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18092608142703547",
-   "quando": "2026-12-17T19:44:42+0000",
-   "legenda": "Mata (RS): a cidade da pedra que já foi madeira #GaúchoNoMapa #Mata #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DhD9R3rhnIv/",
-   "tipo": "REELS",
-   "curtidas": 32,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Faz de condor",
-    "Faz dois lajeados",
-    "Mata"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18035957936919970",
-   "quando": "2026-12-17T18:57:23+0000",
-   "legenda": "Como nasce o cânion Itaimbezinho? Aparados da Serra #GauchoNoMapa #Itaimbezinho #Cânion",
-   "link": "https://www.instagram.com/reel/DhD323axru2/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Um lago azul dentro de uma mina de cobre em Caçapava do Sul! #Shorts",
+   "quando": "2026-12-23T02:58:36Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3TWOmCLG16s"
+  },
+  {
+   "titulo": "Pouso Novo RS: 139 mil galinhas e 11 milhões de ovos #Shorts",
+   "quando": "2026-12-23T01:57:53Z",
+   "views": 11,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ilJ3QRfymmI"
+  },
+  {
    "titulo": "Flor tropical no frio gaúcho: isso é São José do Sul! #Shorts",
    "quando": "2026-12-22T23:09:37Z",
-   "views": 5,
-   "curtidas": 0,
+   "views": 43,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/SKpChaG7C84"
   },
   {
    "titulo": "Onde o Brasil, o Uruguai e a Argentina se encontram! #Shorts",
    "quando": "2026-12-22T21:08:12Z",
-   "views": 40,
-   "curtidas": 1,
+   "views": 52,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/N8cPkKXdCOY"
   },
   {
    "titulo": "São Lourenço do Sul: onde Garibaldi esteve! #Shorts",
    "quando": "2026-12-22T19:59:08Z",
-   "views": 12,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/y5x2YuOblTw"
@@ -485,7 +495,7 @@
   {
    "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #Shorts",
    "quando": "2026-12-22T16:52:01Z",
-   "views": 31,
+   "views": 38,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/z7Em4VRp0Fo"
@@ -493,15 +503,15 @@
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #Shorts",
    "quando": "2026-12-22T16:10:39Z",
-   "views": 101,
-   "curtidas": 6,
+   "views": 133,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/gFm9kPaWqCg"
   },
   {
    "titulo": "Já imaginou ficar 2 anos isolado? Barão do Triunfo #Shorts",
    "quando": "2026-12-21T04:20:26Z",
-   "views": 266,
+   "views": 269,
    "curtidas": 9,
    "comentarios": 8,
    "link": "https://youtu.be/wPJdB3BjPKw"
@@ -525,8 +535,8 @@
   {
    "titulo": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #Shorts",
    "quando": "2026-12-20T12:31:56Z",
-   "views": 181,
-   "curtidas": 6,
+   "views": 183,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/QOVuubp5gKg"
   },
@@ -565,7 +575,7 @@
   {
    "titulo": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #Shorts",
    "quando": "2026-12-20T07:05:18Z",
-   "views": 1199,
+   "views": 1200,
    "curtidas": 41,
    "comentarios": 5,
    "link": "https://youtu.be/m1BQE-iBBk4"
@@ -605,7 +615,7 @@
   {
    "titulo": "Erechim: o maior estádio do interior gaúcho #Shorts",
    "quando": "2026-12-19T22:51:56Z",
-   "views": 22,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LCcbE84_NOw"
@@ -629,7 +639,7 @@
   {
    "titulo": "Passo Fundo: a única Capital Nacional da Literatura #Shorts",
    "quando": "2026-12-19T17:19:43Z",
-   "views": 444,
+   "views": 445,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/c1cvcZTKKMM"
@@ -661,7 +671,7 @@
   {
    "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
    "quando": "2026-12-19T08:38:23Z",
-   "views": 1225,
+   "views": 1226,
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
@@ -761,36 +771,34 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/AHzZ1Y7FYsA"
-  },
-  {
-   "titulo": "Mata (RS): a cidade da pedra que já foi madeira #Shorts",
-   "quando": "2026-12-17T19:46:19Z",
-   "views": 1014,
-   "curtidas": 12,
-   "comentarios": 4,
-   "link": "https://youtu.be/aAH2zo0KKZM"
-  },
-  {
-   "titulo": "Como nasce o cânion Itaimbezinho? Aparados da Serra #Shorts",
-   "quando": "2026-12-17T19:00:00Z",
-   "views": 139,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/JF-eR9B-cYQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Um lago azul dentro de uma mina de cobre em Caçapava do Sul! #gauchonomapa #riograndedosul #cacapavadosul",
+   "quando": "2026-12-23T03:01:08+0000",
+   "views": 0,
+   "segundos": 123,
+   "link": "https://www.facebook.com/reel/29656325310642951/"
+  },
+  {
+   "titulo": "Pouso Novo RS: 139 mil galinhas e 11 milhões de ovos #gauchonomapa #riograndedosul #pousonovo",
+   "quando": "2026-12-23T02:00:27+0000",
+   "views": 138,
+   "segundos": 128,
+   "link": "https://www.facebook.com/reel/1213609408013141/"
+  },
+  {
    "titulo": "Flor tropical no frio gaúcho: isso é São José do Sul! #gauchonomapa #riograndedosul #saojosedosul",
    "quando": "2026-12-22T23:12:41+0000",
-   "views": 150,
+   "views": 205,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1647563433339863/"
   },
   {
    "titulo": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "quando": "2026-12-22T21:11:14+0000",
-   "views": 202,
+   "views": 203,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2440573446698093/"
   },
@@ -804,14 +812,14 @@
   {
    "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
    "quando": "2026-12-22T16:54:56+0000",
-   "views": 240,
+   "views": 243,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/1191535686593400/"
   },
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #gauchonomapa #riograndedosul #bentogoncalves",
    "quando": "2026-12-22T16:13:41+0000",
-   "views": 124,
+   "views": 202,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1749384573569522/"
   },
@@ -860,7 +868,7 @@
   {
    "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #GauchoNoMapa #Gravatai #RioGrandeDoSul",
    "quando": "2026-12-20T10:02:55+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1491194149148041/"
   },
@@ -986,7 +994,7 @@
   {
    "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
    "quando": "2026-12-19T01:23:09+0000",
-   "views": 174,
+   "views": 175,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/1191788369974337/"
   },
@@ -1045,20 +1053,6 @@
    "views": 1,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1147721294726994/"
-  },
-  {
-   "titulo": "Mata (RS): a cidade da pedra que já foi madeira #GaúchoNoMapa #Mata #RioGrandeDoSul",
-   "quando": "2026-12-17T19:44:49+0000",
-   "views": 1,
-   "segundos": 103,
-   "link": "https://www.facebook.com/reel/1684068059848698/"
-  },
-  {
-   "titulo": "Como nasce o cânion Itaimbezinho? Aparados da Serra #GauchoNoMapa #Itaimbezinho #Cânion",
-   "quando": "2026-12-17T18:57:29+0000",
-   "views": 210,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/1170610158846602/"
   }
  ],
  "pagina": {
@@ -1068,7 +1062,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2468,
-  "media_count": 225
+  "followers_count": 2479,
+  "media_count": 227
  }
 }

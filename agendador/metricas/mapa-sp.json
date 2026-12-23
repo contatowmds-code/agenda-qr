@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-23T00:26:12+00:00",
+ "conferido": "2026-12-23T03:26:40+00:00",
  "reels": [
+  {
+   "id": "18087183224427794",
+   "quando": "2026-12-23T03:22:40+0000",
+   "legenda": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #paulistanomapa #saopaulo #piracicaba",
+   "link": "https://www.instagram.com/reel/DhRppJUNZSX/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18048899228836028",
+   "quando": "2026-12-23T02:17:53+0000",
+   "legenda": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #paulistanomapa #saopaulo #tuiuti",
+   "link": "https://www.instagram.com/reel/DhRiNw9BZ68/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17982093891176711",
    "quando": "2026-12-22T23:02:19+0000",
    "legenda": "Em Patrocínio Paulista, som alto dá multa! #paulistanomapa #saopaulo #patrociniopaulista",
    "link": "https://www.instagram.com/reel/DhRL4DLIRme/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "18088237382339451",
@@ -17,7 +35,7 @@
    "legenda": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
    "link": "https://www.instagram.com/reel/DhRAmjKhRj5/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -61,10 +79,10 @@
    "curtidas": 33,
    "comentarios": 5,
    "comentarios_top": [
+    "Guareí-SP",
     "Itapuí",
     "Jaboticabal SP... capital do amendoim...",
     "marapoama",
-    "Guareí-SP",
     "Bacuriti tem menos de 1000 habitante"
    ],
    "comentarios_lidos": 5,
@@ -94,7 +112,7 @@
    "legenda": "Araçatuba: a Capital do Boi Gordo, onde uma praça fixava o preço do boi #PaulistaNoMapa",
    "link": "https://www.instagram.com/reel/DhLXIFPBLbX/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -130,19 +148,19 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 279,
-   "comentarios": 20,
+   "curtidas": 291,
+   "comentarios": 22,
    "comentarios_top": [
     "São roque  por favor foi onde eu nasci terra do vinho.",
+    "Ebaaaaa finalmente minha cidade apareceu",
+    "👏👏👏",
+    "viva Botucatu-sp viva viva viva vivaaaaaa 🙏",
+    "Eu morava em Avaré agora eu moro em Botucatu eu gosto muito mora em Botucatu",
+    "Botucatu é uma cidade muito boa e também muito bonita meu vô mora aqui desde 1973",
     "Laranjal Paulista",
-    "Cidade natal😍 amo",
-    "Catanduva",
-    "Olha nois ai",
-    "Quero morar, não vejo a hora",
-    "Euuuuuuuuuu !!!🤩🤩🤩",
-    "Itapetininga"
+    "Cidade natal😍 amo"
    ],
-   "comentarios_lidos": 20,
+   "comentarios_lidos": 22,
    "mapa_nos_comentarios": 1
   },
   {
@@ -169,7 +187,7 @@
    "legenda": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKgLX4BgnQ/",
    "tipo": "REELS",
-   "curtidas": 98,
+   "curtidas": 99,
    "comentarios": 0
   },
   {
@@ -369,47 +387,45 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "18200616964395952",
-   "quando": "2026-12-17T18:43:18+0000",
-   "legenda": "Como a banana do Vale do Ribeira chega à feira? #PaulistaNoMapa #Banana #ValeDoRibeira",
-   "link": "https://www.instagram.com/reel/DhD2P-9ilKg/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18059222315805592",
-   "quando": "2026-12-17T18:02:28+0000",
-   "legenda": "Como o Butantan faz soro contra cobra? #PaulistaNoMapa #Butantan #Soro",
-   "link": "https://www.instagram.com/reel/DhDxjtZBlHm/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
-   "quando": "2026-12-22T23:00:48Z",
+   "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
+   "quando": "2026-12-23T03:20:32Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/CdliPEuVeR8"
+  },
+  {
+   "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #Shorts",
+   "quando": "2026-12-23T02:12:29Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3O_1O5qIGsU"
+  },
+  {
+   "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
+   "quando": "2026-12-22T23:00:48Z",
+   "views": 47,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/izZCjanHPKY"
   },
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 145,
-   "curtidas": 4,
+   "views": 197,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
   },
   {
    "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #Shorts",
    "quando": "2026-12-22T19:08:08Z",
-   "views": 12,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/MO_5Almv2qQ"
@@ -417,23 +433,23 @@
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 32,
-   "curtidas": 2,
+   "views": 53,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
   },
   {
    "titulo": "Já imaginou uma gruta com piscinas naturais em Arapeí? #Shorts",
    "quando": "2026-12-22T16:23:50Z",
-   "views": 17,
-   "curtidas": 1,
+   "views": 43,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/FofVxQtB5aU"
   },
   {
    "titulo": "Já imaginou uma cidade com menos de 1.500 moradores? #Shorts",
    "quando": "2026-12-21T04:28:12Z",
-   "views": 371,
+   "views": 379,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/sd0thdzlBfc"
@@ -441,7 +457,7 @@
   {
    "titulo": "Santa Rosa de Viterbo: a cidade que mudou de nome e lutou pelo antigo #Shorts",
    "quando": "2026-12-20T22:19:14Z",
-   "views": 31,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/uchHvsPrerQ"
@@ -457,7 +473,7 @@
   {
    "titulo": "Araçatuba: a Capital do Boi Gordo, onde uma praça fixava o preço do boi #Shorts",
    "quando": "2026-12-20T20:08:05Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TVgGa5FY1-A"
@@ -465,7 +481,7 @@
   {
    "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #Shorts",
    "quando": "2026-12-20T20:07:42Z",
-   "views": 23,
+   "views": 26,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3jj3jZo6ql8"
@@ -473,7 +489,7 @@
   {
    "titulo": "Potim: a cidade com nome de camarão que virou a Terra do Artesanato #Shorts",
    "quando": "2026-12-20T20:07:34Z",
-   "views": 97,
+   "views": 98,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/UX03ua7O7WQ"
@@ -481,7 +497,7 @@
   {
    "titulo": "Americana: fundada por americanos que fugiram da guerra #Shorts",
    "quando": "2026-12-20T20:07:25Z",
-   "views": 284,
+   "views": 285,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Hp9WHAoyPkw"
@@ -489,7 +505,7 @@
   {
    "titulo": "Já imaginou uma cidade chamada vento bom? Botucatu! #Shorts",
    "quando": "2026-12-20T20:07:11Z",
-   "views": 277,
+   "views": 278,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/8Uklf85v6d4"
@@ -497,7 +513,7 @@
   {
    "titulo": "Ouroeste: a cidade nova no papel com museu de 9 mil anos de história #Shorts",
    "quando": "2026-12-20T20:06:42Z",
-   "views": 71,
+   "views": 74,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/iYtjlYgyvTE"
@@ -505,7 +521,7 @@
   {
    "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #Shorts",
    "quando": "2026-12-20T20:05:27Z",
-   "views": 111,
+   "views": 112,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GwW7CzFsJlA"
@@ -513,7 +529,7 @@
   {
    "titulo": "Iguape: a maior cidade de São Paulo em território #Shorts",
    "quando": "2026-12-20T08:43:30Z",
-   "views": 467,
+   "views": 468,
    "curtidas": 18,
    "comentarios": 0,
    "link": "https://youtu.be/RQOHWDbZpt8"
@@ -521,7 +537,7 @@
   {
    "titulo": "Limeira: capital nacional da joia folheada e da laranja #Shorts",
    "quando": "2026-12-20T07:14:40Z",
-   "views": 112,
+   "views": 113,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/4eUKcPn0G3k"
@@ -529,7 +545,7 @@
   {
    "titulo": "Olímpia: procuravam petróleo e acharam água quente #Shorts",
    "quando": "2026-12-20T05:37:32Z",
-   "views": 282,
+   "views": 283,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/Wv03NkafdC4"
@@ -537,7 +553,7 @@
   {
    "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #Shorts",
    "quando": "2026-12-20T04:09:28Z",
-   "views": 383,
+   "views": 387,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/GPY6qnuN2Jk"
@@ -545,7 +561,7 @@
   {
    "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #Shorts",
    "quando": "2026-12-20T02:30:49Z",
-   "views": 94,
+   "views": 95,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/z3LO2RKZils"
@@ -553,7 +569,7 @@
   {
    "titulo": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #Shorts",
    "quando": "2026-12-19T23:09:06Z",
-   "views": 37,
+   "views": 38,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Z6YWw_XDwOE"
@@ -561,7 +577,7 @@
   {
    "titulo": "Cananéia: portugueses chegaram aqui em 1531 #Shorts",
    "quando": "2026-12-19T22:39:09Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HU9dT2rHxtg"
@@ -569,7 +585,7 @@
   {
    "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
    "quando": "2026-12-19T19:03:35Z",
-   "views": 202,
+   "views": 203,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/4AQeqbCp610"
@@ -593,7 +609,7 @@
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 192,
+   "views": 193,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
@@ -601,7 +617,7 @@
   {
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
-   "views": 284,
+   "views": 285,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
@@ -609,7 +625,7 @@
   {
    "titulo": "Campos do Jordão: a cidade a 1.628 metros de altitude #Shorts",
    "quando": "2026-12-19T08:57:50Z",
-   "views": 217,
+   "views": 218,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
@@ -617,7 +633,7 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 159,
+   "views": 160,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
@@ -625,7 +641,7 @@
   {
    "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
    "quando": "2026-12-19T04:38:12Z",
-   "views": 103,
+   "views": 104,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/AqSITY5fgaQ"
@@ -633,7 +649,7 @@
   {
    "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
    "quando": "2026-12-19T02:42:52Z",
-   "views": 607,
+   "views": 609,
    "curtidas": 17,
    "comentarios": 2,
    "link": "https://youtu.be/4PQTj8Ji9VM"
@@ -641,7 +657,7 @@
   {
    "titulo": "Como nasceu o Magalu? De uma loja de presentes em Franca #Shorts",
    "quando": "2026-12-19T00:54:54Z",
-   "views": 549,
+   "views": 550,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
@@ -657,7 +673,7 @@
   {
    "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
    "quando": "2026-12-18T19:29:00Z",
-   "views": 309,
+   "views": 310,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/pezEgxbDbOw"
@@ -665,7 +681,7 @@
   {
    "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
    "quando": "2026-12-18T18:21:37Z",
-   "views": 1027,
+   "views": 1028,
    "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/nMFJk0RySK0"
@@ -673,7 +689,7 @@
   {
    "titulo": "Brotas: a capital da aventura que significa nascente #Shorts",
    "quando": "2026-12-18T13:02:38Z",
-   "views": 562,
+   "views": 564,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/_wvBVKM7-YY"
@@ -681,7 +697,7 @@
   {
    "titulo": "Ilhabela: a ilha com montanha de 1.379 metros #Shorts",
    "quando": "2026-12-18T11:31:14Z",
-   "views": 285,
+   "views": 286,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
@@ -689,54 +705,45 @@
   {
    "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
    "quando": "2026-12-18T10:48:49Z",
-   "views": 625,
+   "views": 626,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/m5BGbecR9eA"
-  },
-  {
-   "titulo": "Como a banana do Vale do Ribeira chega à feira? #Shorts",
-   "quando": "2026-12-17T18:46:21Z",
-   "views": 276,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/eew-rx_IF_U"
-  },
-  {
-   "titulo": "Como o Butantan faz soro contra cobra? #Shorts",
-   "quando": "2026-12-17T18:05:17Z",
-   "views": 561,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/OMTdKuKJrsY"
   }
  ],
  "facebook": [
   {
+   "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #paulistanomapa #saopaulo #tuiuti",
+   "quando": "2026-12-23T02:36:49+0000",
+   "views": 7,
+   "segundos": 137,
+   "link": "https://www.facebook.com/reel/1434551918508116/"
+  },
+  {
    "titulo": "Em Patrocínio Paulista, som alto dá multa! #paulistanomapa #saopaulo #patrociniopaulista",
    "quando": "2026-12-22T23:24:16+0000",
-   "views": 22,
+   "views": 252,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/2980484078951842/"
   },
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
    "quando": "2026-12-22T21:42:19+0000",
-   "views": 215,
+   "views": 223,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1713930533717483/"
   },
   {
    "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #paulistanomapa #saopaulo #timburi",
    "quando": "2026-12-22T19:35:51+0000",
-   "views": 211,
+   "views": 214,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/4663877450494556/"
   },
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #paulistanomapa #saopaulo #rincao",
    "quando": "2026-12-22T17:41:31+0000",
-   "views": 189,
+   "views": 200,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1173290861978213/"
   },
@@ -771,7 +778,7 @@
   {
    "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-20T17:08:19+0000",
-   "views": 1,
+   "views": 3,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1211179991585453/"
   },
@@ -813,7 +820,7 @@
   {
    "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
    "quando": "2026-12-20T09:36:49+0000",
-   "views": 241,
+   "views": 242,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1310770537918157/"
   },
@@ -984,13 +991,6 @@
    "views": 0,
    "segundos": 67,
    "link": "https://www.facebook.com/reel/1537944388483230/"
-  },
-  {
-   "titulo": "Como o Butantan faz soro contra cobra? #PaulistaNoMapa #Butantan #Soro",
-   "quando": "2026-12-17T18:04:51+0000",
-   "views": 1,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1474907567524188/"
   }
  ],
  "pagina": {
@@ -1000,7 +1000,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 354,
-  "media_count": 157
+  "followers_count": 363,
+  "media_count": 159
  }
 }
