@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-23T05:58:09+00:00",
+ "conferido": "2026-12-23T09:00:56+00:00",
  "reels": [
+  {
+   "id": "18655142005045222",
+   "quando": "2026-12-23T08:01:56+0000",
+   "legenda": "Camboriú: a cidade onde o arroz manda #catarinensenomapa #santacatarina #camboriu",
+   "link": "https://www.instagram.com/reel/DhSJobKifR_/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18111958895576263",
    "quando": "2026-12-23T02:30:08+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhRjnUBTOri/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18098929541673340",
@@ -395,35 +404,29 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18043461860907312",
-   "quando": "2026-12-17T20:23:24+0000",
-   "legenda": "Leoberto Leal (SC): 71% da lavoura vem de uma só planta #CatarinenseNoMapa #LeobertoLeal #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhEBtUfTKcl/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "São José do Cedro!! Por favor"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Camboriú: a cidade onde o arroz manda #Shorts",
+   "quando": "2026-12-23T07:59:46Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3vq7lHxpML8"
+  },
+  {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #Shorts",
    "quando": "2026-12-23T02:26:32Z",
-   "views": 4,
-   "curtidas": 0,
+   "views": 8,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kYFraFGNtU8"
   },
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 896,
+   "views": 918,
    "curtidas": 14,
    "comentarios": 1,
    "link": "https://youtu.be/mdjRisR6TTo"
@@ -431,7 +434,7 @@
   {
    "titulo": "Palhoça: nasceu de casas de palha! #Shorts",
    "quando": "2026-12-22T23:49:43Z",
-   "views": 170,
+   "views": 187,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-zRCK7hVAR8"
@@ -439,7 +442,7 @@
   {
    "titulo": "A capital catarinense da bolacha artesanal! #Shorts",
    "quando": "2026-12-22T20:47:40Z",
-   "views": 30,
+   "views": 36,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Od0ws7TdbZE"
@@ -463,7 +466,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 148,
+   "views": 150,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -471,7 +474,7 @@
   {
    "titulo": "Trombudo Central, terra da ardósia #Shorts",
    "quando": "2026-12-21T04:14:52Z",
-   "views": 85,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/8Ibg_8McQyg"
@@ -495,7 +498,7 @@
   {
    "titulo": "Praia Grande: a Capital dos Cânions #Shorts",
    "quando": "2026-12-20T19:06:06Z",
-   "views": 31,
+   "views": 33,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/zT2tKsJtO_4"
@@ -519,7 +522,7 @@
   {
    "titulo": "Concórdia: a cidade das 400 tecnologias pro campo #Shorts",
    "quando": "2026-12-20T14:27:24Z",
-   "views": 116,
+   "views": 117,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/gPgjCi11_Kw"
@@ -723,17 +726,16 @@
    "curtidas": 1,
    "comentarios": 3,
    "link": "https://youtu.be/dWrVyr_HKO8"
-  },
-  {
-   "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #Shorts",
-   "quando": "2026-12-17T20:02:30Z",
-   "views": 50,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/1t16a89Mp4c"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Camboriú: a cidade onde o arroz manda #catarinensenomapa #santacatarina #camboriu",
+   "quando": "2026-12-23T08:02:02+0000",
+   "views": 2,
+   "segundos": 98,
+   "link": "https://www.facebook.com/reel/2342074699980800/"
+  },
   {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #catarinensenomapa #santacatarina #brunopolis",
    "quando": "2026-12-23T02:30:13+0000",
@@ -1006,13 +1008,6 @@
    "views": 4,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/1043729224735673/"
-  },
-  {
-   "titulo": "Maravilha (SC): a cidade que ganhou o nome de um grito de admiração #CatarinenseNoMapa #Maravilha #SantaCatarina",
-   "quando": "2026-12-17T20:00:07+0000",
-   "views": 3,
-   "segundos": 91,
-   "link": "https://www.facebook.com/reel/1031420290020349/"
   }
  ],
  "pagina": {
@@ -1022,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13613,
-  "media_count": 239
+  "followers_count": 13611,
+  "media_count": 240
  }
 }

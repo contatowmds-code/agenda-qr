@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-23T05:58:09+00:00",
+ "conferido": "2026-12-23T09:00:56+00:00",
  "reels": [
+  {
+   "id": "18133968440485483",
+   "quando": "2026-12-23T08:46:31+0000",
+   "legenda": "Duartina: a cidade do café arábica em SP #paulistanomapa #saopaulo #duartina",
+   "link": "https://www.instagram.com/reel/DhSOunqI7jm/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Fala de indiapora sp"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18087183224427794",
    "quando": "2026-12-23T03:22:40+0000",
@@ -8,8 +23,7 @@
    "link": "https://www.instagram.com/reel/DhRppJUNZSX/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18048899228836028",
@@ -26,7 +40,7 @@
    "legenda": "Em Patrocínio Paulista, som alto dá multa! #paulistanomapa #saopaulo #patrociniopaulista",
    "link": "https://www.instagram.com/reel/DhRL4DLIRme/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 13,
    "comentarios": 0
   },
   {
@@ -35,7 +49,7 @@
    "legenda": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
    "link": "https://www.instagram.com/reel/DhRAmjKhRj5/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 18,
    "comentarios": 0
   },
   {
@@ -148,7 +162,7 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 298,
+   "curtidas": 304,
    "comentarios": 22,
    "comentarios_top": [
     "São roque  por favor foi onde eu nasci terra do vinho.",
@@ -378,22 +392,21 @@
    "tipo": "REELS",
    "curtidas": 14,
    "comentarios": 0
-  },
-  {
-   "id": "18150445582586730",
-   "quando": "2026-12-18T10:52:20+0000",
-   "legenda": "Campos do Jordão: a cidade mais alta do Brasil #PaulistaNoMapa #CamposDoJordão #Turismo #Frio",
-   "link": "https://www.instagram.com/reel/DhFlJgbsuAD/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Duartina: a cidade do café arábica em SP #Shorts",
+   "quando": "2026-12-23T08:44:28Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/SelRBIWQ9g8"
+  },
+  {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 5,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
@@ -401,7 +414,7 @@
   {
    "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:12:29Z",
-   "views": 58,
+   "views": 72,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/3O_1O5qIGsU"
@@ -409,15 +422,15 @@
   {
    "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
    "quando": "2026-12-22T23:00:48Z",
-   "views": 60,
-   "curtidas": 0,
+   "views": 67,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/izZCjanHPKY"
   },
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 273,
+   "views": 292,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
@@ -425,7 +438,7 @@
   {
    "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #Shorts",
    "quando": "2026-12-22T19:08:08Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MO_5Almv2qQ"
@@ -433,7 +446,7 @@
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 75,
+   "views": 79,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
@@ -441,7 +454,7 @@
   {
    "titulo": "Já imaginou uma gruta com piscinas naturais em Arapeí? #Shorts",
    "quando": "2026-12-22T16:23:50Z",
-   "views": 62,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/FofVxQtB5aU"
@@ -537,7 +550,7 @@
   {
    "titulo": "Limeira: capital nacional da joia folheada e da laranja #Shorts",
    "quando": "2026-12-20T07:14:40Z",
-   "views": 115,
+   "views": 116,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/4eUKcPn0G3k"
@@ -701,14 +714,6 @@
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_YksnQ5HMOw"
-  },
-  {
-   "titulo": "Campos do Jordão: a cidade mais alta do Brasil #Shorts",
-   "quando": "2026-12-18T10:48:49Z",
-   "views": 627,
-   "curtidas": 6,
-   "comentarios": 1,
-   "link": "https://youtu.be/m5BGbecR9eA"
   }
  ],
  "facebook": [
@@ -722,7 +727,7 @@
   {
    "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #paulistanomapa #saopaulo #tuiuti",
    "quando": "2026-12-23T02:36:49+0000",
-   "views": 234,
+   "views": 235,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1434551918508116/"
   },
@@ -736,7 +741,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
    "quando": "2026-12-22T21:42:19+0000",
-   "views": 228,
+   "views": 234,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1713930533717483/"
   },
@@ -834,7 +839,7 @@
   {
    "titulo": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-20T09:09:09+0000",
-   "views": 215,
+   "views": 216,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2475880739816653/"
   },
@@ -1000,7 +1005,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 364,
-  "media_count": 159
+  "followers_count": 368,
+  "media_count": 160
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-23T05:58:09+00:00",
+ "conferido": "2026-12-23T09:00:56+00:00",
  "reels": [
+  {
+   "id": "17883168366634269",
+   "quando": "2026-12-23T08:37:09+0000",
+   "legenda": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #paranaensenomapa #parana #campinadosimao",
+   "link": "https://www.instagram.com/reel/DhSNo2iQUdg/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17900427393428496",
    "quando": "2026-12-23T03:54:51+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Pinhão",
     "Astorga por favor"
@@ -61,7 +70,7 @@
    "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
-   "curtidas": 62,
+   "curtidas": 63,
    "comentarios": 7,
    "comentarios_top": [
     "Faz o de guairaça",
@@ -400,30 +409,29 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18130974038473887",
-   "quando": "2026-12-13T17:01:53+0000",
-   "legenda": "Como o café do Paraná vira a sua xícara? #ParanaenseNoMapa #Café #Paraná",
-   "link": "https://www.instagram.com/reel/Dg5Xd7Rz9Ee/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
+   "quando": "2026-12-23T08:34:47Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mE_ieV07WvE"
+  },
+  {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
    "quando": "2026-12-23T03:51:34Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 8,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LxqrdFxWC8c"
   },
   {
    "titulo": "Cornélio Procópio nasceu numa parada de trem #Shorts",
    "quando": "2026-12-23T00:58:15Z",
-   "views": 14,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/E9f_NkZN_3o"
@@ -431,7 +439,7 @@
   {
    "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #Shorts",
    "quando": "2026-12-22T23:29:42Z",
-   "views": 56,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/y-nM6LzDCZ4"
@@ -439,7 +447,7 @@
   {
    "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
    "quando": "2026-12-22T20:39:40Z",
-   "views": 258,
+   "views": 273,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/m_DZN-9urso"
@@ -447,7 +455,7 @@
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 108,
+   "views": 140,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/5GJ2PJMZGBo"
@@ -463,7 +471,7 @@
   {
    "titulo": "Já imaginou tropa de porcos na estrada? #Shorts",
    "quando": "2026-12-21T02:48:41Z",
-   "views": 82,
+   "views": 83,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/w7ySpH_uA1U"
@@ -551,7 +559,7 @@
   {
    "titulo": "Cerro Azul: grutas gigantes perto de Curitiba #Shorts",
    "quando": "2026-12-20T04:55:38Z",
-   "views": 884,
+   "views": 885,
    "curtidas": 28,
    "comentarios": 1,
    "link": "https://youtu.be/dc8UZYTSbiM"
@@ -607,7 +615,7 @@
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 39,
+   "views": 40,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
@@ -615,7 +623,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -623,7 +631,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 850,
+   "views": 852,
    "curtidas": 28,
    "comentarios": 2,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -631,7 +639,7 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 182,
+   "views": 184,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/CjWReXiCnnY"
@@ -639,7 +647,7 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 557,
+   "views": 560,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
@@ -647,7 +655,7 @@
   {
    "titulo": "Como a Renault faz um carro por minuto no Paraná? #Shorts",
    "quando": "2026-12-19T00:34:51Z",
-   "views": 28,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3Ci_VMgYYhE"
@@ -655,7 +663,7 @@
   {
    "titulo": "5 passos de um hambúrguer Madero, de Ponta Grossa à mesa #Shorts",
    "quando": "2026-12-18T22:02:56Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7XBvrYD4RvY"
@@ -663,7 +671,7 @@
   {
    "titulo": "Madero: 6 mitos e verdades sobre a cozinha central #Shorts",
    "quando": "2026-12-18T16:36:15Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/g1Q8VLxdsco"
@@ -671,7 +679,7 @@
   {
    "titulo": "Como funciona o Jardim Botânico de Curitiba? #Shorts",
    "quando": "2026-12-17T19:24:48Z",
-   "views": 426,
+   "views": 427,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CSKQIz4HByc"
@@ -679,7 +687,7 @@
   {
    "titulo": "Onde três países se encontram em Foz do Iguaçu? #Shorts",
    "quando": "2026-12-17T18:50:32Z",
-   "views": 375,
+   "views": 376,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/E40d3m5NlFY"
@@ -687,7 +695,7 @@
   {
    "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #Shorts",
    "quando": "2026-12-17T18:25:34Z",
-   "views": 745,
+   "views": 746,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/sDKoqSJBYas"
@@ -695,7 +703,7 @@
   {
    "titulo": "Lixo que não é lixo: como Curitiba recicla #Shorts",
    "quando": "2026-12-17T17:55:25Z",
-   "views": 86,
+   "views": 87,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/anvtkAYp7KI"
@@ -703,7 +711,7 @@
   {
    "titulo": "Como o vento esculpiu Vila Velha? #Shorts",
    "quando": "2026-12-17T17:50:51Z",
-   "views": 215,
+   "views": 216,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NiNNrs1MH-c"
@@ -711,7 +719,7 @@
   {
    "titulo": "Como o trem desce a Serra do Mar? #Shorts",
    "quando": "2026-12-17T15:33:18Z",
-   "views": 138,
+   "views": 139,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
@@ -719,21 +727,20 @@
   {
    "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
    "quando": "2026-12-13T18:36:26Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wRbB3AkHaZ8"
-  },
-  {
-   "titulo": "Como o café do Paraná vira a sua xícara? #Shorts",
-   "quando": "2026-12-13T16:59:40Z",
-   "views": 16,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/_xVwJSGSSZs"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #paranaensenomapa #parana #campinadosimao",
+   "quando": "2026-12-23T08:37:17+0000",
+   "views": 1,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1524250762910704/"
+  },
   {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #paranaensenomapa #parana #moreirasales",
    "quando": "2026-12-23T03:54:59+0000",
@@ -758,7 +765,7 @@
   {
    "titulo": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
    "quando": "2026-12-22T20:42:36+0000",
-   "views": 111,
+   "views": 114,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1099691206414586/"
   },
@@ -1006,13 +1013,6 @@
    "views": 173,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1169327705682590/"
-  },
-  {
-   "titulo": "Como o café do Paraná vira a sua xícara? #ParanaenseNoMapa #Café #Paraná",
-   "quando": "2026-12-13T17:02:00+0000",
-   "views": 208,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1171622395279256/"
   }
  ],
  "pagina": {
@@ -1023,6 +1023,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 276,
-  "media_count": 160
+  "media_count": 161
  }
 }
