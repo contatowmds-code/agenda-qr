@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-23T17:03:52+00:00",
+ "conferido": "2026-12-23T20:04:01+00:00",
  "reels": [
+  {
+   "id": "17992594925883260",
+   "quando": "2026-12-23T17:42:43+0000",
+   "legenda": "Miguel Leão: a menor cidade do Piauí e do Nordeste #brasilnomapa #piaui #miguelleao",
+   "link": "https://www.instagram.com/reel/DhTMEVzudEH/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18092018303453167",
    "quando": "2026-12-23T15:59:45+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhTASUKxK6z/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18152448127599659",
@@ -357,22 +366,21 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18198155998403288",
-   "quando": "2026-12-13T17:36:08+0000",
-   "legenda": "Como a cana vira etanol e açúcar? #BrasilNoMapa #Cana #SãoPaulo",
-   "link": "https://www.instagram.com/reel/Dg5bYjWSjdH/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #Shorts",
+   "quando": "2026-12-23T17:40:23Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/zK4MdZsNy7g"
+  },
+  {
    "titulo": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #Shorts",
    "quando": "2026-12-23T16:40:14Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h5XycDXsusE"
@@ -380,7 +388,7 @@
   {
    "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #Shorts",
    "quando": "2026-12-23T16:39:02Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/txZweyJTZk4"
@@ -476,7 +484,7 @@
   {
    "titulo": "Acari (RN): o açude que vira cachoeira no sertão #Shorts",
    "quando": "2026-12-21T02:57:28Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KvzStg1ovlQ"
@@ -548,7 +556,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
    "quando": "2026-12-20T00:18:21Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Xd731vNzTRI"
@@ -620,7 +628,7 @@
   {
    "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #Shorts",
    "quando": "2026-12-18T22:17:28Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mB5UN7mfB14"
@@ -680,17 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uSacHeR2Z50"
-  },
-  {
-   "titulo": "Como a cana vira etanol e açúcar? #Shorts",
-   "quando": "2026-12-14T08:15:07Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/6IwFdrW--xg"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #brasilnomapa #piaui #miguelleao",
+   "quando": "2026-12-23T18:04:23+0000",
+   "views": 1,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/3026384584389231/"
+  },
   {
    "titulo": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #brasilnomapa #pernambuco #casinhas",
    "quando": "2026-12-23T16:01:37+0000",
@@ -701,7 +708,7 @@
   {
    "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
    "quando": "2026-12-23T14:04:28+0000",
-   "views": 118,
+   "views": 119,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1818491656118239/"
   },
@@ -743,7 +750,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #brasilnomapa #brasil #axixa",
    "quando": "2026-12-22T19:40:54+0000",
-   "views": 242,
+   "views": 243,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2641122449737920/"
   },
@@ -778,7 +785,7 @@
   {
    "titulo": "Boa Vista (RR): a capital inteira acima do Equador #brasilnomapa #brasil #boavista",
    "quando": "2026-12-21T04:26:47+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1966415411203530/"
   },
@@ -963,13 +970,6 @@
    "views": 146,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1416152627088787/"
-  },
-  {
-   "titulo": "Como a cana vira etanol e açúcar? #BrasilNoMapa #Cana #SãoPaulo",
-   "quando": "2026-12-13T17:37:57+0000",
-   "views": 169,
-   "segundos": 71,
-   "link": "https://www.facebook.com/reel/2064069314291691/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 137
+  "media_count": 138
  }
 }

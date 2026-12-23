@@ -1,15 +1,35 @@
 {
- "conferido": "2026-12-23T17:03:52+00:00",
+ "conferido": "2026-12-23T20:04:01+00:00",
  "reels": [
+  {
+   "id": "18120108892863486",
+   "quando": "2026-12-23T19:06:41+0000",
+   "legenda": "Alfenas: o mar doce de Minas e o café arábica #mineironomapa #minasgerais #alfenas",
+   "link": "https://www.instagram.com/reel/DhTVtCbNAPw/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Por favor coloca capim Branco",
+    "Capim Branco MG,do lado de Matozinhos"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17980650978170691",
    "quando": "2026-12-23T16:49:52+0000",
    "legenda": "Paracatu: a maior mina de ouro do Brasil #mineironomapa #minasgerais #paracatu",
    "link": "https://www.instagram.com/reel/DhTGBTRRmqU/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Essa população tá desatualizada de acordo com o ibge 2026"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18004803723051042",
@@ -117,7 +137,7 @@
    "legenda": "Santa Juliana: batata, cana e usina no Rio Araguari #mineironomapa #minasgerais #santajuliana",
    "link": "https://www.instagram.com/reel/DhMjyLcPefB/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 3,
    "comentarios_top": [
     "Sobralia mg",
@@ -167,15 +187,15 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 404,
+   "curtidas": 407,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
     "Gerdal ( Guerdau).",
     "Não é só em ouro branco ela também pertence a congonhas posta a notícia verdadeira!",
     "Obrigado 😍😍 minha cidade",
-    "👏👏",
-    "Minha cidade aí kkk"
+    "Minha cidade aí kkk",
+    "👏👏"
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
@@ -287,7 +307,7 @@
    "legenda": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKlUitBnZG/",
    "tipo": "REELS",
-   "curtidas": 42,
+   "curtidas": 43,
    "comentarios": 4,
    "comentarios_top": [
     "Uberaba vem surpreendendo a cada dia, crescendo com qualidade de vida e um povo hospitaleiro e acolhedor…\nFazendo do Triângulo SUL um polo tbm no Turismo",
@@ -421,38 +441,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18125225711070402",
-   "quando": "2026-12-18T18:58:15+0000",
-   "legenda": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
-   "link": "https://www.instagram.com/reel/DhGcvpni1rc/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
-   "quando": "2026-12-23T16:47:33Z",
+   "titulo": "Alfenas: o mar doce de Minas e o café arábica #Shorts",
+   "quando": "2026-12-23T19:04:35Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JWlEdGkzpvk"
+  },
+  {
+   "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
+   "quando": "2026-12-23T16:47:33Z",
+   "views": 72,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/ir9W7-Jrtd0"
   },
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 15,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 64,
+   "curtidas": 3,
+   "comentarios": 1,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
   },
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
    "quando": "2026-12-23T12:24:40Z",
-   "views": 17,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
@@ -460,15 +479,15 @@
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
    "quando": "2026-12-23T10:37:05Z",
-   "views": 20,
-   "curtidas": 0,
+   "views": 30,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MLF5SvfGyP0"
   },
   {
    "titulo": "Prados: a cidade mineira que vive de música desde 1977 #Shorts",
    "quando": "2026-12-23T09:17:20Z",
-   "views": 51,
+   "views": 52,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0rWmvK43sJ0"
@@ -476,15 +495,15 @@
   {
    "titulo": "Paraopeba MG: quase meio milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:42:47Z",
-   "views": 73,
+   "views": 80,
    "curtidas": 1,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/uuu7vumXzqU"
   },
   {
    "titulo": "Doresópolis: a sexta menor cidade de Minas #Shorts",
    "quando": "2026-12-23T01:17:42Z",
-   "views": 149,
+   "views": 164,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Ui4o1m6h3-Q"
@@ -492,7 +511,7 @@
   {
    "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
    "quando": "2026-12-22T23:15:35Z",
-   "views": 94,
+   "views": 98,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/B7WwYQg18do"
@@ -500,15 +519,15 @@
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
    "quando": "2026-12-22T21:00:29Z",
-   "views": 219,
-   "curtidas": 10,
+   "views": 224,
+   "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/OTznNAoeIx4"
   },
   {
    "titulo": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #Shorts",
    "quando": "2026-12-22T18:31:06Z",
-   "views": 34,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/gk0gDUg9jO4"
@@ -516,7 +535,7 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 150,
+   "views": 154,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
@@ -524,7 +543,7 @@
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
-   "views": 372,
+   "views": 373,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
@@ -564,7 +583,7 @@
   {
    "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #Shorts",
    "quando": "2026-12-20T16:48:30Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/WD_Q6qu49Nk"
@@ -572,7 +591,7 @@
   {
    "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #Shorts",
    "quando": "2026-12-20T16:18:17Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/rZY3b0KxrwM"
@@ -580,7 +599,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
    "quando": "2026-12-20T15:36:58Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/x9BtUK3x-t0"
@@ -588,7 +607,7 @@
   {
    "titulo": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #Shorts",
    "quando": "2026-12-20T14:56:16Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kncPQDnGJRE"
@@ -596,15 +615,15 @@
   {
    "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #Shorts",
    "quando": "2026-12-20T14:16:04Z",
-   "views": 6,
-   "curtidas": 0,
+   "views": 7,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/8D89DYiWX6Q"
   },
   {
    "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #Shorts",
    "quando": "2026-12-20T11:39:10Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/D3M5G0mb3KU"
@@ -612,7 +631,7 @@
   {
    "titulo": "Funilândia: a trilha com caverna, cânion e nascente #Shorts",
    "quando": "2026-12-20T11:04:49Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/L8HxRr-FBFo"
@@ -620,7 +639,7 @@
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #Shorts",
    "quando": "2026-12-20T10:07:40Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/G45zDLM-Jzw"
@@ -628,7 +647,7 @@
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #Shorts",
    "quando": "2026-12-20T09:26:53Z",
-   "views": 9,
+   "views": 12,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/SNPBNbIM67o"
@@ -636,7 +655,7 @@
   {
    "titulo": "Lima Duarte: parque de 1.488 hectares com grutas e picos #Shorts",
    "quando": "2026-12-20T08:12:53Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GN3WwWhL1DU"
@@ -644,7 +663,7 @@
   {
    "titulo": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #Shorts",
    "quando": "2026-12-20T06:56:12Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_xGzIo6x1Bs"
@@ -652,7 +671,7 @@
   {
    "titulo": "Catas Altas: 5 mil moradores e o maior PIB por pessoa do Brasil #Shorts",
    "quando": "2026-12-20T04:38:16Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/HKAcAz_VUKg"
@@ -660,7 +679,7 @@
   {
    "titulo": "Mariana: a mina de ouro de 120 m de profundidade #Shorts",
    "quando": "2026-12-20T01:39:43Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/n0G_Kxewx74"
@@ -668,7 +687,7 @@
   {
    "titulo": "Queijo da Canastra é julgado em Bambuí: veja como #Shorts",
    "quando": "2026-12-19T22:16:41Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eFWjeQA6SbQ"
@@ -700,7 +719,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
    "quando": "2026-12-19T11:48:53Z",
-   "views": 35,
+   "views": 36,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/TgRl9z68KtA"
@@ -716,7 +735,7 @@
   {
    "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #Shorts",
    "quando": "2026-12-19T04:40:55Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ORcaXRdt32c"
@@ -744,28 +763,27 @@
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/fdxTQQ9yB7g"
-  },
-  {
-   "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #Shorts",
-   "quando": "2026-12-18T18:55:54Z",
-   "views": 98,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/n48T4BHXpj8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Alfenas: o mar doce de Minas e o café arábica #mineironomapa #minasgerais #alfenas",
+   "quando": "2026-12-23T19:06:47+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1552217773480612/"
+  },
+  {
    "titulo": "Paracatu: a maior mina de ouro do Brasil #mineironomapa #minasgerais #paracatu",
    "quando": "2026-12-23T16:49:58+0000",
-   "views": 0,
+   "views": 3,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1174443691857673/"
   },
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #mineironomapa #minasgerais #presidentekubitschek",
    "quando": "2026-12-23T15:28:56+0000",
-   "views": 1,
+   "views": 5,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1233735618981089/"
   },
@@ -800,7 +818,7 @@
   {
    "titulo": "Doresópolis: a sexta menor cidade de Minas #mineironomapa #minasgerais #doresopolis",
    "quando": "2026-12-23T01:20:29+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/1486121483020343/"
   },
@@ -814,14 +832,14 @@
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #mineironomapa #minasgerais #eloimendes",
    "quando": "2026-12-22T21:02:45+0000",
-   "views": 1,
+   "views": 3,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1676090143360301/"
   },
   {
    "titulo": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #mineironomapa #minasgerais #paiva",
    "quando": "2026-12-22T18:33:52+0000",
-   "views": 166,
+   "views": 168,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1698766045029409/"
   },
@@ -1027,13 +1045,6 @@
    "views": 207,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1495389482542178/"
-  },
-  {
-   "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
-   "quando": "2026-12-18T18:58:23+0000",
-   "views": 176,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/2282556015622967/"
   }
  ],
  "pagina": {
@@ -1043,7 +1054,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3389,
-  "media_count": 166
+  "followers_count": 3395,
+  "media_count": 167
  }
 }

@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T17:03:52+00:00",
+ "conferido": "2026-12-23T20:04:01+00:00",
  "reels": [
+  {
+   "id": "17931210087447346",
+   "quando": "2026-12-23T18:49:43+0000",
+   "legenda": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #catarinensenomapa #santacatarina #palmeira",
+   "link": "https://www.instagram.com/reel/DhTTudZOtSe/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18125240531076012",
    "quando": "2026-12-23T16:20:41+0000",
    "legenda": "Irineópolis, a Capital Nacional do Trator em SC! #catarinensenomapa #santacatarina #irineopolis",
    "link": "https://www.instagram.com/reel/DhTCqwtC8X5/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "17913854892327101",
@@ -120,7 +129,7 @@
    "legenda": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
    "link": "https://www.instagram.com/reel/DhOJQEqKpYX/",
    "tipo": "REELS",
-   "curtidas": 131,
+   "curtidas": 132,
    "comentarios": 46,
    "comentarios_top": [
     "Campo alegre",
@@ -387,30 +396,29 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18147521293613516",
-   "quando": "2026-12-18T05:29:47+0000",
-   "legenda": "Você sabia? São Martinho já se chamou Praia Redonda #SãoMartinho #SantaCatarina #CatarinenseNoMapa",
-   "link": "https://www.instagram.com/reel/DhFANrDsWRa/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
-   "quando": "2026-12-23T16:16:59Z",
-   "views": 11,
+   "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #Shorts",
+   "quando": "2026-12-23T18:47:18Z",
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/bZW8965g8-E"
+  },
+  {
+   "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
+   "quando": "2026-12-23T16:16:59Z",
+   "views": 397,
+   "curtidas": 4,
+   "comentarios": 2,
    "link": "https://youtu.be/33QeXQVtk3s"
   },
   {
    "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
    "quando": "2026-12-23T13:52:58Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/UD4i6opAeRk"
@@ -418,15 +426,15 @@
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
    "quando": "2026-12-23T12:13:15Z",
-   "views": 6,
-   "curtidas": 0,
+   "views": 12,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/GrTJ7r5kZ78"
   },
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 10,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
@@ -434,7 +442,7 @@
   {
    "titulo": "Camboriú: a cidade onde o arroz manda #Shorts",
    "quando": "2026-12-23T07:59:46Z",
-   "views": 132,
+   "views": 146,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/3vq7lHxpML8"
@@ -442,7 +450,7 @@
   {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #Shorts",
    "quando": "2026-12-23T02:26:32Z",
-   "views": 21,
+   "views": 24,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kYFraFGNtU8"
@@ -450,7 +458,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 945,
+   "views": 949,
    "curtidas": 14,
    "comentarios": 1,
    "link": "https://youtu.be/mdjRisR6TTo"
@@ -458,8 +466,8 @@
   {
    "titulo": "Palhoça: nasceu de casas de palha! #Shorts",
    "quando": "2026-12-22T23:49:43Z",
-   "views": 240,
-   "curtidas": 3,
+   "views": 292,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/-zRCK7hVAR8"
   },
@@ -474,7 +482,7 @@
   {
    "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #Shorts",
    "quando": "2026-12-22T18:09:10Z",
-   "views": 71,
+   "views": 72,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zybkqD9_kz4"
@@ -490,7 +498,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 158,
+   "views": 164,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -570,7 +578,7 @@
   {
    "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #Shorts",
    "quando": "2026-12-20T10:47:20Z",
-   "views": 212,
+   "views": 213,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/sikcBaaJ6ik"
@@ -578,7 +586,7 @@
   {
    "titulo": "Piçarras: 6 km de orla com Bandeira Azul #Shorts",
    "quando": "2026-12-20T09:23:03Z",
-   "views": 206,
+   "views": 208,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/Po7WVIFU5iY"
@@ -586,7 +594,7 @@
   {
    "titulo": "Palhoça: a cidade que nasceu de cabanas de palha #Shorts",
    "quando": "2026-12-20T09:14:48Z",
-   "views": 461,
+   "views": 462,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/efOTxloKpRA"
@@ -594,7 +602,7 @@
   {
    "titulo": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #Shorts",
    "quando": "2026-12-20T05:53:09Z",
-   "views": 384,
+   "views": 385,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/LMoJayatDBM"
@@ -602,7 +610,7 @@
   {
    "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #Shorts",
    "quando": "2026-12-20T04:20:59Z",
-   "views": 116,
+   "views": 117,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/sPSyKzlqHNc"
@@ -710,21 +718,20 @@
    "curtidas": 17,
    "comentarios": 2,
    "link": "https://youtu.be/Gyz4bmmLTkM"
-  },
-  {
-   "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #Shorts",
-   "quando": "2026-12-18T04:56:58Z",
-   "views": 61,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/FrlSfGOk06Q"
   }
  ],
  "facebook": [
   {
+   "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #catarinensenomapa #santacatarina #palmeira",
+   "quando": "2026-12-23T18:49:34+0000",
+   "views": 1,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/1466916412092457/"
+  },
+  {
    "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #catarinensenomapa #santacatarina #irineopolis",
    "quando": "2026-12-23T16:20:32+0000",
-   "views": 3,
+   "views": 9,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/2960818600959387/"
   },
@@ -745,7 +752,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #catarinensenomapa #santacatarina #guatambu",
    "quando": "2026-12-23T10:23:36+0000",
-   "views": 10,
+   "views": 13,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1195516409531505/"
   },
@@ -808,7 +815,7 @@
   {
    "titulo": "Trombudo Central, terra da ardósia #catarinensenomapa #santacatarina #trombudocentral",
    "quando": "2026-12-21T04:17:31+0000",
-   "views": 8,
+   "views": 9,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/2927908364251306/"
   },
@@ -993,13 +1000,6 @@
    "views": 0,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/3013098442422893/"
-  },
-  {
-   "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #CatarinenseNoMapa #SaoJoseDoCedro #SantaCatari",
-   "quando": "2026-12-18T04:59:40+0000",
-   "views": 7,
-   "segundos": 152,
-   "link": "https://www.facebook.com/reel/1483221966663903/"
   }
  ],
  "pagina": {
@@ -1009,7 +1009,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13616,
-  "media_count": 244
+  "followers_count": 13618,
+  "media_count": 245
  }
 }

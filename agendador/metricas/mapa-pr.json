@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T17:03:52+00:00",
+ "conferido": "2026-12-23T20:04:01+00:00",
  "reels": [
+  {
+   "id": "18116309324268425",
+   "quando": "2026-12-23T18:39:19+0000",
+   "legenda": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #paranaensenomapa #parana #catanduvas",
+   "link": "https://www.instagram.com/reel/DhTSfsqB8s8/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18158552812548841",
    "quando": "2026-12-23T16:58:52+0000",
    "legenda": "Umuarama tem Torre Eiffel e frango no tijolo #paranaensenomapa #parana #umuarama",
    "link": "https://www.instagram.com/reel/DhTHAZUqaKN/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18121206290158029",
@@ -107,13 +116,13 @@
    "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
-   "curtidas": 86,
+   "curtidas": 89,
    "comentarios": 10,
    "comentarios_top": [
     "Faz o de guairaça",
-    "Entre Rios do oeste ( Pr) tmb conhecido como a cidade da suinocultura e tem a festa nacional do suíno 🥳",
-    "Mapa",
     "Cidade nao tem porcos, os porcos vivem no município.",
+    "Mapa",
+    "Entre Rios do oeste ( Pr) tmb conhecido como a cidade da suinocultura e tem a festa nacional do suíno 🥳",
     "Mapa",
     "Altônia",
     "Mapa"
@@ -248,7 +257,7 @@
    "legenda": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #ParanaenseNoMapa #Paraná",
    "link": "https://www.instagram.com/reel/DhKbr4uRGT0/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -403,30 +412,29 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "18051767384824023",
-   "quando": "2026-12-17T18:24:04+0000",
-   "legenda": "Como se chega na Ilha do Mel, a ilha sem carros? #ParanaenseNoMapa #IlhaDoMel #Paraná",
-   "link": "https://www.instagram.com/reel/DhDz8LNnL4H/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #Shorts",
+   "quando": "2026-12-23T18:36:27Z",
+   "views": 44,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/RGixCE2edqk"
+  },
+  {
    "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #Shorts",
    "quando": "2026-12-23T16:55:31Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 130,
+   "curtidas": 8,
+   "comentarios": 4,
    "link": "https://youtu.be/cF466b-N0mM"
   },
   {
    "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
    "quando": "2026-12-23T14:18:03Z",
-   "views": 723,
+   "views": 889,
    "curtidas": 17,
    "comentarios": 6,
    "link": "https://youtu.be/DmFaQCDcIEQ"
@@ -434,8 +442,8 @@
   {
    "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #Shorts",
    "quando": "2026-12-23T12:55:19Z",
-   "views": 48,
-   "curtidas": 1,
+   "views": 73,
+   "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/BxVcvRmQeLE"
   },
@@ -482,17 +490,17 @@
   {
    "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
    "quando": "2026-12-22T20:39:40Z",
-   "views": 382,
-   "curtidas": 12,
+   "views": 421,
+   "curtidas": 13,
    "comentarios": 5,
    "link": "https://youtu.be/m_DZN-9urso"
   },
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 210,
-   "curtidas": 4,
-   "comentarios": 2,
+   "views": 228,
+   "curtidas": 5,
+   "comentarios": 3,
    "link": "https://youtu.be/5GJ2PJMZGBo"
   },
   {
@@ -554,7 +562,7 @@
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 771,
+   "views": 796,
    "curtidas": 26,
    "comentarios": 8,
    "link": "https://youtu.be/dJpyr7htDhU"
@@ -658,7 +666,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 53,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -666,7 +674,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 854,
+   "views": 864,
    "curtidas": 28,
    "comentarios": 2,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -726,35 +734,34 @@
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/E40d3m5NlFY"
-  },
-  {
-   "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #Shorts",
-   "quando": "2026-12-17T18:25:34Z",
-   "views": 750,
-   "curtidas": 8,
-   "comentarios": 1,
-   "link": "https://youtu.be/sDKoqSJBYas"
   }
  ],
  "facebook": [
   {
+   "titulo": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #paranaensenomapa #parana #catanduvas",
+   "quando": "2026-12-23T18:39:11+0000",
+   "views": 4,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1159843773354897/"
+  },
+  {
    "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #paranaensenomapa #parana #umuarama",
    "quando": "2026-12-23T16:58:42+0000",
-   "views": 0,
+   "views": 131,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2786816615104850/"
   },
   {
    "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #paranaensenomapa #parana #portoamazonas",
    "quando": "2026-12-23T14:20:41+0000",
-   "views": 16,
+   "views": 63,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1166402886027329/"
   },
   {
    "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #paranaensenomapa #parana #ventania",
    "quando": "2026-12-23T13:23:50+0000",
-   "views": 24,
+   "views": 34,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/4574614726131714/"
   },
@@ -789,14 +796,14 @@
   {
    "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #paranaensenomapa #parana #santaines",
    "quando": "2026-12-22T23:32:52+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 141,
    "link": "https://www.facebook.com/reel/1214575017758876/"
   },
   {
    "titulo": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
    "quando": "2026-12-22T20:42:36+0000",
-   "views": 115,
+   "views": 117,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1099691206414586/"
   },
@@ -880,7 +887,7 @@
   {
    "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T09:47:24+0000",
-   "views": 205,
+   "views": 206,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1875342186990992/"
   },
@@ -1009,13 +1016,6 @@
    "views": 202,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/1523748756320755/"
-  },
-  {
-   "titulo": "Como se chega na Ilha do Mel, a ilha sem carros? #ParanaenseNoMapa #IlhaDoMel #Paraná",
-   "quando": "2026-12-17T18:23:53+0000",
-   "views": 50,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/2347408086109350/"
   }
  ],
  "pagina": {
@@ -1026,6 +1026,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 289,
-  "media_count": 165
+  "media_count": 166
  }
 }

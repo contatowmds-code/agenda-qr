@@ -1,15 +1,44 @@
 {
- "conferido": "2026-12-23T17:03:52+00:00",
+ "conferido": "2026-12-23T20:04:01+00:00",
  "reels": [
+  {
+   "id": "18232751245339746",
+   "quando": "2026-12-23T19:21:00+0000",
+   "legenda": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #paulistanomapa #saopaulo #itanhaem",
+   "link": "https://www.instagram.com/reel/DhTXViNOJ8I/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18126045550948876",
+   "quando": "2026-12-23T17:12:05+0000",
+   "legenda": "Ribeirão dos Índios, a terra da cana que faz 30 anos #paulistanomapa #saopaulo #ribeiraodosindios",
+   "link": "https://www.instagram.com/reel/DhTIjp4M7wC/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Guareí",
+    "Pardinho 📍"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17925528414245164",
    "quando": "2026-12-23T15:47:00+0000",
    "legenda": "Itaberá: a cidade da pedra brilhante #paulistanomapa #saopaulo #itabera",
    "link": "https://www.instagram.com/reel/DhS-yUAhYE4/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Guareí"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17920742430480325",
@@ -18,7 +47,12 @@
    "link": "https://www.instagram.com/reel/DhSwZobhjG7/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "Guareí"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18140047699739314",
@@ -26,7 +60,7 @@
    "legenda": "Turiúba: a Cidade Facho de Luz de SP #paulistanomapa #saopaulo #turiuba",
    "link": "https://www.instagram.com/reel/DhSbEFbvUR2/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 1,
    "comentarios_top": [
     "Guareí,por favor\n1°"
@@ -41,11 +75,12 @@
    "link": "https://www.instagram.com/reel/DhSOunqI7jm/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 1,
+   "comentarios": 2,
    "comentarios_top": [
+    "Guareí",
     "Fala de indiapora sp"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -55,7 +90,12 @@
    "link": "https://www.instagram.com/reel/DhRppJUNZSX/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "Guareí"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18048899228836028",
@@ -72,7 +112,7 @@
    "legenda": "Em Patrocínio Paulista, som alto dá multa! #paulistanomapa #saopaulo #patrociniopaulista",
    "link": "https://www.instagram.com/reel/DhRL4DLIRme/",
    "tipo": "REELS",
-   "curtidas": 32,
+   "curtidas": 33,
    "comentarios": 2,
    "comentarios_top": [
     "Itatiba-SP conhecida pelo setor moveleiro",
@@ -205,17 +245,17 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 335,
+   "curtidas": 350,
    "comentarios": 25,
    "comentarios_top": [
     "São roque  por favor foi onde eu nasci terra do vinho.",
+    "Amo Botucatu!!! Vários maiores amores da minha vida nasceram em Botucatu! Na verdade, lá tem muito mais !!!!😍😍😍",
+    "Paranapanema??",
+    "já morei em Botucatu ...... é bom pra quem é aposentado e com dinheiro .",
     "Ebaaaaa finalmente minha cidade apareceu",
     "👏👏👏",
     "viva Botucatu-sp viva viva viva vivaaaaaa 🙏",
-    "Eu morava em Avaré agora eu moro em Botucatu eu gosto muito mora em Botucatu",
-    "Botucatu é uma cidade muito boa e também muito bonita meu vô mora aqui desde 1973",
-    "Laranjal Paulista",
-    "Cidade natal😍 amo"
+    "Eu morava em Avaré agora eu moro em Botucatu eu gosto muito mora em Botucatu"
    ],
    "comentarios_lidos": 25,
    "mapa_nos_comentarios": 1
@@ -390,27 +430,33 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17924369025535850",
-   "quando": "2026-12-18T19:52:26+0000",
-   "legenda": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #PaulistaNoMapa #Citrosuco #Laranja",
-   "link": "https://www.instagram.com/reel/DhGi9ieqG0I/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18110211886995606",
-   "quando": "2026-12-18T19:30:10+0000",
-   "legenda": "Ubatuba: 102 praias em 106 km de costa #PaulistaNoMapa #Ubatuba #Praias #Turismo",
-   "link": "https://www.instagram.com/reel/DhGgaN1OiS2/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
+   "quando": "2026-12-23T19:19:39Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/WIQ697l4EZM"
+  },
+  {
+   "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #Shorts",
+   "quando": "2026-12-23T17:09:58Z",
+   "views": 10,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/OZgsi0Bs1Ow"
+  },
+  {
+   "titulo": "Itaberá: a cidade da pedra brilhante #Shorts",
+   "quando": "2026-12-23T17:06:16Z",
+   "views": 14,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/0_dGBmdO95Q"
+  },
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
@@ -422,8 +468,8 @@
   {
    "titulo": "Turiúba: a Cidade Facho de Luz de SP #Shorts",
    "quando": "2026-12-23T10:32:41Z",
-   "views": 24,
-   "curtidas": 0,
+   "views": 30,
+   "curtidas": 1,
    "comentarios": 3,
    "link": "https://youtu.be/7ANjeqXcAmA"
   },
@@ -438,8 +484,8 @@
   {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 41,
-   "curtidas": 3,
+   "views": 63,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
   },
@@ -462,7 +508,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 324,
+   "views": 332,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
@@ -478,7 +524,7 @@
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 90,
+   "views": 91,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
@@ -526,7 +572,7 @@
   {
    "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #Shorts",
    "quando": "2026-12-20T20:07:42Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3jj3jZo6ql8"
@@ -550,9 +596,9 @@
   {
    "titulo": "Já imaginou uma cidade chamada vento bom? Botucatu! #Shorts",
    "quando": "2026-12-20T20:07:11Z",
-   "views": 285,
+   "views": 287,
    "curtidas": 9,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/8Uklf85v6d4"
   },
   {
@@ -614,7 +660,7 @@
   {
    "titulo": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #Shorts",
    "quando": "2026-12-19T23:09:06Z",
-   "views": 41,
+   "views": 42,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Z6YWw_XDwOE"
@@ -654,7 +700,7 @@
   {
    "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
    "quando": "2026-12-19T12:28:46Z",
-   "views": 194,
+   "views": 195,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/CDYnjk2KdLE"
@@ -678,7 +724,7 @@
   {
    "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
    "quando": "2026-12-19T06:48:57Z",
-   "views": 161,
+   "views": 162,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
@@ -706,51 +752,41 @@
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/oOCv4DtBwMc"
-  },
-  {
-   "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #Shorts",
-   "quando": "2026-12-18T19:54:42Z",
-   "views": 66,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/KOc2MlpIIEQ"
-  },
-  {
-   "titulo": "Ubatuba: 102 praias em 106 km de costa #Shorts",
-   "quando": "2026-12-18T19:29:00Z",
-   "views": 312,
-   "curtidas": 10,
-   "comentarios": 0,
-   "link": "https://youtu.be/pezEgxbDbOw"
-  },
-  {
-   "titulo": "Aparecida: a cidade que nasceu de uma rede de pesca #Shorts",
-   "quando": "2026-12-18T18:21:37Z",
-   "views": 1030,
-   "curtidas": 16,
-   "comentarios": 2,
-   "link": "https://youtu.be/nMFJk0RySK0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #paulistanomapa #saopaulo #itanhaem",
+   "quando": "2026-12-23T19:41:27+0000",
+   "views": 4,
+   "segundos": 100,
+   "link": "https://www.facebook.com/reel/1755181559273105/"
+  },
+  {
+   "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #paulistanomapa #saopaulo #ribeiraodosindios",
+   "quando": "2026-12-23T17:32:02+0000",
+   "views": 145,
+   "segundos": 119,
+   "link": "https://www.facebook.com/reel/4129637300665966/"
+  },
+  {
    "titulo": "Itaberá: a cidade da pedra brilhante #paulistanomapa #saopaulo #itabera",
    "quando": "2026-12-23T15:48:55+0000",
-   "views": 17,
+   "views": 198,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1519701863672568/"
   },
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #paulistanomapa #saopaulo #tupa",
    "quando": "2026-12-23T14:05:08+0000",
-   "views": 135,
+   "views": 200,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1217080110670957/"
   },
   {
    "titulo": "Turiúba: a Cidade Facho de Luz de SP #paulistanomapa #saopaulo #turiuba",
    "quando": "2026-12-23T10:53:03+0000",
-   "views": 167,
+   "views": 181,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1552142426760980/"
   },
@@ -771,7 +807,7 @@
   {
    "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #paulistanomapa #saopaulo #tuiuti",
    "quando": "2026-12-23T02:36:49+0000",
-   "views": 239,
+   "views": 240,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1434551918508116/"
   },
@@ -876,14 +912,14 @@
   {
    "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
    "quando": "2026-12-20T09:36:49+0000",
-   "views": 242,
+   "views": 243,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1310770537918157/"
   },
   {
    "titulo": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "quando": "2026-12-20T09:09:09+0000",
-   "views": 216,
+   "views": 217,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2475880739816653/"
   },
@@ -998,20 +1034,6 @@
    "views": 0,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1734023098320053/"
-  },
-  {
-   "titulo": "Bastidores da Citrosuco em Matão: 5 passos da laranja ao navio #PaulistaNoMapa #Citrosuco #Laranja",
-   "quando": "2026-12-18T20:11:55+0000",
-   "views": 250,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1170096879191168/"
-  },
-  {
-   "titulo": "Ubatuba: 102 praias em 106 km de costa #PaulistaNoMapa #Ubatuba #Praias #Turismo",
-   "quando": "2026-12-18T19:46:24+0000",
-   "views": 232,
-   "segundos": 69,
-   "link": "https://www.facebook.com/reel/943249975445177/"
   }
  ],
  "pagina": {
@@ -1021,7 +1043,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 387,
-  "media_count": 163
+  "followers_count": 391,
+  "media_count": 165
  }
 }
