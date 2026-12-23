@@ -2000,5 +2000,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3521705.mp4",
   "gh_asset": 928825338,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 2604155 Casinhas, PE: a terra do queijo de manteiga ",
+  "arquivo": "videos/mapa-br-2604155.mp4",
+  "legenda": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #brasilnomapa #pernambuco #casinhas",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-23T12:33:28-03:00",
+  "drive_id": "1L7QT889zyhxjcpTPF3ZGJVtbflAO0qTC",
+  "tamanho": 153892642,
+  "ia": true,
+  "sha256": "bd11bf34b48bfb802338dc49a5638f2c9f0b7fe7fdfde9061b0235117e66d3d5"
  }
 ]
