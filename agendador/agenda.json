@@ -684,7 +684,9 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-construtor-americana.mp4",
   "gh_asset": 910617074,
   "drive_apagado": true,
-  "erros": {},
+  "erros": {
+   "tiktok": "HTTPSConnectionPool(host='zernio.com', port=443): Read timed out. (read timeout=60)"
+  },
   "feito": {
    "instagram": "18001861248027842",
    "facebook": "1541139789079024",
