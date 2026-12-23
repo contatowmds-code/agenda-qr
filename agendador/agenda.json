@@ -2031,5 +2031,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2604155.mp4",
   "gh_asset": 928860858,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5101704-v2 Barra do Bugres: só 29 mil moradores e um",
+  "arquivo": "videos/mapa-mt-5101704-v2.mp4",
+  "legenda": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #matogrossonomapa #matogrosso #barradobugres",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-23T12:40:32-03:00",
+  "drive_id": "1FlwXF4xOYQ8hyjh3QQAhhgJFJaR7Pgpq",
+  "tamanho": 179874025,
+  "ia": true,
+  "sha256": "18e19aee292cf0fddd6239c3e74c1ff57468616b38413421866ccb47c390ac98"
  }
 ]
