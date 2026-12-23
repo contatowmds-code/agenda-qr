@@ -1985,7 +1985,10 @@
   "drive_id": "1gj2KcSbRlescmNtRHK8EDebUicBKdJov",
   "tamanho": 164709121,
   "ia": true,
-  "sha256": "5d8c1f86114621b42c4e4fe4aaac4f3b3c8e7ee8a79b39328d437033e965d269"
+  "sha256": "5d8c1f86114621b42c4e4fe4aaac4f3b3c8e7ee8a79b39328d437033e965d269",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3147006.mp4",
+  "gh_asset": 929188984,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4128104-v2 Umuarama tem Torre Eiffel e frango no tij",
