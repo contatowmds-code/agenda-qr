@@ -1497,5 +1497,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3123403-v2.mp4",
   "gh_asset": 924978151,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 1600550 Pracuúba (AP): 9.501 búfalos na menor cidade",
+  "arquivo": "videos/mapa-br-1600550-v3.mp4",
+  "legenda": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #BrasilNoMapa #Amapá #Pracuúba",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-22T22:17:18-03:00",
+  "drive_id": "1NPECDvdAmIzUXsP27-XLO3Vg8XxXC1p6",
+  "tamanho": 156545624,
+  "ia": true,
+  "sha256": "b628fd880bc40b75b0afed1de8dc4339d54143620055753a593b30d66e5c7f4c"
  }
 ]
