@@ -1526,6 +1526,9 @@
   "drive_apagado": true,
   "feito": {
    "youtube": "3O_1O5qIGsU"
+  },
+  "erros": {
+   "instagram": "processar: {'id': '18027112301766256', 'status': 'Error: Media upload has failed with error code 2207077', 'status_code': 'ERROR'}"
   }
  }
 ]
