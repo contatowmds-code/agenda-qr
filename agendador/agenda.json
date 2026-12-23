@@ -1903,7 +1903,10 @@
   "sha256": "b91f7a018f4b521e99b217c8b1186ef1dfd8b40c115fd14f2ee5b9ac7816e3d4",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2507507-v2.mp4",
   "gh_asset": 928235619,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+  }
  },
  {
   "id": "mapa-sp 3555000 Tupã, SP: a terra do ovo com parque de águas",
