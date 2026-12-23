@@ -2007,7 +2007,10 @@
   "sha256": "cbffb62b5fb69b523d37352c81f45774097de78e13291226525ef8d3e958ebae",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3521705.mp4",
   "gh_asset": 928825338,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+  }
  },
  {
   "id": "mapa-br 2604155 Casinhas, PE: a terra do queijo de manteiga ",
