@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-23T09:00:56+00:00",
+ "conferido": "2026-12-23T11:31:53+00:00",
  "reels": [
+  {
+   "id": "18660955948058237",
+   "quando": "2026-12-23T10:39:21+0000",
+   "legenda": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #mineironomapa #minasgerais #monjolos",
+   "link": "https://www.instagram.com/reel/DhSbpCSAVPw/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Fas de Curral de Dentro"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18118595161877938",
+   "quando": "2026-12-23T09:20:03+0000",
+   "legenda": "Prados: a cidade mineira que vive de música desde 1977 #mineironomapa #minasgerais #prados",
+   "link": "https://www.instagram.com/reel/DhSSkYOK1sP/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18122491097111592",
    "quando": "2026-12-23T02:46:16+0000",
@@ -8,8 +32,7 @@
    "link": "https://www.instagram.com/reel/DhRldX9OzAE/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18115811741461562",
@@ -117,7 +140,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 392,
+   "curtidas": 394,
    "comentarios": 7,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -236,7 +259,7 @@
    "legenda": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKlUitBnZG/",
    "tipo": "REELS",
-   "curtidas": 41,
+   "curtidas": 42,
    "comentarios": 4,
    "comentarios_top": [
     "Uberaba vem surpreendendo a cada dia, crescendo com qualidade de vida e um povo hospitaleiro e acolhedor…\nFazendo do Triângulo SUL um polo tbm no Turismo",
@@ -411,27 +434,25 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18065157719804093",
-   "quando": "2026-12-17T19:02:34+0000",
-   "legenda": "Como Aleijadinho esculpiu os Profetas? #MineiroNoMapa #Aleijadinho #Congonhas",
-   "link": "https://www.instagram.com/reel/DhD4dYmtHD_/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18135085562487740",
-   "quando": "2026-12-17T18:38:31+0000",
-   "legenda": "Como nasceram as cavernas do Peruaçu? #MineiroNoMapa #Peruaçu #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhD1s1HNvYJ/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
+   "quando": "2026-12-23T10:37:05Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/MLF5SvfGyP0"
+  },
+  {
+   "titulo": "Prados: a cidade mineira que vive de música desde 1977 #Shorts",
+   "quando": "2026-12-23T09:17:20Z",
+   "views": 24,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/0rWmvK43sJ0"
+  },
   {
    "titulo": "Paraopeba MG: quase meio milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:42:47Z",
@@ -735,29 +756,27 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/CqNKGQB8FJM"
-  },
-  {
-   "titulo": "Como Aleijadinho esculpiu os Profetas? #Shorts",
-   "quando": "2026-12-17T19:05:18Z",
-   "views": 66,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/8li6vuig2Ts"
-  },
-  {
-   "titulo": "Como nasceram as cavernas do Peruaçu? #Shorts",
-   "quando": "2026-12-17T18:40:55Z",
-   "views": 108,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/O2-MjpiciNo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #mineironomapa #minasgerais #monjolos",
+   "quando": "2026-12-23T10:39:29+0000",
+   "views": 2,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/1659318125169763/"
+  },
+  {
+   "titulo": "Prados: a cidade mineira que vive de música desde 1977 #mineironomapa #minasgerais #prados",
+   "quando": "2026-12-23T09:20:12+0000",
+   "views": 1,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1658216418857605/"
+  },
+  {
    "titulo": "Paraopeba MG: quase meio milhão de galinhas! #mineironomapa #minasgerais #paraopeba",
    "quando": "2026-12-23T02:46:22+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/2264040904175602/"
   },
@@ -799,7 +818,7 @@
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #mineironomapa #minasgerais #santajuliana",
    "quando": "2026-12-21T03:55:28+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/987445527578314/"
   },
@@ -995,7 +1014,7 @@
   {
    "titulo": "São Tomé das Letras: cidade de pedra, serra e lenda #MineiroNoMapa #SaoTomeDasLetras",
    "quando": "2026-12-18T18:58:23+0000",
-   "views": 175,
+   "views": 176,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/2282556015622967/"
   },
@@ -1019,20 +1038,6 @@
    "views": 198,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1228375483013609/"
-  },
-  {
-   "titulo": "Como Aleijadinho esculpiu os Profetas? #MineiroNoMapa #Aleijadinho #Congonhas",
-   "quando": "2026-12-17T19:02:40+0000",
-   "views": 10,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/2181182692478962/"
-  },
-  {
-   "titulo": "Como nasceram as cavernas do Peruaçu? #MineiroNoMapa #Peruaçu #MinasGerais",
-   "quando": "2026-12-17T18:38:37+0000",
-   "views": 1,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1196021049590979/"
   }
  ],
  "pagina": {
@@ -1042,7 +1047,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3379,
-  "media_count": 161
+  "followers_count": 3383,
+  "media_count": 163
  }
 }

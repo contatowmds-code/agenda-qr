@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-23T09:00:56+00:00",
+ "conferido": "2026-12-23T11:31:53+00:00",
  "reels": [
+  {
+   "id": "17922041019550673",
+   "quando": "2026-12-23T11:26:55+0000",
+   "legenda": "Bannach, a menor cidade do Pará, tem 286 mil cabeças de gado! #brasilnomapa #pará #bannach",
+   "link": "https://www.instagram.com/reel/DhShDfvMv6g/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17885102988555784",
+   "quando": "2026-12-23T09:45:19+0000",
+   "legenda": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #brasilnomapa #matogrosso #altotaquari",
+   "link": "https://www.instagram.com/reel/DhSVauNMmuT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18116450651286997",
    "quando": "2026-12-23T03:13:40+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhRomceM9UH/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18117103274525729",
@@ -348,27 +366,25 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17997209931096938",
-   "quando": "2026-12-13T12:04:32+0000",
-   "legenda": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
-   "link": "https://www.instagram.com/reel/Dg41dfQyeEK/",
-   "tipo": "REELS",
-   "curtidas": 49,
-   "comentarios": 0
-  },
-  {
-   "id": "17898186747436066",
-   "quando": "2026-12-13T04:39:58+0000",
-   "legenda": "Natura: da floresta ao sabonete em 5 passos #BrasilNoMapa #Natura #Amazônia",
-   "link": "https://www.instagram.com/reel/Dg4Cj7_tXwZ/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Bannach, a menor cidade do Pará, tem 286 mil cabeças de gado! #Shorts",
+   "quando": "2026-12-23T11:25:16Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/38o_WobN0c4"
+  },
+  {
+   "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #Shorts",
+   "quando": "2026-12-23T09:42:57Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Pa_MbsSXlOo"
+  },
   {
    "titulo": "Salvador foi capital do Brasil por 214 anos! #Shorts",
    "quando": "2026-12-23T03:12:06Z",
@@ -672,25 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1ZwqOGRivTU"
-  },
-  {
-   "titulo": "5 passos de um jato Embraer, da tela à pista #Shorts",
-   "quando": "2026-12-14T08:05:58Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/xNjXDcym4rQ"
-  },
-  {
-   "titulo": "Embraer: 5 mitos sobre como o avião é feito #Shorts",
-   "quando": "2026-12-14T08:05:43Z",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/JloahCtROsE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #brasilnomapa #matogrosso #altotaquari",
+   "quando": "2026-12-23T10:06:07+0000",
+   "views": 0,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1110873941958034/"
+  },
   {
    "titulo": "Salvador foi capital do Brasil por 214 anos! #brasilnomapa #bahia #salvador",
    "quando": "2026-12-23T03:40:05+0000",
@@ -708,7 +715,7 @@
   {
    "titulo": "Pracuúba (AP): cidade imensa com menos de 4 mil moradores #brasilnomapa #brasil #pracuuba",
    "quando": "2026-12-22T23:05:16+0000",
-   "views": 208,
+   "views": 210,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1869136537543197/"
   },
@@ -771,14 +778,14 @@
   {
    "titulo": "Terra Boa: a cidade que ganhou o nome da terra vermelha #BrasilNoMapa #TerraBoa #Paraná",
    "quando": "2026-12-20T12:30:25+0000",
-   "views": 203,
+   "views": 204,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1160694940192150/"
   },
   {
    "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
    "quando": "2026-12-20T11:23:55+0000",
-   "views": 176,
+   "views": 177,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/4792514347649391/"
   },
@@ -963,13 +970,6 @@
    "views": 212,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1456851309951975/"
-  },
-  {
-   "titulo": "Natura: da floresta ao sabonete em 5 passos #BrasilNoMapa #Natura #Amazônia",
-   "quando": "2026-12-13T04:42:05+0000",
-   "views": 1,
-   "segundos": 89,
-   "link": "https://www.facebook.com/reel/1841023780379759/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 133
+  "media_count": 135
  }
 }

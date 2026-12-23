@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-23T09:00:56+00:00",
+ "conferido": "2026-12-23T11:31:53+00:00",
  "reels": [
+  {
+   "id": "18146261758551394",
+   "quando": "2026-12-23T11:17:45+0000",
+   "legenda": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #matogrossonomapa #mato_grosso #ribeiraozinho",
+   "link": "https://www.instagram.com/reel/DhSf_2WhEHH/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18000423621062036",
+   "quando": "2026-12-23T09:56:14+0000",
+   "legenda": "Arenápolis nasceu do diamante #matogrossonomapa #matogrosso #arenapolis",
+   "link": "https://www.instagram.com/reel/DhSWq8oB8Pe/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17923137426543477",
    "quando": "2026-12-23T03:37:12+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhRrVJGOMj6/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18201660748349708",
@@ -17,7 +35,7 @@
    "legenda": "Luciara: safra de 61 milhões no Araguaia #matogrossonomapa #matogrosso #luciara",
    "link": "https://www.instagram.com/reel/DhRkzSmh7Q4/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -41,16 +59,17 @@
    "legenda": "Paranatinga, MT: maior que o estado de Sergipe! #matogrossonomapa #matogrosso #paranatinga",
    "link": "https://www.instagram.com/reel/DhRHlM4xgwZ/",
    "tipo": "REELS",
-   "curtidas": 63,
-   "comentarios": 5,
+   "curtidas": 75,
+   "comentarios": 6,
    "comentarios_top": [
-    "Paranabala 💥💥",
-    "Moro desde 1990❤️",
     "Guarantã do Norte",
     "Moro aqui  a 40 anos",
-    "Moro desde 1986!"
+    "Paranabala 💥💥",
+    "Moro desde 1990❤️",
+    "Moro desde 1986!",
+    "Minha cidade 🫶❤️"
    ],
-   "comentarios_lidos": 5,
+   "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
   },
   {
@@ -59,7 +78,7 @@
    "legenda": "Juscimeira: aqui a água sai quente da terra! #matogrossonomapa #matogrosso #juscimeira",
    "link": "https://www.instagram.com/reel/DhQ4qULIKXa/",
    "tipo": "REELS",
-   "curtidas": 101,
+   "curtidas": 125,
    "comentarios": 5,
    "comentarios_top": [
     "Só esqueceram de dizer nao tem prédio nao tem trabalho cidade so pra trabalhadores públicos e aposentados  algum.s turista e pronto acabou e bonita mas nada",
@@ -75,7 +94,7 @@
    "legenda": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #matogrossonomapa #matogrosso #caceres",
    "link": "https://www.instagram.com/reel/DhQk-6ICOCQ/",
    "tipo": "REELS",
-   "curtidas": 65,
+   "curtidas": 69,
    "comentarios": 3,
    "comentarios_top": [
     "Eu tô em caceres",
@@ -321,7 +340,12 @@
    "link": "https://www.instagram.com/reel/DhHw0WMvke_/",
    "tipo": "REELS",
    "curtidas": 13,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Eu, meu esposo e nossos três filhos, chegamos em Chapada dos Guimarães em 22/10/1999. \nMeu esposo foi trabalhar no Morro dos Ventos e eu fui trabalhar na Casa de Materiais São José.\nNossos filhos fora"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18154090435555403",
@@ -475,37 +499,25 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18027291404948555",
-   "quando": "2026-12-17T13:39:43+0000",
-   "legenda": "Como o tuiuiú constrói o ninho gigante do Pantanal? #MatoGrossoNoMapa #Tuiuiú #Pantanal",
-   "link": "https://www.instagram.com/reel/DhDTgjRODxL/",
-   "tipo": "REELS",
-   "curtidas": 32,
-   "comentarios": 0
-  },
-  {
-   "id": "17995882535860452",
-   "quando": "2026-12-15T21:41:00+0000",
-   "legenda": "A cidade que desafiou o Pantanal: Poconé #pocone #MatoGrossoNoMapa",
-   "link": "https://www.instagram.com/reel/Dg_A5vMPJ11/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 6,
-   "comentarios_top": [
-    "Alto Garças-MT",
-    "Araputanga MT",
-    "Araputanga MT",
-    "Curvelândia MT",
-    "Araputanga-MT",
-    "Araputanga mt"
-   ],
-   "comentarios_lidos": 6,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #Shorts",
+   "quando": "2026-12-23T11:15:14Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/MFBcxxhG2tc"
+  },
+  {
+   "titulo": "Arenápolis nasceu do diamante #Shorts",
+   "quando": "2026-12-23T09:53:35Z",
+   "views": 18,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/l1_Le42KXrM"
+  },
   {
    "titulo": "Sapezal MT: a gigante do algodão #Shorts",
    "quando": "2026-12-23T03:34:39Z",
@@ -549,8 +561,8 @@
   {
    "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #Shorts",
    "quando": "2026-12-22T17:19:58Z",
-   "views": 39,
-   "curtidas": 1,
+   "views": 43,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/MQZelL8_htU"
   },
@@ -809,57 +821,55 @@
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/7veVgRL9ReY"
-  },
-  {
-   "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #Shorts",
-   "quando": "2026-12-17T13:42:04Z",
-   "views": 1084,
-   "curtidas": 8,
-   "comentarios": 0,
-   "link": "https://youtu.be/RtPoo7hmJC4"
-  },
-  {
-   "titulo": "Como o boi do Mato Grosso vira carne? #Shorts",
-   "quando": "2026-12-13T17:04:24Z",
-   "views": 37,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/1FqUiXVPxjk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #matogrossonomapa #mato_grosso #ribeiraozinho",
+   "quando": "2026-12-23T11:17:53+0000",
+   "views": 59,
+   "segundos": 100,
+   "link": "https://www.facebook.com/reel/1845317683252164/"
+  },
+  {
+   "titulo": "Arenápolis nasceu do diamante #matogrossonomapa #matogrosso #arenapolis",
+   "quando": "2026-12-23T09:56:20+0000",
+   "views": 7,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/29867204319542109/"
+  },
+  {
    "titulo": "Sapezal MT: a gigante do algodão #matogrossonomapa #matogrosso #sapezal",
    "quando": "2026-12-23T03:37:19+0000",
-   "views": 7,
+   "views": 11,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/3508440992879819/"
   },
   {
    "titulo": "Luciara: safra de 61 milhões no Araguaia #matogrossonomapa #matogrosso #luciara",
    "quando": "2026-12-23T02:40:22+0000",
-   "views": 10,
+   "views": 21,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1701818841731254/"
   },
   {
    "titulo": "Já imaginou 586 mil bois numa cidade? Porto Esperidião, MT #matogrossonomapa #matogrosso #portoesperidiao",
    "quando": "2026-12-23T00:34:18+0000",
-   "views": 254,
+   "views": 272,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1205426525782272/"
   },
   {
    "titulo": "Paranatinga, MT: maior que o estado de Sergipe! #matogrossonomapa #matogrosso #paranatinga",
    "quando": "2026-12-22T22:25:12+0000",
-   "views": 222,
+   "views": 226,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1113123958425436/"
   },
   {
    "titulo": "Juscimeira: aqui a água sai quente da terra! #matogrossonomapa #matogrosso #juscimeira",
    "quando": "2026-12-22T20:14:52+0000",
-   "views": 25,
+   "views": 26,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1204868008741245/"
   },
@@ -873,14 +883,14 @@
   {
    "titulo": "Pequena na população, gigante na colheita! #matogrossonomapa #matogrosso #santoantoniodoleste",
    "quando": "2026-12-22T15:42:32+0000",
-   "views": 85,
+   "views": 90,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1008922565247379/"
   },
   {
    "titulo": "Dom Aquino, a terra da água mineral de MT! #matogrossonomapa #matogrosso #domaquino",
    "quando": "2026-12-22T15:22:56+0000",
-   "views": 39,
+   "views": 41,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1511904751065675/"
   },
@@ -1093,20 +1103,6 @@
    "views": 14,
    "segundos": 68,
    "link": "https://www.facebook.com/reel/1192611439786002/"
-  },
-  {
-   "titulo": "Como o tuiuiú constrói o ninho gigante do Pantanal? #MatoGrossoNoMapa #Tuiuiú #Pantanal",
-   "quando": "2026-12-17T13:39:49+0000",
-   "views": 226,
-   "segundos": 67,
-   "link": "https://www.facebook.com/reel/2075763793110533/"
-  },
-  {
-   "titulo": "A cidade que desafiou o Pantanal: Poconé #pocone #MatoGrossoNoMapa",
-   "quando": "2026-12-15T21:41:02+0000",
-   "views": 439,
-   "segundos": 119,
-   "link": "https://www.facebook.com/reel/1934646417950362/"
   }
  ],
  "pagina": {
@@ -1116,7 +1112,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3535,
-  "media_count": 149
+  "followers_count": 3545,
+  "media_count": 151
  }
 }

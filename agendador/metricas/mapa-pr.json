@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T09:00:56+00:00",
+ "conferido": "2026-12-23T11:31:53+00:00",
  "reels": [
+  {
+   "id": "17919035304473699",
+   "quando": "2026-12-23T10:47:36+0000",
+   "legenda": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #paranaensenomapa #parana #prudentopolis",
+   "link": "https://www.instagram.com/reel/DhScfhHlzru/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17883168366634269",
    "quando": "2026-12-23T08:37:09+0000",
    "legenda": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #paranaensenomapa #parana #campinadosimao",
    "link": "https://www.instagram.com/reel/DhSNo2iQUdg/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "17900427393428496",
@@ -70,17 +79,18 @@
    "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
-   "curtidas": 63,
-   "comentarios": 7,
+   "curtidas": 70,
+   "comentarios": 9,
    "comentarios_top": [
     "Faz o de guairaça",
     "Entre Rios do oeste ( Pr) tmb conhecido como a cidade da suinocultura e tem a festa nacional do suíno 🥳",
     "Mapa",
+    "Mapa",
     "Altônia",
     "Mapa"
    ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 2
+   "comentarios_lidos": 6,
+   "mapa_nos_comentarios": 3
   },
   {
    "id": "18007841633796793",
@@ -400,24 +410,23 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18136078834692738",
-   "quando": "2026-12-13T18:38:12+0000",
-   "legenda": "Porto de Paranaguá: o que mais exporta frango no Brasil #ParanaenseNoMapa #Paranaguá",
-   "link": "https://www.instagram.com/reel/Dg5ifXWsbrY/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
-   "quando": "2026-12-23T08:34:47Z",
+   "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #Shorts",
+   "quando": "2026-12-23T10:44:32Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/MQpMrW8qITg"
+  },
+  {
+   "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
+   "quando": "2026-12-23T08:34:47Z",
+   "views": 24,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/mE_ieV07WvE"
   },
   {
@@ -455,7 +464,7 @@
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 140,
+   "views": 145,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/5GJ2PJMZGBo"
@@ -723,21 +732,20 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/etOuhCTVwRA"
-  },
-  {
-   "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #Shorts",
-   "quando": "2026-12-13T18:36:26Z",
-   "views": 34,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/wRbB3AkHaZ8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #paranaensenomapa #parana #prudentopolis",
+   "quando": "2026-12-23T10:47:29+0000",
+   "views": 1,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1911990490216693/"
+  },
+  {
    "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #paranaensenomapa #parana #campinadosimao",
    "quando": "2026-12-23T08:37:17+0000",
-   "views": 1,
+   "views": 63,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1524250762910704/"
   },
@@ -1006,13 +1014,6 @@
    "views": 17,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1711859857307354/"
-  },
-  {
-   "titulo": "Porto de Paranaguá: o que mais exporta frango no Brasil #ParanaenseNoMapa #Paranaguá",
-   "quando": "2026-12-13T18:38:16+0000",
-   "views": 173,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1169327705682590/"
   }
  ],
  "pagina": {
@@ -1022,7 +1023,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 276,
-  "media_count": 161
+  "followers_count": 282,
+  "media_count": 162
  }
 }

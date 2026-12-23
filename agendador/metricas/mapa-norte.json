@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T09:00:56+00:00",
+ "conferido": "2026-12-23T11:31:53+00:00",
  "reels": [
+  {
+   "id": "18105357647545172",
+   "quando": "2026-12-23T10:56:16+0000",
+   "legenda": "Castanheiras RO: 3 mil moradores e mais de 111 mil cabeças de gado #nortenomapa #rondonia #castanheiras",
+   "link": "https://www.instagram.com/reel/DhSdlg5BQXK/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18660427153002892",
    "quando": "2026-12-23T08:56:40+0000",
    "legenda": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #nortenomapa #para #aguaazuldonorte",
    "link": "https://www.instagram.com/reel/DhSP5I6RfsO/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "17928093327221283",
@@ -26,13 +35,16 @@
    "legenda": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #nortenomapa #tocantins #sucupira",
    "link": "https://www.instagram.com/reel/DhRaZhWzlIZ/",
    "tipo": "REELS",
-   "curtidas": 14,
-   "comentarios": 1,
+   "curtidas": 35,
+   "comentarios": 5,
    "comentarios_top": [
-    "Mapa"
+    "Mapa",
+    "Duere",
+    "Mapa",
+    "Natividade"
    ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 1
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 2
   },
   {
    "id": "18160915213535730",
@@ -49,11 +61,16 @@
    "legenda": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #nortenomapa #norte #araguaina",
    "link": "https://www.instagram.com/reel/DhRAJJVizAp/",
    "tipo": "REELS",
-   "curtidas": 9,
-   "comentarios": 1,
-   "comentarios_top": [],
-   "comentarios_lidos": 0,
-   "mapa_nos_comentarios": 0
+   "curtidas": 41,
+   "comentarios": 5,
+   "comentarios_top": [
+    "Mapa",
+    "Mapa",
+    "Moro aqui em Araguaína",
+    "Arapoema"
+   ],
+   "comentarios_lidos": 4,
+   "mapa_nos_comentarios": 2
   },
   {
    "id": "17917629921581292",
@@ -370,30 +387,29 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18660709660046557",
-   "quando": "2026-12-17T19:53:35+0000",
-   "legenda": "Como a Ponte Rio Negro fica em pé? #NorteNoMapa #Manaus #Amazonas",
-   "link": "https://www.instagram.com/reel/DhD-SmNhbO-/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Castanheiras RO: 3 mil moradores e mais de 111 mil cabeças de gado #Shorts",
+   "quando": "2026-12-23T10:55:03Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/_uJPFoisEDM"
+  },
+  {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #Shorts",
    "quando": "2026-12-23T08:54:29Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 27,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/t1FuDS8Uyrw"
   },
   {
    "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #Shorts",
    "quando": "2026-12-23T04:01:49Z",
-   "views": 41,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/PQpPQfZaPU0"
@@ -417,7 +433,7 @@
   {
    "titulo": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #Shorts",
    "quando": "2026-12-22T21:18:41Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/n7hyf49VfKU"
@@ -693,21 +709,20 @@
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/GqencCHwOmE"
-  },
-  {
-   "titulo": "Como a Ponte Rio Negro fica em pé? #Shorts",
-   "quando": "2026-12-17T19:55:05Z",
-   "views": 328,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/oojI-NA9eBA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Castanheiras RO: 3 mil moradores e mais de 111 mil cabeças de gado #nortenomapa #rondonia #castanheiras",
+   "quando": "2026-12-23T10:56:21+0000",
+   "views": 0,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/4188710908100173/"
+  },
+  {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #nortenomapa #para #aguaazuldonorte",
    "quando": "2026-12-23T08:56:45+0000",
-   "views": 0,
+   "views": 205,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1902131857479292/"
   },
@@ -770,7 +785,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #nortenomapa #norte #pimenteirasdooeste",
    "quando": "2026-12-20T23:14:29+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1129363100170349/"
   },
@@ -973,16 +988,9 @@
   {
    "titulo": "Por que a vitória-régia não afunda? #NorteNoMapa #VitóriaRégia #Amazônia",
    "quando": "2026-12-17T20:05:15+0000",
-   "views": 275,
+   "views": 276,
    "segundos": 71,
    "link": "https://www.facebook.com/reel/1645312196808311/"
-  },
-  {
-   "titulo": "Como a Ponte Rio Negro fica em pé? #NorteNoMapa #Manaus #Amazonas",
-   "quando": "2026-12-17T19:53:42+0000",
-   "views": 209,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/29503145682690214/"
   }
  ],
  "pagina": {
@@ -992,7 +1000,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 51,
-  "media_count": 149
+  "followers_count": 60,
+  "media_count": 150
  }
 }
