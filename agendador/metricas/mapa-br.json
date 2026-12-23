@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T11:31:53+00:00",
+ "conferido": "2026-12-23T14:32:55+00:00",
  "reels": [
+  {
+   "id": "18152448127599659",
+   "quando": "2026-12-23T14:02:34+0000",
+   "legenda": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
+   "link": "https://www.instagram.com/reel/DhSy5SZhi80/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17922041019550673",
    "quando": "2026-12-23T11:26:55+0000",
    "legenda": "Bannach, a menor cidade do Pará, tem 286 mil cabeças de gado! #brasilnomapa #pará #bannach",
    "link": "https://www.instagram.com/reel/DhShDfvMv6g/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "17885102988555784",
@@ -17,7 +26,7 @@
    "legenda": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #brasilnomapa #matogrosso #altotaquari",
    "link": "https://www.instagram.com/reel/DhSVauNMmuT/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -26,7 +35,7 @@
    "legenda": "Salvador foi capital do Brasil por 214 anos! #brasilnomapa #bahia #salvador",
    "link": "https://www.instagram.com/reel/DhRomceM9UH/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -357,15 +366,6 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18183362218452654",
-   "quando": "2026-12-13T13:53:49+0000",
-   "legenda": "Como a erva-mate vira chimarrão? #BrasilNoMapa #ErvaMate #Sul",
-   "link": "https://www.instagram.com/reel/Dg5B5zzzvt7/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -428,7 +428,7 @@
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
    "quando": "2026-12-22T16:03:08Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/83leMlF5nyc"
@@ -692,6 +692,20 @@
  ],
  "facebook": [
   {
+   "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
+   "quando": "2026-12-23T14:04:28+0000",
+   "views": 1,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1818491656118239/"
+  },
+  {
+   "titulo": "Bannach, a menor cidade do Pará, tem 286 mil cabeças de gado! #brasilnomapa #pará #bannach",
+   "quando": "2026-12-23T11:46:42+0000",
+   "views": 0,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1192809420136288/"
+  },
+  {
    "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #brasilnomapa #matogrosso #altotaquari",
    "quando": "2026-12-23T10:06:07+0000",
    "views": 0,
@@ -785,7 +799,7 @@
   {
    "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
    "quando": "2026-12-20T11:23:55+0000",
-   "views": 177,
+   "views": 179,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/4792514347649391/"
   },
@@ -956,20 +970,6 @@
    "views": 0,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/2226860691253092/"
-  },
-  {
-   "titulo": "Como a erva-mate vira chimarrão? #BrasilNoMapa #ErvaMate #Sul",
-   "quando": "2026-12-13T13:55:46+0000",
-   "views": 204,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/1189441880707965/"
-  },
-  {
-   "titulo": "Como o mar vira sal no Nordeste? #BrasilNoMapa #Sal #Brasil",
-   "quando": "2026-12-13T12:19:14+0000",
-   "views": 212,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/1456851309951975/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 135
+  "media_count": 136
  }
 }

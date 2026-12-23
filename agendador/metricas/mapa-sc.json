@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-23T11:31:53+00:00",
+ "conferido": "2026-12-23T14:32:55+00:00",
  "reels": [
+  {
+   "id": "17913854892327101",
+   "quando": "2026-12-23T13:55:32+0000",
+   "legenda": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #catarinensenomapa #santacatarina #biguacu",
+   "link": "https://www.instagram.com/reel/DhSyDDIz4ys/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18225347359343745",
+   "quando": "2026-12-23T12:16:01+0000",
+   "legenda": "Treviso SC: 3 mil moradores e 296 mil galinhas! #catarinensenomapa #santacatarina #treviso",
+   "link": "https://www.instagram.com/reel/DhSmtEqBS_V/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Arroio Trinta"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17963373453017976",
    "quando": "2026-12-23T10:23:29+0000",
@@ -8,8 +32,7 @@
    "link": "https://www.instagram.com/reel/DhSZ0F0PFzX/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18655142005045222",
@@ -381,47 +404,45 @@
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18063509636568591",
-   "quando": "2026-12-18T04:14:39+0000",
-   "legenda": "Lages: 5 lugares que só quem é de lá conhece #CatarinenseNoMapa #Lages #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhE3mektEJY/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18105668072559539",
-   "quando": "2026-12-18T04:11:09+0000",
-   "legenda": "As barragens de SC feitas pra ficar vazias, em José Boiteux #CatarinenseNoMapa #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhE3PWeB-K4/",
-   "tipo": "REELS",
-   "curtidas": 43,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
-   "quando": "2026-12-23T10:20:56Z",
+   "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
+   "quando": "2026-12-23T13:52:58Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/UD4i6opAeRk"
+  },
+  {
+   "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
+   "quando": "2026-12-23T12:13:15Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/GrTJ7r5kZ78"
+  },
+  {
+   "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
+   "quando": "2026-12-23T10:20:56Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
   },
   {
    "titulo": "Camboriú: a cidade onde o arroz manda #Shorts",
    "quando": "2026-12-23T07:59:46Z",
-   "views": 98,
-   "curtidas": 2,
-   "comentarios": 1,
+   "views": 132,
+   "curtidas": 4,
+   "comentarios": 2,
    "link": "https://youtu.be/3vq7lHxpML8"
   },
   {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #Shorts",
    "quando": "2026-12-23T02:26:32Z",
-   "views": 8,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kYFraFGNtU8"
@@ -437,15 +458,15 @@
   {
    "titulo": "Palhoça: nasceu de casas de palha! #Shorts",
    "quando": "2026-12-22T23:49:43Z",
-   "views": 192,
-   "curtidas": 2,
-   "comentarios": 0,
+   "views": 238,
+   "curtidas": 3,
+   "comentarios": 1,
    "link": "https://youtu.be/-zRCK7hVAR8"
   },
   {
    "titulo": "A capital catarinense da bolacha artesanal! #Shorts",
    "quando": "2026-12-22T20:47:40Z",
-   "views": 36,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Od0ws7TdbZE"
@@ -461,7 +482,7 @@
   {
    "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #Shorts",
    "quando": "2026-12-22T15:57:27Z",
-   "views": 111,
+   "views": 112,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cShT3GuVgVI"
@@ -469,7 +490,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 150,
+   "views": 155,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -485,7 +506,7 @@
   {
    "titulo": "Capinzal: a ponte pênsil de 1932 sobre o Rio do Peixe #Shorts",
    "quando": "2026-12-20T22:05:10Z",
-   "views": 18,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/51Sh3qtvgcs"
@@ -493,15 +514,15 @@
   {
    "titulo": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #Shorts",
    "quando": "2026-12-20T21:41:12Z",
-   "views": 26,
-   "curtidas": 1,
+   "views": 28,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/XieKGAtW0a4"
   },
   {
    "titulo": "Praia Grande: a Capital dos Cânions #Shorts",
    "quando": "2026-12-20T19:06:06Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/zT2tKsJtO_4"
@@ -509,7 +530,7 @@
   {
    "titulo": "Biguaçu: os arcos de pedra tombados perto da capital #Shorts",
    "quando": "2026-12-20T16:08:06Z",
-   "views": 262,
+   "views": 263,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/PXS0ERV_eK8"
@@ -525,7 +546,7 @@
   {
    "titulo": "Concórdia: a cidade das 400 tecnologias pro campo #Shorts",
    "quando": "2026-12-20T14:27:24Z",
-   "views": 117,
+   "views": 118,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/gPgjCi11_Kw"
@@ -549,7 +570,7 @@
   {
    "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #Shorts",
    "quando": "2026-12-20T10:47:20Z",
-   "views": 210,
+   "views": 212,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/sikcBaaJ6ik"
@@ -557,7 +578,7 @@
   {
    "titulo": "Piçarras: 6 km de orla com Bandeira Azul #Shorts",
    "quando": "2026-12-20T09:23:03Z",
-   "views": 203,
+   "views": 204,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/Po7WVIFU5iY"
@@ -573,7 +594,7 @@
   {
    "titulo": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #Shorts",
    "quando": "2026-12-20T05:53:09Z",
-   "views": 380,
+   "views": 384,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/LMoJayatDBM"
@@ -581,7 +602,7 @@
   {
    "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #Shorts",
    "quando": "2026-12-20T04:20:59Z",
-   "views": 115,
+   "views": 116,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/sPSyKzlqHNc"
@@ -589,7 +610,7 @@
   {
    "titulo": "Itapema: o mirante de 26 m e a Meia Praia #Shorts",
    "quando": "2026-12-19T22:24:43Z",
-   "views": 220,
+   "views": 221,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/mK-jmrbbq9Q"
@@ -597,7 +618,7 @@
   {
    "titulo": "Navegantes: da vila de pescadores ao porto e ao aeroporto #Shorts",
    "quando": "2026-12-19T21:54:42Z",
-   "views": 382,
+   "views": 383,
    "curtidas": 16,
    "comentarios": 4,
    "link": "https://youtu.be/nMXhUu8Zlpg"
@@ -613,7 +634,7 @@
   {
    "titulo": "Gaspar: a cidade que veste a moda infantil do Brasil #Shorts",
    "quando": "2026-12-19T11:05:30Z",
-   "views": 78,
+   "views": 79,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/nPg_DydBIZ8"
@@ -629,7 +650,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 174,
+   "views": 182,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -669,7 +690,7 @@
   {
    "titulo": "Embraco: 3 mitos sobre o frio da sua geladeira #Shorts",
    "quando": "2026-12-18T12:45:18Z",
-   "views": 31,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lPD25EUWMTo"
@@ -677,7 +698,7 @@
   {
    "titulo": "Você sabia? Em Lages, o campo vale menos de 2% do PIB #Shorts",
    "quando": "2026-12-18T07:11:58Z",
-   "views": 282,
+   "views": 284,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/sujuKgosk5g"
@@ -693,7 +714,7 @@
   {
    "titulo": "São José do Cedro (SC): a cidade que nasceu à sombra de um cedro gigante #Shorts",
    "quando": "2026-12-18T04:56:58Z",
-   "views": 59,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FrlSfGOk06Q"
@@ -701,33 +722,31 @@
   {
    "titulo": "Lages: 5 lugares que só quem é de lá conhece #Shorts",
    "quando": "2026-12-18T04:17:05Z",
-   "views": 288,
+   "views": 289,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/fYCtBeVSc1Y"
-  },
-  {
-   "titulo": "As barragens de SC feitas pra ficar vazias, em José Boiteux #Shorts",
-   "quando": "2026-12-18T04:08:04Z",
-   "views": 106,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/OEp_vXlraeY"
-  },
-  {
-   "titulo": "Urubici (SC): estrada dentro de uma rocha de 90 m #Shorts",
-   "quando": "2026-12-18T03:46:11Z",
-   "views": 148,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/igobubSyXJg"
   }
  ],
  "facebook": [
   {
+   "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #catarinensenomapa #santacatarina #biguacu",
+   "quando": "2026-12-23T13:55:40+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1479432371014226/"
+  },
+  {
+   "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #catarinensenomapa #santacatarina #treviso",
+   "quando": "2026-12-23T12:16:09+0000",
+   "views": 21,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/1708256624041208/"
+  },
+  {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #catarinensenomapa #santacatarina #guatambu",
    "quando": "2026-12-23T10:23:36+0000",
-   "views": 6,
+   "views": 10,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1195516409531505/"
   },
@@ -989,20 +1008,6 @@
    "views": 2,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/3424705651258916/"
-  },
-  {
-   "titulo": "As barragens de SC feitas pra ficar vazias, em José Boiteux #CatarinenseNoMapa #SantaCatarina",
-   "quando": "2026-12-18T04:11:15+0000",
-   "views": 2,
-   "segundos": 71,
-   "link": "https://www.facebook.com/reel/1874194143780177/"
-  },
-  {
-   "titulo": "Urubici (SC): estrada dentro de uma rocha de 90 m #CatarinenseNoMapa #Urubici #SantaCatarina",
-   "quando": "2026-12-18T03:48:22+0000",
-   "views": 3,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1022606737075708/"
   }
  ],
  "pagina": {
@@ -1012,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13612,
-  "media_count": 241
+  "followers_count": 13617,
+  "media_count": 243
  }
 }

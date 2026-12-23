@@ -1,15 +1,40 @@
 {
- "conferido": "2026-12-23T11:31:53+00:00",
+ "conferido": "2026-12-23T14:32:55+00:00",
  "reels": [
+  {
+   "id": "18117398084187481",
+   "quando": "2026-12-23T14:11:58+0000",
+   "legenda": "Vila Nova do Sul: 22 mil kg de lã com só 3 mil moradores #gauchonomapa #riograndedosul #vilanovadosul",
+   "link": "https://www.instagram.com/reel/DhSz7BGJ7Vx/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18135866029833925",
+   "quando": "2026-12-23T13:08:49+0000",
+   "legenda": "Gravataí RS: a cidade da fábrica da Chevrolet #gauchonomapa #riograndedosul #gravatai",
+   "link": "https://www.instagram.com/reel/DhSsr97hnBq/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18113164520458825",
    "quando": "2026-12-23T11:00:31+0000",
    "legenda": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #gauchonomapa #riograndedosul #pontepreta",
    "link": "https://www.instagram.com/reel/DhSeCEBBAij/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 8,
+   "comentarios": 3,
+   "comentarios_top": [
+    "Faz de Ipiranga do sul por favor",
+    "Faz Água Santa mano",
+    "Faz Torres"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18011492784041068",
@@ -58,7 +83,7 @@
    "legenda": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "link": "https://www.instagram.com/reel/DhQ_HCDyw-G/",
    "tipo": "REELS",
-   "curtidas": 69,
+   "curtidas": 73,
    "comentarios": 7,
    "comentarios_top": [
     "Mapa",
@@ -145,7 +170,7 @@
    "legenda": "Antônio Prado: 48 casas de madeira tombadas pelo Iphan #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhK6ZpbBd20/",
    "tipo": "REELS",
-   "curtidas": 49,
+   "curtidas": 51,
    "comentarios": 1,
    "comentarios_top": [
     "Faz  FREDERICO WESTPHALEN"
@@ -206,7 +231,7 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 755,
+   "curtidas": 762,
    "comentarios": 49,
    "comentarios_top": [
     "Minha linda cidade Natal ❤️ que saudades ❤️",
@@ -425,39 +450,31 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18144600305503936",
-   "quando": "2026-12-18T04:52:45+0000",
-   "legenda": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Canela #GauchoNoMapa #RS",
-   "link": "https://www.instagram.com/reel/DhE7_dTIia8/",
-   "tipo": "REELS",
-   "curtidas": 25,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Nao e sanela e canela",
-    "O pode fazer de Carlos Barbosa RS por favor"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18115522493250302",
-   "quando": "2026-12-18T04:39:31+0000",
-   "legenda": "Bento Gonçalves não nasceu com esse nome! 6 mitos x verdades #GauchoNoMapa #BentoGonçalves",
-   "link": "https://www.instagram.com/reel/DhE6crkSTaN/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #Shorts",
-   "quando": "2026-12-23T10:57:59Z",
+   "titulo": "Vila Nova do Sul: 22 mil kg de lã com só 3 mil moradores #Shorts",
+   "quando": "2026-12-23T14:09:34Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/838tjqOVMUA"
+  },
+  {
+   "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #Shorts",
+   "quando": "2026-12-23T13:06:07Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/cEJjWTBZc7k"
+  },
+  {
+   "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #Shorts",
+   "quando": "2026-12-23T10:57:59Z",
+   "views": 92,
+   "curtidas": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/J1fVEimRj2s"
   },
   {
@@ -487,15 +504,15 @@
   {
    "titulo": "Flor tropical no frio gaúcho: isso é São José do Sul! #Shorts",
    "quando": "2026-12-22T23:09:37Z",
-   "views": 55,
+   "views": 65,
    "curtidas": 2,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/SKpChaG7C84"
   },
   {
    "titulo": "Onde o Brasil, o Uruguai e a Argentina se encontram! #Shorts",
    "quando": "2026-12-22T21:08:12Z",
-   "views": 86,
+   "views": 108,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/N8cPkKXdCOY"
@@ -511,7 +528,7 @@
   {
    "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #Shorts",
    "quando": "2026-12-22T16:52:01Z",
-   "views": 40,
+   "views": 42,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/z7Em4VRp0Fo"
@@ -519,7 +536,7 @@
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #Shorts",
    "quando": "2026-12-22T16:10:39Z",
-   "views": 158,
+   "views": 162,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/gFm9kPaWqCg"
@@ -543,7 +560,7 @@
   {
    "titulo": "Chuí: a cidade onde uma avenida separa o Brasil do Uruguai #Shorts",
    "quando": "2026-12-20T15:28:54Z",
-   "views": 194,
+   "views": 195,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/OZGfbtbKs6U"
@@ -755,36 +772,34 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/azkIA79pZZQ"
-  },
-  {
-   "titulo": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Shorts",
-   "quando": "2026-12-18T04:55:11Z",
-   "views": 49,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/_z7pfzvOX74"
-  },
-  {
-   "titulo": "Bento Gonçalves não nasceu com esse nome! 6 mitos x verdades #Shorts",
-   "quando": "2026-12-18T04:37:12Z",
-   "views": 55,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/1lilqmHVaXU"
   }
  ],
  "facebook": [
   {
+   "titulo": "Vila Nova do Sul: 22 mil kg de lã com só 3 mil moradores #gauchonomapa #riograndedosul #vilanovadosul",
+   "quando": "2026-12-23T14:11:49+0000",
+   "views": 0,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1492741822290084/"
+  },
+  {
+   "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #gauchonomapa #riograndedosul #gravatai",
+   "quando": "2026-12-23T13:08:40+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1182306194213272/"
+  },
+  {
    "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #gauchonomapa #riograndedosul #pontepreta",
    "quando": "2026-12-23T11:00:23+0000",
-   "views": 1,
+   "views": 146,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1155831437426283/"
   },
   {
    "titulo": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #gauchonomapa #riograndedosul #manoelviana",
    "quando": "2026-12-23T08:31:48+0000",
-   "views": 205,
+   "views": 206,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/3593730514169164/"
   },
@@ -798,7 +813,7 @@
   {
    "titulo": "Pouso Novo RS: 139 mil galinhas e 11 milhões de ovos #gauchonomapa #riograndedosul #pousonovo",
    "quando": "2026-12-23T02:00:27+0000",
-   "views": 196,
+   "views": 197,
    "segundos": 128,
    "link": "https://www.facebook.com/reel/1213609408013141/"
   },
@@ -833,7 +848,7 @@
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #gauchonomapa #riograndedosul #bentogoncalves",
    "quando": "2026-12-22T16:13:41+0000",
-   "views": 203,
+   "views": 204,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1749384573569522/"
   },
@@ -882,7 +897,7 @@
   {
    "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #GauchoNoMapa #Gravatai #RioGrandeDoSul",
    "quando": "2026-12-20T10:02:55+0000",
-   "views": 213,
+   "views": 214,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1491194149148041/"
   },
@@ -1039,20 +1054,6 @@
    "views": 0,
    "segundos": 89,
    "link": "https://www.facebook.com/reel/2756629721462053/"
-  },
-  {
-   "titulo": "Você sabia? Canela é a Capital Nacional dos Parques Temáticos #Canela #GauchoNoMapa #RS",
-   "quando": "2026-12-18T04:52:51+0000",
-   "views": 0,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1482099753426464/"
-  },
-  {
-   "titulo": "Bento Gonçalves não nasceu com esse nome! 6 mitos x verdades #GauchoNoMapa #BentoGonçalves",
-   "quando": "2026-12-18T04:39:21+0000",
-   "views": 2,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1732148228463504/"
   }
  ],
  "pagina": {
@@ -1062,7 +1063,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2483,
-  "media_count": 229
+  "followers_count": 2485,
+  "media_count": 231
  }
 }

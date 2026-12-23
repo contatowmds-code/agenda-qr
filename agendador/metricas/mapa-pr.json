@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-23T11:31:53+00:00",
+ "conferido": "2026-12-23T14:32:55+00:00",
  "reels": [
+  {
+   "id": "18121206290158029",
+   "quando": "2026-12-23T14:20:49+0000",
+   "legenda": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #paranaensenomapa #parana #portoamazonas",
+   "link": "https://www.instagram.com/reel/DhS06YXAU_s/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18029792774944763",
+   "quando": "2026-12-23T12:57:56+0000",
+   "legenda": "Ventania, PR: só 9 mil moradores e maior que Curitiba #paranaensenomapa #parana #ventania",
+   "link": "https://www.instagram.com/reel/DhSrdLfTVbW/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0
+  },
   {
    "id": "17919035304473699",
    "quando": "2026-12-23T10:47:36+0000",
    "legenda": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #paranaensenomapa #parana #prudentopolis",
    "link": "https://www.instagram.com/reel/DhScfhHlzru/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 7,
+   "comentarios": 0
   },
   {
    "id": "17883168366634269",
@@ -27,12 +45,13 @@
    "link": "https://www.instagram.com/reel/DhRtPABn0V4/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 2,
+   "comentarios": 3,
    "comentarios_top": [
     "Pinhão",
+    "Goioere",
     "Astorga por favor"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -79,17 +98,18 @@
    "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
-   "curtidas": 70,
-   "comentarios": 9,
+   "curtidas": 77,
+   "comentarios": 10,
    "comentarios_top": [
     "Faz o de guairaça",
     "Entre Rios do oeste ( Pr) tmb conhecido como a cidade da suinocultura e tem a festa nacional do suíno 🥳",
     "Mapa",
+    "Cidade nao tem porcos, os porcos vivem no município.",
     "Mapa",
     "Altônia",
     "Mapa"
    ],
-   "comentarios_lidos": 6,
+   "comentarios_lidos": 7,
    "mapa_nos_comentarios": 3
   },
   {
@@ -392,39 +412,37 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18113300744631134",
-   "quando": "2026-12-17T17:47:55+0000",
-   "legenda": "Como o vento esculpiu Vila Velha? #ParanaenseNoMapa #VilaVelha #Paraná",
-   "link": "https://www.instagram.com/reel/DhDv6WgBqCw/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18164850094508792",
-   "quando": "2026-12-17T15:36:26+0000",
-   "legenda": "Como o trem desce a Serra do Mar? #ParanaenseNoMapa #Trem #Paraná",
-   "link": "https://www.instagram.com/reel/DhDgwFMRBJX/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #Shorts",
-   "quando": "2026-12-23T10:44:32Z",
+   "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
+   "quando": "2026-12-23T14:18:03Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/DmFaQCDcIEQ"
+  },
+  {
+   "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #Shorts",
+   "quando": "2026-12-23T12:55:19Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/BxVcvRmQeLE"
+  },
+  {
+   "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #Shorts",
+   "quando": "2026-12-23T10:44:32Z",
+   "views": 693,
+   "curtidas": 39,
+   "comentarios": 8,
    "link": "https://youtu.be/MQpMrW8qITg"
   },
   {
    "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
    "quando": "2026-12-23T08:34:47Z",
-   "views": 24,
+   "views": 57,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/mE_ieV07WvE"
@@ -432,15 +450,15 @@
   {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
    "quando": "2026-12-23T03:51:34Z",
-   "views": 8,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 68,
+   "curtidas": 3,
+   "comentarios": 1,
    "link": "https://youtu.be/LxqrdFxWC8c"
   },
   {
    "titulo": "Cornélio Procópio nasceu numa parada de trem #Shorts",
    "quando": "2026-12-23T00:58:15Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/E9f_NkZN_3o"
@@ -456,17 +474,17 @@
   {
    "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
    "quando": "2026-12-22T20:39:40Z",
-   "views": 273,
-   "curtidas": 9,
-   "comentarios": 3,
+   "views": 325,
+   "curtidas": 11,
+   "comentarios": 5,
    "link": "https://youtu.be/m_DZN-9urso"
   },
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 145,
+   "views": 148,
    "curtidas": 3,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/5GJ2PJMZGBo"
   },
   {
@@ -552,7 +570,7 @@
   {
    "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #Shorts",
    "quando": "2026-12-20T09:44:23Z",
-   "views": 782,
+   "views": 788,
    "curtidas": 27,
    "comentarios": 0,
    "link": "https://youtu.be/W02AFeji8LE"
@@ -568,7 +586,7 @@
   {
    "titulo": "Cerro Azul: grutas gigantes perto de Curitiba #Shorts",
    "quando": "2026-12-20T04:55:38Z",
-   "views": 885,
+   "views": 886,
    "curtidas": 28,
    "comentarios": 1,
    "link": "https://youtu.be/dc8UZYTSbiM"
@@ -656,8 +674,8 @@
   {
    "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
    "quando": "2026-12-19T03:10:47Z",
-   "views": 560,
-   "curtidas": 19,
+   "views": 565,
+   "curtidas": 20,
    "comentarios": 0,
    "link": "https://youtu.be/gCYUTSLB6RI"
   },
@@ -716,36 +734,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/anvtkAYp7KI"
-  },
-  {
-   "titulo": "Como o vento esculpiu Vila Velha? #Shorts",
-   "quando": "2026-12-17T17:50:51Z",
-   "views": 216,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/NiNNrs1MH-c"
-  },
-  {
-   "titulo": "Como o trem desce a Serra do Mar? #Shorts",
-   "quando": "2026-12-17T15:33:18Z",
-   "views": 139,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/etOuhCTVwRA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #paranaensenomapa #parana #portoamazonas",
+   "quando": "2026-12-23T14:20:41+0000",
+   "views": 0,
+   "segundos": 99,
+   "link": "https://www.facebook.com/reel/1166402886027329/"
+  },
+  {
+   "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #paranaensenomapa #parana #ventania",
+   "quando": "2026-12-23T13:23:50+0000",
+   "views": 2,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/4574614726131714/"
+  },
+  {
    "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #paranaensenomapa #parana #prudentopolis",
    "quando": "2026-12-23T10:47:29+0000",
-   "views": 1,
+   "views": 50,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1911990490216693/"
   },
   {
    "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #paranaensenomapa #parana #campinadosimao",
    "quando": "2026-12-23T08:37:17+0000",
-   "views": 63,
+   "views": 72,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1524250762910704/"
   },
@@ -759,7 +775,7 @@
   {
    "titulo": "Cornélio Procópio nasceu numa parada de trem #paranaensenomapa #parana #cornelioprocopio",
    "quando": "2026-12-23T01:00:54+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1979315876781076/"
   },
@@ -1000,20 +1016,6 @@
    "views": 200,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1166707652934618/"
-  },
-  {
-   "titulo": "Como o vento esculpiu Vila Velha? #ParanaenseNoMapa #VilaVelha #Paraná",
-   "quando": "2026-12-17T17:48:02+0000",
-   "views": 1,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/1691647312662344/"
-  },
-  {
-   "titulo": "Como o trem desce a Serra do Mar? #ParanaenseNoMapa #Trem #Paraná",
-   "quando": "2026-12-17T15:36:16+0000",
-   "views": 17,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1711859857307354/"
   }
  ],
  "pagina": {
@@ -1023,7 +1025,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 282,
-  "media_count": 162
+  "followers_count": 287,
+  "media_count": 164
  }
 }

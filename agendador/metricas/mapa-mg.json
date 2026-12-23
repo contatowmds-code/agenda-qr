@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-23T11:31:53+00:00",
+ "conferido": "2026-12-23T14:32:55+00:00",
  "reels": [
+  {
+   "id": "18119848082067588",
+   "quando": "2026-12-23T12:27:55+0000",
+   "legenda": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #mineironomapa #minasgerais #saomigueldoanta",
+   "link": "https://www.instagram.com/reel/DhSoDLiB9L0/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18660955948058237",
    "quando": "2026-12-23T10:39:21+0000",
    "legenda": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #mineironomapa #minasgerais #monjolos",
    "link": "https://www.instagram.com/reel/DhSbpCSAVPw/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Fas de Curral de Dentro"
    ],
@@ -49,7 +58,7 @@
    "legenda": "Serra dos Aimorés já foi Quilômetro 158! #mineironomapa #minasgerais #serradosaimores",
    "link": "https://www.instagram.com/reel/DhRNoxpT_hq/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -140,16 +149,17 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 394,
-   "comentarios": 7,
+   "curtidas": 398,
+   "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
     "Gerdal ( Guerdau).",
     "Não é só em ouro branco ela também pertence a congonhas posta a notícia verdadeira!",
     "Obrigado 😍😍 minha cidade",
-    "👏👏"
+    "👏👏",
+    "Minha cidade aí kkk"
    ],
-   "comentarios_lidos": 5,
+   "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
   },
   {
@@ -206,7 +216,7 @@
    "legenda": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLGVHio9KV/",
    "tipo": "REELS",
-   "curtidas": 99,
+   "curtidas": 102,
    "comentarios": 10,
    "comentarios_top": [
     "eu moro em corinto ❤️",
@@ -420,23 +430,17 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18506951383111955",
-   "quando": "2026-12-18T15:29:52+0000",
-   "legenda": "Tiradentes: a vila que trocou de nome em 1889 #MineiroNoMapa #Tiradentes #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhGE5ZcSAyP/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Fazer passos mg"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
+   "quando": "2026-12-23T12:24:40Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UnbqNi2gUvQ"
+  },
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
    "quando": "2026-12-23T10:37:05Z",
@@ -448,7 +452,7 @@
   {
    "titulo": "Prados: a cidade mineira que vive de música desde 1977 #Shorts",
    "quando": "2026-12-23T09:17:20Z",
-   "views": 24,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0rWmvK43sJ0"
@@ -456,7 +460,7 @@
   {
    "titulo": "Paraopeba MG: quase meio milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:42:47Z",
-   "views": 52,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/uuu7vumXzqU"
@@ -464,7 +468,7 @@
   {
    "titulo": "Doresópolis: a sexta menor cidade de Minas #Shorts",
    "quando": "2026-12-23T01:17:42Z",
-   "views": 131,
+   "views": 139,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Ui4o1m6h3-Q"
@@ -472,7 +476,7 @@
   {
    "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
    "quando": "2026-12-22T23:15:35Z",
-   "views": 90,
+   "views": 94,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/B7WwYQg18do"
@@ -480,7 +484,7 @@
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
    "quando": "2026-12-22T21:00:29Z",
-   "views": 207,
+   "views": 210,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/OTznNAoeIx4"
@@ -488,15 +492,15 @@
   {
    "titulo": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #Shorts",
    "quando": "2026-12-22T18:31:06Z",
-   "views": 32,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 34,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/gk0gDUg9jO4"
   },
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 138,
+   "views": 140,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
@@ -528,7 +532,7 @@
   {
    "titulo": "Cordisburgo: mito ou verdade? Gruta, Rosa e uma casa elefante #Shorts",
    "quando": "2026-12-20T19:18:10Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wgk6iffGUTs"
@@ -552,7 +556,7 @@
   {
    "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #Shorts",
    "quando": "2026-12-20T16:18:17Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/rZY3b0KxrwM"
@@ -584,7 +588,7 @@
   {
    "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #Shorts",
    "quando": "2026-12-20T11:39:10Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/D3M5G0mb3KU"
@@ -688,7 +692,7 @@
   {
    "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #Shorts",
    "quando": "2026-12-19T10:06:22Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1SpUI-qKGw"
@@ -748,21 +752,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m05K16HJC6g"
-  },
-  {
-   "titulo": "Tiradentes: a vila que trocou de nome em 1889 #Shorts",
-   "quando": "2026-12-18T15:27:26Z",
-   "views": 59,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/CqNKGQB8FJM"
   }
  ],
  "facebook": [
   {
+   "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #mineironomapa #minasgerais #saomigueldoanta",
+   "quando": "2026-12-23T12:28:01+0000",
+   "views": 1,
+   "segundos": 116,
+   "link": "https://www.facebook.com/reel/2595493077944456/"
+  },
+  {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #mineironomapa #minasgerais #monjolos",
    "quando": "2026-12-23T10:39:29+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1659318125169763/"
   },
@@ -811,7 +814,7 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #mineironomapa #minasgerais #lassance",
    "quando": "2026-12-22T17:15:01+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1695486482347489/"
   },
@@ -867,7 +870,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-20T15:40:15+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1684769363117219/"
   },
@@ -1031,13 +1034,6 @@
    "views": 99,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2230298467888998/"
-  },
-  {
-   "titulo": "Tiradentes: a vila que trocou de nome em 1889 #MineiroNoMapa #Tiradentes #MinasGerais",
-   "quando": "2026-12-18T15:29:58+0000",
-   "views": 198,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/1228375483013609/"
   }
  ],
  "pagina": {
@@ -1047,7 +1043,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3383,
-  "media_count": 163
+  "followers_count": 3384,
+  "media_count": 164
  }
 }
