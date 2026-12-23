@@ -143,10 +143,8 @@ if cmd == "reservar":
         if git("push", "-q", "origin", "HEAD:main").returncode == 0:
             # tudo numa linha só, e no stdout: as sessões costumam ler só a última linha da resposta (28/11/2026: o quadro VIGIAS no stderr foi ignorado)
             print("RESERVADA: " + linha + "  ||  Faça só este vídeo nesta execução."
-                  f"  ||  REGRAS DE DEZEMBRO (dono, duração atualizada em 10/12/2026): vídeo de 1 min 03 s a 2 min 40 s, nunca mais; FORMATO 3D REALISTA em references/FORMATO_3D_REALISTA.md; 1º bloco do markup = \"doce\" (uns 3 s de 3D antes do sorteio, UMA frase com o fato absurdo, sem dizer a cidade) e só depois o gancho do mapa; distância só POR ESTRADA; sotaque do perfil; marcações de emoção na voz; igreja sem cruz; cenário 3D nunca repetido; título com SEO (Cidade (UF): fato com número + 3 hashtags). Leia references/REGRAS_DEZ.md || MOTOR ATUAL OBRIGATÓRIO (o dono viu vídeo saindo com o GANCHO ANTIGO em 29/11): monte ESTA cidade em pasta NOVA, do zero: git -C ~/mapa-motores pull && bash ~/mapa-motores/{c_}/diorama/setup.sh ~/mapa/<cod>. "
-                  "PROIBIDO copiar a pasta, o web/scenes.js, o web/app.js ou o markup.py de um vídeo anterior (é isso que traz o gancho velho). ABERTURA VIGENTE (dono, 21/12/2026): capa só no quadro 0, 3D até ~3 s (bloco doce, sem dizer a cidade), sorteio de 3 a 5 s e, em ~5 s, 'E hoje tu vai conhecer: <Cidade>!' (sem 'mais um episódio'); "
-                  "depois o 3D da cidade; CTA do MAPA no MEIO do vídeo sobre a cidade 3D (references/FORMATO_V4.md). Quem usa o pacote nomapa (branch nomapa-plugin) segue o SKILL.md dele, que vale mais que este texto. "
-                  "Antes de renderizar confira na pasta do projeto: python3 confere_ritmo.py -> corrija o que ele apontar (não trava) e siga até postar."); sys.exit(0)
+                  "  ||  FORMATO VIGENTE (dono, 23/12/2026: igual ao vídeo de 50 mil visualizações, com 3D mais realista): gancho 'Esse é o episódio N do <Perfil>, e a cidade de hoje é <Cidade>!', contraste, distância por estrada, vizinhas, tamanho comparado, fama, lugar, orgulho, população, 'Quem é de X sabe', enquete com a rival e TODOS os pedidos só no fim. "
+                  "Faça pelo pacote nomapa (repo arquivo-viral, branch nomapa-plugin): siga nomapa/skills/mt-nomapa/references/GUIA_RAPIDO.md. Nunca copie cena nem roteiro de vídeo anterior."); sys.exit(0)
         time.sleep(3); atualizar()
     print("não consegui gravar a reserva (confira o add_repo do agenda-qr com access push)"); sys.exit(5)
 conta, cod = sys.argv[2], sys.argv[3]
