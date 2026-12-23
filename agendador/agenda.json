@@ -1829,7 +1829,10 @@
   "sha256": "526cc6360b60769f95893f48be2665710472dffc09c7898d41cfca4c545ce474",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1100908.mp4",
   "gh_asset": 927442676,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "feito": {
+   "youtube": "_uJPFoisEDM"
+  }
  },
  {
   "id": "mapa-rs 4314787-v2 Ponte Preta tem 1.575 moradores e quase 2",
