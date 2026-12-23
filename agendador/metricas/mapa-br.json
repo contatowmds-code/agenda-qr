@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-23T20:04:01+00:00",
+ "conferido": "2026-12-23T22:36:08+00:00",
  "reels": [
+  {
+   "id": "18140828377743495",
+   "quando": "2026-12-23T20:08:14+0000",
+   "legenda": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
+   "link": "https://www.instagram.com/reel/DhTcvwcy4vE/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17992594925883260",
    "quando": "2026-12-23T17:42:43+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhTMEVzudEH/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18092018303453167",
@@ -357,22 +366,21 @@
    "tipo": "REELS",
    "curtidas": 70,
    "comentarios": 0
-  },
-  {
-   "id": "17988154250903862",
-   "quando": "2026-12-13T19:25:20+0000",
-   "legenda": "Como nasce um desfile de carnaval? #BrasilNoMapa #Carnaval #Rio",
-   "link": "https://www.instagram.com/reel/Dg5n4oaMobx/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #Shorts",
+   "quando": "2026-12-23T20:06:51Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/jLv4TLPGF6A"
+  },
+  {
    "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #Shorts",
    "quando": "2026-12-23T17:40:23Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zK4MdZsNy7g"
@@ -396,7 +404,7 @@
   {
    "titulo": "Bannach, a menor cidade do Pará, tem 286 mil cabeças de gado! #Shorts",
    "quando": "2026-12-23T11:25:16Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/38o_WobN0c4"
@@ -404,7 +412,7 @@
   {
    "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #Shorts",
    "quando": "2026-12-23T09:42:57Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Pa_MbsSXlOo"
@@ -412,7 +420,7 @@
   {
    "titulo": "Salvador foi capital do Brasil por 214 anos! #Shorts",
    "quando": "2026-12-23T03:12:06Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/R-rDTHoAcWg"
@@ -420,7 +428,7 @@
   {
    "titulo": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #Shorts",
    "quando": "2026-12-23T01:25:08Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7xdSsxGpZeU"
@@ -428,7 +436,7 @@
   {
    "titulo": "Pracuúba (AP): cidade imensa com menos de 4 mil moradores #Shorts",
    "quando": "2026-12-22T22:40:57Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/fQIqKkTOxhA"
@@ -436,7 +444,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
    "quando": "2026-12-22T19:19:11Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/98Cw9_1uKsk"
@@ -444,7 +452,7 @@
   {
    "titulo": "Santa Isabel do Rio Negro: o teto do Brasil #Shorts",
    "quando": "2026-12-22T18:47:24Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/hnD0mPB6HY4"
@@ -452,7 +460,7 @@
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
    "quando": "2026-12-22T16:03:08Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/83leMlF5nyc"
@@ -516,7 +524,7 @@
   {
    "titulo": "Caruaru: o bairro onde o barro vira arte, feira e forró #Shorts",
    "quando": "2026-12-20T09:49:03Z",
-   "views": 7,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_xW9lkcgOsI"
@@ -524,7 +532,7 @@
   {
    "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #Shorts",
    "quando": "2026-12-20T08:55:23Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/IbdqnQwmWmY"
@@ -540,7 +548,7 @@
   {
    "titulo": "Domingos Martins: a pedra de 1.822 metros que muda de cor #Shorts",
    "quando": "2026-12-20T03:25:07Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NBr38PuyOkM"
@@ -548,7 +556,7 @@
   {
    "titulo": "Olinda: o centro histórico com 1.500 imóveis em 1,2 km² #Shorts",
    "quando": "2026-12-20T01:59:57Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RlgXM6un8Tc"
@@ -680,17 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Pu2Avon4oJ8"
-  },
-  {
-   "titulo": "Como nasce um desfile de carnaval? #Shorts",
-   "quando": "2026-12-14T08:15:25Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/uSacHeR2Z50"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
+   "quando": "2026-12-23T20:24:36+0000",
+   "views": 57,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1200697389514974/"
+  },
   {
    "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #brasilnomapa #piaui #miguelleao",
    "quando": "2026-12-23T18:04:23+0000",
@@ -708,7 +715,7 @@
   {
    "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
    "quando": "2026-12-23T14:04:28+0000",
-   "views": 119,
+   "views": 126,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1818491656118239/"
   },
@@ -813,7 +820,7 @@
   {
    "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
    "quando": "2026-12-20T11:23:55+0000",
-   "views": 179,
+   "views": 180,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/4792514347649391/"
   },
@@ -862,7 +869,7 @@
   {
    "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #BrasilNoMapa #Turismo #Jericoacoara",
    "quando": "2026-12-19T13:54:43+0000",
-   "views": 145,
+   "views": 146,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1144903258357115/"
   },
@@ -963,13 +970,6 @@
    "views": 200,
    "segundos": 65,
    "link": "https://www.facebook.com/reel/2150117958945210/"
-  },
-  {
-   "titulo": "Como nasce um desfile de carnaval? #BrasilNoMapa #Carnaval #Rio",
-   "quando": "2026-12-13T19:27:02+0000",
-   "views": 146,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/1416152627088787/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 138
+  "media_count": 139
  }
 }
