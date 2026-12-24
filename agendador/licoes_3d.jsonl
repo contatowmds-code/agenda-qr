@@ -9,3 +9,4 @@
 {"quando": "24/12 16:40", "sigla": "MG", "cidade": "Guimarânia", "licao": "Sem sites de turismo acessíveis, use só fatos IBGE e lugares prontos; mirante sem camera longe pode sair com chão liso.", "motor": "WebFetch bloqueado em sites de prefeitura/turismo (robots); sem foto do cartão-postal."}
 {"quando": "24/12 16:51", "sigla": "SC", "cidade": "Tijucas", "licao": "Cartão tipo livre: pernas precisam tocar o corpo; conferir na folha após ajustar y e altura.", "motor": "folha.jpg gerou só 5 quadros (resto preto)"}
 {"quando": "24/12 17:09", "sigla": "SP", "cidade": "Óleo", "licao": "Último quemsabe à noite em praça fica escuro; usar tarde.", "motor": ""}
+{"quando": "24/12 17:48", "sigla": "BR", "cidade": "Catanduvas", "licao": "Sem foto do cartão-postal, o monumento sai genérico; preferir lugar pronto e titulo com o nome.", "motor": "objeto estacao_trem em lugar industria aparece como tanque"}
