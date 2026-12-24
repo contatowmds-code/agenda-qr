@@ -1522,7 +1522,10 @@
   "drive_id": "1YZyItno8hAflGwFMiBvL8ugDjxjBoNlL",
   "tamanho": 167821246,
   "ia": true,
-  "sha256": "aabb14409d6b6ddf988ceac502d87cbe7c247278632b21c360fba3d4a849dd23"
+  "sha256": "aabb14409d6b6ddf988ceac502d87cbe7c247278632b21c360fba3d4a849dd23",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5106281.mp4",
+  "gh_asset": 935487132,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3511102 Catanduva: sem mar, sem capital e 7 bi de PI",
