@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-24T15:11:03+00:00",
+ "conferido": "2026-12-24T18:12:32+00:00",
  "reels": [
+  {
+   "id": "18145410313629165",
+   "quando": "2026-12-24T17:07:49+0000",
+   "legenda": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
+   "link": "https://www.instagram.com/reel/DhVs28lT5qg/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18114624881229456",
    "quando": "2026-12-23T20:30:52+0000",
    "legenda": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #mineironomapa #minasgerais #pintopolis",
    "link": "https://www.instagram.com/reel/DhTfVmJosQj/",
    "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 7,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Capim Branco MG"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18120108892863486",
@@ -17,7 +31,7 @@
    "legenda": "Alfenas: o mar doce de Minas e o café arábica #mineironomapa #minasgerais #alfenas",
    "link": "https://www.instagram.com/reel/DhTVtCbNAPw/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 12,
    "comentarios": 3,
    "comentarios_top": [
     "Carnalfenas não existe mais amigo, faz algum tempo. Precisa se atualizar",
@@ -197,7 +211,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 425,
+   "curtidas": 428,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -248,7 +262,7 @@
    "legenda": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLK6ZJCxTj/",
    "tipo": "REELS",
-   "curtidas": 97,
+   "curtidas": 98,
    "comentarios": 3,
    "comentarios_top": [
     "Mg",
@@ -341,7 +355,7 @@
    "legenda": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhKT8pqvm2Q/",
    "tipo": "REELS",
-   "curtidas": 58,
+   "curtidas": 59,
    "comentarios": 0
   },
   {
@@ -395,7 +409,7 @@
    "legenda": "Itajubá: a cidade que coordena a astronomia do Brasil #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhIku83hS6S/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -433,23 +447,22 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18647815321002734",
-   "quando": "2026-12-19T02:38:11+0000",
-   "legenda": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhHRXR9hyIh/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
+   "quando": "2026-12-24T17:05:00Z",
+   "views": 6,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/UcR-h0ucwF8"
+  },
+  {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 180,
-   "curtidas": 2,
+   "views": 195,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
   },
@@ -480,7 +493,7 @@
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
    "quando": "2026-12-23T12:24:40Z",
-   "views": 61,
+   "views": 66,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
@@ -512,7 +525,7 @@
   {
    "titulo": "Doresópolis: a sexta menor cidade de Minas #Shorts",
    "quando": "2026-12-23T01:17:42Z",
-   "views": 175,
+   "views": 174,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Ui4o1m6h3-Q"
@@ -553,7 +566,7 @@
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
    "views": 379,
-   "curtidas": 9,
+   "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
   },
@@ -736,7 +749,7 @@
   {
    "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #Shorts",
    "quando": "2026-12-19T10:06:22Z",
-   "views": 11,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1SpUI-qKGw"
@@ -756,17 +769,16 @@
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/628SgEWH90Y"
-  },
-  {
-   "titulo": "Lavras: o ipê floresce dentro da universidade #Shorts",
-   "quando": "2026-12-19T02:35:07Z",
-   "views": 49,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/TMnn_41mp2A"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
+   "quando": "2026-12-24T17:07:54+0000",
+   "views": 5,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/1857874835418472/"
+  },
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #mineironomapa #minasgerais #pintopolis",
    "quando": "2026-12-23T20:30:58+0000",
@@ -777,7 +789,7 @@
   {
    "titulo": "Alfenas: o mar doce de Minas e o café arábica #mineironomapa #minasgerais #alfenas",
    "quando": "2026-12-23T19:06:47+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1552217773480612/"
   },
@@ -805,7 +817,7 @@
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #mineironomapa #minasgerais #monjolos",
    "quando": "2026-12-23T10:39:29+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1659318125169763/"
   },
@@ -861,7 +873,7 @@
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #mineironomapa #minasgerais #santajuliana",
    "quando": "2026-12-21T03:55:28+0000",
-   "views": 7,
+   "views": 8,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/987445527578314/"
   },
@@ -1039,13 +1051,6 @@
    "views": 1,
    "segundos": 95,
    "link": "https://www.facebook.com/reel/1509319847796444/"
-  },
-  {
-   "titulo": "Lavras: o ipê floresce dentro da universidade #MineiroNoMapa #Lavras #MinasGerais",
-   "quando": "2026-12-19T02:38:18+0000",
-   "views": 153,
-   "segundos": 115,
-   "link": "https://www.facebook.com/reel/1435834561694195/"
   }
  ],
  "pagina": {
@@ -1055,7 +1060,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3417,
-  "media_count": 168
+  "followers_count": 3420,
+  "media_count": 169
  }
 }

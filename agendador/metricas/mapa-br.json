@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-24T15:11:03+00:00",
+ "conferido": "2026-12-24T18:12:32+00:00",
  "reels": [
+  {
+   "id": "18105342251409642",
+   "quando": "2026-12-24T16:09:53+0000",
+   "legenda": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
+   "link": "https://www.instagram.com/reel/DhVmQ1XROVl/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18140828377743495",
    "quando": "2026-12-23T20:08:14+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhTcvwcy4vE/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17992594925883260",
@@ -357,22 +366,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18113532038625106",
-   "quando": "2026-12-17T13:36:11+0000",
-   "legenda": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
-   "link": "https://www.instagram.com/reel/DhDTHl1B9oD/",
-   "tipo": "REELS",
-   "curtidas": 70,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #Shorts",
+   "quando": "2026-12-24T16:07:44Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/jQv8-0mPe6A"
+  },
+  {
    "titulo": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #Shorts",
    "quando": "2026-12-23T20:06:51Z",
-   "views": 1,
+   "views": 0,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jLv4TLPGF6A"
@@ -380,7 +388,7 @@
   {
    "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #Shorts",
    "quando": "2026-12-23T17:40:23Z",
-   "views": 3,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zK4MdZsNy7g"
@@ -388,7 +396,7 @@
   {
    "titulo": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #Shorts",
    "quando": "2026-12-23T16:40:14Z",
-   "views": 1,
+   "views": 0,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h5XycDXsusE"
@@ -404,7 +412,7 @@
   {
    "titulo": "Bannach, a menor cidade do Pará, tem 286 mil cabeças de gado! #Shorts",
    "quando": "2026-12-23T11:25:16Z",
-   "views": 3,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/38o_WobN0c4"
@@ -428,7 +436,7 @@
   {
    "titulo": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #Shorts",
    "quando": "2026-12-23T01:25:08Z",
-   "views": 2,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7xdSsxGpZeU"
@@ -444,7 +452,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
    "quando": "2026-12-22T19:19:11Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/98Cw9_1uKsk"
@@ -508,7 +516,7 @@
   {
    "titulo": "Terra Boa: a cidade que ganhou o nome da terra vermelha #Shorts",
    "quando": "2026-12-20T12:00:36Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uEeXTgJW6dA"
@@ -564,7 +572,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
    "quando": "2026-12-20T00:18:21Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Xd731vNzTRI"
@@ -676,25 +684,24 @@
   {
    "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #Shorts",
    "quando": "2026-12-17T15:41:29Z",
-   "views": 5,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1zoLTm2tGbM"
-  },
-  {
-   "titulo": "Como nascem as lagoas dos Lençóis Maranhenses? #Shorts",
-   "quando": "2026-12-17T13:34:11Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Pu2Avon4oJ8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
+   "quando": "2026-12-24T16:31:27+0000",
+   "views": 2,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/4034923673470050/"
+  },
+  {
    "titulo": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
    "quando": "2026-12-23T20:24:36+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1200697389514974/"
   },
@@ -715,7 +722,7 @@
   {
    "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
    "quando": "2026-12-23T14:04:28+0000",
-   "views": 131,
+   "views": 132,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1818491656118239/"
   },
@@ -757,7 +764,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #brasilnomapa #brasil #axixa",
    "quando": "2026-12-22T19:40:54+0000",
-   "views": 243,
+   "views": 244,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2641122449737920/"
   },
@@ -963,13 +970,6 @@
    "views": 205,
    "segundos": 76,
    "link": "https://www.facebook.com/reel/3521935148194667/"
-  },
-  {
-   "titulo": "Como nascem as lagoas dos Lençóis Maranhenses? #BrasilNoMapa #Maranhão #Lençóis",
-   "quando": "2026-12-17T13:53:53+0000",
-   "views": 200,
-   "segundos": 65,
-   "link": "https://www.facebook.com/reel/2150117958945210/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 139
+  "media_count": 140
  }
 }

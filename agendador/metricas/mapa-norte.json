@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-24T15:11:03+00:00",
+ "conferido": "2026-12-24T18:12:32+00:00",
  "reels": [
+  {
+   "id": "17970926471981820",
+   "quando": "2026-12-24T17:29:14+0000",
+   "legenda": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
+   "link": "https://www.instagram.com/reel/DhVvTkpB54L/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18122896888810880",
+   "quando": "2026-12-24T16:36:53+0000",
+   "legenda": "Oiapoque: a ponte que liga o Brasil à França #nortenomapa #amapa #oiapoque",
+   "link": "https://www.instagram.com/reel/DhVpWsfBoHH/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18081250436685499",
    "quando": "2026-12-23T21:05:20+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhTjSSWsi-b/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18169368526491517",
@@ -379,27 +397,25 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "17945511534399809",
-   "quando": "2026-12-18T17:59:46+0000",
-   "legenda": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #NorteNoMapa #Óbidos #Pará",
-   "link": "https://www.instagram.com/reel/DhGWFtLu38h/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18136209604613688",
-   "quando": "2026-12-18T15:44:13+0000",
-   "legenda": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #NorteNoMapa #Oiapoque #Amapá",
-   "link": "https://www.instagram.com/reel/DhGGjZHsZXt/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Plácido de Castro, AC: a praia no meio do Acre #Shorts",
+   "quando": "2026-12-24T17:27:34Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3ZKvh-v_Y5M"
+  },
+  {
+   "titulo": "Oiapoque: a ponte que liga o Brasil à França #Shorts",
+   "quando": "2026-12-24T16:34:44Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/oOwexYBXikw"
+  },
   {
    "titulo": "Cantá, RR: a terra do abacaxi com cachoeira Véu de Noiva #Shorts",
    "quando": "2026-12-23T21:03:16Z",
@@ -419,7 +435,7 @@
   {
    "titulo": "Ipueiras TO: a praia de rio com ilha no Tocantins #Shorts",
    "quando": "2026-12-23T19:09:09Z",
-   "views": 247,
+   "views": 265,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/uu1nTS05M3w"
@@ -427,7 +443,7 @@
   {
    "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #Shorts",
    "quando": "2026-12-23T15:34:52Z",
-   "views": 52,
+   "views": 53,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/W_5uuKBeq_E"
@@ -459,7 +475,7 @@
   {
    "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #Shorts",
    "quando": "2026-12-23T04:01:49Z",
-   "views": 234,
+   "views": 241,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/PQpPQfZaPU0"
@@ -475,7 +491,7 @@
   {
    "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #Shorts",
    "quando": "2026-12-22T23:25:42Z",
-   "views": 94,
+   "views": 92,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d-k-_pbcbqs"
@@ -539,7 +555,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 817,
+   "views": 819,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -659,7 +675,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 25,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -667,7 +683,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
@@ -703,25 +719,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/LGgriOgweNQ"
-  },
-  {
-   "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #Shorts",
-   "quando": "2026-12-18T18:55:40Z",
-   "views": 172,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/pdfQrwUMKdg"
-  },
-  {
-   "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #Shorts",
-   "quando": "2026-12-18T18:54:36Z",
-   "views": 142,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/IjQ17fQrYSs"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
+   "quando": "2026-12-24T17:29:20+0000",
+   "views": 22,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/1962331535174933/"
+  },
+  {
+   "titulo": "Oiapoque: a ponte que liga o Brasil à França #nortenomapa #amapa #oiapoque",
+   "quando": "2026-12-24T16:36:59+0000",
+   "views": 12,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/2266247540903390/"
+  },
   {
    "titulo": "Cantá, RR: a terra do abacaxi com cachoeira Véu de Noiva #nortenomapa #roraima #canta",
    "quando": "2026-12-23T21:05:26+0000",
@@ -781,7 +795,7 @@
   {
    "titulo": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #nortenomapa #tocantins #sucupira",
    "quando": "2026-12-23T01:09:40+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/1726307245733150/"
   },
@@ -987,20 +1001,6 @@
    "views": 1,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/4606856746310185/"
-  },
-  {
-   "titulo": "Óbidos: onde o Amazonas vira garganta de menos de 2 km #NorteNoMapa #Óbidos #Pará",
-   "quando": "2026-12-18T17:59:52+0000",
-   "views": 226,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/2051587238846012/"
-  },
-  {
-   "titulo": "Oiapoque: a única cidade do Brasil ligada por terra à Europa #NorteNoMapa #Oiapoque #Amapá",
-   "quando": "2026-12-18T15:44:23+0000",
-   "views": 226,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/2198982070702624/"
   }
  ],
  "pagina": {
@@ -1011,6 +1011,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 71,
-  "media_count": 155
+  "media_count": 157
  }
 }

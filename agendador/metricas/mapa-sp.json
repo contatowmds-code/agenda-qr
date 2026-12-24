@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-24T15:11:03+00:00",
+ "conferido": "2026-12-24T18:12:32+00:00",
  "reels": [
+  {
+   "id": "18129117769900667",
+   "quando": "2026-12-24T17:45:24+0000",
+   "legenda": "Ribeirão Bonito: a cidade que vive de cana e laranja #paulistanomapa #saopaulo #ribeiraobonito",
+   "link": "https://www.instagram.com/reel/DhVxMjnBGdS/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18660956053022755",
+   "quando": "2026-12-24T16:27:46+0000",
+   "legenda": "Catanduva: sem mar, sem capital e 7 bi de PIB #paulistanomapa #saopaulo #catanduva",
+   "link": "https://www.instagram.com/reel/DhVoSYqzHcq/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18000687647843810",
    "quando": "2026-12-23T21:11:57+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhTkCK-B301/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18232751245339746",
@@ -26,7 +44,7 @@
    "legenda": "Ribeirão dos Índios, a terra da cana que faz 30 anos #paulistanomapa #saopaulo #ribeiraodosindios",
    "link": "https://www.instagram.com/reel/DhTIjp4M7wC/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 2,
    "comentarios_top": [
     "Guareí",
@@ -254,19 +272,19 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 409,
-   "comentarios": 33,
+   "curtidas": 419,
+   "comentarios": 34,
    "comentarios_top": [
     "\"Boféte\", \"ItaTinga\" 😂🤣😂🤣😂",
-    "já morei em Botucatu ...... é bom pra quem é aposentado e com dinheiro .",
     "São roque  por favor foi onde eu nasci terra do vinho.",
-    "Caconde…",
     "Igaracu do Tietê SP igaracu do Tietê SP igaracu do Tietê SP igaracu do Tietê SP",
-    "Igaracu do Tietê SP",
-    "Piraju-SP",
-    "Avare"
+    "Amo Botucatu. Terra dos bons ares. Cidade excelente para residir.",
+    "já morei em Botucatu ...... é bom pra quem é aposentado e com dinheiro .",
+    "Ebaaaaa finalmente minha cidade apareceu",
+    "viva Botucatu-sp viva viva viva vivaaaaaa 🙏",
+    "Botucatu é uma cidade muito boa e também muito bonita meu vô mora aqui desde 1973"
    ],
-   "comentarios_lidos": 32,
+   "comentarios_lidos": 33,
    "mapa_nos_comentarios": 1
   },
   {
@@ -293,7 +311,7 @@
    "legenda": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKgLX4BgnQ/",
    "tipo": "REELS",
-   "curtidas": 99,
+   "curtidas": 100,
    "comentarios": 0
   },
   {
@@ -412,27 +430,25 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18136628725698167",
-   "quando": "2026-12-19T04:39:22+0000",
-   "legenda": "São Paulo: o Mercadão e seus vitrais gigantes #PaulistaNoMapa #Turismo #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhHfRYxPzhi/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18236479681328283",
-   "quando": "2026-12-19T02:44:50+0000",
-   "legenda": "Osasco: a cidade que nasceu de uma estação de trem #PaulistaNoMapa #Osasco #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhHSJ9fB9or/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #Shorts",
+   "quando": "2026-12-24T17:43:22Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/xkHXYTm0q0g"
+  },
+  {
+   "titulo": "Catanduva: sem mar, sem capital e 7 bi de PIB #Shorts",
+   "quando": "2026-12-24T16:24:37Z",
+   "views": 31,
+   "curtidas": 2,
+   "comentarios": 1,
+   "link": "https://youtu.be/3eegBF2FPCs"
+  },
   {
    "titulo": "Pedra do Baú: a cidade de 1905 m que atrai quem escala #Shorts",
    "quando": "2026-12-23T21:10:18Z",
@@ -444,7 +460,7 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 236,
+   "views": 283,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
@@ -736,25 +752,23 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Q1gIiZe-Ic8"
-  },
-  {
-   "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #Shorts",
-   "quando": "2026-12-19T04:38:12Z",
-   "views": 109,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/AqSITY5fgaQ"
-  },
-  {
-   "titulo": "Osasco: a cidade que nasceu de uma estação de trem #Shorts",
-   "quando": "2026-12-19T02:42:52Z",
-   "views": 614,
-   "curtidas": 17,
-   "comentarios": 2,
-   "link": "https://youtu.be/4PQTj8Ji9VM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #paulistanomapa #saopaulo #ribeiraobonito",
+   "quando": "2026-12-24T18:07:43+0000",
+   "views": 0,
+   "segundos": 116,
+   "link": "https://www.facebook.com/reel/4557808011099111/"
+  },
+  {
+   "titulo": "Catanduva: sem mar, sem capital e 7 bi de PIB #paulistanomapa #saopaulo #catanduva",
+   "quando": "2026-12-24T16:42:43+0000",
+   "views": 32,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1683576999897990/"
+  },
   {
    "titulo": "Pedra do Baú: a cidade de 1905 m que atrai quem escala #paulistanomapa #saopaulo #saobentodosapucai",
    "quando": "2026-12-23T21:28:08+0000",
@@ -765,14 +779,14 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #paulistanomapa #saopaulo #itanhaem",
    "quando": "2026-12-23T19:41:27+0000",
-   "views": 317,
+   "views": 318,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1755181559273105/"
   },
   {
    "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #paulistanomapa #saopaulo #ribeiraodosindios",
    "quando": "2026-12-23T17:32:02+0000",
-   "views": 211,
+   "views": 215,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/4129637300665966/"
   },
@@ -1020,20 +1034,6 @@
    "views": 3,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1150671371103829/"
-  },
-  {
-   "titulo": "São Paulo: o Mercadão e seus vitrais gigantes #PaulistaNoMapa #Turismo #SãoPaulo",
-   "quando": "2026-12-19T05:02:14+0000",
-   "views": 1,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/29520351444323782/"
-  },
-  {
-   "titulo": "Osasco: a cidade que nasceu de uma estação de trem #PaulistaNoMapa #Osasco #SãoPaulo",
-   "quando": "2026-12-19T03:02:16+0000",
-   "views": 0,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/2617114425434713/"
   }
  ],
  "pagina": {
@@ -1043,7 +1043,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 411,
-  "media_count": 166
+  "followers_count": 412,
+  "media_count": 168
  }
 }
