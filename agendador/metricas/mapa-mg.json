@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-24T20:42:26+00:00",
+ "conferido": "2026-12-24T23:43:29+00:00",
  "reels": [
+  {
+   "id": "18360199156251726",
+   "quando": "2026-12-24T22:15:11+0000",
+   "legenda": "Carmésia: a terra da alface em MG #mineironomapa #minasgerais #carmesia",
+   "link": "https://www.instagram.com/reel/DhWQEWah47f/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Capim Branco MG por favor 🙌"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18105470843427684",
    "quando": "2026-12-24T19:52:37+0000",
    "legenda": "Guimarânia: terra do café arábica de Minas #mineironomapa #minasgerais #guimarania",
    "link": "https://www.instagram.com/reel/DhV_u4Nu9Ov/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18145410313629165",
@@ -156,7 +170,7 @@
    "legenda": "Lassance (MG): onde a doença de Chagas foi descoberta! #mineironomapa #minasgerais #lassance",
    "link": "https://www.instagram.com/reel/DhQkCFxI7AD/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Sobralia por favor fui o primeiro comentario"
@@ -220,7 +234,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 434,
+   "curtidas": 437,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -400,7 +414,7 @@
    "legenda": "Cataguases: a cidade mineira da arquitetura moderna #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhJGiYph5Fq/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -438,30 +452,29 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18104978456081379",
-   "quando": "2026-12-19T04:43:28+0000",
-   "legenda": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhHfwDqhWBH/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Carmésia: a terra da alface em MG #Shorts",
+   "quando": "2026-12-24T22:13:14Z",
+   "views": 12,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/w3S7WiFEprI"
+  },
+  {
    "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
    "quando": "2026-12-24T19:50:19Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 92,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
   },
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 196,
+   "views": 286,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -469,7 +482,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 230,
+   "views": 254,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -477,7 +490,7 @@
   {
    "titulo": "Alfenas: o mar doce de Minas e o café arábica #Shorts",
    "quando": "2026-12-23T19:04:35Z",
-   "views": 204,
+   "views": 206,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/JWlEdGkzpvk"
@@ -485,7 +498,7 @@
   {
    "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
    "quando": "2026-12-23T16:47:33Z",
-   "views": 233,
+   "views": 238,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/ir9W7-Jrtd0"
@@ -493,7 +506,7 @@
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 111,
+   "views": 121,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
@@ -501,7 +514,7 @@
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
    "quando": "2026-12-23T12:24:40Z",
-   "views": 66,
+   "views": 74,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
@@ -509,7 +522,7 @@
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
    "quando": "2026-12-23T10:37:05Z",
-   "views": 53,
+   "views": 57,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MLF5SvfGyP0"
@@ -517,7 +530,7 @@
   {
    "titulo": "Prados: a cidade mineira que vive de música desde 1977 #Shorts",
    "quando": "2026-12-23T09:17:20Z",
-   "views": 54,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0rWmvK43sJ0"
@@ -525,7 +538,7 @@
   {
    "titulo": "Paraopeba MG: quase meio milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:42:47Z",
-   "views": 127,
+   "views": 137,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/uuu7vumXzqU"
@@ -533,7 +546,7 @@
   {
    "titulo": "Doresópolis: a sexta menor cidade de Minas #Shorts",
    "quando": "2026-12-23T01:17:42Z",
-   "views": 175,
+   "views": 180,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Ui4o1m6h3-Q"
@@ -541,7 +554,7 @@
   {
    "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
    "quando": "2026-12-22T23:15:35Z",
-   "views": 123,
+   "views": 137,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/B7WwYQg18do"
@@ -549,7 +562,7 @@
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
    "quando": "2026-12-22T21:00:29Z",
-   "views": 237,
+   "views": 240,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/OTznNAoeIx4"
@@ -557,7 +570,7 @@
   {
    "titulo": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #Shorts",
    "quando": "2026-12-22T18:31:06Z",
-   "views": 46,
+   "views": 48,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/gk0gDUg9jO4"
@@ -637,7 +650,7 @@
   {
    "titulo": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #Shorts",
    "quando": "2026-12-20T14:56:16Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kncPQDnGJRE"
@@ -653,7 +666,7 @@
   {
    "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #Shorts",
    "quando": "2026-12-20T11:39:10Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/D3M5G0mb3KU"
@@ -677,7 +690,7 @@
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #Shorts",
    "quando": "2026-12-20T09:26:53Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/SNPBNbIM67o"
@@ -709,7 +722,7 @@
   {
    "titulo": "Mariana: a mina de ouro de 120 m de profundidade #Shorts",
    "quando": "2026-12-20T01:39:43Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/n0G_Kxewx74"
@@ -733,7 +746,7 @@
   {
    "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
    "quando": "2026-12-19T17:11:38Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Q8peq2J8ggI"
@@ -749,7 +762,7 @@
   {
    "titulo": "São João del Rei: o trem a vapor de 1881 que ainda roda #Shorts",
    "quando": "2026-12-19T11:48:53Z",
-   "views": 39,
+   "views": 41,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/TgRl9z68KtA"
@@ -761,28 +774,27 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1SpUI-qKGw"
-  },
-  {
-   "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #Shorts",
-   "quando": "2026-12-19T04:40:55Z",
-   "views": 35,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/ORcaXRdt32c"
   }
  ],
  "facebook": [
   {
+   "titulo": "Carmésia: a terra da alface em MG #mineironomapa #minasgerais #carmesia",
+   "quando": "2026-12-24T22:15:16+0000",
+   "views": 0,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1652999532730009/"
+  },
+  {
    "titulo": "Guimarânia: terra do café arábica de Minas #mineironomapa #minasgerais #guimarania",
    "quando": "2026-12-24T19:52:42+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1435227361762258/"
   },
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
    "quando": "2026-12-24T17:07:54+0000",
-   "views": 49,
+   "views": 51,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1857874835418472/"
   },
@@ -838,7 +850,7 @@
   {
    "titulo": "Paraopeba MG: quase meio milhão de galinhas! #mineironomapa #minasgerais #paraopeba",
    "quando": "2026-12-23T02:46:22+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/2264040904175602/"
   },
@@ -964,7 +976,7 @@
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #MineiroNoMapa #Turismo #MinasGerais",
    "quando": "2026-12-20T10:06:13+0000",
-   "views": 226,
+   "views": 227,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1192272123244440/"
   },
@@ -1044,13 +1056,6 @@
    "views": 1,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1738105958029063/"
-  },
-  {
-   "titulo": "Belo Horizonte: o lago artificial que virou Patrimônio Mundial #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-19T04:43:36+0000",
-   "views": 3,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1038326265341026/"
   }
  ],
  "pagina": {
@@ -1060,7 +1065,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3421,
-  "media_count": 170
+  "followers_count": 3424,
+  "media_count": 171
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-24T20:42:26+00:00",
+ "conferido": "2026-12-24T23:43:29+00:00",
  "reels": [
+  {
+   "id": "17973083142195694",
+   "quando": "2026-12-24T21:35:02+0000",
+   "legenda": "Manacapuru, a Princesinha do Solimões e sua ciranda #nortenomapa #amazonas #manacapuru",
+   "link": "https://www.instagram.com/reel/DhWLdKoTTOZ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18120125357016304",
    "quando": "2026-12-24T19:56:23+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhWAL1cpIZw/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17970926471981820",
@@ -388,31 +397,30 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18014951207780006",
-   "quando": "2026-12-19T03:13:06+0000",
-   "legenda": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #NorteNoMapa #Manacapuru #Ciranda",
-   "link": "https://www.instagram.com/reel/DhHVZHpzY3R/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
-   "quando": "2026-12-24T19:55:07Z",
+   "titulo": "Manacapuru, a Princesinha do Solimões e sua ciranda #Shorts",
+   "quando": "2026-12-24T21:32:32Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/8CZqUtwx0C4"
+  },
+  {
+   "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
+   "quando": "2026-12-24T19:55:07Z",
+   "views": 35,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9OLBWe2Kmfc"
   },
   {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #Shorts",
    "quando": "2026-12-24T17:27:34Z",
-   "views": 45,
-   "curtidas": 2,
+   "views": 109,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/3ZKvh-v_Y5M"
   },
@@ -443,7 +451,7 @@
   {
    "titulo": "Ipueiras TO: a praia de rio com ilha no Tocantins #Shorts",
    "quando": "2026-12-23T19:09:09Z",
-   "views": 334,
+   "views": 366,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/uu1nTS05M3w"
@@ -459,7 +467,7 @@
   {
    "titulo": "Laranjal do Jari, AP: a cidade do Beiradão sobre palafitas no Rio Jari #Shorts",
    "quando": "2026-12-23T13:17:06Z",
-   "views": 26,
+   "views": 29,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/H4qD1iDMXN8"
@@ -467,7 +475,7 @@
   {
    "titulo": "Castanheiras RO: 3 mil moradores e mais de 111 mil cabeças de gado #Shorts",
    "quando": "2026-12-23T10:55:03Z",
-   "views": 39,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/_uJPFoisEDM"
@@ -475,7 +483,7 @@
   {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #Shorts",
    "quando": "2026-12-23T08:54:29Z",
-   "views": 56,
+   "views": 57,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/t1FuDS8Uyrw"
@@ -547,7 +555,7 @@
   {
    "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #Shorts",
    "quando": "2026-12-21T01:43:39Z",
-   "views": 42,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/DMMpu4TxwZU"
@@ -563,7 +571,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 821,
+   "views": 820,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -571,7 +579,7 @@
   {
    "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #Shorts",
    "quando": "2026-12-21T01:43:20Z",
-   "views": 128,
+   "views": 129,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0NZHOFHl5Cw"
@@ -667,7 +675,7 @@
   {
    "titulo": "Xapuri: a cidade de Chico Mendes e da Revolução Acriana #Shorts",
    "quando": "2026-12-19T13:15:09Z",
-   "views": 25,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7x4j8th74DU"
@@ -683,7 +691,7 @@
   {
    "titulo": "Tefé: já foi o maior município do mundo #Shorts",
    "quando": "2026-12-19T09:30:30Z",
-   "views": 24,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/t6riMeJTOo8"
@@ -691,7 +699,7 @@
   {
    "titulo": "Marabá: a cidade em forma de Y, onde dois rios se encontram #Shorts",
    "quando": "2026-12-19T08:07:15Z",
-   "views": 34,
+   "views": 36,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/5japFaId2tg"
@@ -711,17 +719,16 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/bGbqYtkrPOk"
-  },
-  {
-   "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #Shorts",
-   "quando": "2026-12-19T03:14:27Z",
-   "views": 23,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/sAu2bxOmGt0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Manacapuru, a Princesinha do Solimões e sua ciranda #nortenomapa #amazonas #manacapuru",
+   "quando": "2026-12-24T21:35:08+0000",
+   "views": 0,
+   "segundos": 121,
+   "link": "https://www.facebook.com/reel/2313068019267716/"
+  },
   {
    "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #nortenomapa #tocantins #lavandeira",
    "quando": "2026-12-24T19:56:30+0000",
@@ -732,14 +739,14 @@
   {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
    "quando": "2026-12-24T17:29:20+0000",
-   "views": 198,
+   "views": 200,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1962331535174933/"
   },
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #nortenomapa #amapa #oiapoque",
    "quando": "2026-12-24T16:36:59+0000",
-   "views": 251,
+   "views": 254,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/2266247540903390/"
   },
@@ -994,13 +1001,6 @@
    "views": 3,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1194440436441270/"
-  },
-  {
-   "titulo": "Manacapuru: a cidade que para por 3 cirandas e uma flor matizada #NorteNoMapa #Manacapuru #Ciranda",
-   "quando": "2026-12-19T03:13:12+0000",
-   "views": 3,
-   "segundos": 103,
-   "link": "https://www.facebook.com/reel/30200844386168256/"
   }
  ],
  "pagina": {
@@ -1011,6 +1011,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 71,
-  "media_count": 158
+  "media_count": 159
  }
 }

@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-24T20:42:26+00:00",
+ "conferido": "2026-12-24T23:43:29+00:00",
  "reels": [
+  {
+   "id": "18087384380711293",
+   "quando": "2026-12-24T22:05:55+0000",
+   "legenda": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
+   "link": "https://www.instagram.com/reel/DhWO-lmTTjc/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18126037444941983",
+   "quando": "2026-12-24T20:55:51+0000",
+   "legenda": "Catanduvas SC: a capital catarinense do chimarrão #brasilnomapa #santacatarina #catanduvas",
+   "link": "https://www.instagram.com/reel/DhWG8z_BxPs/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18105342251409642",
    "quando": "2026-12-24T16:09:53+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhVmQ1XROVl/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18140828377743495",
@@ -348,31 +366,29 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "17934417399177123",
-   "quando": "2026-12-17T18:27:42+0000",
-   "legenda": "Como o minério de Carajás chega ao navio? #BrasilNoMapa #Carajás #Pará",
-   "link": "https://www.instagram.com/reel/DhD0duIRhto/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18082579220571694",
-   "quando": "2026-12-17T15:39:56+0000",
-   "legenda": "Como o Cristo Redentor ficou de pé no Corcovado? #BrasilNoMapa #CristoRedentor #RiodeJaneiro",
-   "link": "https://www.instagram.com/reel/DhDhRHbhpcN/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #Shorts",
+   "quando": "2026-12-24T22:04:09Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/zltM0gb-T28"
+  },
+  {
+   "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
+   "quando": "2026-12-24T20:53:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/3L-izSK29j4"
+  },
+  {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #Shorts",
    "quando": "2026-12-24T16:07:44Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jQv8-0mPe6A"
@@ -388,7 +404,7 @@
   {
    "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #Shorts",
    "quando": "2026-12-23T17:40:23Z",
-   "views": 2,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zK4MdZsNy7g"
@@ -420,7 +436,7 @@
   {
    "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #Shorts",
    "quando": "2026-12-23T09:42:57Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Pa_MbsSXlOo"
@@ -476,7 +492,7 @@
   {
    "titulo": "Jericoacoara (CE): a vila sem asfalto nem poste de luz #Shorts",
    "quando": "2026-12-22T15:45:17Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kbKUWl75wSs"
@@ -672,29 +688,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4013dgIAXvI"
-  },
-  {
-   "titulo": "Como o minério de Carajás chega ao navio? #Shorts",
-   "quando": "2026-12-17T18:30:08Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/CTYlJCSs9EI"
-  },
-  {
-   "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #Shorts",
-   "quando": "2026-12-17T15:41:29Z",
-   "views": 8,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/1zoLTm2tGbM"
   }
  ],
  "facebook": [
   {
+   "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
+   "quando": "2026-12-24T22:27:56+0000",
+   "views": 23,
+   "segundos": 96,
+   "link": "https://www.facebook.com/reel/2448902742513794/"
+  },
+  {
+   "titulo": "Catanduvas SC: a capital catarinense do chimarrão #brasilnomapa #santacatarina #catanduvas",
+   "quando": "2026-12-24T21:16:14+0000",
+   "views": 0,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1682773929981553/"
+  },
+  {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 134,
+   "views": 147,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
@@ -757,7 +771,7 @@
   {
    "titulo": "Pracuúba (AP): cidade imensa com menos de 4 mil moradores #brasilnomapa #brasil #pracuuba",
    "quando": "2026-12-22T23:05:16+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1869136537543197/"
   },
@@ -956,20 +970,6 @@
    "views": 254,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1827936645090242/"
-  },
-  {
-   "titulo": "Como o minério de Carajás chega ao navio? #BrasilNoMapa #Carajás #Pará",
-   "quando": "2026-12-17T18:30:37+0000",
-   "views": 1,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/4680965195471525/"
-  },
-  {
-   "titulo": "Como o Cristo Redentor ficou de pé no Corcovado? #BrasilNoMapa #CristoRedentor #RiodeJaneiro",
-   "quando": "2026-12-17T16:01:50+0000",
-   "views": 205,
-   "segundos": 76,
-   "link": "https://www.facebook.com/reel/3521935148194667/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 140
+  "media_count": 142
  }
 }

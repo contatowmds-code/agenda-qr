@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-24T20:42:26+00:00",
+ "conferido": "2026-12-24T23:43:29+00:00",
  "reels": [
+  {
+   "id": "18142836889798480",
+   "quando": "2026-12-24T22:37:03+0000",
+   "legenda": "Glória D'Oeste: a terra da cana em MT #matogrossonomapa #matogrosso #gloriadoeste",
+   "link": "https://www.instagram.com/reel/DhWSiTZBtWa/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Valeuuuuuu"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17961235866282974",
    "quando": "2026-12-24T19:45:26+0000",
    "legenda": "Itanhangá: o maior assentamento da América Latina virou cidade #matogrossonomapa #mato_grosso #itanhanga",
    "link": "https://www.instagram.com/reel/DhV-7sYvEnr/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Eu sou de itanhanga"
    ],
@@ -31,7 +45,7 @@
    "legenda": "São Pedro da Cipa: 4 mil moradores e soja que rende 27 milhões #matogrossonomapa #matogrosso #saopedrodacipa",
    "link": "https://www.instagram.com/reel/DhTbvnug_Dn/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "comentarios_top": [
     "Sãopedro da cipa"
@@ -128,7 +142,7 @@
    "legenda": "Paranatinga, MT: maior que o estado de Sergipe! #matogrossonomapa #matogrosso #paranatinga",
    "link": "https://www.instagram.com/reel/DhRHlM4xgwZ/",
    "tipo": "REELS",
-   "curtidas": 101,
+   "curtidas": 102,
    "comentarios": 7,
    "comentarios_top": [
     "Guarantã do Norte",
@@ -491,28 +505,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "17923741950546764",
-   "quando": "2026-12-18T13:22:32+0000",
-   "legenda": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #MatoGrossoNoMapa #Pantanal #Turismo",
-   "link": "https://www.instagram.com/reel/DhF2VdShT1X/",
-   "tipo": "REELS",
-   "curtidas": 34,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Lindo",
-    "👏👏😍😍"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Glória D'Oeste: a terra da cana em MT #Shorts",
+   "quando": "2026-12-24T22:33:36Z",
+   "views": 27,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/DJgxwmlCrHE"
+  },
+  {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #Shorts",
    "quando": "2026-12-24T19:43:37Z",
-   "views": 0,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FpIxog2dFg4"
@@ -520,15 +527,15 @@
   {
    "titulo": "Novo São Joaquim: terra do algodão e da soja #Shorts",
    "quando": "2026-12-24T16:19:21Z",
-   "views": 32,
-   "curtidas": 1,
+   "views": 43,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/sWwBWYPR3-U"
   },
   {
    "titulo": "São Pedro da Cipa: 4 mil moradores e soja que rende 27 milhões #Shorts",
    "quando": "2026-12-23T19:57:22Z",
-   "views": 78,
+   "views": 90,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/jqB9Nznyjfs"
@@ -536,7 +543,7 @@
   {
    "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #Shorts",
    "quando": "2026-12-23T17:57:17Z",
-   "views": 108,
+   "views": 114,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/0AeBp7RAXSM"
@@ -544,7 +551,7 @@
   {
    "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #Shorts",
    "quando": "2026-12-23T15:50:18Z",
-   "views": 88,
+   "views": 91,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/5G5iqBWz2Z8"
@@ -552,7 +559,7 @@
   {
    "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #Shorts",
    "quando": "2026-12-23T13:28:02Z",
-   "views": 103,
+   "views": 108,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/A9ewYQ3gwxs"
@@ -560,7 +567,7 @@
   {
    "titulo": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #Shorts",
    "quando": "2026-12-23T11:15:14Z",
-   "views": 103,
+   "views": 105,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/MFBcxxhG2tc"
@@ -568,7 +575,7 @@
   {
    "titulo": "Arenápolis nasceu do diamante #Shorts",
    "quando": "2026-12-23T09:53:35Z",
-   "views": 550,
+   "views": 581,
    "curtidas": 21,
    "comentarios": 2,
    "link": "https://youtu.be/l1_Le42KXrM"
@@ -592,7 +599,7 @@
   {
    "titulo": "Já imaginou 586 mil bois numa cidade? Porto Esperidião, MT #Shorts",
    "quando": "2026-12-23T00:31:43Z",
-   "views": 268,
+   "views": 271,
    "curtidas": 10,
    "comentarios": 3,
    "link": "https://youtu.be/5kSUMQvovRY"
@@ -608,7 +615,7 @@
   {
    "titulo": "Juscimeira: aqui a água sai quente da terra! #Shorts",
    "quando": "2026-12-22T20:12:15Z",
-   "views": 344,
+   "views": 348,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/wKV9ABxt5MI"
@@ -648,7 +655,7 @@
   {
    "titulo": "Já imaginou? Colíder tem nome de empresa! #Shorts",
    "quando": "2026-12-21T03:58:59Z",
-   "views": 367,
+   "views": 368,
    "curtidas": 9,
    "comentarios": 5,
    "link": "https://youtu.be/ODvAbljfkQ8"
@@ -664,7 +671,7 @@
   {
    "titulo": "Alto Taquari, a cidade mais ao sul de Mato Grosso #Shorts",
    "quando": "2026-12-20T18:40:52Z",
-   "views": 247,
+   "views": 248,
    "curtidas": 11,
    "comentarios": 3,
    "link": "https://youtu.be/PfkvIHNxgtQ"
@@ -672,7 +679,7 @@
   {
    "titulo": "Lucas do Rio Verde: o parque com lago no coração da cidade #Shorts",
    "quando": "2026-12-20T12:41:08Z",
-   "views": 698,
+   "views": 697,
    "curtidas": 20,
    "comentarios": 4,
    "link": "https://youtu.be/P37x-Sg3oRo"
@@ -680,7 +687,7 @@
   {
    "titulo": "Piscinas de água quente em Mato Grosso? Leverger tem! #Shorts",
    "quando": "2026-12-20T11:51:30Z",
-   "views": 531,
+   "views": 530,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/ttZWMr_XecM"
@@ -768,7 +775,7 @@
   {
    "titulo": "Cuiabá: a ponte de cabos de aço no centro da América do Sul #Shorts",
    "quando": "2026-12-19T04:53:06Z",
-   "views": 1041,
+   "views": 1043,
    "curtidas": 36,
    "comentarios": 2,
    "link": "https://youtu.be/TDdnXLGcPtQ"
@@ -816,60 +823,59 @@
   {
    "titulo": "Barra do Garças: 1.204 degraus até o Cristo e um Discoporto #Shorts",
    "quando": "2026-12-18T13:45:56Z",
-   "views": 286,
+   "views": 294,
    "curtidas": 11,
-   "comentarios": 4,
+   "comentarios": 5,
    "link": "https://youtu.be/VR7FKZONH4w"
-  },
-  {
-   "titulo": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #Shorts",
-   "quando": "2026-12-18T13:24:58Z",
-   "views": 91,
-   "curtidas": 5,
-   "comentarios": 1,
-   "link": "https://youtu.be/RRlDFRELBaE"
   }
  ],
  "facebook": [
   {
+   "titulo": "Glória D'Oeste: a terra da cana em MT #matogrossonomapa #matogrosso #gloriadoeste",
+   "quando": "2026-12-24T22:37:08+0000",
+   "views": 118,
+   "segundos": 125,
+   "link": "https://www.facebook.com/reel/2250606065493579/"
+  },
+  {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #matogrossonomapa #mato_grosso #itanhanga",
    "quando": "2026-12-24T19:45:32+0000",
-   "views": 222,
+   "views": 253,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1163781819871354/"
   },
   {
    "titulo": "Novo São Joaquim: terra do algodão e da soja #matogrossonomapa #mato_grosso #novosaojoaquim",
    "quando": "2026-12-24T16:22:20+0000",
-   "views": 287,
+   "views": 331,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1620941189838687/"
   },
   {
    "titulo": "São Pedro da Cipa: 4 mil moradores e soja que rende 27 milhões #matogrossonomapa #matogrosso #saopedrodacipa",
    "quando": "2026-12-23T19:59:35+0000",
-   "views": 26,
+   "views": 27,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1166346423052005/"
   },
   {
    "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #matogrossonomapa #matogrosso #portoalegredonorte",
    "quando": "2026-12-23T17:59:54+0000",
-   "views": 52,
+   "views": 53,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1793571451720407/"
   },
   {
    "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #matogrossonomapa #matogrosso #barradobugres",
    "quando": "2026-12-23T15:53:00+0000",
-   "views": 278,
+   "views": 279,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1741811720687905/"
   },
   {
    "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #matogrossonomapa #matogrosso #portodosgauchos",
    "quando": "2026-12-23T13:30:37+0000",
-   "views": 334,
+   "views": 338,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1152745897592024/"
   },
@@ -890,7 +896,7 @@
   {
    "titulo": "Sapezal MT: a gigante do algodão #matogrossonomapa #matogrosso #sapezal",
    "quando": "2026-12-23T03:37:19+0000",
-   "views": 39,
+   "views": 41,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/3508440992879819/"
   },
@@ -904,14 +910,14 @@
   {
    "titulo": "Já imaginou 586 mil bois numa cidade? Porto Esperidião, MT #matogrossonomapa #matogrosso #portoesperidiao",
    "quando": "2026-12-23T00:34:18+0000",
-   "views": 377,
+   "views": 380,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1205426525782272/"
   },
   {
    "titulo": "Paranatinga, MT: maior que o estado de Sergipe! #matogrossonomapa #matogrosso #paranatinga",
    "quando": "2026-12-22T22:25:12+0000",
-   "views": 339,
+   "views": 349,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1113123958425436/"
   },
@@ -1103,13 +1109,6 @@
    "views": 233,
    "segundos": 72,
    "link": "https://www.facebook.com/reel/1714125856768519/"
-  },
-  {
-   "titulo": "Poconé: estrada com mais de 100 pontes de madeira no Pantanal #MatoGrossoNoMapa #Pantanal #Turismo",
-   "quando": "2026-12-18T13:22:38+0000",
-   "views": 236,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/1420355443319291/"
   }
  ],
  "pagina": {
@@ -1119,7 +1118,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3621,
-  "media_count": 157
+  "followers_count": 3623,
+  "media_count": 158
  }
 }
