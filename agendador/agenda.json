@@ -1541,7 +1541,10 @@
   "drive_id": "1knlOpLWH5OlPnL6eQjkooQdCWy1Yp1dp",
   "tamanho": 168466419,
   "ia": true,
-  "sha256": "e321987a117c478d2173d3b3c1227747104ddc1e451e49c67c1555714f1ed78e"
+  "sha256": "e321987a117c478d2173d3b3c1227747104ddc1e451e49c67c1555714f1ed78e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4307906-v2.mp4",
+  "gh_asset": 937197810,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4109401-v2 Guarapuava: a capital paranaense da cevad",
