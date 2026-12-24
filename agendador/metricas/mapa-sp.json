@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-24T18:12:32+00:00",
+ "conferido": "2026-12-24T20:42:26+00:00",
  "reels": [
+  {
+   "id": "18133686370863385",
+   "quando": "2026-12-24T20:16:18+0000",
+   "legenda": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
+   "link": "https://www.instagram.com/reel/DhWCdfoO-_k/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18129117769900667",
    "quando": "2026-12-24T17:45:24+0000",
    "legenda": "Ribeirão Bonito: a cidade que vive de cana e laranja #paulistanomapa #saopaulo #ribeiraobonito",
    "link": "https://www.instagram.com/reel/DhVxMjnBGdS/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18660956053022755",
@@ -168,7 +177,7 @@
    "legenda": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #paulistanomapa #saopaulo #timburi",
    "link": "https://www.instagram.com/reel/DhQxR5yTsdf/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 10,
    "comentarios": 1,
    "comentarios_top": [
     "Fartura!"
@@ -272,14 +281,14 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 419,
+   "curtidas": 426,
    "comentarios": 34,
    "comentarios_top": [
     "\"Boféte\", \"ItaTinga\" 😂🤣😂🤣😂",
+    "já morei em Botucatu ...... é bom pra quem é aposentado e com dinheiro .",
     "São roque  por favor foi onde eu nasci terra do vinho.",
     "Igaracu do Tietê SP igaracu do Tietê SP igaracu do Tietê SP igaracu do Tietê SP",
     "Amo Botucatu. Terra dos bons ares. Cidade excelente para residir.",
-    "já morei em Botucatu ...... é bom pra quem é aposentado e com dinheiro .",
     "Ebaaaaa finalmente minha cidade apareceu",
     "viva Botucatu-sp viva viva viva vivaaaaaa 🙏",
     "Botucatu é uma cidade muito boa e também muito bonita meu vô mora aqui desde 1973"
@@ -421,18 +430,17 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "17985594870130749",
-   "quando": "2026-12-19T06:50:04+0000",
-   "legenda": "Holambra: a cidade que nasceu de Holanda, América e Brasil #PaulistaNoMapa #Turismo #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhHuN5ipK85/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Óleo SP: a cidade com nome de árvore #Shorts",
+   "quando": "2026-12-24T20:15:06Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/-VB4YE4zYx0"
+  },
   {
    "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #Shorts",
    "quando": "2026-12-24T17:43:22Z",
@@ -444,31 +452,31 @@
   {
    "titulo": "Catanduva: sem mar, sem capital e 7 bi de PIB #Shorts",
    "quando": "2026-12-24T16:24:37Z",
-   "views": 31,
-   "curtidas": 2,
+   "views": 67,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/3eegBF2FPCs"
   },
   {
    "titulo": "Pedra do Baú: a cidade de 1905 m que atrai quem escala #Shorts",
    "quando": "2026-12-23T21:10:18Z",
-   "views": 74,
-   "curtidas": 4,
+   "views": 117,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/u4kJGIoAGJo"
   },
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 283,
-   "curtidas": 7,
+   "views": 344,
+   "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
   },
   {
    "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #Shorts",
    "quando": "2026-12-23T17:09:58Z",
-   "views": 44,
+   "views": 48,
    "curtidas": 1,
    "comentarios": 5,
    "link": "https://youtu.be/OZgsi0Bs1Ow"
@@ -476,7 +484,7 @@
   {
    "titulo": "Itaberá: a cidade da pedra brilhante #Shorts",
    "quando": "2026-12-23T17:06:16Z",
-   "views": 50,
+   "views": 52,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/0_dGBmdO95Q"
@@ -484,15 +492,15 @@
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
-   "views": 47,
-   "curtidas": 3,
+   "views": 55,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/MXwV9JBaO5c"
   },
   {
    "titulo": "Turiúba: a Cidade Facho de Luz de SP #Shorts",
    "quando": "2026-12-23T10:32:41Z",
-   "views": 41,
+   "views": 42,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/7ANjeqXcAmA"
@@ -500,7 +508,7 @@
   {
    "titulo": "Duartina: a cidade do café arábica em SP #Shorts",
    "quando": "2026-12-23T08:44:28Z",
-   "views": 38,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SelRBIWQ9g8"
@@ -508,7 +516,7 @@
   {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 91,
+   "views": 93,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
@@ -516,7 +524,7 @@
   {
    "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:12:29Z",
-   "views": 129,
+   "views": 130,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/3O_1O5qIGsU"
@@ -532,7 +540,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 387,
+   "views": 391,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
@@ -548,7 +556,7 @@
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 105,
+   "views": 107,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
@@ -572,7 +580,7 @@
   {
    "titulo": "Santa Rosa de Viterbo: a cidade que mudou de nome e lutou pelo antigo #Shorts",
    "quando": "2026-12-20T22:19:14Z",
-   "views": 46,
+   "views": 47,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/uchHvsPrerQ"
@@ -580,7 +588,7 @@
   {
    "titulo": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #Shorts",
    "quando": "2026-12-20T20:08:18Z",
-   "views": 23,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_yXqcdGbK3A"
@@ -612,7 +620,7 @@
   {
    "titulo": "Americana: fundada por americanos que fugiram da guerra #Shorts",
    "quando": "2026-12-20T20:07:25Z",
-   "views": 294,
+   "views": 297,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/Hp9WHAoyPkw"
@@ -716,7 +724,7 @@
   {
    "titulo": "Ribeirão Preto: a Capital Brasileira do Agronegócio #Shorts",
    "quando": "2026-12-19T18:58:38Z",
-   "views": 117,
+   "views": 118,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/ryGr8mmDFmY"
@@ -733,7 +741,7 @@
    "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
    "quando": "2026-12-19T10:19:01Z",
    "views": 295,
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/UV_tQKR_ISE"
   },
@@ -744,17 +752,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wfwObxiO1e4"
-  },
-  {
-   "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #Shorts",
-   "quando": "2026-12-19T06:48:57Z",
-   "views": 165,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/Q1gIiZe-Ic8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
+   "quando": "2026-12-24T20:38:47+0000",
+   "views": 0,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/1184111287504247/"
+  },
   {
    "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #paulistanomapa #saopaulo #ribeiraobonito",
    "quando": "2026-12-24T18:07:43+0000",
@@ -765,7 +772,7 @@
   {
    "titulo": "Catanduva: sem mar, sem capital e 7 bi de PIB #paulistanomapa #saopaulo #catanduva",
    "quando": "2026-12-24T16:42:43+0000",
-   "views": 32,
+   "views": 192,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1683576999897990/"
   },
@@ -786,7 +793,7 @@
   {
    "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #paulistanomapa #saopaulo #ribeiraodosindios",
    "quando": "2026-12-23T17:32:02+0000",
-   "views": 215,
+   "views": 218,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/4129637300665966/"
   },
@@ -800,7 +807,7 @@
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #paulistanomapa #saopaulo #tupa",
    "quando": "2026-12-23T14:05:08+0000",
-   "views": 202,
+   "views": 204,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1217080110670957/"
   },
@@ -1027,13 +1034,6 @@
    "views": 201,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2076192833336662/"
-  },
-  {
-   "titulo": "Holambra: a cidade que nasceu de Holanda, América e Brasil #PaulistaNoMapa #Turismo #SãoPaulo",
-   "quando": "2026-12-19T07:15:11+0000",
-   "views": 3,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/1150671371103829/"
   }
  ],
  "pagina": {
@@ -1043,7 +1043,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 412,
-  "media_count": 168
+  "followers_count": 417,
+  "media_count": 169
  }
 }

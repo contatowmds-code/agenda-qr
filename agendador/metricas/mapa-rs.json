@@ -1,6 +1,44 @@
 {
- "conferido": "2026-12-24T18:12:32+00:00",
+ "conferido": "2026-12-24T20:42:26+00:00",
  "reels": [
+  {
+   "id": "18142080904739123",
+   "quando": "2026-12-24T19:11:27+0000",
+   "legenda": "Picada Café: a cidade que nasceu de um café #gauchonomapa #rs #picadacafe",
+   "link": "https://www.instagram.com/reel/DhV7A4UhqXG/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 10,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Formigueiro",
+    "Formigueiro",
+    "Formigueiro",
+    "Formigueiro",
+    "Formigueiro",
+    "Formigueiro",
+    "Formigueiro",
+    "Formigueiro"
+   ],
+   "comentarios_lidos": 10,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18442758628145320",
+   "quando": "2026-12-24T18:26:32+0000",
+   "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
+   "link": "https://www.instagram.com/reel/DhV1544qwBt/",
+   "tipo": "REELS",
+   "curtidas": 84,
+   "comentarios": 3,
+   "comentarios_top": [
+    "Alegrete❤️",
+    "@candidotattoo",
+    "Quaraí"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18153372997571904",
    "quando": "2026-12-23T20:20:05+0000",
@@ -9,7 +47,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Agua santa mn",
     "Eu moro em CERRITO"
@@ -152,7 +189,7 @@
    "legenda": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "link": "https://www.instagram.com/reel/DhQ_HCDyw-G/",
    "tipo": "REELS",
-   "curtidas": 86,
+   "curtidas": 87,
    "comentarios": 10,
    "comentarios_top": [
     "Importante nesta hora é boa assessoria jurídica",
@@ -395,12 +432,7 @@
    "link": "https://www.instagram.com/reel/DhJH9aWA2G5/",
    "tipo": "REELS",
    "curtidas": 47,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz de São Luiz Gonzaga"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18119491388150574",
@@ -473,27 +505,25 @@
    "tipo": "REELS",
    "curtidas": 31,
    "comentarios": 0
-  },
-  {
-   "id": "18451935304197032",
-   "quando": "2026-12-19T01:23:02+0000",
-   "legenda": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
-   "link": "https://www.instagram.com/reel/DhHI1XLuQ71/",
-   "tipo": "REELS",
-   "curtidas": 32,
-   "comentarios": 0
-  },
-  {
-   "id": "18129813601930801",
-   "quando": "2026-12-19T01:19:07+0000",
-   "legenda": "Mata RS: a cidade onde a floresta virou pedra #GauchoNoMapa #Mata #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DhHIVP7vhpp/",
-   "tipo": "REELS",
-   "curtidas": 26,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Picada Café: a cidade que nasceu de um café #Shorts",
+   "quando": "2026-12-24T19:08:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/5B1kslfhwlI"
+  },
+  {
+   "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #Shorts",
+   "quando": "2026-12-24T18:24:21Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/AUmGDzMz7es"
+  },
   {
    "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #Shorts",
    "quando": "2026-12-23T20:16:39Z",
@@ -513,8 +543,8 @@
   {
    "titulo": "Rio Pardo: a Tranqueira Invicta do Rio Grande do Sul #Shorts",
    "quando": "2026-12-23T18:31:17Z",
-   "views": 38,
-   "curtidas": 0,
+   "views": 40,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/StSRtkuRIek"
   },
@@ -529,7 +559,7 @@
   {
    "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #Shorts",
    "quando": "2026-12-23T13:06:07Z",
-   "views": 83,
+   "views": 90,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cEJjWTBZc7k"
@@ -561,7 +591,7 @@
   {
    "titulo": "Pouso Novo RS: 139 mil galinhas e 11 milhões de ovos #Shorts",
    "quando": "2026-12-23T01:57:53Z",
-   "views": 68,
+   "views": 70,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ilJ3QRfymmI"
@@ -593,7 +623,7 @@
   {
    "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #Shorts",
    "quando": "2026-12-22T16:52:01Z",
-   "views": 48,
+   "views": 50,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/z7Em4VRp0Fo"
@@ -641,7 +671,7 @@
   {
    "titulo": "Venâncio Aires: a cidade da maior mateada do mundo! #Shorts",
    "quando": "2026-12-20T12:09:28Z",
-   "views": 396,
+   "views": 398,
    "curtidas": 12,
    "comentarios": 4,
    "link": "https://youtu.be/HcfEC-okgbk"
@@ -797,25 +827,23 @@
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/zJRZiBygaI0"
-  },
-  {
-   "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #Shorts",
-   "quando": "2026-12-19T01:24:43Z",
-   "views": 245,
-   "curtidas": 7,
-   "comentarios": 2,
-   "link": "https://youtu.be/jJLYlD_OWVw"
-  },
-  {
-   "titulo": "Mata RS: a cidade onde a floresta virou pedra #Shorts",
-   "quando": "2026-12-19T01:16:42Z",
-   "views": 115,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/-gdUbfFeIH0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Picada Café: a cidade que nasceu de um café #gauchonomapa #rs #picadacafe",
+   "quando": "2026-12-24T19:11:19+0000",
+   "views": 1,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/1115677094850880/"
+  },
+  {
+   "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
+   "quando": "2026-12-24T18:26:39+0000",
+   "views": 0,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/1005020005698964/"
+  },
   {
    "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #gauchonomapa #riograndedosul #cerrito",
    "quando": "2026-12-23T20:19:55+0000",
@@ -847,14 +875,14 @@
   {
    "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #gauchonomapa #riograndedosul #gravatai",
    "quando": "2026-12-23T13:08:40+0000",
-   "views": 130,
+   "views": 132,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1182306194213272/"
   },
   {
    "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #gauchonomapa #riograndedosul #pontepreta",
    "quando": "2026-12-23T11:00:23+0000",
-   "views": 163,
+   "views": 164,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1155831437426283/"
   },
@@ -868,7 +896,7 @@
   {
    "titulo": "Um lago azul dentro de uma mina de cobre em Caçapava do Sul! #gauchonomapa #riograndedosul #cacapavadosul",
    "quando": "2026-12-23T03:01:08+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/29656325310642951/"
   },
@@ -882,14 +910,14 @@
   {
    "titulo": "Flor tropical no frio gaúcho: isso é São José do Sul! #gauchonomapa #riograndedosul #saojosedosul",
    "quando": "2026-12-22T23:12:41+0000",
-   "views": 209,
+   "views": 210,
    "segundos": 139,
    "link": "https://www.facebook.com/reel/1647563433339863/"
   },
   {
    "titulo": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "quando": "2026-12-22T21:11:14+0000",
-   "views": 204,
+   "views": 205,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2440573446698093/"
   },
@@ -1081,20 +1109,6 @@
    "views": 205,
    "segundos": 143,
    "link": "https://www.facebook.com/reel/1020689097779919/"
-  },
-  {
-   "titulo": "Bento Gonçalves: a capital do vinho no coração da Serra #GauchoNoMapa #Vinho #RIOGRANDEDOSUL",
-   "quando": "2026-12-19T01:23:09+0000",
-   "views": 175,
-   "segundos": 96,
-   "link": "https://www.facebook.com/reel/1191788369974337/"
-  },
-  {
-   "titulo": "Mata RS: a cidade onde a floresta virou pedra #GauchoNoMapa #Mata #RioGrandeDoSul",
-   "quando": "2026-12-19T01:18:58+0000",
-   "views": 223,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1064393693348601/"
   }
  ],
  "pagina": {
@@ -1104,7 +1118,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2543,
-  "media_count": 234
+  "followers_count": 2554,
+  "media_count": 236
  }
 }

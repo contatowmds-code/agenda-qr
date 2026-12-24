@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-24T18:12:32+00:00",
+ "conferido": "2026-12-24T20:42:26+00:00",
  "reels": [
+  {
+   "id": "18105470843427684",
+   "quando": "2026-12-24T19:52:37+0000",
+   "legenda": "Guimarânia: terra do café arábica de Minas #mineironomapa #minasgerais #guimarania",
+   "link": "https://www.instagram.com/reel/DhV_u4Nu9Ov/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18145410313629165",
    "quando": "2026-12-24T17:07:49+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhVs28lT5qg/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18114624881229456",
@@ -129,7 +138,7 @@
    "legenda": "Já imaginou um mar no meio de Minas? Elói Mendes! #mineironomapa #minasgerais #eloimendes",
    "link": "https://www.instagram.com/reel/DhQ-KkzIwqc/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -211,7 +220,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 428,
+   "curtidas": 434,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -262,7 +271,7 @@
    "legenda": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLK6ZJCxTj/",
    "tipo": "REELS",
-   "curtidas": 98,
+   "curtidas": 99,
    "comentarios": 3,
    "comentarios_top": [
     "Mg",
@@ -299,7 +308,7 @@
    "legenda": "Curvelo: a terra do ouro branco e a estação que virou museu #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhK0VXyMFxD/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Falou sobre nossas cidades vizinhas mas não fala de Felixlândia😢"
@@ -427,7 +436,7 @@
    "legenda": "Carrancas: só 4.049 moradores e a terra das cachoeiras #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhIE67-hvfX/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 0
   },
   {
@@ -438,46 +447,45 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18235052533327897",
-   "quando": "2026-12-19T02:54:50+0000",
-   "legenda": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #MineiroNoMapa #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhHTTpEBYws/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
+   "quando": "2026-12-24T19:50:19Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/hELVN35FevQ"
+  },
+  {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 6,
-   "curtidas": 1,
+   "views": 196,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/UcR-h0ucwF8"
   },
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 195,
-   "curtidas": 3,
+   "views": 230,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
   },
   {
    "titulo": "Alfenas: o mar doce de Minas e o café arábica #Shorts",
    "quando": "2026-12-23T19:04:35Z",
-   "views": 202,
-   "curtidas": 3,
+   "views": 204,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/JWlEdGkzpvk"
   },
   {
    "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
    "quando": "2026-12-23T16:47:33Z",
-   "views": 226,
+   "views": 233,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/ir9W7-Jrtd0"
@@ -501,7 +509,7 @@
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
    "quando": "2026-12-23T10:37:05Z",
-   "views": 48,
+   "views": 53,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MLF5SvfGyP0"
@@ -525,8 +533,8 @@
   {
    "titulo": "Doresópolis: a sexta menor cidade de Minas #Shorts",
    "quando": "2026-12-23T01:17:42Z",
-   "views": 174,
-   "curtidas": 4,
+   "views": 175,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Ui4o1m6h3-Q"
   },
@@ -557,7 +565,7 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 161,
+   "views": 162,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
@@ -565,7 +573,7 @@
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
-   "views": 379,
+   "views": 383,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
@@ -605,7 +613,7 @@
   {
    "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #Shorts",
    "quando": "2026-12-20T16:48:30Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/WD_Q6qu49Nk"
@@ -677,7 +685,7 @@
   {
    "titulo": "Lima Duarte: parque de 1.488 hectares com grutas e picos #Shorts",
    "quando": "2026-12-20T08:12:53Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GN3WwWhL1DU"
@@ -693,7 +701,7 @@
   {
    "titulo": "Catas Altas: 5 mil moradores e o maior PIB por pessoa do Brasil #Shorts",
    "quando": "2026-12-20T04:38:16Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/HKAcAz_VUKg"
@@ -761,21 +769,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ORcaXRdt32c"
-  },
-  {
-   "titulo": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #Shorts",
-   "quando": "2026-12-19T02:56:30Z",
-   "views": 43,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/628SgEWH90Y"
   }
  ],
  "facebook": [
   {
+   "titulo": "Guimarânia: terra do café arábica de Minas #mineironomapa #minasgerais #guimarania",
+   "quando": "2026-12-24T19:52:42+0000",
+   "views": 0,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1435227361762258/"
+  },
+  {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
    "quando": "2026-12-24T17:07:54+0000",
-   "views": 5,
+   "views": 49,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1857874835418472/"
   },
@@ -1044,23 +1051,16 @@
    "views": 3,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1038326265341026/"
-  },
-  {
-   "titulo": "Usina de Marmelos: Juiz de Fora acendeu a luz da América do Sul #MineiroNoMapa #MinasGerais",
-   "quando": "2026-12-19T02:54:55+0000",
-   "views": 1,
-   "segundos": 95,
-   "link": "https://www.facebook.com/reel/1509319847796444/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 33,
-  "fan_count": 33
+  "followers_count": 34,
+  "fan_count": 34
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3420,
-  "media_count": 169
+  "followers_count": 3421,
+  "media_count": 170
  }
 }

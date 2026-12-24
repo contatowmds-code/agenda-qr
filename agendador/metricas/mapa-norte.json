@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-24T18:12:32+00:00",
+ "conferido": "2026-12-24T20:42:26+00:00",
  "reels": [
+  {
+   "id": "18120125357016304",
+   "quando": "2026-12-24T19:56:23+0000",
+   "legenda": "Lavandeira, TO: 13 destinos de rio e cachoeira #nortenomapa #tocantins #lavandeira",
+   "link": "https://www.instagram.com/reel/DhWAL1cpIZw/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17970926471981820",
    "quando": "2026-12-24T17:29:14+0000",
    "legenda": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
    "link": "https://www.instagram.com/reel/DhVvTkpB54L/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "18122896888810880",
@@ -17,7 +26,7 @@
    "legenda": "Oiapoque: a ponte que liga o Brasil à França #nortenomapa #amapa #oiapoque",
    "link": "https://www.instagram.com/reel/DhVpWsfBoHH/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -388,38 +397,37 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18229498354337117",
-   "quando": "2026-12-18T19:56:05+0000",
-   "legenda": "Como a MRN tira bauxita da floresta? #NorteNoMapa #Bauxita #Pará",
-   "link": "https://www.instagram.com/reel/DhGjYvEq_OI/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Plácido de Castro, AC: a praia no meio do Acre #Shorts",
-   "quando": "2026-12-24T17:27:34Z",
+   "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
+   "quando": "2026-12-24T19:55:07Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/9OLBWe2Kmfc"
+  },
+  {
+   "titulo": "Plácido de Castro, AC: a praia no meio do Acre #Shorts",
+   "quando": "2026-12-24T17:27:34Z",
+   "views": 45,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/3ZKvh-v_Y5M"
   },
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #Shorts",
    "quando": "2026-12-24T16:34:44Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 7,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/oOwexYBXikw"
   },
   {
    "titulo": "Cantá, RR: a terra do abacaxi com cachoeira Véu de Noiva #Shorts",
    "quando": "2026-12-23T21:03:16Z",
-   "views": 17,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YcwQe4gD1qA"
@@ -427,7 +435,7 @@
   {
    "titulo": "Parauapebas: a maior mina de ferro do mundo #Shorts",
    "quando": "2026-12-23T19:27:30Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RctdBFGqtEU"
@@ -435,24 +443,24 @@
   {
    "titulo": "Ipueiras TO: a praia de rio com ilha no Tocantins #Shorts",
    "quando": "2026-12-23T19:09:09Z",
-   "views": 265,
-   "curtidas": 5,
+   "views": 334,
+   "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/uu1nTS05M3w"
   },
   {
    "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #Shorts",
    "quando": "2026-12-23T15:34:52Z",
-   "views": 53,
-   "curtidas": 0,
+   "views": 55,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/W_5uuKBeq_E"
   },
   {
    "titulo": "Laranjal do Jari, AP: a cidade do Beiradão sobre palafitas no Rio Jari #Shorts",
    "quando": "2026-12-23T13:17:06Z",
-   "views": 23,
-   "curtidas": 1,
+   "views": 26,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/H4qD1iDMXN8"
   },
@@ -475,7 +483,7 @@
   {
    "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #Shorts",
    "quando": "2026-12-23T04:01:49Z",
-   "views": 241,
+   "views": 259,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/PQpPQfZaPU0"
@@ -491,7 +499,7 @@
   {
    "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #Shorts",
    "quando": "2026-12-22T23:25:42Z",
-   "views": 92,
+   "views": 100,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d-k-_pbcbqs"
@@ -499,7 +507,7 @@
   {
    "titulo": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #Shorts",
    "quando": "2026-12-22T21:18:41Z",
-   "views": 21,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/n7hyf49VfKU"
@@ -507,7 +515,7 @@
   {
    "titulo": "Araguaína (TO): a cidade que nasceu de uma estrada #Shorts",
    "quando": "2026-12-22T19:42:12Z",
-   "views": 25,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZYjO5Lmo93g"
@@ -515,7 +523,7 @@
   {
    "titulo": "Primavera de Rondônia: leite, café e muita água no Norte! #Shorts",
    "quando": "2026-12-22T17:49:40Z",
-   "views": 12,
+   "views": 11,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fhYN9qXoC34"
@@ -539,7 +547,7 @@
   {
    "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #Shorts",
    "quando": "2026-12-21T01:43:39Z",
-   "views": 41,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/DMMpu4TxwZU"
@@ -547,7 +555,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #Shorts",
    "quando": "2026-12-21T01:43:33Z",
-   "views": 53,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/hzMDWpngwT4"
@@ -555,7 +563,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 819,
+   "views": 821,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -563,7 +571,7 @@
   {
    "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #Shorts",
    "quando": "2026-12-21T01:43:20Z",
-   "views": 126,
+   "views": 128,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0NZHOFHl5Cw"
@@ -651,7 +659,7 @@
   {
    "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #Shorts",
    "quando": "2026-12-19T22:57:12Z",
-   "views": 19,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/vIE9pIbvXDc"
@@ -711,28 +719,27 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/sAu2bxOmGt0"
-  },
-  {
-   "titulo": "Como a MRN tira bauxita da floresta? #Shorts",
-   "quando": "2026-12-18T19:58:35Z",
-   "views": 35,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/LGgriOgweNQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #nortenomapa #tocantins #lavandeira",
+   "quando": "2026-12-24T19:56:30+0000",
+   "views": 0,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1526325012721228/"
+  },
+  {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
    "quando": "2026-12-24T17:29:20+0000",
-   "views": 22,
+   "views": 198,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1962331535174933/"
   },
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #nortenomapa #amapa #oiapoque",
    "quando": "2026-12-24T16:36:59+0000",
-   "views": 12,
+   "views": 251,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/2266247540903390/"
   },
@@ -753,7 +760,7 @@
   {
    "titulo": "Ipueiras TO: a praia de rio com ilha no Tocantins #nortenomapa #tocantins #ipueiras",
    "quando": "2026-12-23T19:11:18+0000",
-   "views": 196,
+   "views": 199,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1149799287894636/"
   },
@@ -872,7 +879,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #NorteNoMapa #Marituba #Pará",
    "quando": "2026-12-20T16:41:26+0000",
-   "views": 214,
+   "views": 215,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1926833518330745/"
   },
@@ -994,23 +1001,16 @@
    "views": 3,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/30200844386168256/"
-  },
-  {
-   "titulo": "Como a MRN tira bauxita da floresta? #NorteNoMapa #Bauxita #Pará",
-   "quando": "2026-12-18T19:56:10+0000",
-   "views": 1,
-   "segundos": 97,
-   "link": "https://www.facebook.com/reel/4606856746310185/"
   }
  ],
  "pagina": {
   "name": "Norte No Mapa",
-  "followers_count": 20,
-  "fan_count": 20
+  "followers_count": 22,
+  "fan_count": 22
  },
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 71,
-  "media_count": 157
+  "media_count": 158
  }
 }

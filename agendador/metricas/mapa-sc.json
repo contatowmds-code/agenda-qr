@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-24T18:12:32+00:00",
+ "conferido": "2026-12-24T20:42:26+00:00",
  "reels": [
+  {
+   "id": "18014250305782864",
+   "quando": "2026-12-24T20:04:51+0000",
+   "legenda": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
+   "link": "https://www.instagram.com/reel/DhWBHexincF/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17931210087447346",
    "quando": "2026-12-23T18:49:43+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhTTudZOtSe/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18125240531076012",
@@ -129,7 +138,7 @@
    "legenda": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
    "link": "https://www.instagram.com/reel/DhOJQEqKpYX/",
    "tipo": "REELS",
-   "curtidas": 134,
+   "curtidas": 135,
    "comentarios": 46,
    "comentarios_top": [
     "Campo alegre",
@@ -382,23 +391,17 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18131493400906092",
-   "quando": "2026-12-18T07:14:19+0000",
-   "legenda": "Você sabia? Em Lages, o campo vale menos de 2% do PIB #Lages #SantaCatarina #CatarinenseNoMapa",
-   "link": "https://www.instagram.com/reel/DhFMMr6OgTm/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "😍"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #Shorts",
+   "quando": "2026-12-24T20:02:09Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/7y6G2xwaLWo"
+  },
   {
    "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #Shorts",
    "quando": "2026-12-23T18:47:18Z",
@@ -410,7 +413,7 @@
   {
    "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
    "quando": "2026-12-23T16:16:59Z",
-   "views": 1284,
+   "views": 1285,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/33QeXQVtk3s"
@@ -426,7 +429,7 @@
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
    "quando": "2026-12-23T12:13:15Z",
-   "views": 37,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/GrTJ7r5kZ78"
@@ -434,15 +437,15 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 30,
-   "curtidas": 0,
+   "views": 37,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
   },
   {
    "titulo": "Camboriú: a cidade onde o arroz manda #Shorts",
    "quando": "2026-12-23T07:59:46Z",
-   "views": 175,
+   "views": 176,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/3vq7lHxpML8"
@@ -458,7 +461,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 1020,
+   "views": 1023,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/mdjRisR6TTo"
@@ -586,7 +589,7 @@
   {
    "titulo": "Piçarras: 6 km de orla com Bandeira Azul #Shorts",
    "quando": "2026-12-20T09:23:03Z",
-   "views": 209,
+   "views": 210,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/Po7WVIFU5iY"
@@ -594,7 +597,7 @@
   {
    "titulo": "Palhoça: a cidade que nasceu de cabanas de palha #Shorts",
    "quando": "2026-12-20T09:14:48Z",
-   "views": 469,
+   "views": 471,
    "curtidas": 11,
    "comentarios": 1,
    "link": "https://youtu.be/efOTxloKpRA"
@@ -618,7 +621,7 @@
   {
    "titulo": "Itapema: o mirante de 26 m e a Meia Praia #Shorts",
    "quando": "2026-12-19T22:24:43Z",
-   "views": 222,
+   "views": 223,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/mK-jmrbbq9Q"
@@ -650,7 +653,7 @@
   {
    "titulo": "Nova Veneza: a gôndola no meio de SC #Shorts",
    "quando": "2026-12-19T07:22:46Z",
-   "views": 420,
+   "views": 421,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
@@ -658,7 +661,7 @@
   {
    "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
    "quando": "2026-12-19T04:29:53Z",
-   "views": 189,
+   "views": 191,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/nX3WDwKYp5E"
@@ -666,7 +669,7 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 666,
+   "views": 667,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
@@ -710,17 +713,16 @@
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/sujuKgosk5g"
-  },
-  {
-   "titulo": "Você sabia? São Martinho já se chamou Praia Redonda #Shorts",
-   "quando": "2026-12-18T05:31:44Z",
-   "views": 1137,
-   "curtidas": 17,
-   "comentarios": 2,
-   "link": "https://youtu.be/Gyz4bmmLTkM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
+   "quando": "2026-12-24T20:04:58+0000",
+   "views": 0,
+   "segundos": 120,
+   "link": "https://www.facebook.com/reel/1653827499192602/"
+  },
   {
    "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #catarinensenomapa #santacatarina #palmeira",
    "quando": "2026-12-23T18:49:34+0000",
@@ -745,14 +747,14 @@
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #catarinensenomapa #santacatarina #treviso",
    "quando": "2026-12-23T12:16:09+0000",
-   "views": 43,
+   "views": 45,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1708256624041208/"
   },
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #catarinensenomapa #santacatarina #guatambu",
    "quando": "2026-12-23T10:23:36+0000",
-   "views": 27,
+   "views": 31,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1195516409531505/"
   },
@@ -773,7 +775,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #catarinensenomapa #santacatarina #belavistadotoldo",
    "quando": "2026-12-23T00:19:27+0000",
-   "views": 10,
+   "views": 11,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1695436378630797/"
   },
@@ -892,7 +894,7 @@
   {
    "titulo": "Palhoça: a cidade que nasceu de cabanas de palha #CatarinenseNoMapa #Palhoça #SantaCatarina",
    "quando": "2026-12-20T09:17:46+0000",
-   "views": 8,
+   "views": 9,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1816680892966370/"
   },
@@ -993,13 +995,6 @@
    "views": 0,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/1491403416495252/"
-  },
-  {
-   "titulo": "Você sabia? São Martinho já se chamou Praia Redonda #SãoMartinho #SantaCatarina #CatarinenseNoMapa",
-   "quando": "2026-12-18T05:29:54+0000",
-   "views": 0,
-   "segundos": 119,
-   "link": "https://www.facebook.com/reel/3013098442422893/"
   }
  ],
  "pagina": {
@@ -1009,7 +1004,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13613,
-  "media_count": 245
+  "followers_count": 13611,
+  "media_count": 246
  }
 }
