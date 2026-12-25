@@ -313,6 +313,12 @@ def ja_postado(plat, it):
             r = requests.get(f"{GRAPH}/{d['fb_page_id']}/video_reels", params={"fields": "description", "limit": 50, "access_token": d["fb_token"]}, timeout=60).json()
             for m in r.get("data", []):
                 if (m.get("description") or "").strip() == alvo: return m["id"]
+        elif plat == "tiktok" and mapa.eh(conta_id(it)):
+            # O TikTok não deixa listar os posts: a conferência é no nosso registro (24/12/2026: Abdon Batista SC e Luciara MT saíram 2 vezes só no TikTok)
+            for arq_ in (AGENDA, PUBLICADOS):
+                for x in json.loads(arq_.read_text(encoding="utf-8")):
+                    v = str((x.get("feito") or {}).get("tiktok") or "")
+                    if v and not v.startswith("falhou") and x.get("conta") == it.get("conta") and str(x.get("legenda") or "").strip() == alvo and x.get("arquivo") != it.get("arquivo"): return v
     except Exception as e:
         print(f"  (aviso: não consegui conferir duplicata em {plat}: {str(e)[:80]})")
     return None
