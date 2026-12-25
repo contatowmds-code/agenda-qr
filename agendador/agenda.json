@@ -947,7 +947,10 @@
   "drive_id": "1z-g6uwwe2-2iWmdBs8heFzSvro3SNkgJ",
   "tamanho": 156391756,
   "ia": true,
-  "sha256": "e2a7e3e65067f319844e37243d1ef0e9f230c5cc1885a81ac68bdfc2b2ff498b"
+  "sha256": "e2a7e3e65067f319844e37243d1ef0e9f230c5cc1885a81ac68bdfc2b2ff498b",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4308250-v2.mp4",
+  "gh_asset": 942468987,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4116604 Nova América da Colina: 391 mil caixas de la",
