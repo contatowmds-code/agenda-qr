@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-25T18:49:28+00:00",
+ "conferido": "2026-12-25T21:48:51+00:00",
  "reels": [
+  {
+   "id": "18296710825291403",
+   "quando": "2026-12-25T20:21:21+0000",
+   "legenda": "Pacaraima: a porta do Brasil pra Venezuela, a 220 km de Boa Vista #nortenomapa #roraima #pacaraima",
+   "link": "https://www.instagram.com/reel/DhYnzjoMYRO/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18130594876928235",
    "quando": "2026-12-25T18:26:19+0000",
    "legenda": "Acrelândia: a Terra do Café, 60% do café do Acre #nortenomapa #acre #acrelandia",
    "link": "https://www.instagram.com/reel/DhYaonRvu-G/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18049741382644725",
@@ -17,7 +26,7 @@
    "legenda": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #nortenomapa #para #santaremnovo",
    "link": "https://www.instagram.com/reel/DhYShliBqaY/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -383,67 +392,61 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18000054807061723",
-   "quando": "2026-12-20T03:29:07+0000",
-   "legenda": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #NorteNoMapa #Turismo #Amazonia",
-   "link": "https://www.instagram.com/reel/DhJ7-7_Ns9B/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Minas cidade 😍"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Pacaraima: a porta do Brasil pra Venezuela, a 220 km de Boa Vista #Shorts",
+   "quando": "2026-12-25T20:18:07Z",
+   "views": 17,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2ZAWZEkp9wQ"
+  },
+  {
    "titulo": "Acrelândia: a Terra do Café, 60% do café do Acre #Shorts",
    "quando": "2026-12-25T18:24:39Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 23,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kRCw-mg8Xtw"
   },
   {
    "titulo": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #Shorts",
    "quando": "2026-12-25T17:13:04Z",
-   "views": 41,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 148,
+   "curtidas": 4,
+   "comentarios": 1,
    "link": "https://youtu.be/DClPzf9T1Mg"
   },
   {
    "titulo": "Pedra Branca do Amapari: a cidade do manganês e do ouro #Shorts",
    "quando": "2026-12-25T10:56:18Z",
-   "views": 120,
-   "curtidas": 3,
+   "views": 163,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/mLkJ2ryZuEA"
   },
   {
    "titulo": "Parintins, a Ilha da Magia: o festival que para o Amazonas #Shorts",
    "quando": "2026-12-25T09:10:58Z",
-   "views": 417,
-   "curtidas": 17,
-   "comentarios": 1,
+   "views": 466,
+   "curtidas": 15,
+   "comentarios": 2,
    "link": "https://youtu.be/OfvYkYPEInA"
   },
   {
    "titulo": "Ariquemes: do cacau de 1794 à Expoari #Shorts",
    "quando": "2026-12-25T07:23:28Z",
-   "views": 324,
-   "curtidas": 11,
+   "views": 379,
+   "curtidas": 13,
    "comentarios": 0,
    "link": "https://youtu.be/uE2ZFEXgLi8"
   },
   {
    "titulo": "Óbidos no Pará: mercado de 1926 de frente pro Amazonas #Shorts",
    "quando": "2026-12-25T05:09:25Z",
-   "views": 31,
+   "views": 36,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1R8EX74Ilw"
@@ -451,7 +454,7 @@
   {
    "titulo": "Sapucaia, a 4ª menor cidade do Pará que colhe milho de R$13 milhões #Shorts",
    "quando": "2026-12-25T03:30:10Z",
-   "views": 92,
+   "views": 100,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/flVT7O73Pe4"
@@ -459,7 +462,7 @@
   {
    "titulo": "Caroebe: a capital da banana de Roraima #Shorts",
    "quando": "2026-12-25T01:52:09Z",
-   "views": 29,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/94oKTPKFmwA"
@@ -467,7 +470,7 @@
   {
    "titulo": "Manacapuru, a Princesinha do Solimões e sua ciranda #Shorts",
    "quando": "2026-12-24T21:32:32Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8CZqUtwx0C4"
@@ -475,23 +478,23 @@
   {
    "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
    "quando": "2026-12-24T19:55:07Z",
-   "views": 122,
-   "curtidas": 4,
+   "views": 136,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/9OLBWe2Kmfc"
   },
   {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #Shorts",
    "quando": "2026-12-24T17:27:34Z",
-   "views": 300,
-   "curtidas": 12,
+   "views": 358,
+   "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/3ZKvh-v_Y5M"
   },
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #Shorts",
    "quando": "2026-12-24T16:34:44Z",
-   "views": 29,
+   "views": 31,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oOwexYBXikw"
@@ -499,7 +502,7 @@
   {
    "titulo": "Cantá, RR: a terra do abacaxi com cachoeira Véu de Noiva #Shorts",
    "quando": "2026-12-23T21:03:16Z",
-   "views": 35,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YcwQe4gD1qA"
@@ -507,7 +510,7 @@
   {
    "titulo": "Parauapebas: a maior mina de ferro do mundo #Shorts",
    "quando": "2026-12-23T19:27:30Z",
-   "views": 42,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RctdBFGqtEU"
@@ -515,7 +518,7 @@
   {
    "titulo": "Ipueiras TO: a praia de rio com ilha no Tocantins #Shorts",
    "quando": "2026-12-23T19:09:09Z",
-   "views": 430,
+   "views": 438,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/uu1nTS05M3w"
@@ -523,7 +526,7 @@
   {
    "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #Shorts",
    "quando": "2026-12-23T15:34:52Z",
-   "views": 69,
+   "views": 70,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/W_5uuKBeq_E"
@@ -531,7 +534,7 @@
   {
    "titulo": "Laranjal do Jari, AP: a cidade do Beiradão sobre palafitas no Rio Jari #Shorts",
    "quando": "2026-12-23T13:17:06Z",
-   "views": 42,
+   "views": 48,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/H4qD1iDMXN8"
@@ -539,7 +542,7 @@
   {
    "titulo": "Castanheiras RO: 3 mil moradores e mais de 111 mil cabeças de gado #Shorts",
    "quando": "2026-12-23T10:55:03Z",
-   "views": 51,
+   "views": 52,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/_uJPFoisEDM"
@@ -547,7 +550,7 @@
   {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #Shorts",
    "quando": "2026-12-23T08:54:29Z",
-   "views": 69,
+   "views": 75,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/t1FuDS8Uyrw"
@@ -555,7 +558,7 @@
   {
    "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #Shorts",
    "quando": "2026-12-23T04:01:49Z",
-   "views": 311,
+   "views": 314,
    "curtidas": 13,
    "comentarios": 3,
    "link": "https://youtu.be/PQpPQfZaPU0"
@@ -563,7 +566,7 @@
   {
    "titulo": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #Shorts",
    "quando": "2026-12-23T01:07:04Z",
-   "views": 41,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/WH6unIAU1ZA"
@@ -571,7 +574,7 @@
   {
    "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #Shorts",
    "quando": "2026-12-22T23:25:42Z",
-   "views": 115,
+   "views": 117,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d-k-_pbcbqs"
@@ -579,7 +582,7 @@
   {
    "titulo": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #Shorts",
    "quando": "2026-12-22T21:18:41Z",
-   "views": 35,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/n7hyf49VfKU"
@@ -587,7 +590,7 @@
   {
    "titulo": "Araguaína (TO): a cidade que nasceu de uma estrada #Shorts",
    "quando": "2026-12-22T19:42:12Z",
-   "views": 39,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZYjO5Lmo93g"
@@ -595,7 +598,7 @@
   {
    "titulo": "Primavera de Rondônia: leite, café e muita água no Norte! #Shorts",
    "quando": "2026-12-22T17:49:40Z",
-   "views": 17,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fhYN9qXoC34"
@@ -603,7 +606,7 @@
   {
    "titulo": "Rodrigues Alves: a balsa, o Juruá e o murmuru #Shorts",
    "quando": "2026-12-21T03:40:44Z",
-   "views": 41,
+   "views": 43,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/z1TXKfByV1M"
@@ -611,7 +614,7 @@
   {
    "titulo": "Já imaginou praia no cerrado? Conheça Palmas #Shorts",
    "quando": "2026-12-21T03:24:32Z",
-   "views": 578,
+   "views": 580,
    "curtidas": 20,
    "comentarios": 7,
    "link": "https://youtu.be/1qj5ADGSxhE"
@@ -619,7 +622,7 @@
   {
    "titulo": "Melgaço (PA): a floresta de Caxiuanã no Marajó #Shorts",
    "quando": "2026-12-21T01:43:39Z",
-   "views": 50,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/DMMpu4TxwZU"
@@ -627,7 +630,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #Shorts",
    "quando": "2026-12-21T01:43:33Z",
-   "views": 60,
+   "views": 61,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/hzMDWpngwT4"
@@ -635,7 +638,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 833,
+   "views": 841,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -643,7 +646,7 @@
   {
    "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #Shorts",
    "quando": "2026-12-21T01:43:20Z",
-   "views": 138,
+   "views": 141,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/0NZHOFHl5Cw"
@@ -651,7 +654,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que SP, com 2 mil pessoas #Shorts",
    "quando": "2026-12-21T01:40:35Z",
-   "views": 96,
+   "views": 100,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/YKteMT4m0Mo"
@@ -659,7 +662,7 @@
   {
    "titulo": "Bagre (PA): o açaí que saltou de 12 mil para 96 mil toneladas #Shorts",
    "quando": "2026-12-20T14:20:58Z",
-   "views": 46,
+   "views": 48,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_X4eZifbmdk"
@@ -667,7 +670,7 @@
   {
    "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #Shorts",
    "quando": "2026-12-20T13:03:58Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KmiNXiiNHTw"
@@ -675,7 +678,7 @@
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #Shorts",
    "quando": "2026-12-20T11:14:34Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4uYe28pI84A"
@@ -683,7 +686,7 @@
   {
    "titulo": "Guajará-Mirim: o fim da ferrovia Madeira-Mamoré, na selva #Shorts",
    "quando": "2026-12-20T10:26:07Z",
-   "views": 26,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/x22XZrFEchk"
@@ -691,7 +694,7 @@
   {
    "titulo": "Breves (PA): a Capital das Ilhas do Marajó #Shorts",
    "quando": "2026-12-20T09:10:22Z",
-   "views": 79,
+   "views": 80,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/p4hUnMz8INw"
@@ -699,7 +702,7 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
    "quando": "2026-12-20T07:51:25Z",
-   "views": 59,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/33F7MKc_aco"
@@ -707,32 +710,31 @@
   {
    "titulo": "Barcelos: a maior queda livre do Brasil e o peixe que enfeita o mundo #Shorts",
    "quando": "2026-12-20T05:06:47Z",
-   "views": 15,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Ht5v1O7t4UE"
-  },
-  {
-   "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #Shorts",
-   "quando": "2026-12-20T03:27:40Z",
-   "views": 24,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/pzGE55xF92c"
   }
  ],
  "facebook": [
   {
+   "titulo": "Pacaraima: a porta do Brasil pra Venezuela, a 220 km de Boa Vista #nortenomapa #roraima #pacaraima",
+   "quando": "2026-12-25T20:21:10+0000",
+   "views": 0,
+   "segundos": 99,
+   "link": "https://www.facebook.com/reel/1046402751185730/"
+  },
+  {
    "titulo": "Acrelândia: a Terra do Café, 60% do café do Acre #nortenomapa #acre #acrelandia",
    "quando": "2026-12-25T18:26:25+0000",
-   "views": 7,
+   "views": 209,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1593733235853740/"
   },
   {
    "titulo": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #nortenomapa #para #santaremnovo",
    "quando": "2026-12-25T17:15:14+0000",
-   "views": 12,
+   "views": 198,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1575177551330646/"
   },
@@ -795,14 +797,14 @@
   {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
    "quando": "2026-12-24T17:29:20+0000",
-   "views": 215,
+   "views": 218,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1962331535174933/"
   },
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #nortenomapa #amapa #oiapoque",
    "quando": "2026-12-24T16:36:59+0000",
-   "views": 266,
+   "views": 270,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/2266247540903390/"
   },
@@ -865,7 +867,7 @@
   {
    "titulo": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #nortenomapa #tocantins #sucupira",
    "quando": "2026-12-23T01:09:40+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/1726307245733150/"
   },
@@ -994,13 +996,6 @@
    "views": 0,
    "segundos": 85,
    "link": "https://www.facebook.com/reel/1562769245906662/"
-  },
-  {
-   "titulo": "Monte Alegre: pinturas de mais de 11 mil anos nas serras do Pará #NorteNoMapa #Turismo #Amazonia",
-   "quando": "2026-12-20T03:28:59+0000",
-   "views": 0,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/1562951858993311/"
   }
  ],
  "pagina": {
@@ -1011,6 +1006,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 87,
-  "media_count": 167
+  "media_count": 168
  }
 }

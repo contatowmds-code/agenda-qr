@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-25T18:49:28+00:00",
+ "conferido": "2026-12-25T21:48:51+00:00",
  "reels": [
+  {
+   "id": "18120383084025157",
+   "quando": "2026-12-25T20:06:29+0000",
+   "legenda": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
+   "link": "https://www.instagram.com/reel/DhYmD7SlCYL/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18114944105257065",
    "quando": "2026-12-25T18:07:01+0000",
    "legenda": "Primeiro de Maio: ExpoMaio e Festa do Peão na represa #primeirodemaio #parana #paranaensenomapa",
    "link": "https://www.instagram.com/reel/DhYYU1TINco/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18116270231350462",
@@ -88,7 +97,7 @@
    "legenda": "Rancho Alegre D'Oeste: tilápia no tacho e soja #paranaensenomapa #parana #ranchoalegredoeste",
    "link": "https://www.instagram.com/reel/DhV8ApizaHf/",
    "tipo": "REELS",
-   "curtidas": 12,
+   "curtidas": 17,
    "comentarios": 0
   },
   {
@@ -421,34 +430,33 @@
    "legenda": "Guaratuba: a serra, a baía e o mar numa só cidade #ParanaenseNoMapa #Turismo #Paraná",
    "link": "https://www.instagram.com/reel/DhJaQ2LyhDI/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17959825038282593",
-   "quando": "2026-12-19T20:13:58+0000",
-   "legenda": "Tibagi: onde fica o mais longo cânion do Brasil #ParanaenseNoMapa #Turismo #Paraná",
-   "link": "https://www.instagram.com/reel/DhJKLY_hgKu/",
-   "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Nova América da Colina: 391 mil caixas de laranja #Shorts",
+   "quando": "2026-12-25T20:03:36Z",
+   "views": 17,
+   "curtidas": 3,
+   "comentarios": 1,
+   "link": "https://youtu.be/qbKQtrNIPLg"
+  },
+  {
    "titulo": "Primeiro de Maio: ExpoMaio e Festa do Peão na represa #Shorts",
    "quando": "2026-12-25T18:03:37Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 16,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/DxByj7uEHEQ"
   },
   {
    "titulo": "Francisco Beltrão: cidade que virou município em 5 anos #Shorts",
    "quando": "2026-12-25T14:21:00Z",
-   "views": 88,
-   "curtidas": 5,
-   "comentarios": 1,
+   "views": 109,
+   "curtidas": 6,
+   "comentarios": 2,
    "link": "https://youtu.be/EwhYVps74XY"
   },
   {
@@ -510,7 +518,7 @@
   {
    "titulo": "Tomazina, a cidade da cachoeira de 150 metros #Shorts",
    "quando": "2026-12-24T18:59:35Z",
-   "views": 48,
+   "views": 50,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/wqyb2KVqpVo"
@@ -566,7 +574,7 @@
   {
    "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
    "quando": "2026-12-23T08:34:47Z",
-   "views": 130,
+   "views": 133,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/mE_ieV07WvE"
@@ -606,7 +614,7 @@
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 279,
+   "views": 282,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/5GJ2PJMZGBo"
@@ -734,7 +742,7 @@
   {
    "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #Shorts",
    "quando": "2026-12-19T22:43:28Z",
-   "views": 217,
+   "views": 218,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_OdvzkIhdcQ"
@@ -746,49 +754,48 @@
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/T9w0NAivgV8"
-  },
-  {
-   "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
-   "quando": "2026-12-19T20:11:24Z",
-   "views": 1151,
-   "curtidas": 30,
-   "comentarios": 1,
-   "link": "https://youtu.be/qQoutGpxbHQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
+   "quando": "2026-12-25T20:06:23+0000",
+   "views": 138,
+   "segundos": 116,
+   "link": "https://www.facebook.com/reel/1039706299191093/"
+  },
+  {
    "titulo": "Primeiro de Maio: ExpoMaio e Festa do Peão na represa #primeirodemaio #parana #paranaensenomapa",
    "quando": "2026-12-25T18:07:08+0000",
-   "views": 0,
+   "views": 188,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1864148281156867/"
   },
   {
    "titulo": "Francisco Beltrão: cidade que virou município em 5 anos #paranaensenomapa #parana #franciscobeltrao",
    "quando": "2026-12-25T14:23:40+0000",
-   "views": 156,
+   "views": 173,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1004160985796736/"
   },
   {
    "titulo": "Iracema do Oeste: a cidade dos lábios de mel #paranaensenomapa #parana #iracemadooeste",
    "quando": "2026-12-25T12:57:32+0000",
-   "views": 136,
+   "views": 155,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1691181952412674/"
   },
   {
    "titulo": "Palmeira PR: única colônia anarquista da América Latina #paranaensenomapa #parana #palmeira",
    "quando": "2026-12-25T09:00:20+0000",
-   "views": 183,
+   "views": 199,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/2595330100964671/"
   },
   {
    "titulo": "Rondon no Paraná: a terra da cana, do morango e da seda #paranaensenomapa #parana #rondon",
    "quando": "2026-12-25T08:40:29+0000",
-   "views": 162,
+   "views": 173,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1787737173360118/"
   },
@@ -802,14 +809,14 @@
   {
    "titulo": "General Carneiro: a cidade que marcou -7,8°C #paranaensenomapa #parana #generalcarneiro",
    "quando": "2026-12-25T00:53:19+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1488365612789439/"
   },
   {
    "titulo": "Guarapuava: a capital paranaense da cevada e do malte #paranaensenomapa #parana #guarapuava",
    "quando": "2026-12-24T23:09:04+0000",
-   "views": 72,
+   "views": 73,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2418262912297954/"
   },
@@ -907,7 +914,7 @@
   {
    "titulo": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
    "quando": "2026-12-22T19:32:06+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1079430461874595/"
   },
@@ -1029,23 +1036,16 @@
    "views": 227,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1832485971306173/"
-  },
-  {
-   "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #ParanaenseNoMapa #Turismo #Paraná",
-   "quando": "2026-12-19T20:14:05+0000",
-   "views": 3,
-   "segundos": 93,
-   "link": "https://www.facebook.com/reel/1968793091198243/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 28,
-  "fan_count": 28
+  "followers_count": 30,
+  "fan_count": 30
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 297,
-  "media_count": 177
+  "followers_count": 300,
+  "media_count": 178
  }
 }

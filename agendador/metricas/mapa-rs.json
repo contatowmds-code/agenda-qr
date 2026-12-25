@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-25T18:49:28+00:00",
+ "conferido": "2026-12-25T21:48:51+00:00",
  "reels": [
+  {
+   "id": "18124497647100984",
+   "quando": "2026-12-25T21:41:39+0000",
+   "legenda": "Novo Hamburgo: a Capital Nacional do Calçado #gauchonomapa #rs #novohamburgo",
+   "link": "https://www.instagram.com/reel/DhYw_-NsL-Y/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17869023498693470",
+   "quando": "2026-12-25T19:58:17+0000",
+   "legenda": "Floriano Peixoto: a Festa Italiana que enche o Alto Uruguai #gauchonomapa #rs #florianopeixoto",
+   "link": "https://www.instagram.com/reel/DhYlIbrhRM2/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "17878098498693098",
    "quando": "2026-12-25T17:55:33+0000",
@@ -9,7 +28,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Santa Maria"
    ],
@@ -22,7 +40,7 @@
    "legenda": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "link": "https://www.instagram.com/reel/DhYRIpoh2SK/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 1,
    "comentarios_top": [
     "Santana do livramento"
@@ -36,7 +54,7 @@
    "legenda": "Ipê RS: Capital Nacional da Agricultura Ecológica #gauchonomapa #riograndedosul #ipe",
    "link": "https://www.instagram.com/reel/DhYE-7ZRaAE/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -45,7 +63,7 @@
    "legenda": "São Pedro do Sul: a cidade gaúcha dos fósseis de 230 milhões de anos #gauchonomapa #rs #saopedrodosul",
    "link": "https://www.instagram.com/reel/DhX_X3hyej6/",
    "tipo": "REELS",
-   "curtidas": 33,
+   "curtidas": 35,
    "comentarios": 1,
    "comentarios_top": [
     "Faz de bom princípio por favoor👏"
@@ -59,7 +77,7 @@
    "legenda": "Santa Vitória do Palmar tem 4 faróis na costa #gauchonomapa #riograndedosul #santavitoriadopalmar",
    "link": "https://www.instagram.com/reel/DhXLQMPSk0j/",
    "tipo": "REELS",
-   "curtidas": 45,
+   "curtidas": 53,
    "comentarios": 3,
    "comentarios_top": [
     "Turuçu",
@@ -99,7 +117,12 @@
    "link": "https://www.instagram.com/reel/DhWH7SmveDu/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Bossoroca"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18142080904739123",
@@ -107,7 +130,7 @@
    "legenda": "Picada Café: a cidade que nasceu de um café #gauchonomapa #rs #picadacafe",
    "link": "https://www.instagram.com/reel/DhV7A4UhqXG/",
    "tipo": "REELS",
-   "curtidas": 23,
+   "curtidas": 24,
    "comentarios": 32,
    "comentarios_top": [
     "Formigueiro",
@@ -128,17 +151,17 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 1857,
-   "comentarios": 69,
+   "curtidas": 1977,
+   "comentarios": 78,
    "comentarios_top": [
-    "Putz, a cidade é boa, a história é boa, mas que IA bagaceira 😂😂😂",
     "Uruguaiana é subdistrito de Alegrete",
-    "O que é campearada? E onde tem o tal pastel de ovelha aqui? Kkkkkkk",
     "Eita meu baita chão, a cidade mais gaúcha do RS",
     "Não me perguntes onde fica o Alegrete, segue o rumo do teu próprio coração ❤️ Saudades do Baita Chão",
+    "Meu Deus do céu, que vídeo de merda, não dá mais para aquentar está IA.",
     "NO PASSADO,  TODAS AS CIDADES DA REGIÃO,  CERCA DE DE DEZ CIDADES,  ORIGINARAM-SE APÓS O DESMEMBRAMENTO DE ALEGRETE.",
-    "ALEGRETE É INTER 🚩",
-    "Meu Deus do céu, que vídeo de merda, não dá mais para aquentar está IA."
+    "Putz, a narração foi feita pela IA do lules...",
+    "Então. A Frase \"quer colocar Porto Alegre dentro de Alegrete\" existe e aliás 15x. Achei que era ironia quando alguém surgia com essa frase",
+    "Uruguaiana é o MAIOR bairro de Alegrete."
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 5
@@ -242,7 +265,7 @@
    "legenda": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #gauchonomapa #riograndedosul #manoelviana",
    "link": "https://www.instagram.com/reel/DhSNCO2B8oe/",
    "tipo": "REELS",
-   "curtidas": 12,
+   "curtidas": 13,
    "comentarios": 1
   },
   {
@@ -270,11 +293,12 @@
    "link": "https://www.instagram.com/reel/DhRNAwbNBNC/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 2,
+   "comentarios": 3,
    "comentarios_top": [
-    "Mapa"
+    "Mapa",
+    "@saojosedohortencio"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 1
   },
   {
@@ -428,7 +452,7 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 821,
+   "curtidas": 827,
    "comentarios": 54,
    "comentarios_top": [
     "Minha linda cidade Natal ❤️ que saudades ❤️",
@@ -485,56 +509,47 @@
    "legenda": "Erechim: o maior estádio do interior gaúcho #GauchoNoMapa #Turismo #RioGrandeDoSul",
    "link": "https://www.instagram.com/reel/DhJckgXNNP3/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18152608000573225",
-   "quando": "2026-12-19T22:14:34+0000",
-   "legenda": "Nova Santa Rita: da capital do melão ao polo logístico #GauchoNoMapa #NovaSantaRita #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DhJX_lSiIMB/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Capela de Santana",
-    "Portão",
-    "Faz de dois lajeados rio grande do sul"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17921598507520190",
-   "quando": "2026-12-19T19:54:14+0000",
-   "legenda": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #GauchoNoMapa #Turismo #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DhJH9aWA2G5/",
-   "tipo": "REELS",
-   "curtidas": 47,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
-   "titulo": "Lavras do Sul: a Terra do Ouro do RS #Shorts",
-   "quando": "2026-12-25T17:52:21Z",
+   "titulo": "Novo Hamburgo: a Capital Nacional do Calçado #Shorts",
+   "quando": "2026-12-25T21:38:35Z",
    "views": 1,
    "curtidas": 0,
    "comentarios": 1,
+   "link": "https://youtu.be/PYtc455R1JI"
+  },
+  {
+   "titulo": "Floriano Peixoto: a Festa Italiana que enche o Alto Uruguai #Shorts",
+   "quando": "2026-12-25T19:55:31Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mMnd3u5F4eI"
+  },
+  {
+   "titulo": "Lavras do Sul: a Terra do Ouro do RS #Shorts",
+   "quando": "2026-12-25T17:52:21Z",
+   "views": 27,
+   "curtidas": 0,
+   "comentarios": 2,
    "link": "https://youtu.be/swF_hThOXuM"
   },
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #Shorts",
    "quando": "2026-12-25T17:00:42Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 81,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/K0OEf_99X34"
   },
   {
    "titulo": "Ipê RS: Capital Nacional da Agricultura Ecológica #Shorts",
    "quando": "2026-12-25T15:14:45Z",
-   "views": 29,
+   "views": 36,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KeE6aV-QW3U"
@@ -542,15 +557,15 @@
   {
    "titulo": "São Pedro do Sul: a cidade gaúcha dos fósseis de 230 milhões de anos #Shorts",
    "quando": "2026-12-25T14:25:27Z",
-   "views": 40,
-   "curtidas": 3,
-   "comentarios": 1,
+   "views": 104,
+   "curtidas": 4,
+   "comentarios": 2,
    "link": "https://youtu.be/UyzC3yesrEg"
   },
   {
    "titulo": "Santa Vitória do Palmar tem 4 faróis na costa #Shorts",
    "quando": "2026-12-25T06:49:37Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/A8Z73yoITUA"
@@ -558,7 +573,7 @@
   {
    "titulo": "Novo Xingu: nome de rio de MT, mas fica no RS! #Shorts",
    "quando": "2026-12-25T04:55:04Z",
-   "views": 34,
+   "views": 46,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YSdfO-fNLR0"
@@ -574,7 +589,7 @@
   {
    "titulo": "Unistalda RS: terra de lã e mel #Shorts",
    "quando": "2026-12-24T21:01:32Z",
-   "views": 58,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LFFgPYRprl8"
@@ -582,7 +597,7 @@
   {
    "titulo": "Picada Café: a cidade que nasceu de um café #Shorts",
    "quando": "2026-12-24T19:08:55Z",
-   "views": 4,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5B1kslfhwlI"
@@ -590,7 +605,7 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #Shorts",
    "quando": "2026-12-24T18:24:21Z",
-   "views": 58,
+   "views": 62,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/AUmGDzMz7es"
@@ -646,7 +661,7 @@
   {
    "titulo": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #Shorts",
    "quando": "2026-12-23T08:29:27Z",
-   "views": 39,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/bChAeo0N3nQ"
@@ -750,7 +765,7 @@
   {
    "titulo": "Uruguaiana: a ponte por onde passam 600 caminhões por dia #Shorts",
    "quando": "2026-12-20T10:19:59Z",
-   "views": 142,
+   "views": 148,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/zCcG2jcukQA"
@@ -766,8 +781,8 @@
   {
    "titulo": "Guabiju: a Capital Nacional do Guabiju! #Shorts",
    "quando": "2026-12-20T09:54:57Z",
-   "views": 153,
-   "curtidas": 2,
+   "views": 154,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/WsOysj8oXMA"
   },
@@ -806,7 +821,7 @@
   {
    "titulo": "São Vendelino: 2.251 moradores e 170 anos de história 🌲 #Shorts",
    "quando": "2026-12-19T23:57:40Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1mnQCs8b-Ok"
@@ -818,25 +833,23 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LCcbE84_NOw"
-  },
-  {
-   "titulo": "Nova Santa Rita: da capital do melão ao polo logístico #Shorts",
-   "quando": "2026-12-19T22:11:44Z",
-   "views": 35,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/uPsbwPiMjSI"
-  },
-  {
-   "titulo": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #Shorts",
-   "quando": "2026-12-19T19:52:04Z",
-   "views": 39,
-   "curtidas": 1,
-   "comentarios": 2,
-   "link": "https://youtu.be/NeRaI6NwG1A"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Novo Hamburgo: a Capital Nacional do Calçado #gauchonomapa #rs #novohamburgo",
+   "quando": "2026-12-25T21:41:34+0000",
+   "views": 0,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/2272328733379122/"
+  },
+  {
+   "titulo": "Floriano Peixoto: a Festa Italiana que enche o Alto Uruguai #gauchonomapa #rs #florianopeixoto",
+   "quando": "2026-12-25T19:58:08+0000",
+   "views": 0,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1194670503019346/"
+  },
   {
    "titulo": "Lavras do Sul: a Terra do Ouro do RS #gauchonomapa #rs #lavrasdosul",
    "quando": "2026-12-25T17:55:40+0000",
@@ -847,14 +860,14 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 27,
+   "views": 150,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
   {
    "titulo": "Ipê RS: Capital Nacional da Agricultura Ecológica #gauchonomapa #riograndedosul #ipe",
    "quando": "2026-12-25T15:17:18+0000",
-   "views": 216,
+   "views": 217,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1174269395581057/"
   },
@@ -868,7 +881,7 @@
   {
    "titulo": "Santa Vitória do Palmar tem 4 faróis na costa #gauchonomapa #riograndedosul #santavitoriadopalmar",
    "quando": "2026-12-25T06:52:32+0000",
-   "views": 8,
+   "views": 13,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1784046989333847/"
   },
@@ -903,14 +916,14 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "quando": "2026-12-24T18:26:39+0000",
-   "views": 9,
+   "views": 14,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1005020005698964/"
   },
   {
    "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #gauchonomapa #riograndedosul #cerrito",
    "quando": "2026-12-23T20:19:55+0000",
-   "views": 8,
+   "views": 9,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1571429135040380/"
   },
@@ -938,14 +951,14 @@
   {
    "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #gauchonomapa #riograndedosul #gravatai",
    "quando": "2026-12-23T13:08:40+0000",
-   "views": 134,
+   "views": 135,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1182306194213272/"
   },
   {
    "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #gauchonomapa #riograndedosul #pontepreta",
    "quando": "2026-12-23T11:00:23+0000",
-   "views": 164,
+   "views": 166,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1155831437426283/"
   },
@@ -1001,7 +1014,7 @@
   {
    "titulo": "Já imaginou um vale de parreirais? É Bento Gonçalves! #gauchonomapa #riograndedosul #bentogoncalves",
    "quando": "2026-12-22T16:13:41+0000",
-   "views": 209,
+   "views": 210,
    "segundos": 145,
    "link": "https://www.facebook.com/reel/1749384573569522/"
   },
@@ -1050,7 +1063,7 @@
   {
    "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #GauchoNoMapa #Gravatai #RioGrandeDoSul",
    "quando": "2026-12-20T10:02:55+0000",
-   "views": 214,
+   "views": 215,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1491194149148041/"
   },
@@ -1102,20 +1115,6 @@
    "views": 1,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1158884633731634/"
-  },
-  {
-   "titulo": "Nova Santa Rita: da capital do melão ao polo logístico #GauchoNoMapa #NovaSantaRita #RioGrandeDoSul",
-   "quando": "2026-12-19T22:14:25+0000",
-   "views": 0,
-   "segundos": 107,
-   "link": "https://www.facebook.com/reel/2181345382505866/"
-  },
-  {
-   "titulo": "Santa Cruz do Sul: Oktoberfest nascida de uma festa do fumo #GauchoNoMapa #Turismo #RioGrandeDoSul",
-   "quando": "2026-12-19T19:54:22+0000",
-   "views": 182,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/2189010178672297/"
   }
  ],
  "pagina": {
@@ -1125,7 +1124,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2924,
-  "media_count": 244
+  "followers_count": 2960,
+  "media_count": 246
  }
 }

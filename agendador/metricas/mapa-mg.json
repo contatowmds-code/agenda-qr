@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-25T18:49:28+00:00",
+ "conferido": "2026-12-25T21:48:51+00:00",
  "reels": [
+  {
+   "id": "17907339954674774",
+   "quando": "2026-12-25T21:13:00+0000",
+   "legenda": "Berilo: 51 tecelãs no tear e o ouro de 1727 #mineironomapa #minasgerais #berilo",
+   "link": "https://www.instagram.com/reel/DhYtvlkvUEL/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz de Curral de Dentro por favor"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17913559086332308",
    "quando": "2026-12-25T18:17:46+0000",
@@ -8,8 +23,7 @@
    "link": "https://www.instagram.com/reel/DhYZsT9SQvp/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17925985683531465",
@@ -149,7 +163,7 @@
    "legenda": "Paracatu: a maior mina de ouro do Brasil #mineironomapa #minasgerais #paracatu",
    "link": "https://www.instagram.com/reel/DhTGBTRRmqU/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "comentarios_top": [
     "Essa população tá desatualizada de acordo com o ibge 2026"
@@ -459,30 +473,29 @@
    "tipo": "REELS",
    "curtidas": 60,
    "comentarios": 0
-  },
-  {
-   "id": "18033185879696740",
-   "quando": "2026-12-20T04:41:10+0000",
-   "legenda": "Catas Altas: 5 mil moradores e o maior PIB por pessoa do Brasil #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhKESApvXnl/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
+   "quando": "2026-12-25T21:10:14Z",
+   "views": 2,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/BHt1o7H5z34"
+  },
+  {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 83,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
   },
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 0,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
@@ -490,7 +503,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 61,
+   "views": 78,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -498,7 +511,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 132,
+   "views": 138,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
@@ -506,7 +519,7 @@
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #Shorts",
    "quando": "2026-12-25T06:38:29Z",
-   "views": 39,
+   "views": 48,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qv1kYr3_GYE"
@@ -514,7 +527,7 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 47,
+   "views": 56,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
@@ -522,7 +535,7 @@
   {
    "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
    "quando": "2026-12-25T02:00:35Z",
-   "views": 55,
+   "views": 57,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bTnKeGxEhR8"
@@ -530,8 +543,8 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 98,
-   "curtidas": 2,
+   "views": 99,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
   },
@@ -578,7 +591,7 @@
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 134,
+   "views": 136,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
@@ -666,7 +679,7 @@
   {
    "titulo": "Pirapora: o vapor de 1913 que voltou a navegar #Shorts",
    "quando": "2026-12-20T22:12:57Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sPnKUIheZsM"
@@ -690,7 +703,7 @@
   {
    "titulo": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #Shorts",
    "quando": "2026-12-20T18:30:20Z",
-   "views": 26,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/l9c6xnDER2o"
@@ -782,17 +795,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_xGzIo6x1Bs"
-  },
-  {
-   "titulo": "Catas Altas: 5 mil moradores e o maior PIB por pessoa do Brasil #Shorts",
-   "quando": "2026-12-20T04:38:16Z",
-   "views": 18,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/HKAcAz_VUKg"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #mineironomapa #minasgerais #berilo",
+   "quando": "2026-12-25T21:13:05+0000",
+   "views": 2,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/2771560896608031/"
+  },
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #mineironomapa #minasgerais #montecarmelo",
    "quando": "2026-12-25T18:17:53+0000",
@@ -803,21 +815,21 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #mineironomapa #minasgerais #antoniopradodeminas",
    "quando": "2026-12-25T14:48:33+0000",
-   "views": 151,
+   "views": 199,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1660448651958974/"
   },
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #mineironomapa #minasgerais #buenopolis",
    "quando": "2026-12-25T11:32:57+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1723357682907514/"
   },
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #mineironomapa #minasgerais #conselheiropena",
    "quando": "2026-12-25T08:49:16+0000",
-   "views": 149,
+   "views": 153,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1031304182832612/"
   },
@@ -1065,23 +1077,16 @@
    "views": 2,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1178811898181746/"
-  },
-  {
-   "titulo": "Catas Altas: 5 mil moradores e o maior PIB por pessoa do Brasil #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-20T04:41:17+0000",
-   "views": 1,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/1896635798193655/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 34,
-  "fan_count": 34
+  "followers_count": 35,
+  "fan_count": 35
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3442,
-  "media_count": 178
+  "followers_count": 3446,
+  "media_count": 179
  }
 }

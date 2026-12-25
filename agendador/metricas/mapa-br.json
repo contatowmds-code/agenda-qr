@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-25T18:49:28+00:00",
+ "conferido": "2026-12-25T21:48:51+00:00",
  "reels": [
+  {
+   "id": "18104942915652790",
+   "quando": "2026-12-25T20:40:40+0000",
+   "legenda": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #brasilnomapa #goias #anhanguera",
+   "link": "https://www.instagram.com/reel/DhYqD5vhFMS/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17947603158403216",
    "quando": "2026-12-25T18:39:45+0000",
    "legenda": "Água Doce do Norte: café ralo virou nome da cidade #brasilnomapa #es #aguadocedonorte",
    "link": "https://www.instagram.com/reel/DhYcNhBIIxx/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 4,
+   "comentarios": 0
   },
   {
    "id": "17973097971233931",
@@ -166,7 +175,7 @@
    "legenda": "Salvador foi capital do Brasil por 214 anos! #brasilnomapa #bahia #salvador",
    "link": "https://www.instagram.com/reel/DhRomceM9UH/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -362,18 +371,17 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18057225290814812",
-   "quando": "2026-12-19T08:55:21+0000",
-   "legenda": "Bonito: o rio onde você flutua num aquário a céu aberto #BrasilNoMapa #Turismo #Bonito",
-   "link": "https://www.instagram.com/reel/DhH8jdNNvfD/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #Shorts",
+   "quando": "2026-12-25T20:38:31Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/dLHnm_rKU6Y"
+  },
   {
    "titulo": "Água Doce do Norte: café ralo virou nome da cidade #Shorts",
    "quando": "2026-12-25T18:38:28Z",
@@ -537,7 +545,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
    "quando": "2026-12-22T19:19:11Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/98Cw9_1uKsk"
@@ -685,28 +693,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uYnfLwK8nrY"
-  },
-  {
-   "titulo": "Bonito: o rio onde você flutua num aquário a céu aberto #Shorts",
-   "quando": "2026-12-19T08:53:35Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/dVDtMtnnvUU"
   }
  ],
  "facebook": [
   {
+   "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #brasilnomapa #goias #anhanguera",
+   "quando": "2026-12-25T21:02:24+0000",
+   "views": 27,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/3317527791776806/"
+  },
+  {
+   "titulo": "Água Doce do Norte: café ralo virou nome da cidade #brasilnomapa #es #aguadocedonorte",
+   "quando": "2026-12-25T19:01:41+0000",
+   "views": 0,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/1185215097233942/"
+  },
+  {
    "titulo": "Feira de Santana tem o prédio de 1915 do Mercado de Arte Popular #brasilnomapa #bahia #feiradesantana",
    "quando": "2026-12-25T17:26:14+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1770157821330262/"
   },
   {
    "titulo": "Cutias, o Amapá do Festival do Pirarucu #brasilnomapa #amapa #cutias",
    "quando": "2026-12-25T16:18:35+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1745317847193917/"
   },
@@ -720,35 +734,35 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #brasilnomapa #acre #riobranco",
    "quando": "2026-12-25T09:43:14+0000",
-   "views": 198,
+   "views": 199,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1031841139976944/"
   },
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "quando": "2026-12-25T07:41:21+0000",
-   "views": 204,
+   "views": 207,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1180674141380423/"
   },
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 225,
+   "views": 226,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
   {
    "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #brasilnomapa #saopaulo #guarulhos",
    "quando": "2026-12-25T02:40:58+0000",
-   "views": 223,
+   "views": 224,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1113131857852473/"
   },
   {
    "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
    "quando": "2026-12-24T22:27:56+0000",
-   "views": 25,
+   "views": 26,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/2448902742513794/"
   },
@@ -762,14 +776,14 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 191,
+   "views": 192,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
   {
    "titulo": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
    "quando": "2026-12-23T20:24:36+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1200697389514974/"
   },
@@ -790,7 +804,7 @@
   {
    "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
    "quando": "2026-12-23T14:04:28+0000",
-   "views": 132,
+   "views": 133,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1818491656118239/"
   },
@@ -961,20 +975,6 @@
    "views": 0,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1947725989724007/"
-  },
-  {
-   "titulo": "Bonito: o rio onde você flutua num aquário a céu aberto #BrasilNoMapa #Turismo #Bonito",
-   "quando": "2026-12-19T09:17:10+0000",
-   "views": 1,
-   "segundos": 77,
-   "link": "https://www.facebook.com/reel/1056827407463965/"
-  },
-  {
-   "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
-   "quando": "2026-12-19T07:05:33+0000",
-   "views": 225,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/2302523646987916/"
   }
  ],
  "pagina": {
@@ -984,7 +984,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 108,
-  "media_count": 150
+  "followers_count": 107,
+  "media_count": 151
  }
 }
