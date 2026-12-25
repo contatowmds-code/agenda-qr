@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-25T07:45:14+00:00",
+ "conferido": "2026-12-25T10:46:14+00:00",
  "reels": [
+  {
+   "id": "18128183996289639",
+   "quando": "2026-12-25T10:41:12+0000",
+   "legenda": "Lourdes, terra da quenga com só 1957 moradores #paulistanomapa #saopaulo #lourdes",
+   "link": "https://www.instagram.com/reel/DhXlch6sEv2/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18094857506269814",
+   "quando": "2026-12-25T08:35:32+0000",
+   "legenda": "Bocaina: a Estância Turística da cana e das cachoeiras #paulistanomapa #saopaulo #bocaina",
+   "link": "https://www.instagram.com/reel/DhXXEQHh9uw/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0
+  },
   {
    "id": "18134074342867025",
    "quando": "2026-12-25T07:04:43+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhXMpjMBM06/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17939449332142039",
@@ -51,7 +69,7 @@
    "legenda": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
    "link": "https://www.instagram.com/reel/DhWCdfoO-_k/",
    "tipo": "REELS",
-   "curtidas": 40,
+   "curtidas": 41,
    "comentarios": 2,
    "comentarios_top": [
     "Porque não falou de Iaras/SP"
@@ -329,7 +347,7 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 458,
+   "curtidas": 460,
    "comentarios": 39,
    "comentarios_top": [
     "\"Boféte\", \"ItaTinga\" 😂🤣😂🤣😂",
@@ -359,7 +377,7 @@
    "legenda": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKl-sUIw6I/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -368,7 +386,7 @@
    "legenda": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKgLX4BgnQ/",
    "tipo": "REELS",
-   "curtidas": 100,
+   "curtidas": 101,
    "comentarios": 0
   },
   {
@@ -377,7 +395,7 @@
    "legenda": "Limeira: capital nacional da joia folheada e da laranja #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKWDp_Bvx8/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -429,39 +447,37 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18030220013944587",
-   "quando": "2026-12-19T19:05:30+0000",
-   "legenda": "Sorocaba: onde ficava a maior feira de mulas do Império #PaulistaNoMapa #Turismo #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhJCWo0BFYS/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "17912726559599998",
-   "quando": "2026-12-19T17:09:58+0000",
-   "legenda": "Atibaia: a Capital Nacional do Morango #PaulistaNoMapa #Turismo #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhI1KJZpr8C/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Sorocaba: a Manchester Paulista que já vendeu mulas #Shorts",
-   "quando": "2026-12-25T07:03:19Z",
+   "titulo": "Lourdes, terra da quenga com só 1957 moradores #Shorts",
+   "quando": "2026-12-25T10:39:52Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/lI3Sp79GkdQ"
+  },
+  {
+   "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #Shorts",
+   "quando": "2026-12-25T08:32:39Z",
+   "views": 12,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_9N9eV6ymtI"
+  },
+  {
+   "titulo": "Sorocaba: a Manchester Paulista que já vendeu mulas #Shorts",
+   "quando": "2026-12-25T07:03:19Z",
+   "views": 20,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/GiBiL3W687I"
   },
   {
    "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #Shorts",
    "quando": "2026-12-25T04:48:54Z",
-   "views": 28,
+   "views": 40,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Wb1WAbj0X5I"
@@ -469,7 +485,7 @@
   {
    "titulo": "O teatro de 1890 de São Simão #Shorts",
    "quando": "2026-12-25T02:34:37Z",
-   "views": 32,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/PWqzNnNOauw"
@@ -477,15 +493,15 @@
   {
    "titulo": "Capital do Automóvel nasceu aqui! #Shorts",
    "quando": "2026-12-25T00:00:14Z",
-   "views": 198,
-   "curtidas": 4,
+   "views": 199,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/yzpkNazU3z4"
   },
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #Shorts",
    "quando": "2026-12-24T20:15:06Z",
-   "views": 99,
+   "views": 103,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/-VB4YE4zYx0"
@@ -517,7 +533,7 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 426,
+   "views": 428,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
@@ -693,7 +709,7 @@
   {
    "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #Shorts",
    "quando": "2026-12-20T20:05:27Z",
-   "views": 126,
+   "views": 127,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GwW7CzFsJlA"
@@ -753,25 +769,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/HU9dT2rHxtg"
-  },
-  {
-   "titulo": "Sorocaba: onde ficava a maior feira de mulas do Império #Shorts",
-   "quando": "2026-12-19T19:03:35Z",
-   "views": 216,
-   "curtidas": 9,
-   "comentarios": 3,
-   "link": "https://youtu.be/4AQeqbCp610"
-  },
-  {
-   "titulo": "Atibaia: a Capital Nacional do Morango #Shorts",
-   "quando": "2026-12-19T18:59:47Z",
-   "views": 176,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/hziFz1qE8T8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #paulistanomapa #saopaulo #bocaina",
+   "quando": "2026-12-25T08:56:09+0000",
+   "views": 276,
+   "segundos": 94,
+   "link": "https://www.facebook.com/reel/1760171889066951/"
+  },
   {
    "titulo": "Sorocaba: a Manchester Paulista que já vendeu mulas #paulistanomapa #saopaulo #sorocaba",
    "quando": "2026-12-25T07:28:02+0000",
@@ -803,7 +810,7 @@
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
    "quando": "2026-12-24T20:38:47+0000",
-   "views": 213,
+   "views": 215,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1184111287504247/"
   },
@@ -1044,13 +1051,6 @@
    "views": 224,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2266955634246692/"
-  },
-  {
-   "titulo": "Atibaia: a Capital Nacional do Morango #PaulistaNoMapa #Turismo #SãoPaulo",
-   "quando": "2026-12-19T17:18:16+0000",
-   "views": 217,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/40698021319846510/"
   }
  ],
  "pagina": {
@@ -1061,6 +1061,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 442,
-  "media_count": 173
+  "media_count": 175
  }
 }

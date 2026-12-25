@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-25T07:45:14+00:00",
+ "conferido": "2026-12-25T10:46:14+00:00",
  "reels": [
+  {
+   "id": "18086566634358513",
+   "quando": "2026-12-25T08:49:10+0000",
+   "legenda": "Conselheiro Pena: a terra do café arábica de Minas #mineironomapa #minasgerais #conselheiropena",
+   "link": "https://www.instagram.com/reel/DhXYlNyxbkt/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18190141963421858",
    "quando": "2026-12-25T06:40:38+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Nova era",
     "Sericita mg"
@@ -24,7 +33,12 @@
    "link": "https://www.instagram.com/reel/DhW8mPmKysn/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "KD Ipanema mg"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18001519071065630",
@@ -64,7 +78,7 @@
    "legenda": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
    "link": "https://www.instagram.com/reel/DhVs28lT5qg/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -267,7 +281,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 442,
+   "curtidas": 443,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -449,18 +463,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18188500732426068",
-   "quando": "2026-12-19T17:14:27+0000",
-   "legenda": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhI1q93o4gs/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
+   "quando": "2026-12-25T08:46:36Z",
+   "views": 41,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/KgHiYr9UjqE"
+  },
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #Shorts",
    "quando": "2026-12-25T06:37:53Z",
@@ -472,15 +485,15 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 28,
-   "curtidas": 0,
+   "views": 44,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
   },
   {
    "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
    "quando": "2026-12-25T02:00:35Z",
-   "views": 41,
+   "views": 48,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bTnKeGxEhR8"
@@ -488,15 +501,15 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 71,
-   "curtidas": 1,
+   "views": 76,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
   },
   {
    "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
    "quando": "2026-12-24T19:50:19Z",
-   "views": 143,
+   "views": 145,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
@@ -504,7 +517,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 309,
+   "views": 317,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -512,7 +525,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 337,
+   "views": 351,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -520,7 +533,7 @@
   {
    "titulo": "Alfenas: o mar doce de Minas e o café arábica #Shorts",
    "quando": "2026-12-23T19:04:35Z",
-   "views": 210,
+   "views": 211,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/JWlEdGkzpvk"
@@ -528,7 +541,7 @@
   {
    "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
    "quando": "2026-12-23T16:47:33Z",
-   "views": 246,
+   "views": 247,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/ir9W7-Jrtd0"
@@ -552,7 +565,7 @@
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
    "quando": "2026-12-23T10:37:05Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MLF5SvfGyP0"
@@ -592,7 +605,7 @@
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
    "quando": "2026-12-22T21:00:29Z",
-   "views": 241,
+   "views": 243,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/OTznNAoeIx4"
@@ -616,7 +629,7 @@
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
-   "views": 388,
+   "views": 389,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
@@ -624,7 +637,7 @@
   {
    "titulo": "Pirapora: o vapor de 1913 que voltou a navegar #Shorts",
    "quando": "2026-12-20T22:12:57Z",
-   "views": 27,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sPnKUIheZsM"
@@ -680,7 +693,7 @@
   {
    "titulo": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #Shorts",
    "quando": "2026-12-20T14:56:16Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kncPQDnGJRE"
@@ -772,17 +785,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/hdQYsYL6OyU"
-  },
-  {
-   "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #Shorts",
-   "quando": "2026-12-19T17:11:38Z",
-   "views": 15,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/Q8peq2J8ggI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Conselheiro Pena: a terra do café arábica de Minas #mineironomapa #minasgerais #conselheiropena",
+   "quando": "2026-12-25T08:49:16+0000",
+   "views": 36,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1031304182832612/"
+  },
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #mineironomapa #minasgerais #santanadogarambeu",
    "quando": "2026-12-25T06:40:44+0000",
@@ -1055,13 +1067,6 @@
    "views": 2,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/1611379227427843/"
-  },
-  {
-   "titulo": "Capitólio: o lago de 1.440 km² que virou o mar de Minas #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-19T17:14:34+0000",
-   "views": 45,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1819309609370861/"
   }
  ],
  "pagina": {
@@ -1071,7 +1076,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3428,
-  "media_count": 174
+  "followers_count": 3431,
+  "media_count": 175
  }
 }

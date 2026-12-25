@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-25T07:45:14+00:00",
+ "conferido": "2026-12-25T10:46:14+00:00",
  "reels": [
+  {
+   "id": "18140743399799295",
+   "quando": "2026-12-25T09:00:14+0000",
+   "legenda": "Palmeira PR: única colônia anarquista da América Latina #paranaensenomapa #parana #palmeira",
+   "link": "https://www.instagram.com/reel/DhXZzq-HxfG/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18440035735148908",
+   "quando": "2026-12-25T08:40:22+0000",
+   "legenda": "Rondon no Paraná: a terra da cana, do morango e da seda #paranaensenomapa #parana #rondon",
+   "link": "https://www.instagram.com/reel/DhXXlziM8Kg/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18145945906624065",
    "quando": "2026-12-25T04:27:34+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhW6qtOoEfX/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17871474483675382",
@@ -414,32 +432,30 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17887681731628812",
-   "quando": "2026-12-19T10:37:55+0000",
-   "legenda": "Antonina: já teve o 4º porto do Brasil #ParanaenseNoMapa #Turismo #Paraná",
-   "link": "https://www.instagram.com/reel/DhIIP-CBYPH/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18120763820024154",
-   "quando": "2026-12-19T04:27:05+0000",
-   "legenda": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
-   "link": "https://www.instagram.com/reel/DhHd3MshQxN/",
-   "tipo": "REELS",
-   "curtidas": 30,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Palmeira PR: única colônia anarquista da América Latina #Shorts",
+   "quando": "2026-12-25T08:57:20Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/XDRvDRj80fc"
+  },
+  {
+   "titulo": "Rondon no Paraná: a terra da cana, do morango e da seda #Shorts",
+   "quando": "2026-12-25T08:38:06Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JJDcTHwSTZM"
+  },
+  {
    "titulo": "Doutor Ulysses: a maior gruta do Paraná fica numa cidade de 5 mil #Shorts",
    "quando": "2026-12-25T04:25:12Z",
-   "views": 9,
-   "curtidas": 0,
+   "views": 20,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Z6en9qgSI9U"
   },
@@ -534,7 +550,7 @@
   {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
    "quando": "2026-12-23T03:51:34Z",
-   "views": 208,
+   "views": 209,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/LxqrdFxWC8c"
@@ -738,43 +754,41 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
-  },
-  {
-   "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
-   "quando": "2026-12-19T10:34:29Z",
-   "views": 879,
-   "curtidas": 28,
-   "comentarios": 2,
-   "link": "https://youtu.be/RvGW5vDyko4"
-  },
-  {
-   "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
-   "quando": "2026-12-19T04:24:57Z",
-   "views": 212,
-   "curtidas": 5,
-   "comentarios": 2,
-   "link": "https://youtu.be/CjWReXiCnnY"
   }
  ],
  "facebook": [
   {
+   "titulo": "Palmeira PR: única colônia anarquista da América Latina #paranaensenomapa #parana #palmeira",
+   "quando": "2026-12-25T09:00:20+0000",
+   "views": 69,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/2595330100964671/"
+  },
+  {
+   "titulo": "Rondon no Paraná: a terra da cana, do morango e da seda #paranaensenomapa #parana #rondon",
+   "quando": "2026-12-25T08:40:29+0000",
+   "views": 43,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1787737173360118/"
+  },
+  {
    "titulo": "Doutor Ulysses: a maior gruta do Paraná fica numa cidade de 5 mil #paranaensenomapa #parana #doutorulysses",
    "quando": "2026-12-25T04:27:42+0000",
-   "views": 43,
+   "views": 47,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1642176657213100/"
   },
   {
    "titulo": "General Carneiro: a cidade que marcou -7,8°C #paranaensenomapa #parana #generalcarneiro",
    "quando": "2026-12-25T00:53:19+0000",
-   "views": 152,
+   "views": 169,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1488365612789439/"
   },
   {
    "titulo": "Guarapuava: a capital paranaense da cevada e do malte #paranaensenomapa #parana #guarapuava",
    "quando": "2026-12-24T23:09:04+0000",
-   "views": 57,
+   "views": 60,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2418262912297954/"
   },
@@ -788,7 +802,7 @@
   {
    "titulo": "Tomazina, a cidade da cachoeira de 150 metros #paranaensenomapa #parana #tomazina",
    "quando": "2026-12-24T19:02:23+0000",
-   "views": 138,
+   "views": 139,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1215718400889808/"
   },
@@ -1022,20 +1036,6 @@
    "views": 0,
    "segundos": 90,
    "link": "https://www.facebook.com/reel/1861301745207819/"
-  },
-  {
-   "titulo": "Antonina: já teve o 4º porto do Brasil #ParanaenseNoMapa #Turismo #Paraná",
-   "quando": "2026-12-19T10:37:47+0000",
-   "views": 1,
-   "segundos": 102,
-   "link": "https://www.facebook.com/reel/1131724136580152/"
-  },
-  {
-   "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #ParanaenseNoMapa #Turismo #Paraná",
-   "quando": "2026-12-19T04:27:11+0000",
-   "views": 230,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/2266575234295699/"
   }
  ],
  "pagina": {
@@ -1045,7 +1045,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 292,
-  "media_count": 172
+  "followers_count": 294,
+  "media_count": 174
  }
 }

@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-25T07:45:14+00:00",
+ "conferido": "2026-12-25T10:46:14+00:00",
  "reels": [
+  {
+   "id": "18032647769704066",
+   "quando": "2026-12-25T10:05:59+0000",
+   "legenda": "Rosário Oeste: 45 m de queda e 470 degraus! #matogrosso #rosariooeste #mtnomapa",
+   "link": "https://www.instagram.com/reel/DhXhX0nhXNl/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "🙌"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18069118406559932",
    "quando": "2026-12-25T06:11:11+0000",
    "legenda": "Santa Cruz do Xingu: soja de 867 milhões #matogrossonomapa #matogrosso #santacruzdoxingu",
    "link": "https://www.instagram.com/reel/DhXGjNbhsD1/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18323730715304111",
@@ -17,7 +31,7 @@
    "legenda": "Tabaporã: a cidade bonita do algodão em MT #matogrossonomapa #matogrosso #tabapora",
    "link": "https://www.instagram.com/reel/DhW27o2CMjW/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -490,39 +504,29 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 1
-  },
-  {
-   "id": "17973170955207706",
-   "quando": "2026-12-18T22:09:54+0000",
-   "legenda": "5 bastidores da Fiagril, da lavoura ao armazém #MatoGrossoNoMapa #Fiagril #Soja",
-   "link": "https://www.instagram.com/reel/DhGysF7B7Qq/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 5,
-   "comentarios_top": [
-    "Paranaita",
-    "Paranaita",
-    "Paranaita",
-    "Paranaita",
-    "Faz de paranista por favor"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Santa Cruz do Xingu: soja de 867 milhões #Shorts",
-   "quando": "2026-12-25T06:08:04Z",
+   "titulo": "Rosário Oeste: 45 m de queda e 470 degraus! #Shorts",
+   "quando": "2026-12-25T10:03:26Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/h3qkk-7-qgg"
+  },
+  {
+   "titulo": "Santa Cruz do Xingu: soja de 867 milhões #Shorts",
+   "quando": "2026-12-25T06:08:04Z",
+   "views": 170,
+   "curtidas": 6,
+   "comentarios": 2,
    "link": "https://youtu.be/uEmlNa5DPwI"
   },
   {
    "titulo": "Tabaporã: a cidade bonita do algodão em MT #Shorts",
    "quando": "2026-12-25T03:52:35Z",
-   "views": 46,
+   "views": 59,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/D36NfvFjKKs"
@@ -530,7 +534,7 @@
   {
    "titulo": "Jaciara tem queda de 30 metros e é a capital dos esportes radicais #Shorts",
    "quando": "2026-12-25T02:24:42Z",
-   "views": 210,
+   "views": 257,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/g2bRbvcgav4"
@@ -538,7 +542,7 @@
   {
    "titulo": "Glória D'Oeste: a terra da cana em MT #Shorts",
    "quando": "2026-12-24T22:33:36Z",
-   "views": 196,
+   "views": 229,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/DJgxwmlCrHE"
@@ -546,7 +550,7 @@
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #Shorts",
    "quando": "2026-12-24T19:43:37Z",
-   "views": 40,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FpIxog2dFg4"
@@ -554,7 +558,7 @@
   {
    "titulo": "Novo São Joaquim: terra do algodão e da soja #Shorts",
    "quando": "2026-12-24T16:19:21Z",
-   "views": 53,
+   "views": 63,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/sWwBWYPR3-U"
@@ -562,7 +566,7 @@
   {
    "titulo": "São Pedro da Cipa: 4 mil moradores e soja que rende 27 milhões #Shorts",
    "quando": "2026-12-23T19:57:22Z",
-   "views": 98,
+   "views": 99,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/jqB9Nznyjfs"
@@ -570,7 +574,7 @@
   {
    "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #Shorts",
    "quando": "2026-12-23T17:57:17Z",
-   "views": 127,
+   "views": 130,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/0AeBp7RAXSM"
@@ -578,7 +582,7 @@
   {
    "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #Shorts",
    "quando": "2026-12-23T15:50:18Z",
-   "views": 95,
+   "views": 98,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/5G5iqBWz2Z8"
@@ -586,7 +590,7 @@
   {
    "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #Shorts",
    "quando": "2026-12-23T13:28:02Z",
-   "views": 111,
+   "views": 112,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/A9ewYQ3gwxs"
@@ -594,7 +598,7 @@
   {
    "titulo": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #Shorts",
    "quando": "2026-12-23T11:15:14Z",
-   "views": 108,
+   "views": 109,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/MFBcxxhG2tc"
@@ -602,7 +606,7 @@
   {
    "titulo": "Arenápolis nasceu do diamante #Shorts",
    "quando": "2026-12-23T09:53:35Z",
-   "views": 604,
+   "views": 612,
    "curtidas": 21,
    "comentarios": 2,
    "link": "https://youtu.be/l1_Le42KXrM"
@@ -610,7 +614,7 @@
   {
    "titulo": "Sapezal MT: a gigante do algodão #Shorts",
    "quando": "2026-12-23T03:34:39Z",
-   "views": 69,
+   "views": 71,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/HzfTlxfV8fc"
@@ -618,7 +622,7 @@
   {
    "titulo": "Luciara: safra de 61 milhões no Araguaia #Shorts",
    "quando": "2026-12-23T02:37:58Z",
-   "views": 69,
+   "views": 70,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/YzcsqMWFlBo"
@@ -626,7 +630,7 @@
   {
    "titulo": "Já imaginou 586 mil bois numa cidade? Porto Esperidião, MT #Shorts",
    "quando": "2026-12-23T00:31:43Z",
-   "views": 288,
+   "views": 289,
    "curtidas": 10,
    "comentarios": 3,
    "link": "https://youtu.be/5kSUMQvovRY"
@@ -634,7 +638,7 @@
   {
    "titulo": "Paranatinga, MT: maior que o estado de Sergipe! #Shorts",
    "quando": "2026-12-22T22:21:55Z",
-   "views": 99,
+   "views": 100,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/R9yb21MWLj8"
@@ -642,7 +646,7 @@
   {
    "titulo": "Juscimeira: aqui a água sai quente da terra! #Shorts",
    "quando": "2026-12-22T20:12:15Z",
-   "views": 354,
+   "views": 355,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/wKV9ABxt5MI"
@@ -698,7 +702,7 @@
   {
    "titulo": "Alto Taquari, a cidade mais ao sul de Mato Grosso #Shorts",
    "quando": "2026-12-20T18:40:52Z",
-   "views": 250,
+   "views": 252,
    "curtidas": 11,
    "comentarios": 3,
    "link": "https://youtu.be/PfkvIHNxgtQ"
@@ -706,7 +710,7 @@
   {
    "titulo": "Lucas do Rio Verde: o parque com lago no coração da cidade #Shorts",
    "quando": "2026-12-20T12:41:08Z",
-   "views": 699,
+   "views": 700,
    "curtidas": 20,
    "comentarios": 4,
    "link": "https://youtu.be/P37x-Sg3oRo"
@@ -722,7 +726,7 @@
   {
    "titulo": "Confresa: nome de dois rios, virou nome de empresa! #Shorts",
    "quando": "2026-12-20T11:25:10Z",
-   "views": 227,
+   "views": 228,
    "curtidas": 10,
    "comentarios": 6,
    "link": "https://youtu.be/BwUGhcbTcZc"
@@ -730,7 +734,7 @@
   {
    "titulo": "Sinop nasceu planejada, com 20 quadras no 1º dia! #Shorts",
    "quando": "2026-12-20T09:37:50Z",
-   "views": 262,
+   "views": 263,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/r5EYvjwyiLw"
@@ -738,7 +742,7 @@
   {
    "titulo": "Campo Verde: o cânion escondido no cerrado de Mato Grosso #Shorts",
    "quando": "2026-12-20T09:03:36Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/qJNYmtDtGhw"
@@ -746,7 +750,7 @@
   {
    "titulo": "Tangará da Serra: a cidade com nome de pássaro #Shorts",
    "quando": "2026-12-20T06:47:37Z",
-   "views": 841,
+   "views": 844,
    "curtidas": 18,
    "comentarios": 1,
    "link": "https://youtu.be/jaWUkILGLMA"
@@ -754,7 +758,7 @@
   {
    "titulo": "Vila Bela: a primeira capital de Mato Grosso, fundada em 1752 #Shorts",
    "quando": "2026-12-20T04:47:05Z",
-   "views": 89,
+   "views": 92,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/A3zdxDBuv70"
@@ -762,7 +766,7 @@
   {
    "titulo": "Sorriso: a cidade que mais produz soja do mundo #Shorts",
    "quando": "2026-12-20T01:48:12Z",
-   "views": 242,
+   "views": 243,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/8GTFsCgYifM"
@@ -770,7 +774,7 @@
   {
    "titulo": "Alta Floresta: o avião DC-3 que virou ponto turístico #Shorts",
    "quando": "2026-12-19T23:14:25Z",
-   "views": 180,
+   "views": 181,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/BNFfbTlUOnk"
@@ -778,7 +782,7 @@
   {
    "titulo": "Colniza é maior que Sergipe? O gigante de Mato Grosso #Shorts",
    "quando": "2026-12-19T23:05:08Z",
-   "views": 233,
+   "views": 234,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/8FwuNyhiv7Q"
@@ -786,7 +790,7 @@
   {
    "titulo": "Cáceres: o maior festival de pesca do mundo no rio Paraguai #Shorts",
    "quando": "2026-12-19T09:05:41Z",
-   "views": 128,
+   "views": 129,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_9J9o82EEYM"
@@ -794,7 +798,7 @@
   {
    "titulo": "Chapada dos Guimarães: a cachoeira de 86 metros no cerrado #Shorts",
    "quando": "2026-12-19T07:10:03Z",
-   "views": 729,
+   "views": 730,
    "curtidas": 21,
    "comentarios": 0,
    "link": "https://youtu.be/SibsXEF0ERg"
@@ -822,63 +826,62 @@
    "curtidas": 9,
    "comentarios": 5,
    "link": "https://youtu.be/W6RRJqaoQ2I"
-  },
-  {
-   "titulo": "5 bastidores da Fiagril, da lavoura ao armazém #Shorts",
-   "quando": "2026-12-18T22:12:21Z",
-   "views": 64,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/JD9GBnoObko"
   }
  ],
  "facebook": [
   {
+   "titulo": "Rosário Oeste: 45 m de queda e 470 degraus! #matogrosso #rosariooeste #mtnomapa",
+   "quando": "2026-12-25T10:06:06+0000",
+   "views": 95,
+   "segundos": 119,
+   "link": "https://www.facebook.com/reel/3248746698662899/"
+  },
+  {
    "titulo": "Santa Cruz do Xingu: soja de 867 milhões #matogrossonomapa #matogrosso #santacruzdoxingu",
    "quando": "2026-12-25T06:11:17+0000",
-   "views": 13,
+   "views": 206,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/2683215232192009/"
   },
   {
    "titulo": "Tabaporã: a cidade bonita do algodão em MT #matogrossonomapa #matogrosso #tabapora",
    "quando": "2026-12-25T03:55:33+0000",
-   "views": 160,
+   "views": 242,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1117615101244365/"
   },
   {
    "titulo": "Jaciara tem queda de 30 metros e é a capital dos esportes radicais #matogrossonomapa #matogrosso #jaciara",
    "quando": "2026-12-25T02:27:27+0000",
-   "views": 244,
+   "views": 255,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/4630702533859602/"
   },
   {
    "titulo": "Glória D'Oeste: a terra da cana em MT #matogrossonomapa #matogrosso #gloriadoeste",
    "quando": "2026-12-24T22:37:08+0000",
-   "views": 229,
+   "views": 230,
    "segundos": 125,
    "link": "https://www.facebook.com/reel/2250606065493579/"
   },
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #matogrossonomapa #mato_grosso #itanhanga",
    "quando": "2026-12-24T19:45:32+0000",
-   "views": 347,
+   "views": 379,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1163781819871354/"
   },
   {
    "titulo": "Novo São Joaquim: terra do algodão e da soja #matogrossonomapa #mato_grosso #novosaojoaquim",
    "quando": "2026-12-24T16:22:20+0000",
-   "views": 370,
+   "views": 385,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1620941189838687/"
   },
   {
    "titulo": "São Pedro da Cipa: 4 mil moradores e soja que rende 27 milhões #matogrossonomapa #matogrosso #saopedrodacipa",
    "quando": "2026-12-23T19:59:35+0000",
-   "views": 28,
+   "views": 29,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1166346423052005/"
   },
@@ -899,7 +902,7 @@
   {
    "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #matogrossonomapa #matogrosso #portodosgauchos",
    "quando": "2026-12-23T13:30:37+0000",
-   "views": 344,
+   "views": 346,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1152745897592024/"
   },
@@ -941,14 +944,14 @@
   {
    "titulo": "Paranatinga, MT: maior que o estado de Sergipe! #matogrossonomapa #matogrosso #paranatinga",
    "quando": "2026-12-22T22:25:12+0000",
-   "views": 365,
+   "views": 367,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1113123958425436/"
   },
   {
    "titulo": "Juscimeira: aqui a água sai quente da terra! #matogrossonomapa #matogrosso #juscimeira",
    "quando": "2026-12-22T20:14:52+0000",
-   "views": 41,
+   "views": 42,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1204868008741245/"
   },
@@ -962,14 +965,14 @@
   {
    "titulo": "Pequena na população, gigante na colheita! #matogrossonomapa #matogrosso #santoantoniodoleste",
    "quando": "2026-12-22T15:42:32+0000",
-   "views": 100,
+   "views": 101,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1008922565247379/"
   },
   {
    "titulo": "Dom Aquino, a terra da água mineral de MT! #matogrossonomapa #matogrosso #domaquino",
    "quando": "2026-12-22T15:22:56+0000",
-   "views": 48,
+   "views": 49,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1511904751065675/"
   },
@@ -1105,13 +1108,6 @@
    "views": 89,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1045976247803269/"
-  },
-  {
-   "titulo": "5 bastidores da Fiagril, da lavoura ao armazém #MatoGrossoNoMapa #Fiagril #Soja",
-   "quando": "2026-12-18T22:10:00+0000",
-   "views": 245,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/3526169307763050/"
   }
  ],
  "pagina": {
@@ -1122,6 +1118,6 @@
  "instagram_conta": {
   "username": "matogrossonomapa",
   "followers_count": 3626,
-  "media_count": 161
+  "media_count": 162
  }
 }

@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-25T07:45:14+00:00",
+ "conferido": "2026-12-25T10:46:14+00:00",
  "reels": [
+  {
+   "id": "18121166678118460",
+   "quando": "2026-12-25T09:21:56+0000",
+   "legenda": "Rio Branco: a capital que fica no fim do mapa #brasilnomapa #acre #riobranco",
+   "link": "https://www.instagram.com/reel/DhXcXqWgNna/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18007155045042230",
    "quando": "2026-12-25T07:18:08+0000",
    "legenda": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "link": "https://www.instagram.com/reel/DhXOM8Eoac0/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18082262168457763",
@@ -362,18 +371,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "17920100640507797",
-   "quando": "2026-12-18T22:14:41+0000",
-   "legenda": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
-   "link": "https://www.instagram.com/reel/DhGzPNxBmdX/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
+   "quando": "2026-12-25T09:19:46Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/VuWSdVOSvnU"
+  },
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #Shorts",
    "quando": "2026-12-25T07:16:58Z",
@@ -685,35 +693,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/9_KA-3bkHpI"
-  },
-  {
-   "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #Shorts",
-   "quando": "2026-12-18T22:17:28Z",
-   "views": 10,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/mB5UN7mfB14"
   }
  ],
  "facebook": [
   {
+   "titulo": "Rio Branco: a capital que fica no fim do mapa #brasilnomapa #acre #riobranco",
+   "quando": "2026-12-25T09:43:14+0000",
+   "views": 108,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1031841139976944/"
+  },
+  {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "quando": "2026-12-25T07:41:21+0000",
-   "views": 0,
+   "views": 203,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1180674141380423/"
   },
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 61,
+   "views": 220,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
   {
    "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #brasilnomapa #saopaulo #guarulhos",
    "quando": "2026-12-25T02:40:58+0000",
-   "views": 121,
+   "views": 221,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1113131857852473/"
   },
@@ -734,7 +741,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 189,
+   "views": 191,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
@@ -944,7 +951,7 @@
   {
    "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
    "quando": "2026-12-19T07:05:33+0000",
-   "views": 224,
+   "views": 225,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2302523646987916/"
   },
@@ -968,23 +975,16 @@
    "views": 201,
    "segundos": 73,
    "link": "https://www.facebook.com/reel/1154191427417764/"
-  },
-  {
-   "titulo": "Como a Suzano faz papel? Do eucalipto ao navio #BrasilNoMapa #Suzano #Papel",
-   "quando": "2026-12-18T22:18:01+0000",
-   "views": 212,
-   "segundos": 91,
-   "link": "https://www.facebook.com/reel/2352293325337934/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 23,
-  "fan_count": 23
+  "followers_count": 24,
+  "fan_count": 24
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 145
+  "media_count": 146
  }
 }
