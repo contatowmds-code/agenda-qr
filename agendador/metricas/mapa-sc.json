@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-25T10:46:14+00:00",
+ "conferido": "2026-12-25T13:16:34+00:00",
  "reels": [
+  {
+   "id": "18129807226928771",
+   "quando": "2026-12-25T12:38:49+0000",
+   "legenda": "Capão Alto: o centro de eventos de R$ 3 milhões #catarinensenomapa #santacatarina #capaoalto",
+   "link": "https://www.instagram.com/reel/DhXy4YsMQoQ/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17923165887497436",
    "quando": "2026-12-25T06:34:05+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhXJKgvuM9-/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18095179064263197",
@@ -44,7 +53,7 @@
    "legenda": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
    "link": "https://www.instagram.com/reel/DhWBHexincF/",
    "tipo": "REELS",
-   "curtidas": 40,
+   "curtidas": 41,
    "comentarios": 1,
    "comentarios_top": [],
    "comentarios_lidos": 0,
@@ -385,39 +394,38 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "17963769633271149",
-   "quando": "2026-12-19T02:50:03+0000",
-   "legenda": "Por que Brusque criou uma festa pra disputar turista? #CatarinenseNoMapa #Brusque #Fenarreco",
-   "link": "https://www.instagram.com/reel/DhHSxfdANOE/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Capão Alto: o centro de eventos de R$ 3 milhões #Shorts",
+   "quando": "2026-12-25T12:35:41Z",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NPOsyx-bwMY"
+  },
+  {
    "titulo": "Atalanta SC: a Capital Ecológica de Santa Catarina #Shorts",
    "quando": "2026-12-25T06:31:56Z",
-   "views": 51,
-   "curtidas": 3,
+   "views": 102,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/RkptaWvksas"
   },
   {
    "titulo": "Mafra: a cidade do ouro verde e do mel mais premiado #Shorts",
    "quando": "2026-12-25T02:53:38Z",
-   "views": 15,
-   "curtidas": 0,
+   "views": 23,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XMPY80ie7Zw"
   },
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
    "quando": "2026-12-25T00:59:34Z",
-   "views": 211,
-   "curtidas": 5,
+   "views": 234,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/xFfsWHVEgI0"
   },
@@ -432,15 +440,15 @@
   {
    "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #Shorts",
    "quando": "2026-12-24T20:02:09Z",
-   "views": 155,
-   "curtidas": 5,
-   "comentarios": 2,
+   "views": 164,
+   "curtidas": 8,
+   "comentarios": 3,
    "link": "https://youtu.be/7y6G2xwaLWo"
   },
   {
    "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #Shorts",
    "quando": "2026-12-23T18:47:18Z",
-   "views": 242,
+   "views": 244,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/bZW8965g8-E"
@@ -448,7 +456,7 @@
   {
    "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
    "quando": "2026-12-23T16:16:59Z",
-   "views": 1288,
+   "views": 1289,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/33QeXQVtk3s"
@@ -456,7 +464,7 @@
   {
    "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
    "quando": "2026-12-23T13:52:58Z",
-   "views": 71,
+   "views": 75,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/UD4i6opAeRk"
@@ -472,7 +480,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 39,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
@@ -480,7 +488,7 @@
   {
    "titulo": "Camboriú: a cidade onde o arroz manda #Shorts",
    "quando": "2026-12-23T07:59:46Z",
-   "views": 177,
+   "views": 178,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/3vq7lHxpML8"
@@ -536,7 +544,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 169,
+   "views": 170,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -584,7 +592,7 @@
   {
    "titulo": "Água quente saindo da terra? #Shorts",
    "quando": "2026-12-20T15:14:34Z",
-   "views": 80,
+   "views": 82,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/VsYuWIkiGQE"
@@ -592,7 +600,7 @@
   {
    "titulo": "Concórdia: a cidade das 400 tecnologias pro campo #Shorts",
    "quando": "2026-12-20T14:27:24Z",
-   "views": 124,
+   "views": 125,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/gPgjCi11_Kw"
@@ -648,7 +656,7 @@
   {
    "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #Shorts",
    "quando": "2026-12-20T04:20:59Z",
-   "views": 123,
+   "views": 124,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/sPSyKzlqHNc"
@@ -672,7 +680,7 @@
   {
    "titulo": "Ilhota: a cidade que nasceu numa ilha que sumiu #Shorts",
    "quando": "2026-12-19T13:05:57Z",
-   "views": 126,
+   "views": 127,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/xSW1s4-OV0Q"
@@ -704,21 +712,20 @@
   {
    "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
    "quando": "2026-12-19T02:52:20Z",
-   "views": 667,
+   "views": 668,
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/Q2OSFP2MuGI"
-  },
-  {
-   "titulo": "Criciúma: a única mina de carvão visitável da América Latina #Shorts",
-   "quando": "2026-12-19T01:46:42Z",
-   "views": 515,
-   "curtidas": 15,
-   "comentarios": 6,
-   "link": "https://youtu.be/XJR1KPO3F28"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Capão Alto: o centro de eventos de R$ 3 milhões #catarinensenomapa #santacatarina #capaoalto",
+   "quando": "2026-12-25T12:38:59+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1722543919543742/"
+  },
   {
    "titulo": "Atalanta SC: a Capital Ecológica de Santa Catarina #catarinensenomapa #santacatarina #atalanta",
    "quando": "2026-12-25T06:34:11+0000",
@@ -991,13 +998,6 @@
    "views": 9,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/1342085611392209/"
-  },
-  {
-   "titulo": "Criciúma: a única mina de carvão visitável da América Latina #CatarinenseNoMapa #Criciúma",
-   "quando": "2026-12-19T01:49:30+0000",
-   "views": 13,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1155821290559673/"
   }
  ],
  "pagina": {
@@ -1007,7 +1007,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13604,
-  "media_count": 250
+  "followers_count": 13613,
+  "media_count": 251
  }
 }

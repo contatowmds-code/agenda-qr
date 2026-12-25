@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-25T10:46:14+00:00",
+ "conferido": "2026-12-25T13:16:34+00:00",
  "reels": [
+  {
+   "id": "18143489857733036",
+   "quando": "2026-12-25T13:05:54+0000",
+   "legenda": "Caapiranga, AM: a cidade do Festival do Cará #brasilnomapa #amazonas #caapiranga",
+   "link": "https://www.instagram.com/reel/DhX1-Pls7Lp/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18121166678118460",
    "quando": "2026-12-25T09:21:56+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhXcXqWgNna/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18007155045042230",
@@ -362,18 +371,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18001259976021131",
-   "quando": "2026-12-19T02:14:04+0000",
-   "legenda": "Gramado parece um vilarejo da Europa, mas fica no Brasil #BrasilNoMapa #Gramado #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DhHOo-sNsm9/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Caapiranga, AM: a cidade do Festival do Cará #Shorts",
+   "quando": "2026-12-25T13:04:15Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gPBsokHRMrg"
+  },
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
@@ -417,7 +425,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -473,7 +481,7 @@
   {
    "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #Shorts",
    "quando": "2026-12-23T09:42:57Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Pa_MbsSXlOo"
@@ -505,7 +513,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
    "quando": "2026-12-22T19:19:11Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/98Cw9_1uKsk"
@@ -685,35 +693,27 @@
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/LGuVoE0N_MA"
-  },
-  {
-   "titulo": "Gramado parece um vilarejo da Europa, mas fica no Brasil #Shorts",
-   "quando": "2026-12-19T02:11:55Z",
-   "views": 2,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/9_KA-3bkHpI"
   }
  ],
  "facebook": [
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #brasilnomapa #acre #riobranco",
    "quando": "2026-12-25T09:43:14+0000",
-   "views": 108,
+   "views": 197,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1031841139976944/"
   },
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "quando": "2026-12-25T07:41:21+0000",
-   "views": 203,
+   "views": 204,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1180674141380423/"
   },
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 220,
+   "views": 221,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
@@ -727,14 +727,14 @@
   {
    "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
    "quando": "2026-12-24T22:27:56+0000",
-   "views": 24,
+   "views": 25,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/2448902742513794/"
   },
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #brasilnomapa #santacatarina #catanduvas",
    "quando": "2026-12-24T21:16:14+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1682773929981553/"
   },
@@ -979,12 +979,12 @@
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 24,
-  "fan_count": 24
+  "followers_count": 25,
+  "fan_count": 25
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 106,
-  "media_count": 146
+  "followers_count": 107,
+  "media_count": 147
  }
 }

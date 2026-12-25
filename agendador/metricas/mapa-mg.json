@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-25T10:46:14+00:00",
+ "conferido": "2026-12-25T13:16:34+00:00",
  "reels": [
+  {
+   "id": "17919248745568622",
+   "quando": "2026-12-25T11:32:51+0000",
+   "legenda": "Buenópolis nasceu de um trilho de trem #mineironomapa #minasgerais #buenopolis",
+   "link": "https://www.instagram.com/reel/DhXrVLdsmlE/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Olha nova serrana-mg"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18086566634358513",
    "quando": "2026-12-25T08:49:10+0000",
@@ -8,8 +23,7 @@
    "link": "https://www.instagram.com/reel/DhXYlNyxbkt/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18190141963421858",
@@ -281,7 +295,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 443,
+   "curtidas": 445,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -454,30 +468,29 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18139052197740298",
-   "quando": "2026-12-19T19:41:48+0000",
-   "legenda": "Cataguases: a cidade mineira da arquitetura moderna #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhJGiYph5Fq/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
+   "quando": "2026-12-25T11:30:25Z",
+   "views": 43,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/zNE-jB9qp8c"
+  },
+  {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 41,
+   "views": 99,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
   },
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #Shorts",
-   "quando": "2026-12-25T06:37:53Z",
-   "views": 0,
+   "quando": "2026-12-25T06:38:29Z",
+   "views": 39,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qv1kYr3_GYE"
@@ -485,15 +498,15 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 44,
-   "curtidas": 1,
+   "views": 47,
+   "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
   },
   {
    "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
    "quando": "2026-12-25T02:00:35Z",
-   "views": 48,
+   "views": 49,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bTnKeGxEhR8"
@@ -501,7 +514,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 76,
+   "views": 80,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
@@ -509,7 +522,7 @@
   {
    "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
    "quando": "2026-12-24T19:50:19Z",
-   "views": 145,
+   "views": 149,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
@@ -517,15 +530,15 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 317,
+   "views": 320,
    "curtidas": 7,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
   },
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 351,
+   "views": 354,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -541,7 +554,7 @@
   {
    "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
    "quando": "2026-12-23T16:47:33Z",
-   "views": 247,
+   "views": 249,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/ir9W7-Jrtd0"
@@ -549,7 +562,7 @@
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 132,
+   "views": 134,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
@@ -597,7 +610,7 @@
   {
    "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
    "quando": "2026-12-22T23:15:35Z",
-   "views": 142,
+   "views": 143,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/B7WwYQg18do"
@@ -777,21 +790,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eFWjeQA6SbQ"
-  },
-  {
-   "titulo": "Cataguases: a cidade mineira da arquitetura moderna #Shorts",
-   "quando": "2026-12-19T19:39:26Z",
-   "views": 14,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/hdQYsYL6OyU"
   }
  ],
  "facebook": [
   {
+   "titulo": "Buenópolis nasceu de um trilho de trem #mineironomapa #minasgerais #buenopolis",
+   "quando": "2026-12-25T11:32:57+0000",
+   "views": 1,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1723357682907514/"
+  },
+  {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #mineironomapa #minasgerais #conselheiropena",
    "quando": "2026-12-25T08:49:16+0000",
-   "views": 36,
+   "views": 129,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1031304182832612/"
   },
@@ -945,7 +957,7 @@
   {
    "titulo": "Cedro do Abaeté: a cidade com nome de árvore #mineironomapa #minasgerais #cedrodoabaete",
    "quando": "2026-12-20T21:52:00+0000",
-   "views": 10,
+   "views": 11,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1146248061648626/"
   },
@@ -1060,13 +1072,6 @@
    "views": 166,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1693986865466026/"
-  },
-  {
-   "titulo": "Cataguases: a cidade mineira da arquitetura moderna #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-19T19:41:55+0000",
-   "views": 2,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/1611379227427843/"
   }
  ],
  "pagina": {
@@ -1076,7 +1081,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3431,
-  "media_count": 175
+  "followers_count": 3435,
+  "media_count": 176
  }
 }
