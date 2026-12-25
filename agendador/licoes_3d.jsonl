@@ -39,3 +39,4 @@
 {"quando": "25/12 09:31", "sigla": "SC", "cidade": "Capão Alto", "licao": "Objeto de veículo não combina com cavalgada; use pasto/estrada sem objeto.", "motor": "passo extra sem acao é inserido automaticamente"}
 {"quando": "25/12 09:50", "sigla": "PR", "cidade": "Iracema do Oeste", "licao": "Cidade pequena sem marco: o cartão livre com partes simbólicas (colmeias) funciona; objeto soja em carrinho lembra banana.", "motor": "objeto soja renderiza como carrinho amarelo parecido com banana"}
 {"quando": "25/12 11:15", "sigla": "PR", "cidade": "Francisco Beltrão", "licao": "Passo colher soja mostra operários bem; silo em close ocupa a tela, prefira camera longe.", "motor": ""}
+{"quando": "25/12 11:15", "sigla": "RS", "cidade": "São Pedro do Sul", "licao": "Praça põe relógio sozinha; para troncos/fósseis use parque ou largo. Ribeirinha pode gerar manchas na água.", "motor": ""}
