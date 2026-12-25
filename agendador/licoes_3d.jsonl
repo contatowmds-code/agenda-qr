@@ -16,3 +16,4 @@
 {"quando": "24/12 19:31", "sigla": "SC", "cidade": "Rio do Oeste", "licao": "Sem site de turismo acessível, planejar lugar pronto e usar camera longe em objeto grande.", "motor": "aviso 'passo sem acao' aparece mesmo com acao definida"}
 {"quando": "24/12 19:55", "sigla": "RS", "cidade": "Farroupilha", "licao": "Em fama de uva, terraco mostra mesa em vez de parreiral; preferir sitio ou lavoura cultura uva.", "motor": "terraco com objeto uva sai como mesa xadrez"}
 {"quando": "24/12 21:46", "sigla": "PR", "cidade": "General Carneiro", "licao": "Objeto pinhao sai como carreta de frutas vermelhas; use araucaria_glb.", "motor": "objeto pinhao renderiza frutas vermelhas em carreta"}
+{"quando": "24/12 21:51", "sigla": "SC", "cidade": "Abdon Batista", "licao": "Blocos de história com palavra 'colheita' ganham colheitadeira automática; evitar a palavra em cenas de época.", "motor": "cena automática de lavoura troca burro por colheitadeira em fala histórica"}
