@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-25T16:17:28+00:00",
+ "conferido": "2026-12-25T18:49:28+00:00",
  "reels": [
+  {
+   "id": "17947603158403216",
+   "quando": "2026-12-25T18:39:45+0000",
+   "legenda": "Água Doce do Norte: café ralo virou nome da cidade #brasilnomapa #es #aguadocedonorte",
+   "link": "https://www.instagram.com/reel/DhYcNhBIIxx/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17973097971233931",
+   "quando": "2026-12-25T17:09:21+0000",
+   "legenda": "Feira de Santana tem o prédio de 1915 do Mercado de Arte Popular #brasilnomapa #bahia #feiradesantana",
+   "link": "https://www.instagram.com/reel/DhYR0TWh_ch/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0
+  },
   {
    "id": "18228105247361154",
    "quando": "2026-12-25T15:55:30+0000",
    "legenda": "Cutias, o Amapá do Festival do Pirarucu #brasilnomapa #amapa #cutias",
    "link": "https://www.instagram.com/reel/DhYJXtVhgVF/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18143489857733036",
@@ -67,7 +85,7 @@
    "legenda": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
    "link": "https://www.instagram.com/reel/DhWO-lmTTjc/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -353,31 +371,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18105179786444258",
-   "quando": "2026-12-19T06:43:01+0000",
-   "legenda": "Paraty: a cidade onde o mar entra nas ruas de pedra #BrasilNoMapa #Turismo #Paraty",
-   "link": "https://www.instagram.com/reel/DhHtaIruIym/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18153495256486140",
-   "quando": "2026-12-19T05:23:42+0000",
-   "legenda": "Foz do Iguaçu: onde 3 países se olham de frente #BrasilNoMapa #Turismo #Brasil",
-   "link": "https://www.instagram.com/reel/DhHkVZMBP1-/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Água Doce do Norte: café ralo virou nome da cidade #Shorts",
+   "quando": "2026-12-25T18:38:28Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/72cpiIzQR8s"
+  },
+  {
+   "titulo": "Feira de Santana tem o prédio de 1915 do Mercado de Arte Popular #Shorts",
+   "quando": "2026-12-25T17:07:32Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NN0aUUlpQRI"
+  },
+  {
    "titulo": "Cutias, o Amapá do Festival do Pirarucu #Shorts",
    "quando": "2026-12-25T15:53:07Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ojRPVEZfCAI"
@@ -393,7 +409,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VuWSdVOSvnU"
@@ -409,7 +425,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
    "quando": "2026-12-25T05:00:01Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gdxtpeWh_Qo"
@@ -441,7 +457,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #Shorts",
    "quando": "2026-12-24T16:07:44Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jQv8-0mPe6A"
@@ -617,7 +633,7 @@
   {
    "titulo": "Mateiros: a cidade das águas onde é impossível afundar #Shorts",
    "quando": "2026-12-20T05:46:10Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jICW5JKOpnY"
@@ -677,25 +693,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dVDtMtnnvUU"
-  },
-  {
-   "titulo": "Paraty: a cidade onde o mar entra nas ruas de pedra #Shorts",
-   "quando": "2026-12-19T06:41:55Z",
-   "views": 12,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/ppiAfu3vJiY"
-  },
-  {
-   "titulo": "Foz do Iguaçu: onde 3 países se olham de frente #Shorts",
-   "quando": "2026-12-19T05:22:42Z",
-   "views": 7,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/OgmJqJOjzrg"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Feira de Santana tem o prédio de 1915 do Mercado de Arte Popular #brasilnomapa #bahia #feiradesantana",
+   "quando": "2026-12-25T17:26:14+0000",
+   "views": 0,
+   "segundos": 121,
+   "link": "https://www.facebook.com/reel/1770157821330262/"
+  },
+  {
+   "titulo": "Cutias, o Amapá do Festival do Pirarucu #brasilnomapa #amapa #cutias",
+   "quando": "2026-12-25T16:18:35+0000",
+   "views": 0,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1745317847193917/"
+  },
   {
    "titulo": "Caapiranga, AM: a cidade do Festival do Cará #brasilnomapa #amazonas #caapiranga",
    "quando": "2026-12-25T13:28:27+0000",
@@ -720,7 +734,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 223,
+   "views": 225,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
@@ -961,20 +975,6 @@
    "views": 225,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2302523646987916/"
-  },
-  {
-   "titulo": "Foz do Iguaçu: onde 3 países se olham de frente #BrasilNoMapa #Turismo #Brasil",
-   "quando": "2026-12-19T05:46:31+0000",
-   "views": 1,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1653241729134789/"
-  },
-  {
-   "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
-   "quando": "2026-12-19T03:16:23+0000",
-   "views": 173,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1206041719046537/"
   }
  ],
  "pagina": {
@@ -984,7 +984,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 107,
-  "media_count": 148
+  "followers_count": 108,
+  "media_count": 150
  }
 }

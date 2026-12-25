@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-25T16:17:28+00:00",
+ "conferido": "2026-12-25T18:49:28+00:00",
  "reels": [
+  {
+   "id": "18186171352444434",
+   "quando": "2026-12-25T16:37:55+0000",
+   "legenda": "Guareí: a Prainha do rio do lobo guará e a tangerina #paulistanomapa #guarei #saopaulo",
+   "link": "https://www.instagram.com/reel/DhYOQAMITKS/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18394131094239348",
    "quando": "2026-12-25T15:26:22+0000",
    "legenda": "Garça: o lago que vira Japão e o café premiado #paulistanomapa #sp #garca",
    "link": "https://www.instagram.com/reel/DhYGEqxtyCZ/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Pereira Barreto"
    ],
@@ -31,7 +40,7 @@
    "legenda": "Bocaina: a Estância Turística da cana e das cachoeiras #paulistanomapa #saopaulo #bocaina",
    "link": "https://www.instagram.com/reel/DhXXEQHh9uw/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -83,7 +92,7 @@
    "legenda": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
    "link": "https://www.instagram.com/reel/DhWCdfoO-_k/",
    "tipo": "REELS",
-   "curtidas": 49,
+   "curtidas": 50,
    "comentarios": 2,
    "comentarios_top": [
     "Porque não falou de Iaras/SP"
@@ -162,7 +171,7 @@
    "legenda": "Tupã, SP: a terra do ovo com parque de águas quentes #paulistanomapa #saopaulo #tupa",
    "link": "https://www.instagram.com/reel/DhSwZobhjG7/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 1,
    "comentarios_top": [
     "Guareí"
@@ -262,7 +271,7 @@
    "legenda": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #paulistanomapa #saopaulo #timburi",
    "link": "https://www.instagram.com/reel/DhQxR5yTsdf/",
    "tipo": "REELS",
-   "curtidas": 10,
+   "curtidas": 12,
    "comentarios": 1,
    "comentarios_top": [
     "Fartura!"
@@ -339,7 +348,7 @@
    "legenda": "Peruíbe: estância balneária ao lado da mata atlântica #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhLWVE6w6tB/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -357,7 +366,7 @@
    "legenda": "Americana: fundada por americanos que fugiram da guerra #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhK9elTA9Ql/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 20,
    "comentarios": 0
   },
   {
@@ -366,7 +375,7 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 469,
+   "curtidas": 472,
    "comentarios": 39,
    "comentarios_top": [
     "\"Boféte\", \"ItaTinga\" 😂🤣😂🤣😂",
@@ -423,7 +432,7 @@
    "legenda": "Olímpia: procuravam petróleo e acharam água quente #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhKK0v9MKVp/",
    "tipo": "REELS",
-   "curtidas": 43,
+   "curtidas": 44,
    "comentarios": 0
   },
   {
@@ -443,27 +452,21 @@
    "tipo": "REELS",
    "curtidas": 10,
    "comentarios": 0
-  },
-  {
-   "id": "18122293711812529",
-   "quando": "2026-12-19T23:10:45+0000",
-   "legenda": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #PaulistaNoMapa #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhJedWPOdcN/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Infelizmente as fábricas estão fechando, difícil disputar com a China e preços da internet. Mas vamos dar a volta por cima!"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Guareí: a Prainha do rio do lobo guará e a tangerina #Shorts",
+   "quando": "2026-12-25T16:36:34Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/nK8kdUbJ0K4"
+  },
+  {
    "titulo": "Garça: o lago que vira Japão e o café premiado #Shorts",
    "quando": "2026-12-25T15:24:19Z",
-   "views": 0,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vEpNziFNzGk"
@@ -471,7 +474,7 @@
   {
    "titulo": "Lourdes, terra da quenga com só 1957 moradores #Shorts",
    "quando": "2026-12-25T10:39:52Z",
-   "views": 150,
+   "views": 190,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/lI3Sp79GkdQ"
@@ -479,8 +482,8 @@
   {
    "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #Shorts",
    "quando": "2026-12-25T08:32:39Z",
-   "views": 42,
-   "curtidas": 2,
+   "views": 67,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_9N9eV6ymtI"
   },
@@ -495,7 +498,7 @@
   {
    "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #Shorts",
    "quando": "2026-12-25T04:48:54Z",
-   "views": 54,
+   "views": 67,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Wb1WAbj0X5I"
@@ -503,15 +506,15 @@
   {
    "titulo": "O teatro de 1890 de São Simão #Shorts",
    "quando": "2026-12-25T02:34:37Z",
-   "views": 48,
-   "curtidas": 1,
+   "views": 59,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PWqzNnNOauw"
   },
   {
    "titulo": "Capital do Automóvel nasceu aqui! #Shorts",
    "quando": "2026-12-25T00:00:14Z",
-   "views": 210,
+   "views": 219,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/yzpkNazU3z4"
@@ -519,7 +522,7 @@
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #Shorts",
    "quando": "2026-12-24T20:15:06Z",
-   "views": 108,
+   "views": 112,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/-VB4YE4zYx0"
@@ -527,7 +530,7 @@
   {
    "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #Shorts",
    "quando": "2026-12-24T17:43:22Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/xkHXYTm0q0g"
@@ -535,7 +538,7 @@
   {
    "titulo": "Catanduva: sem mar, sem capital e 7 bi de PIB #Shorts",
    "quando": "2026-12-24T16:24:37Z",
-   "views": 150,
+   "views": 152,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/3eegBF2FPCs"
@@ -543,7 +546,7 @@
   {
    "titulo": "Pedra do Baú: a cidade de 1905 m que atrai quem escala #Shorts",
    "quando": "2026-12-23T21:10:18Z",
-   "views": 149,
+   "views": 151,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/u4kJGIoAGJo"
@@ -551,7 +554,7 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 443,
+   "views": 452,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
@@ -559,7 +562,7 @@
   {
    "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #Shorts",
    "quando": "2026-12-23T17:09:58Z",
-   "views": 68,
+   "views": 71,
    "curtidas": 1,
    "comentarios": 5,
    "link": "https://youtu.be/OZgsi0Bs1Ow"
@@ -567,7 +570,7 @@
   {
    "titulo": "Itaberá: a cidade da pedra brilhante #Shorts",
    "quando": "2026-12-23T17:06:16Z",
-   "views": 70,
+   "views": 72,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/0_dGBmdO95Q"
@@ -575,7 +578,7 @@
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
-   "views": 74,
+   "views": 79,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/MXwV9JBaO5c"
@@ -583,7 +586,7 @@
   {
    "titulo": "Turiúba: a Cidade Facho de Luz de SP #Shorts",
    "quando": "2026-12-23T10:32:41Z",
-   "views": 57,
+   "views": 60,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/7ANjeqXcAmA"
@@ -591,7 +594,7 @@
   {
    "titulo": "Duartina: a cidade do café arábica em SP #Shorts",
    "quando": "2026-12-23T08:44:28Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SelRBIWQ9g8"
@@ -599,7 +602,7 @@
   {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 108,
+   "views": 109,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
@@ -607,7 +610,7 @@
   {
    "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:12:29Z",
-   "views": 142,
+   "views": 145,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/3O_1O5qIGsU"
@@ -615,7 +618,7 @@
   {
    "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
    "quando": "2026-12-22T23:00:48Z",
-   "views": 98,
+   "views": 100,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/izZCjanHPKY"
@@ -623,7 +626,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 404,
+   "views": 406,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
@@ -631,7 +634,7 @@
   {
    "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #Shorts",
    "quando": "2026-12-22T19:08:08Z",
-   "views": 49,
+   "views": 51,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/MO_5Almv2qQ"
@@ -663,7 +666,7 @@
   {
    "titulo": "Santa Rosa de Viterbo: a cidade que mudou de nome e lutou pelo antigo #Shorts",
    "quando": "2026-12-20T22:19:14Z",
-   "views": 57,
+   "views": 58,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/uchHvsPrerQ"
@@ -687,7 +690,7 @@
   {
    "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #Shorts",
    "quando": "2026-12-20T20:07:42Z",
-   "views": 43,
+   "views": 45,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3jj3jZo6ql8"
@@ -711,7 +714,7 @@
   {
    "titulo": "Já imaginou uma cidade chamada vento bom? Botucatu! #Shorts",
    "quando": "2026-12-20T20:07:11Z",
-   "views": 301,
+   "views": 305,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/8Uklf85v6d4"
@@ -735,15 +738,15 @@
   {
    "titulo": "Iguape: a maior cidade de São Paulo em território #Shorts",
    "quando": "2026-12-20T08:43:30Z",
-   "views": 494,
-   "curtidas": 18,
+   "views": 496,
+   "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/RQOHWDbZpt8"
   },
   {
    "titulo": "Limeira: capital nacional da joia folheada e da laranja #Shorts",
    "quando": "2026-12-20T07:14:40Z",
-   "views": 129,
+   "views": 130,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/4eUKcPn0G3k"
@@ -759,7 +762,7 @@
   {
    "titulo": "Carapicuíba: 11 mil pessoas por km² e uma aldeia de 1580 #Shorts",
    "quando": "2026-12-20T04:09:28Z",
-   "views": 404,
+   "views": 405,
    "curtidas": 14,
    "comentarios": 0,
    "link": "https://youtu.be/GPY6qnuN2Jk"
@@ -767,39 +770,38 @@
   {
    "titulo": "Marília: fósseis de titanossauros de 65 milhões de anos #Shorts",
    "quando": "2026-12-20T02:30:49Z",
-   "views": 108,
+   "views": 111,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/z3LO2RKZils"
-  },
-  {
-   "titulo": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #Shorts",
-   "quando": "2026-12-19T23:09:06Z",
-   "views": 56,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/Z6YWw_XDwOE"
   }
  ],
  "facebook": [
   {
+   "titulo": "Guareí: a Prainha do rio do lobo guará e a tangerina #paulistanomapa #guarei #saopaulo",
+   "quando": "2026-12-25T16:59:30+0000",
+   "views": 17,
+   "segundos": 98,
+   "link": "https://www.facebook.com/reel/2388841768540196/"
+  },
+  {
    "titulo": "Garça: o lago que vira Japão e o café premiado #paulistanomapa #sp #garca",
    "quando": "2026-12-25T15:47:46+0000",
-   "views": 24,
+   "views": 193,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1173709251951505/"
   },
   {
    "titulo": "Lourdes, terra da quenga com só 1957 moradores #paulistanomapa #saopaulo #lourdes",
    "quando": "2026-12-25T11:02:42+0000",
-   "views": 148,
+   "views": 203,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/989303707597042/"
   },
   {
    "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #paulistanomapa #saopaulo #bocaina",
    "quando": "2026-12-25T08:56:09+0000",
-   "views": 282,
+   "views": 294,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1760171889066951/"
   },
@@ -820,7 +822,7 @@
   {
    "titulo": "O teatro de 1890 de São Simão #paulistanomapa #saopaulo #saosimao",
    "quando": "2026-12-25T03:00:17+0000",
-   "views": 225,
+   "views": 226,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1159172806882190/"
   },
@@ -834,7 +836,7 @@
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
    "quando": "2026-12-24T20:38:47+0000",
-   "views": 219,
+   "views": 221,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1184111287504247/"
   },
@@ -1054,13 +1056,6 @@
    "views": 2,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2368701307196208/"
-  },
-  {
-   "titulo": "Laranjal Paulista: a cidade de 26 mil pessoas que faz 20 milhões de bonecas #PaulistaNoMapa #SãoPaulo",
-   "quando": "2026-12-19T23:28:52+0000",
-   "views": 4,
-   "segundos": 92,
-   "link": "https://www.facebook.com/reel/2273718106822609/"
   }
  ],
  "pagina": {
@@ -1070,7 +1065,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 458,
-  "media_count": 176
+  "followers_count": 459,
+  "media_count": 177
  }
 }

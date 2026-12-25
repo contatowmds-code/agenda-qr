@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-25T16:17:28+00:00",
+ "conferido": "2026-12-25T18:49:28+00:00",
  "reels": [
+  {
+   "id": "18130594876928235",
+   "quando": "2026-12-25T18:26:19+0000",
+   "legenda": "Acrelândia: a Terra do Café, 60% do café do Acre #nortenomapa #acre #acrelandia",
+   "link": "https://www.instagram.com/reel/DhYaonRvu-G/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18049741382644725",
+   "quando": "2026-12-25T17:15:09+0000",
+   "legenda": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #nortenomapa #para #santaremnovo",
+   "link": "https://www.instagram.com/reel/DhYShliBqaY/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "17872003209678437",
    "quando": "2026-12-25T10:59:00+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhXnc3bsD-Z/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18076328351607067",
@@ -379,27 +397,25 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18031195016939816",
-   "quando": "2026-12-20T02:24:38+0000",
-   "legenda": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #NorteNoMapa #Turismo #Amazonas",
-   "link": "https://www.instagram.com/reel/DhJ0pd9i18e/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18111935698979868",
-   "quando": "2026-12-19T22:59:55+0000",
-   "legenda": "Guaraí (TO): a melancia que viaja até a Argentina #NorteNoMapa #Tocantins #Guaraí",
-   "link": "https://www.instagram.com/reel/DhJdLegsBbk/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Acrelândia: a Terra do Café, 60% do café do Acre #Shorts",
+   "quando": "2026-12-25T18:24:39Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/kRCw-mg8Xtw"
+  },
+  {
+   "titulo": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #Shorts",
+   "quando": "2026-12-25T17:13:04Z",
+   "views": 41,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/DClPzf9T1Mg"
+  },
   {
    "titulo": "Pedra Branca do Amapari: a cidade do manganês e do ouro #Shorts",
    "quando": "2026-12-25T10:56:18Z",
@@ -411,23 +427,23 @@
   {
    "titulo": "Parintins, a Ilha da Magia: o festival que para o Amazonas #Shorts",
    "quando": "2026-12-25T09:10:58Z",
-   "views": 360,
-   "curtidas": 15,
+   "views": 417,
+   "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/OfvYkYPEInA"
   },
   {
    "titulo": "Ariquemes: do cacau de 1794 à Expoari #Shorts",
    "quando": "2026-12-25T07:23:28Z",
-   "views": 238,
-   "curtidas": 8,
+   "views": 324,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/uE2ZFEXgLi8"
   },
   {
    "titulo": "Óbidos no Pará: mercado de 1926 de frente pro Amazonas #Shorts",
    "quando": "2026-12-25T05:09:25Z",
-   "views": 17,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1R8EX74Ilw"
@@ -459,8 +475,8 @@
   {
    "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
    "quando": "2026-12-24T19:55:07Z",
-   "views": 97,
-   "curtidas": 3,
+   "views": 122,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/9OLBWe2Kmfc"
   },
@@ -499,7 +515,7 @@
   {
    "titulo": "Ipueiras TO: a praia de rio com ilha no Tocantins #Shorts",
    "quando": "2026-12-23T19:09:09Z",
-   "views": 415,
+   "views": 430,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/uu1nTS05M3w"
@@ -539,7 +555,7 @@
   {
    "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #Shorts",
    "quando": "2026-12-23T04:01:49Z",
-   "views": 304,
+   "views": 311,
    "curtidas": 13,
    "comentarios": 3,
    "link": "https://youtu.be/PQpPQfZaPU0"
@@ -555,7 +571,7 @@
   {
    "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #Shorts",
    "quando": "2026-12-22T23:25:42Z",
-   "views": 110,
+   "views": 115,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d-k-_pbcbqs"
@@ -651,7 +667,7 @@
   {
    "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #Shorts",
    "quando": "2026-12-20T13:03:58Z",
-   "views": 18,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KmiNXiiNHTw"
@@ -659,7 +675,7 @@
   {
    "titulo": "São João da Ponta (PA): a reserva do mangue #Shorts",
    "quando": "2026-12-20T11:14:34Z",
-   "views": 21,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4uYe28pI84A"
@@ -703,29 +719,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/pzGE55xF92c"
-  },
-  {
-   "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #Shorts",
-   "quando": "2026-12-20T02:21:54Z",
-   "views": 16,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/j4C1Qb6PRi4"
-  },
-  {
-   "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #Shorts",
-   "quando": "2026-12-19T22:57:12Z",
-   "views": 31,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/vIE9pIbvXDc"
   }
  ],
  "facebook": [
   {
+   "titulo": "Acrelândia: a Terra do Café, 60% do café do Acre #nortenomapa #acre #acrelandia",
+   "quando": "2026-12-25T18:26:25+0000",
+   "views": 7,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1593733235853740/"
+  },
+  {
+   "titulo": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #nortenomapa #para #santaremnovo",
+   "quando": "2026-12-25T17:15:14+0000",
+   "views": 12,
+   "segundos": 98,
+   "link": "https://www.facebook.com/reel/1575177551330646/"
+  },
+  {
    "titulo": "Pedra Branca do Amapari: a cidade do manganês e do ouro #nortenomapa #amapa #pedrabrancadoamapari",
    "quando": "2026-12-25T10:59:06+0000",
-   "views": 186,
+   "views": 203,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1892139478779182/"
   },
@@ -753,7 +767,7 @@
   {
    "titulo": "Sapucaia, a 4ª menor cidade do Pará que colhe milho de R$13 milhões #nortenomapa #para #sapucaia",
    "quando": "2026-12-25T03:32:41+0000",
-   "views": 264,
+   "views": 265,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/2238368456765075/"
   },
@@ -781,14 +795,14 @@
   {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
    "quando": "2026-12-24T17:29:20+0000",
-   "views": 211,
+   "views": 215,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1962331535174933/"
   },
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #nortenomapa #amapa #oiapoque",
    "quando": "2026-12-24T16:36:59+0000",
-   "views": 265,
+   "views": 266,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/2266247540903390/"
   },
@@ -830,7 +844,7 @@
   {
    "titulo": "Castanheiras RO: 3 mil moradores e mais de 111 mil cabeças de gado #nortenomapa #rondonia #castanheiras",
    "quando": "2026-12-23T10:56:21+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/4188710908100173/"
   },
@@ -987,20 +1001,6 @@
    "views": 0,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1562951858993311/"
-  },
-  {
-   "titulo": "Presidente Figueiredo: mais de 100 cachoeiras a 107 km de Manaus #NorteNoMapa #Turismo #Amazonas",
-   "quando": "2026-12-20T02:24:44+0000",
-   "views": 245,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1854194269034700/"
-  },
-  {
-   "titulo": "Guaraí (TO): a melancia que viaja até a Argentina #NorteNoMapa #Tocantins #Guaraí",
-   "quando": "2026-12-19T22:59:47+0000",
-   "views": 232,
-   "segundos": 112,
-   "link": "https://www.facebook.com/reel/1162194936693730/"
   }
  ],
  "pagina": {
@@ -1011,6 +1011,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 87,
-  "media_count": 165
+  "media_count": 167
  }
 }
