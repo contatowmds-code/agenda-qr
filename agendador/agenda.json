@@ -843,7 +843,10 @@
   "drive_id": "1seuIxWW8CowFqdu3yEzrEcJSOQ3c-_Xz",
   "tamanho": 143059361,
   "ia": true,
-  "sha256": "27f9c37e80e42d1facbca6c5e77db8854daddac5ccd4de35c7695060d0d653cd"
+  "sha256": "27f9c37e80e42d1facbca6c5e77db8854daddac5ccd4de35c7695060d0d653cd",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3506805.mp4",
+  "gh_asset": 939492353,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4122602 Rondon no Paraná: a terra da cana, do morang",
