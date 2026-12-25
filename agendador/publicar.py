@@ -312,7 +312,7 @@ def ja_postado(plat, it):
             d = meta(it)
             r = requests.get(f"{GRAPH}/{d['fb_page_id']}/video_reels", params={"fields": "description", "limit": 50, "access_token": d["fb_token"]}, timeout=60).json()
             for m in r.get("data", []):
-                if (m.get("description") or "").strip() == alvo: return m["id"]
+                if (m.get("description") or "").strip().split("\n\n")[0].strip() == alvo.split("\n\n")[0].strip(): return m["id"]
         elif plat == "tiktok" and mapa.eh(conta_id(it)):
             # O TikTok não deixa listar os posts: a conferência é no nosso registro (24/12/2026: Abdon Batista SC e Luciara MT saíram 2 vezes só no TikTok)
             for arq_ in (AGENDA, PUBLICADOS):
@@ -336,7 +336,7 @@ def duplicatas(ag):
             r = requests.get(f"{GRAPH}/{d['ig_user_id']}/media", params={"fields": "caption,permalink,timestamp", "limit": 60, "access_token": tok}, timeout=60).json()
             for m in r.get("data", []): grupos.setdefault(("instagram", (m.get("caption") or "").strip()), []).append((m.get("timestamp", ""), m.get("permalink", m["id"]), m["id"]))
             r = requests.get(f"{GRAPH}/{d['fb_page_id']}/video_reels", params={"fields": "description,permalink_url,created_time", "limit": 60, "access_token": d["fb_token"]}, timeout=60).json()
-            for m in r.get("data", []): grupos.setdefault(("facebook", (m.get("description") or "").strip()), []).append((m.get("created_time", ""), "https://www.facebook.com" + m["permalink_url"] if m.get("permalink_url") else m["id"], m["id"]))
+            for m in r.get("data", []): grupos.setdefault(("facebook", (m.get("description") or "").strip().split("\n\n")[0].strip()), []).append((m.get("created_time", ""), "https://www.facebook.com" + m["permalink_url"] if m.get("permalink_url") else m["id"], m["id"]))
             achou = False
             for (plat, leg), L in grupos.items():
                 if leg and len(L) > 1:

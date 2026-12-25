@@ -278,6 +278,12 @@ def instagram(it, d, arq):
     return p["id"]
 
 
+def texto_fb(it):
+    """GRUPOS (dono, 25/12/2026: quer o vídeo nos grupos sem usar o PC). A Meta não deixa robô postar em grupo; então o post da Página pede para quem assiste levar o vídeo para o grupo da cidade. A 1ª linha continua sendo a legenda (é por ela que a duplicata é conferida)."""
+    import hashlib
+    leg = str(it.get("legenda") or "").strip(); F = ["Participa de algum grupo da tua cidade? Compartilha esse vídeo lá!", "Manda esse vídeo no grupo da família e no grupo da tua cidade!",
+        "Conhece alguém de lá? Compartilha no grupo da cidade e marca essa pessoa!", "Leva esse vídeo para o grupo da tua cidade e conta aqui de onde tu é!"]
+    return leg + "\n\n" + F[int(hashlib.md5(leg.encode()).hexdigest(), 16) % len(F)]
 def facebook(it, d, arq, direto=False):
     """Reel da Página do Facebook enviando o ARQUIVO."""
     pid, tok = d["fb_page_id"], d["fb_token"]
@@ -314,7 +320,7 @@ def facebook(it, d, arq, direto=False):
     if _du > 90:
         # VÍDEO DE 90 s A 2 min 40 s (dono, 10/12/2026): a API de Reels do Facebook só aceita 3 a 90 s (conferido na documentação da Meta em 10/12/2026). Acima disso o
         # robô manda como VÍDEO da Página (/videos, buscando o MP4 pelo link do cofre), que o Facebook trata como Reel (vídeos viraram Reels, sem limite de tamanho).
-        j = requests.post(f"{GRAPH}/{pid}/videos", data={"file_url": url_video(it), "description": it["legenda"], "published": "true", "access_token": tok}, timeout=600).json()
+        j = requests.post(f"{GRAPH}/{pid}/videos", data={"file_url": url_video(it), "description": texto_fb(it), "published": "true", "access_token": tok}, timeout=600).json()
         if not j.get("id"): raise RuntimeError(f"facebook (vídeo acima de 90 s): {str(j)[:300]}")
         a = {"video_id": j["id"]}; print(f"  facebook: vídeo de {int(_du)} s (acima de 90 s) enviado como vídeo da Página, id {j['id']}")
     else:
@@ -325,7 +331,7 @@ def facebook(it, d, arq, direto=False):
             u = requests.post(a["upload_url"], headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(n)}, data=f, timeout=1800).json()
         if not u.get("success"): raise RuntimeError(f"enviar: {u}")
         f2 = requests.post(f"{GRAPH}/{pid}/video_reels", data={"upload_phase": "finish", "video_id": a["video_id"], "video_state": "PUBLISHED",
-                           "description": it["legenda"], "access_token": tok}, timeout=120).json()
+                           "description": texto_fb(it), "access_token": tok}, timeout=120).json()
         if not f2.get("success"): raise RuntimeError(f"publicar: {f2}")
     c = capa(arq)   # capa do Reel = PRIMEIRO QUADRO (se falhar, o vídeo já está publicado; só avisa)
     if c:
