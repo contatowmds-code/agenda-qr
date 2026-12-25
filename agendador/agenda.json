@@ -1526,6 +1526,9 @@
    "youtube": "xFfsWHVEgI0",
    "instagram": "18423765697088384",
    "facebook": "1484036170554802"
+  },
+  "erros": {
+   "tiktok": "token: {'error': 'invalid_request', 'error_description': 'The request parameters are malformed.', 'log_id': '20261225011837B00A8C308AECAA407739'}"
   }
  }
 ]
