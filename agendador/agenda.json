@@ -1082,5 +1082,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4128005.mp4",
   "gh_asset": 942934671,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3122470 Dom Bosco: a Cachoeira do Gado Bravo e a soj",
+  "arquivo": "videos/mapa-mg-3122470.mp4",
+  "legenda": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #mineironomapa #minasgerais #dombosco",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-25T18:50:11-03:00",
+  "drive_id": "103GBLzz2_sI_dabfOcImWtrOX7eODqUD",
+  "tamanho": 150285172,
+  "ia": true,
+  "sha256": "ae4325507a8cc256d72fecf028c171b8deb9bef3010a37e78a89614c1a010374"
  }
 ]
