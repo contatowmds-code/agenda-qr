@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-25T05:14:56+00:00",
+ "conferido": "2026-12-25T07:45:14+00:00",
  "reels": [
+  {
+   "id": "18007155045042230",
+   "quando": "2026-12-25T07:18:08+0000",
+   "legenda": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
+   "link": "https://www.instagram.com/reel/DhXOM8Eoac0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18082262168457763",
    "quando": "2026-12-25T05:02:01+0000",
    "legenda": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "link": "https://www.instagram.com/reel/DhW-oZXNsUA/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Eh moro em peixe"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18179246932393293",
@@ -35,7 +49,7 @@
    "legenda": "Catanduvas SC: a capital catarinense do chimarrão #brasilnomapa #santacatarina #catanduvas",
    "link": "https://www.instagram.com/reel/DhWG8z_BxPs/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -357,18 +371,17 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18224457880356138",
-   "quando": "2026-12-17T19:56:21+0000",
-   "legenda": "Como Fernando de Noronha nasceu do fundo do mar? #BrasilNoMapa #Noronha #Pernambuco",
-   "link": "https://www.instagram.com/reel/DhD-nZkCbUU/",
-   "tipo": "REELS",
-   "curtidas": 46,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #Shorts",
+   "quando": "2026-12-25T07:16:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/fsWnQ8wklmA"
+  },
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
    "quando": "2026-12-25T05:00:01Z",
@@ -396,7 +409,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -604,7 +617,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
    "quando": "2026-12-20T00:18:21Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Xd731vNzTRI"
@@ -680,28 +693,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mB5UN7mfB14"
-  },
-  {
-   "titulo": "Como Fernando de Noronha nasceu do fundo do mar? #Shorts",
-   "quando": "2026-12-17T19:58:40Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/TreN-X2EZs0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
+   "quando": "2026-12-25T07:41:21+0000",
+   "views": 0,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1180674141380423/"
+  },
+  {
+   "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
+   "quando": "2026-12-25T05:16:26+0000",
+   "views": 61,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1177300965169463/"
+  },
+  {
    "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #brasilnomapa #saopaulo #guarulhos",
    "quando": "2026-12-25T02:40:58+0000",
-   "views": 79,
+   "views": 121,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1113131857852473/"
   },
   {
    "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
    "quando": "2026-12-24T22:27:56+0000",
-   "views": 23,
+   "views": 24,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/2448902742513794/"
   },
@@ -715,7 +734,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 188,
+   "views": 189,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
@@ -956,30 +975,16 @@
    "views": 212,
    "segundos": 91,
    "link": "https://www.facebook.com/reel/2352293325337934/"
-  },
-  {
-   "titulo": "Como Fernando de Noronha nasceu do fundo do mar? #BrasilNoMapa #Noronha #Pernambuco",
-   "quando": "2026-12-17T20:19:57+0000",
-   "views": 237,
-   "segundos": 72,
-   "link": "https://www.facebook.com/reel/1428474932433716/"
-  },
-  {
-   "titulo": "Como a Ponte Rio-Niterói foi construída? #BrasilNoMapa #RioDeJaneiro #Niterói",
-   "quando": "2026-12-17T19:51:13+0000",
-   "views": 252,
-   "segundos": 70,
-   "link": "https://www.facebook.com/reel/4581157298769672/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 22,
-  "fan_count": 22
+  "followers_count": 23,
+  "fan_count": 23
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 144
+  "media_count": 145
  }
 }

@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-25T05:14:56+00:00",
+ "conferido": "2026-12-25T07:45:14+00:00",
  "reels": [
+  {
+   "id": "18421015858088110",
+   "quando": "2026-12-25T07:24:41+0000",
+   "legenda": "Ariquemes: do cacau de 1794 à Expoari #nortenomapa #rondonia #ariquemes",
+   "link": "https://www.instagram.com/reel/DhXO802RDA-/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18097716626501906",
    "quando": "2026-12-25T05:10:28+0000",
    "legenda": "Óbidos no Pará: mercado de 1926 de frente pro Amazonas #nortenomapa #norte #obidos",
    "link": "https://www.instagram.com/reel/DhW_lwQhISI/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 9,
+   "comentarios": 0
   },
   {
    "id": "17971267256982511",
@@ -17,7 +26,7 @@
    "legenda": "Sapucaia, a 4ª menor cidade do Pará que colhe milho de R$13 milhões #nortenomapa #para #sapucaia",
    "link": "https://www.instagram.com/reel/DhW0We0SvOB/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -383,38 +392,37 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "17982481656144936",
-   "quando": "2026-12-19T09:32:03+0000",
-   "legenda": "Tefé: já foi o maior município do mundo #NorteNoMapa #Amazonas #Turismo",
-   "link": "https://www.instagram.com/reel/DhIAw26B4_2/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Óbidos no Pará: mercado de 1926 de frente pro Amazonas #Shorts",
-   "quando": "2026-12-25T05:09:25Z",
+   "titulo": "Ariquemes: do cacau de 1794 à Expoari #Shorts",
+   "quando": "2026-12-25T07:23:28Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/uE2ZFEXgLi8"
+  },
+  {
+   "titulo": "Óbidos no Pará: mercado de 1926 de frente pro Amazonas #Shorts",
+   "quando": "2026-12-25T05:09:25Z",
+   "views": 10,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1R8EX74Ilw"
   },
   {
    "titulo": "Sapucaia, a 4ª menor cidade do Pará que colhe milho de R$13 milhões #Shorts",
    "quando": "2026-12-25T03:30:10Z",
-   "views": 22,
-   "curtidas": 0,
+   "views": 40,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/flVT7O73Pe4"
   },
   {
    "titulo": "Caroebe: a capital da banana de Roraima #Shorts",
    "quando": "2026-12-25T01:52:09Z",
-   "views": 12,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/94oKTPKFmwA"
@@ -422,7 +430,7 @@
   {
    "titulo": "Manacapuru, a Princesinha do Solimões e sua ciranda #Shorts",
    "quando": "2026-12-24T21:32:32Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8CZqUtwx0C4"
@@ -430,7 +438,7 @@
   {
    "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
    "quando": "2026-12-24T19:55:07Z",
-   "views": 69,
+   "views": 88,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/9OLBWe2Kmfc"
@@ -438,7 +446,7 @@
   {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #Shorts",
    "quando": "2026-12-24T17:27:34Z",
-   "views": 231,
+   "views": 250,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/3ZKvh-v_Y5M"
@@ -462,7 +470,7 @@
   {
    "titulo": "Parauapebas: a maior mina de ferro do mundo #Shorts",
    "quando": "2026-12-23T19:27:30Z",
-   "views": 30,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RctdBFGqtEU"
@@ -470,7 +478,7 @@
   {
    "titulo": "Ipueiras TO: a praia de rio com ilha no Tocantins #Shorts",
    "quando": "2026-12-23T19:09:09Z",
-   "views": 395,
+   "views": 404,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/uu1nTS05M3w"
@@ -478,7 +486,7 @@
   {
    "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #Shorts",
    "quando": "2026-12-23T15:34:52Z",
-   "views": 58,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/W_5uuKBeq_E"
@@ -510,7 +518,7 @@
   {
    "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #Shorts",
    "quando": "2026-12-23T04:01:49Z",
-   "views": 300,
+   "views": 303,
    "curtidas": 13,
    "comentarios": 3,
    "link": "https://youtu.be/PQpPQfZaPU0"
@@ -542,7 +550,7 @@
   {
    "titulo": "Araguaína (TO): a cidade que nasceu de uma estrada #Shorts",
    "quando": "2026-12-22T19:42:12Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZYjO5Lmo93g"
@@ -590,7 +598,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 824,
+   "views": 828,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -598,7 +606,7 @@
   {
    "titulo": "Mâncio Lima (AC): a cidade mais a oeste do Brasil #Shorts",
    "quando": "2026-12-21T01:43:20Z",
-   "views": 131,
+   "views": 132,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/0NZHOFHl5Cw"
@@ -654,7 +662,7 @@
   {
    "titulo": "Natividade: a cidade mais antiga do Tocantins nasceu do ouro #Shorts",
    "quando": "2026-12-20T07:51:25Z",
-   "views": 54,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/33F7MKc_aco"
@@ -706,17 +714,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KKzMFvWvbjs"
-  },
-  {
-   "titulo": "Tefé: já foi o maior município do mundo #Shorts",
-   "quando": "2026-12-19T09:30:30Z",
-   "views": 30,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/t6riMeJTOo8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ariquemes: do cacau de 1794 à Expoari #nortenomapa #rondonia #ariquemes",
+   "quando": "2026-12-25T07:24:46+0000",
+   "views": 0,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1154416510743989/"
+  },
   {
    "titulo": "Óbidos no Pará: mercado de 1926 de frente pro Amazonas #nortenomapa #norte #obidos",
    "quando": "2026-12-25T05:10:34+0000",
@@ -727,7 +734,7 @@
   {
    "titulo": "Sapucaia, a 4ª menor cidade do Pará que colhe milho de R$13 milhões #nortenomapa #para #sapucaia",
    "quando": "2026-12-25T03:32:41+0000",
-   "views": 6,
+   "views": 258,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/2238368456765075/"
   },
@@ -989,13 +996,6 @@
    "views": 261,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1727858348711949/"
-  },
-  {
-   "titulo": "Tefé: já foi o maior município do mundo #NorteNoMapa #Amazonas #Turismo",
-   "quando": "2026-12-19T09:32:11+0000",
-   "views": 241,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/1658651099348806/"
   }
  ],
  "pagina": {
@@ -1005,7 +1005,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 72,
-  "media_count": 162
+  "followers_count": 75,
+  "media_count": 163
  }
 }

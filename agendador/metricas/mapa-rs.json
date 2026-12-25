@@ -1,15 +1,35 @@
 {
- "conferido": "2026-12-25T05:14:56+00:00",
+ "conferido": "2026-12-25T07:45:14+00:00",
  "reels": [
+  {
+   "id": "17877042324648902",
+   "quando": "2026-12-25T06:52:25+0000",
+   "legenda": "Santa Vitória do Palmar tem 4 faróis na costa #gauchonomapa #riograndedosul #santavitoriadopalmar",
+   "link": "https://www.instagram.com/reel/DhXLQMPSk0j/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Restinga seca plsss",
+    "Santiago"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17922884436550959",
    "quando": "2026-12-25T04:58:09+0000",
    "legenda": "Novo Xingu: nome de rio de MT, mas fica no RS! #gauchonomapa #rs #novoxingu",
    "link": "https://www.instagram.com/reel/DhW-Kk5hHzi/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Alegrete"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18070169792674703",
@@ -40,7 +60,7 @@
    "legenda": "Picada Café: a cidade que nasceu de um café #gauchonomapa #rs #picadacafe",
    "link": "https://www.instagram.com/reel/DhV7A4UhqXG/",
    "tipo": "REELS",
-   "curtidas": 17,
+   "curtidas": 18,
    "comentarios": 11,
    "comentarios_top": [
     "Formigueiro",
@@ -61,20 +81,20 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 848,
-   "comentarios": 25,
+   "curtidas": 943,
+   "comentarios": 29,
    "comentarios_top": [
     "O mundo é um punhado de terra em volta do Alegrete",
     "Minha terra Alegrete, por ser de maioria petista, nunca sai do lugar",
     "Putz, a cidade é boa, a história é boa, mas que IA bagaceira 😂😂😂",
     "O que é campearada? E onde tem o tal pastel de ovelha aqui? Kkkkkkk",
+    "Uruguaiana é subdistrito de Alegrete",
     "Eita meu baita chão, a cidade mais gaúcha do RS",
     "ALEGRETE É INTER 🚩",
-    "Uruguaiana manda e Alegrete está diminuindo não tem 75 mil habitantes",
-    "Nosso Alegrete amado"
+    "Uruguaiana manda e Alegrete está diminuindo não tem 75 mil habitantes"
    ],
-   "comentarios_lidos": 24,
-   "mapa_nos_comentarios": 0
+   "comentarios_lidos": 26,
+   "mapa_nos_comentarios": 1
   },
   {
    "id": "18153372997571904",
@@ -82,7 +102,7 @@
    "legenda": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #gauchonomapa #riograndedosul #cerrito",
    "link": "https://www.instagram.com/reel/DhTeClKx7JN/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 2,
    "comentarios_top": [
     "Agua santa mn",
@@ -180,7 +200,7 @@
    "legenda": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #gauchonomapa #riograndedosul #manoelviana",
    "link": "https://www.instagram.com/reel/DhSNCO2B8oe/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Agua santa mn"
@@ -321,12 +341,7 @@
    "link": "https://www.instagram.com/reel/DhK6ZpbBd20/",
    "tipo": "REELS",
    "curtidas": 55,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz  FREDERICO WESTPHALEN"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18098098943696986",
@@ -344,12 +359,7 @@
    "link": "https://www.instagram.com/reel/DhKqwNTA31j/",
    "tipo": "REELS",
    "curtidas": 11,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Me surpreendeu! Cidade muito bonita e acolhedora 👏"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17882038815572434",
@@ -381,7 +391,7 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 801,
+   "curtidas": 803,
    "comentarios": 52,
    "comentarios_top": [
     "Minha linda cidade Natal ❤️ que saudades ❤️",
@@ -501,22 +511,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18139388951500381",
-   "quando": "2026-12-19T08:40:41+0000",
-   "legenda": "Rio Grande: a maior praia do mundo, com 254 km #GauchoNoMapa #Turismo #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DhH64QThQlI/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Santa Vitória do Palmar tem 4 faróis na costa #Shorts",
+   "quando": "2026-12-25T06:49:37Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/A8Z73yoITUA"
+  },
+  {
    "titulo": "Novo Xingu: nome de rio de MT, mas fica no RS! #Shorts",
    "quando": "2026-12-25T04:55:04Z",
-   "views": 1,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YSdfO-fNLR0"
@@ -540,7 +549,7 @@
   {
    "titulo": "Picada Café: a cidade que nasceu de um café #Shorts",
    "quando": "2026-12-24T19:08:55Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5B1kslfhwlI"
@@ -588,7 +597,7 @@
   {
    "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #Shorts",
    "quando": "2026-12-23T13:06:07Z",
-   "views": 94,
+   "views": 95,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cEJjWTBZc7k"
@@ -604,7 +613,7 @@
   {
    "titulo": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #Shorts",
    "quando": "2026-12-23T08:29:27Z",
-   "views": 38,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/bChAeo0N3nQ"
@@ -824,17 +833,16 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/EQaLRNUcyNk"
-  },
-  {
-   "titulo": "Rio Grande: a maior praia do mundo, com 254 km #Shorts",
-   "quando": "2026-12-19T08:38:23Z",
-   "views": 1229,
-   "curtidas": 15,
-   "comentarios": 2,
-   "link": "https://youtu.be/niIOVQlGmH0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Santa Vitória do Palmar tem 4 faróis na costa #gauchonomapa #riograndedosul #santavitoriadopalmar",
+   "quando": "2026-12-25T06:52:32+0000",
+   "views": 0,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/1784046989333847/"
+  },
   {
    "titulo": "Novo Xingu: nome de rio de MT, mas fica no RS! #gauchonomapa #rs #novoxingu",
    "quando": "2026-12-25T04:58:15+0000",
@@ -845,7 +853,7 @@
   {
    "titulo": "Farroupilha RS: a capital nacional do moscatel #gauchonomapa #riograndedosul #farroupilha",
    "quando": "2026-12-24T23:01:34+0000",
-   "views": 173,
+   "views": 182,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1867675077863145/"
   },
@@ -929,7 +937,7 @@
   {
    "titulo": "Pouso Novo RS: 139 mil galinhas e 11 milhões de ovos #gauchonomapa #riograndedosul #pousonovo",
    "quando": "2026-12-23T02:00:27+0000",
-   "views": 201,
+   "views": 202,
    "segundos": 128,
    "link": "https://www.facebook.com/reel/1213609408013141/"
   },
@@ -1107,13 +1115,6 @@
    "views": 157,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/1046015834527607/"
-  },
-  {
-   "titulo": "Rio Grande: a maior praia do mundo, com 254 km #GauchoNoMapa #Turismo #RioGrandeDoSul",
-   "quando": "2026-12-19T08:40:48+0000",
-   "views": 249,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/1187847330364010/"
   }
  ],
  "pagina": {
@@ -1123,7 +1124,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2671,
-  "media_count": 239
+  "followers_count": 2693,
+  "media_count": 240
  }
 }
