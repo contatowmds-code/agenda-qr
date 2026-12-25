@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-24T23:43:29+00:00",
+ "conferido": "2026-12-25T02:12:44+00:00",
  "reels": [
+  {
+   "id": "18423765697088384",
+   "quando": "2026-12-25T01:02:25+0000",
+   "legenda": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
+   "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18102678491406402",
    "quando": "2026-12-24T22:48:06+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhWTy8ZPLWx/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18014250305782864",
@@ -17,7 +26,7 @@
    "legenda": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
    "link": "https://www.instagram.com/reel/DhWBHexincF/",
    "tipo": "REELS",
-   "curtidas": 23,
+   "curtidas": 38,
    "comentarios": 1,
    "comentarios_top": [],
    "comentarios_lidos": 0,
@@ -151,7 +160,7 @@
    "link": "https://www.instagram.com/reel/DhOJQEqKpYX/",
    "tipo": "REELS",
    "curtidas": 135,
-   "comentarios": 46,
+   "comentarios": 47,
    "comentarios_top": [
     "Campo alegre",
     "Corupá",
@@ -162,7 +171,7 @@
     "Eu sou de são bento do Sul",
     "Jaragua"
    ],
-   "comentarios_lidos": 46,
+   "comentarios_lidos": 47,
    "mapa_nos_comentarios": 0
   },
   {
@@ -385,31 +394,30 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 0
-  },
-  {
-   "id": "18041825567853411",
-   "quando": "2026-12-18T16:27:54+0000",
-   "legenda": "5 passos para dimensionar o compressor de um freezer #CatarinenseNoMapa #Embraco #Joinville",
-   "link": "https://www.instagram.com/reel/DhGLg48uwNW/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
+   "quando": "2026-12-25T00:59:34Z",
+   "views": 26,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/xFfsWHVEgI0"
+  },
+  {
    "titulo": "Rio do Oeste: onde dois rios se encontram #Shorts",
    "quando": "2026-12-24T22:45:21Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 750,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/x-NRAl3zQu4"
   },
   {
    "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #Shorts",
    "quando": "2026-12-24T20:02:09Z",
-   "views": 67,
-   "curtidas": 3,
+   "views": 80,
+   "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/7y6G2xwaLWo"
   },
@@ -432,7 +440,7 @@
   {
    "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
    "quando": "2026-12-23T13:52:58Z",
-   "views": 64,
+   "views": 67,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/UD4i6opAeRk"
@@ -448,7 +456,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 37,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
@@ -708,17 +716,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/UJdVVktO48A"
-  },
-  {
-   "titulo": "Embraco: 3 mitos sobre o frio da sua geladeira #Shorts",
-   "quando": "2026-12-18T12:45:18Z",
-   "views": 37,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/lPD25EUWMTo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
+   "quando": "2026-12-25T01:02:30+0000",
+   "views": 0,
+   "segundos": 123,
+   "link": "https://www.facebook.com/reel/1484036170554802/"
+  },
   {
    "titulo": "Rio do Oeste: onde dois rios se encontram #catarinensenomapa #santacatarina #riodooeste",
    "quando": "2026-12-24T22:48:13+0000",
@@ -764,7 +771,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #catarinensenomapa #santacatarina #guatambu",
    "quando": "2026-12-23T10:23:36+0000",
-   "views": 32,
+   "views": 33,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1195516409531505/"
   },
@@ -785,7 +792,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #catarinensenomapa #santacatarina #belavistadotoldo",
    "quando": "2026-12-23T00:19:27+0000",
-   "views": 11,
+   "views": 12,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1695436378630797/"
   },
@@ -991,13 +998,6 @@
    "views": 12,
    "segundos": 93,
    "link": "https://www.facebook.com/reel/1045076951970468/"
-  },
-  {
-   "titulo": "Embraco: 3 mitos sobre o frio da sua geladeira #CatarinenseNoMapa #Embraco #Joinville",
-   "quando": "2026-12-18T12:42:26+0000",
-   "views": 17,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/2588579812054287/"
   }
  ],
  "pagina": {
@@ -1007,7 +1007,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13612,
-  "media_count": 247
+  "followers_count": 13613,
+  "media_count": 248
  }
 }

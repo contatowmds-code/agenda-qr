@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-24T23:43:29+00:00",
+ "conferido": "2026-12-25T02:12:44+00:00",
  "reels": [
+  {
+   "id": "18001519071065630",
+   "quando": "2026-12-25T02:02:42+0000",
+   "legenda": "Resplendor nasceu de uma pedra que brilhava #mineironomapa #minasgerais #resplendor",
+   "link": "https://www.instagram.com/reel/DhWqHAcivOT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18360199156251726",
    "quando": "2026-12-24T22:15:11+0000",
    "legenda": "Carmésia: a terra da alface em MG #mineironomapa #minasgerais #carmesia",
    "link": "https://www.instagram.com/reel/DhWQEWah47f/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Capim Branco MG por favor 🙌"
    ],
@@ -234,7 +243,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 437,
+   "curtidas": 438,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -306,12 +315,12 @@
    "comentarios_top": [
     "eu moro em corinto ❤️",
     "Indianópolis mg",
+    "Cidade onde moro ❤️",
     "Augusto de Lima",
     "Santo Hipólito.",
     "👏👏👏👏👏 Minha cidade Natal",
     "👏👏👏👏🇧🇷🌳☘",
-    "Sete lagoas",
-    "Eu moro tambem em corinto mimha cidade favorita"
+    "Sete lagoas"
    ],
    "comentarios_lidos": 11,
    "mapa_nos_comentarios": 0
@@ -432,7 +441,7 @@
    "legenda": "Itajubá: a cidade que coordena a astronomia do Brasil #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhIku83hS6S/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -443,22 +452,21 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "17986747347134980",
-   "quando": "2026-12-19T10:08:27+0000",
-   "legenda": "Carrancas: só 4.049 moradores e a terra das cachoeiras #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhIE67-hvfX/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
+   "quando": "2026-12-25T02:00:35Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/bTnKeGxEhR8"
+  },
+  {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 12,
+   "views": 53,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
@@ -466,7 +474,7 @@
   {
    "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
    "quando": "2026-12-24T19:50:19Z",
-   "views": 92,
+   "views": 123,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
@@ -474,7 +482,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 286,
+   "views": 274,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -482,7 +490,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 254,
+   "views": 298,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -490,7 +498,7 @@
   {
    "titulo": "Alfenas: o mar doce de Minas e o café arábica #Shorts",
    "quando": "2026-12-23T19:04:35Z",
-   "views": 206,
+   "views": 208,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/JWlEdGkzpvk"
@@ -498,7 +506,7 @@
   {
    "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
    "quando": "2026-12-23T16:47:33Z",
-   "views": 238,
+   "views": 242,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/ir9W7-Jrtd0"
@@ -506,7 +514,7 @@
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 121,
+   "views": 124,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
@@ -522,7 +530,7 @@
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
    "quando": "2026-12-23T10:37:05Z",
-   "views": 57,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MLF5SvfGyP0"
@@ -530,7 +538,7 @@
   {
    "titulo": "Prados: a cidade mineira que vive de música desde 1977 #Shorts",
    "quando": "2026-12-23T09:17:20Z",
-   "views": 55,
+   "views": 56,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0rWmvK43sJ0"
@@ -554,7 +562,7 @@
   {
    "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
    "quando": "2026-12-22T23:15:35Z",
-   "views": 137,
+   "views": 141,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/B7WwYQg18do"
@@ -586,7 +594,7 @@
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
-   "views": 383,
+   "views": 385,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
@@ -682,7 +690,7 @@
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #Shorts",
    "quando": "2026-12-20T10:07:40Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/G45zDLM-Jzw"
@@ -690,7 +698,7 @@
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #Shorts",
    "quando": "2026-12-20T09:26:53Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/SNPBNbIM67o"
@@ -730,7 +738,7 @@
   {
    "titulo": "Queijo da Canastra é julgado em Bambuí: veja como #Shorts",
    "quando": "2026-12-19T22:16:41Z",
-   "views": 17,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/eFWjeQA6SbQ"
@@ -738,7 +746,7 @@
   {
    "titulo": "Cataguases: a cidade mineira da arquitetura moderna #Shorts",
    "quando": "2026-12-19T19:39:26Z",
-   "views": 11,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/hdQYsYL6OyU"
@@ -754,7 +762,7 @@
   {
    "titulo": "Itajubá: a cidade que coordena a astronomia do Brasil #Shorts",
    "quando": "2026-12-19T14:43:11Z",
-   "views": 19,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/5SxQPJ7lEJA"
@@ -766,17 +774,16 @@
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/TgRl9z68KtA"
-  },
-  {
-   "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #Shorts",
-   "quando": "2026-12-19T10:06:22Z",
-   "views": 13,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/m1SpUI-qKGw"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Resplendor nasceu de uma pedra que brilhava #mineironomapa #minasgerais #resplendor",
+   "quando": "2026-12-25T02:02:48+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/2680495549081936/"
+  },
   {
    "titulo": "Carmésia: a terra da alface em MG #mineironomapa #minasgerais #carmesia",
    "quando": "2026-12-24T22:15:16+0000",
@@ -787,14 +794,14 @@
   {
    "titulo": "Guimarânia: terra do café arábica de Minas #mineironomapa #minasgerais #guimarania",
    "quando": "2026-12-24T19:52:42+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1435227361762258/"
   },
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
    "quando": "2026-12-24T17:07:54+0000",
-   "views": 51,
+   "views": 52,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1857874835418472/"
   },
@@ -1049,23 +1056,16 @@
    "views": 203,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1180927834346763/"
-  },
-  {
-   "titulo": "Carrancas: só 4.049 moradores e a terra das cachoeiras #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-19T10:08:33+0000",
-   "views": 1,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/1738105958029063/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 34,
-  "fan_count": 34
+  "followers_count": 35,
+  "fan_count": 35
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3424,
-  "media_count": 171
+  "followers_count": 3425,
+  "media_count": 172
  }
 }
