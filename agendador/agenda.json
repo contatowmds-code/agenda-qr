@@ -1000,7 +1000,10 @@
   "drive_id": "1O5eb3LNuPj04nuyEg03cVCB2CKeXT90m",
   "tamanho": 155204454,
   "ia": true,
-  "sha256": "20ce9baa961447815277a7e8ac005ccd6f457f9afa4f4986f64bfe8ff5238507"
+  "sha256": "20ce9baa961447815277a7e8ac005ccd6f457f9afa4f4986f64bfe8ff5238507",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1200013-v2.mp4",
+  "gh_asset": 942082765,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5100201-v2 Água Boa: Lagoa dos Buritis, o Cachote da",
