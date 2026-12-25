@@ -1048,7 +1048,10 @@
   "drive_id": "15l2G3wmCsVzpbGxM6asbdPaCziAhEGoc",
   "tamanho": 150535825,
   "ia": true,
-  "sha256": "486d70cd4a46ce14cab7e76ed460065b0ce1266b6b933efe06d043d9c41e096e"
+  "sha256": "486d70cd4a46ce14cab7e76ed460065b0ce1266b6b933efe06d043d9c41e096e",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4104451.mp4",
+  "gh_asset": 943364134,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4201307-v2 Araquari: Festa do Caranguejo e arroz",
