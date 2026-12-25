@@ -30,3 +30,4 @@
 {"quando": "25/12 04:00", "sigla": "SP", "cidade": "Sorocaba", "licao": "Evitar objeto de rebanho em orgulho/quemsabe: o motor insere animais sozinho; declarar objetos citados na fala.", "motor": "motor insere cavalos em cenas sem objeto citado"}
 {"quando": "25/12 05:28", "sigla": "SP", "cidade": "Bocaina", "licao": "Objeto 'melado' aparece como potes pretos sem contexto; evitar quando a fala diz só açúcar.", "motor": ""}
 {"quando": "25/12 05:28", "sigla": "PR", "cidade": "Rondon", "licao": "Cidade pequena sem marco: obelisco no cartao exige frase que cite o nome do marco; evite objetos de cozinha em falas de lavoura.", "motor": ""}
+{"quando": "25/12 05:36", "sigla": "MG", "cidade": "Conselheiro Pena", "licao": "Objeto de casa em plano de cima tapa a cena: em historia de ano use só marco e camera longe.", "motor": "lugar estrada da historia caiu em industria; casa_antiga renderiza como caixa de cima"}
