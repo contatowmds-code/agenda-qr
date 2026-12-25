@@ -1,6 +1,35 @@
 {
- "conferido": "2026-12-25T13:16:34+00:00",
+ "conferido": "2026-12-25T16:17:28+00:00",
  "reels": [
+  {
+   "id": "18117150614186653",
+   "quando": "2026-12-25T14:58:19+0000",
+   "legenda": "Palma Sola: 7 mil moradores e 40 mil na Expo! #catarinensenomapa #santacatarina #palmasola",
+   "link": "https://www.instagram.com/reel/DhYC02chDM8/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "GUARUJAA DO SULL"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18123497801006903",
+   "quando": "2026-12-25T14:11:25+0000",
+   "legenda": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #catarinensenomapa #sc #saofranciscodosul",
+   "link": "https://www.instagram.com/reel/DhX9a1pT0bC/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "GUARUJA DO SUUUL"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18129807226928771",
    "quando": "2026-12-25T12:38:49+0000",
@@ -8,8 +37,12 @@
    "link": "https://www.instagram.com/reel/DhXy4YsMQoQ/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 1,
+   "comentarios_top": [
+    "GUARUJA DO SUUUL"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17923165887497436",
@@ -53,7 +86,7 @@
    "legenda": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
    "link": "https://www.instagram.com/reel/DhWBHexincF/",
    "tipo": "REELS",
-   "curtidas": 41,
+   "curtidas": 43,
    "comentarios": 1,
    "comentarios_top": [],
    "comentarios_lidos": 0,
@@ -376,39 +409,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18129662749709583",
-   "quando": "2026-12-19T07:24:47+0000",
-   "legenda": "Nova Veneza: a gôndola no meio de SC #CatarinenseNoMapa #Turismo #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhHyMVmBicp/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "17883766845635758",
-   "quando": "2026-12-19T04:31:57+0000",
-   "legenda": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #CatarinenseNoMapa #Turismo #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhHeaQaPiqV/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #Shorts",
+   "quando": "2026-12-25T14:55:27Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ga9AcpoJ0Oc"
+  },
+  {
+   "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
+   "quando": "2026-12-25T14:08:49Z",
+   "views": 15,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gJ0XjcvTIHc"
+  },
+  {
    "titulo": "Capão Alto: o centro de eventos de R$ 3 milhões #Shorts",
    "quando": "2026-12-25T12:35:41Z",
-   "views": 6,
-   "curtidas": 0,
+   "views": 36,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/NPOsyx-bwMY"
   },
   {
    "titulo": "Atalanta SC: a Capital Ecológica de Santa Catarina #Shorts",
    "quando": "2026-12-25T06:31:56Z",
-   "views": 102,
+   "views": 118,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/RkptaWvksas"
@@ -424,9 +455,9 @@
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
    "quando": "2026-12-25T00:59:34Z",
-   "views": 234,
-   "curtidas": 7,
-   "comentarios": 0,
+   "views": 256,
+   "curtidas": 8,
+   "comentarios": 1,
    "link": "https://youtu.be/xFfsWHVEgI0"
   },
   {
@@ -472,7 +503,7 @@
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
    "quando": "2026-12-23T12:13:15Z",
-   "views": 46,
+   "views": 47,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/GrTJ7r5kZ78"
@@ -700,25 +731,23 @@
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/yJN7r6Svpv4"
-  },
-  {
-   "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #Shorts",
-   "quando": "2026-12-19T04:29:53Z",
-   "views": 193,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/nX3WDwKYp5E"
-  },
-  {
-   "titulo": "Por que Brusque criou uma festa pra disputar turista? #Shorts",
-   "quando": "2026-12-19T02:52:20Z",
-   "views": 668,
-   "curtidas": 16,
-   "comentarios": 1,
-   "link": "https://youtu.be/Q2OSFP2MuGI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #catarinensenomapa #santacatarina #palmasola",
+   "quando": "2026-12-25T14:58:29+0000",
+   "views": 7,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1724687356044064/"
+  },
+  {
+   "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #catarinensenomapa #sc #saofranciscodosul",
+   "quando": "2026-12-25T14:11:32+0000",
+   "views": 0,
+   "segundos": 118,
+   "link": "https://www.facebook.com/reel/29535590299416160/"
+  },
   {
    "titulo": "Capão Alto: o centro de eventos de R$ 3 milhões #catarinensenomapa #santacatarina #capaoalto",
    "quando": "2026-12-25T12:38:59+0000",
@@ -743,21 +772,21 @@
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "quando": "2026-12-25T01:02:30+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1484036170554802/"
   },
   {
    "titulo": "Rio do Oeste: onde dois rios se encontram #catarinensenomapa #santacatarina #riodooeste",
    "quando": "2026-12-24T22:48:13+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/2294335324797916/"
   },
   {
    "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
    "quando": "2026-12-24T20:04:58+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1653827499192602/"
   },
@@ -785,14 +814,14 @@
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #catarinensenomapa #santacatarina #treviso",
    "quando": "2026-12-23T12:16:09+0000",
-   "views": 47,
+   "views": 49,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1708256624041208/"
   },
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #catarinensenomapa #santacatarina #guatambu",
    "quando": "2026-12-23T10:23:36+0000",
-   "views": 36,
+   "views": 39,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1195516409531505/"
   },
@@ -953,7 +982,7 @@
   {
    "titulo": "Itapema: o mirante de 26 m e a Meia Praia #CatarinenseNoMapa #Turismo #SantaCatarina",
    "quando": "2026-12-19T22:27:14+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1197118366584020/"
   },
@@ -984,20 +1013,6 @@
    "views": 2,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/2127685187899760/"
-  },
-  {
-   "titulo": "Jaraguá do Sul: 29 bilionários da WEG na Forbes #CatarinenseNoMapa #Turismo #SantaCatarina",
-   "quando": "2026-12-19T04:32:04+0000",
-   "views": 16,
-   "segundos": 90,
-   "link": "https://www.facebook.com/reel/1898732341256720/"
-  },
-  {
-   "titulo": "Por que Brusque criou uma festa pra disputar turista? #CatarinenseNoMapa #Brusque #Fenarreco",
-   "quando": "2026-12-19T02:50:09+0000",
-   "views": 9,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/1342085611392209/"
   }
  ],
  "pagina": {
@@ -1008,6 +1023,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13613,
-  "media_count": 251
+  "media_count": 253
  }
 }

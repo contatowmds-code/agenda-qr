@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-25T13:16:34+00:00",
+ "conferido": "2026-12-25T16:17:28+00:00",
  "reels": [
+  {
+   "id": "18228105247361154",
+   "quando": "2026-12-25T15:55:30+0000",
+   "legenda": "Cutias, o Amapá do Festival do Pirarucu #brasilnomapa #amapa #cutias",
+   "link": "https://www.instagram.com/reel/DhYJXtVhgVF/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18143489857733036",
    "quando": "2026-12-25T13:05:54+0000",
    "legenda": "Caapiranga, AM: a cidade do Festival do Cará #brasilnomapa #amazonas #caapiranga",
    "link": "https://www.instagram.com/reel/DhX1-Pls7Lp/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18121166678118460",
@@ -58,7 +67,7 @@
    "legenda": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
    "link": "https://www.instagram.com/reel/DhWO-lmTTjc/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -362,18 +371,17 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18389373943242253",
-   "quando": "2026-12-19T03:04:42+0000",
-   "legenda": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #BrasilNoMapa #Paraná #Curitiba",
-   "link": "https://www.instagram.com/reel/DhHUbwKyAKJ/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Cutias, o Amapá do Festival do Pirarucu #Shorts",
+   "quando": "2026-12-25T15:53:07Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ojRPVEZfCAI"
+  },
   {
    "titulo": "Caapiranga, AM: a cidade do Festival do Cará #Shorts",
    "quando": "2026-12-25T13:04:15Z",
@@ -385,7 +393,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VuWSdVOSvnU"
@@ -401,7 +409,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
    "quando": "2026-12-25T05:00:01Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gdxtpeWh_Qo"
@@ -457,7 +465,7 @@
   {
    "titulo": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #Shorts",
    "quando": "2026-12-23T16:40:14Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h5XycDXsusE"
@@ -529,7 +537,7 @@
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
    "quando": "2026-12-22T16:03:08Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/83leMlF5nyc"
@@ -561,7 +569,7 @@
   {
    "titulo": "Acari (RN): o açude que vira cachoeira no sertão #Shorts",
    "quando": "2026-12-21T02:57:28Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KvzStg1ovlQ"
@@ -657,7 +665,7 @@
   {
    "titulo": "Natal: a capital com um parque de dunas no meio da cidade #Shorts",
    "quando": "2026-12-19T10:26:38Z",
-   "views": 25,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uYnfLwK8nrY"
@@ -685,21 +693,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/OgmJqJOjzrg"
-  },
-  {
-   "titulo": "Fazenda Rio Grande quase dobrou de tamanho em 12 anos! #Shorts",
-   "quando": "2026-12-19T03:06:00Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 2,
-   "link": "https://youtu.be/LGuVoE0N_MA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Caapiranga, AM: a cidade do Festival do Cará #brasilnomapa #amazonas #caapiranga",
+   "quando": "2026-12-25T13:28:27+0000",
+   "views": 0,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/4737938913107161/"
+  },
+  {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #brasilnomapa #acre #riobranco",
    "quando": "2026-12-25T09:43:14+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1031841139976944/"
   },
@@ -713,14 +720,14 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 221,
+   "views": 223,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
   {
    "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #brasilnomapa #saopaulo #guarulhos",
    "quando": "2026-12-25T02:40:58+0000",
-   "views": 221,
+   "views": 223,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1113131857852473/"
   },
@@ -811,7 +818,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #brasilnomapa #brasil #axixa",
    "quando": "2026-12-22T19:40:54+0000",
-   "views": 244,
+   "views": 245,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2641122449737920/"
   },
@@ -968,13 +975,6 @@
    "views": 173,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/1206041719046537/"
-  },
-  {
-   "titulo": "Gramado parece um vilarejo da Europa, mas fica no Brasil #BrasilNoMapa #Gramado #RioGrandeDoSul",
-   "quando": "2026-12-19T02:25:10+0000",
-   "views": 201,
-   "segundos": 73,
-   "link": "https://www.facebook.com/reel/1154191427417764/"
   }
  ],
  "pagina": {
@@ -985,6 +985,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 107,
-  "media_count": 147
+  "media_count": 148
  }
 }
