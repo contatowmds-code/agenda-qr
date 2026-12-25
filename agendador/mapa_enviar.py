@@ -77,6 +77,7 @@ if cmd == "reservar":
         except Exception as e_: print("RECUSADO: reserve com a linha inteira, no formato SIGLA | EP | CÓDIGO IBGE | Nome da cidade (só o código não vale):", str(e_)[:80]); sys.exit(5)
     # CIDADE CERTA E SEM REPETIR (22/12/2026): reserva sem código não trava nada (saía "BR | EM PRODUÇÃO") e a mesma cidade não volta em menos de 5 dias no mesmo perfil
     _cd = re.search(r"\d{7}", linha)
+    if _cd and _cd.group(0) == "0000000": print("RECUSADO: reserva de teste não entra no registro. O fazer.py comecar já escolhe e reserva a cidade sozinho."); sys.exit(5)
     if not _cd: print("RECUSADO: reserve com a linha inteira, no formato SIGLA | EP | CÓDIGO IBGE | Nome da cidade"); sys.exit(5)
     _lim = (dt.datetime.now(ZoneInfo("America/Sao_Paulo")) - dt.timedelta(days=5)).strftime("%Y-%m-%d")
     for x in ler("agenda.json") + ler("publicados.json"):
