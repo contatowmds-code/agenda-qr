@@ -897,7 +897,10 @@
   "drive_id": "1Oelu6uGbq-FkP2PNIidqqDCPgjZN3WiF",
   "tamanho": 145318847,
   "ia": true,
-  "sha256": "40dbd30eec481d615984f4ace6d5c19fa6dfaa9dd3d30d5fbaac731300c99b2c"
+  "sha256": "40dbd30eec481d615984f4ace6d5c19fa6dfaa9dd3d30d5fbaac731300c99b2c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4311007-v2.mp4",
+  "gh_asset": 941710417,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 2910800 Feira de Santana tem o prédio de 1915 do Mer",
