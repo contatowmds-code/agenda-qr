@@ -946,7 +946,10 @@
   "drive_id": "19fCiLh-5Yc46u6yY8PHRz2saW2wk5ATf",
   "tamanho": 165975992,
   "ia": true,
-  "sha256": "7c0f0e5e6d92da7f77a2fb9bc799589439219406f4db820c908a9958686f9fed"
+  "sha256": "7c0f0e5e6d92da7f77a2fb9bc799589439219406f4db820c908a9958686f9fed",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4108403-v2.mp4",
+  "gh_asset": 940998352,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4319406 São Pedro do Sul: a cidade gaúcha dos fóssei",
