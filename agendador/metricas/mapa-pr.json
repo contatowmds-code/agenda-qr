@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-25T02:12:44+00:00",
+ "conferido": "2026-12-25T05:14:56+00:00",
  "reels": [
+  {
+   "id": "18145945906624065",
+   "quando": "2026-12-25T04:27:34+0000",
+   "legenda": "Doutor Ulysses: a maior gruta do Paraná fica numa cidade de 5 mil #paranaensenomapa #parana #doutorulysses",
+   "link": "https://www.instagram.com/reel/DhW6qtOoEfX/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17871474483675382",
    "quando": "2026-12-25T00:53:30+0000",
@@ -8,13 +18,14 @@
    "link": "https://www.instagram.com/reel/DhWiILFhU2y/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios": 4,
    "comentarios_top": [
+    "Por favor",
+    "Santo Antônio da platina PR",
     "Faz de abatia",
     "Cadê guairaça"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
   },
   {
@@ -23,7 +34,7 @@
    "legenda": "Guarapuava: a capital paranaense da cevada e do malte #paranaensenomapa #parana #guarapuava",
    "link": "https://www.instagram.com/reel/DhWWN5qhgFp/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -32,7 +43,7 @@
    "legenda": "Rancho Alegre D'Oeste: tilápia no tacho e soja #paranaensenomapa #parana #ranchoalegredoeste",
    "link": "https://www.instagram.com/reel/DhV8ApizaHf/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -179,17 +190,18 @@
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
    "curtidas": 96,
-   "comentarios": 10,
+   "comentarios": 11,
    "comentarios_top": [
     "Faz o de guairaça",
     "Cidade nao tem porcos, os porcos vivem no município.",
     "Mapa",
     "Entre Rios do oeste ( Pr) tmb conhecido como a cidade da suinocultura e tem a festa nacional do suíno 🥳",
     "Mapa",
+    "Santo Antônio da platina",
     "Altônia",
     "Mapa"
    ],
-   "comentarios_lidos": 7,
+   "comentarios_lidos": 8,
    "mapa_nos_comentarios": 3
   },
   {
@@ -420,38 +432,37 @@
    "tipo": "REELS",
    "curtidas": 30,
    "comentarios": 0
-  },
-  {
-   "id": "18161000830458953",
-   "quando": "2026-12-19T03:09:25+0000",
-   "legenda": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #ParanaenseNoMapa #Colombo #Paraná",
-   "link": "https://www.instagram.com/reel/DhHU2Q1Ipkz/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Doutor Ulysses: a maior gruta do Paraná fica numa cidade de 5 mil #Shorts",
+   "quando": "2026-12-25T04:25:12Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Z6en9qgSI9U"
+  },
+  {
    "titulo": "General Carneiro: a cidade que marcou -7,8°C #Shorts",
    "quando": "2026-12-25T00:50:55Z",
-   "views": 16,
-   "curtidas": 1,
-   "comentarios": 2,
+   "views": 50,
+   "curtidas": 2,
+   "comentarios": 3,
    "link": "https://youtu.be/DeshFfufY6Q"
   },
   {
    "titulo": "Guarapuava: a capital paranaense da cevada e do malte #Shorts",
    "quando": "2026-12-24T23:06:43Z",
-   "views": 28,
-   "curtidas": 0,
+   "views": 44,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/amOf532S848"
   },
   {
    "titulo": "Rancho Alegre D'Oeste: tilápia no tacho e soja #Shorts",
    "quando": "2026-12-24T19:17:40Z",
-   "views": 13,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GQPHoS5TniA"
@@ -459,7 +470,7 @@
   {
    "titulo": "Tomazina, a cidade da cachoeira de 150 metros #Shorts",
    "quando": "2026-12-24T18:59:35Z",
-   "views": 26,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wqyb2KVqpVo"
@@ -467,7 +478,7 @@
   {
    "titulo": "Pinhal de São Bento: a 24ª menor do Paraná que vive de soja e leitão assado #Shorts",
    "quando": "2026-12-23T20:38:22Z",
-   "views": 258,
+   "views": 278,
    "curtidas": 1,
    "comentarios": 6,
    "link": "https://youtu.be/-nxPjAmQX64"
@@ -475,23 +486,23 @@
   {
    "titulo": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #Shorts",
    "quando": "2026-12-23T18:36:27Z",
-   "views": 393,
-   "curtidas": 7,
+   "views": 601,
+   "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/RGixCE2edqk"
   },
   {
    "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #Shorts",
    "quando": "2026-12-23T16:55:31Z",
-   "views": 749,
-   "curtidas": 23,
-   "comentarios": 5,
+   "views": 770,
+   "curtidas": 24,
+   "comentarios": 6,
    "link": "https://youtu.be/cF466b-N0mM"
   },
   {
    "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
    "quando": "2026-12-23T14:18:03Z",
-   "views": 1333,
+   "views": 1344,
    "curtidas": 22,
    "comentarios": 7,
    "link": "https://youtu.be/DmFaQCDcIEQ"
@@ -499,7 +510,7 @@
   {
    "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #Shorts",
    "quando": "2026-12-23T12:55:19Z",
-   "views": 143,
+   "views": 146,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/BxVcvRmQeLE"
@@ -507,15 +518,15 @@
   {
    "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #Shorts",
    "quando": "2026-12-23T10:44:32Z",
-   "views": 1143,
-   "curtidas": 39,
+   "views": 1149,
+   "curtidas": 41,
    "comentarios": 8,
    "link": "https://youtu.be/MQpMrW8qITg"
   },
   {
    "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
    "quando": "2026-12-23T08:34:47Z",
-   "views": 122,
+   "views": 125,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/mE_ieV07WvE"
@@ -523,7 +534,7 @@
   {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
    "quando": "2026-12-23T03:51:34Z",
-   "views": 204,
+   "views": 208,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/LxqrdFxWC8c"
@@ -531,7 +542,7 @@
   {
    "titulo": "Cornélio Procópio nasceu numa parada de trem #Shorts",
    "quando": "2026-12-23T00:58:15Z",
-   "views": 109,
+   "views": 112,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/E9f_NkZN_3o"
@@ -539,7 +550,7 @@
   {
    "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #Shorts",
    "quando": "2026-12-22T23:29:42Z",
-   "views": 136,
+   "views": 139,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/y-nM6LzDCZ4"
@@ -547,7 +558,7 @@
   {
    "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
    "quando": "2026-12-22T20:39:40Z",
-   "views": 469,
+   "views": 474,
    "curtidas": 14,
    "comentarios": 6,
    "link": "https://youtu.be/m_DZN-9urso"
@@ -555,7 +566,7 @@
   {
    "titulo": "Toledo, PR: mais porco que gente! #Shorts",
    "quando": "2026-12-22T19:28:20Z",
-   "views": 273,
+   "views": 276,
    "curtidas": 6,
    "comentarios": 3,
    "link": "https://youtu.be/5GJ2PJMZGBo"
@@ -563,7 +574,7 @@
   {
    "titulo": "Esperança Nova, uma das menores cidades do Paraná! #Shorts",
    "quando": "2026-12-22T17:00:19Z",
-   "views": 68,
+   "views": 70,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/NB9l_30FN-0"
@@ -571,7 +582,7 @@
   {
    "titulo": "Já imaginou tropa de porcos na estrada? #Shorts",
    "quando": "2026-12-21T02:48:41Z",
-   "views": 141,
+   "views": 144,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/w7ySpH_uA1U"
@@ -579,7 +590,7 @@
   {
    "titulo": "Bandeirantes tem um castelo italiano de 50 mil pedras de arenito #Shorts",
    "quando": "2026-12-20T22:31:55Z",
-   "views": 60,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/a4j6mVVb_xs"
@@ -587,7 +598,7 @@
   {
    "titulo": "Barra do Jacaré: cidade batizada pelo encontro de dois rios #Shorts",
    "quando": "2026-12-20T20:11:26Z",
-   "views": 64,
+   "views": 66,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/WdV0ovnulAE"
@@ -595,7 +606,7 @@
   {
    "titulo": "Sengés: a cidade com mais de 60 cachoeiras e nome de engenheiro #Shorts",
    "quando": "2026-12-20T19:28:55Z",
-   "views": 60,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/-4vpQL9UZaM"
@@ -603,7 +614,7 @@
   {
    "titulo": "Por que Londrina tem esse nome? Homenagem às filhas de Londres #Shorts",
    "quando": "2026-12-20T16:26:57Z",
-   "views": 364,
+   "views": 371,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/HyOk6fr6TRo"
@@ -611,7 +622,7 @@
   {
    "titulo": "Matinhos tem uma ilha que só se alcança a pé na maré baixa #Shorts",
    "quando": "2026-12-20T14:36:01Z",
-   "views": 275,
+   "views": 281,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/p0y3PYjjKbw"
@@ -619,7 +630,7 @@
   {
    "titulo": "Já imaginou uma cidade nascida de parada de tropeiros? Vitorino! #Shorts",
    "quando": "2026-12-20T14:05:55Z",
-   "views": 820,
+   "views": 826,
    "curtidas": 27,
    "comentarios": 8,
    "link": "https://youtu.be/dJpyr7htDhU"
@@ -627,7 +638,7 @@
   {
    "titulo": "Guaraqueçaba: Mata Atlântica preservada que só se alcança de barco #Shorts",
    "quando": "2026-12-20T11:43:53Z",
-   "views": 386,
+   "views": 388,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/8LkTD6iQTeI"
@@ -635,7 +646,7 @@
   {
    "titulo": "Carambeí: um pedacinho da Holanda no Paraná #Shorts",
    "quando": "2026-12-20T10:11:57Z",
-   "views": 285,
+   "views": 288,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/jq8LpsY4nYE"
@@ -643,7 +654,7 @@
   {
    "titulo": "Onde nasce o Iguaçu? Piraquara ajuda a abastecer Curitiba #Shorts",
    "quando": "2026-12-20T09:44:23Z",
-   "views": 822,
+   "views": 824,
    "curtidas": 27,
    "comentarios": 0,
    "link": "https://youtu.be/W02AFeji8LE"
@@ -651,7 +662,7 @@
   {
    "titulo": "Piraí do Sul: paredões com arte de 12 mil anos e cachoeiras de 70 m #Shorts",
    "quando": "2026-12-20T08:03:48Z",
-   "views": 819,
+   "views": 821,
    "curtidas": 20,
    "comentarios": 1,
    "link": "https://youtu.be/9l0bRxXqS2Y"
@@ -659,7 +670,7 @@
   {
    "titulo": "Cerro Azul: grutas gigantes perto de Curitiba #Shorts",
    "quando": "2026-12-20T04:55:38Z",
-   "views": 929,
+   "views": 931,
    "curtidas": 29,
    "comentarios": 1,
    "link": "https://youtu.be/dc8UZYTSbiM"
@@ -667,7 +678,7 @@
   {
    "titulo": "Guaíra: onde ficava a maior cachoeira do mundo #Shorts",
    "quando": "2026-12-20T03:04:55Z",
-   "views": 441,
+   "views": 443,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
@@ -675,7 +686,7 @@
   {
    "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
    "quando": "2026-12-20T01:24:46Z",
-   "views": 1200,
+   "views": 1204,
    "curtidas": 38,
    "comentarios": 2,
    "link": "https://youtu.be/dfdr7kdQoSo"
@@ -683,7 +694,7 @@
   {
    "titulo": "As quedas que deram nome a Quedas do Iguaçu sumiram debaixo d'água #Shorts",
    "quando": "2026-12-19T22:43:28Z",
-   "views": 211,
+   "views": 214,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_OdvzkIhdcQ"
@@ -691,7 +702,7 @@
   {
    "titulo": "Guaratuba: a serra, a baía e o mar numa só cidade #Shorts",
    "quando": "2026-12-19T22:31:57Z",
-   "views": 304,
+   "views": 306,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/T9w0NAivgV8"
@@ -699,7 +710,7 @@
   {
    "titulo": "Tibagi: onde fica o mais longo cânion do Brasil #Shorts",
    "quando": "2026-12-19T20:11:24Z",
-   "views": 1146,
+   "views": 1148,
    "curtidas": 30,
    "comentarios": 1,
    "link": "https://youtu.be/qQoutGpxbHQ"
@@ -707,7 +718,7 @@
   {
    "titulo": "Lapa: a cidade que resistiu 26 dias a um cerco #Shorts",
    "quando": "2026-12-19T16:40:48Z",
-   "views": 96,
+   "views": 98,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/3uSojWppavg"
@@ -715,7 +726,7 @@
   {
    "titulo": "6 passos de um Kwid, do aço à estrada #Shorts",
    "quando": "2026-12-19T15:26:09Z",
-   "views": 74,
+   "views": 76,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/uaLeuUevBII"
@@ -723,7 +734,7 @@
   {
    "titulo": "Renault no Paraná: 5 mitos sobre a fábrica #Shorts",
    "quando": "2026-12-19T11:12:59Z",
-   "views": 68,
+   "views": 70,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/-xO2tMbpucQ"
@@ -731,7 +742,7 @@
   {
    "titulo": "Antonina: já teve o 4º porto do Brasil #Shorts",
    "quando": "2026-12-19T10:34:29Z",
-   "views": 877,
+   "views": 879,
    "curtidas": 28,
    "comentarios": 2,
    "link": "https://youtu.be/RvGW5vDyko4"
@@ -739,46 +750,45 @@
   {
    "titulo": "Foz do Iguaçu: 275 quedas d'água e 3 fronteiras #Shorts",
    "quando": "2026-12-19T04:24:57Z",
-   "views": 210,
+   "views": 212,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/CjWReXiCnnY"
-  },
-  {
-   "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #Shorts",
-   "quando": "2026-12-19T03:10:47Z",
-   "views": 591,
-   "curtidas": 21,
-   "comentarios": 1,
-   "link": "https://youtu.be/gCYUTSLB6RI"
   }
  ],
  "facebook": [
   {
+   "titulo": "Doutor Ulysses: a maior gruta do Paraná fica numa cidade de 5 mil #paranaensenomapa #parana #doutorulysses",
+   "quando": "2026-12-25T04:27:42+0000",
+   "views": 5,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1642176657213100/"
+  },
+  {
    "titulo": "General Carneiro: a cidade que marcou -7,8°C #paranaensenomapa #parana #generalcarneiro",
    "quando": "2026-12-25T00:53:19+0000",
-   "views": 5,
+   "views": 150,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1488365612789439/"
   },
   {
    "titulo": "Guarapuava: a capital paranaense da cevada e do malte #paranaensenomapa #parana #guarapuava",
    "quando": "2026-12-24T23:09:04+0000",
-   "views": 19,
+   "views": 54,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2418262912297954/"
   },
   {
    "titulo": "Rancho Alegre D'Oeste: tilápia no tacho e soja #paranaensenomapa #parana #ranchoalegredoeste",
    "quando": "2026-12-24T19:20:31+0000",
-   "views": 54,
+   "views": 63,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1482970873391401/"
   },
   {
    "titulo": "Tomazina, a cidade da cachoeira de 150 metros #paranaensenomapa #parana #tomazina",
    "quando": "2026-12-24T19:02:23+0000",
-   "views": 129,
+   "views": 137,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1215718400889808/"
   },
@@ -827,14 +837,14 @@
   {
    "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #paranaensenomapa #parana #campinadosimao",
    "quando": "2026-12-23T08:37:17+0000",
-   "views": 73,
+   "views": 74,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1524250762910704/"
   },
   {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #paranaensenomapa #parana #moreirasales",
    "quando": "2026-12-23T03:54:59+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/2632506063930983/"
   },
@@ -1026,13 +1036,6 @@
    "views": 230,
    "segundos": 82,
    "link": "https://www.facebook.com/reel/2266575234295699/"
-  },
-  {
-   "titulo": "Colombo, PR: gruta, vinho e a maior colônia italiana do estado #ParanaenseNoMapa #Colombo #Paraná",
-   "quando": "2026-12-19T03:09:20+0000",
-   "views": 17,
-   "segundos": 103,
-   "link": "https://www.facebook.com/reel/1430078935867015/"
   }
  ],
  "pagina": {
@@ -1042,7 +1045,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 291,
-  "media_count": 171
+  "followers_count": 292,
+  "media_count": 172
  }
 }

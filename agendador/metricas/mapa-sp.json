@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-25T02:12:44+00:00",
+ "conferido": "2026-12-25T05:14:56+00:00",
  "reels": [
+  {
+   "id": "17939449332142039",
+   "quando": "2026-12-25T04:49:59+0000",
+   "legenda": "Mombuca SP: a cidade onde 98% da lavoura é cana #paulistanomapa #saopaulo #mombuca",
+   "link": "https://www.instagram.com/reel/DhW9Q3yhxV0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17939984979225326",
+   "quando": "2026-12-25T02:37:04+0000",
+   "legenda": "O teatro de 1890 de São Simão #paulistanomapa #saopaulo #saosimao",
+   "link": "https://www.instagram.com/reel/DhWt_qCBMKD/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17921743920559973",
    "quando": "2026-12-25T00:02:57+0000",
    "legenda": "Capital do Automóvel nasceu aqui! #paulistanomapa #saopaulo #saobernardodocampo",
    "link": "https://www.instagram.com/reel/DhWcZ-JBmEN/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 10,
    "comentarios": 4,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz de Valinhos, me ajuda aqui @carloscaca_valinhos e chama mais umas 400 pessoas",
     "Faz de Valinhos",
@@ -24,7 +42,7 @@
    "legenda": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
    "link": "https://www.instagram.com/reel/DhWCdfoO-_k/",
    "tipo": "REELS",
-   "curtidas": 38,
+   "curtidas": 40,
    "comentarios": 2,
    "comentarios_top": [
     "Porque não falou de Iaras/SP"
@@ -38,7 +56,7 @@
    "legenda": "Ribeirão Bonito: a cidade que vive de cana e laranja #paulistanomapa #saopaulo #ribeiraobonito",
    "link": "https://www.instagram.com/reel/DhVxMjnBGdS/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -47,7 +65,7 @@
    "legenda": "Catanduva: sem mar, sem capital e 7 bi de PIB #paulistanomapa #saopaulo #catanduva",
    "link": "https://www.instagram.com/reel/DhVoSYqzHcq/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -293,7 +311,7 @@
    "legenda": "Americana: fundada por americanos que fugiram da guerra #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhK9elTA9Ql/",
    "tipo": "REELS",
-   "curtidas": 18,
+   "curtidas": 19,
    "comentarios": 0
   },
   {
@@ -302,8 +320,8 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 444,
-   "comentarios": 37,
+   "curtidas": 454,
+   "comentarios": 39,
    "comentarios_top": [
     "\"Boféte\", \"ItaTinga\" 😂🤣😂🤣😂",
     "já morei em Botucatu ...... é bom pra quem é aposentado e com dinheiro .",
@@ -314,8 +332,8 @@
     "Amo Botucatu. Terra dos bons ares. Cidade excelente para residir.",
     "Ebaaaaa finalmente minha cidade apareceu"
    ],
-   "comentarios_lidos": 36,
-   "mapa_nos_comentarios": 1
+   "comentarios_lidos": 38,
+   "mapa_nos_comentarios": 2
   },
   {
    "id": "17952476520074281",
@@ -429,33 +447,31 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "17878902105636903",
-   "quando": "2026-12-19T12:30:07+0000",
-   "legenda": "Socorro: a cidade onde o rio vira pista de aventura #PaulistaNoMapa #Turismo #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhIVIeZtPb3/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "17998146303024784",
-   "quando": "2026-12-19T10:20:08+0000",
-   "legenda": "Campinas: a cidade que completou 250 anos em 2024 #PaulistaNoMapa #Turismo #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhIGQZxMydx/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #Shorts",
+   "quando": "2026-12-25T04:48:54Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Wb1WAbj0X5I"
+  },
+  {
+   "titulo": "O teatro de 1890 de São Simão #Shorts",
+   "quando": "2026-12-25T02:34:37Z",
+   "views": 24,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/PWqzNnNOauw"
+  },
+  {
    "titulo": "Capital do Automóvel nasceu aqui! #Shorts",
    "quando": "2026-12-25T00:00:14Z",
-   "views": 77,
-   "curtidas": 3,
-   "comentarios": 0,
+   "views": 159,
+   "curtidas": 4,
+   "comentarios": 1,
    "link": "https://youtu.be/yzpkNazU3z4"
   },
   {
@@ -469,15 +485,15 @@
   {
    "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #Shorts",
    "quando": "2026-12-24T17:43:22Z",
-   "views": 8,
+   "views": 12,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/xkHXYTm0q0g"
   },
   {
    "titulo": "Catanduva: sem mar, sem capital e 7 bi de PIB #Shorts",
    "quando": "2026-12-24T16:24:37Z",
-   "views": 119,
+   "views": 129,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/3eegBF2FPCs"
@@ -485,7 +501,7 @@
   {
    "titulo": "Pedra do Baú: a cidade de 1905 m que atrai quem escala #Shorts",
    "quando": "2026-12-23T21:10:18Z",
-   "views": 131,
+   "views": 142,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/u4kJGIoAGJo"
@@ -493,15 +509,15 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 405,
-   "curtidas": 12,
+   "views": 419,
+   "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
   },
   {
    "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #Shorts",
    "quando": "2026-12-23T17:09:58Z",
-   "views": 64,
+   "views": 65,
    "curtidas": 1,
    "comentarios": 5,
    "link": "https://youtu.be/OZgsi0Bs1Ow"
@@ -517,7 +533,7 @@
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
-   "views": 66,
+   "views": 71,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/MXwV9JBaO5c"
@@ -557,7 +573,7 @@
   {
    "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
    "quando": "2026-12-22T23:00:48Z",
-   "views": 93,
+   "views": 96,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/izZCjanHPKY"
@@ -565,7 +581,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 400,
+   "views": 401,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
@@ -581,7 +597,7 @@
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 109,
+   "views": 111,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
@@ -589,7 +605,7 @@
   {
    "titulo": "Já imaginou uma gruta com piscinas naturais em Arapeí? #Shorts",
    "quando": "2026-12-22T16:23:50Z",
-   "views": 85,
+   "views": 87,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/FofVxQtB5aU"
@@ -605,7 +621,7 @@
   {
    "titulo": "Santa Rosa de Viterbo: a cidade que mudou de nome e lutou pelo antigo #Shorts",
    "quando": "2026-12-20T22:19:14Z",
-   "views": 53,
+   "views": 55,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/uchHvsPrerQ"
@@ -613,7 +629,7 @@
   {
    "titulo": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #Shorts",
    "quando": "2026-12-20T20:08:18Z",
-   "views": 28,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_yXqcdGbK3A"
@@ -629,7 +645,7 @@
   {
    "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #Shorts",
    "quando": "2026-12-20T20:07:42Z",
-   "views": 39,
+   "views": 40,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3jj3jZo6ql8"
@@ -637,7 +653,7 @@
   {
    "titulo": "Potim: a cidade com nome de camarão que virou a Terra do Artesanato #Shorts",
    "quando": "2026-12-20T20:07:34Z",
-   "views": 110,
+   "views": 111,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/UX03ua7O7WQ"
@@ -661,7 +677,7 @@
   {
    "titulo": "Ouroeste: a cidade nova no papel com museu de 9 mil anos de história #Shorts",
    "quando": "2026-12-20T20:06:42Z",
-   "views": 93,
+   "views": 95,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/iYtjlYgyvTE"
@@ -669,7 +685,7 @@
   {
    "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #Shorts",
    "quando": "2026-12-20T20:05:27Z",
-   "views": 122,
+   "views": 124,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GwW7CzFsJlA"
@@ -693,7 +709,7 @@
   {
    "titulo": "Olímpia: procuravam petróleo e acharam água quente #Shorts",
    "quando": "2026-12-20T05:37:32Z",
-   "views": 292,
+   "views": 293,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/Wv03NkafdC4"
@@ -741,7 +757,7 @@
   {
    "titulo": "Atibaia: a Capital Nacional do Morango #Shorts",
    "quando": "2026-12-19T18:59:47Z",
-   "views": 174,
+   "views": 175,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hziFz1qE8T8"
@@ -753,36 +769,34 @@
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/ryGr8mmDFmY"
-  },
-  {
-   "titulo": "Socorro: a cidade onde o rio vira pista de aventura #Shorts",
-   "quando": "2026-12-19T12:28:46Z",
-   "views": 201,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/CDYnjk2KdLE"
-  },
-  {
-   "titulo": "Campinas: a cidade que completou 250 anos em 2024 #Shorts",
-   "quando": "2026-12-19T10:19:01Z",
-   "views": 298,
-   "curtidas": 6,
-   "comentarios": 0,
-   "link": "https://youtu.be/UV_tQKR_ISE"
   }
  ],
  "facebook": [
   {
+   "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #paulistanomapa #saopaulo #mombuca",
+   "quando": "2026-12-25T05:08:04+0000",
+   "views": 0,
+   "segundos": 98,
+   "link": "https://www.facebook.com/reel/1192185969873002/"
+  },
+  {
+   "titulo": "O teatro de 1890 de São Simão #paulistanomapa #saopaulo #saosimao",
+   "quando": "2026-12-25T03:00:17+0000",
+   "views": 105,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/1159172806882190/"
+  },
+  {
    "titulo": "Capital do Automóvel nasceu aqui! #paulistanomapa #saopaulo #saobernardodocampo",
    "quando": "2026-12-25T00:23:27+0000",
-   "views": 260,
+   "views": 262,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/29779431458340671/"
   },
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
    "quando": "2026-12-24T20:38:47+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1184111287504247/"
   },
@@ -1037,20 +1051,6 @@
    "views": 0,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1138241445934966/"
-  },
-  {
-   "titulo": "Socorro: a cidade onde o rio vira pista de aventura #PaulistaNoMapa #Turismo #SãoPaulo",
-   "quando": "2026-12-19T12:52:29+0000",
-   "views": 7,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/1169221185724354/"
-  },
-  {
-   "titulo": "Campinas: a cidade que completou 250 anos em 2024 #PaulistaNoMapa #Turismo #SãoPaulo",
-   "quando": "2026-12-19T10:43:03+0000",
-   "views": 212,
-   "segundos": 86,
-   "link": "https://www.facebook.com/reel/2934581296921760/"
   }
  ],
  "pagina": {
@@ -1060,7 +1060,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 435,
-  "media_count": 170
+  "followers_count": 442,
+  "media_count": 172
  }
 }

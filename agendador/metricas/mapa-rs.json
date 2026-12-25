@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-25T02:12:44+00:00",
+ "conferido": "2026-12-25T05:14:56+00:00",
  "reels": [
+  {
+   "id": "17922884436550959",
+   "quando": "2026-12-25T04:58:09+0000",
+   "legenda": "Novo Xingu: nome de rio de MT, mas fica no RS! #gauchonomapa #rs #novoxingu",
+   "link": "https://www.instagram.com/reel/DhW-Kk5hHzi/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18070169792674703",
    "quando": "2026-12-24T23:01:45+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhWVVkMt3BF/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18121559510604516",
@@ -31,19 +40,19 @@
    "legenda": "Picada Café: a cidade que nasceu de um café #gauchonomapa #rs #picadacafe",
    "link": "https://www.instagram.com/reel/DhV7A4UhqXG/",
    "tipo": "REELS",
-   "curtidas": 15,
-   "comentarios": 10,
+   "curtidas": 17,
+   "comentarios": 11,
    "comentarios_top": [
     "Formigueiro",
     "Formigueiro",
     "Formigueiro",
     "Formigueiro",
-    "Formigueiro",
+    "Giruá",
     "Formigueiro",
     "Formigueiro",
     "Formigueiro"
    ],
-   "comentarios_lidos": 10,
+   "comentarios_lidos": 11,
    "mapa_nos_comentarios": 0
   },
   {
@@ -52,19 +61,19 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 566,
-   "comentarios": 15,
+   "curtidas": 848,
+   "comentarios": 25,
    "comentarios_top": [
     "O mundo é um punhado de terra em volta do Alegrete",
     "Minha terra Alegrete, por ser de maioria petista, nunca sai do lugar",
     "Putz, a cidade é boa, a história é boa, mas que IA bagaceira 😂😂😂",
     "O que é campearada? E onde tem o tal pastel de ovelha aqui? Kkkkkkk",
-    "Uruguaiana manda e Alegrete está diminuindo não tem 75 mil habitantes",
+    "Eita meu baita chão, a cidade mais gaúcha do RS",
     "ALEGRETE É INTER 🚩",
-    "Quaraí",
-    "Me criei na sanga do Brandão passando a corlac e saint pastus.😅"
+    "Uruguaiana manda e Alegrete está diminuindo não tem 75 mil habitantes",
+    "Nosso Alegrete amado"
    ],
-   "comentarios_lidos": 14,
+   "comentarios_lidos": 24,
    "mapa_nos_comentarios": 0
   },
   {
@@ -217,7 +226,7 @@
    "legenda": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "link": "https://www.instagram.com/reel/DhQ_HCDyw-G/",
    "tipo": "REELS",
-   "curtidas": 87,
+   "curtidas": 88,
    "comentarios": 10,
    "comentarios_top": [
     "Importante nesta hora é boa assessoria jurídica",
@@ -372,7 +381,7 @@
    "legenda": "Uruguaiana: onde passam 600 caminhões por dia! 🚛 #gauchonomapa #riograndedosul #uruguaiana",
    "link": "https://www.instagram.com/reel/DhKVCbGBVBu/",
    "tipo": "REELS",
-   "curtidas": 799,
+   "curtidas": 801,
    "comentarios": 52,
    "comentarios_top": [
     "Minha linda cidade Natal ❤️ que saudades ❤️",
@@ -501,22 +510,21 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18117211658608188",
-   "quando": "2026-12-19T04:48:39+0000",
-   "legenda": "Gramado: a cidade da serra gaúcha com clima europeu #GauchoNoMapa #Turismo #Gramado",
-   "link": "https://www.instagram.com/reel/DhHgVpUvgER/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Novo Xingu: nome de rio de MT, mas fica no RS! #Shorts",
+   "quando": "2026-12-25T04:55:04Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/YSdfO-fNLR0"
+  },
+  {
    "titulo": "Farroupilha RS: a capital nacional do moscatel #Shorts",
    "quando": "2026-12-24T22:59:12Z",
-   "views": 29,
+   "views": 51,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Kq5Ei42Owo8"
@@ -524,7 +532,7 @@
   {
    "titulo": "Unistalda RS: terra de lã e mel #Shorts",
    "quando": "2026-12-24T21:01:32Z",
-   "views": 40,
+   "views": 52,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/LFFgPYRprl8"
@@ -540,7 +548,7 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #Shorts",
    "quando": "2026-12-24T18:24:21Z",
-   "views": 40,
+   "views": 43,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/AUmGDzMz7es"
@@ -564,7 +572,7 @@
   {
    "titulo": "Rio Pardo: a Tranqueira Invicta do Rio Grande do Sul #Shorts",
    "quando": "2026-12-23T18:31:17Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/StSRtkuRIek"
@@ -572,7 +580,7 @@
   {
    "titulo": "Vila Nova do Sul: 22 mil kg de lã com só 3 mil moradores #Shorts",
    "quando": "2026-12-23T14:09:34Z",
-   "views": 145,
+   "views": 148,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/838tjqOVMUA"
@@ -580,15 +588,15 @@
   {
    "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #Shorts",
    "quando": "2026-12-23T13:06:07Z",
-   "views": 93,
-   "curtidas": 5,
+   "views": 94,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cEJjWTBZc7k"
   },
   {
    "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #Shorts",
    "quando": "2026-12-23T10:57:59Z",
-   "views": 183,
+   "views": 184,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/J1fVEimRj2s"
@@ -788,7 +796,7 @@
   {
    "titulo": "Passo Fundo: a única Capital Nacional da Literatura #Shorts",
    "quando": "2026-12-19T17:19:43Z",
-   "views": 452,
+   "views": 453,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/c1cvcZTKKMM"
@@ -824,21 +832,20 @@
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/niIOVQlGmH0"
-  },
-  {
-   "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #Shorts",
-   "quando": "2026-12-19T04:46:58Z",
-   "views": 305,
-   "curtidas": 6,
-   "comentarios": 2,
-   "link": "https://youtu.be/MLTt-OyyuY0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Novo Xingu: nome de rio de MT, mas fica no RS! #gauchonomapa #rs #novoxingu",
+   "quando": "2026-12-25T04:58:15+0000",
+   "views": 0,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1207395251741514/"
+  },
+  {
    "titulo": "Farroupilha RS: a capital nacional do moscatel #gauchonomapa #riograndedosul #farroupilha",
    "quando": "2026-12-24T23:01:34+0000",
-   "views": 160,
+   "views": 173,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1867675077863145/"
   },
@@ -859,7 +866,7 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "quando": "2026-12-24T18:26:39+0000",
-   "views": 0,
+   "views": 3,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1005020005698964/"
   },
@@ -894,7 +901,7 @@
   {
    "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #gauchonomapa #riograndedosul #gravatai",
    "quando": "2026-12-23T13:08:40+0000",
-   "views": 132,
+   "views": 134,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1182306194213272/"
   },
@@ -1107,13 +1114,6 @@
    "views": 249,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/1187847330364010/"
-  },
-  {
-   "titulo": "Gramado: a cidade da serra gaúcha com clima europeu #GauchoNoMapa #Turismo #Gramado",
-   "quando": "2026-12-19T04:48:46+0000",
-   "views": 131,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1720861659437746/"
   }
  ],
  "pagina": {
@@ -1123,7 +1123,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 2618,
-  "media_count": 238
+  "followers_count": 2671,
+  "media_count": 239
  }
 }

@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-25T02:12:44+00:00",
+ "conferido": "2026-12-25T05:14:56+00:00",
  "reels": [
+  {
+   "id": "18082262168457763",
+   "quando": "2026-12-25T05:02:01+0000",
+   "legenda": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
+   "link": "https://www.instagram.com/reel/DhW-oZXNsUA/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18179246932393293",
+   "quando": "2026-12-25T02:18:18+0000",
+   "legenda": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #brasilnomapa #saopaulo #guarulhos",
+   "link": "https://www.instagram.com/reel/DhWr1JWzyJA/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18087384380711293",
    "quando": "2026-12-24T22:05:55+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhWO-lmTTjc/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18126037444941983",
@@ -62,7 +80,7 @@
    "legenda": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
    "link": "https://www.instagram.com/reel/DhSy5SZhi80/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -348,27 +366,25 @@
    "tipo": "REELS",
    "curtidas": 46,
    "comentarios": 0
-  },
-  {
-   "id": "17970169713236990",
-   "quando": "2026-12-17T19:49:08+0000",
-   "legenda": "Como a Ponte Rio-Niterói foi construída? #BrasilNoMapa #RioDeJaneiro #Niterói",
-   "link": "https://www.instagram.com/reel/DhD9ytVODzQ/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17956831521050109",
-   "quando": "2026-12-17T19:08:18+0000",
-   "legenda": "Como nasce o rio Amazonas? O Encontro das Águas #BrasilNoMapa #Manaus #Amazonas",
-   "link": "https://www.instagram.com/reel/DhD5ICVMn0h/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
+   "quando": "2026-12-25T05:00:01Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gdxtpeWh_Qo"
+  },
+  {
+   "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #Shorts",
+   "quando": "2026-12-25T02:15:36Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0L7Avu3_LyA"
+  },
   {
    "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #Shorts",
    "quando": "2026-12-24T22:04:09Z",
@@ -404,7 +420,7 @@
   {
    "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #Shorts",
    "quando": "2026-12-23T17:40:23Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zK4MdZsNy7g"
@@ -532,7 +548,7 @@
   {
    "titulo": "Terra Boa: a cidade que ganhou o nome da terra vermelha #Shorts",
    "quando": "2026-12-20T12:00:36Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uEeXTgJW6dA"
@@ -672,25 +688,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TreN-X2EZs0"
-  },
-  {
-   "titulo": "Como a Ponte Rio-Niterói foi construída? #Shorts",
-   "quando": "2026-12-17T19:51:31Z",
-   "views": 2,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/_SM_gze1sHU"
-  },
-  {
-   "titulo": "Como nasce o rio Amazonas? O Encontro das Águas #Shorts",
-   "quando": "2026-12-17T19:10:55Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/4013dgIAXvI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #brasilnomapa #saopaulo #guarulhos",
+   "quando": "2026-12-25T02:40:58+0000",
+   "views": 79,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1113131857852473/"
+  },
   {
    "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
    "quando": "2026-12-24T22:27:56+0000",
@@ -708,7 +715,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 161,
+   "views": 188,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
@@ -963,13 +970,6 @@
    "views": 252,
    "segundos": 70,
    "link": "https://www.facebook.com/reel/4581157298769672/"
-  },
-  {
-   "titulo": "Como nasce o rio Amazonas? O Encontro das Águas #BrasilNoMapa #Manaus #Amazonas",
-   "quando": "2026-12-17T19:10:40+0000",
-   "views": 254,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/1827936645090242/"
   }
  ],
  "pagina": {
@@ -980,6 +980,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 106,
-  "media_count": 142
+  "media_count": 144
  }
 }
