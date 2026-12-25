@@ -400,6 +400,11 @@ def confirmado(plat, it, pid):
             # Facebook pelo Instagram (postagem cruzada): procura na Página o Reel com a MESMA legenda. Achou = chegou. Não achou em 25 min = arquiva dizendo que NÃO chegou (fica no registro para conferência).
             d = meta(it); j = ja_postado("facebook", it)
             if j:
+                if mapa.eh(conta_id(it)):   # GRUPOS (25/12/2026): o Reel veio do Instagram sem o pedido de compartilhar no grupo da cidade; põe na legenda da Página. Se a Meta recusar, segue igual
+                    try:
+                        e = requests.post(f"{GRAPH}/{j}", data={"description": mapa.texto_fb(it), "access_token": d["fb_token"]}, timeout=60).json()
+                        print("  facebook: pedido de compartilhar no grupo", "OK" if e.get("success") else "recusado: " + str(e)[:160])
+                    except Exception as e: print("  facebook: pedido de grupo não entrou:", str(e)[:80])
                 r = requests.get(f"{GRAPH}/{j}", params={"fields": "permalink_url", "access_token": d["fb_token"]}, timeout=60).json()
                 return ("https://www.facebook.com" + r["permalink_url"]) if r.get("permalink_url") else f"facebook:{j}"
             try: idade = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(str(it.get("quando"))).astimezone(dt.timezone.utc)).total_seconds() / 60
