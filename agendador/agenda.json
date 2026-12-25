@@ -1280,7 +1280,10 @@
   "drive_id": "17WOgnMQ6HOSq0Sb00HXi0cTStAqNjqp9",
   "tamanho": 141348691,
   "ia": true,
-  "sha256": "78e4e6bd73215799c9fdee6cf7904c7a811cb1e583c7ce810f1288ca5dd4f530"
+  "sha256": "78e4e6bd73215799c9fdee6cf7904c7a811cb1e583c7ce810f1288ca5dd4f530",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3530904.mp4",
+  "gh_asset": 938585346,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4313466-v2 Novo Xingu: nome de rio de MT, mas fica n",
