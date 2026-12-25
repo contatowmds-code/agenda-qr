@@ -21,3 +21,4 @@
 {"quando": "24/12 22:47", "sigla": "NO", "cidade": "Caroebe", "licao": "Lugar vale/sitio não entrega rio nem cacau; use ribeirinha e confirme na folha.", "motor": "cultura cacau não aparece em lavoura/sitio; lugar repetido é trocado pelo motor."}
 {"quando": "24/12 23:08", "sigla": "BR", "cidade": "Guarulhos", "licao": "Aeroporto não existe como modelo: usar torre com topo mirante e título com o nome; declarar objetos citados em cada cena para passar o mínimo de 5.", "motor": "Falta modelo de aeroporto/avião para cidades com aeroporto famoso."}
 {"quando": "24/12 23:49", "sigla": "SC", "cidade": "Mafra", "licao": "Palavra 'caminhões' na fala do trabalho faz o motor trocar passo por linha de montadora; evitar.", "motor": "detecção de montadora por palavra solta"}
+{"quando": "25/12 00:47", "sigla": "MT", "cidade": "Tabaporã", "licao": "Estátua de manto no cartão-postal parece figura religiosa; prefira obelisco em cidade sem marco conhecido.", "motor": ""}
