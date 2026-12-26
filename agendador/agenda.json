@@ -1145,5 +1145,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-br 5103403 Cuiabá: o centro da América do Sul fica aqui",
+  "arquivo": "videos/mapa-br-5103403.mp4",
+  "legenda": "Cuiabá: o centro da América do Sul fica aqui! #brasilnomapa #matogrosso #cuiaba",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T01:45:21-03:00",
+  "drive_id": "10loOyYnxm9jNUBudc47iWXz84h_nZHPr",
+  "tamanho": 155170705,
+  "ia": true,
+  "sha256": "31201bfd598f40076d61ed50654a049251723c1e82baf08d6a77966bcaf0c28b"
  }
 ]
