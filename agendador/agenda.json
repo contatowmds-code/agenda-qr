@@ -1336,7 +1336,10 @@
   "drive_id": "1qnWU9Vubl7kIsi6XXtUwQokh-Vj8AkUX",
   "tamanho": 182683013,
   "ia": true,
-  "sha256": "7af671c6571a2abdf76c85d58eaa918da757586a5ffa6b909430c0586f8e9193"
+  "sha256": "7af671c6571a2abdf76c85d58eaa918da757586a5ffa6b909430c0586f8e9193",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107800.mp4",
+  "gh_asset": 945759268,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1200807 Porto Acre: a cachoeira que nasceu em 202",
