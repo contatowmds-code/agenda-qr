@@ -1,15 +1,39 @@
 {
- "conferido": "2026-12-26T20:00:43+00:00",
+ "conferido": "2026-12-26T22:28:46+00:00",
  "reels": [
+  {
+   "id": "18152811367595256",
+   "quando": "2026-12-26T22:24:40+0000",
+   "legenda": "Pedra Bela: 70 vias de escalada e a Mega Tirolesa de 2 km #paulistanomapa #saopaulo #pedrabela",
+   "link": "https://www.instagram.com/reel/DhbawSHyH2U/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18231716794337366",
+   "quando": "2026-12-26T20:42:05+0000",
+   "legenda": "Guaraci: 1.600 ranchos na beira do rio Grande! #paulistanomapa #saopaulo #guaraci",
+   "link": "https://www.instagram.com/reel/DhbO9qIBOof/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Faz Silveiras",
+    "Guarujá"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18356854933267054",
    "quando": "2026-12-26T19:06:41+0000",
    "legenda": "Eldorado: terra da banana e da Caverna do Diabo! #paulistanomapa #saopaulo #eldorado",
    "link": "https://www.instagram.com/reel/DhbEDT_hKVe/",
    "tipo": "REELS",
-   "curtidas": 8,
+   "curtidas": 9,
    "comentarios": 30,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Juquitiba",
     "Juquitiba",
@@ -29,7 +53,7 @@
    "legenda": "Ribeirão Branco: a capital paulista do tomate #paulistanomapa #saopaulo #ribeiraobranco",
    "link": "https://www.instagram.com/reel/Dha73pNTsIM/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 6,
    "comentarios": 29,
    "comentarios_top": [
     "Juquitiba",
@@ -88,16 +112,19 @@
    "legenda": "Assis: Festa do Milho e o Horto com 5 mil hectares #paulistanomapa #sp #assis",
    "link": "https://www.instagram.com/reel/DhZ24AHhcH1/",
    "tipo": "REELS",
-   "curtidas": 86,
-   "comentarios": 6,
+   "curtidas": 115,
+   "comentarios": 9,
    "comentarios_top": [
+    "É muito buraco nas ruas, Saúde precisando de socorro.  IA precisa ser atualizada. Lamentável...",
+    "Ohhh que show abraço daqui da minha querida Assis-SP \"Cidade Fraternal \"👏👏👏",
+    "Passeia no eco Lago  sabe de nada  não falou da FICAR do Basquete do VOCEM",
     "Assis",
     "Paraguaçu pra ou roseta",
     "Tarumã SP",
     "Praia Grande",
     "Rio Grande da Serra"
    ],
-   "comentarios_lidos": 5,
+   "comentarios_lidos": 8,
    "mapa_nos_comentarios": 0
   },
   {
@@ -106,7 +133,7 @@
    "legenda": "Santo André: berço do primeiro polo petroquímico do Brasil #paulistanomapa #sp #santoandre",
    "link": "https://www.instagram.com/reel/DhZ2K8dqPqe/",
    "tipo": "REELS",
-   "curtidas": 56,
+   "curtidas": 59,
    "comentarios": 3,
    "comentarios_top": [
     "Embaúba!",
@@ -122,7 +149,7 @@
    "legenda": "Bauru: a terra do sanduíche com receita protegida por lei #paulistanomapa #sp #bauru",
    "link": "https://www.instagram.com/reel/DhZeNE3hkOG/",
    "tipo": "REELS",
-   "curtidas": 40,
+   "curtidas": 43,
    "comentarios": 6,
    "comentarios_top": [
     "Bauru tem muita mais que isso!!!",
@@ -141,7 +168,7 @@
    "legenda": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #paulistanomapa #saopaulo #dracena",
    "link": "https://www.instagram.com/reel/DhZQyOpsWuV/",
    "tipo": "REELS",
-   "curtidas": 52,
+   "curtidas": 53,
    "comentarios": 5,
    "comentarios_top": [
     "Cerqueira César-SP.",
@@ -245,8 +272,13 @@
    "legenda": "O teatro de 1890 de São Simão #paulistanomapa #saopaulo #saosimao",
    "link": "https://www.instagram.com/reel/DhWt_qCBMKD/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "São Simão é melhor!!"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17921743920559973",
@@ -320,7 +352,7 @@
    "legenda": "Ribeirão dos Índios, a terra da cana que faz 30 anos #paulistanomapa #saopaulo #ribeiraodosindios",
    "link": "https://www.instagram.com/reel/DhTIjp4M7wC/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 2,
    "comentarios_top": [
     "Guareí",
@@ -395,12 +427,7 @@
    "link": "https://www.instagram.com/reel/DhRppJUNZSX/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Guareí"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18048899228836028",
@@ -409,12 +436,7 @@
    "link": "https://www.instagram.com/reel/DhRiNw9BZ68/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Guarei SP"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17982093891176711",
@@ -484,40 +506,38 @@
    ],
    "comentarios_lidos": 5,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18111197810201430",
-   "quando": "2026-12-20T22:20:29+0000",
-   "legenda": "Santa Rosa de Viterbo: a cidade que mudou de nome e lutou pelo antigo #PaulistaNoMapa",
-   "link": "https://www.instagram.com/reel/DhL9fcSCc4X/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18158157700544547",
-   "quando": "2026-12-20T19:39:40+0000",
-   "legenda": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #PaulistaNoMapa",
-   "link": "https://www.instagram.com/reel/DhLrFrdN5tf/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Eldorado: terra da banana e da Caverna do Diabo! #Shorts",
-   "quando": "2026-12-26T19:05:12Z",
+   "titulo": "Pedra Bela: 70 vias de escalada e a Mega Tirolesa de 2 km #Shorts",
+   "quando": "2026-12-26T22:22:33Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/pW9HxYKKKVA"
+  },
+  {
+   "titulo": "Guaraci: 1.600 ranchos na beira do rio Grande! #Shorts",
+   "quando": "2026-12-26T20:40:24Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/PEKDAAz88UE"
+  },
+  {
+   "titulo": "Eldorado: terra da banana e da Caverna do Diabo! #Shorts",
+   "quando": "2026-12-26T19:05:12Z",
+   "views": 9,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/K_Uo_eKvKZk"
   },
   {
    "titulo": "Ribeirão Branco: a capital paulista do tomate #Shorts",
    "quando": "2026-12-26T17:52:47Z",
-   "views": 8,
-   "curtidas": 0,
+   "views": 11,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/g0zHm7PyJZ4"
   },
@@ -532,15 +552,15 @@
   {
    "titulo": "Jundiaí: a Terra da Uva e a Festa de 314 mil visitantes #Shorts",
    "quando": "2026-12-26T12:04:30Z",
-   "views": 135,
-   "curtidas": 7,
+   "views": 164,
+   "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/Cv3dOoxDIOE"
   },
   {
    "titulo": "Limeira: Capital Nacional da Joia Folheada! #Shorts",
    "quando": "2026-12-26T11:42:59Z",
-   "views": 88,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vtP8Xa9CR0Q"
@@ -556,7 +576,7 @@
   {
    "titulo": "Santo André: berço do primeiro polo petroquímico do Brasil #Shorts",
    "quando": "2026-12-26T07:42:52Z",
-   "views": 70,
+   "views": 75,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/0I37egL8SAM"
@@ -564,8 +584,8 @@
   {
    "titulo": "Bauru: a terra do sanduíche com receita protegida por lei #Shorts",
    "quando": "2026-12-26T04:14:22Z",
-   "views": 52,
-   "curtidas": 2,
+   "views": 57,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/u1Ac6kzk3Vw"
   },
@@ -580,7 +600,7 @@
   {
    "titulo": "Igaratá: a cidade que nasceu duas vezes, debaixo da represa #Shorts",
    "quando": "2026-12-26T00:08:18Z",
-   "views": 180,
+   "views": 182,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_uSh9tiC9rc"
@@ -588,16 +608,16 @@
   {
    "titulo": "Peruíbe: a Lama Negra de 120 mil anos #Shorts",
    "quando": "2026-12-25T22:07:42Z",
-   "views": 139,
-   "curtidas": 5,
+   "views": 145,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/w-d88wRMvBs"
   },
   {
    "titulo": "Nova Guataporanga: onde 83% da lavoura é cana #Shorts",
    "quando": "2026-12-25T20:11:08Z",
-   "views": 53,
-   "curtidas": 3,
+   "views": 54,
+   "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/kzkrzJOn3J4"
   },
@@ -612,7 +632,7 @@
   {
    "titulo": "Garça: o lago que vira Japão e o café premiado #Shorts",
    "quando": "2026-12-25T15:24:19Z",
-   "views": 38,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vEpNziFNzGk"
@@ -636,7 +656,7 @@
   {
    "titulo": "Sorocaba: a Manchester Paulista que já vendeu mulas #Shorts",
    "quando": "2026-12-25T07:03:19Z",
-   "views": 119,
+   "views": 124,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/GiBiL3W687I"
@@ -652,7 +672,7 @@
   {
    "titulo": "O teatro de 1890 de São Simão #Shorts",
    "quando": "2026-12-25T02:34:37Z",
-   "views": 83,
+   "views": 84,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PWqzNnNOauw"
@@ -700,7 +720,7 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 471,
+   "views": 472,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
@@ -708,7 +728,7 @@
   {
    "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #Shorts",
    "quando": "2026-12-23T17:09:58Z",
-   "views": 79,
+   "views": 81,
    "curtidas": 2,
    "comentarios": 5,
    "link": "https://youtu.be/OZgsi0Bs1Ow"
@@ -748,7 +768,7 @@
   {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 120,
+   "views": 121,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
@@ -772,7 +792,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 415,
+   "views": 418,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
@@ -808,25 +828,16 @@
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/sd0thdzlBfc"
-  },
-  {
-   "titulo": "Santa Rosa de Viterbo: a cidade que mudou de nome e lutou pelo antigo #Shorts",
-   "quando": "2026-12-20T22:19:14Z",
-   "views": 65,
-   "curtidas": 0,
-   "comentarios": 3,
-   "link": "https://youtu.be/uchHvsPrerQ"
-  },
-  {
-   "titulo": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #Shorts",
-   "quando": "2026-12-20T20:08:18Z",
-   "views": 38,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/_yXqcdGbK3A"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Guaraci: 1.600 ranchos na beira do rio Grande! #paulistanomapa #saopaulo #guaraci",
+   "quando": "2026-12-26T21:00:57+0000",
+   "views": 0,
+   "segundos": 122,
+   "link": "https://www.facebook.com/reel/1487883882880211/"
+  },
   {
    "titulo": "Eldorado: terra da banana e da Caverna do Diabo! #paulistanomapa #saopaulo #eldorado",
    "quando": "2026-12-26T19:27:12+0000",
@@ -844,7 +855,7 @@
   {
    "titulo": "Buritama: Prainha de rio com 83 quiosques! #paulistanomapa #saopaulo #buritama",
    "quando": "2026-12-26T14:51:17+0000",
-   "views": 242,
+   "views": 262,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1856711058900453/"
   },
@@ -872,7 +883,7 @@
   {
    "titulo": "Santo André: berço do primeiro polo petroquímico do Brasil #paulistanomapa #sp #santoandre",
    "quando": "2026-12-26T08:11:46+0000",
-   "views": 204,
+   "views": 205,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1388299263322024/"
   },
@@ -1099,23 +1110,16 @@
    "views": 0,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/1835579934225407/"
-  },
-  {
-   "titulo": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #PaulistaNoMapa",
-   "quando": "2026-12-20T19:43:20+0000",
-   "views": 1,
-   "segundos": 111,
-   "link": "https://www.facebook.com/reel/1641098741152383/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 35,
-  "fan_count": 35
+  "followers_count": 36,
+  "fan_count": 36
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 543,
-  "media_count": 189
+  "followers_count": 557,
+  "media_count": 191
  }
 }

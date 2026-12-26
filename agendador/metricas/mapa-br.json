@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-26T20:00:43+00:00",
+ "conferido": "2026-12-26T22:28:46+00:00",
  "reels": [
+  {
+   "id": "17916626853598339",
+   "quando": "2026-12-26T20:55:36+0000",
+   "legenda": "Porto Velho: as 3 caixas d'água que viraram a bandeira #brasilnomapa #rondonia #portovelho",
+   "link": "https://www.instagram.com/reel/DhbQjRSsqDj/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17985401466140722",
    "quando": "2026-12-26T18:44:01+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhbBfm_Bhj6/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18125930765071984",
@@ -380,18 +389,17 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18110838530262543",
-   "quando": "2026-12-20T12:03:34+0000",
-   "legenda": "Terra Boa: a cidade que ganhou o nome da terra vermelha #BrasilNoMapa #TerraBoa #Paraná",
-   "link": "https://www.instagram.com/reel/DhK23lJSqn7/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Porto Velho: as 3 caixas d'água que viraram a bandeira #Shorts",
+   "quando": "2026-12-26T20:53:39Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/gsOfqLsGkUU"
+  },
   {
    "titulo": "Natal: a Cidade do Sol com 300 dias de sol por ano #Shorts",
    "quando": "2026-12-26T18:41:58Z",
@@ -403,7 +411,7 @@
   {
    "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #Shorts",
    "quando": "2026-12-26T16:29:34Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/I2l3fU-tB3o"
@@ -411,7 +419,7 @@
   {
    "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #Shorts",
    "quando": "2026-12-26T16:26:14Z",
-   "views": 0,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kwSWacA8YqU"
@@ -427,7 +435,7 @@
   {
    "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #Shorts",
    "quando": "2026-12-26T10:28:46Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4hdD1CNReMM"
@@ -435,7 +443,7 @@
   {
    "titulo": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #Shorts",
    "quando": "2026-12-26T06:20:48Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2DAncnxYA0c"
@@ -443,7 +451,7 @@
   {
    "titulo": "Cuiabá: o centro da América do Sul fica aqui! #Shorts",
    "quando": "2026-12-26T04:48:06Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VysqRmFwbjQ"
@@ -451,7 +459,7 @@
   {
    "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
    "quando": "2026-12-26T03:40:22Z",
-   "views": 4,
+   "views": 9,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1EKLmrTLJSs"
@@ -467,7 +475,7 @@
   {
    "titulo": "Imperatriz: a praia do Cacau tem mesa dentro do rio! #Shorts",
    "quando": "2026-12-25T22:44:47Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qyV83VHiMk8"
@@ -507,7 +515,7 @@
   {
    "titulo": "Caapiranga, AM: a cidade do Festival do Cará #Shorts",
    "quando": "2026-12-25T13:04:15Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gPBsokHRMrg"
@@ -515,7 +523,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
-   "views": 13,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VuWSdVOSvnU"
@@ -703,21 +711,20 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/EBlXM9mjdQQ"
-  },
-  {
-   "titulo": "Terra Boa: a cidade que ganhou o nome da terra vermelha #Shorts",
-   "quando": "2026-12-20T12:00:36Z",
-   "views": 11,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/uEeXTgJW6dA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Porto Velho: as 3 caixas d'água que viraram a bandeira #brasilnomapa #rondonia #portovelho",
+   "quando": "2026-12-26T21:14:50+0000",
+   "views": 105,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/2254062062207019/"
+  },
+  {
    "titulo": "Natal: a Cidade do Sol com 300 dias de sol por ano #brasilnomapa #riograndedonorte #natal",
    "quando": "2026-12-26T19:03:45+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/2269889390607058/"
   },
@@ -731,7 +738,7 @@
   {
    "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #brasilnomapa #piaui #teresina",
    "quando": "2026-12-26T15:04:26+0000",
-   "views": 179,
+   "views": 191,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1164293309740057/"
   },
@@ -829,7 +836,7 @@
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "quando": "2026-12-25T07:41:21+0000",
-   "views": 213,
+   "views": 214,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1180674141380423/"
   },
@@ -976,7 +983,7 @@
   {
    "titulo": "Acari (RN): o açude que vira cachoeira no sertão #BrasilNoMapa #Brasil #Acari",
    "quando": "2026-12-21T03:20:59+0000",
-   "views": 220,
+   "views": 221,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1169394409015632/"
   },
@@ -986,13 +993,6 @@
    "views": 1,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2282408746015643/"
-  },
-  {
-   "titulo": "Terra Boa: a cidade que ganhou o nome da terra vermelha #BrasilNoMapa #TerraBoa #Paraná",
-   "quando": "2026-12-20T12:30:25+0000",
-   "views": 204,
-   "segundos": 108,
-   "link": "https://www.facebook.com/reel/1160694940192150/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 161
+  "media_count": 162
  }
 }

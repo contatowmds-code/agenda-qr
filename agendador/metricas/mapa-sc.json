@@ -1,15 +1,27 @@
 {
- "conferido": "2026-12-26T20:00:43+00:00",
+ "conferido": "2026-12-26T22:28:46+00:00",
  "reels": [
+  {
+   "id": "18585652321078749",
+   "quando": "2026-12-26T21:42:34+0000",
+   "legenda": "Jardinópolis: terra da soja com cachoeira própria #catarinensenomapa #santacatarina #jardinopolis",
+   "link": "https://www.instagram.com/reel/DhbV7UdhFv6/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18169603795498367",
    "quando": "2026-12-26T19:48:11+0000",
    "legenda": "Dona Emma: casa enxaimel de 1924 e 67% da lavoura é fumo #catarinensenomapa #santacatarina #donaemma",
    "link": "https://www.instagram.com/reel/DhbI1hQqd9_/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [],
+   "comentarios_lidos": 0,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18144279994728710",
@@ -26,7 +38,7 @@
    "legenda": "Lajeado Grande: 9 milhões de litros de leite por ano! #catarinensenomapa #santacatarina #lajeadogrande",
    "link": "https://www.instagram.com/reel/Dhavt8Asych/",
    "tipo": "REELS",
-   "curtidas": 16,
+   "curtidas": 18,
    "comentarios": 1,
    "comentarios_top": [
     "Faz porto uniao na próxima??? Por favooooor😢😢😢"
@@ -215,7 +227,7 @@
    "legenda": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
    "tipo": "REELS",
-   "curtidas": 72,
+   "curtidas": 76,
    "comentarios": 1,
    "comentarios_top": [
     "Amoo meu Abdon Batista!! 👏👏🙌"
@@ -419,20 +431,19 @@
    "legenda": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #catarinensenomapa #santacatarina #xanxere",
    "link": "https://www.instagram.com/reel/DhL5Qj1izO1/",
    "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "17929609419447500",
-   "quando": "2026-12-20T19:08:26+0000",
-   "legenda": "Praia Grande: a Capital dos Cânions #CatarinenseNoMapa #PraiaGrande #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhLng4VwcEc/",
-   "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 5,
    "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Jardinópolis: terra da soja com cachoeira própria #Shorts",
+   "quando": "2026-12-26T21:40:24Z",
+   "views": 3,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/3gdZcThvbk4"
+  },
   {
    "titulo": "Dona Emma: casa enxaimel de 1924 e 67% da lavoura é fumo #Shorts",
    "quando": "2026-12-26T19:45:50Z",
@@ -444,15 +455,15 @@
   {
    "titulo": "Bocaina do Sul: Cachoeira de Pinheiro Marcado e a capital do vime #Shorts",
    "quando": "2026-12-26T17:43:11Z",
-   "views": 5,
-   "curtidas": 0,
+   "views": 48,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/VZBYawz0-KM"
   },
   {
    "titulo": "Lajeado Grande: 9 milhões de litros de leite por ano! #Shorts",
    "quando": "2026-12-26T16:06:34Z",
-   "views": 5,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/KiiYkAkCw1A"
@@ -460,7 +471,7 @@
   {
    "titulo": "Braço do Trombudo: cachoeira de 22 metros! #Shorts",
    "quando": "2026-12-26T13:07:52Z",
-   "views": 52,
+   "views": 78,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YC9IKKOLGA4"
@@ -468,7 +479,7 @@
   {
    "titulo": "Cerro Negro: terra do morango e da lã na Serra #Shorts",
    "quando": "2026-12-26T10:46:12Z",
-   "views": 28,
+   "views": 39,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/yt_k6iZYilQ"
@@ -476,7 +487,7 @@
   {
    "titulo": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #Shorts",
    "quando": "2026-12-26T08:15:08Z",
-   "views": 194,
+   "views": 205,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vUYUUKgkpDc"
@@ -484,7 +495,7 @@
   {
    "titulo": "Ponte Alta do Norte: PANFEST de graça e a madeira de Brasília #Shorts",
    "quando": "2026-12-26T05:29:45Z",
-   "views": 66,
+   "views": 82,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4zPS9sB8VB0"
@@ -492,7 +503,7 @@
   {
    "titulo": "Barra Bonita: voo de asa delta de 190 km no Morro dos Ventos #Shorts",
    "quando": "2026-12-26T03:49:43Z",
-   "views": 18,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fHDwHW71ce4"
@@ -500,7 +511,7 @@
   {
    "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #Shorts",
    "quando": "2026-12-26T01:47:02Z",
-   "views": 82,
+   "views": 89,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/NpEBjDrE0iI"
@@ -508,7 +519,7 @@
   {
    "titulo": "Araquari: Festa do Caranguejo e arroz #Shorts",
    "quando": "2026-12-25T23:50:37Z",
-   "views": 17,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Yu4gK4J7ab8"
@@ -516,7 +527,7 @@
   {
    "titulo": "Vargem SC: 2,6 mil moradores e a Expo Vargem #Shorts",
    "quando": "2026-12-25T22:28:41Z",
-   "views": 169,
+   "views": 174,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/PEuVUeA2Sws"
@@ -524,7 +535,7 @@
   {
    "titulo": "São Pedro de Alcântara: a 1ª colônia alemã de SC #Shorts",
    "quando": "2026-12-25T19:44:13Z",
-   "views": 23,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/8HrosuP2Vsg"
@@ -532,7 +543,7 @@
   {
    "titulo": "Imbituba: Capital Nacional da Baleia Franca e Praia do Rosa #Shorts",
    "quando": "2026-12-25T17:42:41Z",
-   "views": 352,
+   "views": 372,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/0xSPGxX-PRs"
@@ -540,7 +551,7 @@
   {
    "titulo": "Doutor Pedrinho: 63 m de queda no Véu da Noiva #Shorts",
    "quando": "2026-12-25T16:22:23Z",
-   "views": 61,
+   "views": 64,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/CP7h-jQIkxo"
@@ -548,7 +559,7 @@
   {
    "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #Shorts",
    "quando": "2026-12-25T14:55:27Z",
-   "views": 87,
+   "views": 89,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ga9AcpoJ0Oc"
@@ -556,7 +567,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 495,
+   "views": 560,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
@@ -564,7 +575,7 @@
   {
    "titulo": "Capão Alto: o centro de eventos de R$ 3 milhões #Shorts",
    "quando": "2026-12-25T12:35:41Z",
-   "views": 156,
+   "views": 159,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/NPOsyx-bwMY"
@@ -580,15 +591,15 @@
   {
    "titulo": "Mafra: a cidade do ouro verde e do mel mais premiado #Shorts",
    "quando": "2026-12-25T02:53:38Z",
-   "views": 51,
-   "curtidas": 1,
+   "views": 54,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/XMPY80ie7Zw"
   },
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
    "quando": "2026-12-25T00:59:34Z",
-   "views": 443,
+   "views": 448,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/xFfsWHVEgI0"
@@ -596,7 +607,7 @@
   {
    "titulo": "Rio do Oeste: onde dois rios se encontram #Shorts",
    "quando": "2026-12-24T22:45:21Z",
-   "views": 1008,
+   "views": 1009,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/x-NRAl3zQu4"
@@ -604,7 +615,7 @@
   {
    "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #Shorts",
    "quando": "2026-12-24T20:02:09Z",
-   "views": 285,
+   "views": 286,
    "curtidas": 14,
    "comentarios": 4,
    "link": "https://youtu.be/7y6G2xwaLWo"
@@ -612,7 +623,7 @@
   {
    "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #Shorts",
    "quando": "2026-12-23T18:47:18Z",
-   "views": 262,
+   "views": 264,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/bZW8965g8-E"
@@ -620,7 +631,7 @@
   {
    "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
    "quando": "2026-12-23T16:16:59Z",
-   "views": 1311,
+   "views": 1312,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/33QeXQVtk3s"
@@ -628,7 +639,7 @@
   {
    "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
    "quando": "2026-12-23T13:52:58Z",
-   "views": 89,
+   "views": 91,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/UD4i6opAeRk"
@@ -636,7 +647,7 @@
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
    "quando": "2026-12-23T12:13:15Z",
-   "views": 59,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/GrTJ7r5kZ78"
@@ -644,7 +655,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 48,
+   "views": 50,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
@@ -652,7 +663,7 @@
   {
    "titulo": "Camboriú: a cidade onde o arroz manda #Shorts",
    "quando": "2026-12-23T07:59:46Z",
-   "views": 189,
+   "views": 191,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/3vq7lHxpML8"
@@ -660,7 +671,7 @@
   {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #Shorts",
    "quando": "2026-12-23T02:26:32Z",
-   "views": 50,
+   "views": 52,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kYFraFGNtU8"
@@ -668,7 +679,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 1045,
+   "views": 1046,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/mdjRisR6TTo"
@@ -676,7 +687,7 @@
   {
    "titulo": "Palhoça: nasceu de casas de palha! #Shorts",
    "quando": "2026-12-22T23:49:43Z",
-   "views": 316,
+   "views": 317,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/-zRCK7hVAR8"
@@ -684,7 +695,7 @@
   {
    "titulo": "A capital catarinense da bolacha artesanal! #Shorts",
    "quando": "2026-12-22T20:47:40Z",
-   "views": 61,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Od0ws7TdbZE"
@@ -692,7 +703,7 @@
   {
    "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #Shorts",
    "quando": "2026-12-22T18:09:10Z",
-   "views": 88,
+   "views": 89,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zybkqD9_kz4"
@@ -700,7 +711,7 @@
   {
    "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #Shorts",
    "quando": "2026-12-22T15:57:27Z",
-   "views": 129,
+   "views": 131,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cShT3GuVgVI"
@@ -708,7 +719,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 178,
+   "views": 182,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -716,7 +727,7 @@
   {
    "titulo": "Trombudo Central, terra da ardósia #Shorts",
    "quando": "2026-12-21T04:14:52Z",
-   "views": 100,
+   "views": 103,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/8Ibg_8McQyg"
@@ -724,7 +735,7 @@
   {
    "titulo": "Capinzal: a ponte pênsil de 1932 sobre o Rio do Peixe #Shorts",
    "quando": "2026-12-20T22:05:10Z",
-   "views": 40,
+   "views": 45,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/51Sh3qtvgcs"
@@ -732,7 +743,7 @@
   {
    "titulo": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #Shorts",
    "quando": "2026-12-20T21:41:12Z",
-   "views": 59,
+   "views": 62,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/XieKGAtW0a4"
@@ -740,21 +751,20 @@
   {
    "titulo": "Praia Grande: a Capital dos Cânions #Shorts",
    "quando": "2026-12-20T19:06:06Z",
-   "views": 45,
+   "views": 48,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/zT2tKsJtO_4"
-  },
-  {
-   "titulo": "Biguaçu: os arcos de pedra tombados perto da capital #Shorts",
-   "quando": "2026-12-20T16:08:06Z",
-   "views": 275,
-   "curtidas": 5,
-   "comentarios": 2,
-   "link": "https://youtu.be/PXS0ERV_eK8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Jardinópolis: terra da soja com cachoeira própria #catarinensenomapa #santacatarina #jardinopolis",
+   "quando": "2026-12-26T21:42:40+0000",
+   "views": 0,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1770574621362183/"
+  },
   {
    "titulo": "Dona Emma: casa enxaimel de 1924 e 67% da lavoura é fumo #catarinensenomapa #santacatarina #donaemma",
    "quando": "2026-12-26T19:48:17+0000",
@@ -779,7 +789,7 @@
   {
    "titulo": "Braço do Trombudo: cachoeira de 22 metros! #catarinensenomapa #sc #bracodotrombudo",
    "quando": "2026-12-26T13:10:28+0000",
-   "views": 215,
+   "views": 223,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1194151913193576/"
   },
@@ -940,7 +950,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #catarinensenomapa #santacatarina #guatambu",
    "quando": "2026-12-23T10:23:36+0000",
-   "views": 43,
+   "views": 45,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1195516409531505/"
   },
@@ -1027,13 +1037,6 @@
    "views": 3,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1863693984888479/"
-  },
-  {
-   "titulo": "Biguaçu: os arcos de pedra tombados perto da capital #CatarinenseNoMapa #Biguaçu #SantaCatarina",
-   "quando": "2026-12-20T16:10:32+0000",
-   "views": 1,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/2426841051475743/"
   }
  ],
  "pagina": {
@@ -1043,7 +1046,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13633,
-  "media_count": 267
+  "followers_count": 13635,
+  "media_count": 268
  }
 }
