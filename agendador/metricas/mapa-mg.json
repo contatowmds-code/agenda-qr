@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-26T03:21:53+00:00",
+ "conferido": "2026-12-26T05:51:10+00:00",
  "reels": [
+  {
+   "id": "18145534420550899",
+   "quando": "2026-12-26T04:24:17+0000",
+   "legenda": "Nanuque: Pedra do Fritz, paredão de granito de 400 metros #mineironomapa #minasgerais #nanuque",
+   "link": "https://www.instagram.com/reel/DhZfGUcpwhj/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17963235216292394",
    "quando": "2026-12-26T02:07:02+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhZPZZ_tPhL/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18184738861433469",
@@ -458,30 +467,29 @@
    "tipo": "REELS",
    "curtidas": 27,
    "comentarios": 0
-  },
-  {
-   "id": "17919553353584836",
-   "quando": "2026-12-20T10:06:22+0000",
-   "legenda": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhKpcr8SQ0u/",
-   "tipo": "REELS",
-   "curtidas": 62,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Nanuque: Pedra do Fritz, paredão de granito de 400 metros #Shorts",
+   "quando": "2026-12-26T04:21:33Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/KR8sqDIU8T8"
+  },
+  {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #Shorts",
    "quando": "2026-12-26T02:05:02Z",
-   "views": 3,
-   "curtidas": 0,
+   "views": 7,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2Vhm9kd3RAs"
   },
   {
    "titulo": "Pains: a Pedra do Cálice tem 60 milhões de anos #Shorts",
    "quando": "2026-12-26T00:51:50Z",
-   "views": 23,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Oqr_aZ95MZY"
@@ -489,7 +497,7 @@
   {
    "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #Shorts",
    "quando": "2026-12-25T21:58:56Z",
-   "views": 48,
+   "views": 59,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2LMtXwtLs9M"
@@ -497,7 +505,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 51,
+   "views": 57,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -505,7 +513,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 111,
+   "views": 113,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -513,7 +521,7 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 79,
+   "views": 89,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
@@ -521,7 +529,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 103,
+   "views": 109,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -529,7 +537,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 148,
+   "views": 155,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
@@ -537,7 +545,7 @@
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #Shorts",
    "quando": "2026-12-25T06:38:29Z",
-   "views": 61,
+   "views": 63,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qv1kYr3_GYE"
@@ -553,7 +561,7 @@
   {
    "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
    "quando": "2026-12-25T02:00:35Z",
-   "views": 69,
+   "views": 76,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bTnKeGxEhR8"
@@ -561,7 +569,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 133,
+   "views": 136,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
@@ -577,7 +585,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 347,
+   "views": 350,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -585,7 +593,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 422,
+   "views": 425,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -601,7 +609,7 @@
   {
    "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
    "quando": "2026-12-23T16:47:33Z",
-   "views": 253,
+   "views": 254,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/ir9W7-Jrtd0"
@@ -641,7 +649,7 @@
   {
    "titulo": "Paraopeba MG: quase meio milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:42:47Z",
-   "views": 139,
+   "views": 140,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/uuu7vumXzqU"
@@ -729,7 +737,7 @@
   {
    "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #Shorts",
    "quando": "2026-12-20T16:48:30Z",
-   "views": 24,
+   "views": 26,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/WD_Q6qu49Nk"
@@ -781,21 +789,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/L8HxRr-FBFo"
-  },
-  {
-   "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #Shorts",
-   "quando": "2026-12-20T10:07:40Z",
-   "views": 24,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/G45zDLM-Jzw"
   }
  ],
  "facebook": [
   {
+   "titulo": "Nanuque: Pedra do Fritz, paredão de granito de 400 metros #mineironomapa #minasgerais #nanuque",
+   "quando": "2026-12-26T04:24:22+0000",
+   "views": 0,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1501227591380123/"
+  },
+  {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #mineironomapa #minasgerais #janauba",
    "quando": "2026-12-26T02:07:08+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/29744558318489156/"
   },
@@ -816,7 +823,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #mineironomapa #minasgerais #berilo",
    "quando": "2026-12-25T21:13:05+0000",
-   "views": 149,
+   "views": 152,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2771560896608031/"
   },
@@ -1033,7 +1040,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
    "quando": "2026-12-20T15:40:15+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1684769363117219/"
   },
@@ -1064,13 +1071,6 @@
    "views": 208,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1119242164479226/"
-  },
-  {
-   "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-20T10:06:13+0000",
-   "views": 227,
-   "segundos": 94,
-   "link": "https://www.facebook.com/reel/1192272123244440/"
   }
  ],
  "pagina": {
@@ -1080,7 +1080,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3456,
-  "media_count": 182
+  "followers_count": 3455,
+  "media_count": 183
  }
 }

@@ -1,15 +1,31 @@
 {
- "conferido": "2026-12-26T03:21:53+00:00",
+ "conferido": "2026-12-26T05:51:10+00:00",
  "reels": [
+  {
+   "id": "18109049321164809",
+   "quando": "2026-12-26T04:16:24+0000",
+   "legenda": "Bauru: a terra do sanduíche com receita protegida por lei #paulistanomapa #sp #bauru",
+   "link": "https://www.instagram.com/reel/DhZeNE3hkOG/",
+   "tipo": "REELS",
+   "curtidas": 21,
+   "comentarios": 3,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Guaiçara???",
+    "Cadê Mogi Guaçu?",
+    "Faz de Jaú onde eu nasci e também dois córregos ou Guarapuã"
+   ],
+   "comentarios_lidos": 3,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18197991634406023",
    "quando": "2026-12-26T02:19:13+0000",
    "legenda": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #paulistanomapa #saopaulo #dracena",
    "link": "https://www.instagram.com/reel/DhZQyOpsWuV/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 41,
    "comentarios": 4,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Juquitiba",
     "Juquitiba",
@@ -25,7 +41,7 @@
    "legenda": "Igaratá: a cidade que nasceu duas vezes, debaixo da represa #paulistanomapa #sp #igarata",
    "link": "https://www.instagram.com/reel/DhZB8yNh5oR/",
    "tipo": "REELS",
-   "curtidas": 42,
+   "curtidas": 43,
    "comentarios": 0
   },
   {
@@ -421,7 +437,7 @@
    "legenda": "Já imaginou uma cidade chamada vento bom? Botucatu! #paulistanomapa #saopaulo #botucatu",
    "link": "https://www.instagram.com/reel/DhK5lbPuD9H/",
    "tipo": "REELS",
-   "curtidas": 492,
+   "curtidas": 494,
    "comentarios": 41,
    "comentarios_top": [
     "\"Boféte\", \"ItaTinga\" 😂🤣😂🤣😂",
@@ -453,46 +469,45 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18083326166406627",
-   "quando": "2026-12-20T08:44:58+0000",
-   "legenda": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhKgLX4BgnQ/",
-   "tipo": "REELS",
-   "curtidas": 101,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #Shorts",
-   "quando": "2026-12-26T02:16:56Z",
+   "titulo": "Bauru: a terra do sanduíche com receita protegida por lei #Shorts",
+   "quando": "2026-12-26T04:14:22Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/u1Ac6kzk3Vw"
+  },
+  {
+   "titulo": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #Shorts",
+   "quando": "2026-12-26T02:16:56Z",
+   "views": 15,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/eA69WyA6tEM"
   },
   {
    "titulo": "Igaratá: a cidade que nasceu duas vezes, debaixo da represa #Shorts",
    "quando": "2026-12-26T00:08:18Z",
-   "views": 96,
-   "curtidas": 2,
+   "views": 123,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_uSh9tiC9rc"
   },
   {
    "titulo": "Peruíbe: a Lama Negra de 120 mil anos #Shorts",
    "quando": "2026-12-25T22:07:42Z",
-   "views": 32,
-   "curtidas": 0,
+   "views": 81,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/w-d88wRMvBs"
   },
   {
    "titulo": "Nova Guataporanga: onde 83% da lavoura é cana #Shorts",
    "quando": "2026-12-25T20:11:08Z",
-   "views": 25,
+   "views": 47,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/kzkrzJOn3J4"
@@ -500,7 +515,7 @@
   {
    "titulo": "Guareí: a Prainha do rio do lobo guará e a tangerina #Shorts",
    "quando": "2026-12-25T16:36:34Z",
-   "views": 47,
+   "views": 64,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/nK8kdUbJ0K4"
@@ -508,7 +523,7 @@
   {
    "titulo": "Garça: o lago que vira Japão e o café premiado #Shorts",
    "quando": "2026-12-25T15:24:19Z",
-   "views": 18,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vEpNziFNzGk"
@@ -516,7 +531,7 @@
   {
    "titulo": "Lourdes, terra da quenga com só 1957 moradores #Shorts",
    "quando": "2026-12-25T10:39:52Z",
-   "views": 205,
+   "views": 216,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/lI3Sp79GkdQ"
@@ -524,7 +539,7 @@
   {
    "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #Shorts",
    "quando": "2026-12-25T08:32:39Z",
-   "views": 84,
+   "views": 89,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_9N9eV6ymtI"
@@ -532,7 +547,7 @@
   {
    "titulo": "Sorocaba: a Manchester Paulista que já vendeu mulas #Shorts",
    "quando": "2026-12-25T07:03:19Z",
-   "views": 95,
+   "views": 104,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/GiBiL3W687I"
@@ -540,7 +555,7 @@
   {
    "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #Shorts",
    "quando": "2026-12-25T04:48:54Z",
-   "views": 92,
+   "views": 96,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Wb1WAbj0X5I"
@@ -548,7 +563,7 @@
   {
    "titulo": "O teatro de 1890 de São Simão #Shorts",
    "quando": "2026-12-25T02:34:37Z",
-   "views": 67,
+   "views": 71,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PWqzNnNOauw"
@@ -556,7 +571,7 @@
   {
    "titulo": "Capital do Automóvel nasceu aqui! #Shorts",
    "quando": "2026-12-25T00:00:14Z",
-   "views": 226,
+   "views": 229,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/yzpkNazU3z4"
@@ -564,7 +579,7 @@
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #Shorts",
    "quando": "2026-12-24T20:15:06Z",
-   "views": 119,
+   "views": 124,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/-VB4YE4zYx0"
@@ -572,7 +587,7 @@
   {
    "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #Shorts",
    "quando": "2026-12-24T17:43:22Z",
-   "views": 19,
+   "views": 20,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/xkHXYTm0q0g"
@@ -596,7 +611,7 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 458,
+   "views": 462,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
@@ -620,7 +635,7 @@
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
-   "views": 80,
+   "views": 81,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/MXwV9JBaO5c"
@@ -644,7 +659,7 @@
   {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 111,
+   "views": 112,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
@@ -756,7 +771,7 @@
   {
    "titulo": "Já imaginou uma cidade chamada vento bom? Botucatu! #Shorts",
    "quando": "2026-12-20T20:07:11Z",
-   "views": 307,
+   "views": 309,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/8Uklf85v6d4"
@@ -776,17 +791,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GwW7CzFsJlA"
-  },
-  {
-   "titulo": "Iguape: a maior cidade de São Paulo em território #Shorts",
-   "quando": "2026-12-20T08:43:30Z",
-   "views": 497,
-   "curtidas": 19,
-   "comentarios": 0,
-   "link": "https://youtu.be/RQOHWDbZpt8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Bauru: a terra do sanduíche com receita protegida por lei #paulistanomapa #sp #bauru",
+   "quando": "2026-12-26T04:38:23+0000",
+   "views": 0,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1760492732155319/"
+  },
   {
    "titulo": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #paulistanomapa #saopaulo #dracena",
    "quando": "2026-12-26T02:27:02+0000",
@@ -839,7 +853,7 @@
   {
    "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #paulistanomapa #saopaulo #bocaina",
    "quando": "2026-12-25T08:56:09+0000",
-   "views": 308,
+   "views": 310,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1760171889066951/"
   },
@@ -1059,13 +1073,6 @@
    "views": 245,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1310770537918157/"
-  },
-  {
-   "titulo": "Iguape: a maior cidade de São Paulo em território #PaulistaNoMapa #Turismo #SãoPaulo",
-   "quando": "2026-12-20T09:09:09+0000",
-   "views": 217,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/2475880739816653/"
   }
  ],
  "pagina": {
@@ -1075,7 +1082,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 474,
-  "media_count": 181
+  "followers_count": 484,
+  "media_count": 182
  }
 }

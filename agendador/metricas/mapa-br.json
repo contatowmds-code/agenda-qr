@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-26T03:21:53+00:00",
+ "conferido": "2026-12-26T05:51:10+00:00",
  "reels": [
+  {
+   "id": "18103750190669651",
+   "quando": "2026-12-26T04:49:20+0000",
+   "legenda": "Cuiabá: o centro da América do Sul fica aqui! #brasilnomapa #matogrosso #cuiaba",
+   "link": "https://www.instagram.com/reel/DhZh94SB2FS/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Araxá/mg"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18147420868614229",
+   "quando": "2026-12-26T03:41:31+0000",
+   "legenda": "Três Lagoas: Capital Nacional da Celulose #brasilnomapa #matogrossodosul #treslagoas",
+   "link": "https://www.instagram.com/reel/DhZaNIpBTHZ/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "17975501342961130",
    "quando": "2026-12-26T00:41:07+0000",
@@ -9,7 +33,6 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz de Belém",
     "Continue"
@@ -359,27 +382,25 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18621828568070576",
-   "quando": "2026-12-20T00:21:07+0000",
-   "legenda": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
-   "link": "https://www.instagram.com/reel/DhJmgcoIEkg/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "17946290925396658",
-   "quando": "2026-12-19T13:33:11+0000",
-   "legenda": "Jericoacoara: a vila de ruas de areia onde carro não passa #BrasilNoMapa #Turismo #Jericoacoara",
-   "link": "https://www.instagram.com/reel/DhIcVFkuBV5/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Cuiabá: o centro da América do Sul fica aqui! #Shorts",
+   "quando": "2026-12-26T04:48:06Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/VysqRmFwbjQ"
+  },
+  {
+   "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
+   "quando": "2026-12-26T03:40:22Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/1EKLmrTLJSs"
+  },
   {
    "titulo": "Delta: a cidade da Ponte do Rio Grande de 1910 #Shorts",
    "quando": "2026-12-26T00:38:57Z",
@@ -455,7 +476,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
    "quando": "2026-12-25T05:00:01Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gdxtpeWh_Qo"
@@ -479,7 +500,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -583,7 +604,7 @@
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
    "quando": "2026-12-22T16:03:08Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/83leMlF5nyc"
@@ -683,25 +704,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/RlgXM6un8Tc"
-  },
-  {
-   "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
-   "quando": "2026-12-20T00:18:21Z",
-   "views": 17,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Xd731vNzTRI"
-  },
-  {
-   "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #Shorts",
-   "quando": "2026-12-19T13:31:09Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/FnJDVuY7Qn4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Cuiabá: o centro da América do Sul fica aqui! #brasilnomapa #matogrosso #cuiaba",
+   "quando": "2026-12-26T05:15:56+0000",
+   "views": 0,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1853335705586992/"
+  },
+  {
+   "titulo": "Três Lagoas: Capital Nacional da Celulose #brasilnomapa #matogrossodosul #treslagoas",
+   "quando": "2026-12-26T04:10:23+0000",
+   "views": 0,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/4178431129126083/"
+  },
   {
    "titulo": "Delta: a cidade da Ponte do Rio Grande de 1910 #brasilnomapa #minasgerais #delta",
    "quando": "2026-12-26T01:02:23+0000",
@@ -967,20 +986,6 @@
    "views": 1,
    "segundos": 81,
    "link": "https://www.facebook.com/reel/2115445262467148/"
-  },
-  {
-   "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
-   "quando": "2026-12-20T00:41:18+0000",
-   "views": 206,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1639922474026647/"
-  },
-  {
-   "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #BrasilNoMapa #Turismo #Jericoacoara",
-   "quando": "2026-12-19T13:54:43+0000",
-   "views": 146,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1144903258357115/"
   }
  ],
  "pagina": {
@@ -991,6 +996,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 107,
-  "media_count": 153
+  "media_count": 155
  }
 }
