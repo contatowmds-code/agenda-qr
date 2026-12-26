@@ -1287,7 +1287,10 @@
   "drive_id": "1PSvsP0gO51L60x-bgmUexE5bond7I1dz",
   "tamanho": 151085789,
   "ia": true,
-  "sha256": "c249256d2991eb3a2795b7f5775efc9d44064fa02f083f3f89a0eb00a8c162f9"
+  "sha256": "c249256d2991eb3a2795b7f5775efc9d44064fa02f083f3f89a0eb00a8c162f9",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3506003-v2.mp4",
+  "gh_asset": 944377749,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3144300 Nanuque: Pedra do Fritz, paredão de granito ",
