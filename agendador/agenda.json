@@ -1030,7 +1030,7 @@
    "facebook": "4178431129126083"
   },
   "erros": {
-   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
+   "tiktok": "buffer: [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop"
   },
   "fb_direto_em": "2026-12-26T04:10:21+00:00"
  },
