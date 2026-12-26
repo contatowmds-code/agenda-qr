@@ -396,7 +396,9 @@
    "facebook": "1434551918508116",
    "instagram": "18048899228836028"
   },
-  "erros": {},
+  "erros": {
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
+  },
   "fb_direto_em": "2026-12-23T02:36:48+00:00"
  },
  {
