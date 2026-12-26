@@ -512,7 +512,10 @@
    "instagram": "17920742430480325",
    "facebook": "1217080110670957"
   },
-  "fb_direto_em": "2026-12-23T14:05:07+00:00"
+  "fb_direto_em": "2026-12-23T14:05:07+00:00",
+  "erros": {
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
+  }
  },
  {
   "id": "mapa-mg 3153301 Presidente Kubitschek, MG: 1.109 m de altitu",
