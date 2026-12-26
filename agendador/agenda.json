@@ -1976,5 +1976,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-sp 3536802 Pedra Bela: 70 vias de escalada e a Mega Tir",
+  "arquivo": "videos/mapa-sp-3536802.mp4",
+  "legenda": "Pedra Bela: 70 vias de escalada e a Mega Tirolesa de 2 km #paulistanomapa #saopaulo #pedrabela",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T19:16:57-03:00",
+  "drive_id": "1iI59Gnp63G5XzNiNFxdkCaJqT-Ncjn_T",
+  "tamanho": 146348198,
+  "ia": true,
+  "sha256": "c2c4b37ca35e3fe27f3d00f9a045da322ace021b8108871a192690383d8901e4"
  }
 ]
