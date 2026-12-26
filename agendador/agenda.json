@@ -1315,7 +1315,10 @@
   "drive_id": "1qdwcCt4tNrwaeDIpX58Fuk10N437Cwiu",
   "tamanho": 144803722,
   "ia": true,
-  "sha256": "84776c3e85e0b35c7a9024c16e9d7dfa4e1470264fbf74f507636df7351d5c96"
+  "sha256": "84776c3e85e0b35c7a9024c16e9d7dfa4e1470264fbf74f507636df7351d5c96",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3144300.mp4",
+  "gh_asset": 944403262,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4318309 São Gabriel: a Terra dos Marechais e do muse",
