@@ -1553,7 +1553,10 @@
   "sha256": "6a47dd9a5fe97a18f324df601246d9b128a8c1f80d89b6d0d3518c986a32caa5",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3508108.mp4",
   "gh_asset": 946864799,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+  }
  },
  {
   "id": "mapa-mg 3136702-v2 Juiz de Fora: a Manchester Mineira",
