@@ -1643,7 +1643,10 @@
   "drive_id": "17piBcKgtA0MKle7tMnQz6R72Psg44O3s",
   "tamanho": 143230984,
   "ia": true,
-  "sha256": "1ce57da9bdc745cbd4368a0d81d6cb07bafa838f217eee00a33be522bcb67e75"
+  "sha256": "1ce57da9bdc745cbd4368a0d81d6cb07bafa838f217eee00a33be522bcb67e75",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3543006.mp4",
+  "gh_asset": 947803173,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4112751 Jesuítas: 17ª Festa do Leitão na Grelha",
