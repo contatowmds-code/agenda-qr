@@ -592,7 +592,10 @@
    "instagram": "18126045550948876",
    "facebook": "4129637300665966"
   },
-  "fb_direto_em": "2026-12-23T17:32:00+00:00"
+  "fb_direto_em": "2026-12-23T17:32:00+00:00",
+  "erros": {
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
+  }
  },
  {
   "id": "mapa-norte 1709807-v2 Ipueiras TO: a praia de rio com ilha n",
