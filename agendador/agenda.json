@@ -483,7 +483,10 @@
    "instagram": "18140047699739314",
    "facebook": "1552142426760980"
   },
-  "fb_direto_em": "2026-12-23T10:53:02+00:00"
+  "fb_direto_em": "2026-12-23T10:53:02+00:00",
+  "erros": {
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
+  }
  },
  {
   "id": "mapa-sp 3555000 Tupã, SP: a terra do ovo com parque de águas",
