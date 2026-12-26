@@ -1285,7 +1285,10 @@
   "drive_id": "1vk6o6uoZtLvwExZzWlr_3HVWulUjpgsl",
   "tamanho": 160393099,
   "ia": true,
-  "sha256": "05289ae4fec8e772d40de50d8e51c98a10a3bceb95037f968ff88cd112423203"
+  "sha256": "05289ae4fec8e772d40de50d8e51c98a10a3bceb95037f968ff88cd112423203",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3152501-v2.mp4",
+  "gh_asset": 945660841,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4315503 Restinga Sêca: arroz é metade das lavouras!",
