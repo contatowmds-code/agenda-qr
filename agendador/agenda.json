@@ -2062,5 +2062,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-mt 5106299 Paranaíta: a capital da energia de MT",
+  "arquivo": "videos/mapa-mt-5106299.mp4",
+  "legenda": "Paranaíta: a capital da energia de MT #matogrossonomapa #matogrosso #paranaita",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T20:26:58-03:00",
+  "drive_id": "1YpTxYhVr2nBQ_q-kg_DePX-wgyymNX75",
+  "tamanho": 152165215,
+  "ia": true,
+  "sha256": "895a0125da58a2d16659e3ade60a3916feff2828c3900e9327b3883a8cabc69c"
  }
 ]
