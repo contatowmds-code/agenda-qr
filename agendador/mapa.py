@@ -476,13 +476,18 @@ def buffer_canais():
     """Canais de TikTok de todas as contas do Buffer: [{n, org, id, nome}]. Guarda por 6 h para gastar pouca cota."""
     c = _bcache()
     if c.get("canais") is not None and c.get("ate", 0) > time.time(): return c["canais"]
-    if c.get("canais") and _bpausa(): return c["canais"]   # Buffer em pausa: segue com a lista que já tinha
-    canais = []
+    # CADA CONTA POR SI (26/12/2026): com a conta 1 sem cota, a lista inteira falhava depois que o robo reiniciava e PR, MG e MT (conta 2) tambem ficavam sem TikTok.
+    # Agora a conta que falhou mantem os canais que ja tinha e as outras seguem; lista incompleta e refeita em 30 min.
+    canais, falta = [], False; velhos = c.get("canais") or []
     for n, k in _bchaves():
-        for o in ((_bq(k, "query { account { organizations { id name } } }").get("account") or {}).get("organizations") or []):
-            for ch in (_bq(k, "query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name displayName service } }", {"o": o["id"]}).get("channels") or []):
-                if "tiktok" in str(ch.get("service", "")).lower(): canais.append({"n": n, "org": o["id"], "id": ch["id"], "nome": ch.get("displayName") or ch.get("name"), "name": ch.get("name")})
-    c["canais"] = canais; c["ate"] = time.time() + 6 * 3600; _bcache(c); return canais
+        try:
+            novos = []
+            for o in ((_bq(k, "query { account { organizations { id name } } }").get("account") or {}).get("organizations") or []):
+                for ch in (_bq(k, "query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name displayName service } }", {"o": o["id"]}).get("channels") or []):
+                    if "tiktok" in str(ch.get("service", "")).lower(): novos.append({"n": n, "org": o["id"], "id": ch["id"], "nome": ch.get("displayName") or ch.get("name"), "name": ch.get("name")})
+            canais += novos
+        except Exception as e: falta = True; canais += [v for v in velhos if v.get("n") == n]; print(f"  Buffer conta {n} indisponivel agora: {str(e)[:120]}")
+    c = _bcache(); c["canais"] = canais; c["ate"] = time.time() + (1800 if falta else 6 * 3600); _bcache(c); return canais
 def buffer_canal(conta):
     """Canal de TikTok deste perfil no Buffer (ou None). Nunca devolve canal de outro perfil."""
     if not _bchaves(): return None
