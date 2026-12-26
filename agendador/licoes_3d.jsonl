@@ -75,3 +75,4 @@
 {"quando": "26/12 03:16", "sigla": "PR", "cidade": "Nova Santa Rosa", "licao": "Cidade pequena: inclua na fala palavras de objetos livres (trigo, farinha, ovos, mel) para atingir 5 objetos sem repetir os recentes.", "motor": "agentes feitos pelo executor, sem subagentes"}
 {"quando": "26/12 03:58", "sigla": "MT", "cidade": "Barão de Melgaço", "licao": "Objeto de cozinha rústico (fogao_barril, cesto_vime) vira tronco/pão; prefira panela.", "motor": ""}
 {"quando": "26/12 04:54", "sigla": "PR", "cidade": "Teixeira Soares", "licao": "Objeto do passo e cena noturna escurecem; citar na fala só o que o motor desenha.", "motor": "estacao_trem não aparece em estrada/rua; praça noturna escura"}
+{"quando": "26/12 06:46", "sigla": "MG", "cidade": "Pouso Alegre", "licao": "incluir na fala palavras de 5 objetos livres", "motor": "passo colher morango sai como máquina"}
