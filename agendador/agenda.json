@@ -1720,5 +1720,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-sp 3514809 Eldorado: terra da banana e da Caverna do Di",
+  "arquivo": "videos/mapa-sp-3514809.mp4",
+  "legenda": "Eldorado: terra da banana e da Caverna do Diabo! #paulistanomapa #saopaulo #eldorado",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T15:59:53-03:00",
+  "drive_id": "1coEAYvlIVhvHgzjvDAR3EnbSyN23FW1-",
+  "tamanho": 179047563,
+  "ia": true,
+  "sha256": "a8e00013f7dae1196de5d6ac2bea3120cb4898d3bed76e6a870c68c0c5326401"
  }
 ]
