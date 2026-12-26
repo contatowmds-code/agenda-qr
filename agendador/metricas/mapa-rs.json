@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-26T11:23:29+00:00",
+ "conferido": "2026-12-26T14:23:12+00:00",
  "reels": [
+  {
+   "id": "18120718742168799",
+   "quando": "2026-12-26T14:13:45+0000",
+   "legenda": "Estrela: a Princesa do Vale e a linguiça de 1 tonelada #gauchonomapa #riograndedosul #estrela",
+   "link": "https://www.instagram.com/reel/DhaihysBG3P/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17897853240447160",
+   "quando": "2026-12-26T12:26:59+0000",
+   "legenda": "Dom Pedrito: a Capital da Paz do RS! #gauchonomapa #riograndedosul #dompedrito",
+   "link": "https://www.instagram.com/reel/DhaWRO2h-Dl/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "18124275866094378",
    "quando": "2026-12-26T09:59:00+0000",
    "legenda": "Restinga Sêca: arroz é metade das lavouras! #gauchonomapa #riograndedosul #restingaseca",
    "link": "https://www.instagram.com/reel/DhaFZ_uvaj7/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18134638087921069",
@@ -17,7 +35,7 @@
    "legenda": "São José do Norte: Capital Nacional da Cebola #gauchonomapa #saojosedonorte #rs",
    "link": "https://www.instagram.com/reel/DhZ-Kw-OwWn/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -73,7 +91,7 @@
    "legenda": "Novo Hamburgo: a Capital Nacional do Calçado #gauchonomapa #rs #novohamburgo",
    "link": "https://www.instagram.com/reel/DhYw_-NsL-Y/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 12,
    "comentarios": 1,
    "comentarios_top": [
     "Faz  FREDERICO WESTPHALEN."
@@ -148,15 +166,14 @@
    "legenda": "Santa Vitória do Palmar tem 4 faróis na costa #gauchonomapa #riograndedosul #santavitoriadopalmar",
    "link": "https://www.instagram.com/reel/DhXLQMPSk0j/",
    "tipo": "REELS",
-   "curtidas": 82,
-   "comentarios": 4,
+   "curtidas": 90,
+   "comentarios": 3,
    "comentarios_top": [
     "Showww parabéns pelo conteúdo",
     "Turuçu",
-    "Restinga seca plsss",
-    "Santiago"
+    "Restinga seca plsss"
    ],
-   "comentarios_lidos": 4,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -166,7 +183,12 @@
    "link": "https://www.instagram.com/reel/DhW-Kk5hHzi/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Alegrete"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18070169792674703",
@@ -213,20 +235,20 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 2234,
-   "comentarios": 94,
+   "curtidas": 2323,
+   "comentarios": 96,
    "comentarios_top": [
     "Não me perguntes onde fica o Alegrete, segue o rumo do teu próprio coração ❤️ Saudades do Baita Chão",
     "Refaz todos os vídeos! Não retrata as cidades corretamente.",
+    "Uruguaiana é o MAIOR bairro de Alegrete.",
     "Meu Deus do céu, que vídeo de merda, não dá mais para aquentar está IA.",
     "NO PASSADO,  TODAS AS CIDADES DA REGIÃO,  CERCA DE DE DEZ CIDADES,  ORIGINARAM-SE APÓS O DESMEMBRAMENTO DE ALEGRETE.",
     "Quando morava aí 1994 eu tinha 16 anos Alegrete tinha 78 mil habitantes não cresceu kk",
     "Putz, a narração foi feita pela IA do lules...",
-    "Então. A Frase \"quer colocar Porto Alegre dentro de Alegrete\" existe e aliás 15x. Achei que era ironia quando alguém surgia com essa frase",
-    "Uruguaiana é o MAIOR bairro de Alegrete."
+    "Então. A Frase \"quer colocar Porto Alegre dentro de Alegrete\" existe e aliás 15x. Achei que era ironia quando alguém surgia com essa frase"
    ],
    "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 6
+   "mapa_nos_comentarios": 5
   },
   {
    "id": "18153372997571904",
@@ -327,7 +349,7 @@
    "legenda": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #gauchonomapa #riograndedosul #manoelviana",
    "link": "https://www.instagram.com/reel/DhSNCO2B8oe/",
    "tipo": "REELS",
-   "curtidas": 19,
+   "curtidas": 22,
    "comentarios": 1
   },
   {
@@ -369,7 +391,7 @@
    "legenda": "Onde o Brasil, o Uruguai e a Argentina se encontram! #gauchonomapa #riograndedosul #barradoquarai",
    "link": "https://www.instagram.com/reel/DhQ_HCDyw-G/",
    "tipo": "REELS",
-   "curtidas": 91,
+   "curtidas": 92,
    "comentarios": 10,
    "comentarios_top": [
     "Importante nesta hora é boa assessoria jurídica",
@@ -483,37 +505,29 @@
    "tipo": "REELS",
    "curtidas": 15,
    "comentarios": 1
-  },
-  {
-   "id": "17882038815572434",
-   "quando": "2026-12-20T10:03:05+0000",
-   "legenda": "Gravataí: o morro menino de pedra e a cidade das montadoras #GauchoNoMapa #Gravatai #RioGrandeDoSul",
-   "link": "https://www.instagram.com/reel/DhKpE88paOB/",
-   "tipo": "REELS",
-   "curtidas": 43,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Pampa safari.so fechou faz  uns 10 anos",
-    "Tropa da Morada do Vale aqui 👆🏻"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18127469113917949",
-   "quando": "2026-12-20T09:57:50+0000",
-   "legenda": "Guabiju: a Capital Nacional do Guabiju! #gauchonomapa #riograndedosul #guabiju",
-   "link": "https://www.instagram.com/reel/DhKob0UNGg5/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Estrela: a Princesa do Vale e a linguiça de 1 tonelada #Shorts",
+   "quando": "2026-12-26T14:11:19Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0pMAB0vcPPQ"
+  },
+  {
+   "titulo": "Dom Pedrito: a Capital da Paz do RS! #Shorts",
+   "quando": "2026-12-26T12:24:08Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/TmV_6JBbpP0"
+  },
+  {
    "titulo": "Restinga Sêca: arroz é metade das lavouras! #Shorts",
    "quando": "2026-12-26T09:56:29Z",
-   "views": 1,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/v7I7V-QES_Q"
@@ -521,15 +535,15 @@
   {
    "titulo": "São José do Norte: Capital Nacional da Cebola #Shorts",
    "quando": "2026-12-26T08:52:51Z",
-   "views": 8,
+   "views": 47,
    "curtidas": 1,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/EIoZkVbQvt8"
   },
   {
    "titulo": "Teutônia: a Capital Nacional do Canto Coral #Shorts",
    "quando": "2026-12-26T05:59:44Z",
-   "views": 8,
+   "views": 18,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/u8Ih6q_w05M"
@@ -545,7 +559,7 @@
   {
    "titulo": "Capão do Leão: a colheita do arroz atrai 10 mil pessoas #Shorts",
    "quando": "2026-12-26T01:35:45Z",
-   "views": 36,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/TwxxkgFFl5k"
@@ -553,7 +567,7 @@
   {
    "titulo": "Formigueiro: 320 milhões de anos no arenito da Picada #Shorts",
    "quando": "2026-12-25T23:57:28Z",
-   "views": 83,
+   "views": 92,
    "curtidas": 0,
    "comentarios": 2,
    "link": "https://youtu.be/eeBj242XsZQ"
@@ -561,7 +575,7 @@
   {
    "titulo": "Novo Hamburgo: a Capital Nacional do Calçado #Shorts",
    "quando": "2026-12-25T21:38:35Z",
-   "views": 50,
+   "views": 52,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PYtc455R1JI"
@@ -569,7 +583,7 @@
   {
    "titulo": "Floriano Peixoto: a Festa Italiana que enche o Alto Uruguai #Shorts",
    "quando": "2026-12-25T19:55:31Z",
-   "views": 69,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/mMnd3u5F4eI"
@@ -577,9 +591,9 @@
   {
    "titulo": "Lavras do Sul: a Terra do Ouro do RS #Shorts",
    "quando": "2026-12-25T17:52:21Z",
-   "views": 54,
-   "curtidas": 1,
-   "comentarios": 2,
+   "views": 56,
+   "curtidas": 2,
+   "comentarios": 3,
    "link": "https://youtu.be/swF_hThOXuM"
   },
   {
@@ -601,7 +615,7 @@
   {
    "titulo": "São Pedro do Sul: a cidade gaúcha dos fósseis de 230 milhões de anos #Shorts",
    "quando": "2026-12-25T14:25:27Z",
-   "views": 152,
+   "views": 153,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/UyzC3yesrEg"
@@ -617,7 +631,7 @@
   {
    "titulo": "Novo Xingu: nome de rio de MT, mas fica no RS! #Shorts",
    "quando": "2026-12-25T04:55:04Z",
-   "views": 67,
+   "views": 70,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YSdfO-fNLR0"
@@ -633,7 +647,7 @@
   {
    "titulo": "Unistalda RS: terra de lã e mel #Shorts",
    "quando": "2026-12-24T21:01:32Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LFFgPYRprl8"
@@ -657,7 +671,7 @@
   {
    "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #Shorts",
    "quando": "2026-12-23T20:16:39Z",
-   "views": 107,
+   "views": 108,
    "curtidas": 4,
    "comentarios": 5,
    "link": "https://youtu.be/kXoil0_hW6w"
@@ -689,7 +703,7 @@
   {
    "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #Shorts",
    "quando": "2026-12-23T13:06:07Z",
-   "views": 98,
+   "views": 100,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cEJjWTBZc7k"
@@ -697,7 +711,7 @@
   {
    "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #Shorts",
    "quando": "2026-12-23T10:57:59Z",
-   "views": 186,
+   "views": 187,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/J1fVEimRj2s"
@@ -813,43 +827,41 @@
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/zCcG2jcukQA"
-  },
-  {
-   "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #Shorts",
-   "quando": "2026-12-20T10:00:37Z",
-   "views": 787,
-   "curtidas": 20,
-   "comentarios": 0,
-   "link": "https://youtu.be/yIi25HfpDO8"
-  },
-  {
-   "titulo": "Guabiju: a Capital Nacional do Guabiju! #Shorts",
-   "quando": "2026-12-20T09:54:57Z",
-   "views": 156,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/WsOysj8oXMA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Estrela: a Princesa do Vale e a linguiça de 1 tonelada #gauchonomapa #riograndedosul #estrela",
+   "quando": "2026-12-26T14:13:53+0000",
+   "views": 0,
+   "segundos": 117,
+   "link": "https://www.facebook.com/reel/1424882876228662/"
+  },
+  {
+   "titulo": "Dom Pedrito: a Capital da Paz do RS! #gauchonomapa #riograndedosul #dompedrito",
+   "quando": "2026-12-26T12:26:50+0000",
+   "views": 67,
+   "segundos": 118,
+   "link": "https://www.facebook.com/reel/1009989495204203/"
+  },
+  {
    "titulo": "Restinga Sêca: arroz é metade das lavouras! #gauchonomapa #riograndedosul #restingaseca",
    "quando": "2026-12-26T09:59:07+0000",
-   "views": 213,
+   "views": 217,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1848098983107569/"
   },
   {
    "titulo": "São José do Norte: Capital Nacional da Cebola #gauchonomapa #saojosedonorte #rs",
    "quando": "2026-12-26T08:55:45+0000",
-   "views": 202,
+   "views": 204,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1533068878711148/"
   },
   {
    "titulo": "Teutônia: a Capital Nacional do Canto Coral #gauchonomapa #rs #teutonia",
    "quando": "2026-12-26T06:02:00+0000",
-   "views": 2,
+   "views": 4,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1860037261880130/"
   },
@@ -863,7 +875,7 @@
   {
    "titulo": "Capão do Leão: a colheita do arroz atrai 10 mil pessoas #gauchonomapa #rs #capaodoleao",
    "quando": "2026-12-26T01:38:00+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1469524534895101/"
   },
@@ -898,14 +910,14 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 225,
+   "views": 229,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
   {
    "titulo": "Ipê RS: Capital Nacional da Agricultura Ecológica #gauchonomapa #riograndedosul #ipe",
    "quando": "2026-12-25T15:17:18+0000",
-   "views": 218,
+   "views": 219,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1174269395581057/"
   },
@@ -954,7 +966,7 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "quando": "2026-12-24T18:26:39+0000",
-   "views": 30,
+   "views": 36,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1005020005698964/"
   },
@@ -1003,7 +1015,7 @@
   {
    "titulo": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #gauchonomapa #riograndedosul #manoelviana",
    "quando": "2026-12-23T08:31:48+0000",
-   "views": 213,
+   "views": 216,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/3593730514169164/"
   },
@@ -1045,7 +1057,7 @@
   {
    "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
    "quando": "2026-12-22T16:54:56+0000",
-   "views": 250,
+   "views": 251,
    "segundos": 136,
    "link": "https://www.facebook.com/reel/1191535686593400/"
   },
@@ -1097,20 +1109,6 @@
    "views": 221,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1457348446553909/"
-  },
-  {
-   "titulo": "Gravataí: o morro menino de pedra e a cidade das montadoras #GauchoNoMapa #Gravatai #RioGrandeDoSul",
-   "quando": "2026-12-20T10:02:55+0000",
-   "views": 215,
-   "segundos": 106,
-   "link": "https://www.facebook.com/reel/1491194149148041/"
-  },
-  {
-   "titulo": "Guabiju: a Capital Nacional do Guabiju! #gauchonomapa #riograndedosul #guabiju",
-   "quando": "2026-12-20T09:57:40+0000",
-   "views": 124,
-   "segundos": 133,
-   "link": "https://www.facebook.com/reel/3123446057989125/"
   }
  ],
  "pagina": {
@@ -1120,7 +1118,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 3055,
-  "media_count": 252
+  "followers_count": 3088,
+  "media_count": 254
  }
 }

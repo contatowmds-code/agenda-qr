@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-26T11:23:29+00:00",
+ "conferido": "2026-12-26T14:23:12+00:00",
  "reels": [
+  {
+   "id": "17954660760359802",
+   "quando": "2026-12-26T13:40:59+0000",
+   "legenda": "Recife: a Veneza Brasileira com mais de 50 pontes #brasilnomapa #pernambuco #recife",
+   "link": "https://www.instagram.com/reel/DhaexmJIonF/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18144446942506320",
    "quando": "2026-12-26T10:29:58+0000",
    "legenda": "Campina Grande: 33 dias de forró no Parque do Povo #brasilnomapa #paraiba #campinagrande",
    "link": "https://www.instagram.com/reel/DhaI8_POB_Q/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18043464179906183",
@@ -17,8 +26,14 @@
    "legenda": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #brasilnomapa #para #belem",
    "link": "https://www.instagram.com/reel/DhZspQZB06G/",
    "tipo": "REELS",
-   "curtidas": 21,
-   "comentarios": 0
+   "curtidas": 60,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Castanhal por favor me nota fui o segundo a comentar.",
+    "Nasceu na Verdade em 12 de janeiro de 1616"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18103750190669651",
@@ -186,7 +201,7 @@
    "legenda": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
    "link": "https://www.instagram.com/reel/DhTcvwcy4vE/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -373,15 +388,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18352038136164914",
-   "quando": "2026-12-20T05:47:22+0000",
-   "legenda": "Mateiros: a cidade das águas onde é impossível afundar #BrasilNoMapa #Turismo #Tocantins",
-   "link": "https://www.instagram.com/reel/DhKL2OQiCIF/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
@@ -396,7 +402,7 @@
   {
    "titulo": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #Shorts",
    "quando": "2026-12-26T06:20:48Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2DAncnxYA0c"
@@ -524,7 +530,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #Shorts",
    "quando": "2026-12-24T16:07:44Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jQv8-0mPe6A"
@@ -708,6 +714,13 @@
  ],
  "facebook": [
   {
+   "titulo": "Recife: a Veneza Brasileira com mais de 50 pontes #brasilnomapa #pernambuco #recife",
+   "quando": "2026-12-26T13:44:12+0000",
+   "views": 1,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/30192906360399940/"
+  },
+  {
    "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #brasilnomapa #paraiba #campinagrande",
    "quando": "2026-12-26T10:53:46+0000",
    "views": 0,
@@ -794,7 +807,7 @@
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "quando": "2026-12-25T07:41:21+0000",
-   "views": 211,
+   "views": 213,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1180674141380423/"
   },
@@ -815,7 +828,7 @@
   {
    "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #brasilnomapa #brasil #pedramole",
    "quando": "2026-12-24T22:27:56+0000",
-   "views": 26,
+   "views": 27,
    "segundos": 96,
    "link": "https://www.facebook.com/reel/2448902742513794/"
   },
@@ -979,13 +992,6 @@
    "views": 212,
    "segundos": 78,
    "link": "https://www.facebook.com/reel/2610019679484714/"
-  },
-  {
-   "titulo": "Mateiros: a cidade das águas onde é impossível afundar #BrasilNoMapa #Turismo #Tocantins",
-   "quando": "2026-12-20T06:09:37+0000",
-   "views": 0,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1747576246795156/"
   }
  ],
  "pagina": {
@@ -995,7 +1001,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 109,
-  "media_count": 157
+  "followers_count": 112,
+  "media_count": 158
  }
 }
