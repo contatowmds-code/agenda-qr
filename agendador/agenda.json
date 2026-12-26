@@ -1611,7 +1611,8 @@
   "gh_asset": 946934345,
   "drive_apagado": true,
   "erros": {
-   "youtube": "youtube em espera até 26/12 13:19 (limite de envios do canal)"
+   "youtube": "youtube em espera até 26/12 13:19 (limite de envios do canal)",
+   "tiktok": "buffer: [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop"
   },
   "feito": {
    "instagram": "18117846533629360",
