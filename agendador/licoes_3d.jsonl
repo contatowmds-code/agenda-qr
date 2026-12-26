@@ -64,3 +64,4 @@
 {"quando": "25/12 22:30", "sigla": "RS", "cidade": "Capão do Leão", "licao": "cidade pequena sem ponto famoso: cartão livre com Estação Terras Baixas funcionou; agentes feitos pelo próprio executor, sem subagentes", "motor": ""}
 {"quando": "25/12 22:42", "sigla": "SC", "cidade": "Celso Ramos", "licao": "na/alinhamento do gosto pode colapsar tempos das palavras; use na='em' perto do fim", "motor": "alinhamento de palavras do bloco gosto saiu todo em 5.2s; cartao repetido é trocado por vale"}
 {"quando": "25/12 23:00", "sigla": "MG", "cidade": "Janaúba", "licao": "Cidade pequena: ações do passo recentes são bloqueadas; colher com cultura da fala passa no motor.", "motor": "pivo_irrigacao visto de cima fica escuro à noite"}
+{"quando": "26/12 00:34", "sigla": "BR", "cidade": "Três Lagoas", "licao": "barragem, livre, parque, lancha, serrar, esteira, linha e carregar estavam bloqueados por repetição", "motor": "agentes rodados por mim (sem subagentes)"}
