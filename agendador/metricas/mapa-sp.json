@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-26T05:51:10+00:00",
+ "conferido": "2026-12-26T08:51:30+00:00",
  "reels": [
+  {
+   "id": "18077031500685051",
+   "quando": "2026-12-26T07:52:00+0000",
+   "legenda": "Assis: Festa do Milho e o Horto com 5 mil hectares #paulistanomapa #sp #assis",
+   "link": "https://www.instagram.com/reel/DhZ24AHhcH1/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18663726652025700",
+   "quando": "2026-12-26T07:45:49+0000",
+   "legenda": "Santo André: berço do primeiro polo petroquímico do Brasil #paulistanomapa #sp #santoandre",
+   "link": "https://www.instagram.com/reel/DhZ2K8dqPqe/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0
+  },
   {
    "id": "18109049321164809",
    "quando": "2026-12-26T04:16:24+0000",
    "legenda": "Bauru: a terra do sanduíche com receita protegida por lei #paulistanomapa #sp #bauru",
    "link": "https://www.instagram.com/reel/DhZeNE3hkOG/",
    "tipo": "REELS",
-   "curtidas": 21,
+   "curtidas": 25,
    "comentarios": 3,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Guaiçara???",
     "Cadê Mogi Guaçu?",
@@ -24,7 +42,7 @@
    "legenda": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #paulistanomapa #saopaulo #dracena",
    "link": "https://www.instagram.com/reel/DhZQyOpsWuV/",
    "tipo": "REELS",
-   "curtidas": 41,
+   "curtidas": 45,
    "comentarios": 4,
    "comentarios_top": [
     "Juquitiba",
@@ -401,7 +419,7 @@
    "legenda": "Araçatuba: a Capital do Boi Gordo, onde uma praça fixava o preço do boi #PaulistaNoMapa",
    "link": "https://www.instagram.com/reel/DhLXIFPBLbX/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -451,39 +469,37 @@
    ],
    "comentarios_lidos": 40,
    "mapa_nos_comentarios": 2
-  },
-  {
-   "id": "17952476520074281",
-   "quando": "2026-12-20T11:36:43+0000",
-   "legenda": "Ouroeste: a cidade nova no papel com museu de 9 mil anos de história #PaulistaNoMapa #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhKz0yLimUU/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "18101159105679413",
-   "quando": "2026-12-20T09:35:45+0000",
-   "legenda": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhKl-sUIw6I/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Bauru: a terra do sanduíche com receita protegida por lei #Shorts",
-   "quando": "2026-12-26T04:14:22Z",
+   "titulo": "Assis: Festa do Milho e o Horto com 5 mil hectares #Shorts",
+   "quando": "2026-12-26T07:50:50Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/gDE6rlFGDyY"
+  },
+  {
+   "titulo": "Santo André: berço do primeiro polo petroquímico do Brasil #Shorts",
+   "quando": "2026-12-26T07:42:52Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0I37egL8SAM"
+  },
+  {
+   "titulo": "Bauru: a terra do sanduíche com receita protegida por lei #Shorts",
+   "quando": "2026-12-26T04:14:22Z",
+   "views": 24,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/u1Ac6kzk3Vw"
   },
   {
    "titulo": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #Shorts",
    "quando": "2026-12-26T02:16:56Z",
-   "views": 15,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/eA69WyA6tEM"
@@ -491,7 +507,7 @@
   {
    "titulo": "Igaratá: a cidade que nasceu duas vezes, debaixo da represa #Shorts",
    "quando": "2026-12-26T00:08:18Z",
-   "views": 123,
+   "views": 141,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_uSh9tiC9rc"
@@ -499,15 +515,15 @@
   {
    "titulo": "Peruíbe: a Lama Negra de 120 mil anos #Shorts",
    "quando": "2026-12-25T22:07:42Z",
-   "views": 81,
-   "curtidas": 2,
+   "views": 73,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/w-d88wRMvBs"
   },
   {
    "titulo": "Nova Guataporanga: onde 83% da lavoura é cana #Shorts",
    "quando": "2026-12-25T20:11:08Z",
-   "views": 47,
+   "views": 49,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/kzkrzJOn3J4"
@@ -515,7 +531,7 @@
   {
    "titulo": "Guareí: a Prainha do rio do lobo guará e a tangerina #Shorts",
    "quando": "2026-12-25T16:36:34Z",
-   "views": 64,
+   "views": 66,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/nK8kdUbJ0K4"
@@ -523,7 +539,7 @@
   {
    "titulo": "Garça: o lago que vira Japão e o café premiado #Shorts",
    "quando": "2026-12-25T15:24:19Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vEpNziFNzGk"
@@ -539,7 +555,7 @@
   {
    "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #Shorts",
    "quando": "2026-12-25T08:32:39Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_9N9eV6ymtI"
@@ -547,7 +563,7 @@
   {
    "titulo": "Sorocaba: a Manchester Paulista que já vendeu mulas #Shorts",
    "quando": "2026-12-25T07:03:19Z",
-   "views": 104,
+   "views": 108,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/GiBiL3W687I"
@@ -555,7 +571,7 @@
   {
    "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #Shorts",
    "quando": "2026-12-25T04:48:54Z",
-   "views": 96,
+   "views": 95,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Wb1WAbj0X5I"
@@ -563,7 +579,7 @@
   {
    "titulo": "O teatro de 1890 de São Simão #Shorts",
    "quando": "2026-12-25T02:34:37Z",
-   "views": 71,
+   "views": 69,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PWqzNnNOauw"
@@ -571,7 +587,7 @@
   {
    "titulo": "Capital do Automóvel nasceu aqui! #Shorts",
    "quando": "2026-12-25T00:00:14Z",
-   "views": 229,
+   "views": 230,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/yzpkNazU3z4"
@@ -579,7 +595,7 @@
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #Shorts",
    "quando": "2026-12-24T20:15:06Z",
-   "views": 124,
+   "views": 123,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/-VB4YE4zYx0"
@@ -603,7 +619,7 @@
   {
    "titulo": "Pedra do Baú: a cidade de 1905 m que atrai quem escala #Shorts",
    "quando": "2026-12-23T21:10:18Z",
-   "views": 152,
+   "views": 153,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/u4kJGIoAGJo"
@@ -611,7 +627,7 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 462,
+   "views": 465,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
@@ -619,7 +635,7 @@
   {
    "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #Shorts",
    "quando": "2026-12-23T17:09:58Z",
-   "views": 72,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 5,
    "link": "https://youtu.be/OZgsi0Bs1Ow"
@@ -635,7 +651,7 @@
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
-   "views": 81,
+   "views": 82,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/MXwV9JBaO5c"
@@ -659,7 +675,7 @@
   {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 112,
+   "views": 113,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
@@ -675,7 +691,7 @@
   {
    "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
    "quando": "2026-12-22T23:00:48Z",
-   "views": 101,
+   "views": 102,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/izZCjanHPKY"
@@ -683,7 +699,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 408,
+   "views": 409,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
@@ -699,7 +715,7 @@
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 114,
+   "views": 115,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
@@ -707,7 +723,7 @@
   {
    "titulo": "Já imaginou uma gruta com piscinas naturais em Arapeí? #Shorts",
    "quando": "2026-12-22T16:23:50Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/FofVxQtB5aU"
@@ -723,7 +739,7 @@
   {
    "titulo": "Santa Rosa de Viterbo: a cidade que mudou de nome e lutou pelo antigo #Shorts",
    "quando": "2026-12-20T22:19:14Z",
-   "views": 59,
+   "views": 60,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/uchHvsPrerQ"
@@ -747,7 +763,7 @@
   {
    "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #Shorts",
    "quando": "2026-12-20T20:07:42Z",
-   "views": 45,
+   "views": 47,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3jj3jZo6ql8"
@@ -771,29 +787,27 @@
   {
    "titulo": "Já imaginou uma cidade chamada vento bom? Botucatu! #Shorts",
    "quando": "2026-12-20T20:07:11Z",
-   "views": 309,
+   "views": 308,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/8Uklf85v6d4"
-  },
-  {
-   "titulo": "Ouroeste: a cidade nova no papel com museu de 9 mil anos de história #Shorts",
-   "quando": "2026-12-20T20:06:42Z",
-   "views": 97,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/iYtjlYgyvTE"
-  },
-  {
-   "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #Shorts",
-   "quando": "2026-12-20T20:05:27Z",
-   "views": 130,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/GwW7CzFsJlA"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Assis: Festa do Milho e o Horto com 5 mil hectares #paulistanomapa #sp #assis",
+   "quando": "2026-12-26T08:32:03+0000",
+   "views": 2,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/2238975510383838/"
+  },
+  {
+   "titulo": "Santo André: berço do primeiro polo petroquímico do Brasil #paulistanomapa #sp #santoandre",
+   "quando": "2026-12-26T08:11:46+0000",
+   "views": 7,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/1388299263322024/"
+  },
   {
    "titulo": "Bauru: a terra do sanduíche com receita protegida por lei #paulistanomapa #sp #bauru",
    "quando": "2026-12-26T04:38:23+0000",
@@ -1059,20 +1073,6 @@
    "views": 0,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1547855543884237/"
-  },
-  {
-   "titulo": "Ouroeste: a cidade nova no papel com museu de 9 mil anos de história #PaulistaNoMapa #SãoPaulo",
-   "quando": "2026-12-20T11:37:48+0000",
-   "views": 211,
-   "segundos": 100,
-   "link": "https://www.facebook.com/reel/1697552172034031/"
-  },
-  {
-   "titulo": "Itatiba: a cidade de 'muita pedra' que virou capital do móvel colonial #PaulistaNoMapa #SãoPaulo",
-   "quando": "2026-12-20T09:36:49+0000",
-   "views": 245,
-   "segundos": 99,
-   "link": "https://www.facebook.com/reel/1310770537918157/"
   }
  ],
  "pagina": {
@@ -1082,7 +1082,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 484,
-  "media_count": 182
+  "followers_count": 487,
+  "media_count": 184
  }
 }

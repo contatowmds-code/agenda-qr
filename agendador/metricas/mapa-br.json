@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-26T05:51:10+00:00",
+ "conferido": "2026-12-26T08:51:30+00:00",
  "reels": [
+  {
+   "id": "18043464179906183",
+   "quando": "2026-12-26T06:22:34+0000",
+   "legenda": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #brasilnomapa #para #belem",
+   "link": "https://www.instagram.com/reel/DhZspQZB06G/",
+   "tipo": "REELS",
+   "curtidas": 9,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18103750190669651",
    "quando": "2026-12-26T04:49:20+0000",
    "legenda": "Cuiabá: o centro da América do Sul fica aqui! #brasilnomapa #matogrosso #cuiaba",
    "link": "https://www.instagram.com/reel/DhZh94SB2FS/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Araxá/mg"
    ],
@@ -373,18 +382,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18140278885677600",
-   "quando": "2026-12-20T02:01:53+0000",
-   "legenda": "Olinda: o centro histórico com 1.500 imóveis em 1,2 km² #BrasilNoMapa #Turismo #Pernambuco",
-   "link": "https://www.instagram.com/reel/DhJyCLYBCgL/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #Shorts",
+   "quando": "2026-12-26T06:20:48Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2DAncnxYA0c"
+  },
   {
    "titulo": "Cuiabá: o centro da América do Sul fica aqui! #Shorts",
    "quando": "2026-12-26T04:48:06Z",
@@ -460,7 +468,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VuWSdVOSvnU"
@@ -604,7 +612,7 @@
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
    "quando": "2026-12-22T16:03:08Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/83leMlF5nyc"
@@ -696,17 +704,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NBr38PuyOkM"
-  },
-  {
-   "titulo": "Olinda: o centro histórico com 1.500 imóveis em 1,2 km² #Shorts",
-   "quando": "2026-12-20T01:59:57Z",
-   "views": 4,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/RlgXM6un8Tc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #brasilnomapa #para #belem",
+   "quando": "2026-12-26T06:39:35+0000",
+   "views": 0,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1711948070673072/"
+  },
   {
    "titulo": "Cuiabá: o centro da América do Sul fica aqui! #brasilnomapa #matogrosso #cuiaba",
    "quando": "2026-12-26T05:15:56+0000",
@@ -773,14 +780,14 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #brasilnomapa #acre #riobranco",
    "quando": "2026-12-25T09:43:14+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1031841139976944/"
   },
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "quando": "2026-12-25T07:41:21+0000",
-   "views": 209,
+   "views": 210,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1180674141380423/"
   },
@@ -979,13 +986,6 @@
    "views": 2,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1872038707207468/"
-  },
-  {
-   "titulo": "Olinda: o centro histórico com 1.500 imóveis em 1,2 km² #BrasilNoMapa #Turismo #Pernambuco",
-   "quando": "2026-12-20T02:28:00+0000",
-   "views": 1,
-   "segundos": 81,
-   "link": "https://www.facebook.com/reel/2115445262467148/"
   }
  ],
  "pagina": {
@@ -996,6 +996,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 107,
-  "media_count": 155
+  "media_count": 156
  }
 }

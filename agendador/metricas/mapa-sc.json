@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-26T05:51:10+00:00",
+ "conferido": "2026-12-26T08:51:30+00:00",
  "reels": [
+  {
+   "id": "18034271714702223",
+   "quando": "2026-12-26T08:17:27+0000",
+   "legenda": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #catarinensenomapa #santacatarina #castellobranco",
+   "link": "https://www.instagram.com/reel/DhZ5wHah7kx/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18130033550291049",
    "quando": "2026-12-26T05:32:01+0000",
    "legenda": "Ponte Alta do Norte: PANFEST de graça e a madeira de Brasília #catarinensenomapa #santacatarina #pontealtadonorte",
    "link": "https://www.instagram.com/reel/DhZm2qnh8I2/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "17920478907664375",
@@ -146,7 +155,7 @@
    "legenda": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
    "tipo": "REELS",
-   "curtidas": 18,
+   "curtidas": 21,
    "comentarios": 1,
    "comentarios_top": [
     "Amoo meu Abdon Batista!! 👏👏🙌"
@@ -411,30 +420,29 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18405316516160344",
-   "quando": "2026-12-20T10:49:04+0000",
-   "legenda": "Rio do Sul: a Ponte dos Arcos e as estações #CatarinenseNoMapa #Turismo #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhKuYhRTtuT/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Ponte Alta do Norte: PANFEST de graça e a madeira de Brasília #Shorts",
-   "quando": "2026-12-26T05:29:45Z",
+   "titulo": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #Shorts",
+   "quando": "2026-12-26T08:15:08Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vUYUUKgkpDc"
+  },
+  {
+   "titulo": "Ponte Alta do Norte: PANFEST de graça e a madeira de Brasília #Shorts",
+   "quando": "2026-12-26T05:29:45Z",
+   "views": 8,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4zPS9sB8VB0"
   },
   {
    "titulo": "Barra Bonita: voo de asa delta de 190 km no Morro dos Ventos #Shorts",
    "quando": "2026-12-26T03:49:43Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fHDwHW71ce4"
@@ -442,15 +450,15 @@
   {
    "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #Shorts",
    "quando": "2026-12-26T01:47:02Z",
-   "views": 21,
-   "curtidas": 0,
+   "views": 49,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/NpEBjDrE0iI"
   },
   {
    "titulo": "Araquari: Festa do Caranguejo e arroz #Shorts",
    "quando": "2026-12-25T23:50:37Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Yu4gK4J7ab8"
@@ -458,7 +466,7 @@
   {
    "titulo": "Vargem SC: 2,6 mil moradores e a Expo Vargem #Shorts",
    "quando": "2026-12-25T22:28:41Z",
-   "views": 109,
+   "views": 130,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PEuVUeA2Sws"
@@ -466,7 +474,7 @@
   {
    "titulo": "São Pedro de Alcântara: a 1ª colônia alemã de SC #Shorts",
    "quando": "2026-12-25T19:44:13Z",
-   "views": 12,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8HrosuP2Vsg"
@@ -474,7 +482,7 @@
   {
    "titulo": "Imbituba: Capital Nacional da Baleia Franca e Praia do Rosa #Shorts",
    "quando": "2026-12-25T17:42:41Z",
-   "views": 238,
+   "views": 292,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/0xSPGxX-PRs"
@@ -482,7 +490,7 @@
   {
    "titulo": "Doutor Pedrinho: 63 m de queda no Véu da Noiva #Shorts",
    "quando": "2026-12-25T16:22:23Z",
-   "views": 42,
+   "views": 56,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/CP7h-jQIkxo"
@@ -490,7 +498,7 @@
   {
    "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #Shorts",
    "quando": "2026-12-25T14:55:27Z",
-   "views": 66,
+   "views": 75,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ga9AcpoJ0Oc"
@@ -498,7 +506,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 407,
+   "views": 437,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
@@ -506,7 +514,7 @@
   {
    "titulo": "Capão Alto: o centro de eventos de R$ 3 milhões #Shorts",
    "quando": "2026-12-25T12:35:41Z",
-   "views": 132,
+   "views": 133,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/NPOsyx-bwMY"
@@ -514,15 +522,15 @@
   {
    "titulo": "Atalanta SC: a Capital Ecológica de Santa Catarina #Shorts",
    "quando": "2026-12-25T06:31:56Z",
-   "views": 259,
-   "curtidas": 10,
+   "views": 268,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/RkptaWvksas"
   },
   {
    "titulo": "Mafra: a cidade do ouro verde e do mel mais premiado #Shorts",
    "quando": "2026-12-25T02:53:38Z",
-   "views": 43,
+   "views": 46,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XMPY80ie7Zw"
@@ -530,7 +538,7 @@
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
    "quando": "2026-12-25T00:59:34Z",
-   "views": 405,
+   "views": 424,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/xFfsWHVEgI0"
@@ -538,7 +546,7 @@
   {
    "titulo": "Rio do Oeste: onde dois rios se encontram #Shorts",
    "quando": "2026-12-24T22:45:21Z",
-   "views": 918,
+   "views": 921,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/x-NRAl3zQu4"
@@ -546,7 +554,7 @@
   {
    "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #Shorts",
    "quando": "2026-12-24T20:02:09Z",
-   "views": 274,
+   "views": 276,
    "curtidas": 14,
    "comentarios": 4,
    "link": "https://youtu.be/7y6G2xwaLWo"
@@ -562,7 +570,7 @@
   {
    "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
    "quando": "2026-12-23T16:16:59Z",
-   "views": 1299,
+   "views": 1304,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/33QeXQVtk3s"
@@ -570,7 +578,7 @@
   {
    "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
    "quando": "2026-12-23T13:52:58Z",
-   "views": 80,
+   "views": 82,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/UD4i6opAeRk"
@@ -578,7 +586,7 @@
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
    "quando": "2026-12-23T12:13:15Z",
-   "views": 51,
+   "views": 53,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/GrTJ7r5kZ78"
@@ -586,7 +594,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 43,
+   "views": 45,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
@@ -594,7 +602,7 @@
   {
    "titulo": "Camboriú: a cidade onde o arroz manda #Shorts",
    "quando": "2026-12-23T07:59:46Z",
-   "views": 181,
+   "views": 183,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/3vq7lHxpML8"
@@ -602,7 +610,7 @@
   {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #Shorts",
    "quando": "2026-12-23T02:26:32Z",
-   "views": 41,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kYFraFGNtU8"
@@ -610,7 +618,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 1036,
+   "views": 1040,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/mdjRisR6TTo"
@@ -618,7 +626,7 @@
   {
    "titulo": "Palhoça: nasceu de casas de palha! #Shorts",
    "quando": "2026-12-22T23:49:43Z",
-   "views": 308,
+   "views": 311,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/-zRCK7hVAR8"
@@ -626,7 +634,7 @@
   {
    "titulo": "A capital catarinense da bolacha artesanal! #Shorts",
    "quando": "2026-12-22T20:47:40Z",
-   "views": 52,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Od0ws7TdbZE"
@@ -634,7 +642,7 @@
   {
    "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #Shorts",
    "quando": "2026-12-22T18:09:10Z",
-   "views": 83,
+   "views": 85,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zybkqD9_kz4"
@@ -642,7 +650,7 @@
   {
    "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #Shorts",
    "quando": "2026-12-22T15:57:27Z",
-   "views": 124,
+   "views": 125,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cShT3GuVgVI"
@@ -706,7 +714,7 @@
   {
    "titulo": "Concórdia: a cidade das 400 tecnologias pro campo #Shorts",
    "quando": "2026-12-20T14:27:24Z",
-   "views": 130,
+   "views": 132,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/gPgjCi11_Kw"
@@ -734,17 +742,16 @@
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/sikcBaaJ6ik"
-  },
-  {
-   "titulo": "Piçarras: 6 km de orla com Bandeira Azul #Shorts",
-   "quando": "2026-12-20T09:23:03Z",
-   "views": 214,
-   "curtidas": 6,
-   "comentarios": 2,
-   "link": "https://youtu.be/Po7WVIFU5iY"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #catarinensenomapa #santacatarina #castellobranco",
+   "quando": "2026-12-26T08:17:19+0000",
+   "views": 0,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1203603322089280/"
+  },
   {
    "titulo": "Ponte Alta do Norte: PANFEST de graça e a madeira de Brasília #catarinensenomapa #santacatarina #pontealtadonorte",
    "quando": "2026-12-26T05:32:06+0000",
@@ -832,7 +839,7 @@
   {
    "titulo": "Mafra: a cidade do ouro verde e do mel mais premiado #catarinensenomapa #sc #mafra",
    "quando": "2026-12-25T02:56:27+0000",
-   "views": 18,
+   "views": 19,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/4594419927489833/"
   },
@@ -1017,13 +1024,6 @@
    "views": 1,
    "segundos": 75,
    "link": "https://www.facebook.com/reel/1888322068911865/"
-  },
-  {
-   "titulo": "Piçarras: 6 km de orla com Bandeira Azul #CatarinenseNoMapa #Turismo #SantaCatarina",
-   "quando": "2026-12-20T09:25:08+0000",
-   "views": 8,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/2216274968966308/"
   }
  ],
  "pagina": {
@@ -1033,7 +1033,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13617,
-  "media_count": 261
+  "followers_count": 13615,
+  "media_count": 262
  }
 }

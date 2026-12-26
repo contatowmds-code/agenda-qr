@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-26T05:51:10+00:00",
+ "conferido": "2026-12-26T08:51:30+00:00",
  "reels": [
+  {
+   "id": "17919883356483000",
+   "quando": "2026-12-26T08:08:27+0000",
+   "legenda": "Januária: cachaça artesanal e as cavernas do Peruaçu #mineironomapa #minasgerais #januaria",
+   "link": "https://www.instagram.com/reel/DhZ4t5tOSKw/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17922609861265037",
+   "quando": "2026-12-26T06:09:15+0000",
+   "legenda": "Gonzaga: a cachoeira de 10 metros na BR-259 #mineironomapa #minasgerais #gonzaga",
+   "link": "https://www.instagram.com/reel/DhZrHnpKnz1/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18145534420550899",
    "quando": "2026-12-26T04:24:17+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhZfGUcpwhj/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17963235216292394",
@@ -444,36 +462,29 @@
    ],
    "comentarios_lidos": 11,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18120340958142700",
-   "quando": "2026-12-20T11:41:27+0000",
-   "legenda": "Curvelo: a terra do ouro branco e a estação que virou museu #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhK0VXyMFxD/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Falou sobre nossas cidades vizinhas mas não fala de Felixlândia😢"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18126813857053922",
-   "quando": "2026-12-20T11:06:48+0000",
-   "legenda": "Funilândia: a trilha com caverna, cânion e nascente #MineiroNoMapa #Funilândia #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhKwZKTBmK6/",
-   "tipo": "REELS",
-   "curtidas": 27,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Januária: cachaça artesanal e as cavernas do Peruaçu #Shorts",
+   "quando": "2026-12-26T08:05:57Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/R8JlPcNZYHA"
+  },
+  {
+   "titulo": "Gonzaga: a cachoeira de 10 metros na BR-259 #Shorts",
+   "quando": "2026-12-26T06:07:02Z",
+   "views": 28,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/PZrV9br7HX0"
+  },
+  {
    "titulo": "Nanuque: Pedra do Fritz, paredão de granito de 400 metros #Shorts",
    "quando": "2026-12-26T04:21:33Z",
-   "views": 0,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KR8sqDIU8T8"
@@ -481,15 +492,15 @@
   {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #Shorts",
    "quando": "2026-12-26T02:05:02Z",
-   "views": 7,
-   "curtidas": 1,
+   "views": 18,
+   "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2Vhm9kd3RAs"
   },
   {
    "titulo": "Pains: a Pedra do Cálice tem 60 milhões de anos #Shorts",
    "quando": "2026-12-26T00:51:50Z",
-   "views": 34,
+   "views": 43,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Oqr_aZ95MZY"
@@ -497,7 +508,7 @@
   {
    "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #Shorts",
    "quando": "2026-12-25T21:58:56Z",
-   "views": 59,
+   "views": 61,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2LMtXwtLs9M"
@@ -505,7 +516,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 57,
+   "views": 58,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -521,7 +532,7 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 89,
+   "views": 92,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
@@ -529,7 +540,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 109,
+   "views": 110,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -537,7 +548,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 155,
+   "views": 157,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
@@ -545,7 +556,7 @@
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #Shorts",
    "quando": "2026-12-25T06:38:29Z",
-   "views": 63,
+   "views": 65,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qv1kYr3_GYE"
@@ -553,7 +564,7 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 70,
+   "views": 71,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
@@ -561,7 +572,7 @@
   {
    "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
    "quando": "2026-12-25T02:00:35Z",
-   "views": 76,
+   "views": 77,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bTnKeGxEhR8"
@@ -569,7 +580,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 136,
+   "views": 137,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
@@ -585,7 +596,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 350,
+   "views": 352,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -593,7 +604,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 425,
+   "views": 426,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -753,7 +764,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
    "quando": "2026-12-20T15:36:58Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/x9BtUK3x-t0"
@@ -773,25 +784,23 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/8D89DYiWX6Q"
-  },
-  {
-   "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #Shorts",
-   "quando": "2026-12-20T11:39:10Z",
-   "views": 13,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/D3M5G0mb3KU"
-  },
-  {
-   "titulo": "Funilândia: a trilha com caverna, cânion e nascente #Shorts",
-   "quando": "2026-12-20T11:04:49Z",
-   "views": 8,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/L8HxRr-FBFo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Januária: cachaça artesanal e as cavernas do Peruaçu #mineironomapa #minasgerais #januaria",
+   "quando": "2026-12-26T08:08:33+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1493271790542180/"
+  },
+  {
+   "titulo": "Gonzaga: a cachoeira de 10 metros na BR-259 #mineironomapa #minasgerais #gonzaga",
+   "quando": "2026-12-26T06:09:22+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1180681138226638/"
+  },
   {
    "titulo": "Nanuque: Pedra do Fritz, paredão de granito de 400 metros #mineironomapa #minasgerais #nanuque",
    "quando": "2026-12-26T04:24:22+0000",
@@ -823,7 +832,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #mineironomapa #minasgerais #berilo",
    "quando": "2026-12-25T21:13:05+0000",
-   "views": 152,
+   "views": 153,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2771560896608031/"
   },
@@ -851,7 +860,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #mineironomapa #minasgerais #conselheiropena",
    "quando": "2026-12-25T08:49:16+0000",
-   "views": 155,
+   "views": 156,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1031304182832612/"
   },
@@ -1057,20 +1066,6 @@
    "views": 198,
    "segundos": 95,
    "link": "https://www.facebook.com/reel/30244153835274490/"
-  },
-  {
-   "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-20T11:41:35+0000",
-   "views": 100,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/4694506767462878/"
-  },
-  {
-   "titulo": "Funilândia: a trilha com caverna, cânion e nascente #MineiroNoMapa #Funilândia #MinasGerais",
-   "quando": "2026-12-20T11:06:55+0000",
-   "views": 208,
-   "segundos": 80,
-   "link": "https://www.facebook.com/reel/1119242164479226/"
   }
  ],
  "pagina": {
@@ -1081,6 +1076,6 @@
  "instagram_conta": {
   "username": "mineironomapa",
   "followers_count": 3455,
-  "media_count": 183
+  "media_count": 185
  }
 }

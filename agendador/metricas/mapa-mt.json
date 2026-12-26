@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-26T05:51:10+00:00",
+ "conferido": "2026-12-26T08:51:30+00:00",
  "reels": [
+  {
+   "id": "18026440559733003",
+   "quando": "2026-12-26T07:05:42+0000",
+   "legenda": "Barão de Melgaço: a cidade que a cheia do Pantanal cerca #matogrossonomapa #matogrosso #baraodemelgaco",
+   "link": "https://www.instagram.com/reel/DhZxiupyIBy/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "L"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18134662486699333",
    "quando": "2026-12-26T05:12:49+0000",
    "legenda": "São Félix do Araguaia: areia branca no Araguaia #matogrossonomapa #matogrosso #saofelixdoaraguaia",
    "link": "https://www.instagram.com/reel/DhZko-aB0tO/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18162677848517226",
@@ -351,7 +365,7 @@
    "legenda": "Dom Aquino, a terra da água mineral de MT! #matogrossonomapa #matogrosso #domaquino",
    "link": "https://www.instagram.com/reel/DhQXPyEhl92/",
    "tipo": "REELS",
-   "curtidas": 13,
+   "curtidas": 14,
    "comentarios": 2,
    "comentarios_top": [
     "Faz de Glória D'Oeste",
@@ -487,36 +501,29 @@
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18141555850678617",
-   "quando": "2026-12-20T06:49:37+0000",
-   "legenda": "Tangará da Serra: a cidade com nome de pássaro #MatoGrossoNoMapa #Turismo #Cerrado",
-   "link": "https://www.instagram.com/reel/DhKS9J2BkO4/",
-   "tipo": "REELS",
-   "curtidas": 40,
-   "comentarios": 2,
-   "comentarios_top": [
-    "❤️",
-    "Araputanga por favor"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Barão de Melgaço: a cidade que a cheia do Pantanal cerca #Shorts",
+   "quando": "2026-12-26T07:03:08Z",
+   "views": 15,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/zp5dEE_x3Jo"
+  },
+  {
    "titulo": "São Félix do Araguaia: areia branca no Araguaia #Shorts",
    "quando": "2026-12-26T05:10:46Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 39,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/_mQV_EW_An4"
   },
   {
    "titulo": "Alto Garças: ExpoGarças tem 5 noites de show grátis #Shorts",
    "quando": "2026-12-26T03:25:30Z",
-   "views": 16,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/FtG9U6vG5YE"
@@ -524,7 +531,7 @@
   {
    "titulo": "Nossa Senhora do Livramento: o Banana Folia e o ouro de Cocais #Shorts",
    "quando": "2026-12-26T01:13:43Z",
-   "views": 39,
+   "views": 60,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gZhvKL_4hyw"
@@ -532,7 +539,7 @@
   {
    "titulo": "Quatro Marcos: bolo de 57 metros e Expo Marcos! #Shorts",
    "quando": "2026-12-25T23:12:38Z",
-   "views": 17,
+   "views": 22,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zOEO3RInisc"
@@ -540,7 +547,7 @@
   {
    "titulo": "São José do Povo: 25 mil visitantes na Expo de 2 mil moradores #Shorts",
    "quando": "2026-12-25T21:15:40Z",
-   "views": 20,
+   "views": 26,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/U2KHJelt1lo"
@@ -548,7 +555,7 @@
   {
    "titulo": "Jangada: a cidade do pastel gigante #Shorts",
    "quando": "2026-12-25T19:14:12Z",
-   "views": 182,
+   "views": 207,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/y3Kip4STnwM"
@@ -556,7 +563,7 @@
   {
    "titulo": "Água Boa: Lagoa dos Buritis, o Cachote da cidade #Shorts",
    "quando": "2026-12-25T18:28:51Z",
-   "views": 100,
+   "views": 111,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ksBnh1i1w6g"
@@ -564,7 +571,7 @@
   {
    "titulo": "Figueirópolis D'Oeste MT: Festa do Peão e a BR-364 #Shorts",
    "quando": "2026-12-25T16:27:35Z",
-   "views": 124,
+   "views": 127,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/zxSRxZfrkvo"
@@ -580,7 +587,7 @@
   {
    "titulo": "Rosário Oeste: 45 m de queda e 470 degraus! #Shorts",
    "quando": "2026-12-25T10:03:26Z",
-   "views": 362,
+   "views": 378,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/h3qkk-7-qgg"
@@ -588,7 +595,7 @@
   {
    "titulo": "Santa Cruz do Xingu: soja de 867 milhões #Shorts",
    "quando": "2026-12-25T06:08:04Z",
-   "views": 499,
+   "views": 507,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/uEmlNa5DPwI"
@@ -596,7 +603,7 @@
   {
    "titulo": "Tabaporã: a cidade bonita do algodão em MT #Shorts",
    "quando": "2026-12-25T03:52:35Z",
-   "views": 81,
+   "views": 87,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/D36NfvFjKKs"
@@ -604,7 +611,7 @@
   {
    "titulo": "Jaciara tem queda de 30 metros e é a capital dos esportes radicais #Shorts",
    "quando": "2026-12-25T02:24:42Z",
-   "views": 526,
+   "views": 565,
    "curtidas": 16,
    "comentarios": 4,
    "link": "https://youtu.be/g2bRbvcgav4"
@@ -612,7 +619,7 @@
   {
    "titulo": "Glória D'Oeste: a terra da cana em MT #Shorts",
    "quando": "2026-12-24T22:33:36Z",
-   "views": 347,
+   "views": 359,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/DJgxwmlCrHE"
@@ -620,7 +627,7 @@
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #Shorts",
    "quando": "2026-12-24T19:43:37Z",
-   "views": 52,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FpIxog2dFg4"
@@ -628,7 +635,7 @@
   {
    "titulo": "Novo São Joaquim: terra do algodão e da soja #Shorts",
    "quando": "2026-12-24T16:19:21Z",
-   "views": 74,
+   "views": 77,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/sWwBWYPR3-U"
@@ -636,7 +643,7 @@
   {
    "titulo": "São Pedro da Cipa: 4 mil moradores e soja que rende 27 milhões #Shorts",
    "quando": "2026-12-23T19:57:22Z",
-   "views": 107,
+   "views": 109,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/jqB9Nznyjfs"
@@ -644,7 +651,7 @@
   {
    "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #Shorts",
    "quando": "2026-12-23T17:57:17Z",
-   "views": 149,
+   "views": 151,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/0AeBp7RAXSM"
@@ -652,7 +659,7 @@
   {
    "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #Shorts",
    "quando": "2026-12-23T15:50:18Z",
-   "views": 109,
+   "views": 111,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/5G5iqBWz2Z8"
@@ -660,7 +667,7 @@
   {
    "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #Shorts",
    "quando": "2026-12-23T13:28:02Z",
-   "views": 119,
+   "views": 121,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/A9ewYQ3gwxs"
@@ -668,7 +675,7 @@
   {
    "titulo": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #Shorts",
    "quando": "2026-12-23T11:15:14Z",
-   "views": 116,
+   "views": 118,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/MFBcxxhG2tc"
@@ -676,7 +683,7 @@
   {
    "titulo": "Arenápolis nasceu do diamante #Shorts",
    "quando": "2026-12-23T09:53:35Z",
-   "views": 624,
+   "views": 626,
    "curtidas": 21,
    "comentarios": 2,
    "link": "https://youtu.be/l1_Le42KXrM"
@@ -684,7 +691,7 @@
   {
    "titulo": "Sapezal MT: a gigante do algodão #Shorts",
    "quando": "2026-12-23T03:34:39Z",
-   "views": 81,
+   "views": 84,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/HzfTlxfV8fc"
@@ -692,7 +699,7 @@
   {
    "titulo": "Luciara: safra de 61 milhões no Araguaia #Shorts",
    "quando": "2026-12-23T02:37:58Z",
-   "views": 83,
+   "views": 87,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/YzcsqMWFlBo"
@@ -700,7 +707,7 @@
   {
    "titulo": "Já imaginou 586 mil bois numa cidade? Porto Esperidião, MT #Shorts",
    "quando": "2026-12-23T00:31:43Z",
-   "views": 297,
+   "views": 299,
    "curtidas": 10,
    "comentarios": 3,
    "link": "https://youtu.be/5kSUMQvovRY"
@@ -708,7 +715,7 @@
   {
    "titulo": "Paranatinga, MT: maior que o estado de Sergipe! #Shorts",
    "quando": "2026-12-22T22:21:55Z",
-   "views": 107,
+   "views": 109,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/R9yb21MWLj8"
@@ -716,7 +723,7 @@
   {
    "titulo": "Juscimeira: aqui a água sai quente da terra! #Shorts",
    "quando": "2026-12-22T20:12:15Z",
-   "views": 370,
+   "views": 373,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/wKV9ABxt5MI"
@@ -724,7 +731,7 @@
   {
    "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #Shorts",
    "quando": "2026-12-22T17:19:58Z",
-   "views": 83,
+   "views": 86,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/MQZelL8_htU"
@@ -732,7 +739,7 @@
   {
    "titulo": "Pequena na população, gigante na colheita! #Shorts",
    "quando": "2026-12-22T15:39:36Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/di2O1VP47G0"
@@ -740,7 +747,7 @@
   {
    "titulo": "Dom Aquino, a terra da água mineral de MT! #Shorts",
    "quando": "2026-12-22T15:20:04Z",
-   "views": 47,
+   "views": 50,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/ibuK7mEPbLM"
@@ -748,7 +755,7 @@
   {
    "titulo": "Já imaginou? Nasceu como acampamento de guerra #Shorts",
    "quando": "2026-12-21T04:36:36Z",
-   "views": 250,
+   "views": 252,
    "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/T1a7kGWrRrk"
@@ -756,15 +763,15 @@
   {
    "titulo": "Já imaginou? Colíder tem nome de empresa! #Shorts",
    "quando": "2026-12-21T03:58:59Z",
-   "views": 379,
+   "views": 382,
    "curtidas": 10,
-   "comentarios": 5,
+   "comentarios": 6,
    "link": "https://youtu.be/ODvAbljfkQ8"
   },
   {
    "titulo": "Indiavaí já se chamou Água Suja! #Shorts",
    "quando": "2026-12-20T20:40:49Z",
-   "views": 159,
+   "views": 161,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/wp0BUnBEgb4"
@@ -772,7 +779,7 @@
   {
    "titulo": "Alto Taquari, a cidade mais ao sul de Mato Grosso #Shorts",
    "quando": "2026-12-20T18:40:52Z",
-   "views": 259,
+   "views": 261,
    "curtidas": 11,
    "comentarios": 3,
    "link": "https://youtu.be/PfkvIHNxgtQ"
@@ -780,7 +787,7 @@
   {
    "titulo": "Lucas do Rio Verde: o parque com lago no coração da cidade #Shorts",
    "quando": "2026-12-20T12:41:08Z",
-   "views": 713,
+   "views": 717,
    "curtidas": 21,
    "comentarios": 4,
    "link": "https://youtu.be/P37x-Sg3oRo"
@@ -788,7 +795,7 @@
   {
    "titulo": "Piscinas de água quente em Mato Grosso? Leverger tem! #Shorts",
    "quando": "2026-12-20T11:51:30Z",
-   "views": 540,
+   "views": 542,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/ttZWMr_XecM"
@@ -796,7 +803,7 @@
   {
    "titulo": "Confresa: nome de dois rios, virou nome de empresa! #Shorts",
    "quando": "2026-12-20T11:25:10Z",
-   "views": 235,
+   "views": 237,
    "curtidas": 11,
    "comentarios": 6,
    "link": "https://youtu.be/BwUGhcbTcZc"
@@ -804,7 +811,7 @@
   {
    "titulo": "Sinop nasceu planejada, com 20 quadras no 1º dia! #Shorts",
    "quando": "2026-12-20T09:37:50Z",
-   "views": 269,
+   "views": 272,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/r5EYvjwyiLw"
@@ -812,32 +819,31 @@
   {
    "titulo": "Campo Verde: o cânion escondido no cerrado de Mato Grosso #Shorts",
    "quando": "2026-12-20T09:03:36Z",
-   "views": 54,
+   "views": 56,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/qJNYmtDtGhw"
-  },
-  {
-   "titulo": "Tangará da Serra: a cidade com nome de pássaro #Shorts",
-   "quando": "2026-12-20T06:47:37Z",
-   "views": 854,
-   "curtidas": 18,
-   "comentarios": 1,
-   "link": "https://youtu.be/jaWUkILGLMA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Barão de Melgaço: a cidade que a cheia do Pantanal cerca #matogrossonomapa #matogrosso #baraodemelgaco",
+   "quando": "2026-12-26T07:05:51+0000",
+   "views": 0,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1892247901793177/"
+  },
+  {
    "titulo": "São Félix do Araguaia: areia branca no Araguaia #matogrossonomapa #matogrosso #saofelixdoaraguaia",
    "quando": "2026-12-26T05:12:56+0000",
-   "views": 0,
+   "views": 3,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1563248295614050/"
   },
   {
    "titulo": "Alto Garças: ExpoGarças tem 5 noites de show grátis #matogrosso #altogarcas #soja",
    "quando": "2026-12-26T03:28:28+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/40915809974729775/"
   },
@@ -858,7 +864,7 @@
   {
    "titulo": "São José do Povo: 25 mil visitantes na Expo de 2 mil moradores #matogrossonomapa #matogrosso #saojosedopovo",
    "quando": "2026-12-25T21:18:34+0000",
-   "views": 263,
+   "views": 266,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1343124511293410/"
   },
@@ -872,7 +878,7 @@
   {
    "titulo": "Água Boa: Lagoa dos Buritis, o Cachote da cidade #matogrossonomapa #matogrosso #aguaboa",
    "quando": "2026-12-25T18:32:00+0000",
-   "views": 253,
+   "views": 254,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/1585106503444049/"
   },
@@ -907,7 +913,7 @@
   {
    "titulo": "Tabaporã: a cidade bonita do algodão em MT #matogrossonomapa #matogrosso #tabapora",
    "quando": "2026-12-25T03:55:33+0000",
-   "views": 727,
+   "views": 730,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1117615101244365/"
   },
@@ -1099,13 +1105,6 @@
    "views": 331,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1236024562109807/"
-  },
-  {
-   "titulo": "Tangará da Serra: a cidade com nome de pássaro #MatoGrossoNoMapa #Turismo #Cerrado",
-   "quando": "2026-12-20T06:49:45+0000",
-   "views": 434,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/1375705001248114/"
   }
  ],
  "pagina": {
@@ -1115,7 +1114,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3649,
-  "media_count": 171
+  "followers_count": 3650,
+  "media_count": 172
  }
 }
