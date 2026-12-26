@@ -1118,7 +1118,10 @@
    "instagram": "18043464179906183",
    "facebook": "1711948070673072"
   },
-  "fb_direto_em": "2026-12-26T06:39:33+00:00"
+  "fb_direto_em": "2026-12-26T06:39:33+00:00",
+  "erros": {
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
+  }
  },
  {
   "id": "mapa-sp 3547809-v2 Santo André: berço do primeiro polo petro",
