@@ -3,7 +3,7 @@
 e envia o arquivo direto (sem link público do GitHub) para Instagram e Facebook, com o aviso de conteúdo feito com IA.
 Regras: cada perfil só publica na conta cujo nome bate com a "chave" de contas_mapa.json (ex.: catarinensenomapa).
 Se o nome não bater, NÃO publica. Nenhum token é impresso."""
-import json, os, subprocess, tempfile, time, unicodedata
+import json, os, re, subprocess, tempfile, time, unicodedata
 import datetime as dt_
 from pathlib import Path
 import requests
@@ -453,6 +453,8 @@ def _bq(chave, query, variaveis=None):
     r = requests.post(BUFFER, headers={"Authorization": "Bearer " + chave, "Content-Type": "application/json"}, json={"query": query, "variables": variaveis or {}}, timeout=120)
     try:   # COTA DE 30 DIAS (26/12/2026: a conta 1 esgotou as 3.000 chamadas e BR, SP e Norte ficaram sem TikTok ate a virada): mostra 1 vez por hora quanto resta em cada conta
         c_ = _bcache(); n_ = next((n for n, k in _bchaves() if k == chave), 0); rl = r.headers.get("ratelimit")
+        m_ = re.search(r'"30d"; r=(\d+)', rl or "")
+        if m_: c_.setdefault("resta", {})[str(n_)] = int(m_.group(1)); _bcache(c_)
         if rl and time.time() - (c_.get("cota_t") or {}).get(str(n_), 0) > 3600: c_.setdefault("cota_t", {})[str(n_)] = time.time(); _bcache(c_); print(f"  Buffer cota da conta {n_}: {rl}")
     except Exception: pass
     try: j = r.json()
@@ -488,9 +490,29 @@ def buffer_canais():
             canais += novos
         except Exception as e: falta = True; canais += [v for v in velhos if v.get("n") == n]; print(f"  Buffer conta {n} indisponivel agora: {str(e)[:120]}")
     c = _bcache(); c["canais"] = canais; c["ate"] = time.time() + (1800 if falta else 6 * 3600); _bcache(c); return canais
+def _bresta(n):
+    """Quantas chamadas de 30 dias ainda restam nesta conta do Buffer (999999 = ainda nao sei)."""
+    return int((_bcache().get("resta") or {}).get(str(n), 999999))
+_CANAL_JA = {}
+def _canal_da_agenda(conta):
+    """O canal em que ESTE perfil ja publicou nos ultimos 4 dias (gravado no 'feito' da agenda, conferido pelo nome quando foi usado). Nao gasta chamada do Buffer."""
+    if conta in _CANAL_JA: return _CANAL_JA[conta]
+    m = (0, None); chaves = dict(_bchaves())
+    for nome in ("agenda.json", "publicados.json"):
+        try: L = json.loads((Path(__file__).parent / nome).read_text(encoding="utf-8"))
+        except Exception: continue
+        for x in L:
+            p = str((x.get("feito") or {}).get("tiktok") or "").split(":")
+            if x.get("conta") == conta and p[0] == "b" and len(p) >= 6 and p[1].isdigit() and int(p[1]) in chaves and p[5].isdigit() and int(p[5]) > m[0]:
+                m = (int(p[5]), {"n": int(p[1]), "org": p[3], "id": p[4], "nome": conta, "name": conta})
+    _CANAL_JA[conta] = m[1] if time.time() - m[0] < 4 * 86400 else None
+    return _CANAL_JA[conta]
 def buffer_canal(conta):
     """Canal de TikTok deste perfil no Buffer (ou None). Nunca devolve canal de outro perfil."""
     if not _bchaves(): return None
+    # ECONOMIA (26/12/2026: a cota gratis de 3.000 chamadas em 30 dias acabou numa conta e ficou em 24 na outra): a lista de canais so e pedida se o perfil nao publicou ha pouco.
+    ja = _canal_da_agenda(conta)
+    if ja: return ja
     for ch in buffer_canais():
         if bate(conta, ch.get("nome"), ch.get("name")): return ch
     return None
@@ -565,7 +587,7 @@ def _buffer_diag(k, org, canal, post):
     (só leitura no Buffer, no máximo 1 vez por hora) os campos que o Buffer oferece e o que ele diz de cada post com erro. Nunca grava chave."""
     try:
         c = _bcache()
-        if time.time() - c.get("diag", 0) < 3600: return
+        if time.time() - c.get("diag", 0) < 86400 or min([_bresta(n) for n, _ in _bchaves()] or [0]) < 400: return
         c["diag"] = time.time(); _bcache(c); L = [time.strftime("%d/%m %H:%M UTC", time.gmtime()) + " | canal " + str(canal) + " | post " + str(post)]
         try: L.append("CAMPOS Post: " + ", ".join(f["name"] for f in (_bq(k, '{ __type(name: "Post") { fields { name } } }').get("__type") or {}).get("fields", [])))
         except Exception as e: L.append("campos: " + str(e)[:300])
@@ -580,6 +602,7 @@ def _buffer_diag(k, org, canal, post):
 def buffer_confirma(pid):
     """'tiktok:buffer:<id>' quando o Buffer marca o post como enviado; None enquanto espera ou se deu erro. Consulta no máximo a cada 5 min."""
     _, n, post, org, canal, t0 = (str(pid).split(":") + ["", "", "", "0"])[:6]
+    if _bresta(n) < 150: return None   # cota de 30 dias no fim: o que resta fica para PUBLICAR; a confirmacao espera a virada (26/12/2026)
     c = _bcache(); visto = c.setdefault("visto", {})
     if time.time() - int(t0 or 0) < 600 or time.time() - visto.get(post, 0) < 300: return None
     visto[post] = time.time(); _bcache(c)
