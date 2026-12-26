@@ -1718,7 +1718,10 @@
   "sha256": "ec45f2bcf3aada5935a1295574806a459abbc065942ca88c84a5795c12c2dd1d",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1400209.mp4",
   "gh_asset": 947424427,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n"
+  }
  },
  {
   "id": "mapa-br 3304904-v2 São Gonçalo: a Cidade do Trabalho com cas",
