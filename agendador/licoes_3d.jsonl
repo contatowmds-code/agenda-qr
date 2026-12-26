@@ -74,3 +74,4 @@
 {"quando": "26/12 03:11", "sigla": "BR", "cidade": "Belém", "licao": "Cartão-postal tipo palacio/livre/subaquatico/orla repetem entre perfis: planejar tipo predio e lugar raro antes.", "motor": ""}
 {"quando": "26/12 03:16", "sigla": "PR", "cidade": "Nova Santa Rosa", "licao": "Cidade pequena: inclua na fala palavras de objetos livres (trigo, farinha, ovos, mel) para atingir 5 objetos sem repetir os recentes.", "motor": "agentes feitos pelo executor, sem subagentes"}
 {"quando": "26/12 03:58", "sigla": "MT", "cidade": "Barão de Melgaço", "licao": "Objeto de cozinha rústico (fogao_barril, cesto_vime) vira tronco/pão; prefira panela.", "motor": ""}
+{"quando": "26/12 04:54", "sigla": "PR", "cidade": "Teixeira Soares", "licao": "Objeto do passo e cena noturna escurecem; citar na fala só o que o motor desenha.", "motor": "estacao_trem não aparece em estrada/rua; praça noturna escura"}
