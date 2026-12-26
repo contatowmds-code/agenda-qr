@@ -2020,7 +2020,10 @@
   "drive_id": "1_1WajvrG9CfhacWszUU00Mt80dGQe1Vv",
   "tamanho": 152780612,
   "ia": true,
-  "sha256": "a1f2e87f3b474810654da9708de641dce88bd3d5521f9d612ad65368f419a50a"
+  "sha256": "a1f2e87f3b474810654da9708de641dce88bd3d5521f9d612ad65368f419a50a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1400050.mp4",
+  "gh_asset": 948980099,
+  "drive_apagado": true
  },
  {
   "id": "mapa-norte 1101559 Teixeirópolis: a cidade do chocolate das ",
