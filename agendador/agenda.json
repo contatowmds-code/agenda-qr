@@ -1834,5 +1834,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-br 1100205 Porto Velho: as 3 caixas d'água que viraram ",
+  "arquivo": "videos/mapa-br-1100205.mp4",
+  "legenda": "Porto Velho: as 3 caixas d'água que viraram a bandeira #brasilnomapa #rondonia #portovelho",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T17:48:29-03:00",
+  "drive_id": "1QttEV7o2nxmJnZg1lTKlbXEyJx5w46o2",
+  "tamanho": 159290959,
+  "ia": true,
+  "sha256": "22223a8a20054cbce900754f7e2b65ef7b844315663293cac38b26f9b6125e37"
  }
 ]
