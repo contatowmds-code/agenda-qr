@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-26T00:20:57+00:00",
+ "conferido": "2026-12-26T03:21:53+00:00",
  "reels": [
+  {
+   "id": "18358394899270204",
+   "quando": "2026-12-26T02:12:11+0000",
+   "legenda": "Barracão: onde uma rua separa 2 países #paranaensenomapa #parana #barracao",
+   "link": "https://www.instagram.com/reel/DhZP7Uzxd1v/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18014315234783023",
    "quando": "2026-12-25T23:46:05+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhY_J3oBf6g/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18109490072352567",
@@ -423,24 +432,23 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "17997654330076649",
-   "quando": "2026-12-20T01:27:11+0000",
-   "legenda": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #ParanaenseNoMapa #Turismo #Paraná",
-   "link": "https://www.instagram.com/reel/DhJuB8hhO2M/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Cantagalo: costela recheada e CTG, nascida de pouso de tropeiros #Shorts",
-   "quando": "2026-12-25T23:42:31Z",
-   "views": 2,
+   "titulo": "Barracão: onde uma rua separa 2 países #Shorts",
+   "quando": "2026-12-26T02:09:37Z",
+   "views": 3,
    "curtidas": 1,
    "comentarios": 1,
+   "link": "https://youtu.be/br622ltfiME"
+  },
+  {
+   "titulo": "Cantagalo: costela recheada e CTG, nascida de pouso de tropeiros #Shorts",
+   "quando": "2026-12-25T23:42:31Z",
+   "views": 59,
+   "curtidas": 4,
+   "comentarios": 2,
    "link": "https://youtu.be/h0RMACEYWeg"
   },
   {
@@ -454,9 +462,9 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #Shorts",
    "quando": "2026-12-25T20:03:36Z",
-   "views": 34,
-   "curtidas": 3,
-   "comentarios": 1,
+   "views": 62,
+   "curtidas": 5,
+   "comentarios": 2,
    "link": "https://youtu.be/qbKQtrNIPLg"
   },
   {
@@ -478,25 +486,25 @@
   {
    "titulo": "Iracema do Oeste: a cidade dos lábios de mel #Shorts",
    "quando": "2026-12-25T12:53:55Z",
-   "views": 61,
-   "curtidas": 0,
+   "views": 63,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/bvT0G-28IBw"
   },
   {
    "titulo": "Palmeira PR: única colônia anarquista da América Latina #Shorts",
    "quando": "2026-12-25T08:57:20Z",
-   "views": 146,
-   "curtidas": 4,
+   "views": 167,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/XDRvDRj80fc"
   },
   {
    "titulo": "Rondon no Paraná: a terra da cana, do morango e da seda #Shorts",
    "quando": "2026-12-25T08:38:06Z",
-   "views": 80,
+   "views": 89,
    "curtidas": 1,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/JJDcTHwSTZM"
   },
   {
@@ -510,23 +518,23 @@
   {
    "titulo": "General Carneiro: a cidade que marcou -7,8°C #Shorts",
    "quando": "2026-12-25T00:50:55Z",
-   "views": 149,
-   "curtidas": 2,
+   "views": 161,
+   "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/DeshFfufY6Q"
   },
   {
    "titulo": "Guarapuava: a capital paranaense da cevada e do malte #Shorts",
    "quando": "2026-12-24T23:06:43Z",
-   "views": 101,
+   "views": 109,
    "curtidas": 2,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/amOf532S848"
   },
   {
    "titulo": "Rancho Alegre D'Oeste: tilápia no tacho e soja #Shorts",
    "quando": "2026-12-24T19:17:40Z",
-   "views": 47,
+   "views": 50,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GQPHoS5TniA"
@@ -542,7 +550,7 @@
   {
    "titulo": "Pinhal de São Bento: a 24ª menor do Paraná que vive de soja e leitão assado #Shorts",
    "quando": "2026-12-23T20:38:22Z",
-   "views": 317,
+   "views": 319,
    "curtidas": 1,
    "comentarios": 6,
    "link": "https://youtu.be/-nxPjAmQX64"
@@ -566,8 +574,8 @@
   {
    "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
    "quando": "2026-12-23T14:18:03Z",
-   "views": 1378,
-   "curtidas": 22,
+   "views": 1384,
+   "curtidas": 23,
    "comentarios": 7,
    "link": "https://youtu.be/DmFaQCDcIEQ"
   },
@@ -590,7 +598,7 @@
   {
    "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
    "quando": "2026-12-23T08:34:47Z",
-   "views": 133,
+   "views": 135,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/mE_ieV07WvE"
@@ -598,7 +606,7 @@
   {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
    "quando": "2026-12-23T03:51:34Z",
-   "views": 217,
+   "views": 219,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/LxqrdFxWC8c"
@@ -614,9 +622,9 @@
   {
    "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #Shorts",
    "quando": "2026-12-22T23:29:42Z",
-   "views": 146,
-   "curtidas": 2,
-   "comentarios": 1,
+   "views": 148,
+   "curtidas": 3,
+   "comentarios": 2,
    "link": "https://youtu.be/y-nM6LzDCZ4"
   },
   {
@@ -746,17 +754,16 @@
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/5yxjS1N-sl4"
-  },
-  {
-   "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #Shorts",
-   "quando": "2026-12-20T01:24:46Z",
-   "views": 1211,
-   "curtidas": 38,
-   "comentarios": 2,
-   "link": "https://youtu.be/dfdr7kdQoSo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Barracão: onde uma rua separa 2 países #paranaensenomapa #parana #barracao",
+   "quando": "2026-12-26T02:12:17+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1155909810402416/"
+  },
   {
    "titulo": "Cantagalo: costela recheada e CTG, nascida de pouso de tropeiros #paranaensenomapa #parana #cantagalo",
    "quando": "2026-12-25T23:45:57+0000",
@@ -767,14 +774,14 @@
   {
    "titulo": "Ubiratã: soja e milho são 99% das colheitas! #paranaensenomapa #parana #ubirata",
    "quando": "2026-12-25T21:54:48+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/30166911549595497/"
   },
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 170,
+   "views": 202,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -788,14 +795,14 @@
   {
    "titulo": "Francisco Beltrão: cidade que virou município em 5 anos #paranaensenomapa #parana #franciscobeltrao",
    "quando": "2026-12-25T14:23:40+0000",
-   "views": 187,
+   "views": 197,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1004160985796736/"
   },
   {
    "titulo": "Iracema do Oeste: a cidade dos lábios de mel #paranaensenomapa #parana #iracemadooeste",
    "quando": "2026-12-25T12:57:32+0000",
-   "views": 187,
+   "views": 212,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1691181952412674/"
   },
@@ -809,7 +816,7 @@
   {
    "titulo": "Rondon no Paraná: a terra da cana, do morango e da seda #paranaensenomapa #parana #rondon",
    "quando": "2026-12-25T08:40:29+0000",
-   "views": 173,
+   "views": 174,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1787737173360118/"
   },
@@ -823,14 +830,14 @@
   {
    "titulo": "General Carneiro: a cidade que marcou -7,8°C #paranaensenomapa #parana #generalcarneiro",
    "quando": "2026-12-25T00:53:19+0000",
-   "views": 215,
+   "views": 216,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1488365612789439/"
   },
   {
    "titulo": "Guarapuava: a capital paranaense da cevada e do malte #paranaensenomapa #parana #guarapuava",
    "quando": "2026-12-24T23:09:04+0000",
-   "views": 73,
+   "views": 74,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2418262912297954/"
   },
@@ -844,7 +851,7 @@
   {
    "titulo": "Tomazina, a cidade da cachoeira de 150 metros #paranaensenomapa #parana #tomazina",
    "quando": "2026-12-24T19:02:23+0000",
-   "views": 148,
+   "views": 149,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1215718400889808/"
   },
@@ -963,7 +970,7 @@
   {
    "titulo": "Sengés: a cidade com mais de 60 cachoeiras e nome de engenheiro #ParanaenseNoMapa #Paraná",
    "quando": "2026-12-20T19:31:51+0000",
-   "views": 5,
+   "views": 8,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1040625139087245/"
   },
@@ -1029,13 +1036,6 @@
    "views": 2,
    "segundos": 88,
    "link": "https://www.facebook.com/reel/2071256346901792/"
-  },
-  {
-   "titulo": "Jaguariaíva: o cânion de 80 metros e as cachoeiras do Paraná #ParanaenseNoMapa #Turismo #Paraná",
-   "quando": "2026-12-20T01:27:03+0000",
-   "views": 8,
-   "segundos": 85,
-   "link": "https://www.facebook.com/reel/2414106312669767/"
   }
  ],
  "pagina": {
@@ -1045,7 +1045,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 301,
-  "media_count": 180
+  "followers_count": 300,
+  "media_count": 181
  }
 }

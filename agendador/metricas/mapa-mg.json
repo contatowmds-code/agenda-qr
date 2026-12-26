@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-26T00:20:57+00:00",
+ "conferido": "2026-12-26T03:21:53+00:00",
  "reels": [
+  {
+   "id": "17963235216292394",
+   "quando": "2026-12-26T02:07:02+0000",
+   "legenda": "Janaúba: a capital da banana de Minas, com 74% da lavoura #mineironomapa #minasgerais #janauba",
+   "link": "https://www.instagram.com/reel/DhZPZZ_tPhL/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18184738861433469",
+   "quando": "2026-12-26T00:53:53+0000",
+   "legenda": "Pains: a Pedra do Cálice tem 60 milhões de anos #mineironomapa #minasgerais #pains",
+   "link": "https://www.instagram.com/reel/DhZHBlLTjrV/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "17966235891011365",
    "quando": "2026-12-25T22:01:11+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhYzQuGpwdV/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17907339954674774",
@@ -31,7 +49,7 @@
    "legenda": "Monte Carmelo: café arábica vale 77% da lavoura! #mineironomapa #minasgerais #montecarmelo",
    "link": "https://www.instagram.com/reel/DhYZsT9SQvp/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -101,7 +119,7 @@
    "legenda": "Resplendor nasceu de uma pedra que brilhava #mineironomapa #minasgerais #resplendor",
    "link": "https://www.instagram.com/reel/DhWqHAcivOT/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -336,8 +354,8 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 450,
-   "comentarios": 8,
+   "curtidas": 457,
+   "comentarios": 9,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
     "Gerdal ( Guerdau).",
@@ -346,7 +364,7 @@
     "Minha cidade aí kkk",
     "👏👏"
    ],
-   "comentarios_lidos": 6,
+   "comentarios_lidos": 7,
    "mapa_nos_comentarios": 0
   },
   {
@@ -449,45 +467,37 @@
    "tipo": "REELS",
    "curtidas": 62,
    "comentarios": 0
-  },
-  {
-   "id": "18363234139301896",
-   "quando": "2026-12-20T09:30:04+0000",
-   "legenda": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhKlUitBnZG/",
-   "tipo": "REELS",
-   "curtidas": 45,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Uberaba vem surpreendendo a cada dia, crescendo com qualidade de vida e um povo hospitaleiro e acolhedor…\nFazendo do Triângulo SUL um polo tbm no Turismo",
-    "Falta DE ÁGUA 🫧 também.... 😳 😳 😳 😳 😳 😳 😳 😳 😳 😳 😳 😳"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17982615894160980",
-   "quando": "2026-12-20T08:14:52+0000",
-   "legenda": "Lima Duarte: parque de 1.488 hectares com grutas e picos #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhKct00QLHw/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #Shorts",
+   "quando": "2026-12-26T02:05:02Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2Vhm9kd3RAs"
+  },
+  {
+   "titulo": "Pains: a Pedra do Cálice tem 60 milhões de anos #Shorts",
+   "quando": "2026-12-26T00:51:50Z",
+   "views": 23,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Oqr_aZ95MZY"
+  },
+  {
    "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #Shorts",
    "quando": "2026-12-25T21:58:56Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 48,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2LMtXwtLs9M"
   },
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 37,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -495,7 +505,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 100,
+   "views": 111,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -503,7 +513,7 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 59,
+   "views": 79,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
@@ -511,7 +521,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 86,
+   "views": 103,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -519,7 +529,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 144,
+   "views": 148,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
@@ -527,7 +537,7 @@
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #Shorts",
    "quando": "2026-12-25T06:38:29Z",
-   "views": 54,
+   "views": 61,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qv1kYr3_GYE"
@@ -535,7 +545,7 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 64,
+   "views": 70,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
@@ -543,7 +553,7 @@
   {
    "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
    "quando": "2026-12-25T02:00:35Z",
-   "views": 57,
+   "views": 69,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bTnKeGxEhR8"
@@ -551,7 +561,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 117,
+   "views": 133,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
@@ -559,7 +569,7 @@
   {
    "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
    "quando": "2026-12-24T19:50:19Z",
-   "views": 155,
+   "views": 156,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
@@ -567,7 +577,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 337,
+   "views": 347,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -575,7 +585,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 406,
+   "views": 422,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -583,7 +593,7 @@
   {
    "titulo": "Alfenas: o mar doce de Minas e o café arábica #Shorts",
    "quando": "2026-12-23T19:04:35Z",
-   "views": 212,
+   "views": 213,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/JWlEdGkzpvk"
@@ -599,7 +609,7 @@
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 136,
+   "views": 137,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
@@ -607,7 +617,7 @@
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
    "quando": "2026-12-23T12:24:40Z",
-   "views": 78,
+   "views": 79,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
@@ -615,7 +625,7 @@
   {
    "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
    "quando": "2026-12-23T10:37:05Z",
-   "views": 64,
+   "views": 65,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MLF5SvfGyP0"
@@ -623,7 +633,7 @@
   {
    "titulo": "Prados: a cidade mineira que vive de música desde 1977 #Shorts",
    "quando": "2026-12-23T09:17:20Z",
-   "views": 59,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/0rWmvK43sJ0"
@@ -639,7 +649,7 @@
   {
    "titulo": "Doresópolis: a sexta menor cidade de Minas #Shorts",
    "quando": "2026-12-23T01:17:42Z",
-   "views": 181,
+   "views": 183,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Ui4o1m6h3-Q"
@@ -647,7 +657,7 @@
   {
    "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
    "quando": "2026-12-22T23:15:35Z",
-   "views": 144,
+   "views": 145,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/B7WwYQg18do"
@@ -655,7 +665,7 @@
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
    "quando": "2026-12-22T21:00:29Z",
-   "views": 244,
+   "views": 245,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/OTznNAoeIx4"
@@ -663,7 +673,7 @@
   {
    "titulo": "Já imaginou o trem mudar de rota por uma cidade? Paiva, MG #Shorts",
    "quando": "2026-12-22T18:31:06Z",
-   "views": 49,
+   "views": 50,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/gk0gDUg9jO4"
@@ -671,7 +681,7 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 164,
+   "views": 165,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
@@ -679,7 +689,7 @@
   {
    "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
    "quando": "2026-12-21T03:52:22Z",
-   "views": 389,
+   "views": 390,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/Lvx5LjE20B8"
@@ -687,7 +697,7 @@
   {
    "titulo": "Pirapora: o vapor de 1913 que voltou a navegar #Shorts",
    "quando": "2026-12-20T22:12:57Z",
-   "views": 31,
+   "views": 36,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/sPnKUIheZsM"
@@ -695,7 +705,7 @@
   {
    "titulo": "Cedro do Abaeté: a cidade com nome de árvore #Shorts",
    "quando": "2026-12-20T21:49:39Z",
-   "views": 26,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/58AH1p6LpzA"
@@ -703,7 +713,7 @@
   {
    "titulo": "Cordisburgo: mito ou verdade? Gruta, Rosa e uma casa elefante #Shorts",
    "quando": "2026-12-20T19:18:10Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/wgk6iffGUTs"
@@ -711,7 +721,7 @@
   {
    "titulo": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #Shorts",
    "quando": "2026-12-20T18:30:20Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/l9c6xnDER2o"
@@ -719,7 +729,7 @@
   {
    "titulo": "Araxá: água quente e a maior reserva de nióbio do mundo #Shorts",
    "quando": "2026-12-20T16:48:30Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/WD_Q6qu49Nk"
@@ -727,7 +737,7 @@
   {
    "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #Shorts",
    "quando": "2026-12-20T16:18:17Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/rZY3b0KxrwM"
@@ -735,7 +745,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
    "quando": "2026-12-20T15:36:58Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/x9BtUK3x-t0"
@@ -743,7 +753,7 @@
   {
    "titulo": "Valadares: a montanha de 1.123 m onde se voa de asa-delta #Shorts",
    "quando": "2026-12-20T14:56:16Z",
-   "views": 20,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kncPQDnGJRE"
@@ -751,7 +761,7 @@
   {
    "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #Shorts",
    "quando": "2026-12-20T14:16:04Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/8D89DYiWX6Q"
@@ -759,7 +769,7 @@
   {
    "titulo": "Curvelo: a terra do ouro branco e a estação que virou museu #Shorts",
    "quando": "2026-12-20T11:39:10Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/D3M5G0mb3KU"
@@ -767,7 +777,7 @@
   {
    "titulo": "Funilândia: a trilha com caverna, cânion e nascente #Shorts",
    "quando": "2026-12-20T11:04:49Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/L8HxRr-FBFo"
@@ -775,40 +785,38 @@
   {
    "titulo": "Sete Lagoas: a gruta com pinturas rupestres de 6 mil anos #Shorts",
    "quando": "2026-12-20T10:07:40Z",
-   "views": 22,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/G45zDLM-Jzw"
-  },
-  {
-   "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #Shorts",
-   "quando": "2026-12-20T09:26:53Z",
-   "views": 17,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/SNPBNbIM67o"
-  },
-  {
-   "titulo": "Lima Duarte: parque de 1.488 hectares com grutas e picos #Shorts",
-   "quando": "2026-12-20T08:12:53Z",
-   "views": 14,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/GN3WwWhL1DU"
   }
  ],
  "facebook": [
   {
+   "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #mineironomapa #minasgerais #janauba",
+   "quando": "2026-12-26T02:07:08+0000",
+   "views": 0,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/29744558318489156/"
+  },
+  {
+   "titulo": "Pains: a Pedra do Cálice tem 60 milhões de anos #mineironomapa #minasgerais #pains",
+   "quando": "2026-12-26T00:54:00+0000",
+   "views": 0,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1869281937448546/"
+  },
+  {
    "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #mineironomapa #minasgerais #dombosco",
    "quando": "2026-12-25T22:01:18+0000",
-   "views": 163,
+   "views": 206,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1433835628827849/"
   },
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #mineironomapa #minasgerais #berilo",
    "quando": "2026-12-25T21:13:05+0000",
-   "views": 136,
+   "views": 149,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2771560896608031/"
   },
@@ -836,7 +844,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #mineironomapa #minasgerais #conselheiropena",
    "quando": "2026-12-25T08:49:16+0000",
-   "views": 154,
+   "views": 155,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1031304182832612/"
   },
@@ -864,7 +872,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #mineironomapa #minasgerais #carmesia",
    "quando": "2026-12-24T22:15:16+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1652999532730009/"
   },
@@ -878,7 +886,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
    "quando": "2026-12-24T17:07:54+0000",
-   "views": 52,
+   "views": 56,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1857874835418472/"
   },
@@ -1063,20 +1071,6 @@
    "views": 227,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1192272123244440/"
-  },
-  {
-   "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #MineiroNoMapa #Uberaba #MinasGerais",
-   "quando": "2026-12-20T09:30:09+0000",
-   "views": 205,
-   "segundos": 93,
-   "link": "https://www.facebook.com/reel/1173216735328848/"
-  },
-  {
-   "titulo": "Lima Duarte: parque de 1.488 hectares com grutas e picos #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-20T08:15:00+0000",
-   "views": 112,
-   "segundos": 84,
-   "link": "https://www.facebook.com/reel/1860879441713741/"
   }
  ],
  "pagina": {
@@ -1086,7 +1080,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3450,
-  "media_count": 180
+  "followers_count": 3456,
+  "media_count": 182
  }
 }

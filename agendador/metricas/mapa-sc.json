@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-26T00:20:57+00:00",
+ "conferido": "2026-12-26T03:21:53+00:00",
  "reels": [
+  {
+   "id": "18177184225460063",
+   "quando": "2026-12-26T01:49:07+0000",
+   "legenda": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #catarinensenomapa #santacatarina #celsoramos",
+   "link": "https://www.instagram.com/reel/DhZNWhChUpw/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17884012845565137",
    "quando": "2026-12-25T23:52:54+0000",
    "legenda": "Araquari: Festa do Caranguejo e arroz #catarinensenomapa #santacatarina #araquari",
    "link": "https://www.instagram.com/reel/DhZACinhIfR/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz tempo que eu peço e vc não faz mais agora vc tenque fazer se não vc vai ter um inscrito amenos faz arroio Trinta",
     "Arroio Trinta"
@@ -59,7 +68,7 @@
    "legenda": "Palma Sola: 7 mil moradores e 40 mil na Expo! #catarinensenomapa #santacatarina #palmasola",
    "link": "https://www.instagram.com/reel/DhYC02chDM8/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 14,
    "comentarios": 1,
    "comentarios_top": [
     "GUARUJAA DO SULL"
@@ -119,7 +128,7 @@
    "legenda": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 13,
    "comentarios": 0
   },
   {
@@ -406,22 +415,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18112232921193598",
-   "quando": "2026-12-20T05:55:23+0000",
-   "legenda": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #CatarinenseNoMapa #Turismo #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhKMwV_O0Z6/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #Shorts",
+   "quando": "2026-12-26T01:47:02Z",
+   "views": 10,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NpEBjDrE0iI"
+  },
+  {
    "titulo": "Araquari: Festa do Caranguejo e arroz #Shorts",
    "quando": "2026-12-25T23:50:37Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Yu4gK4J7ab8"
@@ -429,7 +437,7 @@
   {
    "titulo": "Vargem SC: 2,6 mil moradores e a Expo Vargem #Shorts",
    "quando": "2026-12-25T22:28:41Z",
-   "views": 1,
+   "views": 68,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/PEuVUeA2Sws"
@@ -437,7 +445,7 @@
   {
    "titulo": "São Pedro de Alcântara: a 1ª colônia alemã de SC #Shorts",
    "quando": "2026-12-25T19:44:13Z",
-   "views": 6,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8HrosuP2Vsg"
@@ -445,15 +453,15 @@
   {
    "titulo": "Imbituba: Capital Nacional da Baleia Franca e Praia do Rosa #Shorts",
    "quando": "2026-12-25T17:42:41Z",
-   "views": 158,
-   "curtidas": 7,
+   "views": 238,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/0xSPGxX-PRs"
   },
   {
    "titulo": "Doutor Pedrinho: 63 m de queda no Véu da Noiva #Shorts",
    "quando": "2026-12-25T16:22:23Z",
-   "views": 34,
+   "views": 42,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/CP7h-jQIkxo"
@@ -461,39 +469,39 @@
   {
    "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #Shorts",
    "quando": "2026-12-25T14:55:27Z",
-   "views": 39,
-   "curtidas": 1,
+   "views": 51,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ga9AcpoJ0Oc"
   },
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 210,
-   "curtidas": 7,
+   "views": 363,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
   },
   {
    "titulo": "Capão Alto: o centro de eventos de R$ 3 milhões #Shorts",
    "quando": "2026-12-25T12:35:41Z",
-   "views": 95,
-   "curtidas": 2,
+   "views": 106,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/NPOsyx-bwMY"
   },
   {
    "titulo": "Atalanta SC: a Capital Ecológica de Santa Catarina #Shorts",
    "quando": "2026-12-25T06:31:56Z",
-   "views": 184,
-   "curtidas": 9,
+   "views": 233,
+   "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/RkptaWvksas"
   },
   {
    "titulo": "Mafra: a cidade do ouro verde e do mel mais premiado #Shorts",
    "quando": "2026-12-25T02:53:38Z",
-   "views": 37,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/XMPY80ie7Zw"
@@ -501,15 +509,15 @@
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
    "quando": "2026-12-25T00:59:34Z",
-   "views": 373,
-   "curtidas": 11,
+   "views": 405,
+   "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/xFfsWHVEgI0"
   },
   {
    "titulo": "Rio do Oeste: onde dois rios se encontram #Shorts",
    "quando": "2026-12-24T22:45:21Z",
-   "views": 917,
+   "views": 918,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/x-NRAl3zQu4"
@@ -517,15 +525,15 @@
   {
    "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #Shorts",
    "quando": "2026-12-24T20:02:09Z",
-   "views": 252,
-   "curtidas": 12,
+   "views": 254,
+   "curtidas": 14,
    "comentarios": 4,
    "link": "https://youtu.be/7y6G2xwaLWo"
   },
   {
    "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #Shorts",
    "quando": "2026-12-23T18:47:18Z",
-   "views": 251,
+   "views": 252,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/bZW8965g8-E"
@@ -533,7 +541,7 @@
   {
    "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
    "quando": "2026-12-23T16:16:59Z",
-   "views": 1295,
+   "views": 1297,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/33QeXQVtk3s"
@@ -541,7 +549,7 @@
   {
    "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
    "quando": "2026-12-23T13:52:58Z",
-   "views": 79,
+   "views": 80,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/UD4i6opAeRk"
@@ -549,7 +557,7 @@
   {
    "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
    "quando": "2026-12-23T12:13:15Z",
-   "views": 50,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/GrTJ7r5kZ78"
@@ -557,7 +565,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
@@ -573,7 +581,7 @@
   {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #Shorts",
    "quando": "2026-12-23T02:26:32Z",
-   "views": 39,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kYFraFGNtU8"
@@ -581,7 +589,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 1031,
+   "views": 1035,
    "curtidas": 17,
    "comentarios": 1,
    "link": "https://youtu.be/mdjRisR6TTo"
@@ -685,7 +693,7 @@
   {
    "titulo": "Cachoeira de uns 90 m com caverna na base! #Shorts",
    "quando": "2026-12-20T12:17:50Z",
-   "views": 104,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/T7rxxfB-drE"
@@ -701,7 +709,7 @@
   {
    "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #Shorts",
    "quando": "2026-12-20T10:47:20Z",
-   "views": 219,
+   "views": 220,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/sikcBaaJ6ik"
@@ -725,21 +733,20 @@
   {
    "titulo": "São Bento do Sul: o mirante, a estação e a Maria Fumaça #Shorts",
    "quando": "2026-12-20T05:53:09Z",
-   "views": 396,
+   "views": 397,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/LMoJayatDBM"
-  },
-  {
-   "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #Shorts",
-   "quando": "2026-12-20T04:20:59Z",
-   "views": 129,
-   "curtidas": 0,
-   "comentarios": 2,
-   "link": "https://youtu.be/sPSyKzlqHNc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #catarinensenomapa #santacatarina #celsoramos",
+   "quando": "2026-12-26T01:49:14+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1184490490978814/"
+  },
   {
    "titulo": "Araquari: Festa do Caranguejo e arroz #catarinensenomapa #santacatarina #araquari",
    "quando": "2026-12-25T23:53:00+0000",
@@ -757,7 +764,7 @@
   {
    "titulo": "São Pedro de Alcântara: a 1ª colônia alemã de SC #catarinensenomapa #sc #saopedrodealcantara",
    "quando": "2026-12-25T19:46:27+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2250561229137695/"
   },
@@ -785,7 +792,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #catarinensenomapa #sc #saofranciscodosul",
    "quando": "2026-12-25T14:11:32+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/29535590299416160/"
   },
@@ -806,7 +813,7 @@
   {
    "titulo": "Mafra: a cidade do ouro verde e do mel mais premiado #catarinensenomapa #sc #mafra",
    "quando": "2026-12-25T02:56:27+0000",
-   "views": 16,
+   "views": 18,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/4594419927489833/"
   },
@@ -1012,13 +1019,6 @@
    "views": 7,
    "segundos": 77,
    "link": "https://www.facebook.com/reel/1571934248187756/"
-  },
-  {
-   "titulo": "Bom Jardim da Serra: 35 cachoeiras e o mirante da serra #CatarinenseNoMapa #Turismo #SantaCatarina",
-   "quando": "2026-12-20T04:23:27+0000",
-   "views": 8,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/1133331016190182/"
   }
  ],
  "pagina": {
@@ -1028,7 +1028,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13615,
-  "media_count": 258
+  "followers_count": 13619,
+  "media_count": 259
  }
 }

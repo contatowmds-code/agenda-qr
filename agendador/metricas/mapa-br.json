@@ -1,15 +1,30 @@
 {
- "conferido": "2026-12-26T00:20:57+00:00",
+ "conferido": "2026-12-26T03:21:53+00:00",
  "reels": [
+  {
+   "id": "17975501342961130",
+   "quando": "2026-12-26T00:41:07+0000",
+   "legenda": "Delta: a cidade da Ponte do Rio Grande de 1910 #brasilnomapa #minasgerais #delta",
+   "link": "https://www.instagram.com/reel/DhZFkJiPrVU/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz de Belém",
+    "Continue"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18123121430608041",
    "quando": "2026-12-25T22:46:38+0000",
    "legenda": "Imperatriz: a praia do Cacau tem mesa dentro do rio! #brasilnomapa #maranhao #imperatriz",
    "link": "https://www.instagram.com/reel/DhY4dzoByTE/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18104942915652790",
@@ -362,30 +377,29 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18200768305402006",
-   "quando": "2026-12-19T12:07:32+0000",
-   "legenda": "Parintins: a cidade dividida entre o vermelho e o azul #BrasilNoMapa #Turismo #Parintins",
-   "link": "https://www.instagram.com/reel/DhISjg3i1wX/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Imperatriz: a praia do Cacau tem mesa dentro do rio! #Shorts",
-   "quando": "2026-12-25T22:44:47Z",
+   "titulo": "Delta: a cidade da Ponte do Rio Grande de 1910 #Shorts",
+   "quando": "2026-12-26T00:38:57Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/5m18qV0Z0LU"
+  },
+  {
+   "titulo": "Imperatriz: a praia do Cacau tem mesa dentro do rio! #Shorts",
+   "quando": "2026-12-25T22:44:47Z",
+   "views": 4,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qyV83VHiMk8"
   },
   {
    "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #Shorts",
    "quando": "2026-12-25T20:38:31Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dLHnm_rKU6Y"
@@ -409,7 +423,7 @@
   {
    "titulo": "Cutias, o Amapá do Festival do Pirarucu #Shorts",
    "quando": "2026-12-25T15:53:07Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ojRPVEZfCAI"
@@ -425,7 +439,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VuWSdVOSvnU"
@@ -441,15 +455,15 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
    "quando": "2026-12-25T05:00:01Z",
-   "views": 5,
-   "curtidas": 0,
+   "views": 7,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gdxtpeWh_Qo"
   },
   {
    "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #Shorts",
    "quando": "2026-12-25T02:15:36Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/0L7Avu3_LyA"
@@ -465,7 +479,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -521,7 +535,7 @@
   {
    "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #Shorts",
    "quando": "2026-12-23T09:42:57Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Pa_MbsSXlOo"
@@ -537,7 +551,7 @@
   {
    "titulo": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #Shorts",
    "quando": "2026-12-23T01:25:08Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7xdSsxGpZeU"
@@ -553,7 +567,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
    "quando": "2026-12-22T19:19:11Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/98Cw9_1uKsk"
@@ -569,7 +583,7 @@
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
    "quando": "2026-12-22T16:03:08Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/83leMlF5nyc"
@@ -673,7 +687,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #Shorts",
    "quando": "2026-12-20T00:18:21Z",
-   "views": 16,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Xd731vNzTRI"
@@ -681,21 +695,20 @@
   {
    "titulo": "Jericoacoara: a vila de ruas de areia onde carro não passa #Shorts",
    "quando": "2026-12-19T13:31:09Z",
-   "views": 8,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/FnJDVuY7Qn4"
-  },
-  {
-   "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #Shorts",
-   "quando": "2026-12-19T12:06:15Z",
-   "views": 20,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/PCwgSHtugic"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Delta: a cidade da Ponte do Rio Grande de 1910 #brasilnomapa #minasgerais #delta",
+   "quando": "2026-12-26T01:02:23+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1183995394384154/"
+  },
   {
    "titulo": "Imperatriz: a praia do Cacau tem mesa dentro do rio! #brasilnomapa #maranhao #imperatriz",
    "quando": "2026-12-25T23:07:18+0000",
@@ -706,7 +719,7 @@
   {
    "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #brasilnomapa #goias #anhanguera",
    "quando": "2026-12-25T21:02:24+0000",
-   "views": 235,
+   "views": 237,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/3317527791776806/"
   },
@@ -748,14 +761,14 @@
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "quando": "2026-12-25T07:41:21+0000",
-   "views": 207,
+   "views": 209,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1180674141380423/"
   },
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 228,
+   "views": 229,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
@@ -783,7 +796,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 192,
+   "views": 193,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
@@ -958,7 +971,7 @@
   {
    "titulo": "Alto Paraíso de Goiás: a queda de 120 metros no cerrado #BrasilNoMapa #Turismo #Goiás",
    "quando": "2026-12-20T00:41:18+0000",
-   "views": 205,
+   "views": 206,
    "segundos": 80,
    "link": "https://www.facebook.com/reel/1639922474026647/"
   },
@@ -968,13 +981,6 @@
    "views": 146,
    "segundos": 74,
    "link": "https://www.facebook.com/reel/1144903258357115/"
-  },
-  {
-   "titulo": "Parintins: a cidade dividida entre o vermelho e o azul #BrasilNoMapa #Turismo #Parintins",
-   "quando": "2026-12-19T12:34:24+0000",
-   "views": 0,
-   "segundos": 82,
-   "link": "https://www.facebook.com/reel/2262948011101972/"
   }
  ],
  "pagina": {
@@ -985,6 +991,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 107,
-  "media_count": 152
+  "media_count": 153
  }
 }
