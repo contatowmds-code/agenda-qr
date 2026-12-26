@@ -1065,5 +1065,22 @@
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   },
   "fb_direto_em": "2026-12-26T05:15:55+00:00"
+ },
+ {
+  "id": "mapa-rs 4321451 Teutônia: a Capital Nacional do Canto Coral",
+  "arquivo": "videos/mapa-rs-4321451.mp4",
+  "legenda": "Teutônia: a Capital Nacional do Canto Coral #gauchonomapa #rs #teutonia",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T02:58:21-03:00",
+  "drive_id": "1Mb0I3YzuwRPkUlpcYqNJAigHJw518Afo",
+  "tamanho": 155148656,
+  "ia": true,
+  "sha256": "dee52f2cf875ba9913c6d3353f13250987420ee35099f3b985c91cc115db5a05"
  }
 ]
