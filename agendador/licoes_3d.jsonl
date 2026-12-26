@@ -87,3 +87,4 @@
 {"quando": "26/12 13:23", "sigla": "NO", "cidade": "Caracaraí", "licao": "Objeto grande no 1º plano (caixa_dagua) tapa a cena; prefira só o lugar quando a fala não cita o objeto.", "motor": "ponte_arcos mostra contador 374 antes de 700 m"}
 {"quando": "26/12 14:39", "sigla": "SP", "cidade": "Ribeirão Branco", "licao": "Quando lavoura repete, o motor troca por pasto: use sitio com cultura para o produto citado.", "motor": ""}
 {"quando": "26/12 14:44", "sigla": "PR", "cidade": "Jesuítas", "licao": "Cidade sem ponto turístico: abra no portal da festa com nome e deixe o passo ligado à lavoura citada.", "motor": "aviso 'passo sem acao' aparece mesmo com acao preenchida"}
+{"quando": "26/12 15:08", "sigla": "MG", "cidade": "Manga", "licao": "Objeto só é aceito se a palavra exata estiver na fala; planeje 5 objetos falados antes de escrever cenas.", "motor": "parque no gosto sorteia mesa de frutas no 1º plano"}
