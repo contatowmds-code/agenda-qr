@@ -1966,5 +1966,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4110805.mp4",
   "gh_asset": 948839924,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1500131 Abel Figueiredo: terra da soja e da Festa",
+  "arquivo": "videos/mapa-norte-1500131.mp4",
+  "legenda": "Abel Figueiredo: terra da soja e da Festa do Chapéu #nortenomapa #para #abelfigueiredo",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T19:01:24-03:00",
+  "drive_id": "1Pxlhfz5E3D9Oi99F31Hyr9Q9UxpsBVk0",
+  "tamanho": 160859756,
+  "ia": true,
+  "sha256": "f83f9054c0e90df34f6ebbe6b3bb6313df4523178067ea957380747d36d89b0e"
  }
 ]
