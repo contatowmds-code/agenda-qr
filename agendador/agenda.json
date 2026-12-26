@@ -1601,5 +1601,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-sc 4202438 Bocaina do Sul: Cachoeira de Pinheiro Marcad",
+  "arquivo": "videos/mapa-sc-4202438.mp4",
+  "legenda": "Bocaina do Sul: Cachoeira de Pinheiro Marcado e a capital do vime #catarinensenomapa #santacatarina #bocainadosul",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T14:39:10-03:00",
+  "drive_id": "1aIoBzZ2o2JESRZh6wA84gFYwEIrRvNx-",
+  "tamanho": 153963012,
+  "ia": true,
+  "sha256": "2334d86d3c7e6cafa71ec15bd5f0c5eeff801e0474b861e9e77d4ae99349d356"
  }
 ]
