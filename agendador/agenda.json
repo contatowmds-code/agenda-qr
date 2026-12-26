@@ -1110,5 +1110,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1100304-v2.mp4",
   "gh_asset": 944822982,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 1501402-v2 Belém: o Ver-o-Peso e 200 toneladas de aç",
+  "arquivo": "videos/mapa-br-1501402-v2.mp4",
+  "legenda": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #brasilnomapa #para #belem",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T03:13:56-03:00",
+  "drive_id": "1kcqFlMdkvC7T1v8a7-s8yYlZGe03-hFA",
+  "tamanho": 157803007,
+  "ia": true,
+  "sha256": "93888eedd7ca691c14c4de7e15cb2a07f95d8b7197797121eb34019ebb4f6c40"
  }
 ]
