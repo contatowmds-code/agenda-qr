@@ -1236,5 +1236,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-sc 4202099-v2 Barra Bonita: voo de asa delta de 190 km ",
+  "arquivo": "videos/mapa-sc-4202099-v2.mp4",
+  "legenda": "Barra Bonita: voo de asa delta de 190 km no Morro dos Ventos #catarinensenomapa #santacatarina #barrabonita",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T00:45:47-03:00",
+  "drive_id": "18YJm9u_1lMjaDrbLMK7SXSd7qRS1A4vA",
+  "tamanho": 154478512,
+  "ia": true,
+  "sha256": "81f009e1ea3584a1ddf7e04f91e02b0072cf093d8b97c3fe708e05d42a708c29"
  }
 ]
