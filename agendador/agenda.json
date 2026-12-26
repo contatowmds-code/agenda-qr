@@ -1662,7 +1662,7 @@
    "facebook": "1938770820869367"
   },
   "erros": {
-   "tiktok": "buffer: [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop"
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
  },
  {
