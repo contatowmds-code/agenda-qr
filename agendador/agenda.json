@@ -2004,5 +2004,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-br 1400050 Alto Alegre: a terra do Tambaqui e da soja",
+  "arquivo": "videos/mapa-br-1400050.mp4",
+  "legenda": "Alto Alegre: a terra do Tambaqui e da soja #brasilnomapa #roraima #altoalegre",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T19:30:41-03:00",
+  "drive_id": "1_1WajvrG9CfhacWszUU00Mt80dGQe1Vv",
+  "tamanho": 152780612,
+  "ia": true,
+  "sha256": "a1f2e87f3b474810654da9708de641dce88bd3d5521f9d612ad65368f419a50a"
  }
 ]
