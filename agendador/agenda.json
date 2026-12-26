@@ -1104,7 +1104,10 @@
   "drive_id": "1qZhQ1gFwuP7p7xLIuTpMvE5ogCORMs2f",
   "tamanho": 160084892,
   "ia": true,
-  "sha256": "de672dbf660c7dce5c3578174cfb210f5c711bc58d46dad3d4fbb036a08fd000"
+  "sha256": "de672dbf660c7dce5c3578174cfb210f5c711bc58d46dad3d4fbb036a08fd000",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3514403.mp4",
+  "gh_asset": 943910632,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4102604 Barracão: onde uma rua separa 2 países",
