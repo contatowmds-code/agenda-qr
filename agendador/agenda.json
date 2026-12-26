@@ -1112,7 +1112,10 @@
   "sha256": "de672dbf660c7dce5c3578174cfb210f5c711bc58d46dad3d4fbb036a08fd000",
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3514403.mp4",
   "gh_asset": 943910632,
-  "drive_apagado": true
+  "drive_apagado": true,
+  "erros": {
+   "youtube": "youtube: não consegui ler o canal do token ({'error': {'code': 500, 'message': 'Internal error encountered.', 'errors': [{'domain': 'youtube.CoreErrorDomain', 'reas)"
+  }
  },
  {
   "id": "mapa-pr 4102604 Barracão: onde uma rua separa 2 países",
