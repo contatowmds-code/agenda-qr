@@ -1749,5 +1749,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-mt 5106240 Nova Ubiratã: a soja de R$ 1,6 bilhão e a Ex",
+  "arquivo": "videos/mapa-mt-5106240.mp4",
+  "legenda": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #matogrossonomapa #matogrosso #novaubirata",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T16:22:58-03:00",
+  "drive_id": "1R8RNf8rzaB8rCiZN494JwFqo9pj2Nl0x",
+  "tamanho": 157756705,
+  "ia": true,
+  "sha256": "562d6d7cb45eaece6e2e16f80d269f91d67ab492a93ddb41562c45a4d5cfd58d"
  }
 ]
