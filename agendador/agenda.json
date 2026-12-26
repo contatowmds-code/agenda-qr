@@ -1892,5 +1892,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-mt 5102793 Carlinda: 4 pontes, 1 sobreviveu e o Festiva",
+  "arquivo": "videos/mapa-mt-5102793.mp4",
+  "legenda": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #matogrossonomapa #matogrosso #carlinda",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T18:21:16-03:00",
+  "drive_id": "1eGEJLFgATC1_F4spj6LV_kTiIYoII_L1",
+  "tamanho": 160406497,
+  "ia": true,
+  "sha256": "3d499f4a9fa9aba20e18a463d9d890c3953fac8ebc52b1a021a4b7520bfa4e94"
  }
 ]
