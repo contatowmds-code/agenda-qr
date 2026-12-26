@@ -1736,5 +1736,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3304904-v2.mp4",
   "gh_asset": 947423465,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3170404 Unaí: a cachoeira de 140 metros de queda liv",
+  "arquivo": "videos/mapa-mg-3170404.mp4",
+  "legenda": "Unaí: a cachoeira de 140 metros de queda livre #mineironomapa #minasgerais #unai",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T13:28:22-03:00",
+  "drive_id": "1POBimUN70pbSa_N6XZw4WbrQL99p0KT7",
+  "tamanho": 161446057,
+  "ia": true,
+  "sha256": "f5f41f6e3bcb1056d88dc582dc5939bf74dba0207a30e7fce171b427f4c0bc3b"
  }
 ]
