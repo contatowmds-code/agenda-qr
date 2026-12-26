@@ -1778,5 +1778,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-sc 4205100 Dona Emma: casa enxaimel de 1924 e 67% da la",
+  "arquivo": "videos/mapa-sc-4205100.mp4",
+  "legenda": "Dona Emma: casa enxaimel de 1924 e 67% da lavoura é fumo #catarinensenomapa #santacatarina #donaemma",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T16:41:29-03:00",
+  "drive_id": "1J8azxgb0ktcSvTCRbXW4i7KKIbsYEqPO",
+  "tamanho": 154331664,
+  "ia": true,
+  "sha256": "386cd1351a4ad0b9bc78e56d0c2c4b269c69d5a7880e6c047bc4658e84ea2f83"
  }
 ]
