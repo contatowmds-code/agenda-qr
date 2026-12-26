@@ -1270,5 +1270,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-sp 3506003-v2 Bauru: a terra do sanduíche com receita p",
+  "arquivo": "videos/mapa-sp-3506003-v2.mp4",
+  "legenda": "Bauru: a terra do sanduíche com receita protegida por lei #paulistanomapa #sp #bauru",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T01:10:41-03:00",
+  "drive_id": "1PSvsP0gO51L60x-bgmUexE5bond7I1dz",
+  "tamanho": 151085789,
+  "ia": true,
+  "sha256": "c249256d2991eb3a2795b7f5775efc9d44064fa02f083f3f89a0eb00a8c162f9"
  }
 ]
