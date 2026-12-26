@@ -62,3 +62,4 @@
 {"quando": "25/12 21:34", "sigla": "BR", "cidade": "Delta", "licao": "Ponte de arcos: pedir camera longe já na primeira versão.", "motor": ""}
 {"quando": "25/12 21:46", "sigla": "MG", "cidade": "Pains", "licao": "Cartão livre/morro/portal repetem entre perfis: para rocha em pedestal use torre redonda com partes; peças devem encostar no molde.", "motor": "cavernas internas saem escuras e lisas"}
 {"quando": "25/12 22:30", "sigla": "RS", "cidade": "Capão do Leão", "licao": "cidade pequena sem ponto famoso: cartão livre com Estação Terras Baixas funcionou; agentes feitos pelo próprio executor, sem subagentes", "motor": ""}
+{"quando": "25/12 22:42", "sigla": "SC", "cidade": "Celso Ramos", "licao": "na/alinhamento do gosto pode colapsar tempos das palavras; use na='em' perto do fim", "motor": "alinhamento de palavras do bloco gosto saiu todo em 5.2s; cartao repetido é trocado por vale"}
