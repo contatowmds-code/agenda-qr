@@ -1512,7 +1512,7 @@
   "gh_asset": 947424427,
   "drive_apagado": true,
   "erros": {
-   "youtube": "youtube em espera até 26/12 16:28 (limite de envios do canal)",
+   "youtube": "iniciar: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n",
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   },
   "feito": {
