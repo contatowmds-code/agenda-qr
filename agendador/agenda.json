@@ -1658,5 +1658,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-mg 3139300 Manga: banana manda em 44% da lavoura!",
+  "arquivo": "videos/mapa-mg-3139300.mp4",
+  "legenda": "Manga: banana manda em 44% da lavoura! #mineironomapa #minasgerais #manga",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T15:11:08-03:00",
+  "drive_id": "1HEIbuSV9BuIJb9MG5GfxACFeaJzAfEBf",
+  "tamanho": 177431072,
+  "ia": true,
+  "sha256": "a721c86e4f976c94103ee5eaf892108026f681ab3af0b05578b15e41319fc3b6"
  }
 ]
