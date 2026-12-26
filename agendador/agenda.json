@@ -1343,5 +1343,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-pr 4121604 Renascença: R$ 196 milhões só em soja e o Pa",
+  "arquivo": "videos/mapa-pr-4121604.mp4",
+  "legenda": "Renascença: R$ 196 milhões só em soja e o Parque Yara #paranaensenomapa #parana #renascenca",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T08:50:13-03:00",
+  "drive_id": "1bR1HsnAJGdmLO_RIGLQuAjAz85P9YIP1",
+  "tamanho": 167800392,
+  "ia": true,
+  "sha256": "2f90b43bf4cda12d36b9a02235e7a304477b703683a8863b40628eafb80b93bb"
  }
 ]
