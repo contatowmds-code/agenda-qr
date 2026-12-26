@@ -1572,7 +1572,10 @@
   "drive_id": "191c796wIddgzxFZOC67QNdmV-L_rU4RQ",
   "tamanho": 153988835,
   "ia": true,
-  "sha256": "1f5cd06bfd5dd7dc6ac645709355c695817947376f964ad9ae4082c68b692f76"
+  "sha256": "1f5cd06bfd5dd7dc6ac645709355c695817947376f964ad9ae4082c68b692f76",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1200138.mp4",
+  "gh_asset": 946936074,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 2211001-v2 Teresina: a cidade da Ponte Estaiada com ",
