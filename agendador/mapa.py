@@ -451,6 +451,10 @@ def _bpausa(seg=None, chave=None):
 def _bq(chave, query, variaveis=None):
     if _bpausa(chave=chave): raise RuntimeError("buffer: em pausa depois de Too many requests (volta sozinho)")
     r = requests.post(BUFFER, headers={"Authorization": "Bearer " + chave, "Content-Type": "application/json"}, json={"query": query, "variables": variaveis or {}}, timeout=120)
+    try:   # COTA DE 30 DIAS (26/12/2026: a conta 1 esgotou as 3.000 chamadas e BR, SP e Norte ficaram sem TikTok ate a virada): mostra 1 vez por hora quanto resta em cada conta
+        c_ = _bcache(); n_ = next((n for n, k in _bchaves() if k == chave), 0); rl = r.headers.get("ratelimit")
+        if rl and time.time() - (c_.get("cota_t") or {}).get(str(n_), 0) > 3600: c_.setdefault("cota_t", {})[str(n_)] = time.time(); _bcache(c_); print(f"  Buffer cota da conta {n_}: {rl}")
+    except Exception: pass
     try: j = r.json()
     except Exception: raise RuntimeError(f"buffer: resposta {r.status_code} {r.text[:200]}")
     if j.get("errors"):
