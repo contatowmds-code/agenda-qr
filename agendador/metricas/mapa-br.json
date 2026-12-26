@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-26T14:23:12+00:00",
+ "conferido": "2026-12-26T16:55:12+00:00",
  "reels": [
+  {
+   "id": "18125930765071984",
+   "quando": "2026-12-26T16:31:09+0000",
+   "legenda": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #brasilnomapa #riodejaneiro #saogoncalo",
+   "link": "https://www.instagram.com/reel/DhayP7BNkOH/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18117846533629360",
+   "quando": "2026-12-26T15:02:34+0000",
+   "legenda": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #brasilnomapa #piaui #teresina",
+   "link": "https://www.instagram.com/reel/DhaoGleC9na/",
+   "tipo": "REELS",
+   "curtidas": 5,
+   "comentarios": 0
+  },
   {
    "id": "17954660760359802",
    "quando": "2026-12-26T13:40:59+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhaexmJIonF/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18144446942506320",
@@ -17,8 +35,13 @@
    "legenda": "Campina Grande: 33 dias de forró no Parque do Povo #brasilnomapa #paraiba #campinagrande",
    "link": "https://www.instagram.com/reel/DhaI8_POB_Q/",
    "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
+   "curtidas": 6,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Fala de Santa Rita PB"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18043464179906183",
@@ -26,13 +49,14 @@
    "legenda": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #brasilnomapa #para #belem",
    "link": "https://www.instagram.com/reel/DhZspQZB06G/",
    "tipo": "REELS",
-   "curtidas": 60,
-   "comentarios": 2,
+   "curtidas": 87,
+   "comentarios": 3,
    "comentarios_top": [
+    "Igarapé miri : pará",
     "Castanhal por favor me nota fui o segundo a comentar.",
     "Nasceu na Verdade em 12 de janeiro de 1616"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -115,7 +139,7 @@
    "legenda": "Cutias, o Amapá do Festival do Pirarucu #brasilnomapa #amapa #cutias",
    "link": "https://www.instagram.com/reel/DhYJXtVhgVF/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -370,31 +394,37 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18002538093023226",
-   "quando": "2026-12-20T09:50:19+0000",
-   "legenda": "Caruaru: o bairro onde o barro vira arte, feira e forró #BrasilNoMapa #Caruaru #Pernambuco",
-   "link": "https://www.instagram.com/reel/DhKnpEbB_qW/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "18680387788002611",
-   "quando": "2026-12-20T08:57:27+0000",
-   "legenda": "Barreirinhas: o deserto de dunas que se enche de lagoas #BrasilNoMapa #Turismo #Maranhão",
-   "link": "https://www.instagram.com/reel/DhKhlolgbzb/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #Shorts",
+   "quando": "2026-12-26T16:29:34Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/I2l3fU-tB3o"
+  },
+  {
+   "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #Shorts",
+   "quando": "2026-12-26T16:26:14Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/kwSWacA8YqU"
+  },
+  {
+   "titulo": "Recife: a Veneza Brasileira com mais de 50 pontes #Shorts",
+   "quando": "2026-12-26T16:25:04Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/lka4JoChKNg"
+  },
+  {
    "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #Shorts",
    "quando": "2026-12-26T10:28:46Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4hdD1CNReMM"
@@ -410,7 +440,7 @@
   {
    "titulo": "Cuiabá: o centro da América do Sul fica aqui! #Shorts",
    "quando": "2026-12-26T04:48:06Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VysqRmFwbjQ"
@@ -418,7 +448,7 @@
   {
    "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
    "quando": "2026-12-26T03:40:22Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/1EKLmrTLJSs"
@@ -426,7 +456,7 @@
   {
    "titulo": "Delta: a cidade da Ponte do Rio Grande de 1910 #Shorts",
    "quando": "2026-12-26T00:38:57Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5m18qV0Z0LU"
@@ -434,7 +464,7 @@
   {
    "titulo": "Imperatriz: a praia do Cacau tem mesa dentro do rio! #Shorts",
    "quando": "2026-12-25T22:44:47Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qyV83VHiMk8"
@@ -442,7 +472,7 @@
   {
    "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #Shorts",
    "quando": "2026-12-25T20:38:31Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dLHnm_rKU6Y"
@@ -458,7 +488,7 @@
   {
    "titulo": "Feira de Santana tem o prédio de 1915 do Mercado de Arte Popular #Shorts",
    "quando": "2026-12-25T17:07:32Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NN0aUUlpQRI"
@@ -482,7 +512,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
-   "views": 8,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VuWSdVOSvnU"
@@ -490,7 +520,7 @@
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #Shorts",
    "quando": "2026-12-25T07:16:58Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fsWnQ8wklmA"
@@ -498,7 +528,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
    "quando": "2026-12-25T05:00:01Z",
-   "views": 8,
+   "views": 7,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gdxtpeWh_Qo"
@@ -506,7 +536,7 @@
   {
    "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #Shorts",
    "quando": "2026-12-25T02:15:36Z",
-   "views": 3,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/0L7Avu3_LyA"
@@ -522,7 +552,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 9,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -586,7 +616,7 @@
   {
    "titulo": "Salvador foi capital do Brasil por 214 anos! #Shorts",
    "quando": "2026-12-23T03:12:06Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/R-rDTHoAcWg"
@@ -594,7 +624,7 @@
   {
    "titulo": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #Shorts",
    "quando": "2026-12-23T01:25:08Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7xdSsxGpZeU"
@@ -602,7 +632,7 @@
   {
    "titulo": "Pracuúba (AP): cidade imensa com menos de 4 mil moradores #Shorts",
    "quando": "2026-12-22T22:40:57Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/fQIqKkTOxhA"
@@ -686,37 +716,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b0Fhv4lrdio"
-  },
-  {
-   "titulo": "Caruaru: o bairro onde o barro vira arte, feira e forró #Shorts",
-   "quando": "2026-12-20T09:49:03Z",
-   "views": 10,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/_xW9lkcgOsI"
-  },
-  {
-   "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #Shorts",
-   "quando": "2026-12-20T08:55:23Z",
-   "views": 8,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/IbdqnQwmWmY"
-  },
-  {
-   "titulo": "Mateiros: a cidade das águas onde é impossível afundar #Shorts",
-   "quando": "2026-12-20T05:46:10Z",
-   "views": 9,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/jICW5JKOpnY"
   }
  ],
  "facebook": [
   {
+   "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #brasilnomapa #riodejaneiro #saogoncalo",
+   "quando": "2026-12-26T16:51:44+0000",
+   "views": 0,
+   "segundos": 100,
+   "link": "https://www.facebook.com/reel/1181976304737415/"
+  },
+  {
+   "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #brasilnomapa #piaui #teresina",
+   "quando": "2026-12-26T15:04:26+0000",
+   "views": 9,
+   "segundos": 116,
+   "link": "https://www.facebook.com/reel/1164293309740057/"
+  },
+  {
    "titulo": "Recife: a Veneza Brasileira com mais de 50 pontes #brasilnomapa #pernambuco #recife",
    "quando": "2026-12-26T13:44:12+0000",
-   "views": 1,
+   "views": 221,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/30192906360399940/"
   },
@@ -765,7 +785,7 @@
   {
    "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #brasilnomapa #goias #anhanguera",
    "quando": "2026-12-25T21:02:24+0000",
-   "views": 237,
+   "views": 238,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/3317527791776806/"
   },
@@ -800,7 +820,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #brasilnomapa #acre #riobranco",
    "quando": "2026-12-25T09:43:14+0000",
-   "views": 200,
+   "views": 201,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1031841139976944/"
   },
@@ -814,7 +834,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 229,
+   "views": 230,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
@@ -842,7 +862,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 194,
+   "views": 195,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
@@ -978,30 +998,16 @@
    "views": 182,
    "segundos": 79,
    "link": "https://www.facebook.com/reel/4792514347649391/"
-  },
-  {
-   "titulo": "Caruaru: o bairro onde o barro vira arte, feira e forró #BrasilNoMapa #Caruaru #Pernambuco",
-   "quando": "2026-12-20T10:10:39+0000",
-   "views": 182,
-   "segundos": 87,
-   "link": "https://www.facebook.com/reel/1146271414877812/"
-  },
-  {
-   "titulo": "Barreirinhas: o deserto de dunas que se enche de lagoas #BrasilNoMapa #Turismo #Maranhão",
-   "quando": "2026-12-20T09:21:42+0000",
-   "views": 212,
-   "segundos": 78,
-   "link": "https://www.facebook.com/reel/2610019679484714/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 26,
-  "fan_count": 26
+  "followers_count": 27,
+  "fan_count": 27
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 112,
-  "media_count": 158
+  "media_count": 160
  }
 }

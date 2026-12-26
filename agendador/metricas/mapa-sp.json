@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-26T14:23:12+00:00",
+ "conferido": "2026-12-26T16:55:12+00:00",
  "reels": [
+  {
+   "id": "18020857031968483",
+   "quando": "2026-12-26T14:42:49+0000",
+   "legenda": "Buritama: Prainha de rio com 83 quiosques! #paulistanomapa #saopaulo #buritama",
+   "link": "https://www.instagram.com/reel/Dhal2iWTpml/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Faz de Andradina sp"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18108023276176665",
    "quando": "2026-12-26T12:06:02+0000",
    "legenda": "Jundiaí: a Terra da Uva e a Festa de 314 mil visitantes #paulistanomapa #saopaulo #jundiai",
    "link": "https://www.instagram.com/reel/DhaT50hhcQl/",
    "tipo": "REELS",
-   "curtidas": 44,
+   "curtidas": 45,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Indaiatuba SP por favor eu sempre falo mas nunca é por favor?",
     "Fala sobre campo limpo paulista"
@@ -32,13 +46,15 @@
    "legenda": "Assis: Festa do Milho e o Horto com 5 mil hectares #paulistanomapa #sp #assis",
    "link": "https://www.instagram.com/reel/DhZ24AHhcH1/",
    "tipo": "REELS",
-   "curtidas": 42,
-   "comentarios": 2,
+   "curtidas": 72,
+   "comentarios": 4,
    "comentarios_top": [
+    "Paraguaçu pra ou roseta",
+    "Tarumã SP",
     "Praia Grande",
     "Rio Grande da Serra"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
   },
   {
@@ -47,7 +63,7 @@
    "legenda": "Santo André: berço do primeiro polo petroquímico do Brasil #paulistanomapa #sp #santoandre",
    "link": "https://www.instagram.com/reel/DhZ2K8dqPqe/",
    "tipo": "REELS",
-   "curtidas": 42,
+   "curtidas": 52,
    "comentarios": 2,
    "comentarios_top": [
     "Embaúba!",
@@ -62,15 +78,16 @@
    "legenda": "Bauru: a terra do sanduíche com receita protegida por lei #paulistanomapa #sp #bauru",
    "link": "https://www.instagram.com/reel/DhZeNE3hkOG/",
    "tipo": "REELS",
-   "curtidas": 31,
-   "comentarios": 4,
+   "curtidas": 35,
+   "comentarios": 5,
    "comentarios_top": [
+    "Faz Pratânia",
     "Mapa",
     "Guaiçara???",
     "Cadê Mogi Guaçu?",
     "Faz de Jaú onde eu nasci e também dois córregos ou Guarapuã"
    ],
-   "comentarios_lidos": 4,
+   "comentarios_lidos": 5,
    "mapa_nos_comentarios": 1
   },
   {
@@ -79,7 +96,7 @@
    "legenda": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #paulistanomapa #saopaulo #dracena",
    "link": "https://www.instagram.com/reel/DhZQyOpsWuV/",
    "tipo": "REELS",
-   "curtidas": 48,
+   "curtidas": 49,
    "comentarios": 4,
    "comentarios_top": [
     "Juquitiba",
@@ -457,12 +474,7 @@
    "link": "https://www.instagram.com/reel/DhLXIFPBLbX/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Tambau SP"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "17902946580682920",
@@ -470,16 +482,7 @@
    "legenda": "Peruíbe: estância balneária ao lado da mata atlântica #PaulistaNoMapa #Turismo #SãoPaulo",
    "link": "https://www.instagram.com/reel/DhLWVE6w6tB/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18157107154530827",
-   "quando": "2026-12-20T14:49:41+0000",
-   "legenda": "Potim: a cidade com nome de camarão que virou a Terra do Artesanato #PaulistaNoMapa #SãoPaulo",
-   "link": "https://www.instagram.com/reel/DhLJ5VmSOzG/",
-   "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 3,
    "comentarios": 0
   }
  ],
@@ -487,15 +490,15 @@
   {
    "titulo": "Jundiaí: a Terra da Uva e a Festa de 314 mil visitantes #Shorts",
    "quando": "2026-12-26T12:04:30Z",
-   "views": 74,
-   "curtidas": 4,
-   "comentarios": 1,
+   "views": 108,
+   "curtidas": 7,
+   "comentarios": 2,
    "link": "https://youtu.be/Cv3dOoxDIOE"
   },
   {
    "titulo": "Limeira: Capital Nacional da Joia Folheada! #Shorts",
    "quando": "2026-12-26T11:42:59Z",
-   "views": 51,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vtP8Xa9CR0Q"
@@ -503,7 +506,7 @@
   {
    "titulo": "Assis: Festa do Milho e o Horto com 5 mil hectares #Shorts",
    "quando": "2026-12-26T07:50:50Z",
-   "views": 11,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/gDE6rlFGDyY"
@@ -511,7 +514,7 @@
   {
    "titulo": "Santo André: berço do primeiro polo petroquímico do Brasil #Shorts",
    "quando": "2026-12-26T07:42:52Z",
-   "views": 41,
+   "views": 53,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/0I37egL8SAM"
@@ -519,7 +522,7 @@
   {
    "titulo": "Bauru: a terra do sanduíche com receita protegida por lei #Shorts",
    "quando": "2026-12-26T04:14:22Z",
-   "views": 37,
+   "views": 48,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/u1Ac6kzk3Vw"
@@ -527,7 +530,7 @@
   {
    "titulo": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #Shorts",
    "quando": "2026-12-26T02:16:56Z",
-   "views": 30,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/eA69WyA6tEM"
@@ -535,7 +538,7 @@
   {
    "titulo": "Igaratá: a cidade que nasceu duas vezes, debaixo da represa #Shorts",
    "quando": "2026-12-26T00:08:18Z",
-   "views": 154,
+   "views": 164,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_uSh9tiC9rc"
@@ -543,15 +546,15 @@
   {
    "titulo": "Peruíbe: a Lama Negra de 120 mil anos #Shorts",
    "quando": "2026-12-25T22:07:42Z",
-   "views": 101,
-   "curtidas": 2,
+   "views": 137,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/w-d88wRMvBs"
   },
   {
    "titulo": "Nova Guataporanga: onde 83% da lavoura é cana #Shorts",
    "quando": "2026-12-25T20:11:08Z",
-   "views": 50,
+   "views": 53,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/kzkrzJOn3J4"
@@ -559,7 +562,7 @@
   {
    "titulo": "Guareí: a Prainha do rio do lobo guará e a tangerina #Shorts",
    "quando": "2026-12-25T16:36:34Z",
-   "views": 68,
+   "views": 73,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/nK8kdUbJ0K4"
@@ -567,7 +570,7 @@
   {
    "titulo": "Garça: o lago que vira Japão e o café premiado #Shorts",
    "quando": "2026-12-25T15:24:19Z",
-   "views": 26,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vEpNziFNzGk"
@@ -575,7 +578,7 @@
   {
    "titulo": "Lourdes, terra da quenga com só 1957 moradores #Shorts",
    "quando": "2026-12-25T10:39:52Z",
-   "views": 225,
+   "views": 231,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/lI3Sp79GkdQ"
@@ -583,7 +586,7 @@
   {
    "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #Shorts",
    "quando": "2026-12-25T08:32:39Z",
-   "views": 91,
+   "views": 96,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_9N9eV6ymtI"
@@ -591,7 +594,7 @@
   {
    "titulo": "Sorocaba: a Manchester Paulista que já vendeu mulas #Shorts",
    "quando": "2026-12-25T07:03:19Z",
-   "views": 111,
+   "views": 116,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/GiBiL3W687I"
@@ -599,7 +602,7 @@
   {
    "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #Shorts",
    "quando": "2026-12-25T04:48:54Z",
-   "views": 102,
+   "views": 106,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Wb1WAbj0X5I"
@@ -607,7 +610,7 @@
   {
    "titulo": "O teatro de 1890 de São Simão #Shorts",
    "quando": "2026-12-25T02:34:37Z",
-   "views": 79,
+   "views": 83,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PWqzNnNOauw"
@@ -615,7 +618,7 @@
   {
    "titulo": "Capital do Automóvel nasceu aqui! #Shorts",
    "quando": "2026-12-25T00:00:14Z",
-   "views": 231,
+   "views": 239,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/yzpkNazU3z4"
@@ -623,7 +626,7 @@
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #Shorts",
    "quando": "2026-12-24T20:15:06Z",
-   "views": 127,
+   "views": 131,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/-VB4YE4zYx0"
@@ -631,7 +634,7 @@
   {
    "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #Shorts",
    "quando": "2026-12-24T17:43:22Z",
-   "views": 25,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/xkHXYTm0q0g"
@@ -647,7 +650,7 @@
   {
    "titulo": "Pedra do Baú: a cidade de 1905 m que atrai quem escala #Shorts",
    "quando": "2026-12-23T21:10:18Z",
-   "views": 154,
+   "views": 158,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/u4kJGIoAGJo"
@@ -655,7 +658,7 @@
   {
    "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
    "quando": "2026-12-23T19:19:39Z",
-   "views": 465,
+   "views": 469,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/WIQ697l4EZM"
@@ -663,7 +666,7 @@
   {
    "titulo": "Ribeirão dos Índios, a terra da cana que faz 30 anos #Shorts",
    "quando": "2026-12-23T17:09:58Z",
-   "views": 74,
+   "views": 78,
    "curtidas": 1,
    "comentarios": 5,
    "link": "https://youtu.be/OZgsi0Bs1Ow"
@@ -671,7 +674,7 @@
   {
    "titulo": "Itaberá: a cidade da pedra brilhante #Shorts",
    "quando": "2026-12-23T17:06:16Z",
-   "views": 79,
+   "views": 85,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/0_dGBmdO95Q"
@@ -679,7 +682,7 @@
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
-   "views": 83,
+   "views": 90,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/MXwV9JBaO5c"
@@ -687,7 +690,7 @@
   {
    "titulo": "Turiúba: a Cidade Facho de Luz de SP #Shorts",
    "quando": "2026-12-23T10:32:41Z",
-   "views": 65,
+   "views": 69,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/7ANjeqXcAmA"
@@ -695,7 +698,7 @@
   {
    "titulo": "Duartina: a cidade do café arábica em SP #Shorts",
    "quando": "2026-12-23T08:44:28Z",
-   "views": 49,
+   "views": 55,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/SelRBIWQ9g8"
@@ -703,7 +706,7 @@
   {
    "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
    "quando": "2026-12-23T03:20:32Z",
-   "views": 114,
+   "views": 120,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/CdliPEuVeR8"
@@ -711,7 +714,7 @@
   {
    "titulo": "Tuiuti SP: já se chamou Pântano e tem 1,2 milhão de galinhas! #Shorts",
    "quando": "2026-12-23T02:12:29Z",
-   "views": 147,
+   "views": 152,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/3O_1O5qIGsU"
@@ -719,7 +722,7 @@
   {
    "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
    "quando": "2026-12-22T23:00:48Z",
-   "views": 103,
+   "views": 106,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/izZCjanHPKY"
@@ -727,7 +730,7 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 409,
+   "views": 413,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
@@ -735,7 +738,7 @@
   {
    "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #Shorts",
    "quando": "2026-12-22T19:08:08Z",
-   "views": 53,
+   "views": 58,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/MO_5Almv2qQ"
@@ -743,7 +746,7 @@
   {
    "titulo": "Rincão: a cidade que nasceu esperando o trem! #Shorts",
    "quando": "2026-12-22T17:25:19Z",
-   "views": 117,
+   "views": 120,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/umkj3YcEVrM"
@@ -751,7 +754,7 @@
   {
    "titulo": "Já imaginou uma gruta com piscinas naturais em Arapeí? #Shorts",
    "quando": "2026-12-22T16:23:50Z",
-   "views": 91,
+   "views": 94,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/FofVxQtB5aU"
@@ -759,7 +762,7 @@
   {
    "titulo": "Já imaginou uma cidade com menos de 1.500 moradores? #Shorts",
    "quando": "2026-12-21T04:28:12Z",
-   "views": 401,
+   "views": 405,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/sd0thdzlBfc"
@@ -767,7 +770,7 @@
   {
    "titulo": "Santa Rosa de Viterbo: a cidade que mudou de nome e lutou pelo antigo #Shorts",
    "quando": "2026-12-20T22:19:14Z",
-   "views": 61,
+   "views": 65,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/uchHvsPrerQ"
@@ -775,7 +778,7 @@
   {
    "titulo": "Gastão Vidigal: a cidade que ganhou o nome de um banqueiro e vive do boiadeiro #Shorts",
    "quando": "2026-12-20T20:08:18Z",
-   "views": 34,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_yXqcdGbK3A"
@@ -783,7 +786,7 @@
   {
    "titulo": "Araçatuba: a Capital do Boi Gordo, onde uma praça fixava o preço do boi #Shorts",
    "quando": "2026-12-20T20:08:05Z",
-   "views": 36,
+   "views": 38,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TVgGa5FY1-A"
@@ -791,7 +794,7 @@
   {
    "titulo": "Peruíbe: estância balneária ao lado da mata atlântica #Shorts",
    "quando": "2026-12-20T20:07:42Z",
-   "views": 48,
+   "views": 50,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/3jj3jZo6ql8"
@@ -799,7 +802,7 @@
   {
    "titulo": "Potim: a cidade com nome de camarão que virou a Terra do Artesanato #Shorts",
    "quando": "2026-12-20T20:07:34Z",
-   "views": 118,
+   "views": 120,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/UX03ua7O7WQ"
@@ -807,23 +810,30 @@
  ],
  "facebook": [
   {
+   "titulo": "Buritama: Prainha de rio com 83 quiosques! #paulistanomapa #saopaulo #buritama",
+   "quando": "2026-12-26T14:51:17+0000",
+   "views": 80,
+   "segundos": 126,
+   "link": "https://www.facebook.com/reel/1856711058900453/"
+  },
+  {
    "titulo": "Jundiaí: a Terra da Uva e a Festa de 314 mil visitantes #paulistanomapa #saopaulo #jundiai",
    "quando": "2026-12-26T12:36:13+0000",
-   "views": 15,
+   "views": 191,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/29797808716517943/"
   },
   {
    "titulo": "Limeira: Capital Nacional da Joia Folheada! #paulistanomapa #saopaulo #limeira",
    "quando": "2026-12-26T12:15:34+0000",
-   "views": 215,
+   "views": 217,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/1841273400317729/"
   },
   {
    "titulo": "Assis: Festa do Milho e o Horto com 5 mil hectares #paulistanomapa #sp #assis",
    "quando": "2026-12-26T08:32:03+0000",
-   "views": 382,
+   "views": 384,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2238975510383838/"
   },
@@ -928,7 +938,7 @@
   {
    "titulo": "Óleo SP: a cidade com nome de árvore #paulistanomapa #sp #oleo",
    "quando": "2026-12-24T20:38:47+0000",
-   "views": 229,
+   "views": 230,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1184111287504247/"
   },
@@ -1078,13 +1088,6 @@
    "views": 0,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/2729237900843729/"
-  },
-  {
-   "titulo": "Potim: a cidade com nome de camarão que virou a Terra do Artesanato #PaulistaNoMapa #SãoPaulo",
-   "quando": "2026-12-20T14:52:44+0000",
-   "views": 0,
-   "segundos": 111,
-   "link": "https://www.facebook.com/reel/965497606516689/"
   }
  ],
  "pagina": {
@@ -1094,7 +1097,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 523,
-  "media_count": 186
+  "followers_count": 531,
+  "media_count": 187
  }
 }

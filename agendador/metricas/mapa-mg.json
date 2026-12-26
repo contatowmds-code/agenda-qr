@@ -1,6 +1,36 @@
 {
- "conferido": "2026-12-26T14:23:12+00:00",
+ "conferido": "2026-12-26T16:55:12+00:00",
  "reels": [
+  {
+   "id": "18100563740167784",
+   "quando": "2026-12-26T16:39:19+0000",
+   "legenda": "Unaí: a cachoeira de 140 metros de queda livre #mineironomapa #minasgerais #unai",
+   "link": "https://www.instagram.com/reel/DhazMWIyNR7/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Coloca nova serranaaaaaaaaaaaaaaaa"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
+  {
+   "id": "18465066631120111",
+   "quando": "2026-12-26T14:33:15+0000",
+   "legenda": "Juiz de Fora: a Manchester Mineira #mineironomapa #minasgerais #juizdefora",
+   "link": "https://www.instagram.com/reel/Dhakv_hizxd/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Capim Branco MG",
+    "Perdizeeees"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17971863510234362",
    "quando": "2026-12-26T12:11:44+0000",
@@ -9,7 +39,6 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Prata",
     "Cd nova serrana kkkkk"
@@ -46,12 +75,13 @@
    "legenda": "Gonzaga: a cachoeira de 10 metros na BR-259 #mineironomapa #minasgerais #gonzaga",
    "link": "https://www.instagram.com/reel/DhZrHnpKnz1/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
+   "curtidas": 3,
+   "comentarios": 2,
    "comentarios_top": [
+    "Nen ferrando Minha cidade",
     "Faz a cidade de ferros"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -415,7 +445,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 461,
+   "curtidas": 464,
    "comentarios": 9,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -435,46 +465,44 @@
    "link": "https://www.instagram.com/reel/DhLXy0HQ8Kr/",
    "tipo": "REELS",
    "curtidas": 8,
-   "comentarios": 1,
+   "comentarios": 2,
    "comentarios_top": [
     "Tapira"
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18112878242361714",
-   "quando": "2026-12-20T16:20:41+0000",
-   "legenda": "Contagem: a casa de 1716 e o nome que nasceu do imposto #MineiroNoMapa #Contagem #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhLUU1sM0x-/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18138945853772045",
-   "quando": "2026-12-20T15:40:23+0000",
-   "legenda": "São João do Oriente (MG): a cidade que perdeu a sede #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
-   "link": "https://www.instagram.com/reel/DhLPmLaR4US/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Unaí: a cachoeira de 140 metros de queda livre #Shorts",
+   "quando": "2026-12-26T16:36:23Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_PQiueebb-k"
+  },
+  {
+   "titulo": "Juiz de Fora: a Manchester Mineira #Shorts",
+   "quando": "2026-12-26T14:30:43Z",
+   "views": 108,
+   "curtidas": 4,
+   "comentarios": 0,
+   "link": "https://youtu.be/pClCW7Qb-nk"
+  },
+  {
    "titulo": "Leandro Ferreira: 3 cachoeiras e só 3 mil moradores #Shorts",
    "quando": "2026-12-26T12:08:57Z",
-   "views": 53,
-   "curtidas": 0,
+   "views": 70,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KiVyvBrjbx8"
   },
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #Shorts",
    "quando": "2026-12-26T09:51:43Z",
-   "views": 147,
-   "curtidas": 6,
+   "views": 178,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/VVL8QBN_-C8"
   },
@@ -489,15 +517,15 @@
   {
    "titulo": "Gonzaga: a cachoeira de 10 metros na BR-259 #Shorts",
    "quando": "2026-12-26T06:07:02Z",
-   "views": 81,
-   "curtidas": 2,
-   "comentarios": 0,
+   "views": 115,
+   "curtidas": 5,
+   "comentarios": 1,
    "link": "https://youtu.be/PZrV9br7HX0"
   },
   {
    "titulo": "Nanuque: Pedra do Fritz, paredão de granito de 400 metros #Shorts",
    "quando": "2026-12-26T04:21:33Z",
-   "views": 14,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KR8sqDIU8T8"
@@ -505,7 +533,7 @@
   {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #Shorts",
    "quando": "2026-12-26T02:05:02Z",
-   "views": 23,
+   "views": 36,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2Vhm9kd3RAs"
@@ -513,7 +541,7 @@
   {
    "titulo": "Pains: a Pedra do Cálice tem 60 milhões de anos #Shorts",
    "quando": "2026-12-26T00:51:50Z",
-   "views": 47,
+   "views": 46,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Oqr_aZ95MZY"
@@ -521,7 +549,7 @@
   {
    "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #Shorts",
    "quando": "2026-12-25T21:58:56Z",
-   "views": 65,
+   "views": 68,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2LMtXwtLs9M"
@@ -529,7 +557,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 62,
+   "views": 64,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -545,7 +573,7 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 100,
+   "views": 104,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
@@ -553,7 +581,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 118,
+   "views": 119,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -561,7 +589,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 161,
+   "views": 166,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
@@ -569,7 +597,7 @@
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #Shorts",
    "quando": "2026-12-25T06:38:29Z",
-   "views": 70,
+   "views": 71,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qv1kYr3_GYE"
@@ -577,7 +605,7 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 72,
+   "views": 73,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
@@ -593,7 +621,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 137,
+   "views": 144,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
@@ -601,7 +629,7 @@
   {
    "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
    "quando": "2026-12-24T19:50:19Z",
-   "views": 158,
+   "views": 162,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
@@ -609,7 +637,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 353,
+   "views": 357,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -633,7 +661,7 @@
   {
    "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
    "quando": "2026-12-23T16:47:33Z",
-   "views": 259,
+   "views": 260,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/ir9W7-Jrtd0"
@@ -641,7 +669,7 @@
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 139,
+   "views": 140,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
@@ -649,7 +677,7 @@
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
    "quando": "2026-12-23T12:24:40Z",
-   "views": 80,
+   "views": 81,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
@@ -665,7 +693,7 @@
   {
    "titulo": "Prados: a cidade mineira que vive de música desde 1977 #Shorts",
    "quando": "2026-12-23T09:17:20Z",
-   "views": 60,
+   "views": 62,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/0rWmvK43sJ0"
@@ -697,7 +725,7 @@
   {
    "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
    "quando": "2026-12-22T21:00:29Z",
-   "views": 247,
+   "views": 246,
    "curtidas": 9,
    "comentarios": 3,
    "link": "https://youtu.be/OTznNAoeIx4"
@@ -765,36 +793,34 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/WD_Q6qu49Nk"
-  },
-  {
-   "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #Shorts",
-   "quando": "2026-12-20T16:18:17Z",
-   "views": 5,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/rZY3b0KxrwM"
-  },
-  {
-   "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
-   "quando": "2026-12-20T15:36:58Z",
-   "views": 19,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/x9BtUK3x-t0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Unaí: a cachoeira de 140 metros de queda livre #mineironomapa #minasgerais #unai",
+   "quando": "2026-12-26T16:39:25+0000",
+   "views": 0,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/1550505920473269/"
+  },
+  {
+   "titulo": "Juiz de Fora: a Manchester Mineira #mineironomapa #minasgerais #juizdefora",
+   "quando": "2026-12-26T14:33:22+0000",
+   "views": 97,
+   "segundos": 127,
+   "link": "https://www.facebook.com/reel/1772763513822073/"
+  },
+  {
    "titulo": "Leandro Ferreira: 3 cachoeiras e só 3 mil moradores #mineironomapa #minasgerais #leandroferreira",
    "quando": "2026-12-26T12:11:35+0000",
-   "views": 91,
+   "views": 137,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/3036512976698806/"
   },
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #mineironomapa #minasgerais #pousoalegre",
    "quando": "2026-12-26T09:54:05+0000",
-   "views": 186,
+   "views": 200,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1163362812966461/"
   },
@@ -822,7 +848,7 @@
   {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #mineironomapa #minasgerais #janauba",
    "quando": "2026-12-26T02:07:08+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/29744558318489156/"
   },
@@ -857,7 +883,7 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #mineironomapa #minasgerais #antoniopradodeminas",
    "quando": "2026-12-25T14:48:33+0000",
-   "views": 199,
+   "views": 200,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1660448651958974/"
   },
@@ -878,7 +904,7 @@
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #mineironomapa #minasgerais #santanadogarambeu",
    "quando": "2026-12-25T06:40:44+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1769913327884806/"
   },
@@ -1025,7 +1051,7 @@
   {
    "titulo": "Cedro do Abaeté: a cidade com nome de árvore #mineironomapa #minasgerais #cedrodoabaete",
    "quando": "2026-12-20T21:52:00+0000",
-   "views": 11,
+   "views": 12,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1146248061648626/"
   },
@@ -1049,20 +1075,6 @@
    "views": 4,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1203346072029436/"
-  },
-  {
-   "titulo": "Contagem: a casa de 1716 e o nome que nasceu do imposto #MineiroNoMapa #Contagem #MinasGerais",
-   "quando": "2026-12-20T16:20:47+0000",
-   "views": 2,
-   "segundos": 95,
-   "link": "https://www.facebook.com/reel/1210087888366220/"
-  },
-  {
-   "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #SaoJoaoDoOriente #MinasGerais #MineiroNoMapa",
-   "quando": "2026-12-20T15:40:15+0000",
-   "views": 6,
-   "segundos": 112,
-   "link": "https://www.facebook.com/reel/1684769363117219/"
   }
  ],
  "pagina": {
@@ -1072,7 +1084,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3466,
-  "media_count": 187
+  "followers_count": 3470,
+  "media_count": 189
  }
 }
