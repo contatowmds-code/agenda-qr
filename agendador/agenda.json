@@ -1172,5 +1172,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-mt 5107859 São Félix do Araguaia: areia branca no Aragu",
+  "arquivo": "videos/mapa-mt-5107859.mp4",
+  "legenda": "São Félix do Araguaia: areia branca no Araguaia #matogrossonomapa #matogrosso #saofelixdoaraguaia",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T02:07:17-03:00",
+  "drive_id": "1VvJ1IOrSO6LkYaae15lxg6ECrj40MqM0",
+  "tamanho": 174197494,
+  "ia": true,
+  "sha256": "66a4db6a0759bc94776f692d227e644af494a95b3507df3667a0dc4000a2eae5"
  }
 ]
