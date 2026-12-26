@@ -425,7 +425,10 @@
    "instagram": "18087183224427794",
    "facebook": "1118755004542402"
   },
-  "fb_direto_em": "2026-12-23T03:44:22+00:00"
+  "fb_direto_em": "2026-12-23T03:44:22+00:00",
+  "erros": {
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
+  }
  },
  {
   "id": "mapa-sp 3514502 Duartina: a cidade do café arábica em SP",
