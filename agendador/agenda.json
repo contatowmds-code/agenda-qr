@@ -1446,7 +1446,8 @@
   "gh_asset": 946563730,
   "drive_apagado": true,
   "erros": {
-   "youtube": "youtube em espera até 26/12 13:19 (limite de envios do canal)"
+   "youtube": "youtube em espera até 26/12 13:19 (limite de envios do canal)",
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   },
   "feito": {
    "instagram": "17954660760359802",
