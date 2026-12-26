@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-26T08:51:30+00:00",
+ "conferido": "2026-12-26T11:23:29+00:00",
  "reels": [
+  {
+   "id": "18042516734887442",
+   "quando": "2026-12-26T10:21:05+0000",
+   "legenda": "Porto Acre: a cachoeira que nasceu em 2023 #nortenomapa #acre #portoacre",
+   "link": "https://www.instagram.com/reel/DhaH7onhelI/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17970920727227082",
    "quando": "2026-12-26T08:34:58+0000",
    "legenda": "Marabá: onde o Tocantins encontra o Itacaiúnas #nortenomapa #para #maraba",
    "link": "https://www.instagram.com/reel/DhZ7wV5zHOW/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 5,
+   "comentarios": 0
   },
   {
    "id": "18141188074736818",
@@ -17,7 +26,7 @@
    "legenda": "Vilhena: onde a soja manda em 46% das lavouras! #nortenomapa #rondonia #vilhena",
    "link": "https://www.instagram.com/reel/DhZr48NixK0/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 9,
    "comentarios": 0
   },
   {
@@ -26,7 +35,7 @@
    "legenda": "Coari: onde jorra o petróleo e o gás de Urucu #nortenomapa #amazonas #coari",
    "link": "https://www.instagram.com/reel/DhZhCTEKqQp/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 8,
    "comentarios": 0
   },
   {
@@ -388,38 +397,37 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18128539960733257",
-   "quando": "2026-12-20T13:06:15+0000",
-   "legenda": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #NorteNoMapa #Turismo #Pará",
-   "link": "https://www.instagram.com/reel/DhK-B10IeDP/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Porto Acre: a cachoeira que nasceu em 2023 #Shorts",
+   "quando": "2026-12-26T10:19:41Z",
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/9-yTGm9s0ps"
+  },
+  {
    "titulo": "Marabá: onde o Tocantins encontra o Itacaiúnas #Shorts",
    "quando": "2026-12-26T08:33:15Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 168,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/zYzr3whiIHI"
   },
   {
    "titulo": "Vilhena: onde a soja manda em 46% das lavouras! #Shorts",
    "quando": "2026-12-26T06:13:57Z",
-   "views": 13,
-   "curtidas": 2,
+   "views": 81,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/pbsBAzsmj6k"
   },
   {
    "titulo": "Coari: onde jorra o petróleo e o gás de Urucu #Shorts",
    "quando": "2026-12-26T04:40:07Z",
-   "views": 4,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/b5_0yb5VcpU"
@@ -427,7 +435,7 @@
   {
    "titulo": "Acrelândia, a Terra do Café do Acre: 48% da lavoura é café #Shorts",
    "quando": "2026-12-26T00:24:50Z",
-   "views": 112,
+   "views": 136,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/mJnGyIe7_ag"
@@ -435,7 +443,7 @@
   {
    "titulo": "Parecis: 53% do valor da terra vem da soja! #Shorts",
    "quando": "2026-12-25T22:17:45Z",
-   "views": 76,
+   "views": 77,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/xRfBlO2IBG0"
@@ -451,7 +459,7 @@
   {
    "titulo": "Acrelândia: a Terra do Café, 60% do café do Acre #Shorts",
    "quando": "2026-12-25T18:24:39Z",
-   "views": 75,
+   "views": 83,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/kRCw-mg8Xtw"
@@ -459,7 +467,7 @@
   {
    "titulo": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #Shorts",
    "quando": "2026-12-25T17:13:04Z",
-   "views": 368,
+   "views": 373,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/DClPzf9T1Mg"
@@ -467,7 +475,7 @@
   {
    "titulo": "Pedra Branca do Amapari: a cidade do manganês e do ouro #Shorts",
    "quando": "2026-12-25T10:56:18Z",
-   "views": 267,
+   "views": 268,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/mLkJ2ryZuEA"
@@ -475,7 +483,7 @@
   {
    "titulo": "Parintins, a Ilha da Magia: o festival que para o Amazonas #Shorts",
    "quando": "2026-12-25T09:10:58Z",
-   "views": 509,
+   "views": 510,
    "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/OfvYkYPEInA"
@@ -483,8 +491,8 @@
   {
    "titulo": "Ariquemes: do cacau de 1794 à Expoari #Shorts",
    "quando": "2026-12-25T07:23:28Z",
-   "views": 654,
-   "curtidas": 20,
+   "views": 657,
+   "curtidas": 22,
    "comentarios": 0,
    "link": "https://youtu.be/uE2ZFEXgLi8"
   },
@@ -507,7 +515,7 @@
   {
    "titulo": "Caroebe: a capital da banana de Roraima #Shorts",
    "quando": "2026-12-25T01:52:09Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/94oKTPKFmwA"
@@ -515,7 +523,7 @@
   {
    "titulo": "Manacapuru, a Princesinha do Solimões e sua ciranda #Shorts",
    "quando": "2026-12-24T21:32:32Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8CZqUtwx0C4"
@@ -523,7 +531,7 @@
   {
    "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
    "quando": "2026-12-24T19:55:07Z",
-   "views": 182,
+   "views": 183,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/9OLBWe2Kmfc"
@@ -539,7 +547,7 @@
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #Shorts",
    "quando": "2026-12-24T16:34:44Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oOwexYBXikw"
@@ -555,7 +563,7 @@
   {
    "titulo": "Parauapebas: a maior mina de ferro do mundo #Shorts",
    "quando": "2026-12-23T19:27:30Z",
-   "views": 53,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RctdBFGqtEU"
@@ -675,7 +683,7 @@
   {
    "titulo": "Pimenteiras do Oeste: maior que o DF, com 2 mil moradores #Shorts",
    "quando": "2026-12-21T01:43:33Z",
-   "views": 67,
+   "views": 68,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/hzMDWpngwT4"
@@ -683,7 +691,7 @@
   {
    "titulo": "Marituba (PA): a cidade que nasceu de um trem #Shorts",
    "quando": "2026-12-21T01:43:32Z",
-   "views": 846,
+   "views": 848,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/W5ambR9ol80"
@@ -711,17 +719,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_X4eZifbmdk"
-  },
-  {
-   "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #Shorts",
-   "quando": "2026-12-20T13:03:58Z",
-   "views": 30,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/KmiNXiiNHTw"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Porto Acre: a cachoeira que nasceu em 2023 #nortenomapa #acre #portoacre",
+   "quando": "2026-12-26T10:21:12+0000",
+   "views": 0,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1162999202988210/"
+  },
   {
    "titulo": "Marabá: onde o Tocantins encontra o Itacaiúnas #nortenomapa #para #maraba",
    "quando": "2026-12-26T08:35:05+0000",
@@ -732,7 +739,7 @@
   {
    "titulo": "Vilhena: onde a soja manda em 46% das lavouras! #nortenomapa #rondonia #vilhena",
    "quando": "2026-12-26T06:16:25+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1177218261721225/"
   },
@@ -788,7 +795,7 @@
   {
    "titulo": "Parintins, a Ilha da Magia: o festival que para o Amazonas #nortenomapa #amazonas #parintins",
    "quando": "2026-12-25T09:13:33+0000",
-   "views": 271,
+   "views": 272,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1520322680281792/"
   },
@@ -893,7 +900,7 @@
   {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #nortenomapa #para #aguaazuldonorte",
    "quando": "2026-12-23T08:56:45+0000",
-   "views": 215,
+   "views": 216,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1902131857479292/"
   },
@@ -994,13 +1001,6 @@
    "views": 211,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1884645359442141/"
-  },
-  {
-   "titulo": "Alenquer: a cachoeira de 35 metros do Vale do Paraíso #NorteNoMapa #Turismo #Pará",
-   "quando": "2026-12-20T13:06:05+0000",
-   "views": 210,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/2332392600946571/"
   }
  ],
  "pagina": {
@@ -1011,6 +1011,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 88,
-  "media_count": 173
+  "media_count": 174
  }
 }

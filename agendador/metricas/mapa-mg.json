@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-26T08:51:30+00:00",
+ "conferido": "2026-12-26T11:23:29+00:00",
  "reels": [
+  {
+   "id": "18139470226770083",
+   "quando": "2026-12-26T09:53:57+0000",
+   "legenda": "Pouso Alegre: de onde sai 87% do morango de Minas #mineironomapa #minasgerais #pousoalegre",
+   "link": "https://www.instagram.com/reel/DhaE1GrhTt1/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Olha nova serrana mg"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17919883356483000",
    "quando": "2026-12-26T08:08:27+0000",
    "legenda": "Januária: cachaça artesanal e as cavernas do Peruaçu #mineironomapa #minasgerais #januaria",
    "link": "https://www.instagram.com/reel/DhZ4t5tOSKw/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "17922609861265037",
@@ -94,7 +108,7 @@
    "legenda": "Buenópolis nasceu de um trilho de trem #mineironomapa #minasgerais #buenopolis",
    "link": "https://www.instagram.com/reel/DhXrVLdsmlE/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 1,
    "comentarios_top": [
     "Olha nova serrana-mg"
@@ -132,7 +146,7 @@
    "legenda": "Passa Tempo: a cidade que manda descansar #mineironomapa #minasgerais #passatempo",
    "link": "https://www.instagram.com/reel/DhW8mPmKysn/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 1,
    "comentarios_top": [
     "KD Ipanema mg"
@@ -146,7 +160,7 @@
    "legenda": "Resplendor nasceu de uma pedra que brilhava #mineironomapa #minasgerais #resplendor",
    "link": "https://www.instagram.com/reel/DhWqHAcivOT/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -381,7 +395,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 457,
+   "curtidas": 458,
    "comentarios": 9,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -441,30 +455,17 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18515833684098123",
-   "quando": "2026-12-20T14:18:27+0000",
-   "legenda": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhLGVHio9KV/",
-   "tipo": "REELS",
-   "curtidas": 106,
-   "comentarios": 12,
-   "comentarios_top": [
-    "eu moro em corinto ❤️",
-    "Indianópolis mg",
-    "Cidade onde moro ❤️",
-    "Augusto de Lima",
-    "Santo Hipólito.",
-    "👏👏👏👏👏 Minha cidade Natal",
-    "👏👏👏👏🇧🇷🌳☘",
-    "Sete lagoas"
-   ],
-   "comentarios_lidos": 11,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #Shorts",
+   "quando": "2026-12-26T09:51:43Z",
+   "views": 32,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/VVL8QBN_-C8"
+  },
   {
    "titulo": "Januária: cachaça artesanal e as cavernas do Peruaçu #Shorts",
    "quando": "2026-12-26T08:05:57Z",
@@ -476,8 +477,8 @@
   {
    "titulo": "Gonzaga: a cachoeira de 10 metros na BR-259 #Shorts",
    "quando": "2026-12-26T06:07:02Z",
-   "views": 28,
-   "curtidas": 1,
+   "views": 40,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/PZrV9br7HX0"
   },
@@ -516,7 +517,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 58,
+   "views": 59,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -532,7 +533,7 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 92,
+   "views": 94,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
@@ -540,7 +541,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 110,
+   "views": 113,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -548,7 +549,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 157,
+   "views": 158,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
@@ -588,7 +589,7 @@
   {
    "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
    "quando": "2026-12-24T19:50:19Z",
-   "views": 156,
+   "views": 158,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
@@ -776,17 +777,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kncPQDnGJRE"
-  },
-  {
-   "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #Shorts",
-   "quando": "2026-12-20T14:16:04Z",
-   "views": 13,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/8D89DYiWX6Q"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #mineironomapa #minasgerais #pousoalegre",
+   "quando": "2026-12-26T09:54:05+0000",
+   "views": 40,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1163362812966461/"
+  },
   {
    "titulo": "Januária: cachaça artesanal e as cavernas do Peruaçu #mineironomapa #minasgerais #januaria",
    "quando": "2026-12-26T08:08:33+0000",
@@ -797,7 +797,7 @@
   {
    "titulo": "Gonzaga: a cachoeira de 10 metros na BR-259 #mineironomapa #minasgerais #gonzaga",
    "quando": "2026-12-26T06:09:22+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1180681138226638/"
   },
@@ -825,14 +825,14 @@
   {
    "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #mineironomapa #minasgerais #dombosco",
    "quando": "2026-12-25T22:01:18+0000",
-   "views": 206,
+   "views": 208,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1433835628827849/"
   },
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #mineironomapa #minasgerais #berilo",
    "quando": "2026-12-25T21:13:05+0000",
-   "views": 153,
+   "views": 158,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2771560896608031/"
   },
@@ -853,7 +853,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #mineironomapa #minasgerais #buenopolis",
    "quando": "2026-12-25T11:32:57+0000",
-   "views": 3,
+   "views": 7,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1723357682907514/"
   },
@@ -1059,23 +1059,16 @@
    "views": 1,
    "segundos": 87,
    "link": "https://www.facebook.com/reel/2356038494969772/"
-  },
-  {
-   "titulo": "Corinto: a cidade que nasceu do trem e do sertão de Rosa #MineiroNoMapa #Corinto #MinasGerais",
-   "quando": "2026-12-20T14:18:34+0000",
-   "views": 198,
-   "segundos": 95,
-   "link": "https://www.facebook.com/reel/30244153835274490/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 35,
-  "fan_count": 35
+  "followers_count": 36,
+  "fan_count": 36
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3455,
-  "media_count": 185
+  "followers_count": 3460,
+  "media_count": 186
  }
 }

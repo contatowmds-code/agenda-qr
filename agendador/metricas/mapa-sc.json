@@ -1,15 +1,34 @@
 {
- "conferido": "2026-12-26T08:51:30+00:00",
+ "conferido": "2026-12-26T11:23:29+00:00",
  "reels": [
+  {
+   "id": "17972301237211180",
+   "quando": "2026-12-26T10:48:25+0000",
+   "legenda": "Cerro Negro: terra do morango e da lã na Serra #catarinensenomapa #santacatarina #cerronegro",
+   "link": "https://www.instagram.com/reel/DhaLDvZBE1L/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Tunápolis"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18034271714702223",
    "quando": "2026-12-26T08:17:27+0000",
    "legenda": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #catarinensenomapa #santacatarina #castellobranco",
    "link": "https://www.instagram.com/reel/DhZ5wHah7kx/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz Rio dos cedros"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18130033550291049",
@@ -155,7 +174,7 @@
    "legenda": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
    "tipo": "REELS",
-   "curtidas": 21,
+   "curtidas": 31,
    "comentarios": 1,
    "comentarios_top": [
     "Amoo meu Abdon Batista!! 👏👏🙌"
@@ -411,23 +430,22 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18136472602765069",
-   "quando": "2026-12-20T11:20:11+0000",
-   "legenda": "Xavantina: a cidade com 75 porcos por morador #CatarinenseNoMapa #Xavantina #SantaCatarina",
-   "link": "https://www.instagram.com/reel/DhKx7Zvumfg/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #Shorts",
-   "quando": "2026-12-26T08:15:08Z",
+   "titulo": "Cerro Negro: terra do morango e da lã na Serra #Shorts",
+   "quando": "2026-12-26T10:46:12Z",
    "views": 0,
    "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/yt_k6iZYilQ"
+  },
+  {
+   "titulo": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #Shorts",
+   "quando": "2026-12-26T08:15:08Z",
+   "views": 96,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vUYUUKgkpDc"
   },
@@ -442,7 +460,7 @@
   {
    "titulo": "Barra Bonita: voo de asa delta de 190 km no Morro dos Ventos #Shorts",
    "quando": "2026-12-26T03:49:43Z",
-   "views": 4,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fHDwHW71ce4"
@@ -450,7 +468,7 @@
   {
    "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #Shorts",
    "quando": "2026-12-26T01:47:02Z",
-   "views": 49,
+   "views": 51,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/NpEBjDrE0iI"
@@ -466,8 +484,8 @@
   {
    "titulo": "Vargem SC: 2,6 mil moradores e a Expo Vargem #Shorts",
    "quando": "2026-12-25T22:28:41Z",
-   "views": 130,
-   "curtidas": 0,
+   "views": 137,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/PEuVUeA2Sws"
   },
@@ -482,7 +500,7 @@
   {
    "titulo": "Imbituba: Capital Nacional da Baleia Franca e Praia do Rosa #Shorts",
    "quando": "2026-12-25T17:42:41Z",
-   "views": 292,
+   "views": 294,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/0xSPGxX-PRs"
@@ -498,7 +516,7 @@
   {
    "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #Shorts",
    "quando": "2026-12-25T14:55:27Z",
-   "views": 75,
+   "views": 76,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ga9AcpoJ0Oc"
@@ -506,7 +524,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 437,
+   "views": 440,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
@@ -522,7 +540,7 @@
   {
    "titulo": "Atalanta SC: a Capital Ecológica de Santa Catarina #Shorts",
    "quando": "2026-12-25T06:31:56Z",
-   "views": 268,
+   "views": 269,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/RkptaWvksas"
@@ -538,7 +556,7 @@
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
    "quando": "2026-12-25T00:59:34Z",
-   "views": 424,
+   "views": 426,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/xFfsWHVEgI0"
@@ -546,7 +564,7 @@
   {
    "titulo": "Rio do Oeste: onde dois rios se encontram #Shorts",
    "quando": "2026-12-24T22:45:21Z",
-   "views": 921,
+   "views": 934,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/x-NRAl3zQu4"
@@ -562,7 +580,7 @@
   {
    "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #Shorts",
    "quando": "2026-12-23T18:47:18Z",
-   "views": 254,
+   "views": 255,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/bZW8965g8-E"
@@ -602,7 +620,7 @@
   {
    "titulo": "Camboriú: a cidade onde o arroz manda #Shorts",
    "quando": "2026-12-23T07:59:46Z",
-   "views": 183,
+   "views": 185,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/3vq7lHxpML8"
@@ -734,17 +752,16 @@
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/qIvPwLOE8AU"
-  },
-  {
-   "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #Shorts",
-   "quando": "2026-12-20T10:47:20Z",
-   "views": 220,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/sikcBaaJ6ik"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Cerro Negro: terra do morango e da lã na Serra #catarinensenomapa #santacatarina #cerronegro",
+   "quando": "2026-12-26T10:48:34+0000",
+   "views": 0,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/4306592976141016/"
+  },
   {
    "titulo": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #catarinensenomapa #santacatarina #castellobranco",
    "quando": "2026-12-26T08:17:19+0000",
@@ -762,7 +779,7 @@
   {
    "titulo": "Barra Bonita: voo de asa delta de 190 km no Morro dos Ventos #catarinensenomapa #santacatarina #barrabonita",
    "quando": "2026-12-26T03:51:56+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/2733049190478839/"
   },
@@ -839,7 +856,7 @@
   {
    "titulo": "Mafra: a cidade do ouro verde e do mel mais premiado #catarinensenomapa #sc #mafra",
    "quando": "2026-12-25T02:56:27+0000",
-   "views": 19,
+   "views": 20,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/4594419927489833/"
   },
@@ -1017,13 +1034,6 @@
    "views": 1,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/3725567414279486/"
-  },
-  {
-   "titulo": "Rio do Sul: a Ponte dos Arcos e as estações #CatarinenseNoMapa #Turismo #SantaCatarina",
-   "quando": "2026-12-20T10:49:12+0000",
-   "views": 1,
-   "segundos": 75,
-   "link": "https://www.facebook.com/reel/1888322068911865/"
   }
  ],
  "pagina": {
@@ -1033,7 +1043,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13615,
-  "media_count": 262
+  "followers_count": 13619,
+  "media_count": 263
  }
 }

@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-26T08:51:30+00:00",
+ "conferido": "2026-12-26T11:23:29+00:00",
  "reels": [
+  {
+   "id": "18144446942506320",
+   "quando": "2026-12-26T10:29:58+0000",
+   "legenda": "Campina Grande: 33 dias de forró no Parque do Povo #brasilnomapa #paraiba #campinagrande",
+   "link": "https://www.instagram.com/reel/DhaI8_POB_Q/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18043464179906183",
    "quando": "2026-12-26T06:22:34+0000",
    "legenda": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #brasilnomapa #para #belem",
    "link": "https://www.instagram.com/reel/DhZspQZB06G/",
    "tipo": "REELS",
-   "curtidas": 9,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 21,
+   "comentarios": 0
   },
   {
    "id": "18103750190669651",
@@ -373,18 +382,17 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18121141325466070",
-   "quando": "2026-12-20T03:26:17+0000",
-   "legenda": "Domingos Martins: a pedra de 1.822 metros que muda de cor #BrasilNoMapa #Turismo #Capixaba",
-   "link": "https://www.instagram.com/reel/DhJ7sR2B9XG/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #Shorts",
+   "quando": "2026-12-26T10:28:46Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/4hdD1CNReMM"
+  },
   {
    "titulo": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #Shorts",
    "quando": "2026-12-26T06:20:48Z",
@@ -696,17 +704,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jICW5JKOpnY"
-  },
-  {
-   "titulo": "Domingos Martins: a pedra de 1.822 metros que muda de cor #Shorts",
-   "quando": "2026-12-20T03:25:07Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/NBr38PuyOkM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #brasilnomapa #paraiba #campinagrande",
+   "quando": "2026-12-26T10:53:46+0000",
+   "views": 0,
+   "segundos": 100,
+   "link": "https://www.facebook.com/reel/1577380207554563/"
+  },
   {
    "titulo": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #brasilnomapa #para #belem",
    "quando": "2026-12-26T06:39:35+0000",
@@ -717,7 +724,7 @@
   {
    "titulo": "Cuiabá: o centro da América do Sul fica aqui! #brasilnomapa #matogrosso #cuiaba",
    "quando": "2026-12-26T05:15:56+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1853335705586992/"
   },
@@ -787,7 +794,7 @@
   {
    "titulo": "Mar Vermelho, a Suíça Alagoana que já fez 10 graus #brasilnomapa #alagoas #marvermelho",
    "quando": "2026-12-25T07:41:21+0000",
-   "views": 210,
+   "views": 211,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1180674141380423/"
   },
@@ -822,7 +829,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 193,
+   "views": 194,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
@@ -979,13 +986,6 @@
    "views": 0,
    "segundos": 83,
    "link": "https://www.facebook.com/reel/1747576246795156/"
-  },
-  {
-   "titulo": "Domingos Martins: a pedra de 1.822 metros que muda de cor #BrasilNoMapa #Turismo #Capixaba",
-   "quando": "2026-12-20T03:48:57+0000",
-   "views": 2,
-   "segundos": 74,
-   "link": "https://www.facebook.com/reel/1872038707207468/"
   }
  ],
  "pagina": {
@@ -995,7 +995,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 107,
-  "media_count": 156
+  "followers_count": 109,
+  "media_count": 157
  }
 }
