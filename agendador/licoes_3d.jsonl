@@ -76,3 +76,4 @@
 {"quando": "26/12 03:58", "sigla": "MT", "cidade": "Barão de Melgaço", "licao": "Objeto de cozinha rústico (fogao_barril, cesto_vime) vira tronco/pão; prefira panela.", "motor": ""}
 {"quando": "26/12 04:54", "sigla": "PR", "cidade": "Teixeira Soares", "licao": "Objeto do passo e cena noturna escurecem; citar na fala só o que o motor desenha.", "motor": "estacao_trem não aparece em estrada/rua; praça noturna escura"}
 {"quando": "26/12 06:46", "sigla": "MG", "cidade": "Pouso Alegre", "licao": "incluir na fala palavras de 5 objetos livres", "motor": "passo colher morango sai como máquina"}
+{"quando": "26/12 08:56", "sigla": "SP", "cidade": "Jundiaí", "licao": "pasto traz gado não citado; troque por feira ou lavoura. Cartão ponte/livre repetem entre perfis.", "motor": "aviso de montar/parque repetido persiste mesmo quando a fala só cabe neles"}
