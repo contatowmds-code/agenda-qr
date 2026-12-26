@@ -647,7 +647,10 @@
    "instagram": "18232751245339746",
    "facebook": "1755181559273105"
   },
-  "fb_direto_em": "2026-12-23T19:41:25+00:00"
+  "fb_direto_em": "2026-12-23T19:41:25+00:00",
+  "erros": {
+   "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
+  }
  },
  {
   "id": "mapa-mg 3150570 Pintópolis, MG: a cidade da mandioca no Nort",
