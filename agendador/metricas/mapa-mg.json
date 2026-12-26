@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-25T21:48:51+00:00",
+ "conferido": "2026-12-26T00:20:57+00:00",
  "reels": [
+  {
+   "id": "17966235891011365",
+   "quando": "2026-12-25T22:01:11+0000",
+   "legenda": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #mineironomapa #minasgerais #dombosco",
+   "link": "https://www.instagram.com/reel/DhYzQuGpwdV/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17907339954674774",
    "quando": "2026-12-25T21:13:00+0000",
    "legenda": "Berilo: 51 tecelãs no tear e o ouro de 1727 #mineironomapa #minasgerais #berilo",
    "link": "https://www.instagram.com/reel/DhYtvlkvUEL/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 3,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz de Curral de Dentro por favor"
    ],
@@ -327,7 +336,7 @@
    "legenda": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #MineiroNoMapa #Turismo #MinasGerais",
    "link": "https://www.instagram.com/reel/DhLjZkETG_f/",
    "tipo": "REELS",
-   "curtidas": 448,
+   "curtidas": 450,
    "comentarios": 8,
    "comentarios_top": [
     "Lembrando que a GERDAU tá aumentando seus auto forno 😀 e aqui é muito bom tá no top 3 melhor cidade pra se morar em Minas Gerais",
@@ -464,22 +473,21 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18122763857096880",
-   "quando": "2026-12-20T06:58:13+0000",
-   "legenda": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #MineiroNoMapa #Turismo #MinasGerais",
-   "link": "https://www.instagram.com/reel/DhKT8pqvm2Q/",
-   "tipo": "REELS",
-   "curtidas": 60,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #Shorts",
+   "quando": "2026-12-25T21:58:56Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2LMtXwtLs9M"
+  },
+  {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 2,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -487,7 +495,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 83,
+   "views": 100,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -495,15 +503,15 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 31,
-   "curtidas": 0,
+   "views": 59,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
   },
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 78,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -511,7 +519,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 138,
+   "views": 144,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
@@ -519,7 +527,7 @@
   {
    "titulo": "Santana do Garambéu: o casarão do fundador #Shorts",
    "quando": "2026-12-25T06:38:29Z",
-   "views": 48,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qv1kYr3_GYE"
@@ -527,8 +535,8 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 56,
-   "curtidas": 0,
+   "views": 64,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
   },
@@ -543,7 +551,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 99,
+   "views": 117,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
@@ -551,7 +559,7 @@
   {
    "titulo": "Guimarânia: terra do café arábica de Minas #Shorts",
    "quando": "2026-12-24T19:50:19Z",
-   "views": 153,
+   "views": 155,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
@@ -559,7 +567,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 333,
+   "views": 337,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -567,7 +575,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 366,
+   "views": 406,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -599,7 +607,7 @@
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
    "quando": "2026-12-23T12:24:40Z",
-   "views": 77,
+   "views": 78,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
@@ -639,7 +647,7 @@
   {
    "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
    "quando": "2026-12-22T23:15:35Z",
-   "views": 143,
+   "views": 144,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/B7WwYQg18do"
@@ -663,7 +671,7 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 163,
+   "views": 164,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
@@ -703,7 +711,7 @@
   {
    "titulo": "Ouro Branco: 40 mil moradores e a maior usina de aço da Gerdau #Shorts",
    "quando": "2026-12-20T18:30:20Z",
-   "views": 27,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/l9c6xnDER2o"
@@ -727,7 +735,7 @@
   {
    "titulo": "São João do Oriente (MG): a cidade que perdeu a sede #Shorts",
    "quando": "2026-12-20T15:36:58Z",
-   "views": 14,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/x9BtUK3x-t0"
@@ -775,7 +783,7 @@
   {
    "titulo": "Uberaba: do dinossauro Trigonosaurus à ExpoZebu #Shorts",
    "quando": "2026-12-20T09:26:53Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/SNPBNbIM67o"
@@ -787,21 +795,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GN3WwWhL1DU"
-  },
-  {
-   "titulo": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #Shorts",
-   "quando": "2026-12-20T06:56:12Z",
-   "views": 14,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/_xGzIo6x1Bs"
   }
  ],
  "facebook": [
   {
+   "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #mineironomapa #minasgerais #dombosco",
+   "quando": "2026-12-25T22:01:18+0000",
+   "views": 163,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/1433835628827849/"
+  },
+  {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #mineironomapa #minasgerais #berilo",
    "quando": "2026-12-25T21:13:05+0000",
-   "views": 2,
+   "views": 136,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2771560896608031/"
   },
@@ -829,7 +836,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #mineironomapa #minasgerais #conselheiropena",
    "quando": "2026-12-25T08:49:16+0000",
-   "views": 153,
+   "views": 154,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1031304182832612/"
   },
@@ -1070,13 +1077,6 @@
    "views": 112,
    "segundos": 84,
    "link": "https://www.facebook.com/reel/1860879441713741/"
-  },
-  {
-   "titulo": "Uberlândia: o estádio que estreou com Brasil 7 a 0 na Irlanda #MineiroNoMapa #Turismo #MinasGerais",
-   "quando": "2026-12-20T06:58:20+0000",
-   "views": 2,
-   "segundos": 100,
-   "link": "https://www.facebook.com/reel/1178811898181746/"
   }
  ],
  "pagina": {
@@ -1086,7 +1086,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3446,
-  "media_count": 179
+  "followers_count": 3450,
+  "media_count": 180
  }
 }
