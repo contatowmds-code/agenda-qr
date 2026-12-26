@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-26T16:55:12+00:00",
+ "conferido": "2026-12-26T20:00:43+00:00",
  "reels": [
+  {
+   "id": "17985401466140722",
+   "quando": "2026-12-26T18:44:01+0000",
+   "legenda": "Natal: a Cidade do Sol com 300 dias de sol por ano #brasilnomapa #riograndedonorte #natal",
+   "link": "https://www.instagram.com/reel/DhbBfm_Bhj6/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18125930765071984",
    "quando": "2026-12-26T16:31:09+0000",
    "legenda": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #brasilnomapa #riodejaneiro #saogoncalo",
    "link": "https://www.instagram.com/reel/DhayP7BNkOH/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18117846533629360",
@@ -49,7 +58,7 @@
    "legenda": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #brasilnomapa #para #belem",
    "link": "https://www.instagram.com/reel/DhZspQZB06G/",
    "tipo": "REELS",
-   "curtidas": 87,
+   "curtidas": 90,
    "comentarios": 3,
    "comentarios_top": [
     "Igarapé miri : pará",
@@ -380,27 +389,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17921987763264525",
-   "quando": "2026-12-20T10:57:37+0000",
-   "legenda": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
-   "link": "https://www.instagram.com/reel/DhKvWN_qXQl/",
-   "tipo": "REELS",
-   "curtidas": 67,
-   "comentarios": 1,
-   "comentarios_top": [
-    "24 mil habitantes"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Natal: a Cidade do Sol com 300 dias de sol por ano #Shorts",
+   "quando": "2026-12-26T18:41:58Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/aBdMPWhUkPo"
+  },
+  {
    "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #Shorts",
    "quando": "2026-12-26T16:29:34Z",
-   "views": 0,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/I2l3fU-tB3o"
@@ -416,7 +419,7 @@
   {
    "titulo": "Recife: a Veneza Brasileira com mais de 50 pontes #Shorts",
    "quando": "2026-12-26T16:25:04Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lka4JoChKNg"
@@ -432,7 +435,7 @@
   {
    "titulo": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #Shorts",
    "quando": "2026-12-26T06:20:48Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2DAncnxYA0c"
@@ -448,8 +451,8 @@
   {
    "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
    "quando": "2026-12-26T03:40:22Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 4,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1EKLmrTLJSs"
   },
@@ -464,7 +467,7 @@
   {
    "titulo": "Imperatriz: a praia do Cacau tem mesa dentro do rio! #Shorts",
    "quando": "2026-12-25T22:44:47Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qyV83VHiMk8"
@@ -576,7 +579,7 @@
   {
    "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #Shorts",
    "quando": "2026-12-23T17:40:23Z",
-   "views": 6,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zK4MdZsNy7g"
@@ -592,7 +595,7 @@
   {
    "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #Shorts",
    "quando": "2026-12-23T16:39:02Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/txZweyJTZk4"
@@ -600,8 +603,8 @@
   {
    "titulo": "Bannach, a menor cidade do Pará, tem 286 mil cabeças de gado! #Shorts",
    "quando": "2026-12-23T11:25:16Z",
-   "views": 2,
-   "curtidas": 0,
+   "views": 3,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/38o_WobN0c4"
   },
@@ -688,7 +691,7 @@
   {
    "titulo": "Acari (RN): o açude que vira cachoeira no sertão #Shorts",
    "quando": "2026-12-21T02:57:28Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KvzStg1ovlQ"
@@ -708,17 +711,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/uEeXTgJW6dA"
-  },
-  {
-   "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #Shorts",
-   "quando": "2026-12-20T10:56:26Z",
-   "views": 3,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/b0Fhv4lrdio"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Natal: a Cidade do Sol com 300 dias de sol por ano #brasilnomapa #riograndedonorte #natal",
+   "quando": "2026-12-26T19:03:45+0000",
+   "views": 1,
+   "segundos": 102,
+   "link": "https://www.facebook.com/reel/2269889390607058/"
+  },
   {
    "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #brasilnomapa #riodejaneiro #saogoncalo",
    "quando": "2026-12-26T16:51:44+0000",
@@ -729,14 +731,14 @@
   {
    "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #brasilnomapa #piaui #teresina",
    "quando": "2026-12-26T15:04:26+0000",
-   "views": 9,
+   "views": 179,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1164293309740057/"
   },
   {
    "titulo": "Recife: a Veneza Brasileira com mais de 50 pontes #brasilnomapa #pernambuco #recife",
    "quando": "2026-12-26T13:44:12+0000",
-   "views": 221,
+   "views": 223,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/30192906360399940/"
   },
@@ -991,23 +993,16 @@
    "views": 204,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1160694940192150/"
-  },
-  {
-   "titulo": "Piranhas: a única cidade do semiárido tombada pelo Iphan #BrasilNoMapa #Turismo #Alagoas",
-   "quando": "2026-12-20T11:23:55+0000",
-   "views": 182,
-   "segundos": 79,
-   "link": "https://www.facebook.com/reel/4792514347649391/"
   }
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 27,
-  "fan_count": 27
+  "followers_count": 28,
+  "fan_count": 28
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 112,
-  "media_count": 160
+  "followers_count": 111,
+  "media_count": 161
  }
 }
