@@ -1694,6 +1694,9 @@
   "drive_apagado": true,
   "feito": {
    "youtube": "KiiYkAkCw1A"
+  },
+  "erros": {
+   "instagram": "publicar: {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'code': 2, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'Ap92cIggpp-nvvjC60z2ls_'}}"
   }
  }
 ]
