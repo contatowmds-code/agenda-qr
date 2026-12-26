@@ -703,6 +703,9 @@
    "youtube": "uE2ZFEXgLi8",
    "instagram": "18421015858088110",
    "facebook": "1154416510743989"
+  },
+  "erros": {
+   "tiktok": "buffer: [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop"
   }
  },
  {
