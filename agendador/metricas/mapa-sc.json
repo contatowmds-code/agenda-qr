@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-26T22:28:46+00:00",
+ "conferido": "2026-12-27T01:31:24+00:00",
  "reels": [
+  {
+   "id": "18044647103850118",
+   "quando": "2026-12-26T23:48:44+0000",
+   "legenda": "Zortéa: a Capital do Compensado e o Costelaço #catarinensenomapa #santacatarina #zortea",
+   "link": "https://www.instagram.com/reel/DhbkW-PB2uS/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18585652321078749",
    "quando": "2026-12-26T21:42:34+0000",
    "legenda": "Jardinópolis: terra da soja com cachoeira própria #catarinensenomapa #santacatarina #jardinopolis",
    "link": "https://www.instagram.com/reel/DhbV7UdhFv6/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18169603795498367",
@@ -131,7 +140,7 @@
    "legenda": "Vargem SC: 2,6 mil moradores e a Expo Vargem #catarinensenomapa #sc #vargem",
    "link": "https://www.instagram.com/reel/DhY2qpfh3aK/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -227,7 +236,7 @@
    "legenda": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
    "tipo": "REELS",
-   "curtidas": 76,
+   "curtidas": 79,
    "comentarios": 1,
    "comentarios_top": [
     "Amoo meu Abdon Batista!! 👏👏🙌"
@@ -272,7 +281,12 @@
    "link": "https://www.instagram.com/reel/DhTCqwtC8X5/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0
+   "comentarios": 1,
+   "comentarios_top": [
+    "Irineópolis"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17913854892327101",
@@ -424,22 +438,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "18126607198944387",
-   "quando": "2026-12-20T21:43:48+0000",
-   "legenda": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #catarinensenomapa #santacatarina #xanxere",
-   "link": "https://www.instagram.com/reel/DhL5Qj1izO1/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Zortéa: a Capital do Compensado e o Costelaço #Shorts",
+   "quando": "2026-12-26T23:46:29Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/DcFBgzR4O2A"
+  },
+  {
    "titulo": "Jardinópolis: terra da soja com cachoeira própria #Shorts",
    "quando": "2026-12-26T21:40:24Z",
-   "views": 3,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3gdZcThvbk4"
@@ -447,15 +460,15 @@
   {
    "titulo": "Dona Emma: casa enxaimel de 1924 e 67% da lavoura é fumo #Shorts",
    "quando": "2026-12-26T19:45:50Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 44,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/2SM5nRICnVY"
   },
   {
    "titulo": "Bocaina do Sul: Cachoeira de Pinheiro Marcado e a capital do vime #Shorts",
    "quando": "2026-12-26T17:43:11Z",
-   "views": 48,
+   "views": 69,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/VZBYawz0-KM"
@@ -463,7 +476,7 @@
   {
    "titulo": "Lajeado Grande: 9 milhões de litros de leite por ano! #Shorts",
    "quando": "2026-12-26T16:06:34Z",
-   "views": 17,
+   "views": 20,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/KiiYkAkCw1A"
@@ -479,7 +492,7 @@
   {
    "titulo": "Cerro Negro: terra do morango e da lã na Serra #Shorts",
    "quando": "2026-12-26T10:46:12Z",
-   "views": 39,
+   "views": 46,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/yt_k6iZYilQ"
@@ -487,7 +500,7 @@
   {
    "titulo": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #Shorts",
    "quando": "2026-12-26T08:15:08Z",
-   "views": 205,
+   "views": 220,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vUYUUKgkpDc"
@@ -503,7 +516,7 @@
   {
    "titulo": "Barra Bonita: voo de asa delta de 190 km no Morro dos Ventos #Shorts",
    "quando": "2026-12-26T03:49:43Z",
-   "views": 23,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fHDwHW71ce4"
@@ -511,7 +524,7 @@
   {
    "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #Shorts",
    "quando": "2026-12-26T01:47:02Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/NpEBjDrE0iI"
@@ -551,7 +564,7 @@
   {
    "titulo": "Doutor Pedrinho: 63 m de queda no Véu da Noiva #Shorts",
    "quando": "2026-12-25T16:22:23Z",
-   "views": 64,
+   "views": 65,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/CP7h-jQIkxo"
@@ -559,7 +572,7 @@
   {
    "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #Shorts",
    "quando": "2026-12-25T14:55:27Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ga9AcpoJ0Oc"
@@ -575,7 +588,7 @@
   {
    "titulo": "Capão Alto: o centro de eventos de R$ 3 milhões #Shorts",
    "quando": "2026-12-25T12:35:41Z",
-   "views": 159,
+   "views": 160,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/NPOsyx-bwMY"
@@ -583,7 +596,7 @@
   {
    "titulo": "Atalanta SC: a Capital Ecológica de Santa Catarina #Shorts",
    "quando": "2026-12-25T06:31:56Z",
-   "views": 278,
+   "views": 281,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/RkptaWvksas"
@@ -599,7 +612,7 @@
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
    "quando": "2026-12-25T00:59:34Z",
-   "views": 448,
+   "views": 451,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/xFfsWHVEgI0"
@@ -679,9 +692,9 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 1046,
-   "curtidas": 17,
-   "comentarios": 1,
+   "views": 1047,
+   "curtidas": 18,
+   "comentarios": 2,
    "link": "https://youtu.be/mdjRisR6TTo"
   },
   {
@@ -719,7 +732,7 @@
   {
    "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
    "quando": "2026-12-21T18:39:16Z",
-   "views": 182,
+   "views": 184,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/x-Q62fZ-iRA"
@@ -727,7 +740,7 @@
   {
    "titulo": "Trombudo Central, terra da ardósia #Shorts",
    "quando": "2026-12-21T04:14:52Z",
-   "views": 103,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 2,
    "link": "https://youtu.be/8Ibg_8McQyg"
@@ -743,25 +756,24 @@
   {
    "titulo": "Já imaginou uma cidade com nome de cobra? Xanxerê, SC! #Shorts",
    "quando": "2026-12-20T21:41:12Z",
-   "views": 62,
+   "views": 64,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/XieKGAtW0a4"
-  },
-  {
-   "titulo": "Praia Grande: a Capital dos Cânions #Shorts",
-   "quando": "2026-12-20T19:06:06Z",
-   "views": 48,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/zT2tKsJtO_4"
   }
  ],
  "facebook": [
   {
+   "titulo": "Zortéa: a Capital do Compensado e o Costelaço #catarinensenomapa #santacatarina #zortea",
+   "quando": "2026-12-26T23:48:51+0000",
+   "views": 1,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/2236207860352014/"
+  },
+  {
    "titulo": "Jardinópolis: terra da soja com cachoeira própria #catarinensenomapa #santacatarina #jardinopolis",
    "quando": "2026-12-26T21:42:40+0000",
-   "views": 0,
+   "views": 5,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1770574621362183/"
   },
@@ -789,7 +801,7 @@
   {
    "titulo": "Braço do Trombudo: cachoeira de 22 metros! #catarinensenomapa #sc #bracodotrombudo",
    "quando": "2026-12-26T13:10:28+0000",
-   "views": 223,
+   "views": 224,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1194151913193576/"
   },
@@ -859,7 +871,7 @@
   {
    "titulo": "Doutor Pedrinho: 63 m de queda no Véu da Noiva #catarinensenomapa #santacatarina #doutorpedrinho",
    "quando": "2026-12-25T16:24:59+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2144299042923150/"
   },
@@ -1030,13 +1042,6 @@
    "views": 2,
    "segundos": 130,
    "link": "https://www.facebook.com/reel/1657678158819943/"
-  },
-  {
-   "titulo": "Praia Grande: a Capital dos Cânions #CatarinenseNoMapa #PraiaGrande #SantaCatarina",
-   "quando": "2026-12-20T19:08:33+0000",
-   "views": 3,
-   "segundos": 83,
-   "link": "https://www.facebook.com/reel/1863693984888479/"
   }
  ],
  "pagina": {
@@ -1046,7 +1051,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13635,
-  "media_count": 268
+  "followers_count": 13631,
+  "media_count": 269
  }
 }

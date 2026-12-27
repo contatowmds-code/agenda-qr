@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-26T22:28:46+00:00",
+ "conferido": "2026-12-27T01:31:24+00:00",
  "reels": [
+  {
+   "id": "18125482216955772",
+   "quando": "2026-12-26T22:40:29+0000",
+   "legenda": "Alto Alegre: a terra do Tambaqui e da soja #brasilnomapa #roraima #altoalegre",
+   "link": "https://www.instagram.com/reel/DhbcjIphCcn/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17916626853598339",
    "quando": "2026-12-26T20:55:36+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhbQjRSsqDj/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17985401466140722",
@@ -380,22 +389,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "17996583686865291",
-   "quando": "2026-12-20T13:14:53+0000",
-   "legenda": "Brasília: a ponte de 1.200 metros com arcos de aço #BrasilNoMapa #Turismo #DistritoFederal",
-   "link": "https://www.instagram.com/reel/DhK_DJbBNff/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Alto Alegre: a terra do Tambaqui e da soja #Shorts",
+   "quando": "2026-12-26T22:38:27Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/xrhqKdzpyxY"
+  },
+  {
    "titulo": "Porto Velho: as 3 caixas d'água que viraram a bandeira #Shorts",
    "quando": "2026-12-26T20:53:39Z",
-   "views": 1,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gsOfqLsGkUU"
@@ -403,7 +411,7 @@
   {
    "titulo": "Natal: a Cidade do Sol com 300 dias de sol por ano #Shorts",
    "quando": "2026-12-26T18:41:58Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/aBdMPWhUkPo"
@@ -411,7 +419,7 @@
   {
    "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #Shorts",
    "quando": "2026-12-26T16:29:34Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/I2l3fU-tB3o"
@@ -419,7 +427,7 @@
   {
    "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #Shorts",
    "quando": "2026-12-26T16:26:14Z",
-   "views": 5,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kwSWacA8YqU"
@@ -427,7 +435,7 @@
   {
    "titulo": "Recife: a Veneza Brasileira com mais de 50 pontes #Shorts",
    "quando": "2026-12-26T16:25:04Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lka4JoChKNg"
@@ -435,7 +443,7 @@
   {
    "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #Shorts",
    "quando": "2026-12-26T10:28:46Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4hdD1CNReMM"
@@ -443,7 +451,7 @@
   {
    "titulo": "Belém: o Ver-o-Peso e 200 toneladas de açaí por dia #Shorts",
    "quando": "2026-12-26T06:20:48Z",
-   "views": 3,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2DAncnxYA0c"
@@ -459,7 +467,7 @@
   {
    "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
    "quando": "2026-12-26T03:40:22Z",
-   "views": 9,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1EKLmrTLJSs"
@@ -483,7 +491,7 @@
   {
    "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #Shorts",
    "quando": "2026-12-25T20:38:31Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/dLHnm_rKU6Y"
@@ -491,7 +499,7 @@
   {
    "titulo": "Água Doce do Norte: café ralo virou nome da cidade #Shorts",
    "quando": "2026-12-25T18:38:28Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/72cpiIzQR8s"
@@ -499,7 +507,7 @@
   {
    "titulo": "Feira de Santana tem o prédio de 1915 do Mercado de Arte Popular #Shorts",
    "quando": "2026-12-25T17:07:32Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NN0aUUlpQRI"
@@ -651,7 +659,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
    "quando": "2026-12-22T19:19:11Z",
-   "views": 7,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/98Cw9_1uKsk"
@@ -667,7 +675,7 @@
   {
    "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
    "quando": "2026-12-22T16:03:08Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/83leMlF5nyc"
@@ -703,21 +711,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/KvzStg1ovlQ"
-  },
-  {
-   "titulo": "Brasília: a ponte de 1.200 metros com arcos de aço #Shorts",
-   "quando": "2026-12-20T13:13:31Z",
-   "views": 8,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/EBlXM9mjdQQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Alto Alegre: a terra do Tambaqui e da soja #brasilnomapa #roraima #altoalegre",
+   "quando": "2026-12-26T22:56:01+0000",
+   "views": 1,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1222786760273194/"
+  },
+  {
    "titulo": "Porto Velho: as 3 caixas d'água que viraram a bandeira #brasilnomapa #rondonia #portovelho",
    "quando": "2026-12-26T21:14:50+0000",
-   "views": 105,
+   "views": 201,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2254062062207019/"
   },
@@ -738,7 +745,7 @@
   {
    "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #brasilnomapa #piaui #teresina",
    "quando": "2026-12-26T15:04:26+0000",
-   "views": 191,
+   "views": 202,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1164293309740057/"
   },
@@ -843,7 +850,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 230,
+   "views": 231,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
@@ -871,7 +878,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #brasilnomapa #roraima #rorainopolis",
    "quando": "2026-12-24T16:31:27+0000",
-   "views": 195,
+   "views": 198,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
   },
@@ -986,13 +993,6 @@
    "views": 221,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1169394409015632/"
-  },
-  {
-   "titulo": "Brasília: a ponte de 1.200 metros com arcos de aço #BrasilNoMapa #Turismo #DistritoFederal",
-   "quando": "2026-12-20T13:36:47+0000",
-   "views": 1,
-   "segundos": 88,
-   "link": "https://www.facebook.com/reel/2282408746015643/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 162
+  "media_count": 163
  }
 }
