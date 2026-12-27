@@ -2146,5 +2146,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-rs 4316402 Rosário do Sul: 1.772 m de ponte e terra do ",
+  "arquivo": "videos/mapa-rs-4316402.mp4",
+  "legenda": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T22:26:53-03:00",
+  "drive_id": "1urkC5UCWYn-BlbW4xkSAT8v6fTdhEQfz",
+  "tamanho": 169095920,
+  "ia": true,
+  "sha256": "815ef21e0989ddc7d13367db7c09fcdce50221fb5d2cd0874d1e41895510448a"
  }
 ]
