@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-27T01:31:24+00:00",
+ "conferido": "2026-12-27T04:08:45+00:00",
  "reels": [
+  {
+   "id": "18174639136474690",
+   "quando": "2026-12-27T03:15:12+0000",
+   "legenda": "Cláudia: a soja vale 59% da lavoura! #matogrossonomapa #matogrosso #claudia",
+   "link": "https://www.instagram.com/reel/Dhb79Bth21c/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17963913852291587",
    "quando": "2026-12-26T23:36:20+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dhbi8RsMvuf/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18107958716057578",
@@ -26,7 +35,7 @@
    "legenda": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #matogrossonomapa #matogrosso #novaubirata",
    "link": "https://www.instagram.com/reel/DhbG15UMRjO/",
    "tipo": "REELS",
-   "curtidas": 17,
+   "curtidas": 21,
    "comentarios": 0
   },
   {
@@ -59,7 +68,7 @@
    "legenda": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #matogrossonomapa #mt #terranovadonorte",
    "link": "https://www.instagram.com/reel/DhaMdHyBy_N/",
    "tipo": "REELS",
-   "curtidas": 27,
+   "curtidas": 29,
    "comentarios": 5,
    "comentarios_top": [
     "Mapa",
@@ -321,7 +330,12 @@
    "link": "https://www.instagram.com/reel/DhS_e2sJe2s/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "São pedro da cipa por favor"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18666898099034816",
@@ -481,34 +495,21 @@
    ],
    "comentarios_lidos": 5,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18038758061890766",
-   "quando": "2026-12-21T04:01:37+0000",
-   "legenda": "Já imaginou? Colíder tem nome de empresa! #matogrossonomapa #matogrosso #colider",
-   "link": "https://www.instagram.com/reel/DhMkfpLBUpt/",
-   "tipo": "REELS",
-   "curtidas": 146,
-   "comentarios": 15,
-   "comentarios_top": [
-    "Eu sou de colider",
-    "Cláudia",
-    "Sou de Colíder",
-    "Nossa senhora do livramento",
-    "Primavera do leste",
-    "Faz de Nova canaã do norte",
-    "Mapa",
-    "Colidense aki"
-   ],
-   "comentarios_lidos": 12,
-   "mapa_nos_comentarios": 3
   }
  ],
  "youtube": [
   {
+   "titulo": "Cláudia: a soja vale 59% da lavoura! #Shorts",
+   "quando": "2026-12-27T03:12:47Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vPdSBOnVkgM"
+  },
+  {
    "titulo": "Paranaíta: a capital da energia de MT #Shorts",
    "quando": "2026-12-26T23:34:05Z",
-   "views": 0,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ImZZMmTd7gc"
@@ -516,7 +517,7 @@
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #Shorts",
    "quando": "2026-12-26T21:26:32Z",
-   "views": 35,
+   "views": 61,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/36evu6TY7LQ"
@@ -524,7 +525,7 @@
   {
    "titulo": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #Shorts",
    "quando": "2026-12-26T19:28:24Z",
-   "views": 240,
+   "views": 299,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/WH5Of0RrX8g"
@@ -532,7 +533,7 @@
   {
    "titulo": "Feliz Natal: a cidade onde todo dia é Natal #Shorts",
    "quando": "2026-12-26T17:07:24Z",
-   "views": 171,
+   "views": 188,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/2iZhdQe8RE0"
@@ -540,16 +541,16 @@
   {
    "titulo": "Marcelândia: a capital da madeira de Mato Grosso #Shorts",
    "quando": "2026-12-26T15:11:04Z",
-   "views": 87,
-   "curtidas": 3,
+   "views": 168,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/XB7Co5xU8H4"
   },
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #Shorts",
    "quando": "2026-12-26T10:58:26Z",
-   "views": 281,
-   "curtidas": 8,
+   "views": 298,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/AzFD0-jQ4Xw"
   },
@@ -564,7 +565,7 @@
   {
    "titulo": "Barão de Melgaço: a cidade que a cheia do Pantanal cerca #Shorts",
    "quando": "2026-12-26T07:03:08Z",
-   "views": 352,
+   "views": 353,
    "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/zp5dEE_x3Jo"
@@ -572,8 +573,8 @@
   {
    "titulo": "São Félix do Araguaia: areia branca no Araguaia #Shorts",
    "quando": "2026-12-26T05:10:46Z",
-   "views": 288,
-   "curtidas": 9,
+   "views": 331,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/_mQV_EW_An4"
   },
@@ -596,7 +597,7 @@
   {
    "titulo": "Quatro Marcos: bolo de 57 metros e Expo Marcos! #Shorts",
    "quando": "2026-12-25T23:12:38Z",
-   "views": 46,
+   "views": 48,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/zOEO3RInisc"
@@ -612,7 +613,7 @@
   {
    "titulo": "Jangada: a cidade do pastel gigante #Shorts",
    "quando": "2026-12-25T19:14:12Z",
-   "views": 305,
+   "views": 309,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/y3Kip4STnwM"
@@ -620,7 +621,7 @@
   {
    "titulo": "Água Boa: Lagoa dos Buritis, o Cachote da cidade #Shorts",
    "quando": "2026-12-25T18:28:51Z",
-   "views": 138,
+   "views": 141,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/ksBnh1i1w6g"
@@ -628,7 +629,7 @@
   {
    "titulo": "Figueirópolis D'Oeste MT: Festa do Peão e a BR-364 #Shorts",
    "quando": "2026-12-25T16:27:35Z",
-   "views": 193,
+   "views": 194,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/zxSRxZfrkvo"
@@ -644,7 +645,7 @@
   {
    "titulo": "Rosário Oeste: 45 m de queda e 470 degraus! #Shorts",
    "quando": "2026-12-25T10:03:26Z",
-   "views": 476,
+   "views": 487,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/h3qkk-7-qgg"
@@ -652,7 +653,7 @@
   {
    "titulo": "Santa Cruz do Xingu: soja de 867 milhões #Shorts",
    "quando": "2026-12-25T06:08:04Z",
-   "views": 543,
+   "views": 548,
    "curtidas": 14,
    "comentarios": 3,
    "link": "https://youtu.be/uEmlNa5DPwI"
@@ -668,7 +669,7 @@
   {
    "titulo": "Jaciara tem queda de 30 metros e é a capital dos esportes radicais #Shorts",
    "quando": "2026-12-25T02:24:42Z",
-   "views": 681,
+   "views": 686,
    "curtidas": 20,
    "comentarios": 4,
    "link": "https://youtu.be/g2bRbvcgav4"
@@ -676,7 +677,7 @@
   {
    "titulo": "Glória D'Oeste: a terra da cana em MT #Shorts",
    "quando": "2026-12-24T22:33:36Z",
-   "views": 425,
+   "views": 433,
    "curtidas": 12,
    "comentarios": 3,
    "link": "https://youtu.be/DJgxwmlCrHE"
@@ -716,8 +717,8 @@
   {
    "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #Shorts",
    "quando": "2026-12-23T15:50:18Z",
-   "views": 129,
-   "curtidas": 6,
+   "views": 130,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/5G5iqBWz2Z8"
   },
@@ -804,7 +805,7 @@
   {
    "titulo": "Dom Aquino, a terra da água mineral de MT! #Shorts",
    "quando": "2026-12-22T15:20:04Z",
-   "views": 61,
+   "views": 62,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/ibuK7mEPbLM"
@@ -816,84 +817,83 @@
    "curtidas": 12,
    "comentarios": 2,
    "link": "https://youtu.be/T1a7kGWrRrk"
-  },
-  {
-   "titulo": "Já imaginou? Colíder tem nome de empresa! #Shorts",
-   "quando": "2026-12-21T03:58:59Z",
-   "views": 390,
-   "curtidas": 11,
-   "comentarios": 6,
-   "link": "https://youtu.be/ODvAbljfkQ8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Cláudia: a soja vale 59% da lavoura! #matogrossonomapa #matogrosso #claudia",
+   "quando": "2026-12-27T03:15:18+0000",
+   "views": 7,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1170011749002010/"
+  },
+  {
    "titulo": "Paranaíta: a capital da energia de MT #matogrossonomapa #matogrosso #paranaita",
    "quando": "2026-12-26T23:36:26+0000",
-   "views": 42,
+   "views": 75,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1158823536791916/"
   },
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #matogrossonomapa #matogrosso #carlinda",
    "quando": "2026-12-26T21:28:54+0000",
-   "views": 594,
+   "views": 713,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/4705311893073590/"
   },
   {
    "titulo": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #matogrossonomapa #matogrosso #novaubirata",
    "quando": "2026-12-26T19:31:15+0000",
-   "views": 350,
+   "views": 359,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1174897224929311/"
   },
   {
    "titulo": "Feliz Natal: a cidade onde todo dia é Natal #matogrossonomapa #matogrosso #feliznatal",
    "quando": "2026-12-26T17:10:15+0000",
-   "views": 502,
+   "views": 512,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1705851384485166/"
   },
   {
    "titulo": "Marcelândia: a capital da madeira de Mato Grosso #matogrossonomapa #mt #marcelandia",
    "quando": "2026-12-26T15:13:32+0000",
-   "views": 351,
+   "views": 367,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1184951054520513/"
   },
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #matogrossonomapa #mt #terranovadonorte",
    "quando": "2026-12-26T11:00:41+0000",
-   "views": 1435,
+   "views": 1656,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1203103552406006/"
   },
   {
    "titulo": "Leverger: o morro do brasão de Mato Grosso #matogrossonomapa #matogrosso #leverger",
    "quando": "2026-12-26T10:17:22+0000",
-   "views": 597,
+   "views": 624,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1169459829061520/"
   },
   {
    "titulo": "Barão de Melgaço: a cidade que a cheia do Pantanal cerca #matogrossonomapa #matogrosso #baraodemelgaco",
    "quando": "2026-12-26T07:05:51+0000",
-   "views": 33,
+   "views": 35,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1892247901793177/"
   },
   {
    "titulo": "São Félix do Araguaia: areia branca no Araguaia #matogrossonomapa #matogrosso #saofelixdoaraguaia",
    "quando": "2026-12-26T05:12:56+0000",
-   "views": 37,
+   "views": 40,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1563248295614050/"
   },
   {
    "titulo": "Alto Garças: ExpoGarças tem 5 noites de show grátis #matogrosso #altogarcas #soja",
    "quando": "2026-12-26T03:28:28+0000",
-   "views": 27,
+   "views": 30,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/40915809974729775/"
   },
@@ -921,14 +921,14 @@
   {
    "titulo": "Jangada: a cidade do pastel gigante #matogrossonomapa #matogrosso #jangada",
    "quando": "2026-12-25T19:16:34+0000",
-   "views": 48,
+   "views": 49,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1369975205212415/"
   },
   {
    "titulo": "Água Boa: Lagoa dos Buritis, o Cachote da cidade #matogrossonomapa #matogrosso #aguaboa",
    "quando": "2026-12-25T18:32:00+0000",
-   "views": 284,
+   "views": 285,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/1585106503444049/"
   },
@@ -949,21 +949,21 @@
   {
    "titulo": "Rosário Oeste: 45 m de queda e 470 degraus! #matogrosso #rosariooeste #mtnomapa",
    "quando": "2026-12-25T10:06:06+0000",
-   "views": 663,
+   "views": 664,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/3248746698662899/"
   },
   {
    "titulo": "Santa Cruz do Xingu: soja de 867 milhões #matogrossonomapa #matogrosso #santacruzdoxingu",
    "quando": "2026-12-25T06:11:17+0000",
-   "views": 322,
+   "views": 323,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/2683215232192009/"
   },
   {
    "titulo": "Tabaporã: a cidade bonita do algodão em MT #matogrossonomapa #matogrosso #tabapora",
    "quando": "2026-12-25T03:55:33+0000",
-   "views": 842,
+   "views": 846,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1117615101244365/"
   },
@@ -984,7 +984,7 @@
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #matogrossonomapa #mato_grosso #itanhanga",
    "quando": "2026-12-24T19:45:32+0000",
-   "views": 1124,
+   "views": 1141,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1163781819871354/"
   },
@@ -1019,7 +1019,7 @@
   {
    "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #matogrossonomapa #matogrosso #portodosgauchos",
    "quando": "2026-12-23T13:30:37+0000",
-   "views": 383,
+   "views": 384,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1152745897592024/"
   },
@@ -1033,7 +1033,7 @@
   {
    "titulo": "Arenápolis nasceu do diamante #matogrossonomapa #matogrosso #arenapolis",
    "quando": "2026-12-23T09:56:20+0000",
-   "views": 86,
+   "views": 87,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/29867204319542109/"
   },
@@ -1099,13 +1099,6 @@
    "views": 57,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/1159091680339489/"
-  },
-  {
-   "titulo": "Já imaginou? Colíder tem nome de empresa! #matogrossonomapa #matogrosso #colider",
-   "quando": "2026-12-21T04:01:45+0000",
-   "views": 146,
-   "segundos": 106,
-   "link": "https://www.facebook.com/reel/2318827762022644/"
   }
  ],
  "pagina": {
@@ -1115,7 +1108,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3681,
-  "media_count": 179
+  "followers_count": 3687,
+  "media_count": 180
  }
 }

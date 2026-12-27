@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-27T01:31:24+00:00",
+ "conferido": "2026-12-27T04:08:45+00:00",
  "reels": [
+  {
+   "id": "18140787184680374",
+   "quando": "2026-12-27T02:57:27+0000",
+   "legenda": "Tabatinga: onde o Brasil encontra Colômbia e Peru #nortenomapa #amazonas #tabatinga",
+   "link": "https://www.instagram.com/reel/Dhb58PuBzGZ/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18407136370206328",
    "quando": "2026-12-26T22:50:10+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhbdqD7BonO/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18083191250436254",
@@ -80,7 +89,7 @@
    "legenda": "Vilhena: onde a soja manda em 46% das lavouras! #nortenomapa #rondonia #vilhena",
    "link": "https://www.instagram.com/reel/DhZr48NixK0/",
    "tipo": "REELS",
-   "curtidas": 54,
+   "curtidas": 55,
    "comentarios": 3,
    "comentarios_top": [
     "Faz dos distrito de Rondônia",
@@ -395,22 +404,21 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "18036333410880261",
-   "quando": "2026-12-21T03:26:28+0000",
-   "legenda": "Já imaginou praia no cerrado? Conheça Palmas #nortenomapa #norte #palmas",
-   "link": "https://www.instagram.com/reel/DhMgeR6hRTN/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Tabatinga: onde o Brasil encontra Colômbia e Peru #Shorts",
+   "quando": "2026-12-27T02:55:54Z",
+   "views": 19,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/Uj5VhVr6xNw"
+  },
+  {
    "titulo": "Teixeirópolis: a cidade do chocolate das agricultoras #Shorts",
    "quando": "2026-12-26T22:48:05Z",
-   "views": 1,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fjN5yQZ4jJA"
@@ -418,7 +426,7 @@
   {
    "titulo": "Abel Figueiredo: terra da soja e da Festa do Chapéu #Shorts",
    "quando": "2026-12-26T22:11:00Z",
-   "views": 94,
+   "views": 126,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/QH_D3oA2g2M"
@@ -426,15 +434,15 @@
   {
    "titulo": "São Félix do Tocantins: o capim dourado do Jalapão #Shorts",
    "quando": "2026-12-26T21:16:02Z",
-   "views": 94,
-   "curtidas": 4,
+   "views": 143,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/DiSm7dZTaQE"
   },
   {
    "titulo": "Caracaraí: a Cidade Porto e a ponte de 700 metros #Shorts",
    "quando": "2026-12-26T20:02:43Z",
-   "views": 40,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/nMWIqx-8Y-g"
@@ -442,7 +450,7 @@
   {
    "titulo": "Bujari: a cidade que nasceu na beira da BR-364 #Shorts",
    "quando": "2026-12-26T14:45:41Z",
-   "views": 20,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QGM73fWh_aU"
@@ -450,23 +458,23 @@
   {
    "titulo": "Tartarugalzinho: a terra do ouro, das quedas e das tartarugas #Shorts",
    "quando": "2026-12-26T13:25:21Z",
-   "views": 83,
-   "curtidas": 3,
+   "views": 118,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/9Bp1jgX2sMY"
   },
   {
    "titulo": "Porto Acre: a cachoeira que nasceu em 2023 #Shorts",
    "quando": "2026-12-26T10:19:41Z",
-   "views": 137,
+   "views": 175,
    "curtidas": 3,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/9-yTGm9s0ps"
   },
   {
    "titulo": "Marabá: onde o Tocantins encontra o Itacaiúnas #Shorts",
    "quando": "2026-12-26T08:33:15Z",
-   "views": 479,
+   "views": 490,
    "curtidas": 15,
    "comentarios": 1,
    "link": "https://youtu.be/zYzr3whiIHI"
@@ -474,7 +482,7 @@
   {
    "titulo": "Vilhena: onde a soja manda em 46% das lavouras! #Shorts",
    "quando": "2026-12-26T06:13:57Z",
-   "views": 137,
+   "views": 139,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/pbsBAzsmj6k"
@@ -482,7 +490,7 @@
   {
    "titulo": "Coari: onde jorra o petróleo e o gás de Urucu #Shorts",
    "quando": "2026-12-26T04:40:07Z",
-   "views": 74,
+   "views": 77,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/b5_0yb5VcpU"
@@ -490,7 +498,7 @@
   {
    "titulo": "Acrelândia, a Terra do Café do Acre: 48% da lavoura é café #Shorts",
    "quando": "2026-12-26T00:24:50Z",
-   "views": 165,
+   "views": 168,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/mJnGyIe7_ag"
@@ -498,7 +506,7 @@
   {
    "titulo": "Parecis: 53% do valor da terra vem da soja! #Shorts",
    "quando": "2026-12-25T22:17:45Z",
-   "views": 97,
+   "views": 99,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/xRfBlO2IBG0"
@@ -506,7 +514,7 @@
   {
    "titulo": "Pacaraima: a porta do Brasil pra Venezuela, a 220 km de Boa Vista #Shorts",
    "quando": "2026-12-25T20:18:07Z",
-   "views": 212,
+   "views": 219,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2ZAWZEkp9wQ"
@@ -514,7 +522,7 @@
   {
    "titulo": "Acrelândia: a Terra do Café, 60% do café do Acre #Shorts",
    "quando": "2026-12-25T18:24:39Z",
-   "views": 129,
+   "views": 139,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/kRCw-mg8Xtw"
@@ -522,7 +530,7 @@
   {
    "titulo": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #Shorts",
    "quando": "2026-12-25T17:13:04Z",
-   "views": 674,
+   "views": 711,
    "curtidas": 19,
    "comentarios": 3,
    "link": "https://youtu.be/DClPzf9T1Mg"
@@ -530,7 +538,7 @@
   {
    "titulo": "Pedra Branca do Amapari: a cidade do manganês e do ouro #Shorts",
    "quando": "2026-12-25T10:56:18Z",
-   "views": 359,
+   "views": 356,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/mLkJ2ryZuEA"
@@ -538,7 +546,7 @@
   {
    "titulo": "Parintins, a Ilha da Magia: o festival que para o Amazonas #Shorts",
    "quando": "2026-12-25T09:10:58Z",
-   "views": 536,
+   "views": 542,
    "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/OfvYkYPEInA"
@@ -546,7 +554,7 @@
   {
    "titulo": "Ariquemes: do cacau de 1794 à Expoari #Shorts",
    "quando": "2026-12-25T07:23:28Z",
-   "views": 905,
+   "views": 909,
    "curtidas": 31,
    "comentarios": 0,
    "link": "https://youtu.be/uE2ZFEXgLi8"
@@ -554,7 +562,7 @@
   {
    "titulo": "Óbidos no Pará: mercado de 1926 de frente pro Amazonas #Shorts",
    "quando": "2026-12-25T05:09:25Z",
-   "views": 65,
+   "views": 66,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1R8EX74Ilw"
@@ -562,7 +570,7 @@
   {
    "titulo": "Sapucaia, a 4ª menor cidade do Pará que colhe milho de R$13 milhões #Shorts",
    "quando": "2026-12-25T03:30:10Z",
-   "views": 131,
+   "views": 132,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/flVT7O73Pe4"
@@ -570,7 +578,7 @@
   {
    "titulo": "Caroebe: a capital da banana de Roraima #Shorts",
    "quando": "2026-12-25T01:52:09Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/94oKTPKFmwA"
@@ -578,7 +586,7 @@
   {
    "titulo": "Manacapuru, a Princesinha do Solimões e sua ciranda #Shorts",
    "quando": "2026-12-24T21:32:32Z",
-   "views": 57,
+   "views": 58,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8CZqUtwx0C4"
@@ -586,7 +594,7 @@
   {
    "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
    "quando": "2026-12-24T19:55:07Z",
-   "views": 211,
+   "views": 214,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/9OLBWe2Kmfc"
@@ -594,7 +602,7 @@
   {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #Shorts",
    "quando": "2026-12-24T17:27:34Z",
-   "views": 510,
+   "views": 514,
    "curtidas": 19,
    "comentarios": 2,
    "link": "https://youtu.be/3ZKvh-v_Y5M"
@@ -602,7 +610,7 @@
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #Shorts",
    "quando": "2026-12-24T16:34:44Z",
-   "views": 61,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/oOwexYBXikw"
@@ -610,7 +618,7 @@
   {
    "titulo": "Cantá, RR: a terra do abacaxi com cachoeira Véu de Noiva #Shorts",
    "quando": "2026-12-23T21:03:16Z",
-   "views": 63,
+   "views": 65,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YcwQe4gD1qA"
@@ -618,7 +626,7 @@
   {
    "titulo": "Parauapebas: a maior mina de ferro do mundo #Shorts",
    "quando": "2026-12-23T19:27:30Z",
-   "views": 72,
+   "views": 74,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RctdBFGqtEU"
@@ -626,7 +634,7 @@
   {
    "titulo": "Ipueiras TO: a praia de rio com ilha no Tocantins #Shorts",
    "quando": "2026-12-23T19:09:09Z",
-   "views": 461,
+   "views": 466,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/uu1nTS05M3w"
@@ -634,7 +642,7 @@
   {
    "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #Shorts",
    "quando": "2026-12-23T15:34:52Z",
-   "views": 93,
+   "views": 95,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/W_5uuKBeq_E"
@@ -642,7 +650,7 @@
   {
    "titulo": "Laranjal do Jari, AP: a cidade do Beiradão sobre palafitas no Rio Jari #Shorts",
    "quando": "2026-12-23T13:17:06Z",
-   "views": 81,
+   "views": 83,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/H4qD1iDMXN8"
@@ -650,7 +658,7 @@
   {
    "titulo": "Castanheiras RO: 3 mil moradores e mais de 111 mil cabeças de gado #Shorts",
    "quando": "2026-12-23T10:55:03Z",
-   "views": 74,
+   "views": 75,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/_uJPFoisEDM"
@@ -658,7 +666,7 @@
   {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #Shorts",
    "quando": "2026-12-23T08:54:29Z",
-   "views": 99,
+   "views": 101,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/t1FuDS8Uyrw"
@@ -666,7 +674,7 @@
   {
    "titulo": "Brasiléia: a cidade do Acre onde a ponte leva à Bolívia #Shorts",
    "quando": "2026-12-23T04:01:49Z",
-   "views": 338,
+   "views": 340,
    "curtidas": 13,
    "comentarios": 3,
    "link": "https://youtu.be/PQpPQfZaPU0"
@@ -674,7 +682,7 @@
   {
    "titulo": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #Shorts",
    "quando": "2026-12-23T01:07:04Z",
-   "views": 73,
+   "views": 75,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/WH6unIAU1ZA"
@@ -682,7 +690,7 @@
   {
    "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #Shorts",
    "quando": "2026-12-22T23:25:42Z",
-   "views": 141,
+   "views": 143,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d-k-_pbcbqs"
@@ -690,7 +698,7 @@
   {
    "titulo": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #Shorts",
    "quando": "2026-12-22T21:18:41Z",
-   "views": 61,
+   "views": 62,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/n7hyf49VfKU"
@@ -698,7 +706,7 @@
   {
    "titulo": "Araguaína (TO): a cidade que nasceu de uma estrada #Shorts",
    "quando": "2026-12-22T19:42:12Z",
-   "views": 66,
+   "views": 68,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ZYjO5Lmo93g"
@@ -706,7 +714,7 @@
   {
    "titulo": "Primavera de Rondônia: leite, café e muita água no Norte! #Shorts",
    "quando": "2026-12-22T17:49:40Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fhYN9qXoC34"
@@ -714,21 +722,20 @@
   {
    "titulo": "Rodrigues Alves: a balsa, o Juruá e o murmuru #Shorts",
    "quando": "2026-12-21T03:40:44Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/z1TXKfByV1M"
-  },
-  {
-   "titulo": "Já imaginou praia no cerrado? Conheça Palmas #Shorts",
-   "quando": "2026-12-21T03:24:32Z",
-   "views": 596,
-   "curtidas": 20,
-   "comentarios": 7,
-   "link": "https://youtu.be/1qj5ADGSxhE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Tabatinga: onde o Brasil encontra Colômbia e Peru #nortenomapa #amazonas #tabatinga",
+   "quando": "2026-12-27T02:57:33+0000",
+   "views": 0,
+   "segundos": 118,
+   "link": "https://www.facebook.com/reel/1172079468973051/"
+  },
   {
    "titulo": "Teixeirópolis: a cidade do chocolate das agricultoras #nortenomapa #rondonia #teixeiropolis",
    "quando": "2026-12-26T22:50:16+0000",
@@ -795,7 +802,7 @@
   {
    "titulo": "Coari: onde jorra o petróleo e o gás de Urucu #nortenomapa #amazonas #coari",
    "quando": "2026-12-26T04:41:15+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1226253726728949/"
   },
@@ -900,7 +907,7 @@
   {
    "titulo": "Oiapoque: a ponte que liga o Brasil à França #nortenomapa #amapa #oiapoque",
    "quando": "2026-12-24T16:36:59+0000",
-   "views": 280,
+   "views": 281,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/2266247540903390/"
   },
@@ -949,7 +956,7 @@
   {
    "titulo": "Água Azul do Norte (PA): 727 mil cabeças de gado em cidade de 18 mil #nortenomapa #para #aguaazuldonorte",
    "quando": "2026-12-23T08:56:45+0000",
-   "views": 216,
+   "views": 217,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1902131857479292/"
   },
@@ -1001,13 +1008,6 @@
    "views": 0,
    "segundos": 141,
    "link": "https://www.facebook.com/reel/1709632254046693/"
-  },
-  {
-   "titulo": "Já imaginou praia no cerrado? Conheça Palmas #nortenomapa #norte #palmas",
-   "quando": "2026-12-21T03:26:35+0000",
-   "views": 3,
-   "segundos": 121,
-   "link": "https://www.facebook.com/reel/1469822928649455/"
   }
  ],
  "pagina": {
@@ -1017,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 102,
-  "media_count": 180
+  "followers_count": 104,
+  "media_count": 181
  }
 }
