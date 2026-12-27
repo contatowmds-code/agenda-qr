@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-27T07:11:15+00:00",
+ "conferido": "2026-12-27T09:39:38+00:00",
  "reels": [
+  {
+   "id": "18109810886355514",
+   "quando": "2026-12-27T07:54:59+0000",
+   "legenda": "Jaguari: a terra do Festival do Risoto #gauchonomapa #riograndedosul #jaguari",
+   "link": "https://www.instagram.com/reel/Dhcb-hqOBlh/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17953813098358100",
    "quando": "2026-12-27T05:49:48+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhcNr4psDtr/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18100863221171728",
@@ -57,7 +66,7 @@
    "legenda": "Vacaria: 230 mil toneladas de maçã por ano! #gauchonomapa #rs #vacaria",
    "link": "https://www.instagram.com/reel/DhbXWxviJfp/",
    "tipo": "REELS",
-   "curtidas": 38,
+   "curtidas": 39,
    "comentarios": 3,
    "comentarios_top": [
     "Rodeio não tem outubro!!!",
@@ -110,7 +119,7 @@
    "legenda": "Dom Pedrito: a Capital da Paz do RS! #gauchonomapa #riograndedosul #dompedrito",
    "link": "https://www.instagram.com/reel/DhaWRO2h-Dl/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -251,7 +260,7 @@
    "legenda": "Santa Vitória do Palmar tem 4 faróis na costa #gauchonomapa #riograndedosul #santavitoriadopalmar",
    "link": "https://www.instagram.com/reel/DhXLQMPSk0j/",
    "tipo": "REELS",
-   "curtidas": 97,
+   "curtidas": 98,
    "comentarios": 3,
    "comentarios_top": [
     "Showww parabéns pelo conteúdo",
@@ -315,7 +324,7 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 2618,
+   "curtidas": 2622,
    "comentarios": 99,
    "comentarios_top": [
     "Não me perguntes onde fica o Alegrete, segue o rumo do teu próprio coração ❤️ Saudades do Baita Chão",
@@ -498,18 +507,17 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17954642247364206",
-   "quando": "2026-12-22T16:55:05+0000",
-   "legenda": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
-   "link": "https://www.instagram.com/reel/DhQhxmphvP5/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Jaguari: a terra do Festival do Risoto #Shorts",
+   "quando": "2026-12-27T07:52:25Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ExpG1q5tzRY"
+  },
   {
    "titulo": "Piratini: a Primeira Capital da República Rio-Grandense #Shorts",
    "quando": "2026-12-27T05:47:34Z",
@@ -521,7 +529,7 @@
   {
    "titulo": "Candelária: Morro Botucaraí, o maior morro isolado do RS! #Shorts",
    "quando": "2026-12-27T03:42:32Z",
-   "views": 13,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ldB84Lf1dRI"
@@ -529,7 +537,7 @@
   {
    "titulo": "Rosário do Sul: 1.772 m de ponte e terra do arroz #Shorts",
    "quando": "2026-12-27T01:35:14Z",
-   "views": 17,
+   "views": 30,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ZHuQYgvm_tc"
@@ -545,7 +553,7 @@
   {
    "titulo": "Vacaria: 230 mil toneladas de maçã por ano! #Shorts",
    "quando": "2026-12-26T21:52:46Z",
-   "views": 44,
+   "views": 47,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/GuuDuh6GWu4"
@@ -561,8 +569,8 @@
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #Shorts",
    "quando": "2026-12-26T16:18:37Z",
-   "views": 23,
-   "curtidas": 0,
+   "views": 26,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/B9lkqkEK604"
   },
@@ -681,7 +689,7 @@
   {
    "titulo": "Santa Vitória do Palmar tem 4 faróis na costa #Shorts",
    "quando": "2026-12-25T06:49:37Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/A8Z73yoITUA"
@@ -821,17 +829,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/y5x2YuOblTw"
-  },
-  {
-   "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #Shorts",
-   "quando": "2026-12-22T16:52:01Z",
-   "views": 53,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/z7Em4VRp0Fo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Jaguari: a terra do Festival do Risoto #gauchonomapa #riograndedosul #jaguari",
+   "quando": "2026-12-27T07:54:49+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/2176519419737549/"
+  },
   {
    "titulo": "Piratini: a Primeira Capital da República Rio-Grandense #gauchonomapa #riograndedosul #piratini",
    "quando": "2026-12-27T05:49:55+0000",
@@ -856,7 +863,7 @@
   {
    "titulo": "Erechim: a Capital da Amizade do RS! #gauchonomapa #rs #erechim",
    "quando": "2026-12-26T23:57:47+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1042297935614617/"
   },
@@ -877,7 +884,7 @@
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #gauchonomapa #riograndedosul #arroiogrande",
    "quando": "2026-12-26T16:21:10+0000",
-   "views": 236,
+   "views": 241,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1747925673628937/"
   },
@@ -961,7 +968,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 2360,
+   "views": 2437,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
@@ -1017,7 +1024,7 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "quando": "2026-12-24T18:26:39+0000",
-   "views": 57,
+   "views": 58,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1005020005698964/"
   },
@@ -1104,23 +1111,16 @@
    "views": 2,
    "segundos": 125,
    "link": "https://www.facebook.com/reel/1840280770609090/"
-  },
-  {
-   "titulo": "Balsa pra Argentina? É em Porto Vera Cruz! #gauchonomapa #riograndedosul #portoveracruz",
-   "quando": "2026-12-22T16:54:56+0000",
-   "views": 253,
-   "segundos": 136,
-   "link": "https://www.facebook.com/reel/1191535686593400/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 47,
-  "fan_count": 47
+  "followers_count": 48,
+  "fan_count": 48
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 3206,
-  "media_count": 261
+  "followers_count": 3210,
+  "media_count": 262
  }
 }

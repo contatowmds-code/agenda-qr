@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-27T07:11:15+00:00",
+ "conferido": "2026-12-27T09:39:38+00:00",
  "reels": [
+  {
+   "id": "17972608596233509",
+   "quando": "2026-12-27T07:21:13+0000",
+   "legenda": "São Miguel da Boa Vista: festa do colono #catarinensenomapa #sc #saomigueldaboavista",
+   "link": "https://www.instagram.com/reel/DhcYJjPy54v/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17923100775549755",
    "quando": "2026-12-27T05:29:47+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhcLZUKiu7M/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18144180610723386",
@@ -269,7 +278,7 @@
    "legenda": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
    "tipo": "REELS",
-   "curtidas": 81,
+   "curtidas": 82,
    "comentarios": 1,
    "comentarios_top": [
     "Amoo meu Abdon Batista!! 👏👏🙌"
@@ -423,42 +432,29 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "18078045638609470",
-   "quando": "2026-12-21T18:42:38+0000",
-   "legenda": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
-   "link": "https://www.instagram.com/reel/DhOJQEqKpYX/",
-   "tipo": "REELS",
-   "curtidas": 138,
-   "comentarios": 48,
-   "comentarios_top": [
-    "Campo alegre",
-    "Corupá",
-    "Corupa",
-    "Eu",
-    "Campo alegre",
-    "Rio negrinhooo",
-    "Campo alegre",
-    "Eu sou de são bento do Sul"
-   ],
-   "comentarios_lidos": 48,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São Miguel da Boa Vista: festa do colono #Shorts",
+   "quando": "2026-12-27T07:19:03Z",
+   "views": 24,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/sB7lkdcuBOk"
+  },
+  {
    "titulo": "São João do Itaperiú: a maior fogueira do Sul, 35 metros! #Shorts",
    "quando": "2026-12-27T05:27:46Z",
-   "views": 17,
-   "curtidas": 1,
+   "views": 83,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/OvJwhNpHJ1k"
   },
   {
    "titulo": "Macieira: 3 pés de maçã deram nome à cidade! #Shorts",
    "quando": "2026-12-27T03:31:33Z",
-   "views": 31,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2JyZNnqdaU4"
@@ -466,7 +462,7 @@
   {
    "titulo": "Witmarsum: leite, Salto Russo e a Estrela Azul de SC #Shorts",
    "quando": "2026-12-27T02:25:07Z",
-   "views": 57,
+   "views": 97,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/4WeMGj0i9wo"
@@ -482,8 +478,8 @@
   {
    "titulo": "Jardinópolis: terra da soja com cachoeira própria #Shorts",
    "quando": "2026-12-26T21:40:24Z",
-   "views": 36,
-   "curtidas": 1,
+   "views": 42,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/3gdZcThvbk4"
   },
@@ -498,7 +494,7 @@
   {
    "titulo": "Bocaina do Sul: Cachoeira de Pinheiro Marcado e a capital do vime #Shorts",
    "quando": "2026-12-26T17:43:11Z",
-   "views": 121,
+   "views": 122,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/VZBYawz0-KM"
@@ -530,7 +526,7 @@
   {
    "titulo": "Presidente Castello Branco: a Casa do Chá do Oeste Catarinense #Shorts",
    "quando": "2026-12-26T08:15:08Z",
-   "views": 221,
+   "views": 222,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vUYUUKgkpDc"
@@ -562,7 +558,7 @@
   {
    "titulo": "Araquari: Festa do Caranguejo e arroz #Shorts",
    "quando": "2026-12-25T23:50:37Z",
-   "views": 23,
+   "views": 24,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Yu4gK4J7ab8"
@@ -586,7 +582,7 @@
   {
    "titulo": "Imbituba: Capital Nacional da Baleia Franca e Praia do Rosa #Shorts",
    "quando": "2026-12-25T17:42:41Z",
-   "views": 378,
+   "views": 379,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/0xSPGxX-PRs"
@@ -610,7 +606,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 617,
+   "views": 638,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
@@ -642,7 +638,7 @@
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #Shorts",
    "quando": "2026-12-25T00:59:34Z",
-   "views": 452,
+   "views": 453,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/xFfsWHVEgI0"
@@ -674,7 +670,7 @@
   {
    "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
    "quando": "2026-12-23T16:16:59Z",
-   "views": 1314,
+   "views": 1315,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/33QeXQVtk3s"
@@ -722,7 +718,7 @@
   {
    "titulo": "Bela Vista do Toldo SC nasceu de toldos #Shorts",
    "quando": "2026-12-23T00:16:10Z",
-   "views": 1055,
+   "views": 1056,
    "curtidas": 18,
    "comentarios": 2,
    "link": "https://youtu.be/mdjRisR6TTo"
@@ -758,17 +754,16 @@
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cShT3GuVgVI"
-  },
-  {
-   "titulo": "São Bento do Sul: móveis e porcelana na serra! #Shorts",
-   "quando": "2026-12-21T18:39:16Z",
-   "views": 188,
-   "curtidas": 4,
-   "comentarios": 2,
-   "link": "https://youtu.be/x-Q62fZ-iRA"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Miguel da Boa Vista: festa do colono #catarinensenomapa #sc #saomigueldaboavista",
+   "quando": "2026-12-27T07:21:20+0000",
+   "views": 0,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/4573969806264494/"
+  },
   {
    "titulo": "São João do Itaperiú: a maior fogueira do Sul, 35 metros! #catarinensenomapa #santacatarina #itaperiu",
    "quando": "2026-12-27T05:29:53+0000",
@@ -828,7 +823,7 @@
   {
    "titulo": "Braço do Trombudo: cachoeira de 22 metros! #catarinensenomapa #sc #bracodotrombudo",
    "quando": "2026-12-26T13:10:28+0000",
-   "views": 226,
+   "views": 228,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1194151913193576/"
   },
@@ -1041,13 +1036,6 @@
    "views": 12,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2715991768856121/"
-  },
-  {
-   "titulo": "São Bento do Sul: móveis e porcelana na serra! #catarinensenomapa #santacatarina #saobentodosul",
-   "quando": "2026-12-21T18:42:30+0000",
-   "views": 15,
-   "segundos": 148,
-   "link": "https://www.facebook.com/reel/1833517401039642/"
   }
  ],
  "pagina": {
@@ -1057,7 +1045,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13626,
-  "media_count": 272
+  "followers_count": 13624,
+  "media_count": 273
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-27T07:11:15+00:00",
+ "conferido": "2026-12-27T09:39:38+00:00",
  "reels": [
+  {
+   "id": "17912689770603129",
+   "quando": "2026-12-27T07:47:17+0000",
+   "legenda": "Nova Laranjeiras: já se chamou Rio das Cobras #paranaensenomapa #parana #novalaranjeiras",
+   "link": "https://www.instagram.com/reel/DhcbE-2N06-/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17918255358569327",
    "quando": "2026-12-27T05:38:30+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhcMX9uv5e3/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18036775553871530",
@@ -131,7 +140,7 @@
    "legenda": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "link": "https://www.instagram.com/reel/DhZtbJTOi0M/",
    "tipo": "REELS",
-   "curtidas": 95,
+   "curtidas": 98,
    "comentarios": 14,
    "comentarios_top": [
     "Finalmente",
@@ -415,13 +424,14 @@
    "link": "https://www.instagram.com/reel/DhQ7yyVCS16/",
    "tipo": "REELS",
    "curtidas": 28,
-   "comentarios": 3,
+   "comentarios": 4,
    "comentarios_top": [
     "Cadê guairaça",
+    "Santa Helena -PR",
     "Cruzmaltina",
     "Faz de Ibiporã por favor"
    ],
-   "comentarios_lidos": 3,
+   "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
   },
   {
@@ -431,7 +441,7 @@
    "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
    "tipo": "REELS",
    "curtidas": 98,
-   "comentarios": 11,
+   "comentarios": 12,
    "comentarios_top": [
     "Faz o de guairaça",
     "Santo Antônio da platina",
@@ -439,29 +449,22 @@
     "Mapa",
     "Entre Rios do oeste ( Pr) tmb conhecido como a cidade da suinocultura e tem a festa nacional do suíno 🥳",
     "Mapa",
-    "Altônia",
-    "Mapa"
+    "Santa Helena -PR",
+    "Altônia"
    ],
-   "comentarios_lidos": 8,
+   "comentarios_lidos": 9,
    "mapa_nos_comentarios": 3
-  },
-  {
-   "id": "18007841633796793",
-   "quando": "2026-12-22T17:03:24+0000",
-   "legenda": "Esperança Nova, uma das menores cidades do Paraná! #paranaensenomapa #parana #esperancanova",
-   "link": "https://www.instagram.com/reel/DhQiwGdFhcT/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Ninguém lembra de guairaça",
-    "Todo mundo não lembra de três barras do Paraná 😢"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #Shorts",
+   "quando": "2026-12-27T07:44:03Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/uUMeBMWWHM8"
+  },
   {
    "titulo": "São João: onde só a soja rende R$ 197 milhões #Shorts",
    "quando": "2026-12-27T05:36:05Z",
@@ -481,7 +484,7 @@
   {
    "titulo": "Sabáudia: nome italiano e soja a perder de vista #Shorts",
    "quando": "2026-12-27T01:47:46Z",
-   "views": 40,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/Xmxh_vHfPw4"
@@ -545,7 +548,7 @@
   {
    "titulo": "Teixeira Soares: a cidade que nasceu da estação de trem #Shorts",
    "quando": "2026-12-26T07:58:21Z",
-   "views": 53,
+   "views": 54,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MbC-qNc2rWs"
@@ -773,21 +776,20 @@
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/5GJ2PJMZGBo"
-  },
-  {
-   "titulo": "Esperança Nova, uma das menores cidades do Paraná! #Shorts",
-   "quando": "2026-12-22T17:00:19Z",
-   "views": 83,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/NB9l_30FN-0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #paranaensenomapa #parana #novalaranjeiras",
+   "quando": "2026-12-27T07:47:24+0000",
+   "views": 4,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/2594578634288005/"
+  },
+  {
    "titulo": "São João: onde só a soja rende R$ 197 milhões #paranaensenomapa #parana #saojoao",
    "quando": "2026-12-27T05:38:36+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2233190054742311/"
   },
@@ -815,49 +817,49 @@
   {
    "titulo": "Iretama: a terra das colmeias com água quentinha #paranaensenomapa #parana #iretama",
    "quando": "2026-12-26T22:04:40+0000",
-   "views": 28,
+   "views": 31,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/1087630484362923/"
   },
   {
    "titulo": "Jesuítas: 17ª Festa do Leitão na Grelha #paranaensenomapa #parana #jesuitas",
    "quando": "2026-12-26T18:03:30+0000",
-   "views": 302,
+   "views": 304,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1938770820869367/"
   },
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #paranaensenomapa #parana #japura",
    "quando": "2026-12-26T16:01:13+0000",
-   "views": 261,
+   "views": 263,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1486536599663095/"
   },
   {
    "titulo": "Inácio Martins: o município mais alto do Paraná, a 1.198 m #paranaensenomapa #parana #inaciomartins",
    "quando": "2026-12-26T14:06:58+0000",
-   "views": 292,
+   "views": 295,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1468743321911244/"
   },
   {
    "titulo": "Renascença: R$ 196 milhões só em soja e o Parque Yara #paranaensenomapa #parana #renascenca",
    "quando": "2026-12-26T11:56:27+0000",
-   "views": 207,
+   "views": 208,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1422442109780417/"
   },
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 6955,
+   "views": 7240,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
   {
    "titulo": "Teixeira Soares: a cidade que nasceu da estação de trem #paranaensenomapa #parana #teixeirasoares",
    "quando": "2026-12-26T08:00:54+0000",
-   "views": 295,
+   "views": 296,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1678273527099889/"
   },
@@ -899,7 +901,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 4562,
+   "views": 4625,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -920,7 +922,7 @@
   {
    "titulo": "Iracema do Oeste: a cidade dos lábios de mel #paranaensenomapa #parana #iracemadooeste",
    "quando": "2026-12-25T12:57:32+0000",
-   "views": 282,
+   "views": 284,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1691181952412674/"
   },
@@ -1056,23 +1058,16 @@
    "views": 26,
    "segundos": 137,
    "link": "https://www.facebook.com/reel/1079430461874595/"
-  },
-  {
-   "titulo": "Esperança Nova, uma das menores cidades do Paraná! #paranaensenomapa #parana #esperancanova",
-   "quando": "2026-12-22T17:03:14+0000",
-   "views": 223,
-   "segundos": 119,
-   "link": "https://www.facebook.com/reel/1537160564991345/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 95,
-  "fan_count": 95
+  "followers_count": 96,
+  "fan_count": 96
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 334,
-  "media_count": 194
+  "followers_count": 338,
+  "media_count": 195
  }
 }
