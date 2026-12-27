@@ -113,3 +113,4 @@
 {"quando": "27/12 02:43", "sigla": "RS", "cidade": "Piratini", "licao": "Janela do molde livre já é gerada pelo motor: não somar caixas coloridas por cima.", "motor": "festa tipo desfile aparece como piscina de bolinhas; orla substitui praça no quemsabe"}
 {"quando": "27/12 02:45", "sigla": "MG", "cidade": "Nova Serrana", "licao": "Cidade sem marco 3D: parque/orla com o nome da praça funciona; interior de calçado não tem molde, use oficina.", "motor": "sem molde de calçado/sapataria para interiores"}
 {"quando": "27/12 02:48", "sigla": "SP", "cidade": "Nantes", "licao": "Cidade sem marco: prefeitura como predio e serraria no passo serrar funcionam; evitar palacio e feira fora da fala.", "motor": "papéis dos agentes feitos pelo próprio diretor"}
+{"quando": "27/12 03:05", "sigla": "BR", "cidade": "Araguaína", "licao": "praca gera torre de relógio; para fala sem lugar próprio, mantenha a orla.", "motor": "gosto longo é fundido numa cena só"}
