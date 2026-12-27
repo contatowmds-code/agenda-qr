@@ -2259,5 +2259,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-norte 1304062 Tabatinga: onde o Brasil encontra Colômbi",
+  "arquivo": "videos/mapa-norte-1304062.mp4",
+  "legenda": "Tabatinga: onde o Brasil encontra Colômbia e Peru #nortenomapa #amazonas #tabatinga",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T23:48:54-03:00",
+  "drive_id": "1scj5bVBgZ1r2SGtJQiLbvANGAAzKYvE_",
+  "tamanho": 175188226,
+  "ia": true,
+  "sha256": "2673b9726ae4a4fadc595bedcc16d91f5e145fa56598c0f1743a223da0ea5639"
  }
 ]
