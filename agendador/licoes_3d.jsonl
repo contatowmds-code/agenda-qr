@@ -110,3 +110,4 @@
 {"quando": "27/12 01:28", "sigla": "BR", "cidade": "Campinas", "licao": "historia longa gera cena sitio automática com cavalos; encurtar a frase de história para não passar de 6 s.", "motor": "sitio automático da historia insere bichos que a fala não cita"}
 {"quando": "27/12 02:11", "sigla": "MT", "cidade": "Nova Canaã do Norte", "licao": "Cidade sem marco: portal e livre repetem no perfil; torre redonda passa. Ribeirinha puxa sacas de grão.", "motor": "ribeirinha insere sacas mesmo sem a fala citar"}
 {"quando": "27/12 02:28", "sigla": "PR", "cidade": "São João", "licao": "Cidade sem marco: portal/livre/monumento já bloqueados; pesquise cedo um prédio ou praça real para o cartão-postal.", "motor": ""}
+{"quando": "27/12 02:43", "sigla": "RS", "cidade": "Piratini", "licao": "Janela do molde livre já é gerada pelo motor: não somar caixas coloridas por cima.", "motor": "festa tipo desfile aparece como piscina de bolinhas; orla substitui praça no quemsabe"}
