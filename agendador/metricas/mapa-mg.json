@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-27T09:39:38+00:00",
+ "conferido": "2026-12-27T12:40:11+00:00",
  "reels": [
   {
    "id": "18136860007835610",
@@ -7,9 +7,14 @@
    "legenda": "Nova Serrana: a capital nacional do calçado esportivo! #mineironomapa #minasgerais #novaserrana",
    "link": "https://www.instagram.com/reel/DhcPGJ6R8L-/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Ae🤓"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18087801032741544",
@@ -31,7 +36,7 @@
    "legenda": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #mineironomapa #minasgerais #uberlandia",
    "link": "https://www.instagram.com/reel/Dhb09W5KZiQ/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 9,
    "comentarios": 0
   },
   {
@@ -86,7 +91,7 @@
    "legenda": "Juiz de Fora: a Manchester Mineira #mineironomapa #minasgerais #juizdefora",
    "link": "https://www.instagram.com/reel/Dhakv_hizxd/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 3,
    "comentarios_top": [
     "Juiz de Fora, a melhor!",
@@ -459,15 +464,15 @@
   {
    "titulo": "Nova Serrana: a capital nacional do calçado esportivo! #Shorts",
    "quando": "2026-12-27T06:00:02Z",
-   "views": 62,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 188,
+   "curtidas": 6,
+   "comentarios": 1,
    "link": "https://youtu.be/QbqNduoZirg"
   },
   {
    "titulo": "Muriaé: a maior viola do mundo fica aqui! #Shorts",
    "quando": "2026-12-27T03:58:19Z",
-   "views": 60,
+   "views": 78,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gHYO2BHX8vc"
@@ -475,7 +480,7 @@
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 108,
+   "views": 151,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
@@ -483,7 +488,7 @@
   {
    "titulo": "Varginha: líder em exportação de café do Brasil! #Shorts",
    "quando": "2026-12-27T00:08:05Z",
-   "views": 133,
+   "views": 141,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_8BAe4WugsY"
@@ -491,7 +496,7 @@
   {
    "titulo": "Carlos Chagas: Pedra da Baleia e voo livre em Minas #Shorts",
    "quando": "2026-12-26T19:54:24Z",
-   "views": 9,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/rMsM1cy_LAk"
@@ -499,7 +504,7 @@
   {
    "titulo": "Manga: banana manda em 44% da lavoura! #Shorts",
    "quando": "2026-12-26T18:15:30Z",
-   "views": 90,
+   "views": 92,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/6jGYaHdjPQ8"
@@ -507,7 +512,7 @@
   {
    "titulo": "Unaí: a cachoeira de 140 metros de queda livre #Shorts",
    "quando": "2026-12-26T16:36:23Z",
-   "views": 184,
+   "views": 186,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_PQiueebb-k"
@@ -515,7 +520,7 @@
   {
    "titulo": "Juiz de Fora: a Manchester Mineira #Shorts",
    "quando": "2026-12-26T14:30:43Z",
-   "views": 261,
+   "views": 264,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/pClCW7Qb-nk"
@@ -523,7 +528,7 @@
   {
    "titulo": "Leandro Ferreira: 3 cachoeiras e só 3 mil moradores #Shorts",
    "quando": "2026-12-26T12:08:57Z",
-   "views": 117,
+   "views": 120,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/KiVyvBrjbx8"
@@ -539,7 +544,7 @@
   {
    "titulo": "Januária: cachaça artesanal e as cavernas do Peruaçu #Shorts",
    "quando": "2026-12-26T08:05:57Z",
-   "views": 74,
+   "views": 79,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/R8JlPcNZYHA"
@@ -547,7 +552,7 @@
   {
    "titulo": "Gonzaga: a cachoeira de 10 metros na BR-259 #Shorts",
    "quando": "2026-12-26T06:07:02Z",
-   "views": 162,
+   "views": 164,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/PZrV9br7HX0"
@@ -579,7 +584,7 @@
   {
    "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #Shorts",
    "quando": "2026-12-25T21:58:56Z",
-   "views": 74,
+   "views": 75,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2LMtXwtLs9M"
@@ -587,7 +592,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 76,
+   "views": 78,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -595,7 +600,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 127,
+   "views": 128,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -603,7 +608,7 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 115,
+   "views": 118,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
@@ -611,7 +616,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 135,
+   "views": 138,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -619,7 +624,7 @@
   {
    "titulo": "Conselheiro Pena: a terra do café arábica de Minas #Shorts",
    "quando": "2026-12-25T08:46:36Z",
-   "views": 186,
+   "views": 190,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/KgHiYr9UjqE"
@@ -683,7 +688,7 @@
   {
    "titulo": "Alfenas: o mar doce de Minas e o café arábica #Shorts",
    "quando": "2026-12-23T19:04:35Z",
-   "views": 225,
+   "views": 227,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/JWlEdGkzpvk"
@@ -816,21 +821,21 @@
   {
    "titulo": "Manga: banana manda em 44% da lavoura! #mineironomapa #minasgerais #manga",
    "quando": "2026-12-26T18:18:13+0000",
-   "views": 208,
+   "views": 209,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1493867779481347/"
   },
   {
    "titulo": "Unaí: a cachoeira de 140 metros de queda livre #mineironomapa #minasgerais #unai",
    "quando": "2026-12-26T16:39:25+0000",
-   "views": 28,
+   "views": 30,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1550505920473269/"
   },
   {
    "titulo": "Juiz de Fora: a Manchester Mineira #mineironomapa #minasgerais #juizdefora",
    "quando": "2026-12-26T14:33:22+0000",
-   "views": 235,
+   "views": 236,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1772763513822073/"
   },
@@ -949,7 +954,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #mineironomapa #minasgerais #carmesia",
    "quando": "2026-12-24T22:15:16+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1652999532730009/"
   },
@@ -1066,7 +1071,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3495,
+  "followers_count": 3501,
   "media_count": 195
  }
 }
