@@ -2174,5 +2174,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-sp 3549300 São João do Pau d'Alho: a caçula da Alta Pau",
+  "arquivo": "videos/mapa-sp-3549300.mp4",
+  "legenda": "São João do Pau d'Alho: a caçula da Alta Paulista #paulistanomapa #saopaulo #saojoaodopauDalho",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T22:54:57-03:00",
+  "drive_id": "1RADsj6D-OWwAUUZxgK_rNxbsg7koLKoV",
+  "tamanho": 148681534,
+  "ia": true,
+  "sha256": "cd9fd3d64f6e2572f0b974b8cddc0359511d60fee7df968fd9394eec34a0081f"
  }
 ]
