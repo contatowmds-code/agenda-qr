@@ -2288,5 +2288,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-mt 5103056 Cláudia: a soja vale 59% da lavoura!",
+  "arquivo": "videos/mapa-mt-5103056.mp4",
+  "legenda": "Cláudia: a soja vale 59% da lavoura! #matogrossonomapa #matogrosso #claudia",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-27T00:06:21-03:00",
+  "drive_id": "1aeIYq5-jFOdPQmuv5bFJyjUF3JWWbsFE",
+  "tamanho": 164080075,
+  "ia": true,
+  "sha256": "5ce29ead745c974b2f4df76a6d8826ebaf65f4ada55a5b7954a9fbc461a7d040"
  }
 ]
