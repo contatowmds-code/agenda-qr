@@ -100,3 +100,4 @@
 {"quando": "26/12 20:35", "sigla": "SC", "cidade": "Zortéa", "licao": "Cidade pequena sem foto de marco: barragem exige nome parque/lago ou o motor troca o molde; evite vale quando a fala não cita bicho.", "motor": ""}
 {"quando": "26/12 21:10", "sigla": "PR", "cidade": "Ivaí", "licao": "Cidade sem marco famoso: o motor rejeita portal, morro e ponte_arcos já usados; use livre com partes de cores novas desde a 1ª tentativa.", "motor": "checagem de repetição do cartão-postal barra tipos comuns; cidades sem marco ficam sem opção"}
 {"quando": "26/12 22:22", "sigla": "RS", "cidade": "Rosário do Sul", "licao": "Quemsabe só aceita lugares genéricos (rua, praça, largo); nomes de lugar fora da fala são reprovados.", "motor": ""}
+{"quando": "26/12 22:32", "sigla": "PR", "cidade": "Sabáudia", "licao": "Cidade sem ponto turístico: confirmar na fala só o que a praça mostra; agentes feitos pelo próprio diretor.", "motor": ""}
