@@ -109,3 +109,4 @@
 {"quando": "27/12 00:51", "sigla": "SP", "cidade": "Paulistânia", "licao": "Cidade sem marco: portal/livre já usados; torre redonda laranja funciona. Passo colher/carregar mostra colheitadeira para laranja.", "motor": "passo de laranja renderiza colheitadeira"}
 {"quando": "27/12 01:28", "sigla": "BR", "cidade": "Campinas", "licao": "historia longa gera cena sitio automática com cavalos; encurtar a frase de história para não passar de 6 s.", "motor": "sitio automático da historia insere bichos que a fala não cita"}
 {"quando": "27/12 02:11", "sigla": "MT", "cidade": "Nova Canaã do Norte", "licao": "Cidade sem marco: portal e livre repetem no perfil; torre redonda passa. Ribeirinha puxa sacas de grão.", "motor": "ribeirinha insere sacas mesmo sem a fala citar"}
+{"quando": "27/12 02:28", "sigla": "PR", "cidade": "São João", "licao": "Cidade sem marco: portal/livre/monumento já bloqueados; pesquise cedo um prédio ou praça real para o cartão-postal.", "motor": ""}
