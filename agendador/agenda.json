@@ -2194,5 +2194,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3549300.mp4",
   "gh_asset": 949753209,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3170206-v2 Uberlândia: a Capital do Atacado, com Par",
+  "arquivo": "videos/mapa-mg-3170206-v2.mp4",
+  "legenda": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #mineironomapa #minasgerais #uberlandia",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T22:59:01-03:00",
+  "drive_id": "1xznJkg9yvl6ZZGLmXUcyifk29YKlcqfY",
+  "tamanho": 162690257,
+  "ia": true,
+  "sha256": "f785df7a5a8aef07863d7028fb1dd3df3973169617ffc8638d592c36f7644097"
  }
 ]
