@@ -986,7 +986,10 @@
   "drive_id": "1M7PbMj4d2iImradry3s1yfdP5cR4cogX",
   "tamanho": 171181622,
   "ia": true,
-  "sha256": "3938e15f4a340921d250dd3f5cb43247928a1047b6a404022c9c976c7f74c3f6"
+  "sha256": "3938e15f4a340921d250dd3f5cb43247928a1047b6a404022c9c976c7f74c3f6",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4117057.mp4",
+  "gh_asset": 950987478,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 4311106 Jaguari: a terra do Festival do Risoto",
