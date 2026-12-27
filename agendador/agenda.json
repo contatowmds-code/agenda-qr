@@ -2230,5 +2230,22 @@
   "erros": {
    "tiktok": "buffer: em pausa depois de Too many requests (volta sozinho)"
   }
+ },
+ {
+  "id": "mapa-sc 4219408 Witmarsum: leite, Salto Russo e a Estrela Az",
+  "arquivo": "videos/mapa-sc-4219408.mp4",
+  "legenda": "Witmarsum: leite, Salto Russo e a Estrela Azul de SC #catarinensenomapa #santacatarina #witmarsum",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-26T23:16:54-03:00",
+  "drive_id": "1GZIyYapOdux-ZOLwYQhlisJLRuQjR_jr",
+  "tamanho": 157131206,
+  "ia": true,
+  "sha256": "8994c79ada440fb302ad2dc7b31338220eb2f371159e0596086fd6d5465e5933"
  }
 ]
