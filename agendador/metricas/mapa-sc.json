@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-27T04:08:45+00:00",
+ "conferido": "2026-12-27T07:11:15+00:00",
  "reels": [
+  {
+   "id": "17923100775549755",
+   "quando": "2026-12-27T05:29:47+0000",
+   "legenda": "São João do Itaperiú: a maior fogueira do Sul, 35 metros! #catarinensenomapa #santacatarina #itaperiu",
+   "link": "https://www.instagram.com/reel/DhcLZUKiu7M/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18144180610723386",
    "quando": "2026-12-27T03:33:59+0000",
    "legenda": "Macieira: 3 pés de maçã deram nome à cidade! #catarinensenomapa #santacatarina #macieira",
    "link": "https://www.instagram.com/reel/Dhb-HGrs8cc/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18143983984712317",
@@ -386,7 +395,7 @@
    "legenda": "A capital catarinense da bolacha artesanal! #catarinensenomapa #santacatarina #saomartinho",
    "link": "https://www.instagram.com/reel/DhQ8sXOhdtH/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 4,
    "comentarios_top": [
     "Trinta",
@@ -435,22 +444,21 @@
    ],
    "comentarios_lidos": 48,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18115411145196048",
-   "quando": "2026-12-21T13:58:09+0000",
-   "legenda": "",
-   "link": "https://www.instagram.com/p/DhNo5ERpWLy/",
-   "tipo": "FEED",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São João do Itaperiú: a maior fogueira do Sul, 35 metros! #Shorts",
+   "quando": "2026-12-27T05:27:46Z",
+   "views": 17,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/OvJwhNpHJ1k"
+  },
+  {
    "titulo": "Macieira: 3 pés de maçã deram nome à cidade! #Shorts",
    "quando": "2026-12-27T03:31:33Z",
-   "views": 0,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2JyZNnqdaU4"
@@ -482,7 +490,7 @@
   {
    "titulo": "Dona Emma: casa enxaimel de 1924 e 67% da lavoura é fumo #Shorts",
    "quando": "2026-12-26T19:45:50Z",
-   "views": 81,
+   "views": 104,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/2SM5nRICnVY"
@@ -490,7 +498,7 @@
   {
    "titulo": "Bocaina do Sul: Cachoeira de Pinheiro Marcado e a capital do vime #Shorts",
    "quando": "2026-12-26T17:43:11Z",
-   "views": 93,
+   "views": 121,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/VZBYawz0-KM"
@@ -498,7 +506,7 @@
   {
    "titulo": "Lajeado Grande: 9 milhões de litros de leite por ano! #Shorts",
    "quando": "2026-12-26T16:06:34Z",
-   "views": 23,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/KiiYkAkCw1A"
@@ -506,7 +514,7 @@
   {
    "titulo": "Braço do Trombudo: cachoeira de 22 metros! #Shorts",
    "quando": "2026-12-26T13:07:52Z",
-   "views": 89,
+   "views": 92,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YC9IKKOLGA4"
@@ -706,7 +714,7 @@
   {
    "titulo": "Brunópolis SC: o alho roxo com certidão de origem #Shorts",
    "quando": "2026-12-23T02:26:32Z",
-   "views": 54,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/kYFraFGNtU8"
@@ -758,17 +766,16 @@
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/x-Q62fZ-iRA"
-  },
-  {
-   "titulo": "Trombudo Central, terra da ardósia #Shorts",
-   "quando": "2026-12-21T04:14:52Z",
-   "views": 106,
-   "curtidas": 1,
-   "comentarios": 2,
-   "link": "https://youtu.be/8Ibg_8McQyg"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São João do Itaperiú: a maior fogueira do Sul, 35 metros! #catarinensenomapa #santacatarina #itaperiu",
+   "quando": "2026-12-27T05:29:53+0000",
+   "views": 0,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/2310167806216780/"
+  },
   {
    "titulo": "Macieira: 3 pés de maçã deram nome à cidade! #catarinensenomapa #santacatarina #macieira",
    "quando": "2026-12-27T03:53:43+0000",
@@ -821,7 +828,7 @@
   {
    "titulo": "Braço do Trombudo: cachoeira de 22 metros! #catarinensenomapa #sc #bracodotrombudo",
    "quando": "2026-12-26T13:10:28+0000",
-   "views": 225,
+   "views": 226,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1194151913193576/"
   },
@@ -1041,13 +1048,6 @@
    "views": 15,
    "segundos": 148,
    "link": "https://www.facebook.com/reel/1833517401039642/"
-  },
-  {
-   "titulo": "Trombudo Central, terra da ardósia #catarinensenomapa #santacatarina #trombudocentral",
-   "quando": "2026-12-21T04:17:31+0000",
-   "views": 11,
-   "segundos": 122,
-   "link": "https://www.facebook.com/reel/2927908364251306/"
   }
  ],
  "pagina": {
@@ -1057,7 +1057,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13630,
-  "media_count": 271
+  "followers_count": 13626,
+  "media_count": 272
  }
 }

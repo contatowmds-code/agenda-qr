@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-27T04:08:45+00:00",
+ "conferido": "2026-12-27T07:11:15+00:00",
  "reels": [
+  {
+   "id": "18125058191054902",
+   "quando": "2026-12-27T07:06:42+0000",
+   "legenda": "Gaúcha do Norte: mais de R$ 1,4 bi em soja por ano! #matogrossonomapa #mato #gauchadonorte",
+   "link": "https://www.instagram.com/reel/DhcWfCjpFop/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17917040130666553",
+   "quando": "2026-12-27T05:19:01+0000",
+   "legenda": "Nova Canaã do Norte: a maior Festa do Costelão de MT #matogrossonomapa #matogrosso #novacanaadonorte",
+   "link": "https://www.instagram.com/reel/DhcKKZQNDcn/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0
+  },
   {
    "id": "18174639136474690",
    "quando": "2026-12-27T03:15:12+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dhb79Bth21c/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17963913852291587",
@@ -35,8 +53,13 @@
    "legenda": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #matogrossonomapa #matogrosso #novaubirata",
    "link": "https://www.instagram.com/reel/DhbG15UMRjO/",
    "tipo": "REELS",
-   "curtidas": 21,
-   "comentarios": 0
+   "curtidas": 29,
+   "comentarios": 1,
+   "comentarios_top": [
+    "🔥"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18087089684723539",
@@ -423,7 +446,7 @@
    "legenda": "Juscimeira: aqui a água sai quente da terra! #matogrossonomapa #matogrosso #juscimeira",
    "link": "https://www.instagram.com/reel/DhQ4qULIKXa/",
    "tipo": "REELS",
-   "curtidas": 262,
+   "curtidas": 263,
    "comentarios": 11,
    "comentarios_top": [
     "Só esqueceram de dizer nao tem prédio nao tem trabalho cidade so pra trabalhadores públicos e aposentados  algum.s turista e pronto acabou e bonita mas nada",
@@ -462,46 +485,29 @@
    "tipo": "REELS",
    "curtidas": 9,
    "comentarios": 0
-  },
-  {
-   "id": "18211549066384390",
-   "quando": "2026-12-22T15:22:51+0000",
-   "legenda": "Dom Aquino, a terra da água mineral de MT! #matogrossonomapa #matogrosso #domaquino",
-   "link": "https://www.instagram.com/reel/DhQXPyEhl92/",
-   "tipo": "REELS",
-   "curtidas": 15,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Faz de Glória D'Oeste",
-    "Cadê Cotriguaçu????"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18007069443014938",
-   "quando": "2026-12-21T04:38:54+0000",
-   "legenda": "Já imaginou? Nasceu como acampamento de guerra #matogrossonomapa #matogrosso #varzeagrande",
-   "link": "https://www.instagram.com/reel/DhMoyjBPJmA/",
-   "tipo": "REELS",
-   "curtidas": 44,
-   "comentarios": 6,
-   "comentarios_top": [
-    "Nobres mt",
-    "Araputanga-MT",
-    "Araputanga-MT",
-    "Araputanga-MT mano tô pedindo desde do primeiro video",
-    "Mapa"
-   ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Gaúcha do Norte: mais de R$ 1,4 bi em soja por ano! #Shorts",
+   "quando": "2026-12-27T07:04:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/6ZFeqcBKIDM"
+  },
+  {
+   "titulo": "Nova Canaã do Norte: a maior Festa do Costelão de MT #Shorts",
+   "quando": "2026-12-27T05:16:55Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/rrrtZ5JBhy8"
+  },
+  {
    "titulo": "Cláudia: a soja vale 59% da lavoura! #Shorts",
    "quando": "2026-12-27T03:12:47Z",
-   "views": 1,
+   "views": 72,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vPdSBOnVkgM"
@@ -509,7 +515,7 @@
   {
    "titulo": "Paranaíta: a capital da energia de MT #Shorts",
    "quando": "2026-12-26T23:34:05Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ImZZMmTd7gc"
@@ -517,7 +523,7 @@
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #Shorts",
    "quando": "2026-12-26T21:26:32Z",
-   "views": 61,
+   "views": 35,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/36evu6TY7LQ"
@@ -533,23 +539,23 @@
   {
    "titulo": "Feliz Natal: a cidade onde todo dia é Natal #Shorts",
    "quando": "2026-12-26T17:07:24Z",
-   "views": 188,
-   "curtidas": 6,
+   "views": 209,
+   "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/2iZhdQe8RE0"
   },
   {
    "titulo": "Marcelândia: a capital da madeira de Mato Grosso #Shorts",
    "quando": "2026-12-26T15:11:04Z",
-   "views": 168,
-   "curtidas": 4,
+   "views": 187,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/XB7Co5xU8H4"
   },
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #Shorts",
    "quando": "2026-12-26T10:58:26Z",
-   "views": 298,
+   "views": 294,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/AzFD0-jQ4Xw"
@@ -557,7 +563,7 @@
   {
    "titulo": "Leverger: o morro do brasão de Mato Grosso #Shorts",
    "quando": "2026-12-26T10:14:42Z",
-   "views": 61,
+   "views": 63,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/QCTpqpNAuio"
@@ -565,7 +571,7 @@
   {
    "titulo": "Barão de Melgaço: a cidade que a cheia do Pantanal cerca #Shorts",
    "quando": "2026-12-26T07:03:08Z",
-   "views": 353,
+   "views": 357,
    "curtidas": 17,
    "comentarios": 0,
    "link": "https://youtu.be/zp5dEE_x3Jo"
@@ -573,15 +579,15 @@
   {
    "titulo": "São Félix do Araguaia: areia branca no Araguaia #Shorts",
    "quando": "2026-12-26T05:10:46Z",
-   "views": 331,
-   "curtidas": 11,
+   "views": 336,
+   "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/_mQV_EW_An4"
   },
   {
    "titulo": "Alto Garças: ExpoGarças tem 5 noites de show grátis #Shorts",
    "quando": "2026-12-26T03:25:30Z",
-   "views": 74,
+   "views": 76,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/FtG9U6vG5YE"
@@ -597,7 +603,7 @@
   {
    "titulo": "Quatro Marcos: bolo de 57 metros e Expo Marcos! #Shorts",
    "quando": "2026-12-25T23:12:38Z",
-   "views": 48,
+   "views": 50,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/zOEO3RInisc"
@@ -613,7 +619,7 @@
   {
    "titulo": "Jangada: a cidade do pastel gigante #Shorts",
    "quando": "2026-12-25T19:14:12Z",
-   "views": 309,
+   "views": 324,
    "curtidas": 8,
    "comentarios": 2,
    "link": "https://youtu.be/y3Kip4STnwM"
@@ -622,7 +628,7 @@
    "titulo": "Água Boa: Lagoa dos Buritis, o Cachote da cidade #Shorts",
    "quando": "2026-12-25T18:28:51Z",
    "views": 141,
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/ksBnh1i1w6g"
   },
@@ -653,7 +659,7 @@
   {
    "titulo": "Santa Cruz do Xingu: soja de 867 milhões #Shorts",
    "quando": "2026-12-25T06:08:04Z",
-   "views": 548,
+   "views": 551,
    "curtidas": 14,
    "comentarios": 3,
    "link": "https://youtu.be/uEmlNa5DPwI"
@@ -685,7 +691,7 @@
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #Shorts",
    "quando": "2026-12-24T19:43:37Z",
-   "views": 68,
+   "views": 70,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FpIxog2dFg4"
@@ -693,7 +699,7 @@
   {
    "titulo": "Novo São Joaquim: terra do algodão e da soja #Shorts",
    "quando": "2026-12-24T16:19:21Z",
-   "views": 88,
+   "views": 89,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/sWwBWYPR3-U"
@@ -701,7 +707,7 @@
   {
    "titulo": "São Pedro da Cipa: 4 mil moradores e soja que rende 27 milhões #Shorts",
    "quando": "2026-12-23T19:57:22Z",
-   "views": 120,
+   "views": 121,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/jqB9Nznyjfs"
@@ -709,7 +715,7 @@
   {
    "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #Shorts",
    "quando": "2026-12-23T17:57:17Z",
-   "views": 167,
+   "views": 169,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/0AeBp7RAXSM"
@@ -725,7 +731,7 @@
   {
    "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #Shorts",
    "quando": "2026-12-23T13:28:02Z",
-   "views": 135,
+   "views": 136,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/A9ewYQ3gwxs"
@@ -765,7 +771,7 @@
   {
    "titulo": "Já imaginou 586 mil bois numa cidade? Porto Esperidião, MT #Shorts",
    "quando": "2026-12-23T00:31:43Z",
-   "views": 310,
+   "views": 311,
    "curtidas": 11,
    "comentarios": 3,
    "link": "https://youtu.be/5kSUMQvovRY"
@@ -774,14 +780,14 @@
    "titulo": "Paranatinga, MT: maior que o estado de Sergipe! #Shorts",
    "quando": "2026-12-22T22:21:55Z",
    "views": 121,
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/R9yb21MWLj8"
   },
   {
    "titulo": "Juscimeira: aqui a água sai quente da terra! #Shorts",
    "quando": "2026-12-22T20:12:15Z",
-   "views": 391,
+   "views": 392,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/wKV9ABxt5MI"
@@ -789,7 +795,7 @@
   {
    "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #Shorts",
    "quando": "2026-12-22T17:19:58Z",
-   "views": 98,
+   "views": 99,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/MQZelL8_htU"
@@ -797,110 +803,108 @@
   {
    "titulo": "Pequena na população, gigante na colheita! #Shorts",
    "quando": "2026-12-22T15:39:36Z",
-   "views": 72,
+   "views": 73,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/di2O1VP47G0"
-  },
-  {
-   "titulo": "Dom Aquino, a terra da água mineral de MT! #Shorts",
-   "quando": "2026-12-22T15:20:04Z",
-   "views": 62,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/ibuK7mEPbLM"
-  },
-  {
-   "titulo": "Já imaginou? Nasceu como acampamento de guerra #Shorts",
-   "quando": "2026-12-21T04:36:36Z",
-   "views": 262,
-   "curtidas": 12,
-   "comentarios": 2,
-   "link": "https://youtu.be/T1a7kGWrRrk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Gaúcha do Norte: mais de R$ 1,4 bi em soja por ano! #matogrossonomapa #mato #gauchadonorte",
+   "quando": "2026-12-27T07:06:48+0000",
+   "views": 0,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1736044474829163/"
+  },
+  {
+   "titulo": "Nova Canaã do Norte: a maior Festa do Costelão de MT #matogrossonomapa #matogrosso #novacanaadonorte",
+   "quando": "2026-12-27T05:19:07+0000",
+   "views": 5,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1968521330801481/"
+  },
+  {
    "titulo": "Cláudia: a soja vale 59% da lavoura! #matogrossonomapa #matogrosso #claudia",
    "quando": "2026-12-27T03:15:18+0000",
-   "views": 7,
+   "views": 14,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1170011749002010/"
   },
   {
    "titulo": "Paranaíta: a capital da energia de MT #matogrossonomapa #matogrosso #paranaita",
    "quando": "2026-12-26T23:36:26+0000",
-   "views": 75,
+   "views": 96,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1158823536791916/"
   },
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #matogrossonomapa #matogrosso #carlinda",
    "quando": "2026-12-26T21:28:54+0000",
-   "views": 713,
+   "views": 736,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/4705311893073590/"
   },
   {
    "titulo": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #matogrossonomapa #matogrosso #novaubirata",
    "quando": "2026-12-26T19:31:15+0000",
-   "views": 359,
+   "views": 364,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1174897224929311/"
   },
   {
    "titulo": "Feliz Natal: a cidade onde todo dia é Natal #matogrossonomapa #matogrosso #feliznatal",
    "quando": "2026-12-26T17:10:15+0000",
-   "views": 512,
+   "views": 520,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1705851384485166/"
   },
   {
    "titulo": "Marcelândia: a capital da madeira de Mato Grosso #matogrossonomapa #mt #marcelandia",
    "quando": "2026-12-26T15:13:32+0000",
-   "views": 367,
+   "views": 376,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1184951054520513/"
   },
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #matogrossonomapa #mt #terranovadonorte",
    "quando": "2026-12-26T11:00:41+0000",
-   "views": 1656,
+   "views": 1680,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1203103552406006/"
   },
   {
    "titulo": "Leverger: o morro do brasão de Mato Grosso #matogrossonomapa #matogrosso #leverger",
    "quando": "2026-12-26T10:17:22+0000",
-   "views": 624,
+   "views": 629,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1169459829061520/"
   },
   {
    "titulo": "Barão de Melgaço: a cidade que a cheia do Pantanal cerca #matogrossonomapa #matogrosso #baraodemelgaco",
    "quando": "2026-12-26T07:05:51+0000",
-   "views": 35,
+   "views": 37,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1892247901793177/"
   },
   {
    "titulo": "São Félix do Araguaia: areia branca no Araguaia #matogrossonomapa #matogrosso #saofelixdoaraguaia",
    "quando": "2026-12-26T05:12:56+0000",
-   "views": 40,
+   "views": 42,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1563248295614050/"
   },
   {
    "titulo": "Alto Garças: ExpoGarças tem 5 noites de show grátis #matogrosso #altogarcas #soja",
    "quando": "2026-12-26T03:28:28+0000",
-   "views": 30,
+   "views": 31,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/40915809974729775/"
   },
   {
    "titulo": "Nossa Senhora do Livramento: o Banana Folia e o ouro de Cocais #matogrossonomapa #matogrosso #livramento",
    "quando": "2026-12-26T01:16:02+0000",
-   "views": 14,
+   "views": 15,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1210273908638202/"
   },
@@ -949,21 +953,21 @@
   {
    "titulo": "Rosário Oeste: 45 m de queda e 470 degraus! #matogrosso #rosariooeste #mtnomapa",
    "quando": "2026-12-25T10:06:06+0000",
-   "views": 664,
+   "views": 666,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/3248746698662899/"
   },
   {
    "titulo": "Santa Cruz do Xingu: soja de 867 milhões #matogrossonomapa #matogrosso #santacruzdoxingu",
    "quando": "2026-12-25T06:11:17+0000",
-   "views": 323,
+   "views": 324,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/2683215232192009/"
   },
   {
    "titulo": "Tabaporã: a cidade bonita do algodão em MT #matogrossonomapa #matogrosso #tabapora",
    "quando": "2026-12-25T03:55:33+0000",
-   "views": 846,
+   "views": 848,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1117615101244365/"
   },
@@ -1085,20 +1089,6 @@
    "views": 109,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1008922565247379/"
-  },
-  {
-   "titulo": "Dom Aquino, a terra da água mineral de MT! #matogrossonomapa #matogrosso #domaquino",
-   "quando": "2026-12-22T15:22:56+0000",
-   "views": 55,
-   "segundos": 118,
-   "link": "https://www.facebook.com/reel/1511904751065675/"
-  },
-  {
-   "titulo": "Já imaginou? Nasceu como acampamento de guerra #matogrossonomapa #matogrosso #varzeagrande",
-   "quando": "2026-12-21T04:39:03+0000",
-   "views": 57,
-   "segundos": 117,
-   "link": "https://www.facebook.com/reel/1159091680339489/"
   }
  ],
  "pagina": {
@@ -1108,7 +1098,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3687,
-  "media_count": 180
+  "followers_count": 3691,
+  "media_count": 182
  }
 }

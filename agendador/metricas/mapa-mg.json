@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-27T04:08:45+00:00",
+ "conferido": "2026-12-27T07:11:15+00:00",
  "reels": [
+  {
+   "id": "18136860007835610",
+   "quando": "2026-12-27T06:02:09+0000",
+   "legenda": "Nova Serrana: a capital nacional do calçado esportivo! #mineironomapa #minasgerais #novaserrana",
+   "link": "https://www.instagram.com/reel/DhcPGJ6R8L-/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18087801032741544",
    "quando": "2026-12-27T04:00:13+0000",
    "legenda": "Muriaé: a maior viola do mundo fica aqui! #mineironomapa #minasgerais #muriae",
    "link": "https://www.instagram.com/reel/DhcBJbGi161/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Faz três corações ❤️❤️❤️"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18096022628303403",
@@ -17,7 +31,7 @@
    "legenda": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #mineironomapa #minasgerais #uberlandia",
    "link": "https://www.instagram.com/reel/Dhb09W5KZiQ/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 0
   },
   {
@@ -439,45 +453,37 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18485383198191355",
-   "quando": "2026-12-21T03:55:34+0000",
-   "legenda": "Santa Juliana: batata, cana e usina no Rio Araguari #mineironomapa #minasgerais #santajuliana",
-   "link": "https://www.instagram.com/reel/DhMjyLcPefB/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Sobralia mg",
-    "Coloca sobralia mg",
-    "Sobralia MG"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Nova Serrana: a capital nacional do calçado esportivo! #Shorts",
+   "quando": "2026-12-27T06:00:02Z",
+   "views": 6,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/QbqNduoZirg"
+  },
+  {
    "titulo": "Muriaé: a maior viola do mundo fica aqui! #Shorts",
    "quando": "2026-12-27T03:58:19Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 5,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gHYO2BHX8vc"
   },
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 64,
-   "curtidas": 2,
+   "views": 105,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
   },
   {
    "titulo": "Varginha: líder em exportação de café do Brasil! #Shorts",
    "quando": "2026-12-27T00:08:05Z",
-   "views": 105,
+   "views": 132,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/_8BAe4WugsY"
@@ -493,7 +499,7 @@
   {
    "titulo": "Manga: banana manda em 44% da lavoura! #Shorts",
    "quando": "2026-12-26T18:15:30Z",
-   "views": 81,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/6jGYaHdjPQ8"
@@ -501,7 +507,7 @@
   {
    "titulo": "Unaí: a cachoeira de 140 metros de queda livre #Shorts",
    "quando": "2026-12-26T16:36:23Z",
-   "views": 182,
+   "views": 184,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_PQiueebb-k"
@@ -509,7 +515,7 @@
   {
    "titulo": "Juiz de Fora: a Manchester Mineira #Shorts",
    "quando": "2026-12-26T14:30:43Z",
-   "views": 240,
+   "views": 260,
    "curtidas": 13,
    "comentarios": 1,
    "link": "https://youtu.be/pClCW7Qb-nk"
@@ -517,7 +523,7 @@
   {
    "titulo": "Leandro Ferreira: 3 cachoeiras e só 3 mil moradores #Shorts",
    "quando": "2026-12-26T12:08:57Z",
-   "views": 107,
+   "views": 105,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/KiVyvBrjbx8"
@@ -525,7 +531,7 @@
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #Shorts",
    "quando": "2026-12-26T09:51:43Z",
-   "views": 206,
+   "views": 205,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/VVL8QBN_-C8"
@@ -533,7 +539,7 @@
   {
    "titulo": "Januária: cachaça artesanal e as cavernas do Peruaçu #Shorts",
    "quando": "2026-12-26T08:05:57Z",
-   "views": 70,
+   "views": 68,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/R8JlPcNZYHA"
@@ -541,7 +547,7 @@
   {
    "titulo": "Gonzaga: a cachoeira de 10 metros na BR-259 #Shorts",
    "quando": "2026-12-26T06:07:02Z",
-   "views": 156,
+   "views": 154,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/PZrV9br7HX0"
@@ -549,7 +555,7 @@
   {
    "titulo": "Nanuque: Pedra do Fritz, paredão de granito de 400 metros #Shorts",
    "quando": "2026-12-26T04:21:33Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KR8sqDIU8T8"
@@ -557,7 +563,7 @@
   {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #Shorts",
    "quando": "2026-12-26T02:05:02Z",
-   "views": 87,
+   "views": 90,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/2Vhm9kd3RAs"
@@ -565,7 +571,7 @@
   {
    "titulo": "Pains: a Pedra do Cálice tem 60 milhões de anos #Shorts",
    "quando": "2026-12-26T00:51:50Z",
-   "views": 54,
+   "views": 55,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Oqr_aZ95MZY"
@@ -589,7 +595,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 126,
+   "views": 127,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -629,7 +635,7 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 75,
+   "views": 77,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
@@ -765,21 +771,20 @@
   {
    "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
    "quando": "2026-12-22T17:11:46Z",
-   "views": 173,
+   "views": 174,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/gaFZEkuQpOc"
-  },
-  {
-   "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #Shorts",
-   "quando": "2026-12-21T03:52:22Z",
-   "views": 395,
-   "curtidas": 10,
-   "comentarios": 0,
-   "link": "https://youtu.be/Lvx5LjE20B8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Nova Serrana: a capital nacional do calçado esportivo! #mineironomapa #minasgerais #novaserrana",
+   "quando": "2026-12-27T06:02:15+0000",
+   "views": 1,
+   "segundos": 100,
+   "link": "https://www.facebook.com/reel/1549620977032636/"
+  },
   {
    "titulo": "Muriaé: a maior viola do mundo fica aqui! #mineironomapa #minasgerais #muriae",
    "quando": "2026-12-27T04:00:19+0000",
@@ -811,28 +816,28 @@
   {
    "titulo": "Manga: banana manda em 44% da lavoura! #mineironomapa #minasgerais #manga",
    "quando": "2026-12-26T18:18:13+0000",
-   "views": 204,
+   "views": 207,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1493867779481347/"
   },
   {
    "titulo": "Unaí: a cachoeira de 140 metros de queda livre #mineironomapa #minasgerais #unai",
    "quando": "2026-12-26T16:39:25+0000",
-   "views": 26,
+   "views": 28,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1550505920473269/"
   },
   {
    "titulo": "Juiz de Fora: a Manchester Mineira #mineironomapa #minasgerais #juizdefora",
    "quando": "2026-12-26T14:33:22+0000",
-   "views": 233,
+   "views": 234,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1772763513822073/"
   },
   {
    "titulo": "Leandro Ferreira: 3 cachoeiras e só 3 mil moradores #mineironomapa #minasgerais #leandroferreira",
    "quando": "2026-12-26T12:11:35+0000",
-   "views": 195,
+   "views": 196,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/3036512976698806/"
   },
@@ -867,7 +872,7 @@
   {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #mineironomapa #minasgerais #janauba",
    "quando": "2026-12-26T02:07:08+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/29744558318489156/"
   },
@@ -1052,13 +1057,6 @@
    "views": 5,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1695486482347489/"
-  },
-  {
-   "titulo": "Santa Juliana: batata, cana e usina no Rio Araguari #mineironomapa #minasgerais #santajuliana",
-   "quando": "2026-12-21T03:55:28+0000",
-   "views": 8,
-   "segundos": 120,
-   "link": "https://www.facebook.com/reel/987445527578314/"
   }
  ],
  "pagina": {
@@ -1068,7 +1066,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3492,
-  "media_count": 194
+  "followers_count": 3494,
+  "media_count": 195
  }
 }

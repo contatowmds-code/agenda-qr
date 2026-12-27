@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-27T04:08:45+00:00",
+ "conferido": "2026-12-27T07:11:15+00:00",
  "reels": [
+  {
+   "id": "17911844382603096",
+   "quando": "2026-12-27T06:11:15+0000",
+   "legenda": "Araguaína: a Capital do Boi Gordo do Tocantins! #brasilnomapa #tocantins #araguaina",
+   "link": "https://www.instagram.com/reel/DhcQJBvhU6f/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18173086936477230",
+   "quando": "2026-12-27T04:35:22+0000",
+   "legenda": "Campinas: o Mercadão de 1908 e a terra do figo #campinas #saopaulo #brasilnomapa",
+   "link": "https://www.instagram.com/reel/DhcFKuNBqfM/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18025402655734477",
    "quando": "2026-12-27T02:40:20+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dhb4ACqBAqe/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18125482216955772",
@@ -371,31 +389,29 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18001192182023595",
-   "quando": "2026-12-22T15:32:13+0000",
-   "legenda": "Cidade pequena, história gigante! #brasilnomapa #brasil #amparodosaofrancisco",
-   "link": "https://www.instagram.com/reel/DhQYVprpSah/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
-  },
-  {
-   "id": "17907031269377740",
-   "quando": "2026-12-21T04:07:48+0000",
-   "legenda": "Boa Vista (RR): a capital inteira acima do Equador #brasilnomapa #brasil #boavista",
-   "link": "https://www.instagram.com/reel/DhMlM8CI8gl/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Araguaína: a Capital do Boi Gordo do Tocantins! #Shorts",
+   "quando": "2026-12-27T06:09:59Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/o0B4W2XDJ10"
+  },
+  {
+   "titulo": "Campinas: o Mercadão de 1908 e a terra do figo #Shorts",
+   "quando": "2026-12-27T04:33:17Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/XMfc1WiDx40"
+  },
+  {
    "titulo": "Joinville: maior festival de dança do mundo! #Shorts",
    "quando": "2026-12-27T02:39:02Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/G80HA0s_S3A"
@@ -403,9 +419,9 @@
   {
    "titulo": "Alto Alegre: a terra do Tambaqui e da soja #Shorts",
    "quando": "2026-12-26T22:38:27Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/xrhqKdzpyxY"
   },
   {
@@ -427,7 +443,7 @@
   {
    "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #Shorts",
    "quando": "2026-12-26T16:29:34Z",
-   "views": 9,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/I2l3fU-tB3o"
@@ -435,7 +451,7 @@
   {
    "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #Shorts",
    "quando": "2026-12-26T16:26:14Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kwSWacA8YqU"
@@ -451,7 +467,7 @@
   {
    "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #Shorts",
    "quando": "2026-12-26T10:28:46Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4hdD1CNReMM"
@@ -467,7 +483,7 @@
   {
    "titulo": "Cuiabá: o centro da América do Sul fica aqui! #Shorts",
    "quando": "2026-12-26T04:48:06Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VysqRmFwbjQ"
@@ -475,7 +491,7 @@
   {
    "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
    "quando": "2026-12-26T03:40:22Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1EKLmrTLJSs"
@@ -603,7 +619,7 @@
   {
    "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #Shorts",
    "quando": "2026-12-23T17:40:23Z",
-   "views": 7,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zK4MdZsNy7g"
@@ -695,25 +711,23 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kbKUWl75wSs"
-  },
-  {
-   "titulo": "Cidade pequena, história gigante! #Shorts",
-   "quando": "2026-12-22T15:29:41Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/iQ7WoyZ3K9o"
-  },
-  {
-   "titulo": "Boa Vista (RR): a capital inteira acima do Equador #Shorts",
-   "quando": "2026-12-21T04:06:24Z",
-   "views": 13,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/y3602-b2ldo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Araguaína: a Capital do Boi Gordo do Tocantins! #brasilnomapa #tocantins #araguaina",
+   "quando": "2026-12-27T06:33:13+0000",
+   "views": 0,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1176776068682678/"
+  },
+  {
+   "titulo": "Campinas: o Mercadão de 1908 e a terra do figo #campinas #saopaulo #brasilnomapa",
+   "quando": "2026-12-27T04:57:08+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/2470800660291671/"
+  },
   {
    "titulo": "Joinville: maior festival de dança do mundo! #brasil #santacatarina #joinville",
    "quando": "2026-12-27T03:03:25+0000",
@@ -979,20 +993,6 @@
    "views": 0,
    "segundos": 133,
    "link": "https://www.facebook.com/reel/1485558973694816/"
-  },
-  {
-   "titulo": "Cidade pequena, história gigante! #brasilnomapa #brasil #amparodosaofrancisco",
-   "quando": "2026-12-22T15:55:41+0000",
-   "views": 0,
-   "segundos": 115,
-   "link": "https://www.facebook.com/reel/1110058318721866/"
-  },
-  {
-   "titulo": "Boa Vista (RR): a capital inteira acima do Equador #brasilnomapa #brasil #boavista",
-   "quando": "2026-12-21T04:26:47+0000",
-   "views": 1,
-   "segundos": 111,
-   "link": "https://www.facebook.com/reel/1966415411203530/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 164
+  "media_count": 166
  }
 }
