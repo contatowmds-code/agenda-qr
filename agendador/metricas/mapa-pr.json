@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-28T18:45:16+00:00",
+ "conferido": "2026-12-28T21:46:14+00:00",
  "reels": [
   {
    "id": "17912689770603129",
@@ -11,9 +11,9 @@
    "comentarios": 3,
    "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
-    "São Roque de santa Helena Paraná",
     "Faz quitandinha",
-    "Guaraniaçu"
+    "Guaraniaçu",
+    "São Roque de santa Helena Paraná"
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
@@ -147,7 +147,7 @@
    "legenda": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "link": "https://www.instagram.com/reel/DhZtbJTOi0M/",
    "tipo": "REELS",
-   "curtidas": 126,
+   "curtidas": 127,
    "comentarios": 16,
    "comentarios_top": [
     "Nasci em nova Santa Rosa em 1975..😂😂😂",
@@ -204,7 +204,7 @@
    "legenda": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "link": "https://www.instagram.com/reel/DhYmD7SlCYL/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 12,
    "comentarios": 0
   },
   {
@@ -240,7 +240,7 @@
    "legenda": "Palmeira PR: única colônia anarquista da América Latina #paranaensenomapa #parana #palmeira",
    "link": "https://www.instagram.com/reel/DhXZzq-HxfG/",
    "tipo": "REELS",
-   "curtidas": 49,
+   "curtidas": 50,
    "comentarios": 0
   },
   {
@@ -467,7 +467,7 @@
   {
    "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #Shorts",
    "quando": "2026-12-27T07:44:03Z",
-   "views": 657,
+   "views": 689,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/uUMeBMWWHM8"
@@ -475,7 +475,7 @@
   {
    "titulo": "São João: onde só a soja rende R$ 197 milhões #Shorts",
    "quando": "2026-12-27T05:36:05Z",
-   "views": 132,
+   "views": 144,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/td_hjkrQZWw"
@@ -483,7 +483,7 @@
   {
    "titulo": "Congonhinhas: já foi distrito e virou a sede do município! #Shorts",
    "quando": "2026-12-27T03:47:58Z",
-   "views": 35,
+   "views": 39,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9a-2ewYgV88"
@@ -491,7 +491,7 @@
   {
    "titulo": "Sabáudia: nome italiano e soja a perder de vista #Shorts",
    "quando": "2026-12-27T01:47:46Z",
-   "views": 91,
+   "views": 92,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/Xmxh_vHfPw4"
@@ -499,7 +499,7 @@
   {
    "titulo": "Ivaí PR: erva-mate, fumo e dois rios #Shorts",
    "quando": "2026-12-27T00:22:04Z",
-   "views": 97,
+   "views": 103,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/XeANju_9R7Y"
@@ -507,7 +507,7 @@
   {
    "titulo": "Iretama: a terra das colmeias com água quentinha #Shorts",
    "quando": "2026-12-26T22:02:03Z",
-   "views": 88,
+   "views": 92,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Mv0yZrQlPbE"
@@ -515,7 +515,7 @@
   {
    "titulo": "Jesuítas: 17ª Festa do Leitão na Grelha #Shorts",
    "quando": "2026-12-26T18:00:43Z",
-   "views": 87,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/8lK9qm7-jO8"
@@ -523,7 +523,7 @@
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #Shorts",
    "quando": "2026-12-26T15:58:00Z",
-   "views": 113,
+   "views": 120,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/xyHsiI3jQUk"
@@ -547,7 +547,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #Shorts",
    "quando": "2026-12-26T10:06:58Z",
-   "views": 94,
+   "views": 95,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Bl4Gtm6Rd4I"
@@ -611,7 +611,7 @@
   {
    "titulo": "Primeiro de Maio: ExpoMaio e Festa do Peão na represa #Shorts",
    "quando": "2026-12-25T18:03:37Z",
-   "views": 81,
+   "views": 82,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/DxByj7uEHEQ"
@@ -635,7 +635,7 @@
   {
    "titulo": "Palmeira PR: única colônia anarquista da América Latina #Shorts",
    "quando": "2026-12-25T08:57:20Z",
-   "views": 206,
+   "views": 208,
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/XDRvDRj80fc"
@@ -651,7 +651,7 @@
   {
    "titulo": "Doutor Ulysses: a maior gruta do Paraná fica numa cidade de 5 mil #Shorts",
    "quando": "2026-12-25T04:25:12Z",
-   "views": 125,
+   "views": 127,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/Z6en9qgSI9U"
@@ -683,7 +683,7 @@
   {
    "titulo": "Tomazina, a cidade da cachoeira de 150 metros #Shorts",
    "quando": "2026-12-24T18:59:35Z",
-   "views": 79,
+   "views": 82,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/wqyb2KVqpVo"
@@ -699,7 +699,7 @@
   {
    "titulo": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #Shorts",
    "quando": "2026-12-23T18:36:27Z",
-   "views": 975,
+   "views": 976,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/RGixCE2edqk"
@@ -715,7 +715,7 @@
   {
    "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
    "quando": "2026-12-23T14:18:03Z",
-   "views": 1426,
+   "views": 1429,
    "curtidas": 23,
    "comentarios": 7,
    "link": "https://youtu.be/DmFaQCDcIEQ"
@@ -731,7 +731,7 @@
   {
    "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #Shorts",
    "quando": "2026-12-23T10:44:32Z",
-   "views": 1229,
+   "views": 1232,
    "curtidas": 43,
    "comentarios": 8,
    "link": "https://youtu.be/MQpMrW8qITg"
@@ -755,8 +755,8 @@
   {
    "titulo": "Cornélio Procópio nasceu numa parada de trem #Shorts",
    "quando": "2026-12-23T00:58:15Z",
-   "views": 137,
-   "curtidas": 1,
+   "views": 140,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/E9f_NkZN_3o"
   },
@@ -831,14 +831,14 @@
   {
    "titulo": "Jesuítas: 17ª Festa do Leitão na Grelha #paranaensenomapa #parana #jesuitas",
    "quando": "2026-12-26T18:03:30+0000",
-   "views": 341,
+   "views": 342,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1938770820869367/"
   },
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #paranaensenomapa #parana #japura",
    "quando": "2026-12-26T16:01:13+0000",
-   "views": 302,
+   "views": 303,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1486536599663095/"
   },
@@ -859,21 +859,21 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 12279,
+   "views": 12446,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
   {
    "titulo": "Teixeira Soares: a cidade que nasceu da estação de trem #paranaensenomapa #parana #teixeirasoares",
    "quando": "2026-12-26T08:00:54+0000",
-   "views": 360,
+   "views": 371,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1678273527099889/"
   },
   {
    "titulo": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "quando": "2026-12-26T06:30:09+0000",
-   "views": 62,
+   "views": 63,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/29544222195247804/"
   },
@@ -908,14 +908,14 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 6543,
+   "views": 6651,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
   {
    "titulo": "Primeiro de Maio: ExpoMaio e Festa do Peão na represa #primeirodemaio #parana #paranaensenomapa",
    "quando": "2026-12-25T18:07:08+0000",
-   "views": 254,
+   "views": 255,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1864148281156867/"
   },
@@ -929,7 +929,7 @@
   {
    "titulo": "Iracema do Oeste: a cidade dos lábios de mel #paranaensenomapa #parana #iracemadooeste",
    "quando": "2026-12-25T12:57:32+0000",
-   "views": 309,
+   "views": 310,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1691181952412674/"
   },
@@ -985,7 +985,7 @@
   {
    "titulo": "Pinhal de São Bento: a 24ª menor do Paraná que vive de soja e leitão assado #paranaensenomapa #parana #pinhaldesaobento",
    "quando": "2026-12-23T20:44:12+0000",
-   "views": 41,
+   "views": 42,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1956097078692590/"
   },
@@ -1069,8 +1069,8 @@
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 149,
-  "fan_count": 149
+  "followers_count": 150,
+  "fan_count": 150
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
