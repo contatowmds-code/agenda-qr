@@ -331,11 +331,10 @@
   "feito": {
    "youtube": "u1Ac6kzk3Vw",
    "instagram": "18109049321164809",
-   "facebook": "1760492732155319"
+   "facebook": "1760492732155319",
+   "tiktok": "b:1:6b3220ac292e10551fc61b0b:6b08dfecd593469888bf3bb7:6b08e0918541f09ecbba2093:1798447276"
   },
-  "erros": {
-   "tiktok": "buffer: [{'message': \"Too many requests from this client. Please try again later. You can raise your Buffer API limit: https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade You've hit your plan limit, but your project doesn't have to stop"
-  },
+  "erros": {},
   "fb_direto_em": "2026-12-26T04:38:22+00:00"
  },
  {
