@@ -239,12 +239,12 @@
   "gh_asset": 871478167,
   "drive_apagado": true,
   "erros": {
-   "instagram": "processar: {'id': '18026059166766256', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}",
-   "tiktok": "TikTok recusou o post pelo Buffer (limite de posts por API); reenvio depois de 24 h"
+   "instagram": "processar: {'id': '18026059166766256', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}"
   },
   "feito": {
    "facebook": "1451126027185470",
-   "youtube": "mpvg_iZIWTU"
+   "youtube": "mpvg_iZIWTU",
+   "tiktok": "b:1:6b32029031208f43e1e20634:6b08dfecd593469888bf3bb7:6b08e0918541f09ecbba2093:1798439568"
   },
   "fb_direto_em": "2026-12-13T02:33:44+00:00",
   "tt_falhas": [
