@@ -117,3 +117,4 @@
 {"quando": "27/12 03:59", "sigla": "MT", "cidade": "Gaúcha do Norte", "licao": "Lavoura repetida vira terraco com frutas: use sitio com objeto do grão.", "motor": "lavoura repetida troca para terraco com limões mesmo falando milho"}
 {"quando": "27/12 04:40", "sigla": "PR", "cidade": "Nova Laranjeiras", "licao": "Sem marco turístico: prefeitura como palacio passa; predio já bloqueado por Nantes.", "motor": "passo automático sem acao aparece depois de colher (aviso)"}
 {"quando": "31/12 09:50", "sigla": "MT", "cidade": "Porto Estrela", "licao": "Cidade sem marco: orla com titulo do nome e festa local funcionam; faça o papel dos agentes quando o subagente não for usado.", "motor": ""}
+{"quando": "31/12 09:54", "sigla": "BR", "cidade": "Quebrangulo", "licao": "Cena 'serra' no gosto foi trocada pelo motor por sitio com gado; evite nome com 'Bois' na fala do cartão-postal.", "motor": "passo avisa 'sem acao' mesmo com acao no cenas.json; engine ignorou serra"}
