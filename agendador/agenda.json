@@ -344,7 +344,10 @@
   "drive_id": "1CS4fkJJ4JUhljiZ7oOMtvwUiBBIg0sPv",
   "tamanho": 171629531,
   "ia": true,
-  "sha256": "3a66e008fd1c8dbbde951b764e62ece28aa93fc90b0b7990b645722aa610a71d"
+  "sha256": "3a66e008fd1c8dbbde951b764e62ece28aa93fc90b0b7990b645722aa610a71d",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1100049.mp4",
+  "gh_asset": 979501869,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3531100 Mongaguá: 13 km de orla e a Plataforma de Pe",
