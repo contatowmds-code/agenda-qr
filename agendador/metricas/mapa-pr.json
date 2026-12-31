@@ -1,6 +1,30 @@
 {
- "conferido": "2026-12-31T21:25:38+00:00",
+ "conferido": "2026-12-31T23:57:49+00:00",
  "reels": [
+  {
+   "id": "17985266682145145",
+   "quando": "2026-12-31T23:45:14+0000",
+   "legenda": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
+   "link": "https://www.instagram.com/reel/Dhob4W3tXLx/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18140925028674755",
+   "quando": "2026-12-31T21:47:06+0000",
+   "legenda": "São Jerônimo da Serra: Penhasco Verde, 143 m de queda #paranaensenomapa #parana #saojeronimodaserra",
+   "link": "https://www.instagram.com/reel/DhoOXM5I1On/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Cruzmaltina"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18104719970434250",
    "quando": "2026-12-31T19:51:27+0000",
@@ -8,8 +32,7 @@
    "link": "https://www.instagram.com/reel/DhoBA9bMIzU/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18356411938282838",
@@ -26,7 +49,7 @@
    "legenda": "Roncador: a terra do perohê com 30 cachoeiras #paranaensenomapa #parana #roncador",
    "link": "https://www.instagram.com/reel/DhnsUjwnwDA/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 3,
    "comentarios_top": [
     "Cruzmaltina",
@@ -42,7 +65,7 @@
    "legenda": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "link": "https://www.instagram.com/reel/DhnX5d1tKvX/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -195,7 +218,7 @@
    "legenda": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "link": "https://www.instagram.com/reel/DhZtbJTOi0M/",
    "tipo": "REELS",
-   "curtidas": 151,
+   "curtidas": 153,
    "comentarios": 18,
    "comentarios_top": [
     "Muito desatualizado esse vídeo",
@@ -428,34 +451,25 @@
    "tipo": "REELS",
    "curtidas": 8,
    "comentarios": 0
-  },
-  {
-   "id": "17883168366634269",
-   "quando": "2026-12-23T08:37:09+0000",
-   "legenda": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #paranaensenomapa #parana #campinadosimao",
-   "link": "https://www.instagram.com/reel/DhSNo2iQUdg/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17900427393428496",
-   "quando": "2026-12-23T03:54:51+0000",
-   "legenda": "Moreira Sales: 41 milhões de ovos por ano! #paranaensenomapa #parana #moreirasales",
-   "link": "https://www.instagram.com/reel/DhRtPABn0V4/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Pinhão",
-    "Goioere",
-    "Astorga por favor"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Manfrinópolis: o rio que nasceu de um cantil #Shorts",
+   "quando": "2026-12-31T23:42:42Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vrNENdrPY2Y"
+  },
+  {
+   "titulo": "São Jerônimo da Serra: Penhasco Verde, 143 m de queda #Shorts",
+   "quando": "2026-12-31T21:44:35Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/vce8u4DLXbo"
+  },
   {
    "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #Shorts",
    "quando": "2026-12-31T19:47:49Z",
@@ -475,7 +489,7 @@
   {
    "titulo": "Roncador: a terra do perohê com 30 cachoeiras #Shorts",
    "quando": "2026-12-31T16:47:02Z",
-   "views": 12,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/O9PfmMf_VsU"
@@ -483,7 +497,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #Shorts",
    "quando": "2026-12-31T13:48:46Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/iRCXUBkFgbY"
@@ -491,7 +505,7 @@
   {
    "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #Shorts",
    "quando": "2026-12-27T07:44:03Z",
-   "views": 1007,
+   "views": 1008,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/uUMeBMWWHM8"
@@ -539,7 +553,7 @@
   {
    "titulo": "Jesuítas: 17ª Festa do Leitão na Grelha #Shorts",
    "quando": "2026-12-26T18:00:43Z",
-   "views": 92,
+   "views": 93,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/8lK9qm7-jO8"
@@ -547,7 +561,7 @@
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #Shorts",
    "quando": "2026-12-26T15:58:00Z",
-   "views": 123,
+   "views": 126,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/xyHsiI3jQUk"
@@ -555,7 +569,7 @@
   {
    "titulo": "Inácio Martins: o município mais alto do Paraná, a 1.198 m #Shorts",
    "quando": "2026-12-26T14:04:47Z",
-   "views": 134,
+   "views": 140,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/ZzArvqAmjSw"
@@ -595,7 +609,7 @@
   {
    "titulo": "Santa Isabel do Ivaí: o arrozal mais produtivo do Paraná #Shorts",
    "quando": "2026-12-26T03:59:57Z",
-   "views": 42,
+   "views": 43,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_B_bU9UBBoc"
@@ -603,7 +617,7 @@
   {
    "titulo": "Barracão: onde uma rua separa 2 países #Shorts",
    "quando": "2026-12-26T02:09:37Z",
-   "views": 197,
+   "views": 198,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/br622ltfiME"
@@ -731,7 +745,7 @@
   {
    "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #Shorts",
    "quando": "2026-12-23T16:55:31Z",
-   "views": 881,
+   "views": 883,
    "curtidas": 26,
    "comentarios": 7,
    "link": "https://youtu.be/cF466b-N0mM"
@@ -739,7 +753,7 @@
   {
    "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
    "quando": "2026-12-23T14:18:03Z",
-   "views": 1445,
+   "views": 1446,
    "curtidas": 23,
    "comentarios": 7,
    "link": "https://youtu.be/DmFaQCDcIEQ"
@@ -747,7 +761,7 @@
   {
    "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #Shorts",
    "quando": "2026-12-23T12:55:19Z",
-   "views": 173,
+   "views": 174,
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/BxVcvRmQeLE"
@@ -755,40 +769,38 @@
   {
    "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #Shorts",
    "quando": "2026-12-23T10:44:32Z",
-   "views": 1251,
+   "views": 1253,
    "curtidas": 43,
    "comentarios": 9,
    "link": "https://youtu.be/MQpMrW8qITg"
-  },
-  {
-   "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #Shorts",
-   "quando": "2026-12-23T08:34:47Z",
-   "views": 148,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/mE_ieV07WvE"
-  },
-  {
-   "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
-   "quando": "2026-12-23T03:51:34Z",
-   "views": 244,
-   "curtidas": 4,
-   "comentarios": 2,
-   "link": "https://youtu.be/LxqrdFxWC8c"
   }
  ],
  "facebook": [
   {
+   "titulo": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
+   "quando": "2026-12-31T23:45:21+0000",
+   "views": 0,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1898106434649771/"
+  },
+  {
+   "titulo": "São Jerônimo da Serra: Penhasco Verde, 143 m de queda #paranaensenomapa #parana #saojeronimodaserra",
+   "quando": "2026-12-31T21:47:13+0000",
+   "views": 1,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1170285539201653/"
+  },
+  {
    "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #paranaensenomapa #parana #alvoradadosul",
    "quando": "2026-12-31T19:51:34+0000",
-   "views": 14,
+   "views": 20,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/874744352400401/"
   },
   {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #paranaensenomapa #parana #guamiranga",
    "quando": "2026-12-31T17:58:53+0000",
-   "views": 76,
+   "views": 84,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1134083403013703/"
   },
@@ -802,7 +814,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "quando": "2026-12-31T13:51:10+0000",
-   "views": 9,
+   "views": 11,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1479742717165143/"
   },
@@ -879,7 +891,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13835,
+   "views": 13858,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -928,7 +940,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 7979,
+   "views": 8011,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -949,7 +961,7 @@
   {
    "titulo": "Iracema do Oeste: a cidade dos lábios de mel #paranaensenomapa #parana #iracemadooeste",
    "quando": "2026-12-25T12:57:32+0000",
-   "views": 317,
+   "views": 318,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1691181952412674/"
   },
@@ -1043,20 +1055,6 @@
    "views": 104,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1911990490216693/"
-  },
-  {
-   "titulo": "Campina do Simão: só 3 mil moradores e soja de 100 milhões #paranaensenomapa #parana #campinadosimao",
-   "quando": "2026-12-23T08:37:17+0000",
-   "views": 121,
-   "segundos": 104,
-   "link": "https://www.facebook.com/reel/1524250762910704/"
-  },
-  {
-   "titulo": "Moreira Sales: 41 milhões de ovos por ano! #paranaensenomapa #parana #moreirasales",
-   "quando": "2026-12-23T03:54:59+0000",
-   "views": 46,
-   "segundos": 132,
-   "link": "https://www.facebook.com/reel/2632506063930983/"
   }
  ],
  "pagina": {
@@ -1067,6 +1065,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 374,
-  "media_count": 199
+  "media_count": 201
  }
 }

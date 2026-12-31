@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-31T21:25:38+00:00",
+ "conferido": "2026-12-31T23:57:49+00:00",
  "reels": [
+  {
+   "id": "17985217254161112",
+   "quando": "2026-12-31T22:49:31+0000",
+   "legenda": "Ibiraçu: a parada que não fecha desde 1986 #brasil #capixaba #ibiracu",
+   "link": "https://www.instagram.com/reel/DhoVhdWx6ll/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18089673407749201",
    "quando": "2026-12-31T20:21:58+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhoEos3BG4m/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18102733469689098",
@@ -380,22 +389,21 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18121014407110705",
-   "quando": "2026-12-22T22:42:25+0000",
-   "legenda": "Pracuúba (AP): cidade imensa com menos de 4 mil moradores #brasilnomapa #brasil #pracuuba",
-   "link": "https://www.instagram.com/reel/DhRJjM4Ry1j/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Ibiraçu: a parada que não fecha desde 1986 #Shorts",
+   "quando": "2026-12-31T22:47:56Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2KyjvLtBU94"
+  },
+  {
    "titulo": "Cotegipe: a capital do alho do oeste baiano #Shorts",
    "quando": "2026-12-31T20:19:31Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/0s9GId4PtSo"
@@ -411,7 +419,7 @@
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #Shorts",
    "quando": "2026-12-31T15:25:37Z",
-   "views": 0,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NtvFZvRvNVI"
@@ -427,7 +435,7 @@
   {
    "titulo": "Araguaína: a Capital do Boi Gordo do Tocantins! #Shorts",
    "quando": "2026-12-27T06:09:59Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/o0B4W2XDJ10"
@@ -483,7 +491,7 @@
   {
    "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #Shorts",
    "quando": "2026-12-26T16:26:14Z",
-   "views": 28,
+   "views": 34,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kwSWacA8YqU"
@@ -523,7 +531,7 @@
   {
    "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
    "quando": "2026-12-26T03:40:22Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1EKLmrTLJSs"
@@ -539,7 +547,7 @@
   {
    "titulo": "Imperatriz: a praia do Cacau tem mesa dentro do rio! #Shorts",
    "quando": "2026-12-25T22:44:47Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qyV83VHiMk8"
@@ -547,7 +555,7 @@
   {
    "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #Shorts",
    "quando": "2026-12-25T20:38:31Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/dLHnm_rKU6Y"
@@ -555,7 +563,7 @@
   {
    "titulo": "Água Doce do Norte: café ralo virou nome da cidade #Shorts",
    "quando": "2026-12-25T18:38:28Z",
-   "views": 14,
+   "views": 15,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/72cpiIzQR8s"
@@ -587,7 +595,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/VuWSdVOSvnU"
@@ -603,7 +611,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
    "quando": "2026-12-25T05:00:01Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gdxtpeWh_Qo"
@@ -635,7 +643,7 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #Shorts",
    "quando": "2026-12-24T16:07:44Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jQv8-0mPe6A"
@@ -703,21 +711,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7xdSsxGpZeU"
-  },
-  {
-   "titulo": "Pracuúba (AP): cidade imensa com menos de 4 mil moradores #Shorts",
-   "quando": "2026-12-22T22:40:57Z",
-   "views": 14,
-   "curtidas": 3,
-   "comentarios": 2,
-   "link": "https://youtu.be/fQIqKkTOxhA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Ibiraçu: a parada que não fecha desde 1986 #brasil #capixaba #ibiracu",
+   "quando": "2026-12-31T23:12:45+0000",
+   "views": 1,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/2637413220003510/"
+  },
+  {
    "titulo": "Cotegipe: a capital do alho do oeste baiano #brasilnomapa #bahia #cotegipe",
    "quando": "2026-12-31T20:43:58+0000",
-   "views": 1,
+   "views": 157,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1176502051942417/"
   },
@@ -731,7 +738,7 @@
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
    "quando": "2026-12-31T15:50:03+0000",
-   "views": 22,
+   "views": 25,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1547190330615672/"
   },
@@ -986,13 +993,6 @@
    "views": 0,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1484837489735199/"
-  },
-  {
-   "titulo": "Pracuúba (AP): cidade imensa com menos de 4 mil moradores #brasilnomapa #brasil #pracuuba",
-   "quando": "2026-12-22T23:05:16+0000",
-   "views": 211,
-   "segundos": 109,
-   "link": "https://www.facebook.com/reel/1869136537543197/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 170
+  "media_count": 171
  }
 }

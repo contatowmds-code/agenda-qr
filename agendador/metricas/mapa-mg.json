@@ -1,15 +1,33 @@
 {
- "conferido": "2026-12-31T21:25:38+00:00",
+ "conferido": "2026-12-31T23:57:49+00:00",
  "reels": [
+  {
+   "id": "18123998741091833",
+   "quando": "2026-12-31T23:52:54+0000",
+   "legenda": "São João do Paraíso: 2ª maior banana do MA #mineironomapa #maranhao #saojoaodoparaiso",
+   "link": "https://www.instagram.com/reel/DhocxzYy9ki/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18135083219474787",
+   "quando": "2026-12-31T21:58:13+0000",
+   "legenda": "Claro dos Poções: 38% da lavoura é banana! #mineironomapa #minasgerais #clarodospocoes",
+   "link": "https://www.instagram.com/reel/DhoPsLnhh9h/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18123535526594435",
    "quando": "2026-12-31T19:56:50+0000",
    "legenda": "Catuji: Carnatuji e a Cachoeira da Fumaça #mineironomapa #minasgerais #catuji",
    "link": "https://www.instagram.com/reel/DhoBt0MsX9u/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18118344338262136",
@@ -446,39 +464,37 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18122491097111592",
-   "quando": "2026-12-23T02:46:16+0000",
-   "legenda": "Paraopeba MG: quase meio milhão de galinhas! #mineironomapa #minasgerais #paraopeba",
-   "link": "https://www.instagram.com/reel/DhRldX9OzAE/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
-  },
-  {
-   "id": "18115811741461562",
-   "quando": "2026-12-23T01:20:23+0000",
-   "legenda": "Doresópolis: a sexta menor cidade de Minas #mineironomapa #minasgerais #doresopolis",
-   "link": "https://www.instagram.com/reel/DhRbotYsyD0/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São João do Paraíso: 2ª maior banana do MA #Shorts",
+   "quando": "2026-12-31T23:50:20Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/bmjb7M8UwZs"
+  },
+  {
+   "titulo": "Claro dos Poções: 38% da lavoura é banana! #Shorts",
+   "quando": "2026-12-31T21:56:11Z",
+   "views": 36,
+   "curtidas": 3,
+   "comentarios": 0,
+   "link": "https://youtu.be/nUexNcXEU_k"
+  },
+  {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #Shorts",
    "quando": "2026-12-31T19:54:14Z",
-   "views": 1,
-   "curtidas": 0,
+   "views": 53,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/cov10x2lE-A"
   },
   {
    "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #Shorts",
    "quando": "2026-12-31T18:26:37Z",
-   "views": 30,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3WH0nXzrvpI"
@@ -486,7 +502,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #Shorts",
    "quando": "2026-12-31T15:59:42Z",
-   "views": 27,
+   "views": 35,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q4e0AalE-es"
@@ -494,7 +510,7 @@
   {
    "titulo": "Moema: a cidade que nasceu de um tombo de rapadura #Shorts",
    "quando": "2026-12-31T13:55:24Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IvGzNeFAGRI"
@@ -502,7 +518,7 @@
   {
    "titulo": "Nova Serrana: a capital nacional do calçado esportivo! #Shorts",
    "quando": "2026-12-27T06:00:02Z",
-   "views": 919,
+   "views": 920,
    "curtidas": 20,
    "comentarios": 7,
    "link": "https://youtu.be/QbqNduoZirg"
@@ -518,7 +534,7 @@
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 255,
+   "views": 257,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
@@ -526,7 +542,7 @@
   {
    "titulo": "Varginha: líder em exportação de café do Brasil! #Shorts",
    "quando": "2026-12-27T00:08:05Z",
-   "views": 199,
+   "views": 201,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/_8BAe4WugsY"
@@ -574,7 +590,7 @@
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #Shorts",
    "quando": "2026-12-26T09:51:43Z",
-   "views": 243,
+   "views": 246,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/VVL8QBN_-C8"
@@ -606,7 +622,7 @@
   {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #Shorts",
    "quando": "2026-12-26T02:05:02Z",
-   "views": 119,
+   "views": 121,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/2Vhm9kd3RAs"
@@ -638,7 +654,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 139,
+   "views": 142,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -718,7 +734,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 476,
+   "views": 477,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -742,7 +758,7 @@
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 151,
+   "views": 154,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
@@ -770,29 +786,27 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/0rWmvK43sJ0"
-  },
-  {
-   "titulo": "Paraopeba MG: quase meio milhão de galinhas! #Shorts",
-   "quando": "2026-12-23T02:42:47Z",
-   "views": 154,
-   "curtidas": 2,
-   "comentarios": 1,
-   "link": "https://youtu.be/uuu7vumXzqU"
-  },
-  {
-   "titulo": "Doresópolis: a sexta menor cidade de Minas #Shorts",
-   "quando": "2026-12-23T01:17:42Z",
-   "views": 202,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/Ui4o1m6h3-Q"
   }
  ],
  "facebook": [
   {
+   "titulo": "São João do Paraíso: 2ª maior banana do MA #mineironomapa #maranhao #saojoaodoparaiso",
+   "quando": "2026-12-31T23:53:00+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1909451507061700/"
+  },
+  {
+   "titulo": "Claro dos Poções: 38% da lavoura é banana! #mineironomapa #minasgerais #clarodospocoes",
+   "quando": "2026-12-31T21:58:22+0000",
+   "views": 6,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/3824623147712576/"
+  },
+  {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #mineironomapa #minasgerais #catuji",
    "quando": "2026-12-31T19:56:57+0000",
-   "views": 0,
+   "views": 15,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1751836503142303/"
   },
@@ -806,7 +820,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #mineironomapa #minasgerais #carbonita",
    "quando": "2026-12-31T16:03:17+0000",
-   "views": 178,
+   "views": 206,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/2180328385917006/"
   },
@@ -883,7 +897,7 @@
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #mineironomapa #minasgerais #pousoalegre",
    "quando": "2026-12-26T09:54:05+0000",
-   "views": 201,
+   "views": 202,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1163362812966461/"
   },
@@ -1054,20 +1068,6 @@
    "views": 1,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1658216418857605/"
-  },
-  {
-   "titulo": "Paraopeba MG: quase meio milhão de galinhas! #mineironomapa #minasgerais #paraopeba",
-   "quando": "2026-12-23T02:46:22+0000",
-   "views": 3,
-   "segundos": 127,
-   "link": "https://www.facebook.com/reel/2264040904175602/"
-  },
-  {
-   "titulo": "Doresópolis: a sexta menor cidade de Minas #mineironomapa #minasgerais #doresopolis",
-   "quando": "2026-12-23T01:20:29+0000",
-   "views": 8,
-   "segundos": 124,
-   "link": "https://www.facebook.com/reel/1486121483020343/"
   }
  ],
  "pagina": {
@@ -1078,6 +1078,6 @@
  "instagram_conta": {
   "username": "mineironomapa",
   "followers_count": 3577,
-  "media_count": 199
+  "media_count": 201
  }
 }

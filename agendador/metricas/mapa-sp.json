@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-31T21:25:38+00:00",
+ "conferido": "2026-12-31T23:57:49+00:00",
  "reels": [
+  {
+   "id": "18009997839041948",
+   "quando": "2026-12-31T22:06:55+0000",
+   "legenda": "Sumaré: a Cidade Orquídea com R$ 152 milhões em tomate #paulistanomapa #sp #sumare",
+   "link": "https://www.instagram.com/reel/DhoQnD3ghcF/",
+   "tipo": "REELS",
+   "curtidas": 8,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18124667872950265",
    "quando": "2026-12-31T20:13:58+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhoDrfwuPGu/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18107740463389658",
@@ -40,7 +49,7 @@
    "legenda": "Bragança Paulista: Capital Nacional da Linguiça #paulistanomapa #saopaulo #bragancapaulista",
    "link": "https://www.instagram.com/reel/DhnZa6pRQJJ/",
    "tipo": "REELS",
-   "curtidas": 9,
+   "curtidas": 10,
    "comentarios": 0
   },
   {
@@ -87,11 +96,12 @@
    "link": "https://www.instagram.com/reel/Dhbz5Lhhhhl/",
    "tipo": "REELS",
    "curtidas": 28,
-   "comentarios": 1,
+   "comentarios": 2,
    "comentarios_top": [
-    "Urupes"
+    "Urupes",
+    "Paulicéia"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -116,7 +126,7 @@
    "legenda": "Guaraci: 1.600 ranchos na beira do rio Grande! #paulistanomapa #saopaulo #guaraci",
    "link": "https://www.instagram.com/reel/DhbO9qIBOof/",
    "tipo": "REELS",
-   "curtidas": 333,
+   "curtidas": 335,
    "comentarios": 23,
    "comentarios_top": [
     "1600 ranchos , perto da festa do peão , perto do Thermas de Olímpia... Localização privilegiada no interior?",
@@ -516,30 +526,29 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18087183224427794",
-   "quando": "2026-12-23T03:22:40+0000",
-   "legenda": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #paulistanomapa #saopaulo #piracicaba",
-   "link": "https://www.instagram.com/reel/DhRppJUNZSX/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Sumaré: a Cidade Orquídea com R$ 152 milhões em tomate #Shorts",
+   "quando": "2026-12-31T22:04:55Z",
+   "views": 21,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/uglZZTAeNxg"
+  },
+  {
    "titulo": "Votuporanga: a terra da folia do Carnavotu e da tirolesa de 180 m #Shorts",
    "quando": "2026-12-31T20:10:57Z",
-   "views": 1,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 15,
+   "curtidas": 1,
+   "comentarios": 1,
    "link": "https://youtu.be/kQDi5SFlskk"
   },
   {
    "titulo": "Mongaguá: 13 km de orla e a Plataforma de Pesca de 400 m #Shorts",
    "quando": "2026-12-31T18:17:29Z",
-   "views": 41,
+   "views": 61,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Svsye6eNc_8"
@@ -547,7 +556,7 @@
   {
    "titulo": "Itapeva: o tomate rende R$ 656 milhões e o cânion tem 20 km #Shorts",
    "quando": "2026-12-31T16:17:50Z",
-   "views": 88,
+   "views": 122,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/yEgSrwCBI9k"
@@ -555,7 +564,7 @@
   {
    "titulo": "Bragança Paulista: Capital Nacional da Linguiça #Shorts",
    "quando": "2026-12-31T14:01:37Z",
-   "views": 28,
+   "views": 49,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/qjm2GxPkzZo"
@@ -563,7 +572,7 @@
   {
    "titulo": "Nantes: a cidade que nasceu de uma serraria #Shorts",
    "quando": "2026-12-27T05:56:28Z",
-   "views": 140,
+   "views": 143,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/cDioflBYNrM"
@@ -571,7 +580,7 @@
   {
    "titulo": "Paulistânia: onde 85% da roça é laranja #Shorts",
    "quando": "2026-12-27T04:02:54Z",
-   "views": 97,
+   "views": 102,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/vg6YslM6blk"
@@ -579,7 +588,7 @@
   {
    "titulo": "São João do Pau d'Alho: a caçula da Alta Paulista #Shorts",
    "quando": "2026-12-27T02:01:45Z",
-   "views": 127,
+   "views": 129,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/2YCV5gxPym4"
@@ -587,7 +596,7 @@
   {
    "titulo": "Pedra Bela: 70 vias de escalada e a Mega Tirolesa de 2 km #Shorts",
    "quando": "2026-12-26T22:22:33Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pW9HxYKKKVA"
@@ -595,7 +604,7 @@
   {
    "titulo": "Guaraci: 1.600 ranchos na beira do rio Grande! #Shorts",
    "quando": "2026-12-26T20:40:24Z",
-   "views": 30,
+   "views": 33,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/PEKDAAz88UE"
@@ -603,15 +612,15 @@
   {
    "titulo": "Eldorado: terra da banana e da Caverna do Diabo! #Shorts",
    "quando": "2026-12-26T19:05:12Z",
-   "views": 79,
-   "curtidas": 5,
+   "views": 83,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/K_Uo_eKvKZk"
   },
   {
    "titulo": "Ribeirão Branco: a capital paulista do tomate #Shorts",
    "quando": "2026-12-26T17:52:47Z",
-   "views": 131,
+   "views": 134,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/g0zHm7PyJZ4"
@@ -619,7 +628,7 @@
   {
    "titulo": "Buritama: Prainha de rio com 83 quiosques! #Shorts",
    "quando": "2026-12-26T16:57:43Z",
-   "views": 115,
+   "views": 119,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/5cya7JPMT7U"
@@ -627,7 +636,7 @@
   {
    "titulo": "Jundiaí: a Terra da Uva e a Festa de 314 mil visitantes #Shorts",
    "quando": "2026-12-26T12:04:30Z",
-   "views": 324,
+   "views": 326,
    "curtidas": 15,
    "comentarios": 2,
    "link": "https://youtu.be/Cv3dOoxDIOE"
@@ -635,7 +644,7 @@
   {
    "titulo": "Limeira: Capital Nacional da Joia Folheada! #Shorts",
    "quando": "2026-12-26T11:42:59Z",
-   "views": 110,
+   "views": 112,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vtP8Xa9CR0Q"
@@ -643,7 +652,7 @@
   {
    "titulo": "Assis: Festa do Milho e o Horto com 5 mil hectares #Shorts",
    "quando": "2026-12-26T07:50:50Z",
-   "views": 50,
+   "views": 52,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/gDE6rlFGDyY"
@@ -651,7 +660,7 @@
   {
    "titulo": "Santo André: berço do primeiro polo petroquímico do Brasil #Shorts",
    "quando": "2026-12-26T07:42:52Z",
-   "views": 100,
+   "views": 102,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/0I37egL8SAM"
@@ -659,7 +668,7 @@
   {
    "titulo": "Bauru: a terra do sanduíche com receita protegida por lei #Shorts",
    "quando": "2026-12-26T04:14:22Z",
-   "views": 73,
+   "views": 75,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/u1Ac6kzk3Vw"
@@ -667,7 +676,7 @@
   {
    "titulo": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #Shorts",
    "quando": "2026-12-26T02:16:56Z",
-   "views": 53,
+   "views": 55,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/eA69WyA6tEM"
@@ -675,7 +684,7 @@
   {
    "titulo": "Igaratá: a cidade que nasceu duas vezes, debaixo da represa #Shorts",
    "quando": "2026-12-26T00:08:18Z",
-   "views": 226,
+   "views": 230,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_uSh9tiC9rc"
@@ -683,7 +692,7 @@
   {
    "titulo": "Peruíbe: a Lama Negra de 120 mil anos #Shorts",
    "quando": "2026-12-25T22:07:42Z",
-   "views": 170,
+   "views": 173,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/w-d88wRMvBs"
@@ -691,7 +700,7 @@
   {
    "titulo": "Nova Guataporanga: onde 83% da lavoura é cana #Shorts",
    "quando": "2026-12-25T20:11:08Z",
-   "views": 60,
+   "views": 62,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/kzkrzJOn3J4"
@@ -699,7 +708,7 @@
   {
    "titulo": "Guareí: a Prainha do rio do lobo guará e a tangerina #Shorts",
    "quando": "2026-12-25T16:36:34Z",
-   "views": 92,
+   "views": 94,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/nK8kdUbJ0K4"
@@ -707,7 +716,7 @@
   {
    "titulo": "Garça: o lago que vira Japão e o café premiado #Shorts",
    "quando": "2026-12-25T15:24:19Z",
-   "views": 62,
+   "views": 64,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vEpNziFNzGk"
@@ -715,15 +724,15 @@
   {
    "titulo": "Lourdes, terra da quenga com só 1957 moradores #Shorts",
    "quando": "2026-12-25T10:39:52Z",
-   "views": 235,
+   "views": 236,
    "curtidas": 4,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/lI3Sp79GkdQ"
   },
   {
    "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #Shorts",
    "quando": "2026-12-25T08:32:39Z",
-   "views": 116,
+   "views": 118,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_9N9eV6ymtI"
@@ -731,7 +740,7 @@
   {
    "titulo": "Sorocaba: a Manchester Paulista que já vendeu mulas #Shorts",
    "quando": "2026-12-25T07:03:19Z",
-   "views": 141,
+   "views": 143,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/GiBiL3W687I"
@@ -739,7 +748,7 @@
   {
    "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #Shorts",
    "quando": "2026-12-25T04:48:54Z",
-   "views": 120,
+   "views": 121,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Wb1WAbj0X5I"
@@ -747,7 +756,7 @@
   {
    "titulo": "O teatro de 1890 de São Simão #Shorts",
    "quando": "2026-12-25T02:34:37Z",
-   "views": 90,
+   "views": 91,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PWqzNnNOauw"
@@ -755,7 +764,7 @@
   {
    "titulo": "Capital do Automóvel nasceu aqui! #Shorts",
    "quando": "2026-12-25T00:00:14Z",
-   "views": 245,
+   "views": 246,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/yzpkNazU3z4"
@@ -779,7 +788,7 @@
   {
    "titulo": "Catanduva: sem mar, sem capital e 7 bi de PIB #Shorts",
    "quando": "2026-12-24T16:24:37Z",
-   "views": 193,
+   "views": 194,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/3eegBF2FPCs"
@@ -811,7 +820,7 @@
   {
    "titulo": "Itaberá: a cidade da pedra brilhante #Shorts",
    "quando": "2026-12-23T17:06:16Z",
-   "views": 98,
+   "views": 100,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/0_dGBmdO95Q"
@@ -819,7 +828,7 @@
   {
    "titulo": "Tupã, SP: a terra do ovo com parque de águas quentes #Shorts",
    "quando": "2026-12-23T13:38:33Z",
-   "views": 114,
+   "views": 118,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/MXwV9JBaO5c"
@@ -827,7 +836,7 @@
   {
    "titulo": "Turiúba: a Cidade Facho de Luz de SP #Shorts",
    "quando": "2026-12-23T10:32:41Z",
-   "views": 72,
+   "views": 73,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/7ANjeqXcAmA"
@@ -839,35 +848,34 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/SelRBIWQ9g8"
-  },
-  {
-   "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #Shorts",
-   "quando": "2026-12-23T03:20:32Z",
-   "views": 131,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/CdliPEuVeR8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Sumaré: a Cidade Orquídea com R$ 152 milhões em tomate #paulistanomapa #sp #sumare",
+   "quando": "2026-12-31T22:29:00+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1546790647366757/"
+  },
+  {
    "titulo": "Votuporanga: a terra da folia do Carnavotu e da tirolesa de 180 m #paulistanomapa #saopaulo #votuporanga",
    "quando": "2026-12-31T20:36:01+0000",
-   "views": 222,
+   "views": 229,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/3838243552992831/"
   },
   {
    "titulo": "Mongaguá: 13 km de orla e a Plataforma de Pesca de 400 m #paulistanomapa #sp #mongagua",
    "quando": "2026-12-31T18:47:41+0000",
-   "views": 262,
+   "views": 266,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1199013072504600/"
   },
   {
    "titulo": "Itapeva: o tomate rende R$ 656 milhões e o cânion tem 20 km #paulistanomapa #sp #itapeva",
    "quando": "2026-12-31T16:38:26+0000",
-   "views": 204,
+   "views": 206,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1456469129609246/"
   },
@@ -923,14 +931,14 @@
   {
    "titulo": "Ribeirão Branco: a capital paulista do tomate #paulistanomapa #saopaulo #ribeiraobranco",
    "quando": "2026-12-26T18:08:10+0000",
-   "views": 177,
+   "views": 181,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/2320789465147081/"
   },
   {
    "titulo": "Buritama: Prainha de rio com 83 quiosques! #paulistanomapa #saopaulo #buritama",
    "quando": "2026-12-26T14:51:17+0000",
-   "views": 10194,
+   "views": 10203,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1856711058900453/"
   },
@@ -1122,13 +1130,6 @@
    "views": 217,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1667780648709201/"
-  },
-  {
-   "titulo": "Piracicaba: a cidade onde o peixe para e tem engenho de 1881 #paulistanomapa #saopaulo #piracicaba",
-   "quando": "2026-12-23T03:44:24+0000",
-   "views": 9,
-   "segundos": 140,
-   "link": "https://www.facebook.com/reel/1118755004542402/"
   }
  ],
  "pagina": {
@@ -1138,7 +1139,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 791,
-  "media_count": 198
+  "followers_count": 794,
+  "media_count": 199
  }
 }
