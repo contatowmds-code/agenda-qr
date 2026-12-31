@@ -149,3 +149,4 @@
 {"quando": "31/12 19:38", "sigla": "NO", "cidade": "Rolim de Moura", "licao": "Passo cavar sem ambiente sorteia paredão de rocha; escreva ambiente. Objeto de lavoura não vai para cena de rua.", "motor": "sacas automáticas em escala grande; capim atravessa sacas"}
 {"quando": "31/12 19:42", "sigla": "BR", "cidade": "Ibiraçu", "licao": "Fala de sacaria pede passo carregar (sacas nos ombros), nunca esteira de caixas.", "motor": ""}
 {"quando": "31/12 20:01", "sigla": "MT", "cidade": "São José do Brejo do Cruz", "licao": "Nome de cidade com 'Cruz' passa no fiscal só como 'São ...'; vizinha com Cruz precisa ser citada sem o nome inteiro; fala sem lugar citado só aceita centro/rua.", "motor": "cenas: aviso 'passo sem acao' apareceu mesmo com acao colher."}
+{"quando": "31/12 20:17", "sigla": "SC", "cidade": "Feliz Deserto", "licao": "Cidade pequena: citar na fala só lugares jogáveis (praia, lavoura, sitio, praca) para o validador aceitar as cenas.", "motor": ""}
