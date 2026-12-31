@@ -121,3 +121,4 @@
 {"quando": "31/12 10:26", "sigla": "RS", "cidade": "Garibaldi", "licao": "Cidade sem molde de adega: predio como cartão-postal fica genérico; prefira partes com telhado e tijolo.", "motor": "cartao palacio bloqueado por vídeo recente; falta molde de vinícola"}
 {"quando": "31/12 10:45", "sigla": "PR", "cidade": "Santa Cruz de Monte Castelo", "licao": "Nome com 'Santa' no titulo bloqueia por religião: usar outro texto no titulo; cena 'parque' exige palavra parque/lago na fala.", "motor": ""}
 {"quando": "31/12 10:51", "sigla": "SP", "cidade": "Bragança Paulista", "licao": "Cidade com lago urbano: parque e orla aparecem muito; alternar com outro lugar citado na fala.", "motor": ""}
+{"quando": "31/12 11:01", "sigla": "NO", "cidade": "Araguatins", "licao": "Fiz os cinco papéis sozinho (sem subagente). Cidade sem marco: praia, orla e subaquatico funcionam; evitar sitio sem objeto na fala.", "motor": ""}
