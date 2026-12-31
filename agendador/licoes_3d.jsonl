@@ -142,3 +142,4 @@
 {"quando": "31/12 17:00", "sigla": "NO", "cidade": "Humaitá", "licao": "mata/floresta na fala só aceita lugar rural pelo validador (hectares)", "motor": "sem lugar de floresta nativa para Flona"}
 {"quando": "31/12 17:04", "sigla": "SP", "cidade": "Votuporanga", "licao": "Evite objeto de porta/armário em close na marcenaria; não repita escola/praça entre blocos.", "motor": ""}
 {"quando": "31/12 17:17", "sigla": "BR", "cidade": "Cotegipe", "licao": "Cidade sem marco: orla e centro funcionam; evitar citar boi se o pasto mostra ovelhas.", "motor": "pasto mostra ovelhas quando a fala diz boi"}
+{"quando": "31/12 18:04", "sigla": "MT", "cidade": "Salto do Céu", "licao": "Palavra caminhão na fala do trabalho faz o motor trocar o passo para montadora; use sacaria/armazém.", "motor": "cenas troca passo por linha ao ver 'caminhões' mesmo em fala de lavoura"}
