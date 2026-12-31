@@ -1,15 +1,38 @@
 {
- "conferido": "2026-12-31T15:54:50+00:00",
+ "conferido": "2026-12-31T18:25:15+00:00",
  "reels": [
+  {
+   "id": "18107740463389658",
+   "quando": "2026-12-31T18:20:01+0000",
+   "legenda": "Mongaguá: 13 km de orla e a Plataforma de Pesca de 400 m #paulistanomapa #sp #mongagua",
+   "link": "https://www.instagram.com/reel/Dhn2lWRgSHu/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18118053341623263",
+   "quando": "2026-12-31T16:20:02+0000",
+   "legenda": "Itapeva: o tomate rende R$ 656 milhões e o cânion tem 20 km #paulistanomapa #sp #itapeva",
+   "link": "https://www.instagram.com/reel/Dhno3p5ziOI/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Jundiaí SP"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17898591108457205",
    "quando": "2026-12-31T14:04:52+0000",
    "legenda": "Bragança Paulista: Capital Nacional da Linguiça #paulistanomapa #saopaulo #bragancapaulista",
    "link": "https://www.instagram.com/reel/DhnZa6pRQJJ/",
    "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 6,
+   "comentarios": 0
   },
   {
    "id": "18135600061695943",
@@ -84,7 +107,7 @@
    "legenda": "Guaraci: 1.600 ranchos na beira do rio Grande! #paulistanomapa #saopaulo #guaraci",
    "link": "https://www.instagram.com/reel/DhbO9qIBOof/",
    "tipo": "REELS",
-   "curtidas": 325,
+   "curtidas": 328,
    "comentarios": 23,
    "comentarios_top": [
     "1600 ranchos , perto da festa do peão , perto do Thermas de Olímpia... Localização privilegiada no interior?",
@@ -187,7 +210,7 @@
    "legenda": "Assis: Festa do Milho e o Horto com 5 mil hectares #paulistanomapa #sp #assis",
    "link": "https://www.instagram.com/reel/DhZ24AHhcH1/",
    "tipo": "REELS",
-   "curtidas": 418,
+   "curtidas": 419,
    "comentarios": 29,
    "comentarios_top": [
     "Ohhh que show abraço daqui da minha querida Assis-SP \"Cidade Fraternal \"👏👏👏",
@@ -399,7 +422,7 @@
    "legenda": "Catanduva: sem mar, sem capital e 7 bi de PIB #paulistanomapa #saopaulo #catanduva",
    "link": "https://www.instagram.com/reel/DhVoSYqzHcq/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 1
   },
   {
@@ -502,38 +525,30 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 1
-  },
-  {
-   "id": "17982093891176711",
-   "quando": "2026-12-22T23:02:19+0000",
-   "legenda": "Em Patrocínio Paulista, som alto dá multa! #paulistanomapa #saopaulo #patrociniopaulista",
-   "link": "https://www.instagram.com/reel/DhRL4DLIRme/",
-   "tipo": "REELS",
-   "curtidas": 37,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Itatiba-SP conhecida pelo setor moveleiro",
-    "Mapa"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18088237382339451",
-   "quando": "2026-12-22T21:23:52+0000",
-   "legenda": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
-   "link": "https://www.instagram.com/reel/DhRAmjKhRj5/",
-   "tipo": "REELS",
-   "curtidas": 67,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Mongaguá: 13 km de orla e a Plataforma de Pesca de 400 m #Shorts",
+   "quando": "2026-12-31T18:17:29Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Svsye6eNc_8"
+  },
+  {
+   "titulo": "Itapeva: o tomate rende R$ 656 milhões e o cânion tem 20 km #Shorts",
+   "quando": "2026-12-31T16:17:50Z",
+   "views": 22,
+   "curtidas": 3,
+   "comentarios": 0,
+   "link": "https://youtu.be/yEgSrwCBI9k"
+  },
+  {
    "titulo": "Bragança Paulista: Capital Nacional da Linguiça #Shorts",
    "quando": "2026-12-31T14:01:37Z",
-   "views": 8,
-   "curtidas": 0,
+   "views": 21,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/qjm2GxPkzZo"
   },
@@ -549,7 +564,7 @@
    "titulo": "Paulistânia: onde 85% da roça é laranja #Shorts",
    "quando": "2026-12-27T04:02:54Z",
    "views": 94,
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/vg6YslM6blk"
   },
@@ -565,7 +580,7 @@
    "titulo": "Pedra Bela: 70 vias de escalada e a Mega Tirolesa de 2 km #Shorts",
    "quando": "2026-12-26T22:22:33Z",
    "views": 42,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/pW9HxYKKKVA"
   },
@@ -573,7 +588,7 @@
    "titulo": "Guaraci: 1.600 ranchos na beira do rio Grande! #Shorts",
    "quando": "2026-12-26T20:40:24Z",
    "views": 27,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/PEKDAAz88UE"
   },
@@ -613,7 +628,7 @@
    "titulo": "Limeira: Capital Nacional da Joia Folheada! #Shorts",
    "quando": "2026-12-26T11:42:59Z",
    "views": 109,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vtP8Xa9CR0Q"
   },
@@ -621,7 +636,7 @@
    "titulo": "Assis: Festa do Milho e o Horto com 5 mil hectares #Shorts",
    "quando": "2026-12-26T07:50:50Z",
    "views": 49,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/gDE6rlFGDyY"
   },
@@ -629,7 +644,7 @@
    "titulo": "Santo André: berço do primeiro polo petroquímico do Brasil #Shorts",
    "quando": "2026-12-26T07:42:52Z",
    "views": 99,
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/0I37egL8SAM"
   },
@@ -645,7 +660,7 @@
    "titulo": "Dracena: 79% da lavoura é cana e o Marco Zero resiste desde 1939 #Shorts",
    "quando": "2026-12-26T02:16:56Z",
    "views": 52,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/eA69WyA6tEM"
   },
@@ -685,7 +700,7 @@
    "titulo": "Garça: o lago que vira Japão e o café premiado #Shorts",
    "quando": "2026-12-25T15:24:19Z",
    "views": 61,
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vEpNziFNzGk"
   },
@@ -693,7 +708,7 @@
    "titulo": "Lourdes, terra da quenga com só 1957 moradores #Shorts",
    "quando": "2026-12-25T10:39:52Z",
    "views": 235,
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/lI3Sp79GkdQ"
   },
@@ -717,7 +732,7 @@
    "titulo": "Mombuca SP: a cidade onde 98% da lavoura é cana #Shorts",
    "quando": "2026-12-25T04:48:54Z",
    "views": 119,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Wb1WAbj0X5I"
   },
@@ -733,7 +748,7 @@
    "titulo": "Capital do Automóvel nasceu aqui! #Shorts",
    "quando": "2026-12-25T00:00:14Z",
    "views": 244,
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/yzpkNazU3z4"
   },
@@ -832,25 +847,16 @@
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/3O_1O5qIGsU"
-  },
-  {
-   "titulo": "Em Patrocínio Paulista, som alto dá multa! #Shorts",
-   "quando": "2026-12-22T23:00:48Z",
-   "views": 110,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/izZCjanHPKY"
-  },
-  {
-   "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
-   "quando": "2026-12-22T21:22:28Z",
-   "views": 428,
-   "curtidas": 8,
-   "comentarios": 1,
-   "link": "https://youtu.be/DkHp0Nw2nIU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Itapeva: o tomate rende R$ 656 milhões e o cânion tem 20 km #paulistanomapa #sp #itapeva",
+   "quando": "2026-12-31T16:38:26+0000",
+   "views": 3,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1456469129609246/"
+  },
   {
    "titulo": "Bragança Paulista: Capital Nacional da Linguiça #paulistanomapa #saopaulo #bragancapaulista",
    "quando": "2026-12-31T14:22:57+0000",
@@ -910,7 +916,7 @@
   {
    "titulo": "Buritama: Prainha de rio com 83 quiosques! #paulistanomapa #saopaulo #buritama",
    "quando": "2026-12-26T14:51:17+0000",
-   "views": 10154,
+   "views": 10172,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1856711058900453/"
   },
@@ -1078,7 +1084,7 @@
   {
    "titulo": "Itaberá: a cidade da pedra brilhante #paulistanomapa #saopaulo #itabera",
    "quando": "2026-12-23T15:48:55+0000",
-   "views": 211,
+   "views": 212,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1519701863672568/"
   },
@@ -1123,13 +1129,6 @@
    "views": 264,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/2980484078951842/"
-  },
-  {
-   "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #paulistanomapa #saopaulo #guarulhos",
-   "quando": "2026-12-22T21:42:19+0000",
-   "views": 264,
-   "segundos": 92,
-   "link": "https://www.facebook.com/reel/1713930533717483/"
   }
  ],
  "pagina": {
@@ -1140,6 +1139,6 @@
  "instagram_conta": {
   "username": "paulistanomapaofc",
   "followers_count": 789,
-  "media_count": 195
+  "media_count": 197
  }
 }

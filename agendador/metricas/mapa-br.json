@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-31T15:54:50+00:00",
+ "conferido": "2026-12-31T18:25:15+00:00",
  "reels": [
+  {
+   "id": "18102733469689098",
+   "quando": "2026-12-31T16:28:08+0000",
+   "legenda": "Pedra Branca do Amapari: bolo de 32 metros no aniversário! #brasilnomapa #amapa #pedrabrancadoamapari",
+   "link": "https://www.instagram.com/reel/Dhnp24MxRqh/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17934440937434297",
    "quando": "2026-12-31T15:27:51+0000",
    "legenda": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
    "link": "https://www.instagram.com/reel/Dhni5niI1ma/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18114728507250477",
@@ -380,18 +389,17 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18112404263566842",
-   "quando": "2026-12-22T18:49:01+0000",
-   "legenda": "Santa Isabel do Rio Negro: o teto do Brasil #brasilnomapa #brasil #santaisabeldorionegro",
-   "link": "https://www.instagram.com/reel/DhQu2TKy9ZB/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Pedra Branca do Amapari: bolo de 32 metros no aniversário! #Shorts",
+   "quando": "2026-12-31T16:25:23Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Y0LNE-41UKM"
+  },
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #Shorts",
    "quando": "2026-12-31T15:25:37Z",
@@ -403,7 +411,7 @@
   {
    "titulo": "Quebrangulo: terra de Graciliano e o ponto mais alto de AL #Shorts",
    "quando": "2026-12-31T13:03:52Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Lz1BjB-Tih4"
@@ -683,7 +691,7 @@
   {
    "titulo": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #Shorts",
    "quando": "2026-12-23T01:25:08Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/7xdSsxGpZeU"
@@ -703,21 +711,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/98Cw9_1uKsk"
-  },
-  {
-   "titulo": "Santa Isabel do Rio Negro: o teto do Brasil #Shorts",
-   "quando": "2026-12-22T18:47:24Z",
-   "views": 11,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/hnD0mPB6HY4"
   }
  ],
  "facebook": [
   {
+   "titulo": "Pedra Branca do Amapari: bolo de 32 metros no aniversário! #brasilnomapa #amapa #pedrabrancadoamapari",
+   "quando": "2026-12-31T16:54:21+0000",
+   "views": 0,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/2147113789259355/"
+  },
+  {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
    "quando": "2026-12-31T15:50:03+0000",
-   "views": 0,
+   "views": 6,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1547190330615672/"
   },
@@ -885,7 +892,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #brasilnomapa #tocantins #peixe",
    "quando": "2026-12-25T05:16:26+0000",
-   "views": 236,
+   "views": 237,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1177300965169463/"
   },
@@ -986,13 +993,6 @@
    "views": 246,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2641122449737920/"
-  },
-  {
-   "titulo": "Santa Isabel do Rio Negro: o teto do Brasil #brasilnomapa #brasil #santaisabeldorionegro",
-   "quando": "2026-12-22T19:15:39+0000",
-   "views": 1,
-   "segundos": 110,
-   "link": "https://www.facebook.com/reel/1205065238697712/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 168
+  "media_count": 169
  }
 }

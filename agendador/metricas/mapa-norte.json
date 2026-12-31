@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-31T15:54:50+00:00",
+ "conferido": "2026-12-31T18:25:15+00:00",
  "reels": [
+  {
+   "id": "17869421685695728",
+   "quando": "2026-12-31T18:12:55+0000",
+   "legenda": "Cacoal: capital do café robusta amazônico em Rondônia #nortenomapa #rondonia #cacoal",
+   "link": "https://www.instagram.com/reel/Dhn12Mzhx0L/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18378581614247351",
    "quando": "2026-12-31T14:13:03+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dhnaay-h1Hn/",
    "tipo": "REELS",
    "curtidas": 7,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18138556678782300",
@@ -380,27 +389,21 @@
    ],
    "comentarios_lidos": 7,
    "mapa_nos_comentarios": 2
-  },
-  {
-   "id": "18160915213535730",
-   "quando": "2026-12-22T23:27:07+0000",
-   "legenda": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #nortenomapa #norte #uiramuta",
-   "link": "https://www.instagram.com/reel/DhROsLvhlUA/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "👏👏👏👏👏"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Cacoal: capital do café robusta amazônico em Rondônia #Shorts",
+   "quando": "2026-12-31T18:10:31Z",
+   "views": 4,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/VK4s22YNafM"
+  },
+  {
    "titulo": "Araguatins: a Praia da Ponta surge no meio do rio Araguaia #Shorts",
    "quando": "2026-12-31T14:10:36Z",
-   "views": 16,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QWQk2Kx9r-s"
@@ -416,7 +419,7 @@
   {
    "titulo": "Maués: Capital Nacional do Guaraná #Shorts",
    "quando": "2026-12-27T06:15:43Z",
-   "views": 165,
+   "views": 168,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/z76rsuIlCQE"
@@ -432,7 +435,7 @@
   {
    "titulo": "Tabatinga: onde o Brasil encontra Colômbia e Peru #Shorts",
    "quando": "2026-12-27T02:55:54Z",
-   "views": 309,
+   "views": 310,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/Uj5VhVr6xNw"
@@ -552,7 +555,7 @@
   {
    "titulo": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #Shorts",
    "quando": "2026-12-25T17:13:04Z",
-   "views": 819,
+   "views": 821,
    "curtidas": 24,
    "comentarios": 3,
    "link": "https://youtu.be/DClPzf9T1Mg"
@@ -608,7 +611,7 @@
   {
    "titulo": "Manacapuru, a Princesinha do Solimões e sua ciranda #Shorts",
    "quando": "2026-12-24T21:32:32Z",
-   "views": 67,
+   "views": 69,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8CZqUtwx0C4"
@@ -708,21 +711,20 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/WH6unIAU1ZA"
-  },
-  {
-   "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #Shorts",
-   "quando": "2026-12-22T23:25:42Z",
-   "views": 150,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/d-k-_pbcbqs"
   }
  ],
  "facebook": [
   {
+   "titulo": "Cacoal: capital do café robusta amazônico em Rondônia #nortenomapa #rondonia #cacoal",
+   "quando": "2026-12-31T18:13:02+0000",
+   "views": 0,
+   "segundos": 119,
+   "link": "https://www.facebook.com/reel/2267884500801119/"
+  },
+  {
    "titulo": "Araguatins: a Praia da Ponta surge no meio do rio Araguaia #nortenomapa #tocantins #araguatins",
    "quando": "2026-12-31T14:13:09+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/30501533716203139/"
   },
@@ -743,7 +745,7 @@
   {
    "titulo": "Colinas do Tocantins: nasceu da BR-153 e vive de abacaxi #nortenomapa #tocantins #colinasdotocantins",
    "quando": "2026-12-27T04:17:59+0000",
-   "views": 7,
+   "views": 9,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1885134012770382/"
   },
@@ -991,13 +993,6 @@
    "views": 8,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/1726307245733150/"
-  },
-  {
-   "titulo": "Uiramutã: o ponto mais ao norte do Brasil fica aqui #nortenomapa #norte #uiramuta",
-   "quando": "2026-12-22T23:27:13+0000",
-   "views": 1,
-   "segundos": 119,
-   "link": "https://www.facebook.com/reel/30037580912520690/"
   }
  ],
  "pagina": {
@@ -1008,6 +1003,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 105,
-  "media_count": 185
+  "media_count": 186
  }
 }

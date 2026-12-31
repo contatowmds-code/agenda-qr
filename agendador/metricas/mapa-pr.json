@@ -1,6 +1,31 @@
 {
- "conferido": "2026-12-31T15:54:50+00:00",
+ "conferido": "2026-12-31T18:25:15+00:00",
  "reels": [
+  {
+   "id": "18356411938282838",
+   "quando": "2026-12-31T17:58:47+0000",
+   "legenda": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #paranaensenomapa #parana #guamiranga",
+   "link": "https://www.instagram.com/reel/Dhn0NkyBJZ0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18173886436484524",
+   "quando": "2026-12-31T16:51:30+0000",
+   "legenda": "Roncador: a terra do perohê com 30 cachoeiras #paranaensenomapa #parana #roncador",
+   "link": "https://www.instagram.com/reel/DhnsUjwnwDA/",
+   "tipo": "REELS",
+   "curtidas": 4,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Kkkkkk",
+    "Até que enfim"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17960386005038400",
    "quando": "2026-12-31T13:51:03+0000",
@@ -8,8 +33,7 @@
    "link": "https://www.instagram.com/reel/DhnX5d1tKvX/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17912689770603129",
@@ -161,11 +185,11 @@
    "legenda": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "link": "https://www.instagram.com/reel/DhZtbJTOi0M/",
    "tipo": "REELS",
-   "curtidas": 148,
+   "curtidas": 151,
    "comentarios": 18,
    "comentarios_top": [
-    "Nunca vi cana por lá kkk trigo faz tempo e o costa verde nem existe mais…",
     "Muito desatualizado esse vídeo",
+    "Nunca vi cana por lá kkk trigo faz tempo e o costa verde nem existe mais…",
     "Nasci em nova Santa Rosa em 1975..😂😂😂",
     "Eu moro na estância costa verdeeeeeeee",
     "Essa instância Costa Verde é propriedade particular 😂😂😂",
@@ -254,7 +278,7 @@
    "legenda": "Palmeira PR: única colônia anarquista da América Latina #paranaensenomapa #parana #palmeira",
    "link": "https://www.instagram.com/reel/DhXZzq-HxfG/",
    "tipo": "REELS",
-   "curtidas": 64,
+   "curtidas": 65,
    "comentarios": 1,
    "comentarios_top": [
     "Palmeira é melhor 😍"
@@ -433,35 +457,25 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17982899090934568",
-   "quando": "2026-12-22T23:32:46+0000",
-   "legenda": "Já imaginou morar onde um rio divide dois estados? Santa Inês #paranaensenomapa #parana #santaines",
-   "link": "https://www.instagram.com/reel/DhRPTDMho2-/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
-  },
-  {
-   "id": "17876622627648900",
-   "quando": "2026-12-22T20:42:29+0000",
-   "legenda": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
-   "link": "https://www.instagram.com/reel/DhQ7yyVCS16/",
-   "tipo": "REELS",
-   "curtidas": 28,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Cadê guairaça",
-    "Santa Helena -PR",
-    "Cruzmaltina",
-    "Faz de Ibiporã por favor"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #Shorts",
+   "quando": "2026-12-31T17:55:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/V6lD9VWltdI"
+  },
+  {
+   "titulo": "Roncador: a terra do perohê com 30 cachoeiras #Shorts",
+   "quando": "2026-12-31T16:47:02Z",
+   "views": 3,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/O9PfmMf_VsU"
+  },
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #Shorts",
    "quando": "2026-12-31T13:48:46Z",
@@ -765,29 +779,27 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/E9f_NkZN_3o"
-  },
-  {
-   "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #Shorts",
-   "quando": "2026-12-22T23:29:42Z",
-   "views": 162,
-   "curtidas": 3,
-   "comentarios": 2,
-   "link": "https://youtu.be/y-nM6LzDCZ4"
-  },
-  {
-   "titulo": "Verê (PR): a cidade das águas termais! #Shorts",
-   "quando": "2026-12-22T20:39:40Z",
-   "views": 517,
-   "curtidas": 15,
-   "comentarios": 6,
-   "link": "https://youtu.be/m_DZN-9urso"
   }
  ],
  "facebook": [
   {
+   "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #paranaensenomapa #parana #guamiranga",
+   "quando": "2026-12-31T17:58:53+0000",
+   "views": 3,
+   "segundos": 116,
+   "link": "https://www.facebook.com/reel/1134083403013703/"
+  },
+  {
+   "titulo": "Roncador: a terra do perohê com 30 cachoeiras #paranaensenomapa #parana #roncador",
+   "quando": "2026-12-31T16:51:29+0000",
+   "views": 6,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1129899596768067/"
+  },
+  {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "quando": "2026-12-31T13:51:10+0000",
-   "views": 4,
+   "views": 8,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1479742717165143/"
   },
@@ -843,7 +855,7 @@
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #paranaensenomapa #parana #japura",
    "quando": "2026-12-26T16:01:13+0000",
-   "views": 314,
+   "views": 316,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1486536599663095/"
   },
@@ -864,7 +876,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13783,
+   "views": 13808,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -913,14 +925,14 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 7929,
+   "views": 7955,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
   {
    "titulo": "Primeiro de Maio: ExpoMaio e Festa do Peão na represa #primeirodemaio #parana #paranaensenomapa",
    "quando": "2026-12-25T18:07:08+0000",
-   "views": 262,
+   "views": 263,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1864148281156867/"
   },
@@ -1049,20 +1061,6 @@
    "views": 64,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1979315876781076/"
-  },
-  {
-   "titulo": "Já imaginou morar onde um rio divide dois estados? Santa Inês #paranaensenomapa #parana #santaines",
-   "quando": "2026-12-22T23:32:52+0000",
-   "views": 45,
-   "segundos": 141,
-   "link": "https://www.facebook.com/reel/1214575017758876/"
-  },
-  {
-   "titulo": "Verê (PR): a cidade das águas termais! #paranaensenomapa #parana #vere",
-   "quando": "2026-12-22T20:42:36+0000",
-   "views": 159,
-   "segundos": 105,
-   "link": "https://www.facebook.com/reel/1099691206414586/"
   }
  ],
  "pagina": {
@@ -1073,6 +1071,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 374,
-  "media_count": 196
+  "media_count": 198
  }
 }
