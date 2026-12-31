@@ -393,7 +393,10 @@
   "drive_id": "1pgAb6QlYKFwxYPK3SlP2ze4hHrtvbGVf",
   "tamanho": 165160044,
   "ia": true,
-  "sha256": "c54a854db1639162536d774556858b12c4fbab6eb7395a0cff7a5e316f79aab4"
+  "sha256": "c54a854db1639162536d774556858b12c4fbab6eb7395a0cff7a5e316f79aab4",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4314506.mp4",
+  "gh_asset": 980761794,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4114351-v2 Manfrinópolis: o rio que nasceu de um can",
