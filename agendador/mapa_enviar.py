@@ -83,6 +83,11 @@ if cmd == "reservar":
     for x in ler("agenda.json") + ler("publicados.json"):
         if x.get("conta") == c_ and not x.get("limpeza") and "-" + _cd.group(0) in str(x.get("arquivo", "")) and str(x.get("quando") or x.get("arquivado_em") or "")[:10] >= _lim:
             print("JÁ RESERVADA: " + _cd.group(0) + " teve vídeo neste perfil há menos de 5 dias; pegue a próxima da fila"); sys.exit(4)
+    # OS 8 PERFIS FAZEM O BRASIL INTEIRO (dono, 31/12/2026): a mesma cidade não sai em dois perfis na temporada. Olha as reservas novas dos outros perfis
+    for f_ in (AQUI / "feitas").glob("mapa-*.reservas.txt"):
+        if f_.name.startswith(c_ + "."): continue
+        if re.search(r"\|\s*" + _cd.group(0) + r"(?:-v\d+)?\s*\|", f_.read_text(encoding="utf-8").split("=== ZERO", 1)[-1]):
+            print("JÁ RESERVADA: " + _cd.group(0) + " já é do perfil " + f_.name.split(".")[0] + " nesta temporada; pegue a próxima da fila"); sys.exit(4)
     # PASSO IGUAL (28/11/2026, pedido do dono: "preciso que todos postem a mesma quantidade de vídeos"). Conta os vídeos de HOJE de cada perfil ativo
     # (publicados + na fila). O dono NÃO quer segurar quem está na frente nem encurtar vídeo (28/11, 14:32): quer TODOS no ritmo do SC.
     # Então aqui só se mostra o placar e, para quem está 2 ou mais atrás, manda trabalhar em esteira de 2 cidades (references/RITMO_SC.md), sem mexer em formato nem qualidade.
