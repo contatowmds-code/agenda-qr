@@ -287,7 +287,10 @@
   "drive_id": "1KQND9i3KqA2ixSt0xF9iUTLjAzjVliZm",
   "tamanho": 151018207,
   "ia": true,
-  "sha256": "913a642d408fb3a0606fdbac5a4125204da245d5c27d4df28cefd966a507fb9c"
+  "sha256": "913a642d408fb3a0606fdbac5a4125204da245d5c27d4df28cefd966a507fb9c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4200754-v2.mp4",
+  "gh_asset": 979603067,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5101001 Araguaiana: a cidade que sumiu do mapa e vol",
