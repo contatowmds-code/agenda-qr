@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-31T12:54:14+00:00",
+ "conferido": "2026-12-31T15:54:50+00:00",
  "reels": [
+  {
+   "id": "18378581614247351",
+   "quando": "2026-12-31T14:13:03+0000",
+   "legenda": "Araguatins: a Praia da Ponta surge no meio do rio Araguaia #nortenomapa #tocantins #araguatins",
+   "link": "https://www.instagram.com/reel/Dhnaay-h1Hn/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18138556678782300",
    "quando": "2026-12-27T08:24:54+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhcfYJNh1Kz/",
    "tipo": "REELS",
    "curtidas": 6,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17910654213349605",
@@ -385,28 +394,17 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18033680075700139",
-   "quando": "2026-12-22T21:19:58+0000",
-   "legenda": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #nortenomapa #norte #araguaina",
-   "link": "https://www.instagram.com/reel/DhRAJJVizAp/",
-   "tipo": "REELS",
-   "curtidas": 78,
-   "comentarios": 7,
-   "comentarios_top": [
-    "Pedro Afonso",
-    "Paraíso",
-    "Mapa",
-    "Mapa",
-    "Arapoema",
-    "Mapa"
-   ],
-   "comentarios_lidos": 6,
-   "mapa_nos_comentarios": 3
   }
  ],
  "youtube": [
+  {
+   "titulo": "Araguatins: a Praia da Ponta surge no meio do rio Araguaia #Shorts",
+   "quando": "2026-12-31T14:10:36Z",
+   "views": 16,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/QWQk2Kx9r-s"
+  },
   {
    "titulo": "Castanhal: a cidade da locomotiva 28 e do Junino #Shorts",
    "quando": "2026-12-27T08:23:08Z",
@@ -426,7 +424,7 @@
   {
    "titulo": "Colinas do Tocantins: nasceu da BR-153 e vive de abacaxi #Shorts",
    "quando": "2026-12-27T04:15:58Z",
-   "views": 177,
+   "views": 178,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/DUGtp0khX4E"
@@ -718,17 +716,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/d-k-_pbcbqs"
-  },
-  {
-   "titulo": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #Shorts",
-   "quando": "2026-12-22T21:18:41Z",
-   "views": 85,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/n7hyf49VfKU"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Araguatins: a Praia da Ponta surge no meio do rio Araguaia #nortenomapa #tocantins #araguatins",
+   "quando": "2026-12-31T14:13:09+0000",
+   "views": 3,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/30501533716203139/"
+  },
   {
    "titulo": "Castanhal: a cidade da locomotiva 28 e do Junino #nortenomapa #para #castanhal",
    "quando": "2026-12-27T08:25:01+0000",
@@ -739,7 +736,7 @@
   {
    "titulo": "Maués: Capital Nacional do Guaraná #nortenomapa #amazonas #maues",
    "quando": "2026-12-27T06:17:08+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1196243146271842/"
   },
@@ -991,7 +988,7 @@
   {
    "titulo": "Sucupira TO: 62 mil bois e uma árvore que virou cidade #nortenomapa #tocantins #sucupira",
    "quando": "2026-12-23T01:09:40+0000",
-   "views": 7,
+   "views": 8,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/1726307245733150/"
   },
@@ -1001,13 +998,6 @@
    "views": 1,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/30037580912520690/"
-  },
-  {
-   "titulo": "Araguaína (TO): a Capital do Boi Gordo, 171 mil moradores #nortenomapa #norte #araguaina",
-   "quando": "2026-12-22T21:20:06+0000",
-   "views": 1,
-   "segundos": 99,
-   "link": "https://www.facebook.com/reel/1186187243774868/"
   }
  ],
  "pagina": {
@@ -1018,6 +1008,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 105,
-  "media_count": 184
+  "media_count": 185
  }
 }

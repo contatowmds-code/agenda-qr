@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-31T12:54:14+00:00",
+ "conferido": "2026-12-31T15:54:50+00:00",
  "reels": [
+  {
+   "id": "17934440937434297",
+   "quando": "2026-12-31T15:27:51+0000",
+   "legenda": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
+   "link": "https://www.instagram.com/reel/Dhni5niI1ma/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18114728507250477",
+   "quando": "2026-12-31T13:06:23+0000",
+   "legenda": "Quebrangulo: terra de Graciliano e o ponto mais alto de AL #brasilnomapa #alagoas #quebrangulo",
+   "link": "https://www.instagram.com/reel/DhnSxGUKp14/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "17911844382603096",
    "quando": "2026-12-27T06:11:15+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhcQJBvhU6f/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18173086936477230",
@@ -371,27 +389,25 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18001825947116516",
-   "quando": "2026-12-22T16:04:57+0000",
-   "legenda": "Santana do Mundaú (AL): a terra da laranja-lima! #brasilnomapa #brasil #santanadomundau",
-   "link": "https://www.instagram.com/reel/DhQcEH2BqKG/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18353126122255994",
-   "quando": "2026-12-22T15:47:26+0000",
-   "legenda": "Jericoacoara (CE): a vila sem asfalto nem poste de luz #brasilnomapa #brasil #jericoacoara",
-   "link": "https://www.instagram.com/reel/DhQaBsjTfHi/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #Shorts",
+   "quando": "2026-12-31T15:25:37Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NtvFZvRvNVI"
+  },
+  {
+   "titulo": "Quebrangulo: terra de Graciliano e o ponto mais alto de AL #Shorts",
+   "quando": "2026-12-31T13:03:52Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Lz1BjB-Tih4"
+  },
   {
    "titulo": "Araguaína: a Capital do Boi Gordo do Tocantins! #Shorts",
    "quando": "2026-12-27T06:09:59Z",
@@ -443,7 +459,7 @@
   {
    "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #Shorts",
    "quando": "2026-12-26T16:29:34Z",
-   "views": 29,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/I2l3fU-tB3o"
@@ -523,7 +539,7 @@
   {
    "titulo": "Água Doce do Norte: café ralo virou nome da cidade #Shorts",
    "quando": "2026-12-25T18:38:28Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/72cpiIzQR8s"
@@ -683,7 +699,7 @@
   {
    "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
    "quando": "2026-12-22T19:19:11Z",
-   "views": 15,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/98Cw9_1uKsk"
@@ -695,25 +711,23 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/hnD0mPB6HY4"
-  },
-  {
-   "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #Shorts",
-   "quando": "2026-12-22T16:03:08Z",
-   "views": 30,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/83leMlF5nyc"
-  },
-  {
-   "titulo": "Jericoacoara (CE): a vila sem asfalto nem poste de luz #Shorts",
-   "quando": "2026-12-22T15:45:17Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/kbKUWl75wSs"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
+   "quando": "2026-12-31T15:50:03+0000",
+   "views": 0,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1547190330615672/"
+  },
+  {
+   "titulo": "Quebrangulo: terra de Graciliano e o ponto mais alto de AL #brasilnomapa #alagoas #quebrangulo",
+   "quando": "2026-12-31T13:28:36+0000",
+   "views": 0,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1863230874612241/"
+  },
   {
    "titulo": "Araguaína: a Capital do Boi Gordo do Tocantins! #brasilnomapa #tocantins #araguaina",
    "quando": "2026-12-27T06:33:13+0000",
@@ -878,7 +892,7 @@
   {
    "titulo": "Guarulhos: a maior cidade fora das capitais, com o aeroporto mais movimentado #brasilnomapa #saopaulo #guarulhos",
    "quando": "2026-12-25T02:40:58+0000",
-   "views": 225,
+   "views": 227,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1113131857852473/"
   },
@@ -979,20 +993,6 @@
    "views": 1,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1205065238697712/"
-  },
-  {
-   "titulo": "Santana do Mundaú (AL): a terra da laranja-lima! #brasilnomapa #brasil #santanadomundau",
-   "quando": "2026-12-22T16:19:10+0000",
-   "views": 0,
-   "segundos": 103,
-   "link": "https://www.facebook.com/reel/2262461994627399/"
-  },
-  {
-   "titulo": "Jericoacoara (CE): a vila sem asfalto nem poste de luz #brasilnomapa #brasil #jericoacoara",
-   "quando": "2026-12-22T16:18:10+0000",
-   "views": 0,
-   "segundos": 133,
-   "link": "https://www.facebook.com/reel/1485558973694816/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 166
+  "media_count": 168
  }
 }

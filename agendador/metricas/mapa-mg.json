@@ -1,6 +1,21 @@
 {
- "conferido": "2026-12-31T12:54:14+00:00",
+ "conferido": "2026-12-31T15:54:50+00:00",
  "reels": [
+  {
+   "id": "18031652315928348",
+   "quando": "2026-12-31T13:57:34+0000",
+   "legenda": "Moema: a cidade que nasceu de um tombo de rapadura #mineironomapa #minasgerais #moema",
+   "link": "https://www.instagram.com/reel/DhnYpClycRW/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Coloca capim Branco MG por favor 😁"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18136860007835610",
    "quando": "2026-12-27T06:02:09+0000",
@@ -9,7 +24,6 @@
    "tipo": "REELS",
    "curtidas": 7,
    "comentarios": 6,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Matozinhos🔥",
     "Capim Branco MG",
@@ -450,29 +464,23 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18141147301678482",
-   "quando": "2026-12-22T17:15:11+0000",
-   "legenda": "Lassance (MG): onde a doença de Chagas foi descoberta! #mineironomapa #minasgerais #lassance",
-   "link": "https://www.instagram.com/reel/DhQkCFxI7AD/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Sobralia por favor fui o primeiro comentario"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Moema: a cidade que nasceu de um tombo de rapadura #Shorts",
+   "quando": "2026-12-31T13:55:24Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/IvGzNeFAGRI"
+  },
   {
    "titulo": "Nova Serrana: a capital nacional do calçado esportivo! #Shorts",
    "quando": "2026-12-27T06:00:02Z",
    "views": 918,
    "curtidas": 20,
-   "comentarios": 6,
+   "comentarios": 7,
    "link": "https://youtu.be/QbqNduoZirg"
   },
   {
@@ -486,7 +494,7 @@
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 253,
+   "views": 254,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
@@ -778,17 +786,16 @@
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/gk0gDUg9jO4"
-  },
-  {
-   "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #Shorts",
-   "quando": "2026-12-22T17:11:46Z",
-   "views": 180,
-   "curtidas": 7,
-   "comentarios": 1,
-   "link": "https://youtu.be/gaFZEkuQpOc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Moema: a cidade que nasceu de um tombo de rapadura #mineironomapa #minasgerais #moema",
+   "quando": "2026-12-31T13:57:41+0000",
+   "views": 4,
+   "segundos": 97,
+   "link": "https://www.facebook.com/reel/1700839421453193/"
+  },
   {
    "titulo": "Nova Serrana: a capital nacional do calçado esportivo! #mineironomapa #minasgerais #novaserrana",
    "quando": "2026-12-27T06:02:15+0000",
@@ -1061,13 +1068,6 @@
    "views": 170,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1698766045029409/"
-  },
-  {
-   "titulo": "Lassance (MG): onde a doença de Chagas foi descoberta! #mineironomapa #minasgerais #lassance",
-   "quando": "2026-12-22T17:15:01+0000",
-   "views": 6,
-   "segundos": 123,
-   "link": "https://www.facebook.com/reel/1695486482347489/"
   }
  ],
  "pagina": {
@@ -1077,7 +1077,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3574,
-  "media_count": 195
+  "followers_count": 3575,
+  "media_count": 196
  }
 }

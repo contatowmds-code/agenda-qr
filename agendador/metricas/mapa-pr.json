@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-31T12:54:14+00:00",
+ "conferido": "2026-12-31T15:54:50+00:00",
  "reels": [
+  {
+   "id": "17960386005038400",
+   "quando": "2026-12-31T13:51:03+0000",
+   "legenda": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
+   "link": "https://www.instagram.com/reel/DhnX5d1tKvX/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17912689770603129",
    "quando": "2026-12-27T07:47:17+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 3,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Faz quitandinha",
     "Guaraniaçu",
@@ -152,7 +161,7 @@
    "legenda": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "link": "https://www.instagram.com/reel/DhZtbJTOi0M/",
    "tipo": "REELS",
-   "curtidas": 146,
+   "curtidas": 148,
    "comentarios": 18,
    "comentarios_top": [
     "Nunca vi cana por lá kkk trigo faz tempo e o costa verde nem existe mais…",
@@ -450,30 +459,17 @@
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18118334896875266",
-   "quando": "2026-12-22T19:31:59+0000",
-   "legenda": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
-   "link": "https://www.instagram.com/reel/DhQzqC9BxL-/",
-   "tipo": "REELS",
-   "curtidas": 99,
-   "comentarios": 12,
-   "comentarios_top": [
-    "Faz o de guairaça",
-    "Santa Helena -PR",
-    "Santo Antônio da platina",
-    "Cidade nao tem porcos, os porcos vivem no município.",
-    "Mapa",
-    "Entre Rios do oeste ( Pr) tmb conhecido como a cidade da suinocultura e tem a festa nacional do suíno 🥳",
-    "Mapa",
-    "Altônia"
-   ],
-   "comentarios_lidos": 9,
-   "mapa_nos_comentarios": 3
   }
  ],
  "youtube": [
+  {
+   "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #Shorts",
+   "quando": "2026-12-31T13:48:46Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/iRCXUBkFgbY"
+  },
   {
    "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #Shorts",
    "quando": "2026-12-27T07:44:03Z",
@@ -693,7 +689,7 @@
   {
    "titulo": "Tomazina, a cidade da cachoeira de 150 metros #Shorts",
    "quando": "2026-12-24T18:59:35Z",
-   "views": 94,
+   "views": 96,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/wqyb2KVqpVo"
@@ -717,7 +713,7 @@
   {
    "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #Shorts",
    "quando": "2026-12-23T16:55:31Z",
-   "views": 880,
+   "views": 881,
    "curtidas": 26,
    "comentarios": 7,
    "link": "https://youtu.be/cF466b-N0mM"
@@ -759,7 +755,7 @@
    "quando": "2026-12-23T03:51:34Z",
    "views": 240,
    "curtidas": 4,
-   "comentarios": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/LxqrdFxWC8c"
   },
   {
@@ -785,17 +781,16 @@
    "curtidas": 15,
    "comentarios": 6,
    "link": "https://youtu.be/m_DZN-9urso"
-  },
-  {
-   "titulo": "Toledo, PR: mais porco que gente! #Shorts",
-   "quando": "2026-12-22T19:28:20Z",
-   "views": 306,
-   "curtidas": 7,
-   "comentarios": 3,
-   "link": "https://youtu.be/5GJ2PJMZGBo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
+   "quando": "2026-12-31T13:51:10+0000",
+   "views": 4,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1479742717165143/"
+  },
   {
    "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #paranaensenomapa #parana #novalaranjeiras",
    "quando": "2026-12-27T07:47:24+0000",
@@ -869,7 +864,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13762,
+   "views": 13783,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -918,7 +913,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 7895,
+   "views": 7929,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -1068,13 +1063,6 @@
    "views": 159,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1099691206414586/"
-  },
-  {
-   "titulo": "Toledo, PR: mais porco que gente! #paranaensenomapa #parana #toledo",
-   "quando": "2026-12-22T19:32:06+0000",
-   "views": 40,
-   "segundos": 137,
-   "link": "https://www.facebook.com/reel/1079430461874595/"
   }
  ],
  "pagina": {
@@ -1084,7 +1072,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 373,
-  "media_count": 195
+  "followers_count": 374,
+  "media_count": 196
  }
 }

@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-31T12:54:14+00:00",
+ "conferido": "2026-12-31T15:54:50+00:00",
  "reels": [
+  {
+   "id": "18394670461230422",
+   "quando": "2026-12-31T15:36:32+0000",
+   "legenda": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #catarinensenomapa #santacatarina #flordose",
+   "link": "https://www.instagram.com/reel/Dhnj3r4guud/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18108364370433112",
+   "quando": "2026-12-31T14:19:14+0000",
+   "legenda": "Ponte Alta: Capital Estadual da Moranga #catarinensenomapa #santacatarina #pontealta",
+   "link": "https://www.instagram.com/reel/DhnbDLOK9oc/",
+   "tipo": "REELS",
+   "curtidas": 7,
+   "comentarios": 0
+  },
   {
    "id": "17972608596233509",
    "quando": "2026-12-27T07:21:13+0000",
@@ -9,7 +28,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 6,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Eu sou o único que comentou e vc. Não escolhe",
     "Caramba",
@@ -228,12 +246,13 @@
    "legenda": "Palma Sola: 7 mil moradores e 40 mil na Expo! #catarinensenomapa #santacatarina #palmasola",
    "link": "https://www.instagram.com/reel/DhYC02chDM8/",
    "tipo": "REELS",
-   "curtidas": 15,
-   "comentarios": 1,
+   "curtidas": 16,
+   "comentarios": 2,
    "comentarios_top": [
-    "GUARUJAA DO SULL"
+    "GUARUJAA DO SULL",
+    "Eu moro em palma Sola"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -426,27 +445,25 @@
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17952985212072373",
-   "quando": "2026-12-22T18:12:48+0000",
-   "legenda": "Ipumirim: o pequeno vale que já se chamou Harmonia! #catarinensenomapa #santacatarina #ipumirim",
-   "link": "https://www.instagram.com/reel/DhQqqzTvOuO/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18136076917702130",
-   "quando": "2026-12-22T16:00:27+0000",
-   "legenda": "Brusque nasceu de colonos e virou o berço da fiação! #catarinensenomapa #santacatarina #brusque",
-   "link": "https://www.instagram.com/reel/DhQbhWLx-c3/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #Shorts",
+   "quando": "2026-12-31T15:32:31Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/2act-RuSpfU"
+  },
+  {
+   "titulo": "Ponte Alta: Capital Estadual da Moranga #Shorts",
+   "quando": "2026-12-31T14:15:58Z",
+   "views": 1,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/ArHU_vS_EPs"
+  },
   {
    "titulo": "São Miguel da Boa Vista: festa do colono #Shorts",
    "quando": "2026-12-27T07:19:03Z",
@@ -618,7 +635,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 782,
+   "views": 783,
    "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
@@ -750,25 +767,23 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Od0ws7TdbZE"
-  },
-  {
-   "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #Shorts",
-   "quando": "2026-12-22T18:09:10Z",
-   "views": 112,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/zybkqD9_kz4"
-  },
-  {
-   "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #Shorts",
-   "quando": "2026-12-22T15:57:27Z",
-   "views": 140,
-   "curtidas": 4,
-   "comentarios": 1,
-   "link": "https://youtu.be/cShT3GuVgVI"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #catarinensenomapa #santacatarina #flordose",
+   "quando": "2026-12-31T15:36:37+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/2227458128197248/"
+  },
+  {
+   "titulo": "Ponte Alta: Capital Estadual da Moranga #catarinensenomapa #santacatarina #pontealta",
+   "quando": "2026-12-31T14:19:20+0000",
+   "views": 1,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1859230918624671/"
+  },
   {
    "titulo": "São Miguel da Boa Vista: festa do colono #catarinensenomapa #sc #saomigueldaboavista",
    "quando": "2026-12-27T07:21:20+0000",
@@ -835,14 +850,14 @@
   {
    "titulo": "Braço do Trombudo: cachoeira de 22 metros! #catarinensenomapa #sc #bracodotrombudo",
    "quando": "2026-12-26T13:10:28+0000",
-   "views": 233,
+   "views": 234,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1194151913193576/"
   },
   {
    "titulo": "Cerro Negro: terra do morango e da lã na Serra #catarinensenomapa #santacatarina #cerronegro",
    "quando": "2026-12-26T10:48:34+0000",
-   "views": 1,
+   "views": 3,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/4306592976141016/"
   },
@@ -947,7 +962,7 @@
   {
    "titulo": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "quando": "2026-12-25T01:02:30+0000",
-   "views": 10,
+   "views": 11,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1484036170554802/"
   },
@@ -1034,20 +1049,6 @@
    "views": 11,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1324119939892357/"
-  },
-  {
-   "titulo": "Ipumirim: o pequeno vale que já se chamou Harmonia! #catarinensenomapa #santacatarina #ipumirim",
-   "quando": "2026-12-22T18:12:54+0000",
-   "views": 8,
-   "segundos": 108,
-   "link": "https://www.facebook.com/reel/2193223901320477/"
-  },
-  {
-   "titulo": "Brusque nasceu de colonos e virou o berço da fiação! #catarinensenomapa #santacatarina #brusque",
-   "quando": "2026-12-22T16:00:17+0000",
-   "views": 12,
-   "segundos": 108,
-   "link": "https://www.facebook.com/reel/2715991768856121/"
   }
  ],
  "pagina": {
@@ -1058,6 +1059,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13614,
-  "media_count": 273
+  "media_count": 275
  }
 }

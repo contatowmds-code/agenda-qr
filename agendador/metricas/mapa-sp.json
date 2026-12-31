@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-31T12:54:14+00:00",
+ "conferido": "2026-12-31T15:54:50+00:00",
  "reels": [
+  {
+   "id": "17898591108457205",
+   "quando": "2026-12-31T14:04:52+0000",
+   "legenda": "Bragança Paulista: Capital Nacional da Linguiça #paulistanomapa #saopaulo #bragancapaulista",
+   "link": "https://www.instagram.com/reel/DhnZa6pRQJJ/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18135600061695943",
    "quando": "2026-12-27T05:58:34+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 7,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Já te segui",
     "Faz de quintana sp por favoooo",
@@ -75,8 +84,8 @@
    "legenda": "Guaraci: 1.600 ranchos na beira do rio Grande! #paulistanomapa #saopaulo #guaraci",
    "link": "https://www.instagram.com/reel/DhbO9qIBOof/",
    "tipo": "REELS",
-   "curtidas": 321,
-   "comentarios": 22,
+   "curtidas": 325,
+   "comentarios": 23,
    "comentarios_top": [
     "1600 ranchos , perto da festa do peão , perto do Thermas de Olímpia... Localização privilegiada no interior?",
     "Guaraci",
@@ -87,7 +96,7 @@
     "Faz olimpia",
     "Eu moro"
    ],
-   "comentarios_lidos": 21,
+   "comentarios_lidos": 22,
    "mapa_nos_comentarios": 0
   },
   {
@@ -517,18 +526,17 @@
    "tipo": "REELS",
    "curtidas": 67,
    "comentarios": 1
-  },
-  {
-   "id": "18010156185042239",
-   "quando": "2026-12-22T19:11:31+0000",
-   "legenda": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #paulistanomapa #saopaulo #timburi",
-   "link": "https://www.instagram.com/reel/DhQxR5yTsdf/",
-   "tipo": "REELS",
-   "curtidas": 13,
-   "comentarios": 1
   }
  ],
  "youtube": [
+  {
+   "titulo": "Bragança Paulista: Capital Nacional da Linguiça #Shorts",
+   "quando": "2026-12-31T14:01:37Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qjm2GxPkzZo"
+  },
   {
    "titulo": "Nantes: a cidade que nasceu de uma serraria #Shorts",
    "quando": "2026-12-27T05:56:28Z",
@@ -644,7 +652,7 @@
   {
    "titulo": "Igaratá: a cidade que nasceu duas vezes, debaixo da represa #Shorts",
    "quando": "2026-12-26T00:08:18Z",
-   "views": 222,
+   "views": 223,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/_uSh9tiC9rc"
@@ -836,21 +844,20 @@
   {
    "titulo": "Guarulhos: a maior cidade do Brasil que não é capital! #Shorts",
    "quando": "2026-12-22T21:22:28Z",
-   "views": 427,
+   "views": 428,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/DkHp0Nw2nIU"
-  },
-  {
-   "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #Shorts",
-   "quando": "2026-12-22T19:08:08Z",
-   "views": 74,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/MO_5Almv2qQ"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Bragança Paulista: Capital Nacional da Linguiça #paulistanomapa #saopaulo #bragancapaulista",
+   "quando": "2026-12-31T14:22:57+0000",
+   "views": 0,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/2638795813297112/"
+  },
   {
    "titulo": "Nantes: a cidade que nasceu de uma serraria #paulistanomapa #saopaulo #nantes",
    "quando": "2026-12-27T06:20:54+0000",
@@ -903,7 +910,7 @@
   {
    "titulo": "Buritama: Prainha de rio com 83 quiosques! #paulistanomapa #saopaulo #buritama",
    "quando": "2026-12-26T14:51:17+0000",
-   "views": 10122,
+   "views": 10154,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1856711058900453/"
   },
@@ -994,7 +1001,7 @@
   {
    "titulo": "Bocaina: a Estância Turística da cana e das cachoeiras #paulistanomapa #saopaulo #bocaina",
    "quando": "2026-12-25T08:56:09+0000",
-   "views": 337,
+   "views": 338,
    "segundos": 94,
    "link": "https://www.facebook.com/reel/1760171889066951/"
   },
@@ -1113,7 +1120,7 @@
   {
    "titulo": "Em Patrocínio Paulista, som alto dá multa! #paulistanomapa #saopaulo #patrociniopaulista",
    "quando": "2026-12-22T23:24:16+0000",
-   "views": 263,
+   "views": 264,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/2980484078951842/"
   },
@@ -1123,23 +1130,16 @@
    "views": 264,
    "segundos": 92,
    "link": "https://www.facebook.com/reel/1713930533717483/"
-  },
-  {
-   "titulo": "Timburi: a Janela do Poente de SP, com cachoeira de 60 m! #paulistanomapa #saopaulo #timburi",
-   "quando": "2026-12-22T19:35:51+0000",
-   "views": 223,
-   "segundos": 123,
-   "link": "https://www.facebook.com/reel/4663877450494556/"
   }
  ],
  "pagina": {
   "name": "Paulista No Mapa",
-  "followers_count": 97,
-  "fan_count": 97
+  "followers_count": 98,
+  "fan_count": 98
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 787,
-  "media_count": 194
+  "followers_count": 789,
+  "media_count": 195
  }
 }

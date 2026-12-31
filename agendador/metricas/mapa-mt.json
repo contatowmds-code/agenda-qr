@@ -1,6 +1,31 @@
 {
- "conferido": "2026-12-31T12:54:14+00:00",
+ "conferido": "2026-12-31T15:54:50+00:00",
  "reels": [
+  {
+   "id": "18161329153520881",
+   "quando": "2026-12-31T14:55:44+0000",
+   "legenda": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #matogrossonomapa #matogrosso #tesouro",
+   "link": "https://www.instagram.com/reel/DhnfQ_9tYr1/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18154323874603375",
+   "quando": "2026-12-31T12:57:53+0000",
+   "legenda": "Porto Estrela: FestPorto, pesca no Rio Paraguai #matogrossonomapa #matogrosso #portoestrela",
+   "link": "https://www.instagram.com/reel/DhnR0DJhdwe/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Faz de são José do povo - mt",
+    "Faz vila bela da santissima trindade😭😭"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18125058191054902",
    "quando": "2026-12-27T07:06:42+0000",
@@ -9,7 +34,6 @@
    "tipo": "REELS",
    "curtidas": 10,
    "comentarios": 4,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Araputanga mtttt",
     "Tu odeia araputanga",
@@ -24,7 +48,7 @@
    "legenda": "Nova Canaã do Norte: a maior Festa do Costelão de MT #matogrossonomapa #matogrosso #novacanaadonorte",
    "link": "https://www.instagram.com/reel/DhcKKZQNDcn/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "comentarios_top": [
     "Aeeeee mano eu tava acompanhando o seu perfil! Eu moro em Canaã e eu gosto muito daqui e eu prefiro morar em Nova Canaã 😌☝️"
@@ -472,38 +496,29 @@
    ],
    "comentarios_lidos": 10,
    "mapa_nos_comentarios": 1
-  },
-  {
-   "id": "18106522700531548",
-   "quando": "2026-12-22T17:22:47+0000",
-   "legenda": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #matogrossonomapa #matogrosso #caceres",
-   "link": "https://www.instagram.com/reel/DhQk-6ICOCQ/",
-   "tipo": "REELS",
-   "curtidas": 83,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Sou CACERENSE, DE CORPO E ALMA🙌❤️",
-    "Eu tô em caceres",
-    "Eu sou de Cáceres 😍❤️🙌"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18139190053776643",
-   "quando": "2026-12-22T15:42:25+0000",
-   "legenda": "Pequena na população, gigante na colheita! #matogrossonomapa #matogrosso #santoantoniodoleste",
-   "link": "https://www.instagram.com/reel/DhQZfkCNEBH/",
-   "tipo": "REELS",
-   "curtidas": 10,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #Shorts",
+   "quando": "2026-12-31T14:52:59Z",
+   "views": 25,
+   "curtidas": 2,
+   "comentarios": 0,
+   "link": "https://youtu.be/F86jRZhDHqY"
+  },
+  {
+   "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #Shorts",
+   "quando": "2026-12-31T12:55:39Z",
+   "views": 41,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/YC4VxvlumoA"
+  },
+  {
    "titulo": "Gaúcha do Norte: mais de R$ 1,4 bi em soja por ano! #Shorts",
    "quando": "2026-12-27T07:04:24Z",
-   "views": 317,
+   "views": 319,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/6ZFeqcBKIDM"
@@ -511,7 +526,7 @@
   {
    "titulo": "Nova Canaã do Norte: a maior Festa do Costelão de MT #Shorts",
    "quando": "2026-12-27T05:16:55Z",
-   "views": 441,
+   "views": 443,
    "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/rrrtZ5JBhy8"
@@ -519,7 +534,7 @@
   {
    "titulo": "Cláudia: a soja vale 59% da lavoura! #Shorts",
    "quando": "2026-12-27T03:12:47Z",
-   "views": 149,
+   "views": 151,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/vPdSBOnVkgM"
@@ -527,7 +542,7 @@
   {
    "titulo": "Paranaíta: a capital da energia de MT #Shorts",
    "quando": "2026-12-26T23:34:05Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ImZZMmTd7gc"
@@ -640,7 +655,7 @@
    "titulo": "Água Boa: Lagoa dos Buritis, o Cachote da cidade #Shorts",
    "quando": "2026-12-25T18:28:51Z",
    "views": 173,
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/ksBnh1i1w6g"
   },
@@ -711,7 +726,7 @@
   {
    "titulo": "Novo São Joaquim: terra do algodão e da soja #Shorts",
    "quando": "2026-12-24T16:19:21Z",
-   "views": 104,
+   "views": 107,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/sWwBWYPR3-U"
@@ -775,7 +790,7 @@
   {
    "titulo": "Luciara: safra de 61 milhões no Araguaia #Shorts",
    "quando": "2026-12-23T02:37:58Z",
-   "views": 119,
+   "views": 122,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/YzcsqMWFlBo"
@@ -803,25 +818,23 @@
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/wKV9ABxt5MI"
-  },
-  {
-   "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #Shorts",
-   "quando": "2026-12-22T17:19:58Z",
-   "views": 111,
-   "curtidas": 5,
-   "comentarios": 1,
-   "link": "https://youtu.be/MQZelL8_htU"
-  },
-  {
-   "titulo": "Pequena na população, gigante na colheita! #Shorts",
-   "quando": "2026-12-22T15:39:36Z",
-   "views": 75,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/di2O1VP47G0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #matogrossonomapa #matogrosso #tesouro",
+   "quando": "2026-12-31T14:55:51+0000",
+   "views": 226,
+   "segundos": 118,
+   "link": "https://www.facebook.com/reel/2484827522259130/"
+  },
+  {
+   "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #matogrossonomapa #matogrosso #portoestrela",
+   "quando": "2026-12-31T12:58:00+0000",
+   "views": 246,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1239982778693699/"
+  },
   {
    "titulo": "Gaúcha do Norte: mais de R$ 1,4 bi em soja por ano! #matogrossonomapa #mato #gauchadonorte",
    "quando": "2026-12-27T07:06:48+0000",
@@ -832,7 +845,7 @@
   {
    "titulo": "Nova Canaã do Norte: a maior Festa do Costelão de MT #matogrossonomapa #matogrosso #novacanaadonorte",
    "quando": "2026-12-27T05:19:07+0000",
-   "views": 188,
+   "views": 189,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1968521330801481/"
   },
@@ -846,14 +859,14 @@
   {
    "titulo": "Paranaíta: a capital da energia de MT #matogrossonomapa #matogrosso #paranaita",
    "quando": "2026-12-26T23:36:26+0000",
-   "views": 1950,
+   "views": 1952,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1158823536791916/"
   },
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #matogrossonomapa #matogrosso #carlinda",
    "quando": "2026-12-26T21:28:54+0000",
-   "views": 1840,
+   "views": 1842,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/4705311893073590/"
   },
@@ -1087,20 +1100,6 @@
    "views": 54,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1204868008741245/"
-  },
-  {
-   "titulo": "Cáceres nasceu vigiando o ouro e hoje vive do Rio Paraguai! #matogrossonomapa #matogrosso #caceres",
-   "quando": "2026-12-22T17:22:55+0000",
-   "views": 47,
-   "segundos": 114,
-   "link": "https://www.facebook.com/reel/1565222678779240/"
-  },
-  {
-   "titulo": "Pequena na população, gigante na colheita! #matogrossonomapa #matogrosso #santoantoniodoleste",
-   "quando": "2026-12-22T15:42:32+0000",
-   "views": 114,
-   "segundos": 115,
-   "link": "https://www.facebook.com/reel/1008922565247379/"
   }
  ],
  "pagina": {
@@ -1110,7 +1109,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3744,
-  "media_count": 182
+  "followers_count": 3745,
+  "media_count": 184
  }
 }
