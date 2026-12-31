@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-30T23:22:30+00:00",
+ "conferido": "2026-12-31T01:52:29+00:00",
  "reels": [
   {
    "id": "17972608596233509",
@@ -288,7 +288,7 @@
    "legenda": "Abdon Batista SC: a cidade de 40 km de lagos #catarinensenomapa #santacatarina #abdonbatista",
    "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
    "tipo": "REELS",
-   "curtidas": 95,
+   "curtidas": 98,
    "comentarios": 1,
    "comentarios_top": [
     "Amoo meu Abdon Batista!! 👏👏🙌"
@@ -313,8 +313,10 @@
    "tipo": "REELS",
    "curtidas": 51,
    "comentarios": 1,
-   "comentarios_top": [],
-   "comentarios_lidos": 0,
+   "comentarios_top": [
+    "𝑨𝒎𝒐 𝒐𝒃𝒓𝒊𝒈𝒂𝒅𝒐 𝒆𝒖 𝒎𝒐𝒓𝒐 𝒆𝒎 𝑻𝒊𝒋𝒖𝒄𝒂𝒔"
+   ],
+   "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
   },
   {
@@ -456,7 +458,7 @@
   {
    "titulo": "São João do Itaperiú: a maior fogueira do Sul, 35 metros! #Shorts",
    "quando": "2026-12-27T05:27:46Z",
-   "views": 835,
+   "views": 839,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/OvJwhNpHJ1k"
@@ -472,7 +474,7 @@
   {
    "titulo": "Witmarsum: leite, Salto Russo e a Estrela Azul de SC #Shorts",
    "quando": "2026-12-27T02:25:07Z",
-   "views": 388,
+   "views": 389,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/4WeMGj0i9wo"
@@ -544,7 +546,7 @@
   {
    "titulo": "Ponte Alta do Norte: PANFEST de graça e a madeira de Brasília #Shorts",
    "quando": "2026-12-26T05:29:45Z",
-   "views": 110,
+   "views": 111,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/4zPS9sB8VB0"
@@ -608,7 +610,7 @@
   {
    "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #Shorts",
    "quando": "2026-12-25T14:55:27Z",
-   "views": 104,
+   "views": 105,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ga9AcpoJ0Oc"
@@ -1055,7 +1057,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13618,
+  "followers_count": 13617,
   "media_count": 273
  }
 }

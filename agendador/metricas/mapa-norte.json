@@ -1,5 +1,5 @@
 {
- "conferido": "2026-12-30T23:22:30+00:00",
+ "conferido": "2026-12-31T01:52:29+00:00",
  "reels": [
   {
    "id": "18138556678782300",
@@ -399,10 +399,11 @@
     "Paraíso",
     "Mapa",
     "Mapa",
-    "Arapoema"
+    "Arapoema",
+    "Mapa"
    ],
-   "comentarios_lidos": 5,
-   "mapa_nos_comentarios": 2
+   "comentarios_lidos": 6,
+   "mapa_nos_comentarios": 3
   }
  ],
  "youtube": [
@@ -425,7 +426,7 @@
   {
    "titulo": "Colinas do Tocantins: nasceu da BR-153 e vive de abacaxi #Shorts",
    "quando": "2026-12-27T04:15:58Z",
-   "views": 174,
+   "views": 177,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/DUGtp0khX4E"
@@ -457,7 +458,7 @@
   {
    "titulo": "São Félix do Tocantins: o capim dourado do Jalapão #Shorts",
    "quando": "2026-12-26T21:16:02Z",
-   "views": 567,
+   "views": 569,
    "curtidas": 13,
    "comentarios": 4,
    "link": "https://youtu.be/DiSm7dZTaQE"
@@ -561,7 +562,7 @@
   {
    "titulo": "Pedra Branca do Amapari: a cidade do manganês e do ouro #Shorts",
    "quando": "2026-12-25T10:56:18Z",
-   "views": 409,
+   "views": 410,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/mLkJ2ryZuEA"
@@ -569,7 +570,7 @@
   {
    "titulo": "Parintins, a Ilha da Magia: o festival que para o Amazonas #Shorts",
    "quando": "2026-12-25T09:10:58Z",
-   "views": 590,
+   "views": 591,
    "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/OfvYkYPEInA"
@@ -585,7 +586,7 @@
   {
    "titulo": "Óbidos no Pará: mercado de 1926 de frente pro Amazonas #Shorts",
    "quando": "2026-12-25T05:09:25Z",
-   "views": 87,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/m1R8EX74Ilw"
@@ -649,7 +650,7 @@
   {
    "titulo": "Parauapebas: a maior mina de ferro do mundo #Shorts",
    "quando": "2026-12-23T19:27:30Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/RctdBFGqtEU"
@@ -920,7 +921,7 @@
   {
    "titulo": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
    "quando": "2026-12-24T17:29:20+0000",
-   "views": 220,
+   "views": 221,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1962331535174933/"
   },
@@ -955,7 +956,7 @@
   {
    "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #nortenomapa #amazonas #maraa",
    "quando": "2026-12-23T15:36:17+0000",
-   "views": 239,
+   "views": 240,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/2066839210676936/"
   },
@@ -1016,7 +1017,7 @@
  },
  "instagram_conta": {
   "username": "nortenomapa",
-  "followers_count": 106,
+  "followers_count": 105,
   "media_count": 184
  }
 }
