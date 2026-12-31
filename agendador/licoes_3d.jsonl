@@ -141,3 +141,4 @@
 {"quando": "31/12 16:44", "sigla": "MG", "cidade": "Catuji", "licao": "Cidade sem foto de marco: cartão de cachoeira precisa de cor, material e partes próprios para não repetir o de outra cidade.", "motor": ""}
 {"quando": "31/12 17:00", "sigla": "NO", "cidade": "Humaitá", "licao": "mata/floresta na fala só aceita lugar rural pelo validador (hectares)", "motor": "sem lugar de floresta nativa para Flona"}
 {"quando": "31/12 17:04", "sigla": "SP", "cidade": "Votuporanga", "licao": "Evite objeto de porta/armário em close na marcenaria; não repita escola/praça entre blocos.", "motor": ""}
+{"quando": "31/12 17:17", "sigla": "BR", "cidade": "Cotegipe", "licao": "Cidade sem marco: orla e centro funcionam; evitar citar boi se o pasto mostra ovelhas.", "motor": "pasto mostra ovelhas quando a fala diz boi"}
