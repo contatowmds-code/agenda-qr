@@ -124,3 +124,4 @@
 {"quando": "31/12 11:01", "sigla": "NO", "cidade": "Araguatins", "licao": "Fiz os cinco papéis sozinho (sem subagente). Cidade sem marco: praia, orla e subaquatico funcionam; evitar sitio sem objeto na fala.", "motor": ""}
 {"quando": "31/12 11:05", "sigla": "SC", "cidade": "Ponte Alta", "licao": "Ponte em ribeirinha fica coberta por árvore: usar camera longe.", "motor": ""}
 {"quando": "31/12 11:50", "sigla": "MT", "cidade": "Tesouro", "licao": "Cartão-postal de cachoeira repete tipo entre cidades: varie partes e cor; só uma cena por frase curta.", "motor": "papéis dos agentes feitos pelo próprio executor, sem subagentes"}
+{"quando": "31/12 12:23", "sigla": "SC", "cidade": "Flor do Sertão", "licao": "Cidade com nome de árvore: motor não tem ipê; cena de vale com etiqueta é o que sobra. Evitar lavoura 2x.", "motor": "sem molde de ipê amarelo/árvore símbolo"}
