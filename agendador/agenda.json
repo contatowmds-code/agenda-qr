@@ -317,5 +317,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3170750.mp4",
   "gh_asset": 979569509,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4200754-v2 Alto Bela Vista: a Capital Catarinense do",
+  "arquivo": "videos/mapa-sc-4200754-v2.mp4",
+  "legenda": "Alto Bela Vista: a Capital Catarinense do Coalho #catarinensenomapa #santacatarina #altobelavista",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2026-12-31T15:26:46-03:00",
+  "drive_id": "1KQND9i3KqA2ixSt0xF9iUTLjAzjVliZm",
+  "tamanho": 151018207,
+  "ia": true,
+  "sha256": "913a642d408fb3a0606fdbac5a4125204da245d5c27d4df28cefd966a507fb9c"
  }
 ]
