@@ -314,6 +314,9 @@
   "drive_id": "1PtYy0eyAoVKNGudg5jPSV8LJ9EfEd3-A",
   "tamanho": 168932404,
   "ia": true,
-  "sha256": "549b9798ef634f637b3523470d8acd26fdf66fce2d8f3b33600ba49b5705ffe4"
+  "sha256": "549b9798ef634f637b3523470d8acd26fdf66fce2d8f3b33600ba49b5705ffe4",
+  "erros": {
+   "cofre": "cofre: 408 Client Error: Request Timeout for url: https://uploads.github.com/repos/contatowmds-code/agenda-qr/releases/460257558/assets?name=mapa-sp-3522406.mp4"
+  }
  }
 ]
