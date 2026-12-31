@@ -287,7 +287,10 @@
   "drive_id": "11vb0B4csKQjwe9dQde-imObdsGyPMFtd",
   "tamanho": 162228955,
   "ia": true,
-  "sha256": "5bf0a1f90aceeabcfbb16114ac646fbb731a12eca352f38cedd4171c6d5590c8"
+  "sha256": "5bf0a1f90aceeabcfbb16114ac646fbb731a12eca352f38cedd4171c6d5590c8",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1702208.mp4",
+  "gh_asset": 978402209,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4213302 Ponte Alta: Capital Estadual da Moranga",
