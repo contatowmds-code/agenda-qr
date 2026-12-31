@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-31T18:25:15+00:00",
+ "conferido": "2026-12-31T21:25:38+00:00",
  "reels": [
+  {
+   "id": "18512086891108226",
+   "quando": "2026-12-31T19:25:29+0000",
+   "legenda": "Paial: a praia do povo é o Rio Uruguai #catarinensenomapa #santacatarina #paial",
+   "link": "https://www.instagram.com/reel/Dhn-Af8AU5_/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18664324405061510",
+   "quando": "2026-12-31T18:38:03+0000",
+   "legenda": "Alto Bela Vista: a Capital Catarinense do Coalho #catarinensenomapa #santacatarina #altobelavista",
+   "link": "https://www.instagram.com/reel/Dhn4omHpNZR/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18394670461230422",
    "quando": "2026-12-31T15:36:32+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dhnj3r4guud/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18108364370433112",
@@ -308,11 +326,12 @@
    "link": "https://www.instagram.com/reel/DhWjLIIh6Yr/",
    "tipo": "REELS",
    "curtidas": 98,
-   "comentarios": 1,
+   "comentarios": 2,
    "comentarios_top": [
-    "Amoo meu Abdon Batista!! 👏👏🙌"
+    "Amoo meu Abdon Batista!! 👏👏🙌",
+    "Abdon Batista"
    ],
-   "comentarios_lidos": 1,
+   "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
   },
   {
@@ -330,7 +349,7 @@
    "legenda": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
    "link": "https://www.instagram.com/reel/DhWBHexincF/",
    "tipo": "REELS",
-   "curtidas": 51,
+   "curtidas": 52,
    "comentarios": 1,
    "comentarios_top": [
     "𝑨𝒎𝒐 𝒐𝒃𝒓𝒊𝒈𝒂𝒅𝒐 𝒆𝒖 𝒎𝒐𝒓𝒐 𝒆𝒎 𝑻𝒊𝒋𝒖𝒄𝒂𝒔"
@@ -419,48 +438,38 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18104952689414443",
-   "quando": "2026-12-22T23:52:16+0000",
-   "legenda": "Palhoça: nasceu de casas de palha! #catarinensenomapa #santacatarina #palhoça",
-   "link": "https://www.instagram.com/reel/DhRRjUJBzvq/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "17953137015362080",
-   "quando": "2026-12-22T20:49:41+0000",
-   "legenda": "A capital catarinense da bolacha artesanal! #catarinensenomapa #santacatarina #saomartinho",
-   "link": "https://www.instagram.com/reel/DhQ8sXOhdtH/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Trinta",
-    "Arroio",
-    "Arroio Trinta santa Catarina",
-    "Arroio Trinta"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #Shorts",
-   "quando": "2026-12-31T15:32:31Z",
-   "views": 0,
+   "titulo": "Paial: a praia do povo é o Rio Uruguai #Shorts",
+   "quando": "2026-12-31T19:20:41Z",
+   "views": 38,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/5U0MdPDHUtY"
+  },
+  {
+   "titulo": "Alto Bela Vista: a Capital Catarinense do Coalho #Shorts",
+   "quando": "2026-12-31T18:33:51Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/1l3U3oR4Ba8"
+  },
+  {
+   "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #Shorts",
+   "quando": "2026-12-31T15:32:31Z",
+   "views": 43,
+   "curtidas": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/2act-RuSpfU"
   },
   {
    "titulo": "Ponte Alta: Capital Estadual da Moranga #Shorts",
    "quando": "2026-12-31T14:15:58Z",
-   "views": 28,
-   "curtidas": 1,
+   "views": 59,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/ArHU_vS_EPs"
   },
@@ -475,7 +484,7 @@
   {
    "titulo": "São João do Itaperiú: a maior fogueira do Sul, 35 metros! #Shorts",
    "quando": "2026-12-27T05:27:46Z",
-   "views": 841,
+   "views": 840,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/OvJwhNpHJ1k"
@@ -579,7 +588,7 @@
   {
    "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #Shorts",
    "quando": "2026-12-26T01:47:02Z",
-   "views": 101,
+   "views": 102,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/NpEBjDrE0iI"
@@ -611,7 +620,7 @@
   {
    "titulo": "Imbituba: Capital Nacional da Baleia Franca e Praia do Rosa #Shorts",
    "quando": "2026-12-25T17:42:41Z",
-   "views": 418,
+   "views": 419,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/0xSPGxX-PRs"
@@ -628,7 +637,7 @@
    "titulo": "Palma Sola: 7 mil moradores e 40 mil na Expo! #Shorts",
    "quando": "2026-12-25T14:55:27Z",
    "views": 105,
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/ga9AcpoJ0Oc"
   },
@@ -659,7 +668,7 @@
   {
    "titulo": "Mafra: a cidade do ouro verde e do mel mais premiado #Shorts",
    "quando": "2026-12-25T02:53:38Z",
-   "views": 70,
+   "views": 71,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/XMPY80ie7Zw"
@@ -723,7 +732,7 @@
   {
    "titulo": "Guatambu SC: 584 mil aves e história de balseiros #Shorts",
    "quando": "2026-12-23T10:20:56Z",
-   "views": 69,
+   "views": 70,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/D-PDLaQza8E"
@@ -751,25 +760,23 @@
    "curtidas": 18,
    "comentarios": 2,
    "link": "https://youtu.be/mdjRisR6TTo"
-  },
-  {
-   "titulo": "Palhoça: nasceu de casas de palha! #Shorts",
-   "quando": "2026-12-22T23:49:43Z",
-   "views": 331,
-   "curtidas": 4,
-   "comentarios": 1,
-   "link": "https://youtu.be/-zRCK7hVAR8"
-  },
-  {
-   "titulo": "A capital catarinense da bolacha artesanal! #Shorts",
-   "quando": "2026-12-22T20:47:40Z",
-   "views": 72,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/Od0ws7TdbZE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Paial: a praia do povo é o Rio Uruguai #catarinensenomapa #santacatarina #paial",
+   "quando": "2026-12-31T19:25:36+0000",
+   "views": 2,
+   "segundos": 99,
+   "link": "https://www.facebook.com/reel/1543453294317329/"
+  },
+  {
+   "titulo": "Alto Bela Vista: a Capital Catarinense do Coalho #catarinensenomapa #santacatarina #altobelavista",
+   "quando": "2026-12-31T18:38:10+0000",
+   "views": 40,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1766781135006389/"
+  },
   {
    "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #catarinensenomapa #santacatarina #flordose",
    "quando": "2026-12-31T15:36:37+0000",
@@ -780,7 +787,7 @@
   {
    "titulo": "Ponte Alta: Capital Estadual da Moranga #catarinensenomapa #santacatarina #pontealta",
    "quando": "2026-12-31T14:19:20+0000",
-   "views": 20,
+   "views": 26,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1859230918624671/"
   },
@@ -829,14 +836,14 @@
   {
    "titulo": "Dona Emma: casa enxaimel de 1924 e 67% da lavoura é fumo #catarinensenomapa #santacatarina #donaemma",
    "quando": "2026-12-26T19:48:17+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/2231156851109301/"
   },
   {
    "titulo": "Bocaina do Sul: Cachoeira de Pinheiro Marcado e a capital do vime #catarinensenomapa #santacatarina #bocainadosul",
    "quando": "2026-12-26T17:46:36+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1709858237403022/"
   },
@@ -920,7 +927,7 @@
   {
    "titulo": "Doutor Pedrinho: 63 m de queda no Véu da Noiva #catarinensenomapa #santacatarina #doutorpedrinho",
    "quando": "2026-12-25T16:24:59+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2144299042923150/"
   },
@@ -1035,20 +1042,6 @@
    "views": 13,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1695436378630797/"
-  },
-  {
-   "titulo": "Palhoça: nasceu de casas de palha! #catarinensenomapa #santacatarina #palhoça",
-   "quando": "2026-12-22T23:52:23+0000",
-   "views": 12,
-   "segundos": 110,
-   "link": "https://www.facebook.com/reel/2240779819981875/"
-  },
-  {
-   "titulo": "A capital catarinense da bolacha artesanal! #catarinensenomapa #santacatarina #saomartinho",
-   "quando": "2026-12-22T20:49:47+0000",
-   "views": 11,
-   "segundos": 92,
-   "link": "https://www.facebook.com/reel/1324119939892357/"
   }
  ],
  "pagina": {
@@ -1058,7 +1051,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13614,
-  "media_count": 275
+  "followers_count": 13613,
+  "media_count": 277
  }
 }

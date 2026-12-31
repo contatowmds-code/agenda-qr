@@ -1,15 +1,24 @@
 {
- "conferido": "2026-12-31T18:25:15+00:00",
+ "conferido": "2026-12-31T21:25:38+00:00",
  "reels": [
+  {
+   "id": "18104719970434250",
+   "quando": "2026-12-31T19:51:27+0000",
+   "legenda": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #paranaensenomapa #parana #alvoradadosul",
+   "link": "https://www.instagram.com/reel/DhoBA9bMIzU/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18356411938282838",
    "quando": "2026-12-31T17:58:47+0000",
    "legenda": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #paranaensenomapa #parana #guamiranga",
    "link": "https://www.instagram.com/reel/Dhn0NkyBJZ0/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18173886436484524",
@@ -18,12 +27,13 @@
    "link": "https://www.instagram.com/reel/DhnsUjwnwDA/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 2,
+   "comentarios": 3,
    "comentarios_top": [
+    "Cruzmaltina",
     "Kkkkkk",
     "Até que enfim"
    ],
-   "comentarios_lidos": 2,
+   "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
   },
   {
@@ -32,7 +42,7 @@
    "legenda": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "link": "https://www.instagram.com/reel/DhnX5d1tKvX/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -443,36 +453,30 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18197456818409194",
-   "quando": "2026-12-23T01:00:48+0000",
-   "legenda": "Cornélio Procópio nasceu numa parada de trem #paranaensenomapa #parana #cornelioprocopio",
-   "link": "https://www.instagram.com/reel/DhRZZxSQIyU/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Faz guairaça"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #Shorts",
+   "quando": "2026-12-31T19:47:49Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ebPztzLaaPU"
+  },
+  {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #Shorts",
    "quando": "2026-12-31T17:55:55Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 14,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/V6lD9VWltdI"
   },
   {
    "titulo": "Roncador: a terra do perohê com 30 cachoeiras #Shorts",
    "quando": "2026-12-31T16:47:02Z",
-   "views": 3,
-   "curtidas": 0,
+   "views": 12,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/O9PfmMf_VsU"
   },
@@ -487,7 +491,7 @@
   {
    "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #Shorts",
    "quando": "2026-12-27T07:44:03Z",
-   "views": 1006,
+   "views": 1007,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/uUMeBMWWHM8"
@@ -495,7 +499,7 @@
   {
    "titulo": "São João: onde só a soja rende R$ 197 milhões #Shorts",
    "quando": "2026-12-27T05:36:05Z",
-   "views": 165,
+   "views": 166,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/td_hjkrQZWw"
@@ -503,7 +507,7 @@
   {
    "titulo": "Congonhinhas: já foi distrito e virou a sede do município! #Shorts",
    "quando": "2026-12-27T03:47:58Z",
-   "views": 43,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9a-2ewYgV88"
@@ -511,7 +515,7 @@
   {
    "titulo": "Sabáudia: nome italiano e soja a perder de vista #Shorts",
    "quando": "2026-12-27T01:47:46Z",
-   "views": 101,
+   "views": 102,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/Xmxh_vHfPw4"
@@ -519,7 +523,7 @@
   {
    "titulo": "Ivaí PR: erva-mate, fumo e dois rios #Shorts",
    "quando": "2026-12-27T00:22:04Z",
-   "views": 110,
+   "views": 111,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/XeANju_9R7Y"
@@ -527,7 +531,7 @@
   {
    "titulo": "Iretama: a terra das colmeias com água quentinha #Shorts",
    "quando": "2026-12-26T22:02:03Z",
-   "views": 99,
+   "views": 100,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Mv0yZrQlPbE"
@@ -543,7 +547,7 @@
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #Shorts",
    "quando": "2026-12-26T15:58:00Z",
-   "views": 122,
+   "views": 123,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/xyHsiI3jQUk"
@@ -567,7 +571,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #Shorts",
    "quando": "2026-12-26T10:06:58Z",
-   "views": 99,
+   "views": 100,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Bl4Gtm6Rd4I"
@@ -575,7 +579,7 @@
   {
    "titulo": "Teixeira Soares: a cidade que nasceu da estação de trem #Shorts",
    "quando": "2026-12-26T07:58:21Z",
-   "views": 76,
+   "views": 80,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MbC-qNc2rWs"
@@ -623,7 +627,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #Shorts",
    "quando": "2026-12-25T20:03:36Z",
-   "views": 118,
+   "views": 120,
    "curtidas": 8,
    "comentarios": 3,
    "link": "https://youtu.be/qbKQtrNIPLg"
@@ -671,7 +675,7 @@
   {
    "titulo": "Doutor Ulysses: a maior gruta do Paraná fica numa cidade de 5 mil #Shorts",
    "quando": "2026-12-25T04:25:12Z",
-   "views": 128,
+   "views": 130,
    "curtidas": 5,
    "comentarios": 2,
    "link": "https://youtu.be/Z6en9qgSI9U"
@@ -679,7 +683,7 @@
   {
    "titulo": "General Carneiro: a cidade que marcou -7,8°C #Shorts",
    "quando": "2026-12-25T00:50:55Z",
-   "views": 198,
+   "views": 199,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/DeshFfufY6Q"
@@ -767,39 +771,38 @@
   {
    "titulo": "Moreira Sales: 41 milhões de ovos por ano! #Shorts",
    "quando": "2026-12-23T03:51:34Z",
-   "views": 240,
+   "views": 244,
    "curtidas": 4,
    "comentarios": 2,
    "link": "https://youtu.be/LxqrdFxWC8c"
-  },
-  {
-   "titulo": "Cornélio Procópio nasceu numa parada de trem #Shorts",
-   "quando": "2026-12-23T00:58:15Z",
-   "views": 148,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/E9f_NkZN_3o"
   }
  ],
  "facebook": [
   {
+   "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #paranaensenomapa #parana #alvoradadosul",
+   "quando": "2026-12-31T19:51:34+0000",
+   "views": 14,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/874744352400401/"
+  },
+  {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #paranaensenomapa #parana #guamiranga",
    "quando": "2026-12-31T17:58:53+0000",
-   "views": 3,
+   "views": 76,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1134083403013703/"
   },
   {
    "titulo": "Roncador: a terra do perohê com 30 cachoeiras #paranaensenomapa #parana #roncador",
    "quando": "2026-12-31T16:51:29+0000",
-   "views": 6,
+   "views": 25,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1129899596768067/"
   },
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "quando": "2026-12-31T13:51:10+0000",
-   "views": 8,
+   "views": 9,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1479742717165143/"
   },
@@ -876,7 +879,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13808,
+   "views": 13835,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -890,7 +893,7 @@
   {
    "titulo": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "quando": "2026-12-26T06:30:09+0000",
-   "views": 71,
+   "views": 72,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/29544222195247804/"
   },
@@ -925,7 +928,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 7955,
+   "views": 7979,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -1054,13 +1057,6 @@
    "views": 46,
    "segundos": 132,
    "link": "https://www.facebook.com/reel/2632506063930983/"
-  },
-  {
-   "titulo": "Cornélio Procópio nasceu numa parada de trem #paranaensenomapa #parana #cornelioprocopio",
-   "quando": "2026-12-23T01:00:54+0000",
-   "views": 64,
-   "segundos": 115,
-   "link": "https://www.facebook.com/reel/1979315876781076/"
   }
  ],
  "pagina": {
@@ -1071,6 +1067,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 374,
-  "media_count": 198
+  "media_count": 199
  }
 }

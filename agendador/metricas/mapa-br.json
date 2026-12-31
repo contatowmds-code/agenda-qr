@@ -1,6 +1,16 @@
 {
- "conferido": "2026-12-31T18:25:15+00:00",
+ "conferido": "2026-12-31T21:25:38+00:00",
  "reels": [
+  {
+   "id": "18089673407749201",
+   "quando": "2026-12-31T20:21:58+0000",
+   "legenda": "Cotegipe: a capital do alho do oeste baiano #brasilnomapa #bahia #cotegipe",
+   "link": "https://www.instagram.com/reel/DhoEos3BG4m/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18102733469689098",
    "quando": "2026-12-31T16:28:08+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dhnp24MxRqh/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17934440937434297",
@@ -380,18 +389,17 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18133881094637488",
-   "quando": "2026-12-22T19:22:09+0000",
-   "legenda": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #brasilnomapa #brasil #axixa",
-   "link": "https://www.instagram.com/reel/DhQyl5fvEwK/",
-   "tipo": "REELS",
-   "curtidas": 3,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Cotegipe: a capital do alho do oeste baiano #Shorts",
+   "quando": "2026-12-31T20:19:31Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0s9GId4PtSo"
+  },
   {
    "titulo": "Pedra Branca do Amapari: bolo de 32 metros no aniversário! #Shorts",
    "quando": "2026-12-31T16:25:23Z",
@@ -427,7 +435,7 @@
   {
    "titulo": "Campinas: o Mercadão de 1908 e a terra do figo #Shorts",
    "quando": "2026-12-27T04:33:17Z",
-   "views": 5,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/XMfc1WiDx40"
@@ -451,7 +459,7 @@
   {
    "titulo": "Porto Velho: as 3 caixas d'água que viraram a bandeira #Shorts",
    "quando": "2026-12-26T20:53:39Z",
-   "views": 17,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/gsOfqLsGkUU"
@@ -539,7 +547,7 @@
   {
    "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #Shorts",
    "quando": "2026-12-25T20:38:31Z",
-   "views": 10,
+   "views": 12,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/dLHnm_rKU6Y"
@@ -619,7 +627,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 14,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -651,7 +659,7 @@
   {
    "titulo": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #Shorts",
    "quando": "2026-12-23T16:40:14Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h5XycDXsusE"
@@ -703,17 +711,16 @@
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/fQIqKkTOxhA"
-  },
-  {
-   "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #Shorts",
-   "quando": "2026-12-22T19:19:11Z",
-   "views": 16,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/98Cw9_1uKsk"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Cotegipe: a capital do alho do oeste baiano #brasilnomapa #bahia #cotegipe",
+   "quando": "2026-12-31T20:43:58+0000",
+   "views": 1,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1176502051942417/"
+  },
   {
    "titulo": "Pedra Branca do Amapari: bolo de 32 metros no aniversário! #brasilnomapa #amapa #pedrabrancadoamapari",
    "quando": "2026-12-31T16:54:21+0000",
@@ -724,7 +731,7 @@
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
    "quando": "2026-12-31T15:50:03+0000",
-   "views": 6,
+   "views": 22,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1547190330615672/"
   },
@@ -986,13 +993,6 @@
    "views": 211,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1869136537543197/"
-  },
-  {
-   "titulo": "Axixá (MA): a cidade com nome de árvore já foi riscada do mapa #brasilnomapa #brasil #axixa",
-   "quando": "2026-12-22T19:40:54+0000",
-   "views": 246,
-   "segundos": 112,
-   "link": "https://www.facebook.com/reel/2641122449737920/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 169
+  "media_count": 170
  }
 }

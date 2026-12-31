@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-31T18:25:15+00:00",
+ "conferido": "2026-12-31T21:25:38+00:00",
  "reels": [
+  {
+   "id": "18123535526594435",
+   "quando": "2026-12-31T19:56:50+0000",
+   "legenda": "Catuji: Carnatuji e a Cachoeira da Fumaça #mineironomapa #minasgerais #catuji",
+   "link": "https://www.instagram.com/reel/DhoBt0MsX9u/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18118344338262136",
+   "quando": "2026-12-31T18:29:27+0000",
+   "legenda": "Varjão de Minas: café arábica de R$ 190 milhões #mineironomapa #minasgerais #varjaodeminas",
+   "link": "https://www.instagram.com/reel/Dhn3udehoDC/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "18181031812456024",
    "quando": "2026-12-31T16:03:11+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/Dhnm__CgJEA/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18031652315928348",
@@ -31,7 +49,7 @@
    "legenda": "Nova Serrana: a capital nacional do calçado esportivo! #mineironomapa #minasgerais #novaserrana",
    "link": "https://www.instagram.com/reel/DhcPGJ6R8L-/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 6,
    "comentarios_top": [
     "Matozinhos🔥",
@@ -446,31 +464,29 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17900065974426444",
-   "quando": "2026-12-22T23:17:55+0000",
-   "legenda": "Serra dos Aimorés já foi Quilômetro 158! #mineironomapa #minasgerais #serradosaimores",
-   "link": "https://www.instagram.com/reel/DhRNoxpT_hq/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
-  },
-  {
-   "id": "17918236242592119",
-   "quando": "2026-12-22T21:02:40+0000",
-   "legenda": "Já imaginou um mar no meio de Minas? Elói Mendes! #mineironomapa #minasgerais #eloimendes",
-   "link": "https://www.instagram.com/reel/DhQ-KkzIwqc/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #Shorts",
+   "quando": "2026-12-31T19:54:14Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/cov10x2lE-A"
+  },
+  {
+   "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #Shorts",
+   "quando": "2026-12-31T18:26:37Z",
+   "views": 30,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/3WH0nXzrvpI"
+  },
+  {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #Shorts",
    "quando": "2026-12-31T15:59:42Z",
-   "views": 20,
+   "views": 27,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q4e0AalE-es"
@@ -478,8 +494,8 @@
   {
    "titulo": "Moema: a cidade que nasceu de um tombo de rapadura #Shorts",
    "quando": "2026-12-31T13:55:24Z",
-   "views": 8,
-   "curtidas": 0,
+   "views": 12,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IvGzNeFAGRI"
   },
@@ -510,7 +526,7 @@
   {
    "titulo": "Varginha: líder em exportação de café do Brasil! #Shorts",
    "quando": "2026-12-27T00:08:05Z",
-   "views": 198,
+   "views": 199,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/_8BAe4WugsY"
@@ -558,7 +574,7 @@
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #Shorts",
    "quando": "2026-12-26T09:51:43Z",
-   "views": 241,
+   "views": 243,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/VVL8QBN_-C8"
@@ -591,7 +607,7 @@
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #Shorts",
    "quando": "2026-12-26T02:05:02Z",
    "views": 119,
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/2Vhm9kd3RAs"
   },
@@ -638,7 +654,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 147,
+   "views": 149,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -670,7 +686,7 @@
   {
    "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
    "quando": "2026-12-25T02:00:35Z",
-   "views": 92,
+   "views": 94,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bTnKeGxEhR8"
@@ -694,7 +710,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 385,
+   "views": 387,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -702,7 +718,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 475,
+   "views": 476,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -734,7 +750,7 @@
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
    "quando": "2026-12-23T12:24:40Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
@@ -770,36 +786,34 @@
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Ui4o1m6h3-Q"
-  },
-  {
-   "titulo": "Serra dos Aimorés já foi Quilômetro 158! #Shorts",
-   "quando": "2026-12-22T23:15:35Z",
-   "views": 169,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/B7WwYQg18do"
-  },
-  {
-   "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #Shorts",
-   "quando": "2026-12-22T21:00:29Z",
-   "views": 263,
-   "curtidas": 9,
-   "comentarios": 3,
-   "link": "https://youtu.be/OTznNAoeIx4"
   }
  ],
  "facebook": [
   {
+   "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #mineironomapa #minasgerais #catuji",
+   "quando": "2026-12-31T19:56:57+0000",
+   "views": 0,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1751836503142303/"
+  },
+  {
+   "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #mineironomapa #minasgerais #varjaodeminas",
+   "quando": "2026-12-31T18:29:33+0000",
+   "views": 1,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1531145765640975/"
+  },
+  {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #mineironomapa #minasgerais #carbonita",
    "quando": "2026-12-31T16:03:17+0000",
-   "views": 50,
+   "views": 178,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/2180328385917006/"
   },
   {
    "titulo": "Moema: a cidade que nasceu de um tombo de rapadura #mineironomapa #minasgerais #moema",
    "quando": "2026-12-31T13:57:41+0000",
-   "views": 11,
+   "views": 20,
    "segundos": 97,
    "link": "https://www.facebook.com/reel/1700839421453193/"
   },
@@ -827,7 +841,7 @@
   {
    "titulo": "Varginha: líder em exportação de café do Brasil! #mineironomapa #minasgerais #varginha",
    "quando": "2026-12-27T00:11:04+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/3091113634569910/"
   },
@@ -1054,20 +1068,6 @@
    "views": 8,
    "segundos": 124,
    "link": "https://www.facebook.com/reel/1486121483020343/"
-  },
-  {
-   "titulo": "Serra dos Aimorés já foi Quilômetro 158! #mineironomapa #minasgerais #serradosaimores",
-   "quando": "2026-12-22T23:18:01+0000",
-   "views": 1,
-   "segundos": 114,
-   "link": "https://www.facebook.com/reel/1946530610112148/"
-  },
-  {
-   "titulo": "Já imaginou um mar no meio de Minas? Elói Mendes! #mineironomapa #minasgerais #eloimendes",
-   "quando": "2026-12-22T21:02:45+0000",
-   "views": 4,
-   "segundos": 118,
-   "link": "https://www.facebook.com/reel/1676090143360301/"
   }
  ],
  "pagina": {
@@ -1077,7 +1077,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3576,
-  "media_count": 197
+  "followers_count": 3577,
+  "media_count": 199
  }
 }
