@@ -822,7 +822,10 @@
   "drive_id": "1RWTaXefP9qW9GxZ6h8Yrq2h9zCPgKOO8",
   "tamanho": 168378758,
   "ia": true,
-  "sha256": "831e53e9d048d3accb6e67027031537681c0382b0f3cdeba68640d68bd1275fc"
+  "sha256": "831e53e9d048d3accb6e67027031537681c0382b0f3cdeba68640d68bd1275fc",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-5208509.mp4",
+  "gh_asset": 984624971,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 3541307 Presidente Epitácio: ponte de 2.550 m sobre ",
