@@ -1,5 +1,5 @@
 {
- "conferido": "2027-01-01T10:58:57+00:00",
+ "conferido": "2027-01-01T13:59:03+00:00",
  "reels": [
   {
    "id": "17921663835553140",
@@ -7,9 +7,14 @@
    "legenda": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
    "link": "https://www.instagram.com/reel/Dhpnj9Ah__b/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Essa quilometragem aí tá errado einnn kkkkkkkkk"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17943961188125843",
@@ -31,7 +36,7 @@
    "legenda": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #matogrossonomapa #matogrosso #torixoreu",
    "link": "https://www.instagram.com/reel/DhojrJVhnOp/",
    "tipo": "REELS",
-   "curtidas": 16,
+   "curtidas": 29,
    "comentarios": 0
   },
   {
@@ -58,7 +63,7 @@
    "legenda": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #matogrossonomapa #mt #araguaiana",
    "link": "https://www.instagram.com/reel/Dhn5a5avXZe/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -121,7 +126,7 @@
    "legenda": "Cláudia: a soja vale 59% da lavoura! #matogrossonomapa #matogrosso #claudia",
    "link": "https://www.instagram.com/reel/Dhb79Bth21c/",
    "tipo": "REELS",
-   "curtidas": 128,
+   "curtidas": 129,
    "comentarios": 13,
    "comentarios_top": [
     "Claudinha do amor",
@@ -458,12 +463,7 @@
    "link": "https://www.instagram.com/reel/DhS_e2sJe2s/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "São pedro da cipa por favor"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18666898099034816",
@@ -488,8 +488,8 @@
   {
    "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #Shorts",
    "quando": "2027-01-01T10:48:58Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 119,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/ndkQGknx2Xs"
   },
@@ -504,7 +504,7 @@
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #Shorts",
    "quando": "2027-01-01T00:50:35Z",
-   "views": 83,
+   "views": 105,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/mNZqs1GRuZc"
@@ -512,7 +512,7 @@
   {
    "titulo": "São José do Brejo do Cruz: a 2ª menor cidade da Paraíba #Shorts",
    "quando": "2026-12-31T23:04:35Z",
-   "views": 79,
+   "views": 85,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NTWus9fSgSs"
@@ -520,7 +520,7 @@
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #Shorts",
    "quando": "2026-12-31T21:08:21Z",
-   "views": 1011,
+   "views": 1012,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/ItjHS6sZkak"
@@ -528,7 +528,7 @@
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #Shorts",
    "quando": "2026-12-31T18:41:30Z",
-   "views": 135,
+   "views": 142,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/QCTmwFamZ_I"
@@ -536,7 +536,7 @@
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #Shorts",
    "quando": "2026-12-31T14:52:59Z",
-   "views": 231,
+   "views": 236,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/F86jRZhDHqY"
@@ -544,7 +544,7 @@
   {
    "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #Shorts",
    "quando": "2026-12-31T12:55:39Z",
-   "views": 206,
+   "views": 218,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/YC4VxvlumoA"
@@ -776,7 +776,7 @@
   {
    "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #Shorts",
    "quando": "2026-12-23T17:57:17Z",
-   "views": 192,
+   "views": 194,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/0AeBp7RAXSM"
@@ -810,56 +810,56 @@
   {
    "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
    "quando": "2027-01-01T10:46:30+0000",
-   "views": 8,
+   "views": 237,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1054276280398435/"
   },
   {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #matogrossonomapa #rn #vicosa",
    "quando": "2027-01-01T02:51:00+0000",
-   "views": 6,
+   "views": 9,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1802709794525692/"
   },
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #matogrossonomapa #matogrosso #torixoreu",
    "quando": "2027-01-01T00:53:13+0000",
-   "views": 266,
+   "views": 312,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2269052094020885/"
   },
   {
    "titulo": "São José do Brejo do Cruz: a 2ª menor cidade da Paraíba #matogrossonomapa #paraiba #saojosedobrejodocruz",
    "quando": "2026-12-31T23:07:09+0000",
-   "views": 10,
+   "views": 11,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1229659142730428/"
   },
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #mtnomapa #matogrosso #saltodoceu",
    "quando": "2026-12-31T21:10:55+0000",
-   "views": 227,
+   "views": 237,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1971123807599347/"
   },
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #matogrossonomapa #mt #araguaiana",
    "quando": "2026-12-31T18:44:25+0000",
-   "views": 270,
+   "views": 279,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1549025493820686/"
   },
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #matogrossonomapa #matogrosso #tesouro",
    "quando": "2026-12-31T14:55:51+0000",
-   "views": 284,
+   "views": 296,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/2484827522259130/"
   },
   {
    "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #matogrossonomapa #matogrosso #portoestrela",
    "quando": "2026-12-31T12:58:00+0000",
-   "views": 344,
+   "views": 350,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1239982778693699/"
   },
@@ -873,7 +873,7 @@
   {
    "titulo": "Nova Canaã do Norte: a maior Festa do Costelão de MT #matogrossonomapa #matogrosso #novacanaadonorte",
    "quando": "2026-12-27T05:19:07+0000",
-   "views": 189,
+   "views": 190,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1968521330801481/"
   },
@@ -887,14 +887,14 @@
   {
    "titulo": "Paranaíta: a capital da energia de MT #matogrossonomapa #matogrosso #paranaita",
    "quando": "2026-12-26T23:36:26+0000",
-   "views": 1964,
+   "views": 1967,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1158823536791916/"
   },
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #matogrossonomapa #matogrosso #carlinda",
    "quando": "2026-12-26T21:28:54+0000",
-   "views": 1844,
+   "views": 1846,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/4705311893073590/"
   },
@@ -922,7 +922,7 @@
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #matogrossonomapa #mt #terranovadonorte",
    "quando": "2026-12-26T11:00:41+0000",
-   "views": 2405,
+   "views": 2407,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1203103552406006/"
   },
@@ -957,7 +957,7 @@
   {
    "titulo": "Nossa Senhora do Livramento: o Banana Folia e o ouro de Cocais #matogrossonomapa #matogrosso #livramento",
    "quando": "2026-12-26T01:16:02+0000",
-   "views": 25,
+   "views": 26,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1210273908638202/"
   },
@@ -999,7 +999,7 @@
   {
    "titulo": "Pontal do Araguaia: a cidade sem mar mas com praia de rio no Araguaia #matogrossonomapa #matogrosso #pontaldoaraguaia",
    "quando": "2026-12-25T11:41:03+0000",
-   "views": 352,
+   "views": 354,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1176825218052027/"
   },
@@ -1041,7 +1041,7 @@
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #matogrossonomapa #mato_grosso #itanhanga",
    "quando": "2026-12-24T19:45:32+0000",
-   "views": 1240,
+   "views": 1243,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1163781819871354/"
   },
@@ -1095,7 +1095,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3746,
+  "followers_count": 3753,
   "media_count": 190
  }
 }

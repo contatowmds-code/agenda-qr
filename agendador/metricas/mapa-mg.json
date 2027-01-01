@@ -1,5 +1,5 @@
 {
- "conferido": "2027-01-01T10:58:57+00:00",
+ "conferido": "2027-01-01T13:59:03+00:00",
  "reels": [
   {
    "id": "18050616200847574",
@@ -7,7 +7,7 @@
    "legenda": "Theobroma (RO): a cidade com o nome científico do cacau! #mineironomapa #rondonia #theobroma",
    "link": "https://www.instagram.com/reel/DhpkTxAxpIL/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "insights_erro": "(#10) Application does not have permission for this action"
   },
@@ -465,15 +465,15 @@
   {
    "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #Shorts",
    "quando": "2027-01-01T10:14:39Z",
-   "views": 1,
-   "curtidas": 1,
+   "views": 160,
+   "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/crHscqR4ySA"
   },
   {
    "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #Shorts",
    "quando": "2027-01-01T03:58:41Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zcgdANxPCKo"
@@ -489,7 +489,7 @@
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #Shorts",
    "quando": "2026-12-31T23:50:20Z",
-   "views": 164,
+   "views": 169,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/bmjb7M8UwZs"
@@ -497,7 +497,7 @@
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #Shorts",
    "quando": "2026-12-31T21:56:11Z",
-   "views": 122,
+   "views": 125,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nUexNcXEU_k"
@@ -505,7 +505,7 @@
   {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #Shorts",
    "quando": "2026-12-31T19:54:14Z",
-   "views": 91,
+   "views": 96,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/cov10x2lE-A"
@@ -513,7 +513,7 @@
   {
    "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #Shorts",
    "quando": "2026-12-31T18:26:37Z",
-   "views": 56,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3WH0nXzrvpI"
@@ -521,7 +521,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #Shorts",
    "quando": "2026-12-31T15:59:42Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q4e0AalE-es"
@@ -665,7 +665,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 92,
+   "views": 93,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -787,7 +787,7 @@
   {
    "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #mineironomapa #rondonia #theobroma",
    "quando": "2027-01-01T10:18:05+0000",
-   "views": 1,
+   "views": 236,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1631399405494819/"
   },
@@ -836,7 +836,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #mineironomapa #minasgerais #carbonita",
    "quando": "2026-12-31T16:03:17+0000",
-   "views": 206,
+   "views": 207,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/2180328385917006/"
   },
@@ -1067,12 +1067,12 @@
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 38,
-  "fan_count": 38
+  "followers_count": 39,
+  "fan_count": 39
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3579,
+  "followers_count": 3583,
   "media_count": 204
  }
 }
