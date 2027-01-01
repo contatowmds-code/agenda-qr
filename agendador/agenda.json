@@ -499,5 +499,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-2610103.mp4",
   "gh_asset": 982529149,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3516200-v2 Franca: a Capital do Calçado, 29 milhões ",
+  "arquivo": "videos/mapa-sp-3516200-v2.mp4",
+  "legenda": "Franca: a Capital do Calçado, 29 milhões de pares por ano #paulistanomapa #sp #franca",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T12:15:00-03:00",
+  "drive_id": "1oel79YUon5WjhxAYBIkoMLk9kfb4sp-0",
+  "tamanho": 165958277,
+  "ia": true,
+  "sha256": "5a8686be4fbdc1ea13e4b1ce1b14f66d4d0faf9adbbef99702492553a4076e9f"
  }
 ]
