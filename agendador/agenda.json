@@ -679,5 +679,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-2202026.mp4",
   "gh_asset": 982957827,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 2701605 Canapi, AL: a cidade que nasceu de uma po",
+  "arquivo": "videos/mapa-norte-2701605.mp4",
+  "legenda": "Canapi, AL: a cidade que nasceu de uma ponte em 1948 #nortenomapa #alagoas #canapi",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T18:48:00-03:00",
+  "drive_id": "1-x3odaHrjXCDA1ZWU-4QgVqs9UByCuSS",
+  "tamanho": 160841427,
+  "ia": true,
+  "sha256": "67ecef9508832bccfdc5edfea49fb915826ed48da8aa87ab0089ab95d30a7379"
  }
 ]
