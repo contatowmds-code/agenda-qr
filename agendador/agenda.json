@@ -725,7 +725,10 @@
   "drive_id": "1-x3odaHrjXCDA1ZWU-4QgVqs9UByCuSS",
   "tamanho": 160841427,
   "ia": true,
-  "sha256": "67ecef9508832bccfdc5edfea49fb915826ed48da8aa87ab0089ab95d30a7379"
+  "sha256": "67ecef9508832bccfdc5edfea49fb915826ed48da8aa87ab0089ab95d30a7379",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-2701605.mp4",
+  "gh_asset": 983164823,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 1502103 Cametá: 8% do açaí do Brasil sai daqui!",
