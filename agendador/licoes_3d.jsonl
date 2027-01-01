@@ -158,3 +158,4 @@
 {"quando": "31/12 22:18", "sigla": "SC", "cidade": "Figueirão", "licao": "Em cartão livre, use cupula para copa; esfera não aparece como copa.", "motor": "bloco quemsabe acusa falta de cena própria mesmo sendo automático"}
 {"quando": "31/12 22:26", "sigla": "PR", "cidade": "Marquinho", "licao": "Cidade pequena sem marco: o cartão vira o marco histórico do nome (IBGE); fala e cena combinam.", "motor": "validador exige cena própria para quemsabe mesmo sendo automático"}
 {"quando": "31/12 22:38", "sigla": "RS", "cidade": "Mazagão", "licao": "Cidade de outro estado: cartão de cachoeira precisa de medidas e partes próprias para não repetir outro vídeo.", "motor": "passo gera 2ª cena sem acao em trabalho; aviso quemsabe falso"}
+{"quando": "31/12 23:06", "sigla": "NO", "cidade": "Maruim", "licao": "quemsabe precisa de entrada no cenas.json ou o fiscal acusa bloco faltando.", "motor": "guia diz que quemsabe é automático mas o fiscal exige a chave em cenas.json"}
