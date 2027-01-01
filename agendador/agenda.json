@@ -379,5 +379,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-1302702.mp4",
   "gh_asset": 982119067,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 2802304 Frei Paulo: 134 países num museu do sertã",
+  "arquivo": "videos/mapa-norte-2802304.mp4",
+  "legenda": "Frei Paulo: 134 países num museu do sertão! #nortenomapa #sergipe #freipaulo",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T12:18:00-03:00",
+  "drive_id": "1zLh9un26JALXCdcuOqb9m5IdhVnYzSvG",
+  "tamanho": 166986823,
+  "ia": true,
+  "sha256": "6b485d5ff1ee7cac075b0f109d0b56f4779f5c495c2fa39397fb54b40ac22896"
  }
 ]
