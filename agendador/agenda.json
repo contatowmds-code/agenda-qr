@@ -439,5 +439,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-2703908.mp4",
   "gh_asset": 982279024,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4107553 Farol: o nome nasceu num cruzamento e 98% da",
+  "arquivo": "videos/mapa-pr-4107553.mp4",
+  "legenda": "Farol: o nome nasceu num cruzamento e 98% das lavouras são soja e milho #paranaensenomapa #parana #farol",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T12:06:00-03:00",
+  "drive_id": "1Y5CIWfzvuolEAA4PdnLJMO3a9xCrFkvx",
+  "tamanho": 162328885,
+  "ia": true,
+  "sha256": "bc43a76ef9da679dd186b9b8124a4c1da959aa1e9fc1f66a727a172db6b85bc0"
  }
 ]
