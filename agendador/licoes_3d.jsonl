@@ -166,3 +166,4 @@
 {"quando": "01/01 00:32", "sigla": "RS", "cidade": "Caucaia", "licao": "Nome de lugar com fruta (Lagoa do Banana) puxa o objeto da fruta; force outro objeto ou tire a palavra da fala.", "motor": "papéis dos agentes feitos pelo diretor, sem subagentes"}
 {"quando": "01/01 00:48", "sigla": "MG", "cidade": "Varre-Sai", "licao": "Cidade pequena de outro estado: cartão = portal do parque de eventos citado pela prefeitura", "motor": ""}
 {"quando": "01/01 00:56", "sigla": "NO", "cidade": "Água Fria", "licao": "Cidade sem marco famoso: combine torre de pedra + 'Estrada Real' do nome; tipos portal, monumento e livre já estavam usados pelos últimos vídeos.", "motor": "passo avisa 'sem acao' mesmo com acao colher definida"}
+{"quando": "01/01 01:23", "sigla": "BR", "cidade": "São João da Baliza", "licao": "Cidade sem marco: tipo de cartão-postal que não abriu nos últimos 8 vídeos (torre passou; portal, livre e monumento foram recusados).", "motor": ""}
