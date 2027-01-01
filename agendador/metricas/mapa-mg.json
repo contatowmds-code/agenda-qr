@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T02:58:13+00:00",
+ "conferido": "2027-01-01T05:28:19+00:00",
  "reels": [
+  {
+   "id": "18105398837443430",
+   "quando": "2027-01-01T04:01:40+0000",
+   "legenda": "Varre-Sai: a Capital Estadual do Café do RJ #mineironomapa #rj #varresai",
+   "link": "https://www.instagram.com/reel/Dho5Qf-BttD/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18162969127517978",
    "quando": "2027-01-01T01:59:59+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhorVFfMv05/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18123998741091833",
@@ -44,7 +53,7 @@
    "legenda": "Varjão de Minas: café arábica de R$ 190 milhões #mineironomapa #minasgerais #varjaodeminas",
    "link": "https://www.instagram.com/reel/Dhn3udehoDC/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -79,12 +88,12 @@
    "curtidas": 8,
    "comentarios": 6,
    "comentarios_top": [
+    "Prata mg pfv",
+    "Prata mg pfv",
+    "Central de Minas MG",
     "Matozinhos🔥",
     "Capim Branco MG",
-    "Ae🤓",
-    "Prata mg pfv",
-    "Prata mg pfv",
-    "Central de Minas MG"
+    "Ae🤓"
    ],
    "comentarios_lidos": 6,
    "mapa_nos_comentarios": 0
@@ -450,35 +459,29 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18660955948058237",
-   "quando": "2026-12-23T10:39:21+0000",
-   "legenda": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #mineironomapa #minasgerais #monjolos",
-   "link": "https://www.instagram.com/reel/DhSbpCSAVPw/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Fas de Curral de Dentro"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #Shorts",
+   "quando": "2027-01-01T03:58:41Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/zcgdANxPCKo"
+  },
+  {
    "titulo": "Monsenhor Paulo: 157 milhões por ano em café arábica #Shorts",
    "quando": "2027-01-01T01:56:46Z",
-   "views": 0,
-   "curtidas": 1,
+   "views": 75,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/MJIUygmUpOw"
   },
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #Shorts",
    "quando": "2026-12-31T23:50:20Z",
-   "views": 115,
+   "views": 144,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/bmjb7M8UwZs"
@@ -486,7 +489,7 @@
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #Shorts",
    "quando": "2026-12-31T21:56:11Z",
-   "views": 83,
+   "views": 104,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nUexNcXEU_k"
@@ -494,15 +497,15 @@
   {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #Shorts",
    "quando": "2026-12-31T19:54:14Z",
-   "views": 53,
-   "curtidas": 1,
+   "views": 87,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/cov10x2lE-A"
   },
   {
    "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #Shorts",
    "quando": "2026-12-31T18:26:37Z",
-   "views": 46,
+   "views": 53,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3WH0nXzrvpI"
@@ -510,7 +513,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #Shorts",
    "quando": "2026-12-31T15:59:42Z",
-   "views": 36,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q4e0AalE-es"
@@ -518,7 +521,7 @@
   {
    "titulo": "Moema: a cidade que nasceu de um tombo de rapadura #Shorts",
    "quando": "2026-12-31T13:55:24Z",
-   "views": 16,
+   "views": 18,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IvGzNeFAGRI"
@@ -526,7 +529,7 @@
   {
    "titulo": "Nova Serrana: a capital nacional do calçado esportivo! #Shorts",
    "quando": "2026-12-27T06:00:02Z",
-   "views": 920,
+   "views": 921,
    "curtidas": 20,
    "comentarios": 7,
    "link": "https://youtu.be/QbqNduoZirg"
@@ -534,7 +537,7 @@
   {
    "titulo": "Muriaé: a maior viola do mundo fica aqui! #Shorts",
    "quando": "2026-12-27T03:58:19Z",
-   "views": 186,
+   "views": 187,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/gHYO2BHX8vc"
@@ -542,7 +545,7 @@
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 257,
+   "views": 265,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
@@ -550,7 +553,7 @@
   {
    "titulo": "Varginha: líder em exportação de café do Brasil! #Shorts",
    "quando": "2026-12-27T00:08:05Z",
-   "views": 201,
+   "views": 202,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/_8BAe4WugsY"
@@ -574,7 +577,7 @@
   {
    "titulo": "Unaí: a cachoeira de 140 metros de queda livre #Shorts",
    "quando": "2026-12-26T16:36:23Z",
-   "views": 221,
+   "views": 223,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_PQiueebb-k"
@@ -598,7 +601,7 @@
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #Shorts",
    "quando": "2026-12-26T09:51:43Z",
-   "views": 246,
+   "views": 248,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/VVL8QBN_-C8"
@@ -606,7 +609,7 @@
   {
    "titulo": "Januária: cachaça artesanal e as cavernas do Peruaçu #Shorts",
    "quando": "2026-12-26T08:05:57Z",
-   "views": 104,
+   "views": 105,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/R8JlPcNZYHA"
@@ -662,7 +665,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 142,
+   "views": 149,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -718,7 +721,7 @@
   {
    "titulo": "Carmésia: a terra da alface em MG #Shorts",
    "quando": "2026-12-24T22:13:14Z",
-   "views": 166,
+   "views": 167,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/w3S7WiFEprI"
@@ -734,7 +737,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 387,
+   "views": 388,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -742,7 +745,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 477,
+   "views": 478,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -766,8 +769,8 @@
   {
    "titulo": "Presidente Kubitschek, MG: 1.109 m de altitude e café na serra #Shorts",
    "quando": "2026-12-23T15:25:16Z",
-   "views": 154,
-   "curtidas": 5,
+   "views": 156,
+   "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
   },
@@ -778,17 +781,16 @@
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/UnbqNi2gUvQ"
-  },
-  {
-   "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #Shorts",
-   "quando": "2026-12-23T10:37:05Z",
-   "views": 78,
-   "curtidas": 2,
-   "comentarios": 0,
-   "link": "https://youtu.be/MLF5SvfGyP0"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #mineironomapa #rj #varresai",
+   "quando": "2027-01-01T04:01:47+0000",
+   "views": 0,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/2383108809170493/"
+  },
   {
    "titulo": "Monsenhor Paulo: 157 milhões por ano em café arábica #mineironomapa #minasgerais #monsenhorpaulo",
    "quando": "2027-01-01T02:00:06+0000",
@@ -799,14 +801,14 @@
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #mineironomapa #maranhao #saojoaodoparaiso",
    "quando": "2026-12-31T23:53:00+0000",
-   "views": 201,
+   "views": 206,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1909451507061700/"
   },
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #mineironomapa #minasgerais #clarodospocoes",
    "quando": "2026-12-31T21:58:22+0000",
-   "views": 139,
+   "views": 142,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/3824623147712576/"
   },
@@ -1058,16 +1060,9 @@
   {
    "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #mineironomapa #minasgerais #saomigueldoanta",
    "quando": "2026-12-23T12:28:01+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/2595493077944456/"
-  },
-  {
-   "titulo": "Monjolos, MG: a cidade que leva o nome de um pilão d'água #mineironomapa #minasgerais #monjolos",
-   "quando": "2026-12-23T10:39:29+0000",
-   "views": 5,
-   "segundos": 102,
-   "link": "https://www.facebook.com/reel/1659318125169763/"
   }
  ],
  "pagina": {
@@ -1077,7 +1072,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3577,
-  "media_count": 202
+  "followers_count": 3578,
+  "media_count": 203
  }
 }

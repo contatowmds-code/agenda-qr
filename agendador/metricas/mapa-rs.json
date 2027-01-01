@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T02:58:13+00:00",
+ "conferido": "2027-01-01T05:28:19+00:00",
  "reels": [
+  {
+   "id": "18217544431368524",
+   "quando": "2027-01-01T03:52:18+0000",
+   "legenda": "Caucaia: onde 884 kitesurfistas bateram o Guinness! #gauchonomapa #ceara #caucaia",
+   "link": "https://www.instagram.com/reel/Dho4Ih3T2gw/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18138264646742526",
    "quando": "2027-01-01T01:43:32+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dhopebiy50c/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18208301803380153",
@@ -113,7 +122,7 @@
    "legenda": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "link": "https://www.instagram.com/reel/DhbwzUeMdpx/",
    "tipo": "REELS",
-   "curtidas": 335,
+   "curtidas": 336,
    "comentarios": 33,
    "comentarios_top": [
     "Foi por muitos anos a Capital da Ervilha!",
@@ -243,7 +252,12 @@
    "link": "https://www.instagram.com/reel/DhZgEbyC18m/",
    "tipo": "REELS",
    "curtidas": 9,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Tapes"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18094031864284312",
@@ -407,17 +421,17 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 3286,
+   "curtidas": 3289,
    "comentarios": 128,
    "comentarios_top": [
     "Alegrete Baita Chão ❤️",
     "Meu alegrete❤️",
     "Terra boa,terra de Oswaldo aranha, Mario Quintana e desse que vos fala.",
     "Bahhhh que IA mais chulo pra representar Alegrete kkkkk",
-    "❤️",
-    "A capereada não atrai tanto público assim não kkk",
-    "Sou de Alegrete, baita chão",
-    "Adoro meu Alegrete!!!"
+    "Cidade horrível kkkk pqp não tem uma festa, não tem nada!",
+    "Só dê lá",
+    "Pra falar errado preferia não ter",
+    "Minha Linda Terra Natal....onde está uma chuva ☔️ há dias e uma baita enchente😢"
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 3
@@ -496,30 +510,21 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 1
-  },
-  {
-   "id": "18113164520458825",
-   "quando": "2026-12-23T11:00:31+0000",
-   "legenda": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #gauchonomapa #riograndedosul #pontepreta",
-   "link": "https://www.instagram.com/reel/DhSeCEBBAij/",
-   "tipo": "REELS",
-   "curtidas": 14,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Faz Torres",
-    "Faz de Ipiranga do sul por favor",
-    "Torres",
-    "Faz Água Santa mano"
-   ],
-   "comentarios_lidos": 4,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Caucaia: onde 884 kitesurfistas bateram o Guinness! #Shorts",
+   "quando": "2027-01-01T03:49:29Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Z38EvjmqieY"
+  },
+  {
    "titulo": "Mazagão: terra da castanha e da mandioca! #Shorts",
    "quando": "2027-01-01T01:41:27Z",
-   "views": 4,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/qLv9kaHe6bM"
@@ -527,7 +532,7 @@
   {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #Shorts",
    "quando": "2026-12-31T23:35:22Z",
-   "views": 8,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4ZdN5iVvs94"
@@ -535,7 +540,7 @@
   {
    "titulo": "Viamão: o Farol de Itapuã de 1860 e mais de 20 mil hectares de arroz #Shorts",
    "quando": "2026-12-31T19:31:05Z",
-   "views": 26,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lpZGhDQJcYw"
@@ -543,7 +548,7 @@
   {
    "titulo": "Itaqui: a Ponte de Ferro de 1888 por onde passa o arroz #Shorts",
    "quando": "2026-12-31T18:03:19Z",
-   "views": 32,
+   "views": 36,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/twCIBsqqmuI"
@@ -551,7 +556,7 @@
   {
    "titulo": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #Shorts",
    "quando": "2026-12-31T15:41:23Z",
-   "views": 28,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZujCWufVgT8"
@@ -559,7 +564,7 @@
   {
    "titulo": "Garibaldi: a Capital do Espumante com 20 vinícolas #Shorts",
    "quando": "2026-12-31T13:29:56Z",
-   "views": 14,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Gh1W8_d-HH0"
@@ -567,7 +572,7 @@
   {
    "titulo": "Jaguari: a terra do Festival do Risoto #Shorts",
    "quando": "2026-12-27T07:52:25Z",
-   "views": 70,
+   "views": 71,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ExpG1q5tzRY"
@@ -575,7 +580,7 @@
   {
    "titulo": "Piratini: a Primeira Capital da República Rio-Grandense #Shorts",
    "quando": "2026-12-27T05:47:34Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Igwov4hkkos"
@@ -583,15 +588,15 @@
   {
    "titulo": "Candelária: Morro Botucaraí, o maior morro isolado do RS! #Shorts",
    "quando": "2026-12-27T03:42:32Z",
-   "views": 105,
-   "curtidas": 4,
+   "views": 110,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/ldB84Lf1dRI"
   },
   {
    "titulo": "Rosário do Sul: 1.772 m de ponte e terra do arroz #Shorts",
    "quando": "2026-12-27T01:35:14Z",
-   "views": 110,
+   "views": 111,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/ZHuQYgvm_tc"
@@ -599,7 +604,7 @@
   {
    "titulo": "Erechim: a Capital da Amizade do RS! #Shorts",
    "quando": "2026-12-26T23:55:14Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/47X8v3KTttY"
@@ -639,7 +644,7 @@
   {
    "titulo": "Dom Pedrito: a Capital da Paz do RS! #Shorts",
    "quando": "2026-12-26T12:24:08Z",
-   "views": 64,
+   "views": 65,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TmV_6JBbpP0"
@@ -719,7 +724,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #Shorts",
    "quando": "2026-12-25T17:00:42Z",
-   "views": 143,
+   "views": 144,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/K0OEf_99X34"
@@ -743,8 +748,8 @@
   {
    "titulo": "Santa Vitória do Palmar tem 4 faróis na costa #Shorts",
    "quando": "2026-12-25T06:49:37Z",
-   "views": 56,
-   "curtidas": 0,
+   "views": 64,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/A8Z73yoITUA"
   },
@@ -783,7 +788,7 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #Shorts",
    "quando": "2026-12-24T18:24:21Z",
-   "views": 107,
+   "views": 108,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/AUmGDzMz7es"
@@ -791,7 +796,7 @@
   {
    "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #Shorts",
    "quando": "2026-12-23T20:16:39Z",
-   "views": 125,
+   "views": 127,
    "curtidas": 4,
    "comentarios": 5,
    "link": "https://youtu.be/kXoil0_hW6w"
@@ -827,154 +832,153 @@
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/cEJjWTBZc7k"
-  },
-  {
-   "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #Shorts",
-   "quando": "2026-12-23T10:57:59Z",
-   "views": 192,
-   "curtidas": 0,
-   "comentarios": 1,
-   "link": "https://youtu.be/J1fVEimRj2s"
   }
  ],
  "facebook": [
   {
+   "titulo": "Caucaia: onde 884 kitesurfistas bateram o Guinness! #gauchonomapa #ceara #caucaia",
+   "quando": "2027-01-01T03:52:24+0000",
+   "views": 1,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1710327620736448/"
+  },
+  {
    "titulo": "Mazagão: terra da castanha e da mandioca! #gauchonomapa #amapa #mazagao",
    "quando": "2027-01-01T01:43:39+0000",
-   "views": 11,
+   "views": 227,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1827510438364687/"
   },
   {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #gauchonomapa #riograndedosul #pinheiromachado",
    "quando": "2026-12-31T23:37:52+0000",
-   "views": 156,
+   "views": 161,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1823089398805053/"
   },
   {
    "titulo": "Viamão: o Farol de Itapuã de 1860 e mais de 20 mil hectares de arroz #gauchonomapa #rs #viamao",
    "quando": "2026-12-31T19:34:44+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1928301971529881/"
   },
   {
    "titulo": "Itaqui: a Ponte de Ferro de 1888 por onde passa o arroz #gauchonomapa #rs #itaqui",
    "quando": "2026-12-31T18:05:53+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1171000865537827/"
   },
   {
    "titulo": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #gauchonomapa #rs #ijui",
    "quando": "2026-12-31T15:44:24+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1235046289087191/"
   },
   {
    "titulo": "Garibaldi: a Capital do Espumante com 20 vinícolas #gauchonomapa #rs #garibaldi",
    "quando": "2026-12-31T13:32:39+0000",
-   "views": 9,
+   "views": 12,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/3086267065045714/"
   },
   {
    "titulo": "Jaguari: a terra do Festival do Risoto #gauchonomapa #riograndedosul #jaguari",
    "quando": "2026-12-27T07:54:49+0000",
-   "views": 31,
+   "views": 32,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2176519419737549/"
   },
   {
    "titulo": "Piratini: a Primeira Capital da República Rio-Grandense #gauchonomapa #riograndedosul #piratini",
    "quando": "2026-12-27T05:49:55+0000",
-   "views": 17,
+   "views": 18,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/1053505381148028/"
   },
   {
    "titulo": "Candelária: Morro Botucaraí, o maior morro isolado do RS! #gauchonomapa #riograndedosul #candelaria",
    "quando": "2026-12-27T03:45:02+0000",
-   "views": 16,
+   "views": 17,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/2052680468706170/"
   },
   {
    "titulo": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "quando": "2026-12-27T01:37:32+0000",
-   "views": 389,
+   "views": 394,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1696777565320404/"
   },
   {
    "titulo": "Erechim: a Capital da Amizade do RS! #gauchonomapa #rs #erechim",
    "quando": "2026-12-26T23:57:47+0000",
-   "views": 48,
+   "views": 49,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1042297935614617/"
   },
   {
    "titulo": "Vacaria: 230 mil toneladas de maçã por ano! #gauchonomapa #rs #vacaria",
    "quando": "2026-12-26T21:55:32+0000",
-   "views": 13,
+   "views": 14,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/1571892695039828/"
   },
   {
    "titulo": "Cacequi: a cidade que nasceu da estação de trem #gauchonomapa #riograndedosul #cacequi",
    "quando": "2026-12-26T20:13:35+0000",
-   "views": 241,
+   "views": 242,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/2692822884475159/"
   },
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #gauchonomapa #riograndedosul #arroiogrande",
    "quando": "2026-12-26T16:21:10+0000",
-   "views": 869,
+   "views": 873,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1747925673628937/"
   },
   {
    "titulo": "Estrela: a Princesa do Vale e a linguiça de 1 tonelada #gauchonomapa #riograndedosul #estrela",
    "quando": "2026-12-26T14:13:53+0000",
-   "views": 219,
+   "views": 220,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/1424882876228662/"
   },
   {
    "titulo": "Dom Pedrito: a Capital da Paz do RS! #gauchonomapa #riograndedosul #dompedrito",
    "quando": "2026-12-26T12:26:50+0000",
-   "views": 272,
+   "views": 273,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1009989495204203/"
   },
   {
    "titulo": "Restinga Sêca: arroz é metade das lavouras! #gauchonomapa #riograndedosul #restingaseca",
    "quando": "2026-12-26T09:59:07+0000",
-   "views": 233,
+   "views": 234,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1848098983107569/"
   },
   {
    "titulo": "São José do Norte: Capital Nacional da Cebola #gauchonomapa #saojosedonorte #rs",
    "quando": "2026-12-26T08:55:45+0000",
-   "views": 225,
+   "views": 226,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1533068878711148/"
   },
   {
    "titulo": "Teutônia: a Capital Nacional do Canto Coral #gauchonomapa #rs #teutonia",
    "quando": "2026-12-26T06:02:00+0000",
-   "views": 15,
+   "views": 16,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1860037261880130/"
   },
   {
    "titulo": "São Gabriel: a Terra dos Marechais e do museu da FEB #gauchonomapa #rs #saogabriel",
    "quando": "2026-12-26T04:33:06+0000",
-   "views": 6,
+   "views": 7,
    "segundos": 127,
    "link": "https://www.facebook.com/reel/1737136048016289/"
   },
@@ -995,7 +999,7 @@
   {
    "titulo": "Novo Hamburgo: a Capital Nacional do Calçado #gauchonomapa #rs #novohamburgo",
    "quando": "2026-12-25T21:41:34+0000",
-   "views": 6,
+   "views": 8,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2272328733379122/"
   },
@@ -1016,7 +1020,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 6610,
+   "views": 6632,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
@@ -1110,23 +1114,16 @@
    "views": 140,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1182306194213272/"
-  },
-  {
-   "titulo": "Ponte Preta tem 1.575 moradores e quase 2 milhões de galinhas! #gauchonomapa #riograndedosul #pontepreta",
-   "quando": "2026-12-23T11:00:23+0000",
-   "views": 167,
-   "segundos": 104,
-   "link": "https://www.facebook.com/reel/1155831437426283/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 86,
-  "fan_count": 86
+  "followers_count": 87,
+  "fan_count": 87
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 3510,
-  "media_count": 268
+  "followers_count": 3512,
+  "media_count": 269
  }
 }

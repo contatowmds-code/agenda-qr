@@ -1,15 +1,35 @@
 {
- "conferido": "2027-01-01T02:58:13+00:00",
+ "conferido": "2027-01-01T05:28:19+00:00",
  "reels": [
+  {
+   "id": "18660345571065169",
+   "quando": "2027-01-01T03:37:55+0000",
+   "legenda": "São Manoel do Paraná: 13 toneladas de casulos de seda! #paranaensenomapa #parana #saomanoeldoparana",
+   "link": "https://www.instagram.com/reel/Dho2WeKyIeB/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Cruzmaltina",
+    "Faz Marechal Cândido Rondon"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18005911904817871",
    "quando": "2027-01-01T01:33:15+0000",
    "legenda": "Marquinho: a cidade que nasceu de um marco #paranaensenomapa #parana #marquinho",
    "link": "https://www.instagram.com/reel/DhooM01OG3t/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Cruzmaltina"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "17985266682145145",
@@ -17,7 +37,7 @@
    "legenda": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
    "link": "https://www.instagram.com/reel/Dhob4W3tXLx/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 2,
    "comentarios_top": [
     "Flor da serra do Sul",
@@ -233,7 +253,7 @@
    "legenda": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "link": "https://www.instagram.com/reel/DhZtbJTOi0M/",
    "tipo": "REELS",
-   "curtidas": 154,
+   "curtidas": 156,
    "comentarios": 18,
    "comentarios_top": [
     "Muito desatualizado esse vídeo",
@@ -448,22 +468,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18029792774944763",
-   "quando": "2026-12-23T12:57:56+0000",
-   "legenda": "Ventania, PR: só 9 mil moradores e maior que Curitiba #paranaensenomapa #parana #ventania",
-   "link": "https://www.instagram.com/reel/DhSrdLfTVbW/",
-   "tipo": "REELS",
-   "curtidas": 6,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São Manoel do Paraná: 13 toneladas de casulos de seda! #Shorts",
+   "quando": "2027-01-01T03:33:52Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/4c3Ld9ygdGM"
+  },
+  {
    "titulo": "Marquinho: a cidade que nasceu de um marco #Shorts",
    "quando": "2027-01-01T01:30:16Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_bfRgsov608"
@@ -495,7 +514,7 @@
   {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #Shorts",
    "quando": "2026-12-31T17:55:55Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/V6lD9VWltdI"
@@ -511,7 +530,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #Shorts",
    "quando": "2026-12-31T13:48:46Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/iRCXUBkFgbY"
@@ -663,7 +682,7 @@
   {
    "titulo": "Primeiro de Maio: ExpoMaio e Festa do Peão na represa #Shorts",
    "quando": "2026-12-25T18:03:37Z",
-   "views": 90,
+   "views": 91,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/DxByj7uEHEQ"
@@ -771,17 +790,16 @@
    "curtidas": 23,
    "comentarios": 7,
    "link": "https://youtu.be/DmFaQCDcIEQ"
-  },
-  {
-   "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #Shorts",
-   "quando": "2026-12-23T12:55:19Z",
-   "views": 174,
-   "curtidas": 0,
-   "comentarios": 3,
-   "link": "https://youtu.be/BxVcvRmQeLE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Manoel do Paraná: 13 toneladas de casulos de seda! #paranaensenomapa #parana #saomanoeldoparana",
+   "quando": "2027-01-01T03:38:02+0000",
+   "views": 4,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/2219914602294771/"
+  },
   {
    "titulo": "Marquinho: a cidade que nasceu de um marco #paranaensenomapa #parana #marquinho",
    "quando": "2027-01-01T01:33:21+0000",
@@ -792,28 +810,28 @@
   {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
    "quando": "2026-12-31T23:45:21+0000",
-   "views": 79,
+   "views": 89,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1898106434649771/"
   },
   {
    "titulo": "São Jerônimo da Serra: Penhasco Verde, 143 m de queda #paranaensenomapa #parana #saojeronimodaserra",
    "quando": "2026-12-31T21:47:13+0000",
-   "views": 9,
+   "views": 11,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1170285539201653/"
   },
   {
    "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #paranaensenomapa #parana #alvoradadosul",
    "quando": "2026-12-31T19:51:34+0000",
-   "views": 33,
+   "views": 41,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/874744352400401/"
   },
   {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #paranaensenomapa #parana #guamiranga",
    "quando": "2026-12-31T17:58:53+0000",
-   "views": 89,
+   "views": 91,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1134083403013703/"
   },
@@ -827,7 +845,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "quando": "2026-12-31T13:51:10+0000",
-   "views": 12,
+   "views": 14,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1479742717165143/"
   },
@@ -883,7 +901,7 @@
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #paranaensenomapa #parana #japura",
    "quando": "2026-12-26T16:01:13+0000",
-   "views": 317,
+   "views": 318,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1486536599663095/"
   },
@@ -904,7 +922,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13871,
+   "views": 13877,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -953,7 +971,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 8054,
+   "views": 8074,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -1054,13 +1072,6 @@
    "views": 123,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1166402886027329/"
-  },
-  {
-   "titulo": "Ventania, PR: só 9 mil moradores e maior que Curitiba #paranaensenomapa #parana #ventania",
-   "quando": "2026-12-23T13:23:50+0000",
-   "views": 80,
-   "segundos": 109,
-   "link": "https://www.facebook.com/reel/4574614726131714/"
   }
  ],
  "pagina": {
@@ -1070,7 +1081,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 375,
-  "media_count": 202
+  "followers_count": 376,
+  "media_count": 203
  }
 }
