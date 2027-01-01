@@ -899,5 +899,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-2706208.mp4",
   "gh_asset": 985050676,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4211850-v2 Ouro Verde: Festa do Feijão e a Cachoeira",
+  "arquivo": "videos/mapa-sc-4211850-v2.mp4",
+  "legenda": "Ouro Verde: Festa do Feijão e a Cachoeira da Ponte #catarinensenomapa #santacatarina #ouroverde",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T12:00:00-03:00",
+  "drive_id": "18GL5Pm0lLLoGnR5SvGSsFXzHweOnHqBY",
+  "tamanho": 160568579,
+  "ia": true,
+  "sha256": "1d1cd7dbc1c388d5a8eb49cfdf422ed908a45c7031166a7e89e5a007ab0e8891"
  }
 ]
