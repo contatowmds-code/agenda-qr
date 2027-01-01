@@ -189,3 +189,4 @@
 {"quando": "01/01 08:52", "sigla": "SC", "cidade": "Catolândia", "licao": "Cidade sem marco: orla + ribeirinha com nome do rio passam no cenas; 'livre' e 'partes' para rio são recusados.", "motor": "agentes não chamados: papéis feitos pelo próprio executor"}
 {"quando": "01/01 09:16", "sigla": "BR", "cidade": "São Francisco do Maranhão", "licao": "Cidade sem marco: orla+festa citados na fala passam no cenas; passo carregar pode sair como cavar.", "motor": "passo carregar renderiza operários cavando pedra em vez de carregar sacas"}
 {"quando": "01/01 10:26", "sigla": "NO", "cidade": "Calçoene", "licao": "Cartão livre com partes é recusado: para círculo de pedras use monumento e cite o nome no título.", "motor": "Sem molde de círculo megalítico; só obelisco."}
+{"quando": "01/01 10:49", "sigla": "MG", "cidade": "Ilha das Flores", "licao": "cidade sem marco: orla+lavoura arroz passam no cenas", "motor": ""}
