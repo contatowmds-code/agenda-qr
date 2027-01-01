@@ -319,5 +319,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4314472.mp4",
   "gh_asset": 982036765,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 1101609 Theobroma (RO): a cidade com o nome científi",
+  "arquivo": "videos/mapa-mg-1101609.mp4",
+  "legenda": "Theobroma (RO): a cidade com o nome científico do cacau! #mineironomapa #rondonia #theobroma",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T07:09:00-03:00",
+  "drive_id": "1BDBXWErQjfmQ33qPxQOSjHex1CsSaNqS",
+  "tamanho": 165195341,
+  "ia": true,
+  "sha256": "06ae4927c8dacd84f316f7d7bc992c6830b99c2a0a0d3fbad9c00dff3687490d"
  }
 ]
