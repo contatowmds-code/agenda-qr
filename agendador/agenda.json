@@ -939,5 +939,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-5001243.mp4",
   "gh_asset": 985113705,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 2408003 Mossoró: maior produtor de sal do Brasil!",
+  "arquivo": "videos/mapa-sp-2408003.mp4",
+  "legenda": "Mossoró: maior produtor de sal do Brasil! #paulistanomapa #riograndedonorte #mossoro",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T12:15:00-03:00",
+  "drive_id": "133-Qbs0pldPSaIbyfNY5I23APkqyXdYy",
+  "tamanho": 158940869,
+  "ia": true,
+  "sha256": "9f66aeb35a90160e44540efdb5c50ae2c13d8eea8b0248685dc31bff05f5f477"
  }
 ]
