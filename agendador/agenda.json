@@ -539,5 +539,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3103900.mp4",
   "gh_asset": 982619297,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 5219803 São Domingos GO: cavernas com boca de 96 met",
+  "arquivo": "videos/mapa-br-5219803.mp4",
+  "legenda": "São Domingos GO: cavernas com boca de 96 metros #brasilnomapa #goias #saodomingos",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T15:51:00-03:00",
+  "drive_id": "1rXnrLEgVJ5MgNyASrcXVF7YrVVc_DeMQ",
+  "tamanho": 168953651,
+  "ia": true,
+  "sha256": "1f053518d758090d8d3dd5bb8d8e503d18c5f0beb7a6cbd32b180a22a0ef6b25"
  }
 ]
