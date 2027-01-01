@@ -359,5 +359,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-3203601.mp4",
   "gh_asset": 982103003,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 1302702 Manicoré: banana de R$ 131 milhões e Festa d",
+  "arquivo": "videos/mapa-sp-1302702.mp4",
+  "legenda": "Manicoré: banana de R$ 131 milhões e Festa da Melancia #paulistanomapa #amazonas #manicore",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T07:15:00-03:00",
+  "drive_id": "1Da9f9vXBmYchlT92U2bw7RNxG442is6r",
+  "tamanho": 151921487,
+  "ia": true,
+  "sha256": "1fe075a1dc7973cf1ee5998ac9bbaf371697fccb53143c64ad057cd690b0bb25"
  }
 ]
