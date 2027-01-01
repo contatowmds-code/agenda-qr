@@ -179,3 +179,4 @@
 {"quando": "01/01 05:18", "sigla": "BR", "cidade": "São Domingos", "licao": "Cidade de caverna: abrir com boca_caverna e 2a cena vale logo no gosto.", "motor": ""}
 {"quando": "01/01 05:35", "sigla": "NO", "cidade": "Manoel Urbano", "licao": "Cidade sem marco: use o evento oficial (festival) como gancho com praia e palco; cada cena tem de citar a palavra da fala.", "motor": "desfoque de transição do passo colher/cavar dura muito (quadro 1190)"}
 {"quando": "01/01 06:18", "sigla": "SC", "cidade": "Coronel Martins", "licao": "Cidade sem marco: o fiscal exige bloco quemsabe no cenas.json; passo sem acao cai em linha.", "motor": "GUIA diz que quemsabe é automático, mas o fiscal exige o bloco"}
+{"quando": "01/01 06:26", "sigla": "PR", "cidade": "Jateí", "licao": "Cidade pequena com marco gigante: use cartao gigante (fogueira) e evite santo no texto; 2a cena do gosto com na na palavra do estado.", "motor": "fazer.py cenas acusa faltar quemsabe mesmo sendo automático"}
