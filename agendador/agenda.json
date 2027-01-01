@@ -779,5 +779,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4303806.mp4",
   "gh_asset": 983983919,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 2802700 Ilha das Flores: a terra do arroz na foz do ",
+  "arquivo": "videos/mapa-mg-2802700.mp4",
+  "legenda": "Ilha das Flores: a terra do arroz na foz do São Francisco #mineironomapa #sergipe #ilhadasflores",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T21:09:00-03:00",
+  "drive_id": "1SV8f98XGD9gmkg5nCXpQD-Ywg0QdcQHa",
+  "tamanho": 152836493,
+  "ia": true,
+  "sha256": "2bc6154835fefe7c671d2fb49b5d1e952d4a6cd6357d2bcac4709b8960d211a6"
  }
 ]
