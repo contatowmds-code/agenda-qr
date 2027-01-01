@@ -679,5 +679,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-2907400.mp4",
   "gh_asset": 983494163,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3525300 Jaú: a Capital do Calçado Feminino, até 120 ",
+  "arquivo": "videos/mapa-sp-3525300.mp4",
+  "legenda": "Jaú: a Capital do Calçado Feminino, até 120 mil pares por dia! #paulistanomapa #sp #jau",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T18:45:00-03:00",
+  "drive_id": "1xebAozSnKRV29J1HbdoRFLHzyjOeuQ65",
+  "tamanho": 170603315,
+  "ia": true,
+  "sha256": "5fb155398f485c8917da05dfc9f56927a9f390aaf036ebf9c3ce4eea6309b02e"
  }
 ]
