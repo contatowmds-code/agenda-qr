@@ -982,7 +982,10 @@
   "drive_id": "1zIVlGW2dMJvpaM-fBgpaux4ZmNB9ahZx",
   "tamanho": 165306152,
   "ia": true,
-  "sha256": "1b845895235363a7c0f4ae22b1ee16f18da2de956e132044f4d25920fda720e0"
+  "sha256": "1b845895235363a7c0f4ae22b1ee16f18da2de956e132044f4d25920fda720e0",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-1101484.mp4",
+  "gh_asset": 986278681,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 1300060 Amaturá: 2,5 toneladas de comida em 2 dias",
