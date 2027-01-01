@@ -919,5 +919,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3168903.mp4",
   "gh_asset": 985612841,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1200252-v2 Epitaciolândia: a cidade colada na fro",
+  "arquivo": "videos/mapa-norte-1200252-v2.mp4",
+  "legenda": "Epitaciolândia: a cidade colada na fronteira com a Bolívia #nortenomapa #acre #epitaciolandia",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T18:48:00-03:00",
+  "drive_id": "1IzIiu5HW9TD8G_bHKd5Qqkz5n5IVDw_I",
+  "tamanho": 149868888,
+  "ia": true,
+  "sha256": "9ed2cec9f2d514ad9405051b2b33fc9d92d412e8f12376786b944396d39e5f47"
  }
 ]
