@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T08:29:29+00:00",
+ "conferido": "2027-01-01T10:58:57+00:00",
  "reels": [
+  {
+   "id": "18129480833515737",
+   "quando": "2027-01-01T10:11:53+0000",
+   "legenda": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #gauchonomapa #riograndedosul #pinhalgrande",
+   "link": "https://www.instagram.com/reel/DhpjlApxbEL/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18217544431368524",
    "quando": "2027-01-01T03:52:18+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dho4Ih3T2gw/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18138264646742526",
@@ -356,7 +365,7 @@
    "legenda": "Santa Vitória do Palmar tem 4 faróis na costa #gauchonomapa #riograndedosul #santavitoriadopalmar",
    "link": "https://www.instagram.com/reel/DhXLQMPSk0j/",
    "tipo": "REELS",
-   "curtidas": 121,
+   "curtidas": 122,
    "comentarios": 4,
    "comentarios_top": [
     "Vamo nossa querida",
@@ -421,7 +430,7 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 3289,
+   "curtidas": 3290,
    "comentarios": 128,
    "comentarios_top": [
     "Alegrete Baita Chão ❤️",
@@ -501,22 +510,21 @@
    ],
    "comentarios_lidos": 10,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18135866029833925",
-   "quando": "2026-12-23T13:08:49+0000",
-   "legenda": "Gravataí RS: a cidade da fábrica da Chevrolet #gauchonomapa #riograndedosul #gravatai",
-   "link": "https://www.instagram.com/reel/DhSsr97hnBq/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #Shorts",
+   "quando": "2027-01-01T10:09:07Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/h2rBKULugSY"
+  },
+  {
    "titulo": "Caucaia: onde 884 kitesurfistas bateram o Guinness! #Shorts",
    "quando": "2027-01-01T03:49:29Z",
-   "views": 12,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Z38EvjmqieY"
@@ -548,7 +556,7 @@
   {
    "titulo": "Itaqui: a Ponte de Ferro de 1888 por onde passa o arroz #Shorts",
    "quando": "2026-12-31T18:03:19Z",
-   "views": 37,
+   "views": 38,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/twCIBsqqmuI"
@@ -556,7 +564,7 @@
   {
    "titulo": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #Shorts",
    "quando": "2026-12-31T15:41:23Z",
-   "views": 31,
+   "views": 38,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZujCWufVgT8"
@@ -824,17 +832,16 @@
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/838tjqOVMUA"
-  },
-  {
-   "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #Shorts",
-   "quando": "2026-12-23T13:06:07Z",
-   "views": 114,
-   "curtidas": 4,
-   "comentarios": 1,
-   "link": "https://youtu.be/cEJjWTBZc7k"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #gauchonomapa #riograndedosul #pinhalgrande",
+   "quando": "2027-01-01T10:11:43+0000",
+   "views": 55,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1911366693325915/"
+  },
   {
    "titulo": "Caucaia: onde 884 kitesurfistas bateram o Guinness! #gauchonomapa #ceara #caucaia",
    "quando": "2027-01-01T03:52:24+0000",
@@ -852,7 +859,7 @@
   {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #gauchonomapa #riograndedosul #pinheiromachado",
    "quando": "2026-12-31T23:37:52+0000",
-   "views": 166,
+   "views": 200,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1823089398805053/"
   },
@@ -1020,7 +1027,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 6639,
+   "views": 6645,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
@@ -1107,13 +1114,6 @@
    "views": 192,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1492741822290084/"
-  },
-  {
-   "titulo": "Gravataí RS: a cidade da fábrica da Chevrolet #gauchonomapa #riograndedosul #gravatai",
-   "quando": "2026-12-23T13:08:40+0000",
-   "views": 140,
-   "segundos": 112,
-   "link": "https://www.facebook.com/reel/1182306194213272/"
   }
  ],
  "pagina": {
@@ -1124,6 +1124,6 @@
  "instagram_conta": {
   "username": "gauchonomapa",
   "followers_count": 3512,
-  "media_count": 269
+  "media_count": 270
  }
 }

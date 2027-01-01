@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T08:29:29+00:00",
+ "conferido": "2027-01-01T10:58:57+00:00",
  "reels": [
+  {
+   "id": "17921663835553140",
+   "quando": "2027-01-01T10:46:23+0000",
+   "legenda": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
+   "link": "https://www.instagram.com/reel/Dhpnj9Ah__b/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17943961188125843",
    "quando": "2027-01-01T02:50:53+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Juara"
    ],
@@ -22,7 +31,7 @@
    "legenda": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #matogrossonomapa #matogrosso #torixoreu",
    "link": "https://www.instagram.com/reel/DhojrJVhnOp/",
    "tipo": "REELS",
-   "curtidas": 12,
+   "curtidas": 16,
    "comentarios": 0
   },
   {
@@ -113,7 +122,7 @@
    "link": "https://www.instagram.com/reel/Dhb79Bth21c/",
    "tipo": "REELS",
    "curtidas": 128,
-   "comentarios": 12,
+   "comentarios": 13,
    "comentarios_top": [
     "Claudinha do amor",
     "Claudia com muito amor",
@@ -124,7 +133,7 @@
     "Cláudia",
     "Minha cidade Claudia"
    ],
-   "comentarios_lidos": 11,
+   "comentarios_lidos": 12,
    "mapa_nos_comentarios": 1
   },
   {
@@ -473,22 +482,21 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "18000423621062036",
-   "quando": "2026-12-23T09:56:14+0000",
-   "legenda": "Arenápolis nasceu do diamante #matogrossonomapa #matogrosso #arenapolis",
-   "link": "https://www.instagram.com/reel/DhSWq8oB8Pe/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #Shorts",
+   "quando": "2027-01-01T10:48:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ndkQGknx2Xs"
+  },
+  {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #Shorts",
    "quando": "2027-01-01T02:48:45Z",
-   "views": 23,
+   "views": 25,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/jK-wgIxSnp0"
@@ -496,7 +504,7 @@
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #Shorts",
    "quando": "2027-01-01T00:50:35Z",
-   "views": 73,
+   "views": 83,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/mNZqs1GRuZc"
@@ -512,7 +520,7 @@
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #Shorts",
    "quando": "2026-12-31T21:08:21Z",
-   "views": 1009,
+   "views": 1011,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/ItjHS6sZkak"
@@ -528,7 +536,7 @@
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #Shorts",
    "quando": "2026-12-31T14:52:59Z",
-   "views": 228,
+   "views": 231,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/F86jRZhDHqY"
@@ -536,7 +544,7 @@
   {
    "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #Shorts",
    "quando": "2026-12-31T12:55:39Z",
-   "views": 197,
+   "views": 206,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/YC4VxvlumoA"
@@ -584,7 +592,7 @@
   {
    "titulo": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #Shorts",
    "quando": "2026-12-26T19:28:24Z",
-   "views": 476,
+   "views": 481,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/WH5Of0RrX8g"
@@ -776,7 +784,7 @@
   {
    "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #Shorts",
    "quando": "2026-12-23T15:50:18Z",
-   "views": 150,
+   "views": 152,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/5G5iqBWz2Z8"
@@ -796,28 +804,27 @@
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/MFBcxxhG2tc"
-  },
-  {
-   "titulo": "Arenápolis nasceu do diamante #Shorts",
-   "quando": "2026-12-23T09:53:35Z",
-   "views": 666,
-   "curtidas": 23,
-   "comentarios": 2,
-   "link": "https://youtu.be/l1_Le42KXrM"
   }
  ],
  "facebook": [
   {
+   "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
+   "quando": "2027-01-01T10:46:30+0000",
+   "views": 8,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1054276280398435/"
+  },
+  {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #matogrossonomapa #rn #vicosa",
    "quando": "2027-01-01T02:51:00+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1802709794525692/"
   },
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #matogrossonomapa #matogrosso #torixoreu",
    "quando": "2027-01-01T00:53:13+0000",
-   "views": 252,
+   "views": 266,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2269052094020885/"
   },
@@ -831,21 +838,21 @@
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #mtnomapa #matogrosso #saltodoceu",
    "quando": "2026-12-31T21:10:55+0000",
-   "views": 224,
+   "views": 227,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1971123807599347/"
   },
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #matogrossonomapa #mt #araguaiana",
    "quando": "2026-12-31T18:44:25+0000",
-   "views": 267,
+   "views": 270,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1549025493820686/"
   },
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #matogrossonomapa #matogrosso #tesouro",
    "quando": "2026-12-31T14:55:51+0000",
-   "views": 283,
+   "views": 284,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/2484827522259130/"
   },
@@ -880,7 +887,7 @@
   {
    "titulo": "Paranaíta: a capital da energia de MT #matogrossonomapa #matogrosso #paranaita",
    "quando": "2026-12-26T23:36:26+0000",
-   "views": 1963,
+   "views": 1964,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1158823536791916/"
   },
@@ -915,7 +922,7 @@
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #matogrossonomapa #mt #terranovadonorte",
    "quando": "2026-12-26T11:00:41+0000",
-   "views": 2404,
+   "views": 2405,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1203103552406006/"
   },
@@ -1079,13 +1086,6 @@
    "views": 306,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1845317683252164/"
-  },
-  {
-   "titulo": "Arenápolis nasceu do diamante #matogrossonomapa #matogrosso #arenapolis",
-   "quando": "2026-12-23T09:56:20+0000",
-   "views": 93,
-   "segundos": 104,
-   "link": "https://www.facebook.com/reel/29867204319542109/"
   }
  ],
  "pagina": {
@@ -1095,7 +1095,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3743,
-  "media_count": 189
+  "followers_count": 3746,
+  "media_count": 190
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T08:29:29+00:00",
+ "conferido": "2027-01-01T10:58:57+00:00",
  "reels": [
+  {
+   "id": "18666652561040083",
+   "quando": "2027-01-01T10:24:08+0000",
+   "legenda": "Mucurici: praia de água doce e Rota do Forró #paranaensenomapa #capixaba #mucurici",
+   "link": "https://www.instagram.com/reel/Dhpk66ztPQk/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18660345571065169",
    "quando": "2027-01-01T03:37:55+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Cruzmaltina",
     "Faz Marechal Cândido Rondon"
@@ -459,18 +468,17 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18121206290158029",
-   "quando": "2026-12-23T14:20:49+0000",
-   "legenda": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #paranaensenomapa #parana #portoamazonas",
-   "link": "https://www.instagram.com/reel/DhS06YXAU_s/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Mucurici: praia de água doce e Rota do Forró #Shorts",
+   "quando": "2027-01-01T10:20:33Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Of1R7psybOg"
+  },
   {
    "titulo": "São Manoel do Paraná: 13 toneladas de casulos de seda! #Shorts",
    "quando": "2027-01-01T03:33:52Z",
@@ -482,7 +490,7 @@
   {
    "titulo": "Marquinho: a cidade que nasceu de um marco #Shorts",
    "quando": "2027-01-01T01:30:16Z",
-   "views": 6,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_bfRgsov608"
@@ -514,7 +522,7 @@
   {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #Shorts",
    "quando": "2026-12-31T17:55:55Z",
-   "views": 25,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/V6lD9VWltdI"
@@ -522,7 +530,7 @@
   {
    "titulo": "Roncador: a terra do perohê com 30 cachoeiras #Shorts",
    "quando": "2026-12-31T16:47:02Z",
-   "views": 34,
+   "views": 35,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/O9PfmMf_VsU"
@@ -594,7 +602,7 @@
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #Shorts",
    "quando": "2026-12-26T15:58:00Z",
-   "views": 129,
+   "views": 130,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/xyHsiI3jQUk"
@@ -746,7 +754,7 @@
   {
    "titulo": "Rancho Alegre D'Oeste: tilápia no tacho e soja #Shorts",
    "quando": "2026-12-24T19:17:40Z",
-   "views": 74,
+   "views": 75,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GQPHoS5TniA"
@@ -782,35 +790,34 @@
    "curtidas": 26,
    "comentarios": 7,
    "link": "https://youtu.be/cF466b-N0mM"
-  },
-  {
-   "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #Shorts",
-   "quando": "2026-12-23T14:18:03Z",
-   "views": 1446,
-   "curtidas": 23,
-   "comentarios": 7,
-   "link": "https://youtu.be/DmFaQCDcIEQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Mucurici: praia de água doce e Rota do Forró #paranaensenomapa #capixaba #mucurici",
+   "quando": "2027-01-01T10:24:14+0000",
+   "views": 0,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/2983739812005730/"
+  },
+  {
    "titulo": "São Manoel do Paraná: 13 toneladas de casulos de seda! #paranaensenomapa #parana #saomanoeldoparana",
    "quando": "2027-01-01T03:38:02+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2219914602294771/"
   },
   {
    "titulo": "Marquinho: a cidade que nasceu de um marco #paranaensenomapa #parana #marquinho",
    "quando": "2027-01-01T01:33:21+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1543249031233450/"
   },
   {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
    "quando": "2026-12-31T23:45:21+0000",
-   "views": 92,
+   "views": 95,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1898106434649771/"
   },
@@ -845,7 +852,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "quando": "2026-12-31T13:51:10+0000",
-   "views": 14,
+   "views": 17,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1479742717165143/"
   },
@@ -922,7 +929,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13879,
+   "views": 13883,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -971,7 +978,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 8076,
+   "views": 8087,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -1065,13 +1072,6 @@
    "views": 207,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2786816615104850/"
-  },
-  {
-   "titulo": "Porto Amazonas, PR: a cidade da maçã no Rio Iguaçu #paranaensenomapa #parana #portoamazonas",
-   "quando": "2026-12-23T14:20:41+0000",
-   "views": 123,
-   "segundos": 99,
-   "link": "https://www.facebook.com/reel/1166402886027329/"
   }
  ],
  "pagina": {
@@ -1082,6 +1082,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 376,
-  "media_count": 203
+  "media_count": 204
  }
 }

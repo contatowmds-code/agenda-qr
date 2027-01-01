@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T08:29:29+00:00",
+ "conferido": "2027-01-01T10:58:57+00:00",
  "reels": [
+  {
+   "id": "18105931754555712",
+   "quando": "2027-01-01T10:42:18+0000",
+   "legenda": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
+   "link": "https://www.instagram.com/reel/DhpnHdWA9fA/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18370013311216825",
    "quando": "2027-01-01T02:31:04+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dhou2U0B8B0/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17899541358438670",
@@ -380,18 +389,17 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "17885102988555784",
-   "quando": "2026-12-23T09:45:19+0000",
-   "legenda": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #brasilnomapa #matogrosso #altotaquari",
-   "link": "https://www.instagram.com/reel/DhSVauNMmuT/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "São João da Baliza: banana e bolo de 42 metros #Shorts",
+   "quando": "2027-01-01T10:39:50Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/GtS8pzt8JQE"
+  },
   {
    "titulo": "Piçarra: a cidade que se chama cascalho #Shorts",
    "quando": "2027-01-01T02:29:04Z",
@@ -703,17 +711,16 @@
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/38o_WobN0c4"
-  },
-  {
-   "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #Shorts",
-   "quando": "2026-12-23T09:42:57Z",
-   "views": 14,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/Pa_MbsSXlOo"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
+   "quando": "2027-01-01T10:52:11+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1037657736083088/"
+  },
   {
    "titulo": "Piçarra: a cidade que se chama cascalho #brasilnomapa #para #picarra",
    "quando": "2027-01-01T02:54:29+0000",
@@ -731,7 +738,7 @@
   {
    "titulo": "Ibiraçu: a parada que não fecha desde 1986 #brasil #capixaba #ibiracu",
    "quando": "2026-12-31T23:12:45+0000",
-   "views": 107,
+   "views": 134,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2637413220003510/"
   },
@@ -986,13 +993,6 @@
    "views": 0,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1192809420136288/"
-  },
-  {
-   "titulo": "Alto Taquari: 10 mil moradores e o 1º pé de soja de MT #brasilnomapa #matogrosso #altotaquari",
-   "quando": "2026-12-23T10:06:07+0000",
-   "views": 0,
-   "segundos": 104,
-   "link": "https://www.facebook.com/reel/1110873941958034/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 173
+  "media_count": 174
  }
 }

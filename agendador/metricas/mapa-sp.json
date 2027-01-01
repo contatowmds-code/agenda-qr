@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T08:29:29+00:00",
+ "conferido": "2027-01-01T10:58:57+00:00",
  "reels": [
+  {
+   "id": "18383859142209663",
+   "quando": "2027-01-01T10:30:50+0000",
+   "legenda": "Manicoré: banana de R$ 131 milhões e Festa da Melancia #paulistanomapa #amazonas #manicore",
+   "link": "https://www.instagram.com/reel/Dhplso1KxxA/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18068844818530849",
    "quando": "2027-01-01T04:08:59+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dho6FRTBaxO/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18125463166950956",
@@ -77,7 +86,7 @@
    "legenda": "Bragança Paulista: Capital Nacional da Linguiça #paulistanomapa #saopaulo #bragancapaulista",
    "link": "https://www.instagram.com/reel/DhnZa6pRQJJ/",
    "tipo": "REELS",
-   "curtidas": 12,
+   "curtidas": 14,
    "comentarios": 0
   },
   {
@@ -154,7 +163,7 @@
    "legenda": "Guaraci: 1.600 ranchos na beira do rio Grande! #paulistanomapa #saopaulo #guaraci",
    "link": "https://www.instagram.com/reel/DhbO9qIBOof/",
    "tipo": "REELS",
-   "curtidas": 342,
+   "curtidas": 344,
    "comentarios": 23,
    "comentarios_top": [
     "1600 ranchos , perto da festa do peão , perto do Thermas de Olímpia... Localização privilegiada no interior?",
@@ -515,22 +524,21 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17925528414245164",
-   "quando": "2026-12-23T15:47:00+0000",
-   "legenda": "Itaberá: a cidade da pedra brilhante #paulistanomapa #saopaulo #itabera",
-   "link": "https://www.instagram.com/reel/DhS-yUAhYE4/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Manicoré: banana de R$ 131 milhões e Festa da Melancia #Shorts",
+   "quando": "2027-01-01T10:27:01Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Fk5NiWSmb-k"
+  },
+  {
    "titulo": "Matão: a maior fábrica de suco de laranja do mundo! #Shorts",
    "quando": "2027-01-01T04:07:18Z",
-   "views": 27,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vICNNSadjy0"
@@ -538,7 +546,7 @@
   {
    "titulo": "Parnaíba: o único delta em mar aberto das Américas! #Shorts",
    "quando": "2027-01-01T02:17:51Z",
-   "views": 94,
+   "views": 119,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/zSSVlDtfHpA"
@@ -546,8 +554,8 @@
   {
    "titulo": "Jaboatão dos Guararapes: 363 hectares de história! #Shorts",
    "quando": "2027-01-01T00:02:27Z",
-   "views": 96,
-   "curtidas": 1,
+   "views": 112,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/r_xF2-Mbjjc"
   },
@@ -562,7 +570,7 @@
   {
    "titulo": "Votuporanga: a terra da folia do Carnavotu e da tirolesa de 180 m #Shorts",
    "quando": "2026-12-31T20:10:57Z",
-   "views": 46,
+   "views": 50,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/kQDi5SFlskk"
@@ -570,7 +578,7 @@
   {
    "titulo": "Mongaguá: 13 km de orla e a Plataforma de Pesca de 400 m #Shorts",
    "quando": "2026-12-31T18:17:29Z",
-   "views": 84,
+   "views": 86,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/Svsye6eNc_8"
@@ -586,7 +594,7 @@
   {
    "titulo": "Bragança Paulista: Capital Nacional da Linguiça #Shorts",
    "quando": "2026-12-31T14:01:37Z",
-   "views": 63,
+   "views": 64,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/qjm2GxPkzZo"
@@ -838,17 +846,16 @@
    "curtidas": 3,
    "comentarios": 5,
    "link": "https://youtu.be/OZgsi0Bs1Ow"
-  },
-  {
-   "titulo": "Itaberá: a cidade da pedra brilhante #Shorts",
-   "quando": "2026-12-23T17:06:16Z",
-   "views": 104,
-   "curtidas": 3,
-   "comentarios": 0,
-   "link": "https://youtu.be/0_dGBmdO95Q"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Manicoré: banana de R$ 131 milhões e Festa da Melancia #paulistanomapa #amazonas #manicore",
+   "quando": "2027-01-01T10:49:45+0000",
+   "views": 0,
+   "segundos": 107,
+   "link": "https://www.facebook.com/reel/1648574539892826/"
+  },
   {
    "titulo": "Matão: a maior fábrica de suco de laranja do mundo! #paulistanomapa #saopaulo #matao",
    "quando": "2027-01-01T04:31:55+0000",
@@ -859,7 +866,7 @@
   {
    "titulo": "Parnaíba: o único delta em mar aberto das Américas! #paulistanomapa #piaui #parnaiba",
    "quando": "2027-01-01T02:42:46+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/2251885012208043/"
   },
@@ -887,14 +894,14 @@
   {
    "titulo": "Mongaguá: 13 km de orla e a Plataforma de Pesca de 400 m #paulistanomapa #sp #mongagua",
    "quando": "2026-12-31T18:47:41+0000",
-   "views": 269,
+   "views": 270,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1199013072504600/"
   },
   {
    "titulo": "Itapeva: o tomate rende R$ 656 milhões e o cânion tem 20 km #paulistanomapa #sp #itapeva",
    "quando": "2026-12-31T16:38:26+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1456469129609246/"
   },
@@ -957,7 +964,7 @@
   {
    "titulo": "Buritama: Prainha de rio com 83 quiosques! #paulistanomapa #saopaulo #buritama",
    "quando": "2026-12-26T14:51:17+0000",
-   "views": 10229,
+   "views": 10233,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1856711058900453/"
   },
@@ -1121,13 +1128,6 @@
    "views": 233,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/4129637300665966/"
-  },
-  {
-   "titulo": "Itaberá: a cidade da pedra brilhante #paulistanomapa #saopaulo #itabera",
-   "quando": "2026-12-23T15:48:55+0000",
-   "views": 212,
-   "segundos": 110,
-   "link": "https://www.facebook.com/reel/1519701863672568/"
   }
  ],
  "pagina": {
@@ -1137,7 +1137,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 798,
-  "media_count": 202
+  "followers_count": 800,
+  "media_count": 203
  }
 }

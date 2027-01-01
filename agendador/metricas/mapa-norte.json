@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T08:29:29+00:00",
+ "conferido": "2027-01-01T10:58:57+00:00",
  "reels": [
+  {
+   "id": "17899669167439788",
+   "quando": "2027-01-01T10:37:34+0000",
+   "legenda": "Água Fria: vila desde 1727 na Estrada Real dos Ávilas #nortenomapa #bahia #aguafria",
+   "link": "https://www.instagram.com/reel/DhpmjqQhmnh/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18154963225615457",
    "quando": "2027-01-01T02:11:01+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dhosl-WBVBm/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17988428637130137",
@@ -376,18 +385,17 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18132155273291047",
-   "quando": "2026-12-23T15:36:26+0000",
-   "legenda": "Maraã: a cidade amazonense que pesca 9 mil toneladas #nortenomapa #amazonas #maraa",
-   "link": "https://www.instagram.com/reel/DhS9nBGAjQy/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Água Fria: vila desde 1727 na Estrada Real dos Ávilas #Shorts",
+   "quando": "2027-01-01T10:35:09Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/LCi8ZWDG8Mw"
+  },
   {
    "titulo": "Maruim: terra do Casamento da Viúva #Shorts",
    "quando": "2027-01-01T02:09:04Z",
@@ -399,15 +407,15 @@
   {
    "titulo": "Marechal Thaumaturgo: onde o Juruá encontra o Amônia #Shorts",
    "quando": "2027-01-01T00:11:56Z",
-   "views": 89,
-   "curtidas": 3,
+   "views": 98,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/8qXPlRd1xHQ"
   },
   {
    "titulo": "Rolim de Moura: a força do café robusta em Rondônia! #Shorts",
    "quando": "2026-12-31T22:41:38Z",
-   "views": 111,
+   "views": 114,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/3s5TJUeGipY"
@@ -423,15 +431,15 @@
   {
    "titulo": "Abaetetuba: Terra da Cachaça e do Miriti #Shorts",
    "quando": "2026-12-31T19:09:17Z",
-   "views": 523,
-   "curtidas": 13,
+   "views": 529,
+   "curtidas": 14,
    "comentarios": 2,
    "link": "https://youtu.be/e1KTEk_GFfk"
   },
   {
    "titulo": "Cacoal: capital do café robusta amazônico em Rondônia #Shorts",
    "quando": "2026-12-31T18:10:31Z",
-   "views": 326,
+   "views": 329,
    "curtidas": 11,
    "comentarios": 2,
    "link": "https://youtu.be/VK4s22YNafM"
@@ -439,7 +447,7 @@
   {
    "titulo": "Araguatins: a Praia da Ponta surge no meio do rio Araguaia #Shorts",
    "quando": "2026-12-31T14:10:36Z",
-   "views": 119,
+   "views": 131,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/QWQk2Kx9r-s"
@@ -699,17 +707,16 @@
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/uu1nTS05M3w"
-  },
-  {
-   "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #Shorts",
-   "quando": "2026-12-23T15:34:52Z",
-   "views": 113,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/W_5uuKBeq_E"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Água Fria: vila desde 1727 na Estrada Real dos Ávilas #nortenomapa #bahia #aguafria",
+   "quando": "2027-01-01T10:37:25+0000",
+   "views": 0,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1832720438001869/"
+  },
   {
    "titulo": "Maruim: terra do Casamento da Viúva #nortenomapa #sergipe #maruim",
    "quando": "2027-01-01T02:11:08+0000",
@@ -727,7 +734,7 @@
   {
    "titulo": "Rolim de Moura: a força do café robusta em Rondônia! #NorteNoMapa #Rondonia #RolimDeMoura",
    "quando": "2026-12-31T22:43:43+0000",
-   "views": 205,
+   "views": 206,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/4679590582318797/"
   },
@@ -982,13 +989,6 @@
    "views": 204,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1149799287894636/"
-  },
-  {
-   "titulo": "Maraã: a cidade amazonense que pesca 9 mil toneladas #nortenomapa #amazonas #maraa",
-   "quando": "2026-12-23T15:36:17+0000",
-   "views": 240,
-   "segundos": 102,
-   "link": "https://www.facebook.com/reel/2066839210676936/"
   }
  ],
  "pagina": {
@@ -999,6 +999,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 106,
-  "media_count": 191
+  "media_count": 192
  }
 }

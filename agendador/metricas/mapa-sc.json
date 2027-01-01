@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T08:29:29+00:00",
+ "conferido": "2027-01-01T10:58:57+00:00",
  "reels": [
+  {
+   "id": "18404174293161424",
+   "quando": "2027-01-01T10:02:57+0000",
+   "legenda": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #catarinensenomapa #santacatarina #ibiam",
+   "link": "https://www.instagram.com/reel/DhpioMtS2On/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17951262237380023",
    "quando": "2027-01-01T03:44:57+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dho3Sg2BTU0/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18465116065133732",
@@ -424,27 +433,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18225347359343745",
-   "quando": "2026-12-23T12:16:01+0000",
-   "legenda": "Treviso SC: 3 mil moradores e 296 mil galinhas! #catarinensenomapa #santacatarina #treviso",
-   "link": "https://www.instagram.com/reel/DhSmtEqBS_V/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Arroio Trinta"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #Shorts",
+   "quando": "2027-01-01T10:00:37Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mfpZ9bLISn0"
+  },
+  {
    "titulo": "Novo Alegre: vaquejada com R$ 70 mil em prêmios! #Shorts",
    "quando": "2027-01-01T03:42:08Z",
-   "views": 78,
+   "views": 79,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7RQgl8tq6pg"
@@ -452,7 +455,7 @@
   {
    "titulo": "Figueirão: a cidade que nasceu de uma figueira #Shorts",
    "quando": "2027-01-01T01:21:30Z",
-   "views": 23,
+   "views": 29,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4OqauEHVOJw"
@@ -476,7 +479,7 @@
   {
    "titulo": "Paial: a praia do povo é o Rio Uruguai #Shorts",
    "quando": "2026-12-31T19:20:41Z",
-   "views": 92,
+   "views": 101,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5U0MdPDHUtY"
@@ -484,7 +487,7 @@
   {
    "titulo": "Alto Bela Vista: a Capital Catarinense do Coalho #Shorts",
    "quando": "2026-12-31T18:33:51Z",
-   "views": 118,
+   "views": 124,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/1l3U3oR4Ba8"
@@ -752,17 +755,16 @@
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/UD4i6opAeRk"
-  },
-  {
-   "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #Shorts",
-   "quando": "2026-12-23T12:13:15Z",
-   "views": 71,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/GrTJ7r5kZ78"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #catarinensenomapa #santacatarina #ibiam",
+   "quando": "2027-01-01T10:03:04+0000",
+   "views": 6,
+   "segundos": 99,
+   "link": "https://www.facebook.com/reel/1565078145676761/"
+  },
   {
    "titulo": "Novo Alegre: vaquejada com R$ 70 mil em prêmios! #catarinensenomapa #tocantins #novoalegre",
    "quando": "2027-01-01T03:45:02+0000",
@@ -780,14 +782,14 @@
   {
    "titulo": "Feliz Deserto: terra da cana e do coco, com a Praia do Toco #catarinensenomapa #alagoas #felizdeserto",
    "quando": "2026-12-31T23:25:23+0000",
-   "views": 160,
+   "views": 217,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1768604908032273/"
   },
   {
    "titulo": "Cunhataí SC: o rio onde tudo começou em 1943 #catarinensenomapa #santacatarina #cunhatai",
    "quando": "2026-12-31T21:41:06+0000",
-   "views": 143,
+   "views": 149,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1224439463584853/"
   },
@@ -1035,13 +1037,6 @@
    "views": 13,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1479432371014226/"
-  },
-  {
-   "titulo": "Treviso SC: 3 mil moradores e 296 mil galinhas! #catarinensenomapa #santacatarina #treviso",
-   "quando": "2026-12-23T12:16:09+0000",
-   "views": 49,
-   "segundos": 102,
-   "link": "https://www.facebook.com/reel/1708256624041208/"
   }
  ],
  "pagina": {
@@ -1051,7 +1046,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13603,
-  "media_count": 281
+  "followers_count": 13601,
+  "media_count": 282
  }
 }

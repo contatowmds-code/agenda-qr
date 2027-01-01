@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T08:29:29+00:00",
+ "conferido": "2027-01-01T10:58:57+00:00",
  "reels": [
+  {
+   "id": "18050616200847574",
+   "quando": "2027-01-01T10:17:59+0000",
+   "legenda": "Theobroma (RO): a cidade com o nome científico do cacau! #mineironomapa #rondonia #theobroma",
+   "link": "https://www.instagram.com/reel/DhpkTxAxpIL/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18105398837443430",
    "quando": "2027-01-01T04:01:40+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dho5Qf-BttD/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18162969127517978",
@@ -450,22 +459,21 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18119848082067588",
-   "quando": "2026-12-23T12:27:55+0000",
-   "legenda": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #mineironomapa #minasgerais #saomigueldoanta",
-   "link": "https://www.instagram.com/reel/DhSoDLiB9L0/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #Shorts",
+   "quando": "2027-01-01T10:14:39Z",
+   "views": 1,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/crHscqR4ySA"
+  },
+  {
    "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #Shorts",
    "quando": "2027-01-01T03:58:41Z",
-   "views": 11,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zcgdANxPCKo"
@@ -473,7 +481,7 @@
   {
    "titulo": "Monsenhor Paulo: 157 milhões por ano em café arábica #Shorts",
    "quando": "2027-01-01T01:56:46Z",
-   "views": 93,
+   "views": 95,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/MJIUygmUpOw"
@@ -481,7 +489,7 @@
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #Shorts",
    "quando": "2026-12-31T23:50:20Z",
-   "views": 163,
+   "views": 164,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/bmjb7M8UwZs"
@@ -489,7 +497,7 @@
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #Shorts",
    "quando": "2026-12-31T21:56:11Z",
-   "views": 119,
+   "views": 122,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nUexNcXEU_k"
@@ -497,7 +505,7 @@
   {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #Shorts",
    "quando": "2026-12-31T19:54:14Z",
-   "views": 89,
+   "views": 91,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/cov10x2lE-A"
@@ -513,7 +521,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #Shorts",
    "quando": "2026-12-31T15:59:42Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q4e0AalE-es"
@@ -545,7 +553,7 @@
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 266,
+   "views": 268,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
@@ -773,17 +781,16 @@
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/6Mu3LpJ-6cA"
-  },
-  {
-   "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #Shorts",
-   "quando": "2026-12-23T12:24:40Z",
-   "views": 90,
-   "curtidas": 1,
-   "comentarios": 1,
-   "link": "https://youtu.be/UnbqNi2gUvQ"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #mineironomapa #rondonia #theobroma",
+   "quando": "2027-01-01T10:18:05+0000",
+   "views": 1,
+   "segundos": 110,
+   "link": "https://www.facebook.com/reel/1631399405494819/"
+  },
   {
    "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #mineironomapa #rj #varresai",
    "quando": "2027-01-01T04:01:47+0000",
@@ -808,7 +815,7 @@
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #mineironomapa #minasgerais #clarodospocoes",
    "quando": "2026-12-31T21:58:22+0000",
-   "views": 147,
+   "views": 148,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/3824623147712576/"
   },
@@ -1056,13 +1063,6 @@
    "views": 9,
    "segundos": 122,
    "link": "https://www.facebook.com/reel/1233735618981089/"
-  },
-  {
-   "titulo": "São Miguel do Anta, MG: 695 mil galinhas e café arábica #mineironomapa #minasgerais #saomigueldoanta",
-   "quando": "2026-12-23T12:28:01+0000",
-   "views": 3,
-   "segundos": 116,
-   "link": "https://www.facebook.com/reel/2595493077944456/"
   }
  ],
  "pagina": {
@@ -1073,6 +1073,6 @@
  "instagram_conta": {
   "username": "mineironomapa",
   "followers_count": 3579,
-  "media_count": 203
+  "media_count": 204
  }
 }
