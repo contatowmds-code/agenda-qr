@@ -966,5 +966,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-3204302.mp4",
   "gh_asset": 986216155,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 1101484 São Felipe D'Oeste: soja, café e a Expofelip",
+  "arquivo": "videos/mapa-pr-1101484.mp4",
+  "legenda": "São Felipe D'Oeste: soja, café e a Expofelipe #paranaensenomapa #rondonia #saofelipedoeste",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T15:36:00-03:00",
+  "drive_id": "1zIVlGW2dMJvpaM-fBgpaux4ZmNB9ahZx",
+  "tamanho": 165306152,
+  "ia": true,
+  "sha256": "1b845895235363a7c0f4ae22b1ee16f18da2de956e132044f4d25920fda720e0"
  }
 ]
