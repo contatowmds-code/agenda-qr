@@ -155,3 +155,4 @@
 {"quando": "31/12 20:49", "sigla": "SP", "cidade": "Jaboatão dos Guararapes", "licao": "Cidade com monte histórico: use morro dorso e parque só uma vez; escreva cena ligada à palavra da fala.", "motor": "cenas acusou quemsabe sem cena própria apesar de conceito=blocos"}
 {"quando": "31/12 21:05", "sigla": "NO", "cidade": "Marechal Thaumaturgo", "licao": "cidade sem estrada: citar rio e avião; passo puxar casa com pesca na rede", "motor": ""}
 {"quando": "31/12 21:15", "sigla": "BR", "cidade": "Maurilândia", "licao": "Cidade sem marco: orla + festa citadas na fala passam no validador; revisão feita pelo próprio diretor sem subagentes.", "motor": ""}
+{"quando": "31/12 22:18", "sigla": "SC", "cidade": "Figueirão", "licao": "Em cartão livre, use cupula para copa; esfera não aparece como copa.", "motor": "bloco quemsabe acusa falta de cena própria mesmo sendo automático"}
