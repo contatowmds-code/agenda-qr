@@ -299,5 +299,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4206751-v2.mp4",
   "gh_asset": 982027509,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4314472 Pinhal Grande: a barragem de Itaúba tem 97 m",
+  "arquivo": "videos/mapa-rs-4314472.mp4",
+  "legenda": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #gauchonomapa #riograndedosul #pinhalgrande",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T07:03:00-03:00",
+  "drive_id": "1KmYfxsRl1P3JXw-zC_4urzZZTale8PFU",
+  "tamanho": 157824057,
+  "ia": true,
+  "sha256": "7b99c0a061894d4c0700e85834ffb00803c47cdcb82a723bf5fcaa2d28850a68"
  }
 ]
