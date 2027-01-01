@@ -979,5 +979,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3301157.mp4",
   "gh_asset": 985832979,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 2800308 Aracaju: capital planejada em tabuleiro de x",
+  "arquivo": "videos/mapa-mt-2800308.mp4",
+  "legenda": "Aracaju: capital planejada em tabuleiro de xadrez #mato_grosso_no_mapa #sergipe #aracaju",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T18:42:00-03:00",
+  "drive_id": "1LxpX1oUOlfmjOa6EI-UWOgvwNawIvM6Z",
+  "tamanho": 167522925,
+  "ia": true,
+  "sha256": "4efb129e4fbb611054aee1d720c68530a6651ce87532c57ba79b10973879f5e6"
  }
 ]
