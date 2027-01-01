@@ -1,15 +1,24 @@
 {
- "conferido": "2027-01-01T13:59:03+00:00",
+ "conferido": "2027-01-01T16:30:21+00:00",
  "reels": [
+  {
+   "id": "17963770809274911",
+   "quando": "2027-01-01T15:34:04+0000",
+   "legenda": "Jundiá AL: a cidade que leva nome de peixe e tem o Forró da Gente #matogrossonomapa #alagoas #jundia",
+   "link": "https://www.instagram.com/reel/DhqIeu0B-7V/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17921663835553140",
    "quando": "2027-01-01T10:46:23+0000",
    "legenda": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
    "link": "https://www.instagram.com/reel/Dhpnj9Ah__b/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Essa quilometragem aí tá errado einnn kkkkkkkkk"
    ],
@@ -22,7 +31,7 @@
    "legenda": "Viçosa, a menor das 167 cidades do RN, com manga e mel #matogrossonomapa #rn #vicosa",
    "link": "https://www.instagram.com/reel/DhoxLpzoO-5/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 1,
    "comentarios_top": [
     "Juara"
@@ -453,7 +462,7 @@
    "legenda": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #matogrossonomapa #matogrosso #portoalegredonorte",
    "link": "https://www.instagram.com/reel/DhTOAbchJtg/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -473,30 +482,29 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18146261758551394",
-   "quando": "2026-12-23T11:17:45+0000",
-   "legenda": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #matogrossonomapa #mato_grosso #ribeiraozinho",
-   "link": "https://www.instagram.com/reel/DhSf_2WhEHH/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Jundiá AL: a cidade que leva nome de peixe e tem o Forró da Gente #Shorts",
+   "quando": "2027-01-01T15:31:37Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/-aEU_rLwE1c"
+  },
+  {
    "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #Shorts",
    "quando": "2027-01-01T10:48:58Z",
-   "views": 119,
-   "curtidas": 7,
+   "views": 160,
+   "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/ndkQGknx2Xs"
   },
   {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #Shorts",
    "quando": "2027-01-01T02:48:45Z",
-   "views": 25,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/jK-wgIxSnp0"
@@ -504,15 +512,15 @@
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #Shorts",
    "quando": "2027-01-01T00:50:35Z",
-   "views": 105,
-   "curtidas": 1,
+   "views": 121,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/mNZqs1GRuZc"
   },
   {
    "titulo": "São José do Brejo do Cruz: a 2ª menor cidade da Paraíba #Shorts",
    "quando": "2026-12-31T23:04:35Z",
-   "views": 85,
+   "views": 102,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NTWus9fSgSs"
@@ -520,7 +528,7 @@
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #Shorts",
    "quando": "2026-12-31T21:08:21Z",
-   "views": 1012,
+   "views": 1013,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/ItjHS6sZkak"
@@ -528,7 +536,7 @@
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #Shorts",
    "quando": "2026-12-31T18:41:30Z",
-   "views": 142,
+   "views": 160,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/QCTmwFamZ_I"
@@ -536,15 +544,15 @@
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #Shorts",
    "quando": "2026-12-31T14:52:59Z",
-   "views": 236,
+   "views": 244,
    "curtidas": 9,
-   "comentarios": 0,
+   "comentarios": 1,
    "link": "https://youtu.be/F86jRZhDHqY"
   },
   {
    "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #Shorts",
    "quando": "2026-12-31T12:55:39Z",
-   "views": 218,
+   "views": 233,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/YC4VxvlumoA"
@@ -560,7 +568,7 @@
   {
    "titulo": "Nova Canaã do Norte: a maior Festa do Costelão de MT #Shorts",
    "quando": "2026-12-27T05:16:55Z",
-   "views": 448,
+   "views": 449,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/rrrtZ5JBhy8"
@@ -568,7 +576,7 @@
   {
    "titulo": "Cláudia: a soja vale 59% da lavoura! #Shorts",
    "quando": "2026-12-27T03:12:47Z",
-   "views": 155,
+   "views": 158,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/vPdSBOnVkgM"
@@ -576,7 +584,7 @@
   {
    "titulo": "Paranaíta: a capital da energia de MT #Shorts",
    "quando": "2026-12-26T23:34:05Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ImZZMmTd7gc"
@@ -584,7 +592,7 @@
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #Shorts",
    "quando": "2026-12-26T21:26:32Z",
-   "views": 263,
+   "views": 264,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/36evu6TY7LQ"
@@ -592,7 +600,7 @@
   {
    "titulo": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #Shorts",
    "quando": "2026-12-26T19:28:24Z",
-   "views": 481,
+   "views": 483,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/WH5Of0RrX8g"
@@ -600,7 +608,7 @@
   {
    "titulo": "Feliz Natal: a cidade onde todo dia é Natal #Shorts",
    "quando": "2026-12-26T17:07:24Z",
-   "views": 349,
+   "views": 351,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/2iZhdQe8RE0"
@@ -608,7 +616,7 @@
   {
    "titulo": "Marcelândia: a capital da madeira de Mato Grosso #Shorts",
    "quando": "2026-12-26T15:11:04Z",
-   "views": 351,
+   "views": 352,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/XB7Co5xU8H4"
@@ -632,7 +640,7 @@
   {
    "titulo": "Barão de Melgaço: a cidade que a cheia do Pantanal cerca #Shorts",
    "quando": "2026-12-26T07:03:08Z",
-   "views": 393,
+   "views": 394,
    "curtidas": 19,
    "comentarios": 0,
    "link": "https://youtu.be/zp5dEE_x3Jo"
@@ -640,7 +648,7 @@
   {
    "titulo": "São Félix do Araguaia: areia branca no Araguaia #Shorts",
    "quando": "2026-12-26T05:10:46Z",
-   "views": 422,
+   "views": 423,
    "curtidas": 13,
    "comentarios": 0,
    "link": "https://youtu.be/_mQV_EW_An4"
@@ -648,7 +656,7 @@
   {
    "titulo": "Alto Garças: ExpoGarças tem 5 noites de show grátis #Shorts",
    "quando": "2026-12-26T03:25:30Z",
-   "views": 96,
+   "views": 99,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/FtG9U6vG5YE"
@@ -784,7 +792,7 @@
   {
    "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #Shorts",
    "quando": "2026-12-23T15:50:18Z",
-   "views": 152,
+   "views": 159,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/5G5iqBWz2Z8"
@@ -796,70 +804,69 @@
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/A9ewYQ3gwxs"
-  },
-  {
-   "titulo": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #Shorts",
-   "quando": "2026-12-23T11:15:14Z",
-   "views": 160,
-   "curtidas": 6,
-   "comentarios": 1,
-   "link": "https://youtu.be/MFBcxxhG2tc"
   }
  ],
  "facebook": [
   {
+   "titulo": "Jundiá AL: a cidade que leva nome de peixe e tem o Forró da Gente #matogrossonomapa #alagoas #jundia",
+   "quando": "2027-01-01T15:34:09+0000",
+   "views": 92,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1194021906934796/"
+  },
+  {
    "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
    "quando": "2027-01-01T10:46:30+0000",
-   "views": 237,
+   "views": 269,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1054276280398435/"
   },
   {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #matogrossonomapa #rn #vicosa",
    "quando": "2027-01-01T02:51:00+0000",
-   "views": 9,
+   "views": 14,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1802709794525692/"
   },
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #matogrossonomapa #matogrosso #torixoreu",
    "quando": "2027-01-01T00:53:13+0000",
-   "views": 312,
+   "views": 342,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2269052094020885/"
   },
   {
    "titulo": "São José do Brejo do Cruz: a 2ª menor cidade da Paraíba #matogrossonomapa #paraiba #saojosedobrejodocruz",
    "quando": "2026-12-31T23:07:09+0000",
-   "views": 11,
+   "views": 15,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1229659142730428/"
   },
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #mtnomapa #matogrosso #saltodoceu",
    "quando": "2026-12-31T21:10:55+0000",
-   "views": 237,
+   "views": 243,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1971123807599347/"
   },
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #matogrossonomapa #mt #araguaiana",
    "quando": "2026-12-31T18:44:25+0000",
-   "views": 279,
+   "views": 286,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1549025493820686/"
   },
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #matogrossonomapa #matogrosso #tesouro",
    "quando": "2026-12-31T14:55:51+0000",
-   "views": 296,
+   "views": 306,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/2484827522259130/"
   },
   {
    "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #matogrossonomapa #matogrosso #portoestrela",
    "quando": "2026-12-31T12:58:00+0000",
-   "views": 350,
+   "views": 352,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1239982778693699/"
   },
@@ -922,7 +929,7 @@
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #matogrossonomapa #mt #terranovadonorte",
    "quando": "2026-12-26T11:00:41+0000",
-   "views": 2407,
+   "views": 2408,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1203103552406006/"
   },
@@ -1076,16 +1083,9 @@
   {
    "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #matogrossonomapa #matogrosso #portodosgauchos",
    "quando": "2026-12-23T13:30:37+0000",
-   "views": 391,
+   "views": 392,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1152745897592024/"
-  },
-  {
-   "titulo": "Ribeirãozinho MT: 2 mil moradores e 24 mil bois! #matogrossonomapa #mato_grosso #ribeiraozinho",
-   "quando": "2026-12-23T11:17:53+0000",
-   "views": 306,
-   "segundos": 100,
-   "link": "https://www.facebook.com/reel/1845317683252164/"
   }
  ],
  "pagina": {
@@ -1095,7 +1095,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3753,
-  "media_count": 190
+  "followers_count": 3756,
+  "media_count": 191
  }
 }

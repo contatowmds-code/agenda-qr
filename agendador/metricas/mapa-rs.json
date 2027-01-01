@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T13:59:03+00:00",
+ "conferido": "2027-01-01T16:30:21+00:00",
  "reels": [
+  {
+   "id": "18132156031924623",
+   "quando": "2027-01-01T15:10:25+0000",
+   "legenda": "Palmeirina: banana em 60% da lavoura #gauchonomapa #pernambuco #palmeirina",
+   "link": "https://www.instagram.com/reel/DhqFxeiB4ZQ/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18129480833515737",
    "quando": "2027-01-01T10:11:53+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhpjlApxbEL/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18217544431368524",
@@ -131,7 +140,7 @@
    "legenda": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "link": "https://www.instagram.com/reel/DhbwzUeMdpx/",
    "tipo": "REELS",
-   "curtidas": 339,
+   "curtidas": 340,
    "comentarios": 33,
    "comentarios_top": [
     "Foi por muitos anos a Capital da Ervilha!",
@@ -275,7 +284,12 @@
    "link": "https://www.instagram.com/reel/DhZMDnxsgI-/",
    "tipo": "REELS",
    "curtidas": 21,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Encruzilhada do Sul"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18490215394119556",
@@ -430,7 +444,7 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 3295,
+   "curtidas": 3301,
    "comentarios": 128,
    "comentarios_top": [
     "Alegrete Baita Chão ❤️",
@@ -489,34 +503,21 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18117398084187481",
-   "quando": "2026-12-23T14:11:58+0000",
-   "legenda": "Vila Nova do Sul: 22 mil kg de lã com só 3 mil moradores #gauchonomapa #riograndedosul #vilanovadosul",
-   "link": "https://www.instagram.com/reel/DhSz7BGJ7Vx/",
-   "tipo": "REELS",
-   "curtidas": 31,
-   "comentarios": 10,
-   "comentarios_top": [
-    "Faz nova araçá",
-    "Faz nova araçá",
-    "Faz nova araçá",
-    "Importante nesta hora é boa assessoria jurídica para o produtor rural",
-    "Faz monte alegre dos campos",
-    "Faz nova araçá",
-    "Faz nova araçá",
-    "Faz nova araçá"
-   ],
-   "comentarios_lidos": 10,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Palmeirina: banana em 60% da lavoura #Shorts",
+   "quando": "2027-01-01T15:07:55Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/NWc3D3iS4XM"
+  },
+  {
    "titulo": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #Shorts",
    "quando": "2027-01-01T10:09:07Z",
-   "views": 1,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h2rBKULugSY"
@@ -524,15 +525,15 @@
   {
    "titulo": "Caucaia: onde 884 kitesurfistas bateram o Guinness! #Shorts",
    "quando": "2027-01-01T03:49:29Z",
-   "views": 30,
-   "curtidas": 0,
-   "comentarios": 0,
+   "views": 49,
+   "curtidas": 1,
+   "comentarios": 2,
    "link": "https://youtu.be/Z38EvjmqieY"
   },
   {
    "titulo": "Mazagão: terra da castanha e da mandioca! #Shorts",
    "quando": "2027-01-01T01:41:27Z",
-   "views": 13,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/qLv9kaHe6bM"
@@ -548,7 +549,7 @@
   {
    "titulo": "Viamão: o Farol de Itapuã de 1860 e mais de 20 mil hectares de arroz #Shorts",
    "quando": "2026-12-31T19:31:05Z",
-   "views": 29,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lpZGhDQJcYw"
@@ -556,7 +557,7 @@
   {
    "titulo": "Itaqui: a Ponte de Ferro de 1888 por onde passa o arroz #Shorts",
    "quando": "2026-12-31T18:03:19Z",
-   "views": 39,
+   "views": 42,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/twCIBsqqmuI"
@@ -564,7 +565,7 @@
   {
    "titulo": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #Shorts",
    "quando": "2026-12-31T15:41:23Z",
-   "views": 41,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZujCWufVgT8"
@@ -772,7 +773,7 @@
   {
    "titulo": "Farroupilha RS: a capital nacional do moscatel #Shorts",
    "quando": "2026-12-24T22:59:12Z",
-   "views": 120,
+   "views": 121,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Kq5Ei42Owo8"
@@ -824,21 +825,20 @@
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/StSRtkuRIek"
-  },
-  {
-   "titulo": "Vila Nova do Sul: 22 mil kg de lã com só 3 mil moradores #Shorts",
-   "quando": "2026-12-23T14:09:34Z",
-   "views": 164,
-   "curtidas": 5,
-   "comentarios": 1,
-   "link": "https://youtu.be/838tjqOVMUA"
   }
  ],
  "facebook": [
   {
+   "titulo": "Palmeirina: banana em 60% da lavoura #gauchonomapa #pernambuco #palmeirina",
+   "quando": "2027-01-01T15:10:31+0000",
+   "views": 0,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1486317350301902/"
+  },
+  {
    "titulo": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #gauchonomapa #riograndedosul #pinhalgrande",
    "quando": "2027-01-01T10:11:43+0000",
-   "views": 197,
+   "views": 198,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1911366693325915/"
   },
@@ -859,7 +859,7 @@
   {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #gauchonomapa #riograndedosul #pinheiromachado",
    "quando": "2026-12-31T23:37:52+0000",
-   "views": 209,
+   "views": 217,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1823089398805053/"
   },
@@ -943,7 +943,7 @@
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #gauchonomapa #riograndedosul #arroiogrande",
    "quando": "2026-12-26T16:21:10+0000",
-   "views": 877,
+   "views": 879,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1747925673628937/"
   },
@@ -1027,7 +1027,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 6708,
+   "views": 6774,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
@@ -1107,23 +1107,16 @@
    "views": 222,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/30281709721426322/"
-  },
-  {
-   "titulo": "Vila Nova do Sul: 22 mil kg de lã com só 3 mil moradores #gauchonomapa #riograndedosul #vilanovadosul",
-   "quando": "2026-12-23T14:11:49+0000",
-   "views": 192,
-   "segundos": 101,
-   "link": "https://www.facebook.com/reel/1492741822290084/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 87,
-  "fan_count": 87
+  "followers_count": 88,
+  "fan_count": 88
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 3516,
-  "media_count": 270
+  "followers_count": 3517,
+  "media_count": 271
  }
 }

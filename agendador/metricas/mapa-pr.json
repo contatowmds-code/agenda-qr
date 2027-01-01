@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T13:59:03+00:00",
+ "conferido": "2027-01-01T16:30:21+00:00",
  "reels": [
+  {
+   "id": "18384379405210768",
+   "quando": "2027-01-01T15:39:13+0000",
+   "legenda": "Farol: o nome nasceu num cruzamento e 98% das lavouras são soja e milho #paranaensenomapa #parana #farol",
+   "link": "https://www.instagram.com/reel/DhqI_8Jha93/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18666652561040083",
    "quando": "2027-01-01T10:24:08+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/Dhpk66ztPQk/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18660345571065169",
@@ -454,27 +463,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18158552812548841",
-   "quando": "2026-12-23T16:58:52+0000",
-   "legenda": "Umuarama tem Torre Eiffel e frango no tijolo #paranaensenomapa #parana #umuarama",
-   "link": "https://www.instagram.com/reel/DhTHAZUqaKN/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Tapejara"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Farol: o nome nasceu num cruzamento e 98% das lavouras são soja e milho #Shorts",
+   "quando": "2027-01-01T15:41:56Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/9KYcKp-FTLg"
+  },
+  {
    "titulo": "Mucurici: praia de água doce e Rota do Forró #Shorts",
    "quando": "2027-01-01T10:20:33Z",
-   "views": 4,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Of1R7psybOg"
@@ -482,7 +485,7 @@
   {
    "titulo": "São Manoel do Paraná: 13 toneladas de casulos de seda! #Shorts",
    "quando": "2027-01-01T03:33:52Z",
-   "views": 2,
+   "views": 9,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4c3Ld9ygdGM"
@@ -490,7 +493,7 @@
   {
    "titulo": "Marquinho: a cidade que nasceu de um marco #Shorts",
    "quando": "2027-01-01T01:30:16Z",
-   "views": 9,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_bfRgsov608"
@@ -498,7 +501,7 @@
   {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #Shorts",
    "quando": "2026-12-31T23:42:42Z",
-   "views": 8,
+   "views": 10,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vrNENdrPY2Y"
@@ -506,7 +509,7 @@
   {
    "titulo": "São Jerônimo da Serra: Penhasco Verde, 143 m de queda #Shorts",
    "quando": "2026-12-31T21:44:35Z",
-   "views": 9,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vce8u4DLXbo"
@@ -530,7 +533,7 @@
   {
    "titulo": "Roncador: a terra do perohê com 30 cachoeiras #Shorts",
    "quando": "2026-12-31T16:47:02Z",
-   "views": 35,
+   "views": 39,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/O9PfmMf_VsU"
@@ -538,7 +541,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #Shorts",
    "quando": "2026-12-31T13:48:46Z",
-   "views": 3,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/iRCXUBkFgbY"
@@ -586,7 +589,7 @@
   {
    "titulo": "Iretama: a terra das colmeias com água quentinha #Shorts",
    "quando": "2026-12-26T22:02:03Z",
-   "views": 102,
+   "views": 103,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Mv0yZrQlPbE"
@@ -602,7 +605,7 @@
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #Shorts",
    "quando": "2026-12-26T15:58:00Z",
-   "views": 130,
+   "views": 133,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/xyHsiI3jQUk"
@@ -610,7 +613,7 @@
   {
    "titulo": "Inácio Martins: o município mais alto do Paraná, a 1.198 m #Shorts",
    "quando": "2026-12-26T14:04:47Z",
-   "views": 141,
+   "views": 143,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/ZzArvqAmjSw"
@@ -626,7 +629,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #Shorts",
    "quando": "2026-12-26T10:06:58Z",
-   "views": 102,
+   "views": 105,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Bl4Gtm6Rd4I"
@@ -722,7 +725,7 @@
   {
    "titulo": "Rondon no Paraná: a terra da cana, do morango e da seda #Shorts",
    "quando": "2026-12-25T08:38:06Z",
-   "views": 125,
+   "views": 126,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/JJDcTHwSTZM"
@@ -754,7 +757,7 @@
   {
    "titulo": "Rancho Alegre D'Oeste: tilápia no tacho e soja #Shorts",
    "quando": "2026-12-24T19:17:40Z",
-   "views": 75,
+   "views": 76,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GQPHoS5TniA"
@@ -770,7 +773,7 @@
   {
    "titulo": "Pinhal de São Bento: a 24ª menor do Paraná que vive de soja e leitão assado #Shorts",
    "quando": "2026-12-23T20:38:22Z",
-   "views": 332,
+   "views": 333,
    "curtidas": 1,
    "comentarios": 6,
    "link": "https://youtu.be/-nxPjAmQX64"
@@ -782,28 +785,27 @@
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/RGixCE2edqk"
-  },
-  {
-   "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #Shorts",
-   "quando": "2026-12-23T16:55:31Z",
-   "views": 883,
-   "curtidas": 26,
-   "comentarios": 7,
-   "link": "https://youtu.be/cF466b-N0mM"
   }
  ],
  "facebook": [
   {
+   "titulo": "Farol: o nome nasceu num cruzamento e 98% das lavouras são soja e milho #paranaensenomapa #parana #farol",
+   "quando": "2027-01-01T15:39:08+0000",
+   "views": 6,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/1881841366484972/"
+  },
+  {
    "titulo": "Mucurici: praia de água doce e Rota do Forró #paranaensenomapa #capixaba #mucurici",
    "quando": "2027-01-01T10:24:14+0000",
-   "views": 114,
+   "views": 119,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/2983739812005730/"
   },
   {
    "titulo": "São Manoel do Paraná: 13 toneladas de casulos de seda! #paranaensenomapa #parana #saomanoeldoparana",
    "quando": "2027-01-01T03:38:02+0000",
-   "views": 7,
+   "views": 9,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2219914602294771/"
   },
@@ -817,7 +819,7 @@
   {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
    "quando": "2026-12-31T23:45:21+0000",
-   "views": 106,
+   "views": 111,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1898106434649771/"
   },
@@ -831,7 +833,7 @@
   {
    "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #paranaensenomapa #parana #alvoradadosul",
    "quando": "2026-12-31T19:51:34+0000",
-   "views": 47,
+   "views": 50,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/874744352400401/"
   },
@@ -852,7 +854,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "quando": "2026-12-31T13:51:10+0000",
-   "views": 23,
+   "views": 25,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1479742717165143/"
   },
@@ -929,7 +931,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13914,
+   "views": 13932,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -978,7 +980,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 8130,
+   "views": 8169,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -1065,23 +1067,16 @@
    "views": 162,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1159843773354897/"
-  },
-  {
-   "titulo": "Umuarama tem Torre Eiffel e frango no tijolo #paranaensenomapa #parana #umuarama",
-   "quando": "2026-12-23T16:58:42+0000",
-   "views": 207,
-   "segundos": 111,
-   "link": "https://www.facebook.com/reel/2786816615104850/"
   }
  ],
  "pagina": {
   "name": "Paranaense No Mapa",
-  "followers_count": 167,
-  "fan_count": 167
+  "followers_count": 168,
+  "fan_count": 168
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 376,
-  "media_count": 204
+  "media_count": 205
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T13:59:03+00:00",
+ "conferido": "2027-01-01T16:30:21+00:00",
  "reels": [
+  {
+   "id": "17950447335088027",
+   "quando": "2027-01-01T15:04:38+0000",
+   "legenda": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #catarinensenomapa #maranhao #novaiorque",
+   "link": "https://www.instagram.com/reel/DhqFDZvBzw0/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18404174293161424",
    "quando": "2027-01-01T10:02:57+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhpioMtS2On/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17951262237380023",
@@ -26,7 +35,7 @@
    "legenda": "Figueirão: a cidade que nasceu de uma figueira #catarinensenomapa #ms #figueirao",
    "link": "https://www.instagram.com/reel/DhonN2YhhMX/",
    "tipo": "REELS",
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   {
@@ -424,22 +433,21 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17913854892327101",
-   "quando": "2026-12-23T13:55:32+0000",
-   "legenda": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #catarinensenomapa #santacatarina #biguacu",
-   "link": "https://www.instagram.com/reel/DhSyDDIz4ys/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #Shorts",
+   "quando": "2027-01-01T15:01:33Z",
+   "views": 16,
+   "curtidas": 1,
+   "comentarios": 0,
+   "link": "https://youtu.be/nTwXdNHLrUM"
+  },
+  {
    "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #Shorts",
    "quando": "2027-01-01T10:00:37Z",
-   "views": 64,
+   "views": 81,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mfpZ9bLISn0"
@@ -455,7 +463,7 @@
   {
    "titulo": "Figueirão: a cidade que nasceu de uma figueira #Shorts",
    "quando": "2027-01-01T01:21:30Z",
-   "views": 29,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4OqauEHVOJw"
@@ -463,7 +471,7 @@
   {
    "titulo": "Feliz Deserto: terra da cana e do coco, com a Praia do Toco #Shorts",
    "quando": "2026-12-31T23:20:45Z",
-   "views": 74,
+   "views": 90,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/GpuYxtV67mw"
@@ -479,7 +487,7 @@
   {
    "titulo": "Paial: a praia do povo é o Rio Uruguai #Shorts",
    "quando": "2026-12-31T19:20:41Z",
-   "views": 103,
+   "views": 122,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/5U0MdPDHUtY"
@@ -487,7 +495,7 @@
   {
    "titulo": "Alto Bela Vista: a Capital Catarinense do Coalho #Shorts",
    "quando": "2026-12-31T18:33:51Z",
-   "views": 125,
+   "views": 142,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/1l3U3oR4Ba8"
@@ -495,7 +503,7 @@
   {
    "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #Shorts",
    "quando": "2026-12-31T15:32:31Z",
-   "views": 65,
+   "views": 73,
    "curtidas": 2,
    "comentarios": 4,
    "link": "https://youtu.be/2act-RuSpfU"
@@ -503,7 +511,7 @@
   {
    "titulo": "Ponte Alta: Capital Estadual da Moranga #Shorts",
    "quando": "2026-12-31T14:15:58Z",
-   "views": 103,
+   "views": 106,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/ArHU_vS_EPs"
@@ -631,7 +639,7 @@
   {
    "titulo": "Araquari: Festa do Caranguejo e arroz #Shorts",
    "quando": "2026-12-25T23:50:37Z",
-   "views": 41,
+   "views": 44,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Yu4gK4J7ab8"
@@ -663,7 +671,7 @@
   {
    "titulo": "Doutor Pedrinho: 63 m de queda no Véu da Noiva #Shorts",
    "quando": "2026-12-25T16:22:23Z",
-   "views": 87,
+   "views": 88,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/CP7h-jQIkxo"
@@ -747,21 +755,20 @@
    "curtidas": 6,
    "comentarios": 2,
    "link": "https://youtu.be/33QeXQVtk3s"
-  },
-  {
-   "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #Shorts",
-   "quando": "2026-12-23T13:52:58Z",
-   "views": 107,
-   "curtidas": 3,
-   "comentarios": 1,
-   "link": "https://youtu.be/UD4i6opAeRk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #catarinensenomapa #maranhao #novaiorque",
+   "quando": "2027-01-01T15:04:46+0000",
+   "views": 17,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/1186865114318243/"
+  },
+  {
    "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #catarinensenomapa #santacatarina #ibiam",
    "quando": "2027-01-01T10:03:04+0000",
-   "views": 77,
+   "views": 93,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1565078145676761/"
   },
@@ -1030,13 +1037,6 @@
    "views": 11,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/2960818600959387/"
-  },
-  {
-   "titulo": "Biguaçu já foi capital de Santa Catarina e quase ninguém sabe #catarinensenomapa #santacatarina #biguacu",
-   "quando": "2026-12-23T13:55:40+0000",
-   "views": 13,
-   "segundos": 108,
-   "link": "https://www.facebook.com/reel/1479432371014226/"
   }
  ],
  "pagina": {
@@ -1046,7 +1046,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13607,
-  "media_count": 282
+  "followers_count": 13608,
+  "media_count": 283
  }
 }
