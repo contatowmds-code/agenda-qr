@@ -317,5 +317,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-2900405.mp4",
   "gh_asset": 981761683,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 1400506 São João da Baliza: banana e bolo de 42 metr",
+  "arquivo": "videos/mapa-br-1400506.mp4",
+  "legenda": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T07:21:00-03:00",
+  "drive_id": "1fRwRG7iVoOPQa8ASjD169qXClgjhuUbE",
+  "tamanho": 154396673,
+  "ia": true,
+  "sha256": "daa75bff49c71c303a5cbbc6debf0bfaa7e5daeb393d0bcb72263a319dd309a7"
  }
 ]
