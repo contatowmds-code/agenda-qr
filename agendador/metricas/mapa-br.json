@@ -1,6 +1,25 @@
 {
- "conferido": "2026-12-31T23:57:49+00:00",
+ "conferido": "2027-01-01T02:58:13+00:00",
  "reels": [
+  {
+   "id": "18370013311216825",
+   "quando": "2027-01-01T02:31:04+0000",
+   "legenda": "Piçarra: a cidade que se chama cascalho #brasilnomapa #para #picarra",
+   "link": "https://www.instagram.com/reel/Dhou2U0B8B0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "17899541358438670",
+   "quando": "2027-01-01T00:22:16+0000",
+   "legenda": "Maurilândia: Rally de Boia na Prainha do Rio Verdão! #brasilnomapa #goias #maurilandia",
+   "link": "https://www.instagram.com/reel/DhogI3lq5V6/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0
+  },
   {
    "id": "17985217254161112",
    "quando": "2026-12-31T22:49:31+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhoVhdWx6ll/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18089673407749201",
@@ -17,7 +35,7 @@
    "legenda": "Cotegipe: a capital do alho do oeste baiano #brasilnomapa #bahia #cotegipe",
    "link": "https://www.instagram.com/reel/DhoEos3BG4m/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -371,27 +389,25 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18116450651286997",
-   "quando": "2026-12-23T03:13:40+0000",
-   "legenda": "Salvador foi capital do Brasil por 214 anos! #brasilnomapa #bahia #salvador",
-   "link": "https://www.instagram.com/reel/DhRomceM9UH/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
-  },
-  {
-   "id": "18117103274525729",
-   "quando": "2026-12-23T01:27:28+0000",
-   "legenda": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #BrasilNoMapa #Amapá #Pracuúba",
-   "link": "https://www.instagram.com/reel/DhRccwLhbgk/",
-   "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Piçarra: a cidade que se chama cascalho #Shorts",
+   "quando": "2027-01-01T02:29:04Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/unCXCtd6ix0"
+  },
+  {
+   "titulo": "Maurilândia: Rally de Boia na Prainha do Rio Verdão! #Shorts",
+   "quando": "2027-01-01T00:19:53Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/anI8vgg-DUw"
+  },
   {
    "titulo": "Ibiraçu: a parada que não fecha desde 1986 #Shorts",
    "quando": "2026-12-31T22:47:56Z",
@@ -563,7 +579,7 @@
   {
    "titulo": "Água Doce do Norte: café ralo virou nome da cidade #Shorts",
    "quando": "2026-12-25T18:38:28Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/72cpiIzQR8s"
@@ -635,7 +651,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 18,
+   "views": 21,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -695,36 +711,34 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Pa_MbsSXlOo"
-  },
-  {
-   "titulo": "Salvador foi capital do Brasil por 214 anos! #Shorts",
-   "quando": "2026-12-23T03:12:06Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/R-rDTHoAcWg"
-  },
-  {
-   "titulo": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #Shorts",
-   "quando": "2026-12-23T01:25:08Z",
-   "views": 12,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/7xdSsxGpZeU"
   }
  ],
  "facebook": [
   {
+   "titulo": "Piçarra: a cidade que se chama cascalho #brasilnomapa #para #picarra",
+   "quando": "2027-01-01T02:54:29+0000",
+   "views": 0,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/2366381757255721/"
+  },
+  {
+   "titulo": "Maurilândia: Rally de Boia na Prainha do Rio Verdão! #brasilnomapa #goias #maurilandia",
+   "quando": "2027-01-01T00:44:30+0000",
+   "views": 0,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1949021309790462/"
+  },
+  {
    "titulo": "Ibiraçu: a parada que não fecha desde 1986 #brasil #capixaba #ibiracu",
    "quando": "2026-12-31T23:12:45+0000",
-   "views": 1,
+   "views": 75,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2637413220003510/"
   },
   {
    "titulo": "Cotegipe: a capital do alho do oeste baiano #brasilnomapa #bahia #cotegipe",
    "quando": "2026-12-31T20:43:58+0000",
-   "views": 157,
+   "views": 161,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1176502051942417/"
   },
@@ -738,7 +752,7 @@
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
    "quando": "2026-12-31T15:50:03+0000",
-   "views": 25,
+   "views": 27,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1547190330615672/"
   },
@@ -979,20 +993,6 @@
    "views": 0,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1110873941958034/"
-  },
-  {
-   "titulo": "Salvador foi capital do Brasil por 214 anos! #brasilnomapa #bahia #salvador",
-   "quando": "2026-12-23T03:40:05+0000",
-   "views": 0,
-   "segundos": 125,
-   "link": "https://www.facebook.com/reel/1917721619651751/"
-  },
-  {
-   "titulo": "Pracuúba (AP): 9.501 búfalos na menor cidade do Amapá #BrasilNoMapa #Amapá #Pracuúba",
-   "quando": "2026-12-23T01:43:51+0000",
-   "views": 0,
-   "segundos": 109,
-   "link": "https://www.facebook.com/reel/1484837489735199/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 111,
-  "media_count": 171
+  "media_count": 173
  }
 }

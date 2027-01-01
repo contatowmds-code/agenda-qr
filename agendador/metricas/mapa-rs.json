@@ -1,15 +1,29 @@
 {
- "conferido": "2026-12-31T23:57:49+00:00",
+ "conferido": "2027-01-01T02:58:13+00:00",
  "reels": [
+  {
+   "id": "18138264646742526",
+   "quando": "2027-01-01T01:43:32+0000",
+   "legenda": "Mazagão: terra da castanha e da mandioca! #gauchonomapa #amapa #mazagao",
+   "link": "https://www.instagram.com/reel/Dhopebiy50c/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18208301803380153",
    "quando": "2026-12-31T23:37:45+0000",
    "legenda": "Pinheiro Machado: a terra da Feovelha e das oliveiras #gauchonomapa #riograndedosul #pinheiromachado",
    "link": "https://www.instagram.com/reel/DhobCtwhsyw/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 1,
+   "comentarios_top": [
+    "São Luiz Gonzaga"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18236181331331004",
@@ -229,12 +243,7 @@
    "link": "https://www.instagram.com/reel/DhZgEbyC18m/",
    "tipo": "REELS",
    "curtidas": 9,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Tapes"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18094031864284312",
@@ -398,7 +407,7 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 3284,
+   "curtidas": 3286,
    "comentarios": 128,
    "comentarios_top": [
     "Alegrete Baita Chão ❤️",
@@ -438,11 +447,10 @@
    "comentarios": 4,
    "comentarios_top": [
     "Faz Cacequi mano, sou seguidor novo",
-    "Mapa",
     "Agua santa mn"
    ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 1
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18477112402140099",
@@ -505,22 +513,21 @@
    ],
    "comentarios_lidos": 4,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18011492784041068",
-   "quando": "2026-12-23T08:31:57+0000",
-   "legenda": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #gauchonomapa #riograndedosul #manoelviana",
-   "link": "https://www.instagram.com/reel/DhSNCO2B8oe/",
-   "tipo": "REELS",
-   "curtidas": 39,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Mazagão: terra da castanha e da mandioca! #Shorts",
+   "quando": "2027-01-01T01:41:27Z",
+   "views": 4,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/qLv9kaHe6bM"
+  },
+  {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #Shorts",
    "quando": "2026-12-31T23:35:22Z",
-   "views": 0,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4ZdN5iVvs94"
@@ -528,7 +535,7 @@
   {
    "titulo": "Viamão: o Farol de Itapuã de 1860 e mais de 20 mil hectares de arroz #Shorts",
    "quando": "2026-12-31T19:31:05Z",
-   "views": 9,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lpZGhDQJcYw"
@@ -536,15 +543,15 @@
   {
    "titulo": "Itaqui: a Ponte de Ferro de 1888 por onde passa o arroz #Shorts",
    "quando": "2026-12-31T18:03:19Z",
-   "views": 16,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 32,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/twCIBsqqmuI"
   },
   {
    "titulo": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #Shorts",
    "quando": "2026-12-31T15:41:23Z",
-   "views": 17,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZujCWufVgT8"
@@ -592,7 +599,7 @@
   {
    "titulo": "Erechim: a Capital da Amizade do RS! #Shorts",
    "quando": "2026-12-26T23:55:14Z",
-   "views": 23,
+   "views": 28,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/47X8v3KTttY"
@@ -600,7 +607,7 @@
   {
    "titulo": "Vacaria: 230 mil toneladas de maçã por ano! #Shorts",
    "quando": "2026-12-26T21:52:46Z",
-   "views": 89,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/GuuDuh6GWu4"
@@ -608,7 +615,7 @@
   {
    "titulo": "Cacequi: a cidade que nasceu da estação de trem #Shorts",
    "quando": "2026-12-26T20:11:04Z",
-   "views": 43,
+   "views": 45,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/chy0htfPvZE"
@@ -664,7 +671,7 @@
   {
    "titulo": "São Gabriel: a Terra dos Marechais e do museu da FEB #Shorts",
    "quando": "2026-12-26T04:29:47Z",
-   "views": 24,
+   "views": 25,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_cNdhULfMXg"
@@ -688,7 +695,7 @@
   {
    "titulo": "Novo Hamburgo: a Capital Nacional do Calçado #Shorts",
    "quando": "2026-12-25T21:38:35Z",
-   "views": 81,
+   "views": 84,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/PYtc455R1JI"
@@ -736,7 +743,7 @@
   {
    "titulo": "Santa Vitória do Palmar tem 4 faróis na costa #Shorts",
    "quando": "2026-12-25T06:49:37Z",
-   "views": 55,
+   "views": 56,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/A8Z73yoITUA"
@@ -760,7 +767,7 @@
   {
    "titulo": "Unistalda RS: terra de lã e mel #Shorts",
    "quando": "2026-12-24T21:01:32Z",
-   "views": 71,
+   "views": 72,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/LFFgPYRprl8"
@@ -784,7 +791,7 @@
   {
    "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #Shorts",
    "quando": "2026-12-23T20:16:39Z",
-   "views": 123,
+   "views": 125,
    "curtidas": 4,
    "comentarios": 5,
    "link": "https://youtu.be/kXoil0_hW6w"
@@ -828,21 +835,20 @@
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/J1fVEimRj2s"
-  },
-  {
-   "titulo": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #Shorts",
-   "quando": "2026-12-23T08:29:27Z",
-   "views": 74,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/bChAeo0N3nQ"
   }
  ],
  "facebook": [
   {
+   "titulo": "Mazagão: terra da castanha e da mandioca! #gauchonomapa #amapa #mazagao",
+   "quando": "2027-01-01T01:43:39+0000",
+   "views": 11,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1827510438364687/"
+  },
+  {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #gauchonomapa #riograndedosul #pinheiromachado",
    "quando": "2026-12-31T23:37:52+0000",
-   "views": 1,
+   "views": 156,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1823089398805053/"
   },
@@ -856,21 +862,21 @@
   {
    "titulo": "Itaqui: a Ponte de Ferro de 1888 por onde passa o arroz #gauchonomapa #rs #itaqui",
    "quando": "2026-12-31T18:05:53+0000",
-   "views": 2,
+   "views": 3,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1171000865537827/"
   },
   {
    "titulo": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #gauchonomapa #rs #ijui",
    "quando": "2026-12-31T15:44:24+0000",
-   "views": 3,
+   "views": 5,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1235046289087191/"
   },
   {
    "titulo": "Garibaldi: a Capital do Espumante com 20 vinícolas #gauchonomapa #rs #garibaldi",
    "quando": "2026-12-31T13:32:39+0000",
-   "views": 6,
+   "views": 9,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/3086267065045714/"
   },
@@ -898,7 +904,7 @@
   {
    "titulo": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "quando": "2026-12-27T01:37:32+0000",
-   "views": 387,
+   "views": 389,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1696777565320404/"
   },
@@ -926,7 +932,7 @@
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #gauchonomapa #riograndedosul #arroiogrande",
    "quando": "2026-12-26T16:21:10+0000",
-   "views": 867,
+   "views": 869,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1747925673628937/"
   },
@@ -1010,7 +1016,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 6573,
+   "views": 6610,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
@@ -1066,14 +1072,14 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "quando": "2026-12-24T18:26:39+0000",
-   "views": 94,
+   "views": 95,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1005020005698964/"
   },
   {
    "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #gauchonomapa #riograndedosul #cerrito",
    "quando": "2026-12-23T20:19:55+0000",
-   "views": 11,
+   "views": 12,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1571429135040380/"
   },
@@ -1111,23 +1117,16 @@
    "views": 167,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1155831437426283/"
-  },
-  {
-   "titulo": "Manoel Viana: a Pérola do Ibicuí, sem mar e com praia de rio #gauchonomapa #riograndedosul #manoelviana",
-   "quando": "2026-12-23T08:31:48+0000",
-   "views": 225,
-   "segundos": 102,
-   "link": "https://www.facebook.com/reel/3593730514169164/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 85,
-  "fan_count": 85
+  "followers_count": 86,
+  "fan_count": 86
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 3508,
-  "media_count": 267
+  "followers_count": 3510,
+  "media_count": 268
  }
 }

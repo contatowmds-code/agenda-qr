@@ -1,15 +1,30 @@
 {
- "conferido": "2026-12-31T23:57:49+00:00",
+ "conferido": "2027-01-01T02:58:13+00:00",
  "reels": [
+  {
+   "id": "18005911904817871",
+   "quando": "2027-01-01T01:33:15+0000",
+   "legenda": "Marquinho: a cidade que nasceu de um marco #paranaensenomapa #parana #marquinho",
+   "link": "https://www.instagram.com/reel/DhooM01OG3t/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17985266682145145",
    "quando": "2026-12-31T23:45:14+0000",
    "legenda": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
    "link": "https://www.instagram.com/reel/Dhob4W3tXLx/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Flor da serra do Sul",
+    "cadê santa Izabel do oeste?"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18140925028674755",
@@ -17,7 +32,7 @@
    "legenda": "São Jerônimo da Serra: Penhasco Verde, 143 m de queda #paranaensenomapa #parana #saojeronimodaserra",
    "link": "https://www.instagram.com/reel/DhoOXM5I1On/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 1,
    "comentarios_top": [
     "Cruzmaltina"
@@ -218,7 +233,7 @@
    "legenda": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "link": "https://www.instagram.com/reel/DhZtbJTOi0M/",
    "tipo": "REELS",
-   "curtidas": 153,
+   "curtidas": 154,
    "comentarios": 18,
    "comentarios_top": [
     "Muito desatualizado esse vídeo",
@@ -442,22 +457,21 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "17919035304473699",
-   "quando": "2026-12-23T10:47:36+0000",
-   "legenda": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #paranaensenomapa #parana #prudentopolis",
-   "link": "https://www.instagram.com/reel/DhScfhHlzru/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Marquinho: a cidade que nasceu de um marco #Shorts",
+   "quando": "2027-01-01T01:30:16Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/_bfRgsov608"
+  },
+  {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #Shorts",
    "quando": "2026-12-31T23:42:42Z",
-   "views": 1,
+   "views": 7,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vrNENdrPY2Y"
@@ -465,7 +479,7 @@
   {
    "titulo": "São Jerônimo da Serra: Penhasco Verde, 143 m de queda #Shorts",
    "quando": "2026-12-31T21:44:35Z",
-   "views": 0,
+   "views": 8,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vce8u4DLXbo"
@@ -473,7 +487,7 @@
   {
    "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #Shorts",
    "quando": "2026-12-31T19:47:49Z",
-   "views": 1,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ebPztzLaaPU"
@@ -481,7 +495,7 @@
   {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #Shorts",
    "quando": "2026-12-31T17:55:55Z",
-   "views": 14,
+   "views": 24,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/V6lD9VWltdI"
@@ -489,7 +503,7 @@
   {
    "titulo": "Roncador: a terra do perohê com 30 cachoeiras #Shorts",
    "quando": "2026-12-31T16:47:02Z",
-   "views": 25,
+   "views": 32,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/O9PfmMf_VsU"
@@ -497,7 +511,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #Shorts",
    "quando": "2026-12-31T13:48:46Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/iRCXUBkFgbY"
@@ -505,7 +519,7 @@
   {
    "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #Shorts",
    "quando": "2026-12-27T07:44:03Z",
-   "views": 1008,
+   "views": 1009,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/uUMeBMWWHM8"
@@ -513,7 +527,7 @@
   {
    "titulo": "São João: onde só a soja rende R$ 197 milhões #Shorts",
    "quando": "2026-12-27T05:36:05Z",
-   "views": 166,
+   "views": 167,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/td_hjkrQZWw"
@@ -521,7 +535,7 @@
   {
    "titulo": "Congonhinhas: já foi distrito e virou a sede do município! #Shorts",
    "quando": "2026-12-27T03:47:58Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9a-2ewYgV88"
@@ -529,7 +543,7 @@
   {
    "titulo": "Sabáudia: nome italiano e soja a perder de vista #Shorts",
    "quando": "2026-12-27T01:47:46Z",
-   "views": 102,
+   "views": 103,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/Xmxh_vHfPw4"
@@ -537,7 +551,7 @@
   {
    "titulo": "Ivaí PR: erva-mate, fumo e dois rios #Shorts",
    "quando": "2026-12-27T00:22:04Z",
-   "views": 111,
+   "views": 112,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/XeANju_9R7Y"
@@ -545,7 +559,7 @@
   {
    "titulo": "Iretama: a terra das colmeias com água quentinha #Shorts",
    "quando": "2026-12-26T22:02:03Z",
-   "views": 100,
+   "views": 102,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Mv0yZrQlPbE"
@@ -553,7 +567,7 @@
   {
    "titulo": "Jesuítas: 17ª Festa do Leitão na Grelha #Shorts",
    "quando": "2026-12-26T18:00:43Z",
-   "views": 93,
+   "views": 96,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/8lK9qm7-jO8"
@@ -569,7 +583,7 @@
   {
    "titulo": "Inácio Martins: o município mais alto do Paraná, a 1.198 m #Shorts",
    "quando": "2026-12-26T14:04:47Z",
-   "views": 140,
+   "views": 141,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/ZzArvqAmjSw"
@@ -577,7 +591,7 @@
   {
    "titulo": "Renascença: R$ 196 milhões só em soja e o Parque Yara #Shorts",
    "quando": "2026-12-26T11:53:23Z",
-   "views": 55,
+   "views": 56,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/aKZbyOn0oNQ"
@@ -585,7 +599,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #Shorts",
    "quando": "2026-12-26T10:06:58Z",
-   "views": 100,
+   "views": 102,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Bl4Gtm6Rd4I"
@@ -593,7 +607,7 @@
   {
    "titulo": "Teixeira Soares: a cidade que nasceu da estação de trem #Shorts",
    "quando": "2026-12-26T07:58:21Z",
-   "views": 80,
+   "views": 81,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/MbC-qNc2rWs"
@@ -601,7 +615,7 @@
   {
    "titulo": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #Shorts",
    "quando": "2026-12-26T06:26:27Z",
-   "views": 49,
+   "views": 50,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/vA3egU3BcO8"
@@ -649,7 +663,7 @@
   {
    "titulo": "Primeiro de Maio: ExpoMaio e Festa do Peão na represa #Shorts",
    "quando": "2026-12-25T18:03:37Z",
-   "views": 86,
+   "views": 90,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/DxByj7uEHEQ"
@@ -657,7 +671,7 @@
   {
    "titulo": "Francisco Beltrão: cidade que virou município em 5 anos #Shorts",
    "quando": "2026-12-25T14:21:00Z",
-   "views": 220,
+   "views": 221,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/EwhYVps74XY"
@@ -705,7 +719,7 @@
   {
    "titulo": "Guarapuava: a capital paranaense da cevada e do malte #Shorts",
    "quando": "2026-12-24T23:06:43Z",
-   "views": 149,
+   "views": 150,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/amOf532S848"
@@ -721,7 +735,7 @@
   {
    "titulo": "Tomazina, a cidade da cachoeira de 150 metros #Shorts",
    "quando": "2026-12-24T18:59:35Z",
-   "views": 96,
+   "views": 97,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/wqyb2KVqpVo"
@@ -737,7 +751,7 @@
   {
    "titulo": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #Shorts",
    "quando": "2026-12-23T18:36:27Z",
-   "views": 979,
+   "views": 981,
    "curtidas": 7,
    "comentarios": 3,
    "link": "https://youtu.be/RGixCE2edqk"
@@ -765,42 +779,41 @@
    "curtidas": 0,
    "comentarios": 3,
    "link": "https://youtu.be/BxVcvRmQeLE"
-  },
-  {
-   "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #Shorts",
-   "quando": "2026-12-23T10:44:32Z",
-   "views": 1253,
-   "curtidas": 43,
-   "comentarios": 9,
-   "link": "https://youtu.be/MQpMrW8qITg"
   }
  ],
  "facebook": [
   {
+   "titulo": "Marquinho: a cidade que nasceu de um marco #paranaensenomapa #parana #marquinho",
+   "quando": "2027-01-01T01:33:21+0000",
+   "views": 2,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/1543249031233450/"
+  },
+  {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
    "quando": "2026-12-31T23:45:21+0000",
-   "views": 0,
+   "views": 79,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1898106434649771/"
   },
   {
    "titulo": "São Jerônimo da Serra: Penhasco Verde, 143 m de queda #paranaensenomapa #parana #saojeronimodaserra",
    "quando": "2026-12-31T21:47:13+0000",
-   "views": 1,
+   "views": 9,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1170285539201653/"
   },
   {
    "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #paranaensenomapa #parana #alvoradadosul",
    "quando": "2026-12-31T19:51:34+0000",
-   "views": 20,
+   "views": 33,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/874744352400401/"
   },
   {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #paranaensenomapa #parana #guamiranga",
    "quando": "2026-12-31T17:58:53+0000",
-   "views": 84,
+   "views": 89,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1134083403013703/"
   },
@@ -814,7 +827,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "quando": "2026-12-31T13:51:10+0000",
-   "views": 11,
+   "views": 12,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1479742717165143/"
   },
@@ -870,7 +883,7 @@
   {
    "titulo": "Japurá: a terra do morango e a festa de 3 dias no estádio #paranaensenomapa #parana #japura",
    "quando": "2026-12-26T16:01:13+0000",
-   "views": 316,
+   "views": 317,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1486536599663095/"
   },
@@ -891,7 +904,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13858,
+   "views": 13871,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -940,7 +953,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 8011,
+   "views": 8054,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -1048,13 +1061,6 @@
    "views": 80,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/4574614726131714/"
-  },
-  {
-   "titulo": "Prudentópolis, a Ucrânia brasileira com mais de 100 cachoeiras #paranaensenomapa #parana #prudentopolis",
-   "quando": "2026-12-23T10:47:29+0000",
-   "views": 104,
-   "segundos": 108,
-   "link": "https://www.facebook.com/reel/1911990490216693/"
   }
  ],
  "pagina": {
@@ -1064,7 +1070,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 374,
-  "media_count": 201
+  "followers_count": 375,
+  "media_count": 202
  }
 }
