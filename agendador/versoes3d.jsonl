@@ -81,4 +81,4 @@
 {"sigla":"RS","cod":"4312476","quando":"2027-01-01T15:39","v":{"mirante":["planta"],"real":["planta","planta","planta","planta"],"centro":["planta"],"largo":["planta"],"serra":["planta"],"praca":["planta"],"rua":["planta"]}}
 {"sigla":"PR","cod":"2110807","quando":"2027-01-01T15:41","v":{"lavoura":["planta"],"real":["planta","planta","planta","planta"],"sitio":["planta"],"estrada":["planta"],"largo":["planta"],"orla":["planta"],"praca":["planta"]}}
 {"sigla":"PR","cod":"4101051-v2","quando":"2027-01-01T15:53","v":{"praca":["planta"],"real":["planta","planta","planta","planta"],"lavoura":["planta","planta","planta","planta","planta","planta"],"sitio":["planta","planta"],"largo":["planta"],"rua":["planta"]}}
-{"sigla":"MG","cod":"3168903","quando":"2027-01-01T15:58","v":{"largo":["planta"],"real":["planta","planta","planta","planta"],"lavoura":["planta","planta"],"sitio":["planta"]}}
+{"sigla":"MG","cod":"3168903","quando":"2027-01-01T16:04","v":{"largo":["planta"],"real":["planta","planta","planta","planta"],"lavoura":["planta","planta"],"sitio":["planta"],"estrada":["planta"]}}
