@@ -1026,5 +1026,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107065-v2.mp4",
   "gh_asset": 986564354,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4308078 Fazenda Vilanova: 6,4 milhões de dúzias de o",
+  "arquivo": "videos/mapa-rs-4308078.mp4",
+  "legenda": "Fazenda Vilanova: 6,4 milhões de dúzias de ovos por ano! #gauchonomapa #rs #fazendavilanova",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T18:33:00-03:00",
+  "drive_id": "121Ncm3s84KFIZZkwB1KQvxSGu1ZbfEOK",
+  "tamanho": 156508067,
+  "ia": true,
+  "sha256": "f7fe9a8d8c293e2ea81262afda3588c657d8b3d42961359594cb2414309f0f9f"
  }
 ]
