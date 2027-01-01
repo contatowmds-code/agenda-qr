@@ -979,5 +979,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-2918605.mp4",
   "gh_asset": 986187651,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3554102-v2 Taubaté: Capital Nacional da Literatura I",
+  "arquivo": "videos/mapa-sp-3554102-v2.mp4",
+  "legenda": "Taubaté: Capital Nacional da Literatura Infantil #paulistanomapa #sp #taubate",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T18:45:00-03:00",
+  "drive_id": "1TMoiwpvFvT3_6tyzmvRJ54FvvUNpQOWV",
+  "tamanho": 160002388,
+  "ia": true,
+  "sha256": "ac18e0bd03bca438984cdbcfb7b0717677eb58589bc5b3ce1cebe17f4d5fe119"
  }
 ]
