@@ -154,3 +154,4 @@
 {"quando": "31/12 20:44", "sigla": "MG", "cidade": "São João do Paraíso", "licao": "Cidade sem marco confirmado: busca web devolve pouco; usar fatos IBGE e lugares jogáveis na fala.", "motor": "quemsabe exige entrada no cenas.json mesmo sendo automático; ribeirinha virou estante de livros"}
 {"quando": "31/12 20:49", "sigla": "SP", "cidade": "Jaboatão dos Guararapes", "licao": "Cidade com monte histórico: use morro dorso e parque só uma vez; escreva cena ligada à palavra da fala.", "motor": "cenas acusou quemsabe sem cena própria apesar de conceito=blocos"}
 {"quando": "31/12 21:05", "sigla": "NO", "cidade": "Marechal Thaumaturgo", "licao": "cidade sem estrada: citar rio e avião; passo puxar casa com pesca na rede", "motor": ""}
+{"quando": "31/12 21:15", "sigla": "BR", "cidade": "Maurilândia", "licao": "Cidade sem marco: orla + festa citadas na fala passam no validador; revisão feita pelo próprio diretor sem subagentes.", "motor": ""}
