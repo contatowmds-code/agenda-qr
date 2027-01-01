@@ -339,5 +339,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-1101609.mp4",
   "gh_asset": 982070080,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 3203601 Mucurici: praia de água doce e Rota do Forró",
+  "arquivo": "videos/mapa-pr-3203601.mp4",
+  "legenda": "Mucurici: praia de água doce e Rota do Forró #paranaensenomapa #capixaba #mucurici",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T07:06:00-03:00",
+  "drive_id": "1FZw1_2ofSD1rd3kxzxS2f_Rd7IrLG8R7",
+  "tamanho": 164496107,
+  "ia": true,
+  "sha256": "2c4c90b08687895e0e96fcbbf9ea21d9ae9318511ec290646681a06285ba903b"
  }
 ]
