@@ -1,5 +1,5 @@
 {
- "conferido": "2027-01-01T19:30:40+00:00",
+ "conferido": "2027-01-01T22:01:05+00:00",
  "reels": [
   {
    "id": "17916432345305800",
@@ -395,7 +395,7 @@
   {
    "titulo": "São Domingos GO: cavernas com boca de 96 metros #Shorts",
    "quando": "2027-01-01T18:59:21Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zKpdxRuc844"
@@ -427,7 +427,7 @@
   {
    "titulo": "Maurilândia: Rally de Boia na Prainha do Rio Verdão! #Shorts",
    "quando": "2027-01-01T00:19:53Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/anI8vgg-DUw"
@@ -435,7 +435,7 @@
   {
    "titulo": "Ibiraçu: a parada que não fecha desde 1986 #Shorts",
    "quando": "2026-12-31T22:47:56Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2KyjvLtBU94"
@@ -443,7 +443,7 @@
   {
    "titulo": "Cotegipe: a capital do alho do oeste baiano #Shorts",
    "quando": "2026-12-31T20:19:31Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/0s9GId4PtSo"
@@ -459,7 +459,7 @@
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #Shorts",
    "quando": "2026-12-31T15:25:37Z",
-   "views": 11,
+   "views": 12,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NtvFZvRvNVI"
@@ -467,7 +467,7 @@
   {
    "titulo": "Quebrangulo: terra de Graciliano e o ponto mais alto de AL #Shorts",
    "quando": "2026-12-31T13:03:52Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Lz1BjB-Tih4"
@@ -531,7 +531,7 @@
   {
    "titulo": "Teresina: a cidade da Ponte Estaiada com mirante a 95 m #Shorts",
    "quando": "2026-12-26T16:26:14Z",
-   "views": 34,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/kwSWacA8YqU"
@@ -571,7 +571,7 @@
   {
    "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
    "quando": "2026-12-26T03:40:22Z",
-   "views": 34,
+   "views": 35,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1EKLmrTLJSs"
@@ -603,7 +603,7 @@
   {
    "titulo": "Água Doce do Norte: café ralo virou nome da cidade #Shorts",
    "quando": "2026-12-25T18:38:28Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/72cpiIzQR8s"
@@ -717,21 +717,21 @@
   {
    "titulo": "São Domingos GO: cavernas com boca de 96 metros #brasilnomapa #goias #saodomingos",
    "quando": "2027-01-01T19:17:37+0000",
-   "views": 0,
+   "views": 211,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1693554959172305/"
   },
   {
    "titulo": "São Vicente do Seridó: a terra da buchada de bode e do queijo coalho #brasilnomapa #paraiba #saovicentedoserido",
    "quando": "2027-01-01T15:52:49+0000",
-   "views": 109,
+   "views": 115,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/3092563967772658/"
   },
   {
    "titulo": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
    "quando": "2027-01-01T10:52:11+0000",
-   "views": 174,
+   "views": 198,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1037657736083088/"
   },
@@ -752,7 +752,7 @@
   {
    "titulo": "Ibiraçu: a parada que não fecha desde 1986 #brasil #capixaba #ibiracu",
    "quando": "2026-12-31T23:12:45+0000",
-   "views": 161,
+   "views": 162,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2637413220003510/"
   },
@@ -773,7 +773,7 @@
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
    "quando": "2026-12-31T15:50:03+0000",
-   "views": 28,
+   "views": 29,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1547190330615672/"
   },
@@ -997,8 +997,8 @@
  ],
  "pagina": {
   "name": "Brasil No Mapa",
-  "followers_count": 29,
-  "fan_count": 29
+  "followers_count": 30,
+  "fan_count": 30
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",

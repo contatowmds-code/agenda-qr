@@ -1,15 +1,24 @@
 {
- "conferido": "2027-01-01T19:30:40+00:00",
+ "conferido": "2027-01-01T22:01:05+00:00",
  "reels": [
+  {
+   "id": "18038271764677320",
+   "quando": "2027-01-01T21:43:05+0000",
+   "legenda": "São Sebastião do Alto: a Mesopotâmia Fluminense entre dois rios! #gauchonomapa #rj #saosebastiaodoalto",
+   "link": "https://www.instagram.com/reel/DhqyuOgh8pD/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18107503517542065",
    "quando": "2027-01-01T18:45:11+0000",
    "legenda": "Putinga: cascata de 70 metros e erva-mate #gauchonomapa #rs #putinga",
    "link": "https://www.instagram.com/reel/DhqeVU9yhmR/",
    "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 0
   },
   {
    "id": "18132156031924623",
@@ -149,7 +158,7 @@
    "legenda": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "link": "https://www.instagram.com/reel/DhbwzUeMdpx/",
    "tipo": "REELS",
-   "curtidas": 342,
+   "curtidas": 344,
    "comentarios": 33,
    "comentarios_top": [
     "Foi por muitos anos a Capital da Ervilha!",
@@ -360,7 +369,10 @@
    "link": "https://www.instagram.com/reel/DhYRIpoh2SK/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [],
+   "comentarios_lidos": 0,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18420167197095397",
@@ -458,8 +470,8 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 3308,
-   "comentarios": 128,
+   "curtidas": 3316,
+   "comentarios": 129,
    "comentarios_top": [
     "Alegrete Baita Chão ❤️",
     "Meu alegrete❤️",
@@ -487,28 +499,21 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17960356773298575",
-   "quando": "2026-12-23T18:58:53+0000",
-   "legenda": "Montauri RS: só 1,5 mil moradores e 13 milhões de litros de leite #gauchonomapa #riograndedosul #montauri",
-   "link": "https://www.instagram.com/reel/DhTUsopBPwq/",
-   "tipo": "REELS",
-   "curtidas": 26,
-   "comentarios": 4,
-   "comentarios_top": [
-    "Faz Cacequi mano, sou seguidor novo",
-    "Agua santa mn"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São Sebastião do Alto: a Mesopotâmia Fluminense entre dois rios! #Shorts",
+   "quando": "2027-01-01T21:40:29Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/cB3GktjaxSY"
+  },
+  {
    "titulo": "Putinga: cascata de 70 metros e erva-mate #Shorts",
    "quando": "2027-01-01T18:42:37Z",
-   "views": 0,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/LABRP74zEcY"
@@ -516,7 +521,7 @@
   {
    "titulo": "Palmeirina: banana em 60% da lavoura #Shorts",
    "quando": "2027-01-01T15:07:55Z",
-   "views": 15,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NWc3D3iS4XM"
@@ -524,7 +529,7 @@
   {
    "titulo": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #Shorts",
    "quando": "2027-01-01T10:09:07Z",
-   "views": 22,
+   "views": 27,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h2rBKULugSY"
@@ -532,15 +537,15 @@
   {
    "titulo": "Caucaia: onde 884 kitesurfistas bateram o Guinness! #Shorts",
    "quando": "2027-01-01T03:49:29Z",
-   "views": 57,
-   "curtidas": 1,
+   "views": 69,
+   "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/Z38EvjmqieY"
   },
   {
    "titulo": "Mazagão: terra da castanha e da mandioca! #Shorts",
    "quando": "2027-01-01T01:41:27Z",
-   "views": 27,
+   "views": 33,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/qLv9kaHe6bM"
@@ -548,7 +553,7 @@
   {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #Shorts",
    "quando": "2026-12-31T23:35:22Z",
-   "views": 26,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/4ZdN5iVvs94"
@@ -572,7 +577,7 @@
   {
    "titulo": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #Shorts",
    "quando": "2026-12-31T15:41:23Z",
-   "views": 49,
+   "views": 50,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ZujCWufVgT8"
@@ -636,7 +641,7 @@
   {
    "titulo": "Cacequi: a cidade que nasceu da estação de trem #Shorts",
    "quando": "2026-12-26T20:11:04Z",
-   "views": 45,
+   "views": 47,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/chy0htfPvZE"
@@ -644,7 +649,7 @@
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #Shorts",
    "quando": "2026-12-26T16:18:37Z",
-   "views": 40,
+   "views": 41,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/B9lkqkEK604"
@@ -692,7 +697,7 @@
   {
    "titulo": "São Gabriel: a Terra dos Marechais e do museu da FEB #Shorts",
    "quando": "2026-12-26T04:29:47Z",
-   "views": 25,
+   "views": 27,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/_cNdhULfMXg"
@@ -700,7 +705,7 @@
   {
    "titulo": "Capão do Leão: a colheita do arroz atrai 10 mil pessoas #Shorts",
    "quando": "2026-12-26T01:35:45Z",
-   "views": 58,
+   "views": 60,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/TwxxkgFFl5k"
@@ -732,7 +737,7 @@
   {
    "titulo": "Lavras do Sul: a Terra do Ouro do RS #Shorts",
    "quando": "2026-12-25T17:52:21Z",
-   "views": 81,
+   "views": 82,
    "curtidas": 2,
    "comentarios": 3,
    "link": "https://youtu.be/swF_hThOXuM"
@@ -764,7 +769,7 @@
   {
    "titulo": "Santa Vitória do Palmar tem 4 faróis na costa #Shorts",
    "quando": "2026-12-25T06:49:37Z",
-   "views": 64,
+   "views": 70,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/A8Z73yoITUA"
@@ -804,7 +809,7 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #Shorts",
    "quando": "2026-12-24T18:24:21Z",
-   "views": 108,
+   "views": 109,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/AUmGDzMz7es"
@@ -812,25 +817,24 @@
   {
    "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #Shorts",
    "quando": "2026-12-23T20:16:39Z",
-   "views": 127,
+   "views": 128,
    "curtidas": 4,
    "comentarios": 5,
    "link": "https://youtu.be/kXoil0_hW6w"
-  },
-  {
-   "titulo": "Montauri RS: só 1,5 mil moradores e 13 milhões de litros de leite #Shorts",
-   "quando": "2026-12-23T18:55:13Z",
-   "views": 106,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/WHY4nYguKbo"
   }
  ],
  "facebook": [
   {
+   "titulo": "São Sebastião do Alto: a Mesopotâmia Fluminense entre dois rios! #gauchonomapa #rj #saosebastiaodoalto",
+   "quando": "2027-01-01T21:42:54+0000",
+   "views": 1,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/1163150399928088/"
+  },
+  {
    "titulo": "Putinga: cascata de 70 metros e erva-mate #gauchonomapa #rs #putinga",
    "quando": "2027-01-01T18:45:01+0000",
-   "views": 7,
+   "views": 232,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1187051250890683/"
   },
@@ -844,7 +848,7 @@
   {
    "titulo": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #gauchonomapa #riograndedosul #pinhalgrande",
    "quando": "2027-01-01T10:11:43+0000",
-   "views": 201,
+   "views": 203,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1911366693325915/"
   },
@@ -858,14 +862,14 @@
   {
    "titulo": "Mazagão: terra da castanha e da mandioca! #gauchonomapa #amapa #mazagao",
    "quando": "2027-01-01T01:43:39+0000",
-   "views": 229,
+   "views": 230,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1827510438364687/"
   },
   {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #gauchonomapa #riograndedosul #pinheiromachado",
    "quando": "2026-12-31T23:37:52+0000",
-   "views": 226,
+   "views": 228,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1823089398805053/"
   },
@@ -886,7 +890,7 @@
   {
    "titulo": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #gauchonomapa #rs #ijui",
    "quando": "2026-12-31T15:44:24+0000",
-   "views": 6,
+   "views": 7,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1235046289087191/"
   },
@@ -921,7 +925,7 @@
   {
    "titulo": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "quando": "2026-12-27T01:37:32+0000",
-   "views": 400,
+   "views": 401,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1696777565320404/"
   },
@@ -949,7 +953,7 @@
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #gauchonomapa #riograndedosul #arroiogrande",
    "quando": "2026-12-26T16:21:10+0000",
-   "views": 881,
+   "views": 882,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1747925673628937/"
   },
@@ -1033,7 +1037,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 6831,
+   "views": 6857,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
@@ -1099,23 +1103,16 @@
    "views": 12,
    "segundos": 102,
    "link": "https://www.facebook.com/reel/1571429135040380/"
-  },
-  {
-   "titulo": "Montauri RS: só 1,5 mil moradores e 13 milhões de litros de leite #gauchonomapa #riograndedosul #montauri",
-   "quando": "2026-12-23T18:58:42+0000",
-   "views": 157,
-   "segundos": 108,
-   "link": "https://www.facebook.com/reel/1160168716828685/"
   }
  ],
  "pagina": {
   "name": "Gaúcho No Mapa",
-  "followers_count": 89,
-  "fan_count": 89
+  "followers_count": 91,
+  "fan_count": 91
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 3522,
-  "media_count": 272
+  "followers_count": 3527,
+  "media_count": 273
  }
 }

@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T19:30:40+00:00",
+ "conferido": "2027-01-01T22:01:05+00:00",
  "reels": [
+  {
+   "id": "18189396901425702",
+   "quando": "2027-01-01T21:52:18+0000",
+   "legenda": "Pimenta: café arábica e a Serra da Canastra #mineironomapa #minasgerais #pimenta",
+   "link": "https://www.instagram.com/reel/DhqzzpTTaQS/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18109005410460854",
    "quando": "2027-01-01T18:50:27+0000",
@@ -9,7 +19,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 1,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Fala de Belo oriente"
    ],
@@ -76,7 +85,7 @@
    "legenda": "Catuji: Carnatuji e a Cachoeira da Fumaça #mineironomapa #minasgerais #catuji",
    "link": "https://www.instagram.com/reel/DhoBt0MsX9u/",
    "tipo": "REELS",
-   "curtidas": 4,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -151,7 +160,7 @@
    "legenda": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #mineironomapa #minasgerais #uberlandia",
    "link": "https://www.instagram.com/reel/Dhb09W5KZiQ/",
    "tipo": "REELS",
-   "curtidas": 11,
+   "curtidas": 12,
    "comentarios": 0
   },
   {
@@ -183,7 +192,7 @@
    "legenda": "Manga: banana manda em 44% da lavoura! #mineironomapa #minasgerais #manga",
    "link": "https://www.instagram.com/reel/Dha-fEIRMH1/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -443,29 +452,21 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18120108892863486",
-   "quando": "2026-12-23T19:06:41+0000",
-   "legenda": "Alfenas: o mar doce de Minas e o café arábica #mineironomapa #minasgerais #alfenas",
-   "link": "https://www.instagram.com/reel/DhTVtCbNAPw/",
-   "tipo": "REELS",
-   "curtidas": 14,
-   "comentarios": 3,
-   "comentarios_top": [
-    "Carnalfenas não existe mais amigo, faz algum tempo. Precisa se atualizar",
-    "Por favor coloca capim Branco",
-    "Capim Branco MG,do lado de Matozinhos"
-   ],
-   "comentarios_lidos": 3,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Pimenta: café arábica e a Serra da Canastra #Shorts",
+   "quando": "2027-01-01T21:50:03Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/0N5yDCvuTtM"
+  },
+  {
    "titulo": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #Shorts",
    "quando": "2027-01-01T18:48:16Z",
-   "views": 1,
+   "views": 53,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fVxXkbxAIQM"
@@ -473,7 +474,7 @@
   {
    "titulo": "Araújos MG: o rodeio de junho no Parque de Exposições #Shorts",
    "quando": "2027-01-01T15:13:30Z",
-   "views": 124,
+   "views": 159,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/RxTXGYy5nQw"
@@ -481,7 +482,7 @@
   {
    "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #Shorts",
    "quando": "2027-01-01T10:14:39Z",
-   "views": 222,
+   "views": 257,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/crHscqR4ySA"
@@ -489,7 +490,7 @@
   {
    "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #Shorts",
    "quando": "2027-01-01T03:58:41Z",
-   "views": 22,
+   "views": 24,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zcgdANxPCKo"
@@ -497,7 +498,7 @@
   {
    "titulo": "Monsenhor Paulo: 157 milhões por ano em café arábica #Shorts",
    "quando": "2027-01-01T01:56:46Z",
-   "views": 103,
+   "views": 107,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/MJIUygmUpOw"
@@ -505,7 +506,7 @@
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #Shorts",
    "quando": "2026-12-31T23:50:20Z",
-   "views": 181,
+   "views": 185,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/bmjb7M8UwZs"
@@ -513,7 +514,7 @@
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #Shorts",
    "quando": "2026-12-31T21:56:11Z",
-   "views": 131,
+   "views": 145,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nUexNcXEU_k"
@@ -521,7 +522,7 @@
   {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #Shorts",
    "quando": "2026-12-31T19:54:14Z",
-   "views": 100,
+   "views": 104,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/cov10x2lE-A"
@@ -529,7 +530,7 @@
   {
    "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #Shorts",
    "quando": "2026-12-31T18:26:37Z",
-   "views": 66,
+   "views": 68,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3WH0nXzrvpI"
@@ -537,7 +538,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #Shorts",
    "quando": "2026-12-31T15:59:42Z",
-   "views": 47,
+   "views": 49,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q4e0AalE-es"
@@ -545,7 +546,7 @@
   {
    "titulo": "Moema: a cidade que nasceu de um tombo de rapadura #Shorts",
    "quando": "2026-12-31T13:55:24Z",
-   "views": 18,
+   "views": 19,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/IvGzNeFAGRI"
@@ -553,7 +554,7 @@
   {
    "titulo": "Nova Serrana: a capital nacional do calçado esportivo! #Shorts",
    "quando": "2026-12-27T06:00:02Z",
-   "views": 922,
+   "views": 925,
    "curtidas": 20,
    "comentarios": 7,
    "link": "https://youtu.be/QbqNduoZirg"
@@ -561,7 +562,7 @@
   {
    "titulo": "Muriaé: a maior viola do mundo fica aqui! #Shorts",
    "quando": "2026-12-27T03:58:19Z",
-   "views": 187,
+   "views": 188,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/gHYO2BHX8vc"
@@ -569,7 +570,7 @@
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 269,
+   "views": 271,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
@@ -577,7 +578,7 @@
   {
    "titulo": "Varginha: líder em exportação de café do Brasil! #Shorts",
    "quando": "2026-12-27T00:08:05Z",
-   "views": 202,
+   "views": 203,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/_8BAe4WugsY"
@@ -585,7 +586,7 @@
   {
    "titulo": "Carlos Chagas: Pedra da Baleia e voo livre em Minas #Shorts",
    "quando": "2026-12-26T19:54:24Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/rMsM1cy_LAk"
@@ -593,7 +594,7 @@
   {
    "titulo": "Manga: banana manda em 44% da lavoura! #Shorts",
    "quando": "2026-12-26T18:15:30Z",
-   "views": 115,
+   "views": 116,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/6jGYaHdjPQ8"
@@ -601,7 +602,7 @@
   {
    "titulo": "Unaí: a cachoeira de 140 metros de queda livre #Shorts",
    "quando": "2026-12-26T16:36:23Z",
-   "views": 225,
+   "views": 227,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_PQiueebb-k"
@@ -609,7 +610,7 @@
   {
    "titulo": "Juiz de Fora: a Manchester Mineira #Shorts",
    "quando": "2026-12-26T14:30:43Z",
-   "views": 316,
+   "views": 317,
    "curtidas": 14,
    "comentarios": 2,
    "link": "https://youtu.be/pClCW7Qb-nk"
@@ -617,7 +618,7 @@
   {
    "titulo": "Leandro Ferreira: 3 cachoeiras e só 3 mil moradores #Shorts",
    "quando": "2026-12-26T12:08:57Z",
-   "views": 154,
+   "views": 155,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/KiVyvBrjbx8"
@@ -625,7 +626,7 @@
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #Shorts",
    "quando": "2026-12-26T09:51:43Z",
-   "views": 251,
+   "views": 252,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/VVL8QBN_-C8"
@@ -633,7 +634,7 @@
   {
    "titulo": "Januária: cachaça artesanal e as cavernas do Peruaçu #Shorts",
    "quando": "2026-12-26T08:05:57Z",
-   "views": 105,
+   "views": 106,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/R8JlPcNZYHA"
@@ -641,7 +642,7 @@
   {
    "titulo": "Gonzaga: a cachoeira de 10 metros na BR-259 #Shorts",
    "quando": "2026-12-26T06:07:02Z",
-   "views": 193,
+   "views": 194,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/PZrV9br7HX0"
@@ -649,7 +650,7 @@
   {
    "titulo": "Nanuque: Pedra do Fritz, paredão de granito de 400 metros #Shorts",
    "quando": "2026-12-26T04:21:33Z",
-   "views": 53,
+   "views": 54,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/KR8sqDIU8T8"
@@ -657,7 +658,7 @@
   {
    "titulo": "Janaúba: a capital da banana de Minas, com 74% da lavoura #Shorts",
    "quando": "2026-12-26T02:05:02Z",
-   "views": 121,
+   "views": 122,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/2Vhm9kd3RAs"
@@ -665,7 +666,7 @@
   {
    "titulo": "Pains: a Pedra do Cálice tem 60 milhões de anos #Shorts",
    "quando": "2026-12-26T00:51:50Z",
-   "views": 60,
+   "views": 62,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Oqr_aZ95MZY"
@@ -673,7 +674,7 @@
   {
    "titulo": "Dom Bosco: a Cachoeira do Gado Bravo e a soja #Shorts",
    "quando": "2026-12-25T21:58:56Z",
-   "views": 79,
+   "views": 80,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/2LMtXwtLs9M"
@@ -681,7 +682,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 93,
+   "views": 95,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -689,7 +690,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 153,
+   "views": 155,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -697,7 +698,7 @@
   {
    "titulo": "Pedra Elefantina: o 2º maior bloco de granito do mundo #Shorts",
    "quando": "2026-12-25T14:46:05Z",
-   "views": 131,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/GrpYwL7OBrk"
@@ -705,7 +706,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 149,
+   "views": 150,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -761,7 +762,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 392,
+   "views": 394,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -773,35 +774,34 @@
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
-  },
-  {
-   "titulo": "Alfenas: o mar doce de Minas e o café arábica #Shorts",
-   "quando": "2026-12-23T19:04:35Z",
-   "views": 239,
-   "curtidas": 5,
-   "comentarios": 1,
-   "link": "https://youtu.be/JWlEdGkzpvk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Pimenta: café arábica e a Serra da Canastra #mineironomapa #minasgerais #pimenta",
+   "quando": "2027-01-01T21:52:25+0000",
+   "views": 1,
+   "segundos": 95,
+   "link": "https://www.facebook.com/reel/1551125110164986/"
+  },
+  {
    "titulo": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #mineironomapa #piaui #buritidosmontes",
    "quando": "2027-01-01T18:50:34+0000",
-   "views": 0,
+   "views": 144,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/3444808109241052/"
   },
   {
    "titulo": "Araújos MG: o rodeio de junho no Parque de Exposições #mineironomapa #minasgerais #araujos",
    "quando": "2027-01-01T15:16:30+0000",
-   "views": 115,
+   "views": 120,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/2955660501472120/"
   },
   {
    "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #mineironomapa #rondonia #theobroma",
    "quando": "2027-01-01T10:18:05+0000",
-   "views": 240,
+   "views": 242,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1631399405494819/"
   },
@@ -1056,13 +1056,6 @@
    "views": 0,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/2396276361222061/"
-  },
-  {
-   "titulo": "Alfenas: o mar doce de Minas e o café arábica #mineironomapa #minasgerais #alfenas",
-   "quando": "2026-12-23T19:06:47+0000",
-   "views": 1,
-   "segundos": 112,
-   "link": "https://www.facebook.com/reel/1552217773480612/"
   }
  ],
  "pagina": {
@@ -1072,7 +1065,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3587,
-  "media_count": 206
+  "followers_count": 3590,
+  "media_count": 207
  }
 }

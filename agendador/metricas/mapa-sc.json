@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T19:30:40+00:00",
+ "conferido": "2027-01-01T22:01:05+00:00",
  "reels": [
+  {
+   "id": "18121061096134248",
+   "quando": "2027-01-01T21:36:00+0000",
+   "legenda": "Catolândia, BA: a menor cidade da Bahia, com só 3 mil moradores #catarinensenomapa #bahia #catolandia",
+   "link": "https://www.instagram.com/reel/Dhqx0_sB8tq/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17964012636289142",
    "quando": "2027-01-01T18:34:34+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhqdFstPEOw/",
    "tipo": "REELS",
    "curtidas": 3,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17950447335088027",
@@ -419,22 +428,21 @@
    ],
    "comentarios_lidos": 1,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17931210087447346",
-   "quando": "2026-12-23T18:49:43+0000",
-   "legenda": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #catarinensenomapa #santacatarina #palmeira",
-   "link": "https://www.instagram.com/reel/DhTTudZOtSe/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Catolândia, BA: a menor cidade da Bahia, com só 3 mil moradores #Shorts",
+   "quando": "2027-01-01T21:31:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/yOKgs6y8Uwc"
+  },
+  {
    "titulo": "Coronel Martins: 77% da lavoura é soja! #Shorts",
    "quando": "2027-01-01T18:31:40Z",
-   "views": 0,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ea9NCWONWxo"
@@ -442,7 +450,7 @@
   {
    "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #Shorts",
    "quando": "2027-01-01T15:01:33Z",
-   "views": 37,
+   "views": 47,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/nTwXdNHLrUM"
@@ -450,7 +458,7 @@
   {
    "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #Shorts",
    "quando": "2027-01-01T10:00:37Z",
-   "views": 94,
+   "views": 105,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mfpZ9bLISn0"
@@ -458,7 +466,7 @@
   {
    "titulo": "Novo Alegre: vaquejada com R$ 70 mil em prêmios! #Shorts",
    "quando": "2027-01-01T03:42:08Z",
-   "views": 83,
+   "views": 85,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7RQgl8tq6pg"
@@ -466,7 +474,7 @@
   {
    "titulo": "Figueirão: a cidade que nasceu de uma figueira #Shorts",
    "quando": "2027-01-01T01:21:30Z",
-   "views": 32,
+   "views": 37,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4OqauEHVOJw"
@@ -474,15 +482,15 @@
   {
    "titulo": "Feliz Deserto: terra da cana e do coco, com a Praia do Toco #Shorts",
    "quando": "2026-12-31T23:20:45Z",
-   "views": 115,
-   "curtidas": 2,
+   "views": 132,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/GpuYxtV67mw"
   },
   {
    "titulo": "Cunhataí SC: o rio onde tudo começou em 1943 #Shorts",
    "quando": "2026-12-31T21:37:46Z",
-   "views": 3,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6DwZ5TC7q-w"
@@ -490,7 +498,7 @@
   {
    "titulo": "Paial: a praia do povo é o Rio Uruguai #Shorts",
    "quando": "2026-12-31T19:20:41Z",
-   "views": 132,
+   "views": 133,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/5U0MdPDHUtY"
@@ -498,7 +506,7 @@
   {
    "titulo": "Alto Bela Vista: a Capital Catarinense do Coalho #Shorts",
    "quando": "2026-12-31T18:33:51Z",
-   "views": 148,
+   "views": 149,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/1l3U3oR4Ba8"
@@ -506,7 +514,7 @@
   {
    "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #Shorts",
    "quando": "2026-12-31T15:32:31Z",
-   "views": 73,
+   "views": 74,
    "curtidas": 2,
    "comentarios": 4,
    "link": "https://youtu.be/2act-RuSpfU"
@@ -514,7 +522,7 @@
   {
    "titulo": "Ponte Alta: Capital Estadual da Moranga #Shorts",
    "quando": "2026-12-31T14:15:58Z",
-   "views": 107,
+   "views": 108,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/ArHU_vS_EPs"
@@ -522,7 +530,7 @@
   {
    "titulo": "São Miguel da Boa Vista: festa do colono #Shorts",
    "quando": "2026-12-27T07:19:03Z",
-   "views": 168,
+   "views": 169,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/sB7lkdcuBOk"
@@ -538,7 +546,7 @@
   {
    "titulo": "Macieira: 3 pés de maçã deram nome à cidade! #Shorts",
    "quando": "2026-12-27T03:31:33Z",
-   "views": 64,
+   "views": 67,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2JyZNnqdaU4"
@@ -578,7 +586,7 @@
   {
    "titulo": "Bocaina do Sul: Cachoeira de Pinheiro Marcado e a capital do vime #Shorts",
    "quando": "2026-12-26T17:43:11Z",
-   "views": 180,
+   "views": 182,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/VZBYawz0-KM"
@@ -690,7 +698,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 787,
+   "views": 788,
    "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
@@ -742,35 +750,34 @@
    "curtidas": 14,
    "comentarios": 4,
    "link": "https://youtu.be/7y6G2xwaLWo"
-  },
-  {
-   "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #Shorts",
-   "quando": "2026-12-23T18:47:18Z",
-   "views": 279,
-   "curtidas": 3,
-   "comentarios": 3,
-   "link": "https://youtu.be/bZW8965g8-E"
   }
  ],
  "facebook": [
   {
+   "titulo": "Catolândia, BA: a menor cidade da Bahia, com só 3 mil moradores #catarinensenomapa #bahia #catolandia",
+   "quando": "2027-01-01T21:36:07+0000",
+   "views": 5,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/2153595258625748/"
+  },
+  {
    "titulo": "Coronel Martins: 77% da lavoura é soja! #catarinensenomapa #sc #coronelmartins",
    "quando": "2027-01-01T18:34:24+0000",
-   "views": 8,
+   "views": 113,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1504202331091834/"
   },
   {
    "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #catarinensenomapa #maranhao #novaiorque",
    "quando": "2027-01-01T15:04:46+0000",
-   "views": 229,
+   "views": 233,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1186865114318243/"
   },
   {
    "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #catarinensenomapa #santacatarina #ibiam",
    "quando": "2027-01-01T10:03:04+0000",
-   "views": 132,
+   "views": 170,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1565078145676761/"
   },
@@ -791,7 +798,7 @@
   {
    "titulo": "Feliz Deserto: terra da cana e do coco, com a Praia do Toco #catarinensenomapa #alagoas #felizdeserto",
    "quando": "2026-12-31T23:25:23+0000",
-   "views": 219,
+   "views": 220,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1768604908032273/"
   },
@@ -1025,13 +1032,6 @@
    "views": 4,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1653827499192602/"
-  },
-  {
-   "titulo": "Palmeira SC: só 2 mil moradores, floresta de pinus e o Salto do Rio Canoas #catarinensenomapa #santacatarina #palmeira",
-   "quando": "2026-12-23T18:49:34+0000",
-   "views": 2,
-   "segundos": 109,
-   "link": "https://www.facebook.com/reel/1466916412092457/"
   }
  ],
  "pagina": {
@@ -1042,6 +1042,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13608,
-  "media_count": 284
+  "media_count": 285
  }
 }
