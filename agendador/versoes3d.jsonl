@@ -77,4 +77,4 @@
 {"sigla":"MG","cod":"1505601","quando":"2027-01-01T14:21","v":{"lavoura":["planta"],"estrada":["planta"],"largo":["planta"],"vale":["planta"],"praca":["planta"],"real":["planta"],"rua":["base"],"c_enquete":["bifurcacao"],"c_mapa":["filmagem"]}}
 {"sigla":"NO","cod":"2303006","quando":"2027-01-01T14:37","v":{"vale":["planta"],"real":["planta","planta","planta","planta"],"lavoura":["planta"],"sitio":["planta"],"estrada":["planta"],"serra":["planta"],"largo":["planta"]}}
 {"sigla":"BR","cod":"1702901","quando":"2027-01-01T14:46","v":{"centro":["planta"],"real":["planta","planta","planta","planta"],"praca":["planta"],"lavoura":["planta"],"sitio":["planta"],"rua":["planta"],"mirante":["planta"],"largo":["planta"]}}
-{"sigla":"MT","cod":"5107206","quando":"2027-01-01T15:06","v":{"vale":["planta"],"lavoura":["planta"],"sitio":["planta"],"orla":["planta"],"praca":["planta"],"real":["planta","planta","planta"],"centro":["planta"]}}
+{"sigla":"MT","cod":"5107206","quando":"2027-01-01T15:09","v":{"vale":["planta"],"lavoura":["planta"],"sitio":["planta"],"orla":["planta"],"praca":["planta"],"real":["planta","planta","planta"],"mirante":["planta"]}}
