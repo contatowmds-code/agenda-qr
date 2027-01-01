@@ -897,5 +897,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-2310902.mp4",
   "gh_asset": 984273804,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5102694 Canabrava do Norte: a Expobrava e a soja que",
+  "arquivo": "videos/mapa-mt-5102694.mp4",
+  "legenda": "Canabrava do Norte: a Expobrava e a soja que manda #matogrossonomapa #mato_grosso #canabravadonorte",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T07:12:00-03:00",
+  "drive_id": "1HuoEnH9TlNeWywK4-uOfI3e7yVC-lq49",
+  "tamanho": 174517821,
+  "ia": true,
+  "sha256": "8325327be3b92dac9034f3a05e65fcfd18f976f7e5ac350d5b321a089b8bf750"
  }
 ]
