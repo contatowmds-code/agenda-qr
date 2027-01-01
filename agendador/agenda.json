@@ -925,5 +925,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4312476.mp4",
   "gh_asset": 985542087,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3168903 Tiros: o nome nasceu de um tiroteio no ribei",
+  "arquivo": "videos/mapa-mg-3168903.mp4",
+  "legenda": "Tiros: o nome nasceu de um tiroteio no ribeirão #mineironomapa #minasgerais #tiros",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T15:39:00-03:00",
+  "drive_id": "1AkUMgAyHVm7s6sN56vaUeEEhNlDvx1ND",
+  "tamanho": 183654171,
+  "ia": true,
+  "sha256": "8f71f45bafd901e74c6a47d687dfccd96e2ae82b058c08143c1976dfa78e6f6e"
  }
 ]
