@@ -279,5 +279,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5106174.mp4",
   "gh_asset": 981924184,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4206751-v2 Ibiam: terra elevada a 724 metros, com tr",
+  "arquivo": "videos/mapa-sc-4206751-v2.mp4",
+  "legenda": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #catarinensenomapa #santacatarina #ibiam",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T07:00:00-03:00",
+  "drive_id": "1QdeOwLN8BYbg9ilWhHvwOu4q9UGTUHV0",
+  "tamanho": 144418900,
+  "ia": true,
+  "sha256": "3c150c99c56117e593cd20010d918c48dec7955e65c0c5021d8746791b17cce6"
  }
 ]
