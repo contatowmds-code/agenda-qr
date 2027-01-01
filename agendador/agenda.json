@@ -1005,5 +1005,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-2800308.mp4",
   "gh_asset": 985997293,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 2512606 Quixaba (PB): feira livre desde 1928 e a mel",
+  "arquivo": "videos/mapa-sc-2512606.mp4",
+  "legenda": "Quixaba (PB): feira livre desde 1928 e a melancia que manda #catarinensenomapa #paraiba #quixaba",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T15:30:00-03:00",
+  "drive_id": "1urS7cPK7M2-bcqycHfNk4lC-jXDOuAJB",
+  "tamanho": 161278161,
+  "ia": true,
+  "sha256": "e371f3abfe273a330bc00ec832e1680950e0f12dadbb03ae60653d952cdfcd59"
  }
 ]
