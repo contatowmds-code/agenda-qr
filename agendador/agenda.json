@@ -983,5 +983,22 @@
   "tamanho": 165306152,
   "ia": true,
   "sha256": "1b845895235363a7c0f4ae22b1ee16f18da2de956e132044f4d25920fda720e0"
+ },
+ {
+  "id": "mapa-br 1300060 Amaturá: 2,5 toneladas de comida em 2 dias",
+  "arquivo": "videos/mapa-br-1300060.mp4",
+  "legenda": "Amaturá: 2,5 toneladas de comida em 2 dias #brasilnomapa #amazonas #amatura",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T21:21:00-03:00",
+  "drive_id": "1NEgYaPCqpJ-Ny55fgIdZuiT8IxdGwSMY",
+  "tamanho": 161903585,
+  "ia": true,
+  "sha256": "4c1e957fc289cf3a6a822e34dc62e579a3e9917d6613f235b01e0ecccba35ac2"
  }
 ]
