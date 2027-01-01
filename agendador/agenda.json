@@ -236,5 +236,22 @@
   "tamanho": 160453422,
   "ia": true,
   "sha256": "66e1db0807e48f0b7895be78b1fd0528014c029067db9e95746e8bbeb215a894"
+ },
+ {
+  "id": "mapa-sc 1715150 Novo Alegre: vaquejada com R$ 70 mil em prêm",
+  "arquivo": "videos/mapa-sc-1715150.mp4",
+  "legenda": "Novo Alegre: vaquejada com R$ 70 mil em prêmios! #catarinensenomapa #tocantins #novoalegre",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T00:33:47-03:00",
+  "drive_id": "1aWxmLrWX4vK8YX7SLGJtHeuNLlKDm-zh",
+  "tamanho": 141898830,
+  "ia": true,
+  "sha256": "a264933d2967a3257b394a2d6cbf7fededdd8e3ce25ba98ffe72b3ea259b8cb7"
  }
 ]
