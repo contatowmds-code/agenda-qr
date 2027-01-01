@@ -479,5 +479,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-2107308.mp4",
   "gh_asset": 982476377,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 2610103 Palmeirina: banana em 60% da lavoura",
+  "arquivo": "videos/mapa-rs-2610103.mp4",
+  "legenda": "Palmeirina: banana em 60% da lavoura #gauchonomapa #pernambuco #palmeirina",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T12:03:00-03:00",
+  "drive_id": "1GAPov-UAsaCx8dusS5bz62UudTBd1jtg",
+  "tamanho": 158258901,
+  "ia": true,
+  "sha256": "1a438999a3d8702e60e62eec41912e9375d6c707efe81eef1735b172d329d4f8"
  }
 ]
