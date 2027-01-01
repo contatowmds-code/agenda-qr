@@ -211,3 +211,4 @@
 {"quando": "01/01 18:28", "sigla": "MT", "cidade": "Aracaju", "licao": "vale sem citação na fala vira água vazia; usar parque para passarela/lago", "motor": "câmera da orla encosta em prédio no quadro 179; revisão feita pelo próprio agente, sem subagentes"}
 {"quando": "01/01 18:33", "sigla": "SC", "cidade": "Quixaba", "licao": "Cidade sem marco: feira histórica como gosto e venda no quemsabe evitam serra/palacio repetidos; estrada terra:true saiu asfaltada.", "motor": "lugar estrada com terra:true renderizou asfalto com faixa"}
 {"quando": "01/01 18:46", "sigla": "RS", "cidade": "Jussiape", "licao": "Cidade sem marco: cartão cachoeira com partes e cor próprias evita repetição; passo colher já usado vira lavoura.", "motor": "colher manga vira colheitadeira de grãos"}
+{"quando": "01/01 19:19", "sigla": "SP", "cidade": "Taubaté", "licao": "quemsabe precisa de lugar próprio em cenas.json", "motor": ""}
