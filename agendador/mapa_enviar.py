@@ -52,15 +52,6 @@ if cmd == "feitas":
 if cmd == "reservar":
     # Uso: reservar <conta> "<UF | ep | cod | Cidade>"  -> grava a reserva (EM PRODUÇÃO) para outra sessão não pegar a mesma cidade
     c_, linha = sys.argv[2], sys.argv[3].replace(".txt", "").strip()
-    # LIMITE DE 6 POR DIA (ordem do dono, 04/12/2026, 02h53): com 6 vídeos deste perfil já publicados ou marcados para hoje, não se reserva mais cidade hoje.
-    try:
-        sys.path.insert(0, str(AQUI)); import horarios as _h
-        # HORÁRIOS DE PICO (dono, 04/12/2026, 14h16): só se produz se ainda houver horário livre hoje ou amanhã; além disso o vídeo só ficaria parado na fila.
-        _n = _h.vagas_ate_amanha(c_ if c_.startswith("mapa-") else "mapa-" + c_.lower(), ler("agenda.json") + ler("publicados.json"))
-        # SEM TRAVA E SEM TETO (dono, 04/12/2026, 23h44 e 23h46): a reserva nunca é recusada por limite do dia e o robô não tem mais teto diário;
-        # horários de pico cheios = o vídeo sai no mesmo dia, em horário livre entre 05h e 23h (horarios._entre).
-    except SystemExit: raise
-    except Exception as _e: print("aviso: não consegui conferir o limite do dia:", _e)
     # LIMPEZA (04/12/2026): a sessão às vezes passa a saída inteira do fila.py (várias linhas, com o bloco de regras entre parênteses). Fica só a linha da cidade.
     _ls = [l.strip() for l in linha.splitlines() if l.strip() and not l.strip().startswith("(")]
     _ok = [l for l in _ls if re.search(r"\d{7}", l)]
@@ -195,7 +186,7 @@ redes = [r for r in REDES if (st.get(conta, {}).get(r) or {}).get("ok")]
 if not redes:
     print(f"NÃO CONECTADO: o perfil {conta} ainda não tem nenhuma rede conectada; nada foi agendado (o vídeo fica só no Drive)."); sys.exit(3)
 def horario(conta):
-    """HORÁRIOS ESPALHADOS (27/11/2026): ver agendador/horarios.py. Janela 05h-23h, máximo 6 por dia por perfil (ordem do dono, 04/12/2026), espalhados pelo dia inteiro."""
+    """5 POR DIA EM HORÁRIO DE PICO (dono, 01/01/2027): ver agendador/horarios.py."""
     sys.path.insert(0, str(AQUI)); import horarios
     return horarios.horario(conta, ler("agenda.json") + ler("publicados.json"))
 for tent in range(6):
@@ -238,8 +229,8 @@ for tent in range(6):
     ag.append({"id": f"{conta} {cod} {legenda.split('#')[0].strip()}"[:60], "arquivo": arq, "legenda": legenda, "conta": conta, "plataformas": redes,
                "quando": horario(conta).isoformat(timespec="seconds"), "drive_id": drive_id, "tamanho": tam, "ia": True, **({"sha256": sha256} if sha256 else {})})
     (AQUI / "agenda.json").write_text(json.dumps(ag, ensure_ascii=False, indent=1), encoding="utf-8")
-    git("add", "agendador/agenda.json"); git("-c", "user.name=agendador", "-c", "user.email=agendador@users.noreply.github.com", "commit", "-q", "-m", f"mapa: publicar agora {conta} {cod}")
+    git("add", "agendador/agenda.json"); git("-c", "user.name=agendador", "-c", "user.email=agendador@users.noreply.github.com", "commit", "-q", "-m", f"mapa: marcado {ag[-1]['quando'][:16]} {conta} {cod}")
     if git("push", "-q", "origin", "HEAD:main").returncode == 0:
-        print("NA FILA (enviado; o robô publica assim que baixar, sem esperar horário) em: " + ", ".join(redes) + "  ||  AGORA: rode o conferir e encerre a resposta. Um vídeo por execução; não reserve outra cidade."); sys.exit(0)
+        _q = dt.datetime.fromisoformat(ag[-1]["quando"]); print("NA FILA: MARCADO PARA " + _q.strftime("%d/%m às %H:%M") + " (horário de pico; o robô publica sozinho na hora) em: " + ", ".join(redes) + "  ||  AGORA: o vídeo está garantido, encerre a resposta. Um vídeo por execução; não reserve outra cidade."); sys.exit(0)
     time.sleep(3); atualizar()
 sys.exit("não consegui gravar na agenda (push recusado)")
