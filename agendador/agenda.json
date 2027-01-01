@@ -879,5 +879,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-2209450.mp4",
   "gh_asset": 984897133,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 2706208 Palestina, AL: a fábrica que fazia 10 mil li",
+  "arquivo": "videos/mapa-sc-2706208.mp4",
+  "legenda": "Palestina, AL: a fábrica que fazia 10 mil litros de leite por dia #catarinensenomapa #alagoas #palestina",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T07:00:00-03:00",
+  "drive_id": "17znbeAMySAcOrXd7ctvfofAr7unprwIS",
+  "tamanho": 155385654,
+  "ia": true,
+  "sha256": "1285b4b509f2d9db10c1ce1d11010089504d3a43a05af81ff2e3b25f7f628882"
  }
 ]
