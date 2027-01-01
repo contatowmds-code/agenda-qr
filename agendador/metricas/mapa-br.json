@@ -1,15 +1,24 @@
 {
- "conferido": "2027-01-01T16:30:21+00:00",
+ "conferido": "2027-01-01T19:30:40+00:00",
  "reels": [
+  {
+   "id": "17916432345305800",
+   "quando": "2027-01-01T19:01:57+0000",
+   "legenda": "São Domingos GO: cavernas com boca de 96 metros #brasilnomapa #goias #saodomingos",
+   "link": "https://www.instagram.com/reel/DhqgTlgCYvb/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18362707042175682",
    "quando": "2027-01-01T15:28:46+0000",
    "legenda": "São Vicente do Seridó: a terra da buchada de bode e do queijo coalho #brasilnomapa #paraiba #saovicentedoserido",
    "link": "https://www.instagram.com/reel/DhqH101okeA/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18105931754555712",
@@ -17,7 +26,7 @@
    "legenda": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
    "link": "https://www.instagram.com/reel/DhpnHdWA9fA/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -380,22 +389,21 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18152448127599659",
-   "quando": "2026-12-23T14:02:34+0000",
-   "legenda": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
-   "link": "https://www.instagram.com/reel/DhSy5SZhi80/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "São Domingos GO: cavernas com boca de 96 metros #Shorts",
+   "quando": "2027-01-01T18:59:21Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/zKpdxRuc844"
+  },
+  {
    "titulo": "São Vicente do Seridó: a terra da buchada de bode e do queijo coalho #Shorts",
    "quando": "2027-01-01T15:25:53Z",
-   "views": 0,
+   "views": 1,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YsgAwGOL2Gs"
@@ -419,7 +427,7 @@
   {
    "titulo": "Maurilândia: Rally de Boia na Prainha do Rio Verdão! #Shorts",
    "quando": "2027-01-01T00:19:53Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/anI8vgg-DUw"
@@ -451,7 +459,7 @@
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #Shorts",
    "quando": "2026-12-31T15:25:37Z",
-   "views": 7,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/NtvFZvRvNVI"
@@ -539,7 +547,7 @@
   {
    "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #Shorts",
    "quando": "2026-12-26T10:28:46Z",
-   "views": 27,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4hdD1CNReMM"
@@ -563,7 +571,7 @@
   {
    "titulo": "Três Lagoas: Capital Nacional da Celulose #Shorts",
    "quando": "2026-12-26T03:40:22Z",
-   "views": 33,
+   "views": 34,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/1EKLmrTLJSs"
@@ -595,7 +603,7 @@
   {
    "titulo": "Água Doce do Norte: café ralo virou nome da cidade #Shorts",
    "quando": "2026-12-25T18:38:28Z",
-   "views": 17,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/72cpiIzQR8s"
@@ -643,7 +651,7 @@
   {
    "titulo": "Peixe, TO: a cidade da praia de rio no meio do Tocantins #Shorts",
    "quando": "2026-12-25T05:00:01Z",
-   "views": 18,
+   "views": 17,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/gdxtpeWh_Qo"
@@ -659,7 +667,7 @@
   {
    "titulo": "Pedra Mole (SE): a 2ª menor de Sergipe e sua Festa do Vaqueiro #Shorts",
    "quando": "2026-12-24T22:04:09Z",
-   "views": 5,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zltM0gb-T28"
@@ -703,28 +711,27 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/h5XycDXsusE"
-  },
-  {
-   "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #Shorts",
-   "quando": "2026-12-23T16:39:02Z",
-   "views": 5,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/txZweyJTZk4"
   }
  ],
  "facebook": [
   {
+   "titulo": "São Domingos GO: cavernas com boca de 96 metros #brasilnomapa #goias #saodomingos",
+   "quando": "2027-01-01T19:17:37+0000",
+   "views": 0,
+   "segundos": 113,
+   "link": "https://www.facebook.com/reel/1693554959172305/"
+  },
+  {
    "titulo": "São Vicente do Seridó: a terra da buchada de bode e do queijo coalho #brasilnomapa #paraiba #saovicentedoserido",
    "quando": "2027-01-01T15:52:49+0000",
-   "views": 1,
+   "views": 109,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/3092563967772658/"
   },
   {
    "titulo": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
    "quando": "2027-01-01T10:52:11+0000",
-   "views": 162,
+   "views": 174,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1037657736083088/"
   },
@@ -986,13 +993,6 @@
    "views": 0,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1468453911677631/"
-  },
-  {
-   "titulo": "João Pessoa: onde o sol nasce primeiro nas Américas #brasilnomapa #paraiba #joaopessoa",
-   "quando": "2026-12-23T14:04:28+0000",
-   "views": 133,
-   "segundos": 104,
-   "link": "https://www.facebook.com/reel/1818491656118239/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 110,
-  "media_count": 175
+  "media_count": 176
  }
 }

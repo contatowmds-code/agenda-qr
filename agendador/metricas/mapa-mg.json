@@ -1,6 +1,21 @@
 {
- "conferido": "2027-01-01T16:30:21+00:00",
+ "conferido": "2027-01-01T19:30:40+00:00",
  "reels": [
+  {
+   "id": "18109005410460854",
+   "quando": "2027-01-01T18:50:27+0000",
+   "legenda": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #mineironomapa #piaui #buritidosmontes",
+   "link": "https://www.instagram.com/reel/Dhqe-rHTrTp/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 1,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Fala de Belo oriente"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17970495000252435",
    "quando": "2027-01-01T15:16:24+0000",
@@ -8,8 +23,7 @@
    "link": "https://www.instagram.com/reel/DhqGecWBVLP/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18050616200847574",
@@ -62,7 +76,7 @@
    "legenda": "Catuji: Carnatuji e a Cachoeira da Fumaça #mineironomapa #minasgerais #catuji",
    "link": "https://www.instagram.com/reel/DhoBt0MsX9u/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -445,29 +459,23 @@
    ],
    "comentarios_lidos": 3,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "17980650978170691",
-   "quando": "2026-12-23T16:49:52+0000",
-   "legenda": "Paracatu: a maior mina de ouro do Brasil #mineironomapa #minasgerais #paracatu",
-   "link": "https://www.instagram.com/reel/DhTGBTRRmqU/",
-   "tipo": "REELS",
-   "curtidas": 8,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Essa população tá desatualizada de acordo com o ibge 2026"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #Shorts",
+   "quando": "2027-01-01T18:48:16Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/fVxXkbxAIQM"
+  },
+  {
    "titulo": "Araújos MG: o rodeio de junho no Parque de Exposições #Shorts",
    "quando": "2027-01-01T15:13:30Z",
-   "views": 16,
-   "curtidas": 1,
-   "comentarios": 0,
+   "views": 124,
+   "curtidas": 2,
+   "comentarios": 1,
    "link": "https://youtu.be/RxTXGYy5nQw"
   },
   {
@@ -481,7 +489,7 @@
   {
    "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #Shorts",
    "quando": "2027-01-01T03:58:41Z",
-   "views": 16,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zcgdANxPCKo"
@@ -489,7 +497,7 @@
   {
    "titulo": "Monsenhor Paulo: 157 milhões por ano em café arábica #Shorts",
    "quando": "2027-01-01T01:56:46Z",
-   "views": 100,
+   "views": 103,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/MJIUygmUpOw"
@@ -497,7 +505,7 @@
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #Shorts",
    "quando": "2026-12-31T23:50:20Z",
-   "views": 169,
+   "views": 181,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/bmjb7M8UwZs"
@@ -505,7 +513,7 @@
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #Shorts",
    "quando": "2026-12-31T21:56:11Z",
-   "views": 125,
+   "views": 131,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nUexNcXEU_k"
@@ -513,7 +521,7 @@
   {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #Shorts",
    "quando": "2026-12-31T19:54:14Z",
-   "views": 96,
+   "views": 100,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/cov10x2lE-A"
@@ -521,7 +529,7 @@
   {
    "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #Shorts",
    "quando": "2026-12-31T18:26:37Z",
-   "views": 60,
+   "views": 66,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3WH0nXzrvpI"
@@ -529,7 +537,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #Shorts",
    "quando": "2026-12-31T15:59:42Z",
-   "views": 46,
+   "views": 47,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q4e0AalE-es"
@@ -561,7 +569,7 @@
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 268,
+   "views": 269,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
@@ -593,7 +601,7 @@
   {
    "titulo": "Unaí: a cachoeira de 140 metros de queda livre #Shorts",
    "quando": "2026-12-26T16:36:23Z",
-   "views": 224,
+   "views": 225,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/_PQiueebb-k"
@@ -609,7 +617,7 @@
   {
    "titulo": "Leandro Ferreira: 3 cachoeiras e só 3 mil moradores #Shorts",
    "quando": "2026-12-26T12:08:57Z",
-   "views": 152,
+   "views": 154,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/KiVyvBrjbx8"
@@ -617,7 +625,7 @@
   {
    "titulo": "Pouso Alegre: de onde sai 87% do morango de Minas #Shorts",
    "quando": "2026-12-26T09:51:43Z",
-   "views": 248,
+   "views": 251,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/VVL8QBN_-C8"
@@ -681,7 +689,7 @@
   {
    "titulo": "Monte Carmelo: café arábica vale 77% da lavoura! #Shorts",
    "quando": "2026-12-25T18:15:33Z",
-   "views": 152,
+   "views": 153,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/N62LZH0JxBI"
@@ -721,7 +729,7 @@
   {
    "titulo": "Passa Tempo: a cidade que manda descansar #Shorts",
    "quando": "2026-12-25T04:41:52Z",
-   "views": 86,
+   "views": 89,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/yfVJvUmI270"
@@ -753,7 +761,7 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 388,
+   "views": 392,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
@@ -761,7 +769,7 @@
   {
    "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
    "quando": "2026-12-23T20:28:37Z",
-   "views": 478,
+   "views": 479,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/NdlnddkzdDE"
@@ -773,28 +781,27 @@
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/JWlEdGkzpvk"
-  },
-  {
-   "titulo": "Paracatu: a maior mina de ouro do Brasil #Shorts",
-   "quando": "2026-12-23T16:47:33Z",
-   "views": 284,
-   "curtidas": 7,
-   "comentarios": 1,
-   "link": "https://youtu.be/ir9W7-Jrtd0"
   }
  ],
  "facebook": [
   {
+   "titulo": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #mineironomapa #piaui #buritidosmontes",
+   "quando": "2027-01-01T18:50:34+0000",
+   "views": 0,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/3444808109241052/"
+  },
+  {
    "titulo": "Araújos MG: o rodeio de junho no Parque de Exposições #mineironomapa #minasgerais #araujos",
    "quando": "2027-01-01T15:16:30+0000",
-   "views": 15,
+   "views": 115,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/2955660501472120/"
   },
   {
    "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #mineironomapa #rondonia #theobroma",
    "quando": "2027-01-01T10:18:05+0000",
-   "views": 237,
+   "views": 240,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1631399405494819/"
   },
@@ -815,7 +822,7 @@
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #mineironomapa #maranhao #saojoaodoparaiso",
    "quando": "2026-12-31T23:53:00+0000",
-   "views": 206,
+   "views": 207,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1909451507061700/"
   },
@@ -829,7 +836,7 @@
   {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #mineironomapa #minasgerais #catuji",
    "quando": "2026-12-31T19:56:57+0000",
-   "views": 18,
+   "views": 19,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1751836503142303/"
   },
@@ -1056,13 +1063,6 @@
    "views": 1,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1552217773480612/"
-  },
-  {
-   "titulo": "Paracatu: a maior mina de ouro do Brasil #mineironomapa #minasgerais #paracatu",
-   "quando": "2026-12-23T16:49:58+0000",
-   "views": 4,
-   "segundos": 109,
-   "link": "https://www.facebook.com/reel/1174443691857673/"
   }
  ],
  "pagina": {
@@ -1072,7 +1072,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3585,
-  "media_count": 205
+  "followers_count": 3587,
+  "media_count": 206
  }
 }

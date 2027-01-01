@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T16:30:21+00:00",
+ "conferido": "2027-01-01T19:30:40+00:00",
  "reels": [
+  {
+   "id": "18107551145403001",
+   "quando": "2027-01-01T18:40:46+0000",
+   "legenda": "Jateí: a maior fogueira do Brasil tem 65 metros! #paranaensenomapa #ms #jatei",
+   "link": "https://www.instagram.com/reel/DhqdwtiHbV0/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18384379405210768",
    "quando": "2027-01-01T15:39:13+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhqI_8Jha93/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18666652561040083",
@@ -271,7 +280,7 @@
    "legenda": "Nova Santa Rosa: soja, trigo e a Estância Costa Verde #paranaensenomapa #parana #novasantarosa",
    "link": "https://www.instagram.com/reel/DhZtbJTOi0M/",
    "tipo": "REELS",
-   "curtidas": 156,
+   "curtidas": 159,
    "comentarios": 18,
    "comentarios_top": [
     "Muito desatualizado esse vídeo",
@@ -454,30 +463,29 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18116309324268425",
-   "quando": "2026-12-23T18:39:19+0000",
-   "legenda": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #paranaensenomapa #parana #catanduvas",
-   "link": "https://www.instagram.com/reel/DhTSfsqB8s8/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Jateí: a maior fogueira do Brasil tem 65 metros! #Shorts",
+   "quando": "2027-01-01T18:37:39Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/JMQSzD_qqqs"
+  },
+  {
    "titulo": "Farol: o nome nasceu num cruzamento e 98% das lavouras são soja e milho #Shorts",
    "quando": "2027-01-01T15:41:56Z",
-   "views": 0,
-   "curtidas": 0,
+   "views": 16,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/9KYcKp-FTLg"
   },
   {
    "titulo": "Mucurici: praia de água doce e Rota do Forró #Shorts",
    "quando": "2027-01-01T10:20:33Z",
-   "views": 12,
+   "views": 14,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/Of1R7psybOg"
@@ -493,7 +501,7 @@
   {
    "titulo": "Marquinho: a cidade que nasceu de um marco #Shorts",
    "quando": "2027-01-01T01:30:16Z",
-   "views": 14,
+   "views": 18,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/_bfRgsov608"
@@ -501,7 +509,7 @@
   {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #Shorts",
    "quando": "2026-12-31T23:42:42Z",
-   "views": 10,
+   "views": 11,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/vrNENdrPY2Y"
@@ -517,7 +525,7 @@
   {
    "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #Shorts",
    "quando": "2026-12-31T19:47:49Z",
-   "views": 25,
+   "views": 26,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/ebPztzLaaPU"
@@ -525,7 +533,7 @@
   {
    "titulo": "Guamiranga: fumo, Salto Grande e Festa do Fumicultor #Shorts",
    "quando": "2026-12-31T17:55:55Z",
-   "views": 27,
+   "views": 28,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/V6lD9VWltdI"
@@ -541,7 +549,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #Shorts",
    "quando": "2026-12-31T13:48:46Z",
-   "views": 2,
+   "views": 4,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/iRCXUBkFgbY"
@@ -549,7 +557,7 @@
   {
    "titulo": "Nova Laranjeiras: já se chamou Rio das Cobras #Shorts",
    "quando": "2026-12-27T07:44:03Z",
-   "views": 1010,
+   "views": 1011,
    "curtidas": 7,
    "comentarios": 4,
    "link": "https://youtu.be/uUMeBMWWHM8"
@@ -565,7 +573,7 @@
   {
    "titulo": "Congonhinhas: já foi distrito e virou a sede do município! #Shorts",
    "quando": "2026-12-27T03:47:58Z",
-   "views": 46,
+   "views": 49,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/9a-2ewYgV88"
@@ -589,7 +597,7 @@
   {
    "titulo": "Iretama: a terra das colmeias com água quentinha #Shorts",
    "quando": "2026-12-26T22:02:03Z",
-   "views": 103,
+   "views": 105,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/Mv0yZrQlPbE"
@@ -661,7 +669,7 @@
   {
    "titulo": "Barracão: onde uma rua separa 2 países #Shorts",
    "quando": "2026-12-26T02:09:37Z",
-   "views": 199,
+   "views": 200,
    "curtidas": 4,
    "comentarios": 1,
    "link": "https://youtu.be/br622ltfiME"
@@ -701,7 +709,7 @@
   {
    "titulo": "Francisco Beltrão: cidade que virou município em 5 anos #Shorts",
    "quando": "2026-12-25T14:21:00Z",
-   "views": 221,
+   "views": 222,
    "curtidas": 7,
    "comentarios": 2,
    "link": "https://youtu.be/EwhYVps74XY"
@@ -741,7 +749,7 @@
   {
    "titulo": "General Carneiro: a cidade que marcou -7,8°C #Shorts",
    "quando": "2026-12-25T00:50:55Z",
-   "views": 199,
+   "views": 200,
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/DeshFfufY6Q"
@@ -749,7 +757,7 @@
   {
    "titulo": "Guarapuava: a capital paranaense da cevada e do malte #Shorts",
    "quando": "2026-12-24T23:06:43Z",
-   "views": 152,
+   "views": 153,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/amOf532S848"
@@ -777,49 +785,48 @@
    "curtidas": 1,
    "comentarios": 6,
    "link": "https://youtu.be/-nxPjAmQX64"
-  },
-  {
-   "titulo": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #Shorts",
-   "quando": "2026-12-23T18:36:27Z",
-   "views": 982,
-   "curtidas": 7,
-   "comentarios": 3,
-   "link": "https://youtu.be/RGixCE2edqk"
   }
  ],
  "facebook": [
   {
+   "titulo": "Jateí: a maior fogueira do Brasil tem 65 metros! #paranaensenomapa #ms #jatei",
+   "quando": "2027-01-01T18:40:37+0000",
+   "views": 3,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/2361431488586479/"
+  },
+  {
    "titulo": "Farol: o nome nasceu num cruzamento e 98% das lavouras são soja e milho #paranaensenomapa #parana #farol",
    "quando": "2027-01-01T15:39:08+0000",
-   "views": 6,
+   "views": 161,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1881841366484972/"
   },
   {
    "titulo": "Mucurici: praia de água doce e Rota do Forró #paranaensenomapa #capixaba #mucurici",
    "quando": "2027-01-01T10:24:14+0000",
-   "views": 119,
+   "views": 129,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/2983739812005730/"
   },
   {
    "titulo": "São Manoel do Paraná: 13 toneladas de casulos de seda! #paranaensenomapa #parana #saomanoeldoparana",
    "quando": "2027-01-01T03:38:02+0000",
-   "views": 9,
+   "views": 11,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2219914602294771/"
   },
   {
    "titulo": "Marquinho: a cidade que nasceu de um marco #paranaensenomapa #parana #marquinho",
    "quando": "2027-01-01T01:33:21+0000",
-   "views": 6,
+   "views": 7,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1543249031233450/"
   },
   {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
    "quando": "2026-12-31T23:45:21+0000",
-   "views": 111,
+   "views": 112,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1898106434649771/"
   },
@@ -833,7 +840,7 @@
   {
    "titulo": "Alvorada do Sul: polo da tilápia e Show da Virada com 15 mil #paranaensenomapa #parana #alvoradadosul",
    "quando": "2026-12-31T19:51:34+0000",
-   "views": 50,
+   "views": 52,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/874744352400401/"
   },
@@ -854,7 +861,7 @@
   {
    "titulo": "Santa Cruz de Monte Castelo: mandioca e arroz rendem 22 milhões #paranaensenomapa #parana #montecastelo",
    "quando": "2026-12-31T13:51:10+0000",
-   "views": 25,
+   "views": 27,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1479742717165143/"
   },
@@ -931,7 +938,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 13932,
+   "views": 13954,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -980,7 +987,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 8169,
+   "views": 8202,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -1060,13 +1067,6 @@
    "views": 47,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1956097078692590/"
-  },
-  {
-   "titulo": "Catanduvas: o quartel-general de 1924 que hoje vive da soja #paranaensenomapa #parana #catanduvas",
-   "quando": "2026-12-23T18:39:11+0000",
-   "views": 162,
-   "segundos": 103,
-   "link": "https://www.facebook.com/reel/1159843773354897/"
   }
  ],
  "pagina": {
@@ -1077,6 +1077,6 @@
  "instagram_conta": {
   "username": "paranaensenomapa",
   "followers_count": 376,
-  "media_count": 205
+  "media_count": 206
  }
 }

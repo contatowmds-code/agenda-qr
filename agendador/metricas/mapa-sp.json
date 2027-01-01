@@ -1,15 +1,24 @@
 {
- "conferido": "2027-01-01T16:30:21+00:00",
+ "conferido": "2027-01-01T19:30:40+00:00",
  "reels": [
+  {
+   "id": "18126366479514998",
+   "quando": "2027-01-01T18:56:23+0000",
+   "legenda": "Cametá: 8% do açaí do Brasil sai daqui! #paulistanomapa #para #cameta",
+   "link": "https://www.instagram.com/reel/Dhqfox_PfkV/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17904142878681686",
    "quando": "2027-01-01T15:46:20+0000",
    "legenda": "Franca: a Capital do Calçado, 29 milhões de pares por ano #paulistanomapa #sp #franca",
    "link": "https://www.instagram.com/reel/DhqJtcYSbHe/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18383859142209663",
@@ -26,7 +35,7 @@
    "legenda": "Matão: a maior fábrica de suco de laranja do mundo! #paulistanomapa #saopaulo #matao",
    "link": "https://www.instagram.com/reel/Dho6FRTBaxO/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -62,7 +71,7 @@
    "legenda": "Votuporanga: a terra da folia do Carnavotu e da tirolesa de 180 m #paulistanomapa #saopaulo #votuporanga",
    "link": "https://www.instagram.com/reel/DhoDrfwuPGu/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -172,7 +181,7 @@
    "legenda": "Guaraci: 1.600 ranchos na beira do rio Grande! #paulistanomapa #saopaulo #guaraci",
    "link": "https://www.instagram.com/reel/DhbO9qIBOof/",
    "tipo": "REELS",
-   "curtidas": 352,
+   "curtidas": 360,
    "comentarios": 24,
    "comentarios_top": [
     "1600 ranchos , perto da festa do peão , perto do Thermas de Olímpia... Localização privilegiada no interior?",
@@ -280,7 +289,7 @@
    "legenda": "Assis: Festa do Milho e o Horto com 5 mil hectares #paulistanomapa #sp #assis",
    "link": "https://www.instagram.com/reel/DhZ24AHhcH1/",
    "tipo": "REELS",
-   "curtidas": 423,
+   "curtidas": 424,
    "comentarios": 29,
    "comentarios_top": [
     "Ohhh que show abraço daqui da minha querida Assis-SP \"Cidade Fraternal \"👏👏👏",
@@ -383,7 +392,7 @@
    "legenda": "Guareí: a Prainha do rio do lobo guará e a tangerina #paulistanomapa #guarei #saopaulo",
    "link": "https://www.instagram.com/reel/DhYOQAMITKS/",
    "tipo": "REELS",
-   "curtidas": 7,
+   "curtidas": 8,
    "comentarios": 1,
    "comentarios_top": [
     "COM CERTEZA GUAREÍ !,o único problema é o prefeito..."
@@ -513,30 +522,29 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 0
-  },
-  {
-   "id": "18232751245339746",
-   "quando": "2026-12-23T19:21:00+0000",
-   "legenda": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #paulistanomapa #saopaulo #itanhaem",
-   "link": "https://www.instagram.com/reel/DhTXViNOJ8I/",
-   "tipo": "REELS",
-   "curtidas": 13,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
-   "titulo": "Franca: a Capital do Calçado, 29 milhões de pares por ano #Shorts",
-   "quando": "2027-01-01T15:49:11Z",
+   "titulo": "Cametá: 8% do açaí do Brasil sai daqui! #Shorts",
+   "quando": "2027-01-01T18:53:37Z",
    "views": 0,
    "curtidas": 0,
    "comentarios": 0,
+   "link": "https://youtu.be/m9kh9jdyvSc"
+  },
+  {
+   "titulo": "Franca: a Capital do Calçado, 29 milhões de pares por ano #Shorts",
+   "quando": "2027-01-01T15:49:11Z",
+   "views": 27,
+   "curtidas": 3,
+   "comentarios": 1,
    "link": "https://youtu.be/1WgeD5RbVDc"
   },
   {
    "titulo": "Manicoré: banana de R$ 131 milhões e Festa da Melancia #Shorts",
    "quando": "2027-01-01T10:27:01Z",
-   "views": 69,
+   "views": 86,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/Fk5NiWSmb-k"
@@ -544,31 +552,31 @@
   {
    "titulo": "Matão: a maior fábrica de suco de laranja do mundo! #Shorts",
    "quando": "2027-01-01T04:07:18Z",
-   "views": 47,
-   "curtidas": 1,
+   "views": 53,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/vICNNSadjy0"
   },
   {
    "titulo": "Parnaíba: o único delta em mar aberto das Américas! #Shorts",
    "quando": "2027-01-01T02:17:51Z",
-   "views": 163,
-   "curtidas": 8,
+   "views": 198,
+   "curtidas": 9,
    "comentarios": 2,
    "link": "https://youtu.be/zSSVlDtfHpA"
   },
   {
    "titulo": "Jaboatão dos Guararapes: 363 hectares de história! #Shorts",
    "quando": "2027-01-01T00:02:27Z",
-   "views": 141,
-   "curtidas": 2,
+   "views": 151,
+   "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/r_xF2-Mbjjc"
   },
   {
    "titulo": "Sumaré: a Cidade Orquídea com R$ 152 milhões em tomate #Shorts",
    "quando": "2026-12-31T22:04:55Z",
-   "views": 107,
+   "views": 111,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/uglZZTAeNxg"
@@ -576,7 +584,7 @@
   {
    "titulo": "Votuporanga: a terra da folia do Carnavotu e da tirolesa de 180 m #Shorts",
    "quando": "2026-12-31T20:10:57Z",
-   "views": 57,
+   "views": 60,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/kQDi5SFlskk"
@@ -584,7 +592,7 @@
   {
    "titulo": "Mongaguá: 13 km de orla e a Plataforma de Pesca de 400 m #Shorts",
    "quando": "2026-12-31T18:17:29Z",
-   "views": 101,
+   "views": 104,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/Svsye6eNc_8"
@@ -592,7 +600,7 @@
   {
    "titulo": "Itapeva: o tomate rende R$ 656 milhões e o cânion tem 20 km #Shorts",
    "quando": "2026-12-31T16:17:50Z",
-   "views": 151,
+   "views": 152,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/yEgSrwCBI9k"
@@ -600,7 +608,7 @@
   {
    "titulo": "Bragança Paulista: Capital Nacional da Linguiça #Shorts",
    "quando": "2026-12-31T14:01:37Z",
-   "views": 66,
+   "views": 67,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/qjm2GxPkzZo"
@@ -640,7 +648,7 @@
   {
    "titulo": "Guaraci: 1.600 ranchos na beira do rio Grande! #Shorts",
    "quando": "2026-12-26T20:40:24Z",
-   "views": 39,
+   "views": 40,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/PEKDAAz88UE"
@@ -664,7 +672,7 @@
   {
    "titulo": "Buritama: Prainha de rio com 83 quiosques! #Shorts",
    "quando": "2026-12-26T16:57:43Z",
-   "views": 125,
+   "views": 126,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/5cya7JPMT7U"
@@ -728,7 +736,7 @@
   {
    "titulo": "Peruíbe: a Lama Negra de 120 mil anos #Shorts",
    "quando": "2026-12-25T22:07:42Z",
-   "views": 178,
+   "views": 184,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/w-d88wRMvBs"
@@ -744,7 +752,7 @@
   {
    "titulo": "Guareí: a Prainha do rio do lobo guará e a tangerina #Shorts",
    "quando": "2026-12-25T16:36:34Z",
-   "views": 100,
+   "views": 101,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/nK8kdUbJ0K4"
@@ -816,7 +824,7 @@
   {
    "titulo": "Ribeirão Bonito: a cidade que vive de cana e laranja #Shorts",
    "quando": "2026-12-24T17:43:22Z",
-   "views": 47,
+   "views": 49,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/xkHXYTm0q0g"
@@ -825,7 +833,7 @@
    "titulo": "Catanduva: sem mar, sem capital e 7 bi de PIB #Shorts",
    "quando": "2026-12-24T16:24:37Z",
    "views": 203,
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/3eegBF2FPCs"
   },
@@ -836,17 +844,16 @@
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/u4kJGIoAGJo"
-  },
-  {
-   "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #Shorts",
-   "quando": "2026-12-23T19:19:39Z",
-   "views": 513,
-   "curtidas": 14,
-   "comentarios": 0,
-   "link": "https://youtu.be/WIQ697l4EZM"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Cametá: 8% do açaí do Brasil sai daqui! #paulistanomapa #para #cameta",
+   "quando": "2027-01-01T19:15:31+0000",
+   "views": 3,
+   "segundos": 116,
+   "link": "https://www.facebook.com/reel/1888410602578866/"
+  },
   {
    "titulo": "Franca: a Capital do Calçado, 29 milhões de pares por ano #paulistanomapa #sp #franca",
    "quando": "2027-01-01T15:49:46+0000",
@@ -857,7 +864,7 @@
   {
    "titulo": "Manicoré: banana de R$ 131 milhões e Festa da Melancia #paulistanomapa #amazonas #manicore",
    "quando": "2027-01-01T10:49:45+0000",
-   "views": 212,
+   "views": 215,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1648574539892826/"
   },
@@ -892,7 +899,7 @@
   {
    "titulo": "Votuporanga: a terra da folia do Carnavotu e da tirolesa de 180 m #paulistanomapa #saopaulo #votuporanga",
    "quando": "2026-12-31T20:36:01+0000",
-   "views": 233,
+   "views": 234,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/3838243552992831/"
   },
@@ -906,7 +913,7 @@
   {
    "titulo": "Itapeva: o tomate rende R$ 656 milhões e o cânion tem 20 km #paulistanomapa #sp #itapeva",
    "quando": "2026-12-31T16:38:26+0000",
-   "views": 224,
+   "views": 230,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1456469129609246/"
   },
@@ -969,7 +976,7 @@
   {
    "titulo": "Buritama: Prainha de rio com 83 quiosques! #paulistanomapa #saopaulo #buritama",
    "quando": "2026-12-26T14:51:17+0000",
-   "views": 10277,
+   "views": 10289,
    "segundos": 126,
    "link": "https://www.facebook.com/reel/1856711058900453/"
   },
@@ -1119,13 +1126,6 @@
    "views": 12,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1220170950674311/"
-  },
-  {
-   "titulo": "Itanhaém: a 2ª cidade mais antiga do Brasil e a Amazônia Paulista #paulistanomapa #saopaulo #itanhaem",
-   "quando": "2026-12-23T19:41:27+0000",
-   "views": 330,
-   "segundos": 100,
-   "link": "https://www.facebook.com/reel/1755181559273105/"
   }
  ],
  "pagina": {
@@ -1135,7 +1135,7 @@
  },
  "instagram_conta": {
   "username": "paulistanomapaofc",
-  "followers_count": 808,
-  "media_count": 204
+  "followers_count": 810,
+  "media_count": 205
  }
 }

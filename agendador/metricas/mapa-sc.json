@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T16:30:21+00:00",
+ "conferido": "2027-01-01T19:30:40+00:00",
  "reels": [
+  {
+   "id": "17964012636289142",
+   "quando": "2027-01-01T18:34:34+0000",
+   "legenda": "Coronel Martins: 77% da lavoura é soja! #catarinensenomapa #sc #coronelmartins",
+   "link": "https://www.instagram.com/reel/DhqdFstPEOw/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17950447335088027",
    "quando": "2027-01-01T15:04:38+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhqFDZvBzw0/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18404174293161424",
@@ -419,27 +428,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18125240531076012",
-   "quando": "2026-12-23T16:20:41+0000",
-   "legenda": "Irineópolis, a Capital Nacional do Trator em SC! #catarinensenomapa #santacatarina #irineopolis",
-   "link": "https://www.instagram.com/reel/DhTCqwtC8X5/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Irineópolis"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Coronel Martins: 77% da lavoura é soja! #Shorts",
+   "quando": "2027-01-01T18:31:40Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/ea9NCWONWxo"
+  },
+  {
    "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #Shorts",
    "quando": "2027-01-01T15:01:33Z",
-   "views": 16,
+   "views": 37,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/nTwXdNHLrUM"
@@ -447,7 +450,7 @@
   {
    "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #Shorts",
    "quando": "2027-01-01T10:00:37Z",
-   "views": 81,
+   "views": 94,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mfpZ9bLISn0"
@@ -455,7 +458,7 @@
   {
    "titulo": "Novo Alegre: vaquejada com R$ 70 mil em prêmios! #Shorts",
    "quando": "2027-01-01T03:42:08Z",
-   "views": 81,
+   "views": 83,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7RQgl8tq6pg"
@@ -471,15 +474,15 @@
   {
    "titulo": "Feliz Deserto: terra da cana e do coco, com a Praia do Toco #Shorts",
    "quando": "2026-12-31T23:20:45Z",
-   "views": 90,
-   "curtidas": 0,
+   "views": 115,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/GpuYxtV67mw"
   },
   {
    "titulo": "Cunhataí SC: o rio onde tudo começou em 1943 #Shorts",
    "quando": "2026-12-31T21:37:46Z",
-   "views": 2,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6DwZ5TC7q-w"
@@ -487,7 +490,7 @@
   {
    "titulo": "Paial: a praia do povo é o Rio Uruguai #Shorts",
    "quando": "2026-12-31T19:20:41Z",
-   "views": 122,
+   "views": 132,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/5U0MdPDHUtY"
@@ -495,7 +498,7 @@
   {
    "titulo": "Alto Bela Vista: a Capital Catarinense do Coalho #Shorts",
    "quando": "2026-12-31T18:33:51Z",
-   "views": 142,
+   "views": 148,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/1l3U3oR4Ba8"
@@ -511,7 +514,7 @@
   {
    "titulo": "Ponte Alta: Capital Estadual da Moranga #Shorts",
    "quando": "2026-12-31T14:15:58Z",
-   "views": 106,
+   "views": 107,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/ArHU_vS_EPs"
@@ -583,7 +586,7 @@
   {
    "titulo": "Lajeado Grande: 9 milhões de litros de leite por ano! #Shorts",
    "quando": "2026-12-26T16:06:34Z",
-   "views": 42,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/KiiYkAkCw1A"
@@ -639,7 +642,7 @@
   {
    "titulo": "Araquari: Festa do Caranguejo e arroz #Shorts",
    "quando": "2026-12-25T23:50:37Z",
-   "views": 44,
+   "views": 45,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Yu4gK4J7ab8"
@@ -663,7 +666,7 @@
   {
    "titulo": "Imbituba: Capital Nacional da Baleia Franca e Praia do Rosa #Shorts",
    "quando": "2026-12-25T17:42:41Z",
-   "views": 422,
+   "views": 423,
    "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/0xSPGxX-PRs"
@@ -687,7 +690,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 786,
+   "views": 787,
    "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
@@ -747,28 +750,27 @@
    "curtidas": 3,
    "comentarios": 3,
    "link": "https://youtu.be/bZW8965g8-E"
-  },
-  {
-   "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #Shorts",
-   "quando": "2026-12-23T16:16:59Z",
-   "views": 1330,
-   "curtidas": 6,
-   "comentarios": 2,
-   "link": "https://youtu.be/33QeXQVtk3s"
   }
  ],
  "facebook": [
   {
+   "titulo": "Coronel Martins: 77% da lavoura é soja! #catarinensenomapa #sc #coronelmartins",
+   "quando": "2027-01-01T18:34:24+0000",
+   "views": 8,
+   "segundos": 103,
+   "link": "https://www.facebook.com/reel/1504202331091834/"
+  },
+  {
    "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #catarinensenomapa #maranhao #novaiorque",
    "quando": "2027-01-01T15:04:46+0000",
-   "views": 17,
+   "views": 229,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1186865114318243/"
   },
   {
    "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #catarinensenomapa #santacatarina #ibiam",
    "quando": "2027-01-01T10:03:04+0000",
-   "views": 93,
+   "views": 132,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1565078145676761/"
   },
@@ -789,14 +791,14 @@
   {
    "titulo": "Feliz Deserto: terra da cana e do coco, com a Praia do Toco #catarinensenomapa #alagoas #felizdeserto",
    "quando": "2026-12-31T23:25:23+0000",
-   "views": 218,
+   "views": 219,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1768604908032273/"
   },
   {
    "titulo": "Cunhataí SC: o rio onde tudo começou em 1943 #catarinensenomapa #santacatarina #cunhatai",
    "quando": "2026-12-31T21:41:06+0000",
-   "views": 150,
+   "views": 152,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1224439463584853/"
   },
@@ -929,7 +931,7 @@
   {
    "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #catarinensenomapa #santacatarina #celsoramos",
    "quando": "2026-12-26T01:49:14+0000",
-   "views": 4,
+   "views": 5,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1184490490978814/"
   },
@@ -1030,13 +1032,6 @@
    "views": 2,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1466916412092457/"
-  },
-  {
-   "titulo": "Irineópolis, a Capital Nacional do Trator em SC! #catarinensenomapa #santacatarina #irineopolis",
-   "quando": "2026-12-23T16:20:32+0000",
-   "views": 11,
-   "segundos": 113,
-   "link": "https://www.facebook.com/reel/2960818600959387/"
   }
  ],
  "pagina": {
@@ -1047,6 +1042,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13608,
-  "media_count": 283
+  "media_count": 284
  }
 }

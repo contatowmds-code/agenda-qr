@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-01T16:30:21+00:00",
+ "conferido": "2027-01-01T19:30:40+00:00",
  "reels": [
+  {
+   "id": "18143957389671834",
+   "quando": "2027-01-01T19:12:11+0000",
+   "legenda": "Conquista D'Oeste: onde pilotos voam na Rampa Paraíso #matogrossonomapa #mt #conquistadoeste",
+   "link": "https://www.instagram.com/reel/DhqhckNxoMz/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17963770809274911",
    "quando": "2027-01-01T15:34:04+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhqIeu0B-7V/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17921663835553140",
@@ -63,7 +72,7 @@
    "legenda": "Salto do Céu: o nome vem da queda do Rio Branco #mtnomapa #matogrosso #saltodoceu",
    "link": "https://www.instagram.com/reel/DhoKOmABOnm/",
    "tipo": "REELS",
-   "curtidas": 3,
+   "curtidas": 4,
    "comentarios": 0
   },
   {
@@ -121,7 +130,7 @@
    "legenda": "Nova Canaã do Norte: a maior Festa do Costelão de MT #matogrossonomapa #matogrosso #novacanaadonorte",
    "link": "https://www.instagram.com/reel/DhcKKZQNDcn/",
    "tipo": "REELS",
-   "curtidas": 5,
+   "curtidas": 6,
    "comentarios": 1,
    "comentarios_top": [
     "Aeeeee mano eu tava acompanhando o seu perfil! Eu moro em Canaã e eu gosto muito daqui e eu prefiro morar em Nova Canaã 😌☝️"
@@ -473,22 +482,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 1
-  },
-  {
-   "id": "18666898099034816",
-   "quando": "2026-12-23T13:30:30+0000",
-   "legenda": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #matogrossonomapa #matogrosso #portodosgauchos",
-   "link": "https://www.instagram.com/reel/DhSvMJShOaC/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Conquista D'Oeste: onde pilotos voam na Rampa Paraíso #Shorts",
+   "quando": "2027-01-01T19:14:47Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/LiRUBpouopk"
+  },
+  {
    "titulo": "Jundiá AL: a cidade que leva nome de peixe e tem o Forró da Gente #Shorts",
    "quando": "2027-01-01T15:31:37Z",
-   "views": 4,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/-aEU_rLwE1c"
@@ -496,15 +504,15 @@
   {
    "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #Shorts",
    "quando": "2027-01-01T10:48:58Z",
-   "views": 160,
-   "curtidas": 9,
+   "views": 216,
+   "curtidas": 11,
    "comentarios": 0,
    "link": "https://youtu.be/ndkQGknx2Xs"
   },
   {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #Shorts",
    "quando": "2027-01-01T02:48:45Z",
-   "views": 31,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/jK-wgIxSnp0"
@@ -512,15 +520,15 @@
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #Shorts",
    "quando": "2027-01-01T00:50:35Z",
-   "views": 121,
-   "curtidas": 2,
+   "views": 138,
+   "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/mNZqs1GRuZc"
   },
   {
    "titulo": "São José do Brejo do Cruz: a 2ª menor cidade da Paraíba #Shorts",
    "quando": "2026-12-31T23:04:35Z",
-   "views": 102,
+   "views": 116,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NTWus9fSgSs"
@@ -528,7 +536,7 @@
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #Shorts",
    "quando": "2026-12-31T21:08:21Z",
-   "views": 1013,
+   "views": 1017,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/ItjHS6sZkak"
@@ -536,7 +544,7 @@
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #Shorts",
    "quando": "2026-12-31T18:41:30Z",
-   "views": 160,
+   "views": 170,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/QCTmwFamZ_I"
@@ -544,7 +552,7 @@
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #Shorts",
    "quando": "2026-12-31T14:52:59Z",
-   "views": 244,
+   "views": 259,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/F86jRZhDHqY"
@@ -552,15 +560,15 @@
   {
    "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #Shorts",
    "quando": "2026-12-31T12:55:39Z",
-   "views": 233,
-   "curtidas": 5,
+   "views": 251,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/YC4VxvlumoA"
   },
   {
    "titulo": "Gaúcha do Norte: mais de R$ 1,4 bi em soja por ano! #Shorts",
    "quando": "2026-12-27T07:04:24Z",
-   "views": 323,
+   "views": 324,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/6ZFeqcBKIDM"
@@ -592,7 +600,7 @@
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #Shorts",
    "quando": "2026-12-26T21:26:32Z",
-   "views": 264,
+   "views": 265,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/36evu6TY7LQ"
@@ -624,7 +632,7 @@
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #Shorts",
    "quando": "2026-12-26T10:58:26Z",
-   "views": 500,
+   "views": 501,
    "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/AzFD0-jQ4Xw"
@@ -688,7 +696,7 @@
   {
    "titulo": "Jangada: a cidade do pastel gigante #Shorts",
    "quando": "2026-12-25T19:14:12Z",
-   "views": 389,
+   "views": 391,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/y3Kip4STnwM"
@@ -696,7 +704,7 @@
   {
    "titulo": "Água Boa: Lagoa dos Buritis, o Cachote da cidade #Shorts",
    "quando": "2026-12-25T18:28:51Z",
-   "views": 180,
+   "views": 186,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/ksBnh1i1w6g"
@@ -704,7 +712,7 @@
   {
    "titulo": "Figueirópolis D'Oeste MT: Festa do Peão e a BR-364 #Shorts",
    "quando": "2026-12-25T16:27:35Z",
-   "views": 231,
+   "views": 233,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/zxSRxZfrkvo"
@@ -768,7 +776,7 @@
   {
    "titulo": "Novo São Joaquim: terra do algodão e da soja #Shorts",
    "quando": "2026-12-24T16:19:21Z",
-   "views": 115,
+   "views": 116,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/sWwBWYPR3-U"
@@ -784,7 +792,7 @@
   {
    "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #Shorts",
    "quando": "2026-12-23T17:57:17Z",
-   "views": 194,
+   "views": 196,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/0AeBp7RAXSM"
@@ -796,70 +804,69 @@
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/5G5iqBWz2Z8"
-  },
-  {
-   "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #Shorts",
-   "quando": "2026-12-23T13:28:02Z",
-   "views": 152,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/A9ewYQ3gwxs"
   }
  ],
  "facebook": [
   {
+   "titulo": "Conquista D'Oeste: onde pilotos voam na Rampa Paraíso #matogrossonomapa #mt #conquistadoeste",
+   "quando": "2027-01-01T19:12:17+0000",
+   "views": 28,
+   "segundos": 111,
+   "link": "https://www.facebook.com/reel/1862046788209607/"
+  },
+  {
    "titulo": "Jundiá AL: a cidade que leva nome de peixe e tem o Forró da Gente #matogrossonomapa #alagoas #jundia",
    "quando": "2027-01-01T15:34:09+0000",
-   "views": 92,
+   "views": 215,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1194021906934796/"
   },
   {
    "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
    "quando": "2027-01-01T10:46:30+0000",
-   "views": 269,
+   "views": 286,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1054276280398435/"
   },
   {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #matogrossonomapa #rn #vicosa",
    "quando": "2027-01-01T02:51:00+0000",
-   "views": 14,
+   "views": 16,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1802709794525692/"
   },
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #matogrossonomapa #matogrosso #torixoreu",
    "quando": "2027-01-01T00:53:13+0000",
-   "views": 342,
+   "views": 368,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2269052094020885/"
   },
   {
    "titulo": "São José do Brejo do Cruz: a 2ª menor cidade da Paraíba #matogrossonomapa #paraiba #saojosedobrejodocruz",
    "quando": "2026-12-31T23:07:09+0000",
-   "views": 15,
+   "views": 16,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1229659142730428/"
   },
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #mtnomapa #matogrosso #saltodoceu",
    "quando": "2026-12-31T21:10:55+0000",
-   "views": 243,
+   "views": 253,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1971123807599347/"
   },
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #matogrossonomapa #mt #araguaiana",
    "quando": "2026-12-31T18:44:25+0000",
-   "views": 286,
+   "views": 300,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1549025493820686/"
   },
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #matogrossonomapa #matogrosso #tesouro",
    "quando": "2026-12-31T14:55:51+0000",
-   "views": 306,
+   "views": 310,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/2484827522259130/"
   },
@@ -1048,7 +1055,7 @@
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #matogrossonomapa #mato_grosso #itanhanga",
    "quando": "2026-12-24T19:45:32+0000",
-   "views": 1243,
+   "views": 1245,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1163781819871354/"
   },
@@ -1079,13 +1086,6 @@
    "views": 307,
    "segundos": 118,
    "link": "https://www.facebook.com/reel/1741811720687905/"
-  },
-  {
-   "titulo": "Porto dos Gaúchos: a cidade de 5 mil que fatura bilhões no campo #matogrossonomapa #matogrosso #portodosgauchos",
-   "quando": "2026-12-23T13:30:37+0000",
-   "views": 392,
-   "segundos": 108,
-   "link": "https://www.facebook.com/reel/1152745897592024/"
   }
  ],
  "pagina": {
@@ -1096,6 +1096,6 @@
  "instagram_conta": {
   "username": "matogrossonomapa",
   "followers_count": 3756,
-  "media_count": 191
+  "media_count": 192
  }
 }
