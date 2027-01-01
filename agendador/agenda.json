@@ -859,5 +859,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-3204252.mp4",
   "gh_asset": 984192256,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 2310902 Piquet Carneiro: Peão de Boiadeiros e tom",
+  "arquivo": "videos/mapa-norte-2310902.mp4",
+  "legenda": "Piquet Carneiro: Peão de Boiadeiros e tomate #nortenomapa #ceara #piquetcarneiro",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T07:18:00-03:00",
+  "drive_id": "1z-wETk7iF8Hn2V8NIWP9y5nPfcifE9-M",
+  "tamanho": 171162926,
+  "ia": true,
+  "sha256": "adee038eeb1b9ec04974be9d55574dc3510af7e697e92eed971817a0a8e6f1e4"
  }
 ]
