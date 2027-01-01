@@ -739,5 +739,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1600204.mp4",
   "gh_asset": 983894114,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4207858-v2 Irati SC: o nome vem do tupi e quer dizer",
+  "arquivo": "videos/mapa-sc-4207858-v2.mp4",
+  "legenda": "Irati SC: o nome vem do tupi e quer dizer mel em quantidade #catarinensenomapa #santacatarina #irati",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T21:00:00-03:00",
+  "drive_id": "1swhW0b6JXTWpFtKWdivVctPR-1gA0G6K",
+  "tamanho": 156433571,
+  "ia": true,
+  "sha256": "1608128926f60dec0e52f7e98911b83cf869385b65e6dd4148e4efaff7ce551c"
  }
 ]
