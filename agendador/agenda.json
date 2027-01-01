@@ -519,5 +519,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3516200-v2.mp4",
   "gh_asset": 982572288,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3103900 Araújos MG: o rodeio de junho no Parque de E",
+  "arquivo": "videos/mapa-mg-3103900.mp4",
+  "legenda": "Araújos MG: o rodeio de junho no Parque de Exposições #mineironomapa #minasgerais #araujos",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T12:09:00-03:00",
+  "drive_id": "1TgYMfA8rgxWbAfVS55XT1x_foUQE8WnO",
+  "tamanho": 151774095,
+  "ia": true,
+  "sha256": "8a87b7368bfa78a0211b1a6ecf2335c220675aff3d080a163546722696aeeaef"
  }
 ]
