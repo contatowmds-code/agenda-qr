@@ -959,5 +959,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4101051-v2.mp4",
   "gh_asset": 985639612,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 3301157 Cardoso Moreira: a cidade que nasceu ao redo",
+  "arquivo": "videos/mapa-br-3301157.mp4",
+  "legenda": "Cardoso Moreira: a cidade que nasceu ao redor da estação de 1878 #brasilnomapa #riodejaneiro #cardosomoreira",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T18:51:00-03:00",
+  "drive_id": "1NKA57ysVlJ3tbYPVI-jKPGQVMtCTknRG",
+  "tamanho": 168588985,
+  "ia": true,
+  "sha256": "700db717476ca0388c586a18e89d72f528a1211b7c44e2816f2a53ff39d047d6"
  }
 ]
