@@ -338,5 +338,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1400506.mp4",
   "gh_asset": 981807459,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5106174 Nova Nazaré: terra da soja e da pesca no Rio",
+  "arquivo": "videos/mapa-mt-5106174.mp4",
+  "legenda": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T07:12:00-03:00",
+  "drive_id": "1pi6ipF4ZVsspZ01yQbtt7qa2WNIWp9z8",
+  "tamanho": 149554466,
+  "ia": true,
+  "sha256": "97f79716fc744081662d27307c71190db897dc44f4929a680a4d0114c4077d22"
  }
 ]
