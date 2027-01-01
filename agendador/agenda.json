@@ -659,5 +659,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4315206.mp4",
   "gh_asset": 982919363,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 2202026 Buriti dos Montes: o Cânion do Poti que rasg",
+  "arquivo": "videos/mapa-mg-2202026.mp4",
+  "legenda": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #mineironomapa #piaui #buritidosmontes",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T15:39:00-03:00",
+  "drive_id": "1SHTJH6_qQiaKa7iMHM9HK6NAR3DJTMfi",
+  "tamanho": 167914895,
+  "ia": true,
+  "sha256": "2ae97c3ff251be19942077f2c93d2b9db217832419a159b32a5065e0f04b7976"
  }
 ]
