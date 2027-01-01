@@ -660,7 +660,10 @@
   "drive_id": "1tqRjpfj44lqfynQhG6uZ5rhWmByTVsXK",
   "tamanho": 169625869,
   "ia": true,
-  "sha256": "a3db9cc1bf9f1c50c73168340ead1381e72c9bc541b994af160cc4f1fa7c3e7d"
+  "sha256": "a3db9cc1bf9f1c50c73168340ead1381e72c9bc541b994af160cc4f1fa7c3e7d",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-1502103.mp4",
+  "gh_asset": 983232845,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 2403509 Espírito Santo RN: 9 em 10 reais da lavoura ",
