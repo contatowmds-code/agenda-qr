@@ -88,6 +88,6 @@
 {"sigla":"MT","cod":"2800308","quando":"2027-01-01T17:17","v":{"orla":["planta"],"real":["planta","planta","planta","planta"],"centro":["planta"],"rua":["planta"],"largo":["planta"],"vale":["planta"],"praca":["planta"]}}
 {"sigla":"SC","cod":"2512606","quando":"2027-01-01T17:38","v":{"real":["planta","planta","planta","planta"],"lavoura":["planta"],"sitio":["planta"],"largo":["planta"],"estrada":["planta"],"praca":["planta"]}}
 {"sigla":"RS","cod":"2918605","quando":"2027-01-01T17:44","v":{"serra":["planta"],"real":["planta","planta","planta","planta"],"sitio":["planta"],"lavoura":["planta"],"estrada":["planta"],"largo":["planta"],"praca":["planta"]}}
-{"sigla":"PR","cod":"1101484","quando":"2027-01-01T18:04","v":{"praca":["planta"],"lavoura":["planta"],"sitio":["planta"],"largo":["planta"],"real":["planta","planta","planta"],"orla":["base"]}}
 {"sigla":"SP","cod":"3554102-v2","quando":"2027-01-01T18:06","v":{"sitio":["planta"],"real":["planta","planta","planta","planta"],"largo":["planta"],"rua":["planta"],"praca":["planta"],"centro":["planta"]}}
 {"sigla":"SP","cod":"3205002","quando":"2027-01-01T18:07","v":{"mirante":["planta"],"real":["planta","planta","planta","planta"],"lavoura":["planta"],"largo":["planta"],"orla":["planta"]}}
+{"sigla":"PR","cod":"1101484","quando":"2027-01-01T18:07","v":{"praca":["planta"],"lavoura":["planta"],"sitio":["planta"],"largo":["planta"],"real":["planta","planta","planta"],"rua":["planta"]}}
