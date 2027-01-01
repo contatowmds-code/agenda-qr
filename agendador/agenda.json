@@ -559,5 +559,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-5219803.mp4",
   "gh_asset": 982643767,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1200344 Manoel Urbano: o Festival de Praia que na",
+  "arquivo": "videos/mapa-norte-1200344.mp4",
+  "legenda": "Manoel Urbano: o Festival de Praia que nasce no Rio Purus #nortenomapa #acre #manoelurbano",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T15:48:00-03:00",
+  "drive_id": "1zVSo_RAqGgbFOUI6T0BrevrDnxHgWLEW",
+  "tamanho": 158333250,
+  "ia": true,
+  "sha256": "f6295515a064d093195d77881b1c44fdd0eb1c8c52831d92fc1b28931a3ff104"
  }
 ]
