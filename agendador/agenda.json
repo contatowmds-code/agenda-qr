@@ -579,5 +579,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1200344.mp4",
   "gh_asset": 982715018,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 5103361 Conquista D'Oeste: onde pilotos voam na Ramp",
+  "arquivo": "videos/mapa-mt-5103361.mp4",
+  "legenda": "Conquista D'Oeste: onde pilotos voam na Rampa Paraíso #matogrossonomapa #mt #conquistadoeste",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T15:42:00-03:00",
+  "drive_id": "1wcZcpuWf5rrApFeqt0Lw-hHf7ZJVBaXk",
+  "tamanho": 165849082,
+  "ia": true,
+  "sha256": "008c9f4d9c160e7374f5bd092601a69c76041288bc6aeac349b6b289a2330e2f"
  }
 ]
