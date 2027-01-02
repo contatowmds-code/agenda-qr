@@ -1746,5 +1746,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-1302405.mp4",
   "gh_asset": 990502988,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 3109451 Cabeceira Grande: 105 MW no Rio Preto",
+  "arquivo": "videos/mapa-mg-3109451.mp4",
+  "legenda": "Cabeceira Grande: 105 MW no Rio Preto #mineironomapa #minasgerais #cabeceiragrande",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T17:09:00-03:00",
+  "drive_id": "1aV3RKy1oXIG8kac7kOehGWs3VrBgQBNe",
+  "tamanho": 159090464,
+  "ia": true,
+  "sha256": "a6ebc5599dc4261da352258675e9d84ec1a35038ed01127eca6bd0a68c099220"
  }
 ]
