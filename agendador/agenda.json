@@ -1559,5 +1559,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2806909.mp4",
   "gh_asset": 988542380,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4308003 Faxinal do Soturno: Cerro Comprido a 528 met",
+  "arquivo": "videos/mapa-rs-4308003.mp4",
+  "legenda": "Faxinal do Soturno: Cerro Comprido a 528 metros! #gauchonomapa #rs #faxinaldosoturno",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T18:33:00-03:00",
+  "drive_id": "1vCQlcmI02A36tiz0PhA70286yGWa_6xo",
+  "tamanho": 156423188,
+  "ia": true,
+  "sha256": "72cf64b0f501f2d14616161a4ef2daffd9f88a17bcc9aedf14e8baa987fc97dc"
  }
 ]
