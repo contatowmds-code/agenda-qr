@@ -219,3 +219,4 @@
 {"quando": "01/01 21:17", "sigla": "MG", "cidade": "Jaqueira", "licao": "quemsabe exige cena própria que a fala cite; gosto de 12 s exige 2ª cena com na", "motor": "agentes feitos pelo próprio Claude, sem subagentes, por prazo"}
 {"quando": "01/01 21:30", "sigla": "BR", "cidade": "São Miguel da Baixa Grande", "licao": "Cidade sem marco: cartao livre com partes de feira evita portal/serra repetidos; evitar 'coração' (filtro de oração).", "motor": ""}
 {"quando": "01/01 21:41", "sigla": "PR", "cidade": "Jundiaí do Sul", "licao": "Cena turismo à noite sai quase preta em cartao morro: use tarde.", "motor": ""}
+{"quando": "01/01 22:32", "sigla": "PR", "cidade": "Olho d'Água Grande", "licao": "Cidade pequena sem marco: portal com partes e fala citando fonte passa; quemsabe ganha orla automática que foge da fala.", "motor": "quemsabe_2 entra como orla (lago) mesmo sem a fala citar água"}
