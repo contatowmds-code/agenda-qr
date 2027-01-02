@@ -1279,5 +1279,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-2919009.mp4",
   "gh_asset": 987885999,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 3204658 São Domingos do Norte: 10 mil na Festa do Co",
+  "arquivo": "videos/mapa-rs-3204658.mp4",
+  "legenda": "São Domingos do Norte: 10 mil na Festa do Conilon #gauchonomapa #es #saodomingosdonorte",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T12:03:00-03:00",
+  "drive_id": "1K2XbrPVqCtLxXMbDyiWiCFA2kkzJG5RB",
+  "tamanho": 166656912,
+  "ia": true,
+  "sha256": "6a23d9a9edb2ea90f65ecf8dc970eb80834cd304a29a6c2fac4dd2ce8583a1e5"
  }
 ]
