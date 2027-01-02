@@ -1359,5 +1359,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-2500502.mp4",
   "gh_asset": 987979390,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 1100031 Cabixi: soja de 274 milhões e o Rio Guaporé",
+  "arquivo": "videos/mapa-br-1100031.mp4",
+  "legenda": "Cabixi: soja de 274 milhões e o Rio Guaporé #brasilnomapa #rondonia #cabixi",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T15:51:00-03:00",
+  "drive_id": "1msNQlkMCZpXHXotyKSycTNB8jvIJCg04",
+  "tamanho": 152884097,
+  "ia": true,
+  "sha256": "b82f127ffd46c47321d9fa8426ccf720a94ec9764dff4204f31a550a3bc79079"
  }
 ]
