@@ -1699,5 +1699,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4311122.mp4",
   "gh_asset": 989996306,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 2912608 Ibiquera: a Festa dos Vaqueiros que reúne 10",
+  "arquivo": "videos/mapa-sp-2912608.mp4",
+  "legenda": "Ibiquera: a Festa dos Vaqueiros que reúne 10 mil pessoas! #paulistanomapa #bahia #ibiquera",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T14:00:00-03:00",
+  "drive_id": "1fTC0xokDEgndvLqbSR65ho_xW23EMTjV",
+  "tamanho": 146487749,
+  "ia": true,
+  "sha256": "0039ff7e6ea404c6e2bf13ff7f29af5c9d533aa0956b9c4878a8d73c45e98638"
  }
 ]
