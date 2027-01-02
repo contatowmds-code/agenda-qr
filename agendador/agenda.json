@@ -1739,5 +1739,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4213609-v2.mp4",
   "gh_asset": 990069313,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 3535408 Panorama: a prainha de graça e o pôr do s",
+  "arquivo": "videos/mapa-norte-3535408.mp4",
+  "legenda": "Panorama: a prainha de graça e o pôr do sol mais bonito de SP #nortenomapa #saopaulo #panorama",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T14:03:00-03:00",
+  "drive_id": "1nn_zhb5A3kYeK5HRQcQYYGpJ830u5g2I",
+  "tamanho": 166132298,
+  "ia": true,
+  "sha256": "c182cac7e18232370fd820188ab0bd0f7377c06d39ee0dfe5287a5deda571ffd"
  }
 ]
