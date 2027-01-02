@@ -1031,5 +1031,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-2404804.mp4",
   "gh_asset": 987005498,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 1505551 Pau D'Arco: a serraria de 1972 que virou cid",
+  "arquivo": "videos/mapa-rs-1505551.mp4",
+  "legenda": "Pau D'Arco: a serraria de 1972 que virou cidade #gauchonomapa #para #paudarco",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T21:03:00-03:00",
+  "drive_id": "1_5ugtlM8HXWWF0aE5RKVdQ_afC3I6nQH",
+  "tamanho": 154048087,
+  "ia": true,
+  "sha256": "27b8eb21d55b330b530ee5f7f2ecc0ea0c4a5be62d2f8bc65753c87381166b7f"
  }
 ]
