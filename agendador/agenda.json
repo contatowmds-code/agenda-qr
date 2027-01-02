@@ -1132,5 +1132,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-2103554.mp4",
   "gh_asset": 987162042,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 2307304 Juazeiro do Norte: polo de joias folheadas e",
+  "arquivo": "videos/mapa-mt-2307304.mp4",
+  "legenda": "Juazeiro do Norte: polo de joias folheadas e teleférico #matogrossonomapa #ceara #juazeirodonorte",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T07:12:00-03:00",
+  "drive_id": "1p8eOTo97Q16GdDIKdxxHuSZMxKMOY_Uf",
+  "tamanho": 160620978,
+  "ia": true,
+  "sha256": "36ab6e5b77dad063d251be22c12bd2bc713f9fb4262a18d813ccf9161893b918"
  }
 ]
