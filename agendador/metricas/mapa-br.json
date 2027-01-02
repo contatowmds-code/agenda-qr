@@ -1,6 +1,25 @@
 {
- "conferido": "2027-01-01T22:01:05+00:00",
+ "conferido": "2027-01-02T01:02:11+00:00",
  "reels": [
+  {
+   "id": "18110528939014011",
+   "quando": "2027-01-02T00:38:19+0000",
+   "legenda": "São Francisco do Maranhão: praia de rio e 98% de soja #brasilnomapa #maranhao #saofranciscodomaranhao",
+   "link": "https://www.instagram.com/reel/DhrGzkVNkrG/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18671475379015612",
+   "quando": "2027-01-01T22:09:44+0000",
+   "legenda": "Espírito Santo RN: 9 em 10 reais da lavoura vêm da cana #brasilnomapa #brasil #riograndedonorte",
+   "link": "https://www.instagram.com/reel/Dhq1xBUs2x9/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 0
+  },
   {
    "id": "17916432345305800",
    "quando": "2027-01-01T19:01:57+0000",
@@ -8,8 +27,7 @@
    "link": "https://www.instagram.com/reel/DhqgTlgCYvb/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18362707042175682",
@@ -26,7 +44,7 @@
    "legenda": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
    "link": "https://www.instagram.com/reel/DhpnHdWA9fA/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 5,
    "comentarios": 0
   },
   {
@@ -371,27 +389,25 @@
    "tipo": "REELS",
    "curtidas": 5,
    "comentarios": 0
-  },
-  {
-   "id": "17992594925883260",
-   "quando": "2026-12-23T17:42:43+0000",
-   "legenda": "Miguel Leão: a menor cidade do Piauí e do Nordeste #brasilnomapa #piaui #miguelleao",
-   "link": "https://www.instagram.com/reel/DhTMEVzudEH/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
-  },
-  {
-   "id": "18092018303453167",
-   "quando": "2026-12-23T15:59:45+0000",
-   "legenda": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #brasilnomapa #pernambuco #casinhas",
-   "link": "https://www.instagram.com/reel/DhTASUKxK6z/",
-   "tipo": "REELS",
-   "curtidas": 1,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "São Francisco do Maranhão: praia de rio e 98% de soja #Shorts",
+   "quando": "2027-01-02T00:36:17Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/UleNcUhTdx0"
+  },
+  {
+   "titulo": "Espírito Santo RN: 9 em 10 reais da lavoura vêm da cana #Shorts",
+   "quando": "2027-01-01T22:07:13Z",
+   "views": 1,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/pojviIpUECs"
+  },
   {
    "titulo": "São Domingos GO: cavernas com boca de 96 metros #Shorts",
    "quando": "2027-01-01T18:59:21Z",
@@ -403,7 +419,7 @@
   {
    "titulo": "São Vicente do Seridó: a terra da buchada de bode e do queijo coalho #Shorts",
    "quando": "2027-01-01T15:25:53Z",
-   "views": 1,
+   "views": 2,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/YsgAwGOL2Gs"
@@ -427,7 +443,7 @@
   {
    "titulo": "Maurilândia: Rally de Boia na Prainha do Rio Verdão! #Shorts",
    "quando": "2027-01-01T00:19:53Z",
-   "views": 4,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/anI8vgg-DUw"
@@ -635,7 +651,7 @@
   {
    "titulo": "Rio Branco: a capital que fica no fim do mapa #Shorts",
    "quando": "2026-12-25T09:19:46Z",
-   "views": 32,
+   "views": 33,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/VuWSdVOSvnU"
@@ -675,7 +691,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 21,
+   "views": 22,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -695,43 +711,41 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jLv4TLPGF6A"
-  },
-  {
-   "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #Shorts",
-   "quando": "2026-12-23T17:40:23Z",
-   "views": 15,
-   "curtidas": 1,
-   "comentarios": 0,
-   "link": "https://youtu.be/zK4MdZsNy7g"
-  },
-  {
-   "titulo": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #Shorts",
-   "quando": "2026-12-23T16:40:14Z",
-   "views": 6,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/h5XycDXsusE"
   }
  ],
  "facebook": [
   {
+   "titulo": "São Francisco do Maranhão: praia de rio e 98% de soja #brasilnomapa #maranhao #saofranciscodomaranhao",
+   "quando": "2027-01-02T00:47:14+0000",
+   "views": 0,
+   "segundos": 109,
+   "link": "https://www.facebook.com/reel/1243011814882690/"
+  },
+  {
+   "titulo": "Espírito Santo RN: 9 em 10 reais da lavoura vêm da cana #brasilnomapa #brasil #riograndedonorte",
+   "quando": "2027-01-01T22:18:31+0000",
+   "views": 177,
+   "segundos": 119,
+   "link": "https://www.facebook.com/reel/2414941219276582/"
+  },
+  {
    "titulo": "São Domingos GO: cavernas com boca de 96 metros #brasilnomapa #goias #saodomingos",
    "quando": "2027-01-01T19:17:37+0000",
-   "views": 211,
+   "views": 212,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1693554959172305/"
   },
   {
    "titulo": "São Vicente do Seridó: a terra da buchada de bode e do queijo coalho #brasilnomapa #paraiba #saovicentedoserido",
    "quando": "2027-01-01T15:52:49+0000",
-   "views": 115,
+   "views": 127,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/3092563967772658/"
   },
   {
    "titulo": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
    "quando": "2027-01-01T10:52:11+0000",
-   "views": 198,
+   "views": 199,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1037657736083088/"
   },
@@ -752,7 +766,7 @@
   {
    "titulo": "Ibiraçu: a parada que não fecha desde 1986 #brasil #capixaba #ibiracu",
    "quando": "2026-12-31T23:12:45+0000",
-   "views": 162,
+   "views": 163,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2637413220003510/"
   },
@@ -773,7 +787,7 @@
   {
    "titulo": "Uarini: a Terra da Farinha, 77% da lavoura é mandioca #brasilnomapa #amazonas #uarini",
    "quando": "2026-12-31T15:50:03+0000",
-   "views": 29,
+   "views": 30,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1547190330615672/"
   },
@@ -976,23 +990,9 @@
   {
    "titulo": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
    "quando": "2026-12-23T20:24:36+0000",
-   "views": 201,
+   "views": 202,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1200697389514974/"
-  },
-  {
-   "titulo": "Miguel Leão: a menor cidade do Piauí e do Nordeste #brasilnomapa #piaui #miguelleao",
-   "quando": "2026-12-23T18:04:23+0000",
-   "views": 1,
-   "segundos": 110,
-   "link": "https://www.facebook.com/reel/3026384584389231/"
-  },
-  {
-   "titulo": "Casinhas, PE: a terra do queijo de manteiga e do Festival do Leite Quente #brasilnomapa #pernambuco #casinhas",
-   "quando": "2026-12-23T16:01:37+0000",
-   "views": 0,
-   "segundos": 106,
-   "link": "https://www.facebook.com/reel/1468453911677631/"
   }
  ],
  "pagina": {
@@ -1003,6 +1003,6 @@
  "instagram_conta": {
   "username": "brasilnomapaofc",
   "followers_count": 110,
-  "media_count": 176
+  "media_count": 178
  }
 }

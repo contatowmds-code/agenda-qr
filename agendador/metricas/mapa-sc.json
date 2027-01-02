@@ -1,15 +1,24 @@
 {
- "conferido": "2027-01-01T22:01:05+00:00",
+ "conferido": "2027-01-02T01:02:11+00:00",
  "reels": [
+  {
+   "id": "18018853682760629",
+   "quando": "2027-01-02T00:05:01+0000",
+   "legenda": "Irati SC: o nome vem do tupi e quer dizer mel em quantidade #catarinensenomapa #santacatarina #irati",
+   "link": "https://www.instagram.com/reel/DhrC2N5qYbm/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18121061096134248",
    "quando": "2027-01-01T21:36:00+0000",
    "legenda": "Catolândia, BA: a menor cidade da Bahia, com só 3 mil moradores #catarinensenomapa #bahia #catolandia",
    "link": "https://www.instagram.com/reel/Dhqx0_sB8tq/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "17964012636289142",
@@ -276,7 +285,7 @@
    "legenda": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #catarinensenomapa #santacatarina #celsoramos",
    "link": "https://www.instagram.com/reel/DhZNWhChUpw/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -414,27 +423,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18014250305782864",
-   "quando": "2026-12-24T20:04:51+0000",
-   "legenda": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
-   "link": "https://www.instagram.com/reel/DhWBHexincF/",
-   "tipo": "REELS",
-   "curtidas": 52,
-   "comentarios": 1,
-   "comentarios_top": [
-    "𝑨𝒎𝒐 𝒐𝒃𝒓𝒊𝒈𝒂𝒅𝒐 𝒆𝒖 𝒎𝒐𝒓𝒐 𝒆𝒎 𝑻𝒊𝒋𝒖𝒄𝒂𝒔"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Irati SC: o nome vem do tupi e quer dizer mel em quantidade #Shorts",
+   "quando": "2027-01-02T00:01:23Z",
+   "views": 9,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/iy4zaH8gTYo"
+  },
+  {
    "titulo": "Catolândia, BA: a menor cidade da Bahia, com só 3 mil moradores #Shorts",
    "quando": "2027-01-01T21:31:58Z",
-   "views": 0,
+   "views": 5,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/yOKgs6y8Uwc"
@@ -442,15 +445,15 @@
   {
    "titulo": "Coronel Martins: 77% da lavoura é soja! #Shorts",
    "quando": "2027-01-01T18:31:40Z",
-   "views": 16,
-   "curtidas": 0,
+   "views": 20,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/ea9NCWONWxo"
   },
   {
    "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #Shorts",
    "quando": "2027-01-01T15:01:33Z",
-   "views": 47,
+   "views": 58,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/nTwXdNHLrUM"
@@ -458,7 +461,7 @@
   {
    "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #Shorts",
    "quando": "2027-01-01T10:00:37Z",
-   "views": 105,
+   "views": 113,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/mfpZ9bLISn0"
@@ -466,7 +469,7 @@
   {
    "titulo": "Novo Alegre: vaquejada com R$ 70 mil em prêmios! #Shorts",
    "quando": "2027-01-01T03:42:08Z",
-   "views": 85,
+   "views": 90,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/7RQgl8tq6pg"
@@ -474,7 +477,7 @@
   {
    "titulo": "Figueirão: a cidade que nasceu de uma figueira #Shorts",
    "quando": "2027-01-01T01:21:30Z",
-   "views": 37,
+   "views": 42,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/4OqauEHVOJw"
@@ -482,15 +485,15 @@
   {
    "titulo": "Feliz Deserto: terra da cana e do coco, com a Praia do Toco #Shorts",
    "quando": "2026-12-31T23:20:45Z",
-   "views": 132,
-   "curtidas": 3,
+   "views": 188,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/GpuYxtV67mw"
   },
   {
    "titulo": "Cunhataí SC: o rio onde tudo começou em 1943 #Shorts",
    "quando": "2026-12-31T21:37:46Z",
-   "views": 4,
+   "views": 6,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/6DwZ5TC7q-w"
@@ -498,7 +501,7 @@
   {
    "titulo": "Paial: a praia do povo é o Rio Uruguai #Shorts",
    "quando": "2026-12-31T19:20:41Z",
-   "views": 133,
+   "views": 137,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/5U0MdPDHUtY"
@@ -506,7 +509,7 @@
   {
    "titulo": "Alto Bela Vista: a Capital Catarinense do Coalho #Shorts",
    "quando": "2026-12-31T18:33:51Z",
-   "views": 149,
+   "views": 152,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/1l3U3oR4Ba8"
@@ -514,7 +517,7 @@
   {
    "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #Shorts",
    "quando": "2026-12-31T15:32:31Z",
-   "views": 74,
+   "views": 78,
    "curtidas": 2,
    "comentarios": 4,
    "link": "https://youtu.be/2act-RuSpfU"
@@ -522,7 +525,7 @@
   {
    "titulo": "Ponte Alta: Capital Estadual da Moranga #Shorts",
    "quando": "2026-12-31T14:15:58Z",
-   "views": 108,
+   "views": 111,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/ArHU_vS_EPs"
@@ -530,7 +533,7 @@
   {
    "titulo": "São Miguel da Boa Vista: festa do colono #Shorts",
    "quando": "2026-12-27T07:19:03Z",
-   "views": 169,
+   "views": 170,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/sB7lkdcuBOk"
@@ -538,7 +541,7 @@
   {
    "titulo": "São João do Itaperiú: a maior fogueira do Sul, 35 metros! #Shorts",
    "quando": "2026-12-27T05:27:46Z",
-   "views": 842,
+   "views": 843,
    "curtidas": 25,
    "comentarios": 2,
    "link": "https://youtu.be/OvJwhNpHJ1k"
@@ -546,7 +549,7 @@
   {
    "titulo": "Macieira: 3 pés de maçã deram nome à cidade! #Shorts",
    "quando": "2026-12-27T03:31:33Z",
-   "views": 67,
+   "views": 68,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/2JyZNnqdaU4"
@@ -554,7 +557,7 @@
   {
    "titulo": "Witmarsum: leite, Salto Russo e a Estrela Azul de SC #Shorts",
    "quando": "2026-12-27T02:25:07Z",
-   "views": 393,
+   "views": 394,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/4WeMGj0i9wo"
@@ -650,7 +653,7 @@
   {
    "titulo": "Araquari: Festa do Caranguejo e arroz #Shorts",
    "quando": "2026-12-25T23:50:37Z",
-   "views": 45,
+   "views": 46,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Yu4gK4J7ab8"
@@ -698,7 +701,7 @@
   {
    "titulo": "São Francisco do Sul: porto recorde e a 1ª cidade do estado #Shorts",
    "quando": "2026-12-25T14:08:49Z",
-   "views": 788,
+   "views": 791,
    "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/gJ0XjcvTIHc"
@@ -742,42 +745,41 @@
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/x-NRAl3zQu4"
-  },
-  {
-   "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #Shorts",
-   "quando": "2026-12-24T20:02:09Z",
-   "views": 301,
-   "curtidas": 14,
-   "comentarios": 4,
-   "link": "https://youtu.be/7y6G2xwaLWo"
   }
  ],
  "facebook": [
   {
+   "titulo": "Irati SC: o nome vem do tupi e quer dizer mel em quantidade #catarinensenomapa #santacatarina #irati",
+   "quando": "2027-01-02T00:04:52+0000",
+   "views": 0,
+   "segundos": 104,
+   "link": "https://www.facebook.com/reel/1227869416239839/"
+  },
+  {
    "titulo": "Catolândia, BA: a menor cidade da Bahia, com só 3 mil moradores #catarinensenomapa #bahia #catolandia",
    "quando": "2027-01-01T21:36:07+0000",
-   "views": 5,
+   "views": 200,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2153595258625748/"
   },
   {
    "titulo": "Coronel Martins: 77% da lavoura é soja! #catarinensenomapa #sc #coronelmartins",
    "quando": "2027-01-01T18:34:24+0000",
-   "views": 113,
+   "views": 130,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1504202331091834/"
   },
   {
    "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #catarinensenomapa #maranhao #novaiorque",
    "quando": "2027-01-01T15:04:46+0000",
-   "views": 233,
+   "views": 234,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1186865114318243/"
   },
   {
    "titulo": "Ibiam: terra elevada a 724 metros, com tratoraço e festa #catarinensenomapa #santacatarina #ibiam",
    "quando": "2027-01-01T10:03:04+0000",
-   "views": 170,
+   "views": 178,
    "segundos": 99,
    "link": "https://www.facebook.com/reel/1565078145676761/"
   },
@@ -798,7 +800,7 @@
   {
    "titulo": "Feliz Deserto: terra da cana e do coco, com a Praia do Toco #catarinensenomapa #alagoas #felizdeserto",
    "quando": "2026-12-31T23:25:23+0000",
-   "views": 220,
+   "views": 221,
    "segundos": 100,
    "link": "https://www.facebook.com/reel/1768604908032273/"
   },
@@ -826,7 +828,7 @@
   {
    "titulo": "Flor do Sertão: a Cidade do Ipê Amarelo, com 542 mil dúzias de ovos por ano! #catarinensenomapa #santacatarina #flordose",
    "quando": "2026-12-31T15:36:37+0000",
-   "views": 0,
+   "views": 1,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/2227458128197248/"
   },
@@ -938,7 +940,7 @@
   {
    "titulo": "Celso Ramos: a Terra da Cana-de-Açúcar de SC #catarinensenomapa #santacatarina #celsoramos",
    "quando": "2026-12-26T01:49:14+0000",
-   "views": 5,
+   "views": 7,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1184490490978814/"
   },
@@ -1025,13 +1027,6 @@
    "views": 1,
    "segundos": 117,
    "link": "https://www.facebook.com/reel/2294335324797916/"
-  },
-  {
-   "titulo": "Tijucas: o dinossauro de cimento feito em 3 dias #catarinensenomapa #santacatarina #tijucas",
-   "quando": "2026-12-24T20:04:58+0000",
-   "views": 4,
-   "segundos": 120,
-   "link": "https://www.facebook.com/reel/1653827499192602/"
   }
  ],
  "pagina": {
@@ -1041,7 +1036,7 @@
  },
  "instagram_conta": {
   "username": "catarinensenomapa",
-  "followers_count": 13608,
-  "media_count": 285
+  "followers_count": 13605,
+  "media_count": 286
  }
 }

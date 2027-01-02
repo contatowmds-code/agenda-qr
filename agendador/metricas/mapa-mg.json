@@ -1,15 +1,29 @@
 {
- "conferido": "2027-01-01T22:01:05+00:00",
+ "conferido": "2027-01-02T01:02:11+00:00",
  "reels": [
+  {
+   "id": "18037905641914527",
+   "quando": "2027-01-02T00:15:04+0000",
+   "legenda": "Ilha das Flores: a terra do arroz na foz do São Francisco #mineironomapa #sergipe #ilhadasflores",
+   "link": "https://www.instagram.com/reel/DhrEJMasPQO/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18189396901425702",
    "quando": "2027-01-01T21:52:18+0000",
    "legenda": "Pimenta: café arábica e a Serra da Canastra #mineironomapa #minasgerais #pimenta",
    "link": "https://www.instagram.com/reel/DhqzzpTTaQS/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 2,
+   "comentarios": 1,
+   "comentarios_top": [
+    "Sericita mg"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18109005410460854",
@@ -112,7 +126,7 @@
    "legenda": "Moema: a cidade que nasceu de um tombo de rapadura #mineironomapa #minasgerais #moema",
    "link": "https://www.instagram.com/reel/DhnYpClycRW/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 1,
    "comentarios_top": [
     "Coloca capim Branco MG por favor 😁"
@@ -438,27 +452,21 @@
    "tipo": "REELS",
    "curtidas": 2,
    "comentarios": 0
-  },
-  {
-   "id": "18114624881229456",
-   "quando": "2026-12-23T20:30:52+0000",
-   "legenda": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #mineironomapa #minasgerais #pintopolis",
-   "link": "https://www.instagram.com/reel/DhTfVmJosQj/",
-   "tipo": "REELS",
-   "curtidas": 7,
-   "comentarios": 1,
-   "comentarios_top": [
-    "Capim Branco MG"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Ilha das Flores: a terra do arroz na foz do São Francisco #Shorts",
+   "quando": "2027-01-02T00:13:02Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/znJ3I6wYn-0"
+  },
+  {
    "titulo": "Pimenta: café arábica e a Serra da Canastra #Shorts",
    "quando": "2027-01-01T21:50:03Z",
-   "views": 0,
+   "views": 28,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/0N5yDCvuTtM"
@@ -466,7 +474,7 @@
   {
    "titulo": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #Shorts",
    "quando": "2027-01-01T18:48:16Z",
-   "views": 53,
+   "views": 68,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fVxXkbxAIQM"
@@ -474,7 +482,7 @@
   {
    "titulo": "Araújos MG: o rodeio de junho no Parque de Exposições #Shorts",
    "quando": "2027-01-01T15:13:30Z",
-   "views": 159,
+   "views": 235,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/RxTXGYy5nQw"
@@ -482,7 +490,7 @@
   {
    "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #Shorts",
    "quando": "2027-01-01T10:14:39Z",
-   "views": 257,
+   "views": 261,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/crHscqR4ySA"
@@ -490,7 +498,7 @@
   {
    "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #Shorts",
    "quando": "2027-01-01T03:58:41Z",
-   "views": 24,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zcgdANxPCKo"
@@ -498,7 +506,7 @@
   {
    "titulo": "Monsenhor Paulo: 157 milhões por ano em café arábica #Shorts",
    "quando": "2027-01-01T01:56:46Z",
-   "views": 107,
+   "views": 111,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/MJIUygmUpOw"
@@ -506,7 +514,7 @@
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #Shorts",
    "quando": "2026-12-31T23:50:20Z",
-   "views": 185,
+   "views": 186,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/bmjb7M8UwZs"
@@ -514,7 +522,7 @@
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #Shorts",
    "quando": "2026-12-31T21:56:11Z",
-   "views": 145,
+   "views": 149,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nUexNcXEU_k"
@@ -522,7 +530,7 @@
   {
    "titulo": "Catuji: Carnatuji e a Cachoeira da Fumaça #Shorts",
    "quando": "2026-12-31T19:54:14Z",
-   "views": 104,
+   "views": 110,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/cov10x2lE-A"
@@ -530,7 +538,7 @@
   {
    "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #Shorts",
    "quando": "2026-12-31T18:26:37Z",
-   "views": 68,
+   "views": 72,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3WH0nXzrvpI"
@@ -538,7 +546,7 @@
   {
    "titulo": "Carbonita: o nome veio do carvão de pedra! #Shorts",
    "quando": "2026-12-31T15:59:42Z",
-   "views": 49,
+   "views": 50,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/Q4e0AalE-es"
@@ -570,7 +578,7 @@
   {
    "titulo": "Uberlândia: a Capital do Atacado, com Parque do Sabiá #Shorts",
    "quando": "2026-12-27T02:11:32Z",
-   "views": 271,
+   "views": 273,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/Y3_BFO8oDLA"
@@ -618,7 +626,7 @@
   {
    "titulo": "Leandro Ferreira: 3 cachoeiras e só 3 mil moradores #Shorts",
    "quando": "2026-12-26T12:08:57Z",
-   "views": 155,
+   "views": 156,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/KiVyvBrjbx8"
@@ -682,7 +690,7 @@
   {
    "titulo": "Berilo: 51 tecelãs no tear e o ouro de 1727 #Shorts",
    "quando": "2026-12-25T21:10:14Z",
-   "views": 95,
+   "views": 96,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/BHt1o7H5z34"
@@ -706,7 +714,7 @@
   {
    "titulo": "Buenópolis nasceu de um trilho de trem #Shorts",
    "quando": "2026-12-25T11:30:25Z",
-   "views": 150,
+   "views": 152,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/zNE-jB9qp8c"
@@ -738,7 +746,7 @@
   {
    "titulo": "Resplendor nasceu de uma pedra que brilhava #Shorts",
    "quando": "2026-12-25T02:00:35Z",
-   "views": 94,
+   "views": 95,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/bTnKeGxEhR8"
@@ -762,21 +770,20 @@
   {
    "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
    "quando": "2026-12-24T17:05:00Z",
-   "views": 394,
+   "views": 399,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/UcR-h0ucwF8"
-  },
-  {
-   "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #Shorts",
-   "quando": "2026-12-23T20:28:37Z",
-   "views": 479,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/NdlnddkzdDE"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Ilha das Flores: a terra do arroz na foz do São Francisco #mineironomapa #sergipe #ilhadasflores",
+   "quando": "2027-01-02T00:15:10+0000",
+   "views": 0,
+   "segundos": 106,
+   "link": "https://www.facebook.com/reel/1623664589568049/"
+  },
   {
    "titulo": "Pimenta: café arábica e a Serra da Canastra #mineironomapa #minasgerais #pimenta",
    "quando": "2027-01-01T21:52:25+0000",
@@ -787,21 +794,21 @@
   {
    "titulo": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #mineironomapa #piaui #buritidosmontes",
    "quando": "2027-01-01T18:50:34+0000",
-   "views": 144,
+   "views": 200,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/3444808109241052/"
   },
   {
    "titulo": "Araújos MG: o rodeio de junho no Parque de Exposições #mineironomapa #minasgerais #araujos",
    "quando": "2027-01-01T15:16:30+0000",
-   "views": 120,
+   "views": 129,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/2955660501472120/"
   },
   {
    "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #mineironomapa #rondonia #theobroma",
    "quando": "2027-01-01T10:18:05+0000",
-   "views": 242,
+   "views": 244,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1631399405494819/"
   },
@@ -822,7 +829,7 @@
   {
    "titulo": "São João do Paraíso: 2ª maior banana do MA #mineironomapa #maranhao #saojoaodoparaiso",
    "quando": "2026-12-31T23:53:00+0000",
-   "views": 207,
+   "views": 208,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1909451507061700/"
   },
@@ -1049,23 +1056,16 @@
    "views": 56,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1857874835418472/"
-  },
-  {
-   "titulo": "Pintópolis, MG: a cidade da mandioca no Norte de Minas #mineironomapa #minasgerais #pintopolis",
-   "quando": "2026-12-23T20:30:58+0000",
-   "views": 0,
-   "segundos": 105,
-   "link": "https://www.facebook.com/reel/2396276361222061/"
   }
  ],
  "pagina": {
   "name": "Mineiro no Mapa",
-  "followers_count": 39,
-  "fan_count": 39
+  "followers_count": 40,
+  "fan_count": 40
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3590,
-  "media_count": 207
+  "followers_count": 3592,
+  "media_count": 208
  }
 }

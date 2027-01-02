@@ -1,6 +1,31 @@
 {
- "conferido": "2027-01-01T22:01:05+00:00",
+ "conferido": "2027-01-02T01:02:11+00:00",
  "reels": [
+  {
+   "id": "18671705389018452",
+   "quando": "2027-01-02T00:32:13+0000",
+   "legenda": "Ponto Belo: a terra do mamão no interior capixaba #matogrossonomapa #es #pontobelo",
+   "link": "https://www.instagram.com/reel/DhrGHSJisMk/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
+  {
+   "id": "18151859893588152",
+   "quando": "2027-01-01T22:13:33+0000",
+   "legenda": "Tupiratins: a Praia da Raposa, só de barco! #matogrossonomapa #tocantins #tupiratins",
+   "link": "https://www.instagram.com/reel/Dhq2PQyPjp2/",
+   "tipo": "REELS",
+   "curtidas": 3,
+   "comentarios": 2,
+   "comentarios_top": [
+    "Cotriguaçu",
+    "Juara"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "18143957389671834",
    "quando": "2027-01-01T19:12:11+0000",
@@ -9,7 +34,6 @@
    "tipo": "REELS",
    "curtidas": 3,
    "comentarios": 2,
-   "insights_erro": "(#10) Application does not have permission for this action",
    "comentarios_top": [
     "Minha cidadeeeeee",
     "Cadê ribeirão Cascalheira"
@@ -96,7 +120,7 @@
    "legenda": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #matogrossonomapa #matogrosso #tesouro",
    "link": "https://www.instagram.com/reel/DhnfQ_9tYr1/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -150,7 +174,7 @@
    "legenda": "Cláudia: a soja vale 59% da lavoura! #matogrossonomapa #matogrosso #claudia",
    "link": "https://www.instagram.com/reel/Dhb79Bth21c/",
    "tipo": "REELS",
-   "curtidas": 129,
+   "curtidas": 131,
    "comentarios": 13,
    "comentarios_top": [
     "Claudinha do amor",
@@ -374,12 +398,7 @@
    "link": "https://www.instagram.com/reel/DhXhX0nhXNl/",
    "tipo": "REELS",
    "curtidas": 4,
-   "comentarios": 1,
-   "comentarios_top": [
-    "🙌"
-   ],
-   "comentarios_lidos": 1,
-   "mapa_nos_comentarios": 0
+   "comentarios": 1
   },
   {
    "id": "18069118406559932",
@@ -465,39 +484,37 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18156177223562767",
-   "quando": "2026-12-23T17:59:48+0000",
-   "legenda": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #matogrossonomapa #matogrosso #portoalegredonorte",
-   "link": "https://www.instagram.com/reel/DhTOAbchJtg/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
-  },
-  {
-   "id": "18406562152162091",
-   "quando": "2026-12-23T15:52:52+0000",
-   "legenda": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #matogrossonomapa #matogrosso #barradobugres",
-   "link": "https://www.instagram.com/reel/DhS_e2sJe2s/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 1
   }
  ],
  "youtube": [
   {
+   "titulo": "Ponto Belo: a terra do mamão no interior capixaba #Shorts",
+   "quando": "2027-01-02T00:29:58Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/mzXyjY9xQUU"
+  },
+  {
+   "titulo": "Tupiratins: a Praia da Raposa, só de barco! #Shorts",
+   "quando": "2027-01-01T22:14:58Z",
+   "views": 8,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/RmCC5RhuQEA"
+  },
+  {
    "titulo": "Conquista D'Oeste: onde pilotos voam na Rampa Paraíso #Shorts",
    "quando": "2027-01-01T19:14:47Z",
-   "views": 33,
-   "curtidas": 3,
+   "views": 66,
+   "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/LiRUBpouopk"
   },
   {
    "titulo": "Jundiá AL: a cidade que leva nome de peixe e tem o Forró da Gente #Shorts",
    "quando": "2027-01-01T15:31:37Z",
-   "views": 53,
+   "views": 66,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/-aEU_rLwE1c"
@@ -505,7 +522,7 @@
   {
    "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #Shorts",
    "quando": "2027-01-01T10:48:58Z",
-   "views": 223,
+   "views": 234,
    "curtidas": 12,
    "comentarios": 0,
    "link": "https://youtu.be/ndkQGknx2Xs"
@@ -513,7 +530,7 @@
   {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #Shorts",
    "quando": "2027-01-01T02:48:45Z",
-   "views": 39,
+   "views": 44,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/jK-wgIxSnp0"
@@ -521,7 +538,7 @@
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #Shorts",
    "quando": "2027-01-01T00:50:35Z",
-   "views": 150,
+   "views": 160,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/mNZqs1GRuZc"
@@ -529,7 +546,7 @@
   {
    "titulo": "São José do Brejo do Cruz: a 2ª menor cidade da Paraíba #Shorts",
    "quando": "2026-12-31T23:04:35Z",
-   "views": 119,
+   "views": 127,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/NTWus9fSgSs"
@@ -537,7 +554,7 @@
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #Shorts",
    "quando": "2026-12-31T21:08:21Z",
-   "views": 1018,
+   "views": 1020,
    "curtidas": 7,
    "comentarios": 1,
    "link": "https://youtu.be/ItjHS6sZkak"
@@ -545,7 +562,7 @@
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #Shorts",
    "quando": "2026-12-31T18:41:30Z",
-   "views": 181,
+   "views": 185,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/QCTmwFamZ_I"
@@ -553,7 +570,7 @@
   {
    "titulo": "Tesouro MT: a cachoeira de 45 metros e os diamantes de 1909 #Shorts",
    "quando": "2026-12-31T14:52:59Z",
-   "views": 264,
+   "views": 267,
    "curtidas": 9,
    "comentarios": 1,
    "link": "https://youtu.be/F86jRZhDHqY"
@@ -561,7 +578,7 @@
   {
    "titulo": "Porto Estrela: FestPorto, pesca no Rio Paraguai #Shorts",
    "quando": "2026-12-31T12:55:39Z",
-   "views": 268,
+   "views": 280,
    "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/YC4VxvlumoA"
@@ -569,7 +586,7 @@
   {
    "titulo": "Gaúcha do Norte: mais de R$ 1,4 bi em soja por ano! #Shorts",
    "quando": "2026-12-27T07:04:24Z",
-   "views": 324,
+   "views": 325,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/6ZFeqcBKIDM"
@@ -577,7 +594,7 @@
   {
    "titulo": "Nova Canaã do Norte: a maior Festa do Costelão de MT #Shorts",
    "quando": "2026-12-27T05:16:55Z",
-   "views": 452,
+   "views": 453,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/rrrtZ5JBhy8"
@@ -585,7 +602,7 @@
   {
    "titulo": "Cláudia: a soja vale 59% da lavoura! #Shorts",
    "quando": "2026-12-27T03:12:47Z",
-   "views": 158,
+   "views": 159,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/vPdSBOnVkgM"
@@ -593,7 +610,7 @@
   {
    "titulo": "Paranaíta: a capital da energia de MT #Shorts",
    "quando": "2026-12-26T23:34:05Z",
-   "views": 37,
+   "views": 39,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/ImZZMmTd7gc"
@@ -601,7 +618,7 @@
   {
    "titulo": "Carlinda: 4 pontes, 1 sobreviveu e o Festival de Pesca #Shorts",
    "quando": "2026-12-26T21:26:32Z",
-   "views": 266,
+   "views": 267,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/36evu6TY7LQ"
@@ -609,7 +626,7 @@
   {
    "titulo": "Nova Ubiratã: a soja de R$ 1,6 bilhão e a Expoubiratã #Shorts",
    "quando": "2026-12-26T19:28:24Z",
-   "views": 483,
+   "views": 485,
    "curtidas": 13,
    "comentarios": 2,
    "link": "https://youtu.be/WH5Of0RrX8g"
@@ -617,7 +634,7 @@
   {
    "titulo": "Feliz Natal: a cidade onde todo dia é Natal #Shorts",
    "quando": "2026-12-26T17:07:24Z",
-   "views": 351,
+   "views": 352,
    "curtidas": 10,
    "comentarios": 2,
    "link": "https://youtu.be/2iZhdQe8RE0"
@@ -641,7 +658,7 @@
   {
    "titulo": "Leverger: o morro do brasão de Mato Grosso #Shorts",
    "quando": "2026-12-26T10:14:42Z",
-   "views": 81,
+   "views": 82,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/QCTpqpNAuio"
@@ -657,7 +674,7 @@
   {
    "titulo": "São Félix do Araguaia: areia branca no Araguaia #Shorts",
    "quando": "2026-12-26T05:10:46Z",
-   "views": 423,
+   "views": 424,
    "curtidas": 13,
    "comentarios": 0,
    "link": "https://youtu.be/_mQV_EW_An4"
@@ -721,7 +738,7 @@
   {
    "titulo": "Pontal do Araguaia: a cidade sem mar mas com praia de rio no Araguaia #Shorts",
    "quando": "2026-12-25T11:38:57Z",
-   "views": 295,
+   "views": 297,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/xKkLtrRWcfw"
@@ -745,7 +762,7 @@
   {
    "titulo": "Tabaporã: a cidade bonita do algodão em MT #Shorts",
    "quando": "2026-12-25T03:52:35Z",
-   "views": 125,
+   "views": 129,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/D36NfvFjKKs"
@@ -769,7 +786,7 @@
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #Shorts",
    "quando": "2026-12-24T19:43:37Z",
-   "views": 86,
+   "views": 87,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/FpIxog2dFg4"
@@ -789,78 +806,76 @@
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/jqB9Nznyjfs"
-  },
-  {
-   "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #Shorts",
-   "quando": "2026-12-23T17:57:17Z",
-   "views": 197,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/0AeBp7RAXSM"
-  },
-  {
-   "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #Shorts",
-   "quando": "2026-12-23T15:50:18Z",
-   "views": 161,
-   "curtidas": 8,
-   "comentarios": 1,
-   "link": "https://youtu.be/5G5iqBWz2Z8"
   }
  ],
  "facebook": [
   {
+   "titulo": "Ponto Belo: a terra do mamão no interior capixaba #matogrossonomapa #es #pontobelo",
+   "quando": "2027-01-02T00:32:20+0000",
+   "views": 194,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/2325389728024901/"
+  },
+  {
+   "titulo": "Tupiratins: a Praia da Raposa, só de barco! #matogrossonomapa #tocantins #tupiratins",
+   "quando": "2027-01-01T22:13:39+0000",
+   "views": 220,
+   "segundos": 105,
+   "link": "https://www.facebook.com/reel/2963903220661142/"
+  },
+  {
    "titulo": "Conquista D'Oeste: onde pilotos voam na Rampa Paraíso #matogrossonomapa #mt #conquistadoeste",
    "quando": "2027-01-01T19:12:17+0000",
-   "views": 245,
+   "views": 254,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1862046788209607/"
   },
   {
    "titulo": "Jundiá AL: a cidade que leva nome de peixe e tem o Forró da Gente #matogrossonomapa #alagoas #jundia",
    "quando": "2027-01-01T15:34:09+0000",
-   "views": 219,
+   "views": 231,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1194021906934796/"
   },
   {
    "titulo": "Nova Nazaré: terra da soja e da pesca no Rio das Mortes #matogrossonomapa #matogrosso #novanazare",
    "quando": "2027-01-01T10:46:30+0000",
-   "views": 294,
+   "views": 303,
    "segundos": 101,
    "link": "https://www.facebook.com/reel/1054276280398435/"
   },
   {
    "titulo": "Viçosa, a menor das 167 cidades do RN, com manga e mel #matogrossonomapa #rn #vicosa",
    "quando": "2027-01-01T02:51:00+0000",
-   "views": 17,
+   "views": 22,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1802709794525692/"
   },
   {
    "titulo": "Torixoréu: 209 milhões em soja e a Pedra da Baliza #matogrossonomapa #matogrosso #torixoreu",
    "quando": "2027-01-01T00:53:13+0000",
-   "views": 383,
+   "views": 399,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/2269052094020885/"
   },
   {
    "titulo": "São José do Brejo do Cruz: a 2ª menor cidade da Paraíba #matogrossonomapa #paraiba #saojosedobrejodocruz",
    "quando": "2026-12-31T23:07:09+0000",
-   "views": 17,
+   "views": 18,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1229659142730428/"
   },
   {
    "titulo": "Salto do Céu: o nome vem da queda do Rio Branco #mtnomapa #matogrosso #saltodoceu",
    "quando": "2026-12-31T21:10:55+0000",
-   "views": 263,
+   "views": 264,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1971123807599347/"
   },
   {
    "titulo": "Araguaiana: a cidade que sumiu do mapa e voltou em 1986 #matogrossonomapa #mt #araguaiana",
    "quando": "2026-12-31T18:44:25+0000",
-   "views": 301,
+   "views": 303,
    "segundos": 120,
    "link": "https://www.facebook.com/reel/1549025493820686/"
   },
@@ -895,14 +910,14 @@
   {
    "titulo": "Cláudia: a soja vale 59% da lavoura! #matogrossonomapa #matogrosso #claudia",
    "quando": "2026-12-27T03:15:18+0000",
-   "views": 384,
+   "views": 385,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1170011749002010/"
   },
   {
    "titulo": "Paranaíta: a capital da energia de MT #matogrossonomapa #matogrosso #paranaita",
    "quando": "2026-12-26T23:36:26+0000",
-   "views": 1967,
+   "views": 1970,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1158823536791916/"
   },
@@ -937,7 +952,7 @@
   {
    "titulo": "Terra Nova do Norte: Boi no Rolete e soja de R$ 232 milhões #matogrossonomapa #mt #terranovadonorte",
    "quando": "2026-12-26T11:00:41+0000",
-   "views": 2408,
+   "views": 2410,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1203103552406006/"
   },
@@ -1035,7 +1050,7 @@
   {
    "titulo": "Tabaporã: a cidade bonita do algodão em MT #matogrossonomapa #matogrosso #tabapora",
    "quando": "2026-12-25T03:55:33+0000",
-   "views": 905,
+   "views": 906,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/1117615101244365/"
   },
@@ -1056,7 +1071,7 @@
   {
    "titulo": "Itanhangá: o maior assentamento da América Latina virou cidade #matogrossonomapa #mato_grosso #itanhanga",
    "quando": "2026-12-24T19:45:32+0000",
-   "views": 1245,
+   "views": 1246,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1163781819871354/"
   },
@@ -1073,20 +1088,6 @@
    "views": 40,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1166346423052005/"
-  },
-  {
-   "titulo": "Porto Alegre do Norte: o rio Tapirapé e R$ 509 milhões em soja #matogrossonomapa #matogrosso #portoalegredonorte",
-   "quando": "2026-12-23T17:59:54+0000",
-   "views": 73,
-   "segundos": 121,
-   "link": "https://www.facebook.com/reel/1793571451720407/"
-  },
-  {
-   "titulo": "Barra do Bugres: só 29 mil moradores e um festival de pesca com carro 0 km #matogrossonomapa #matogrosso #barradobugres",
-   "quando": "2026-12-23T15:53:00+0000",
-   "views": 307,
-   "segundos": 118,
-   "link": "https://www.facebook.com/reel/1741811720687905/"
   }
  ],
  "pagina": {
@@ -1096,7 +1097,7 @@
  },
  "instagram_conta": {
   "username": "matogrossonomapa",
-  "followers_count": 3759,
-  "media_count": 192
+  "followers_count": 3766,
+  "media_count": 194
  }
 }

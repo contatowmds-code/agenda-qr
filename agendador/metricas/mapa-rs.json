@@ -1,15 +1,24 @@
 {
- "conferido": "2027-01-01T22:01:05+00:00",
+ "conferido": "2027-01-02T01:02:11+00:00",
  "reels": [
+  {
+   "id": "18324699880303256",
+   "quando": "2027-01-02T00:10:09+0000",
+   "legenda": "Campinas do Sul: 59% da lavoura é soja! #gauchonomapa #rs #campinasdosul",
+   "link": "https://www.instagram.com/reel/DhrDjQAh6eH/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18038271764677320",
    "quando": "2027-01-01T21:43:05+0000",
    "legenda": "São Sebastião do Alto: a Mesopotâmia Fluminense entre dois rios! #gauchonomapa #rj #saosebastiaodoalto",
    "link": "https://www.instagram.com/reel/DhqyuOgh8pD/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "18107503517542065",
@@ -17,7 +26,7 @@
    "legenda": "Putinga: cascata de 70 metros e erva-mate #gauchonomapa #rs #putinga",
    "link": "https://www.instagram.com/reel/DhqeVU9yhmR/",
    "tipo": "REELS",
-   "curtidas": 2,
+   "curtidas": 3,
    "comentarios": 0
   },
   {
@@ -100,7 +109,7 @@
    "legenda": "Ijuí: a Capital Nacional das Etnias, com 11 casas de povos num parque só #gauchonomapa #rs #ijui",
    "link": "https://www.instagram.com/reel/Dhnk2zKu1R9/",
    "tipo": "REELS",
-   "curtidas": 6,
+   "curtidas": 7,
    "comentarios": 3,
    "comentarios_top": [
     "Ajuricaba é do lado de ijui",
@@ -158,7 +167,7 @@
    "legenda": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "link": "https://www.instagram.com/reel/DhbwzUeMdpx/",
    "tipo": "REELS",
-   "curtidas": 344,
+   "curtidas": 346,
    "comentarios": 33,
    "comentarios_top": [
     "Foi por muitos anos a Capital da Ervilha!",
@@ -423,7 +432,12 @@
    "link": "https://www.instagram.com/reel/DhW-Kk5hHzi/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Alegrete"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18070169792674703",
@@ -470,7 +484,7 @@
    "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "link": "https://www.instagram.com/reel/DhV1544qwBt/",
    "tipo": "REELS",
-   "curtidas": 3316,
+   "curtidas": 3328,
    "comentarios": 129,
    "comentarios_top": [
     "Alegrete Baita Chão ❤️",
@@ -484,24 +498,17 @@
    ],
    "comentarios_lidos": 50,
    "mapa_nos_comentarios": 3
-  },
-  {
-   "id": "18153372997571904",
-   "quando": "2026-12-23T20:20:05+0000",
-   "legenda": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #gauchonomapa #riograndedosul #cerrito",
-   "link": "https://www.instagram.com/reel/DhTeClKx7JN/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 2,
-   "comentarios_top": [
-    "Agua santa mn",
-    "Eu moro em CERRITO"
-   ],
-   "comentarios_lidos": 2,
-   "mapa_nos_comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Campinas do Sul: 59% da lavoura é soja! #Shorts",
+   "quando": "2027-01-02T00:07:41Z",
+   "views": 2,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/OO20zWV8SEY"
+  },
   {
    "titulo": "São Sebastião do Alto: a Mesopotâmia Fluminense entre dois rios! #Shorts",
    "quando": "2027-01-01T21:40:29Z",
@@ -513,24 +520,24 @@
   {
    "titulo": "Putinga: cascata de 70 metros e erva-mate #Shorts",
    "quando": "2027-01-01T18:42:37Z",
-   "views": 14,
+   "views": 20,
    "curtidas": 0,
-   "comentarios": 0,
+   "comentarios": 2,
    "link": "https://youtu.be/LABRP74zEcY"
   },
   {
    "titulo": "Palmeirina: banana em 60% da lavoura #Shorts",
    "quando": "2027-01-01T15:07:55Z",
-   "views": 23,
-   "curtidas": 0,
+   "views": 29,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/NWc3D3iS4XM"
   },
   {
    "titulo": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #Shorts",
    "quando": "2027-01-01T10:09:07Z",
-   "views": 27,
-   "curtidas": 0,
+   "views": 34,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/h2rBKULugSY"
   },
@@ -545,7 +552,7 @@
   {
    "titulo": "Mazagão: terra da castanha e da mandioca! #Shorts",
    "quando": "2027-01-01T01:41:27Z",
-   "views": 33,
+   "views": 35,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/qLv9kaHe6bM"
@@ -553,7 +560,7 @@
   {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #Shorts",
    "quando": "2026-12-31T23:35:22Z",
-   "views": 28,
+   "views": 30,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/4ZdN5iVvs94"
@@ -561,7 +568,7 @@
   {
    "titulo": "Viamão: o Farol de Itapuã de 1860 e mais de 20 mil hectares de arroz #Shorts",
    "quando": "2026-12-31T19:31:05Z",
-   "views": 30,
+   "views": 31,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/lpZGhDQJcYw"
@@ -665,7 +672,7 @@
   {
    "titulo": "Dom Pedrito: a Capital da Paz do RS! #Shorts",
    "quando": "2026-12-26T12:24:08Z",
-   "views": 65,
+   "views": 66,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/TmV_6JBbpP0"
@@ -673,7 +680,7 @@
   {
    "titulo": "Restinga Sêca: arroz é metade das lavouras! #Shorts",
    "quando": "2026-12-26T09:56:29Z",
-   "views": 38,
+   "views": 41,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/v7I7V-QES_Q"
@@ -681,7 +688,7 @@
   {
    "titulo": "São José do Norte: Capital Nacional da Cebola #Shorts",
    "quando": "2026-12-26T08:52:51Z",
-   "views": 136,
+   "views": 137,
    "curtidas": 2,
    "comentarios": 2,
    "link": "https://youtu.be/EIoZkVbQvt8"
@@ -813,28 +820,27 @@
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/AUmGDzMz7es"
-  },
-  {
-   "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #Shorts",
-   "quando": "2026-12-23T20:16:39Z",
-   "views": 128,
-   "curtidas": 4,
-   "comentarios": 5,
-   "link": "https://youtu.be/kXoil0_hW6w"
   }
  ],
  "facebook": [
   {
+   "titulo": "Campinas do Sul: 59% da lavoura é soja! #gauchonomapa #rs #campinasdosul",
+   "quando": "2027-01-02T00:09:59+0000",
+   "views": 182,
+   "segundos": 114,
+   "link": "https://www.facebook.com/reel/1478040007733255/"
+  },
+  {
    "titulo": "São Sebastião do Alto: a Mesopotâmia Fluminense entre dois rios! #gauchonomapa #rj #saosebastiaodoalto",
    "quando": "2027-01-01T21:42:54+0000",
-   "views": 1,
+   "views": 239,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1163150399928088/"
   },
   {
    "titulo": "Putinga: cascata de 70 metros e erva-mate #gauchonomapa #rs #putinga",
    "quando": "2027-01-01T18:45:01+0000",
-   "views": 232,
+   "views": 235,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1187051250890683/"
   },
@@ -848,7 +854,7 @@
   {
    "titulo": "Pinhal Grande: a barragem de Itaúba tem 97 metros! #gauchonomapa #riograndedosul #pinhalgrande",
    "quando": "2027-01-01T10:11:43+0000",
-   "views": 203,
+   "views": 205,
    "segundos": 105,
    "link": "https://www.facebook.com/reel/1911366693325915/"
   },
@@ -862,28 +868,28 @@
   {
    "titulo": "Mazagão: terra da castanha e da mandioca! #gauchonomapa #amapa #mazagao",
    "quando": "2027-01-01T01:43:39+0000",
-   "views": 230,
+   "views": 231,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1827510438364687/"
   },
   {
    "titulo": "Pinheiro Machado: a terra da Feovelha e das oliveiras #gauchonomapa #riograndedosul #pinheiromachado",
    "quando": "2026-12-31T23:37:52+0000",
-   "views": 228,
+   "views": 234,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1823089398805053/"
   },
   {
    "titulo": "Viamão: o Farol de Itapuã de 1860 e mais de 20 mil hectares de arroz #gauchonomapa #rs #viamao",
    "quando": "2026-12-31T19:34:44+0000",
-   "views": 3,
+   "views": 4,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/1928301971529881/"
   },
   {
    "titulo": "Itaqui: a Ponte de Ferro de 1888 por onde passa o arroz #gauchonomapa #rs #itaqui",
    "quando": "2026-12-31T18:05:53+0000",
-   "views": 6,
+   "views": 7,
    "segundos": 110,
    "link": "https://www.facebook.com/reel/1171000865537827/"
   },
@@ -925,7 +931,7 @@
   {
    "titulo": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "quando": "2026-12-27T01:37:32+0000",
-   "views": 401,
+   "views": 403,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1696777565320404/"
   },
@@ -946,14 +952,14 @@
   {
    "titulo": "Cacequi: a cidade que nasceu da estação de trem #gauchonomapa #riograndedosul #cacequi",
    "quando": "2026-12-26T20:13:35+0000",
-   "views": 242,
+   "views": 243,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/2692822884475159/"
   },
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #gauchonomapa #riograndedosul #arroiogrande",
    "quando": "2026-12-26T16:21:10+0000",
-   "views": 882,
+   "views": 883,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1747925673628937/"
   },
@@ -1016,7 +1022,7 @@
   {
    "titulo": "Novo Hamburgo: a Capital Nacional do Calçado #gauchonomapa #rs #novohamburgo",
    "quando": "2026-12-25T21:41:34+0000",
-   "views": 8,
+   "views": 9,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/2272328733379122/"
   },
@@ -1037,7 +1043,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 6857,
+   "views": 6865,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
@@ -1093,16 +1099,9 @@
   {
    "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
    "quando": "2026-12-24T18:26:39+0000",
-   "views": 98,
+   "views": 99,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/1005020005698964/"
-  },
-  {
-   "titulo": "Cerrito RS: a cidade da Festa do Leite Jersey e do Pêssego #gauchonomapa #riograndedosul #cerrito",
-   "quando": "2026-12-23T20:19:55+0000",
-   "views": 12,
-   "segundos": 102,
-   "link": "https://www.facebook.com/reel/1571429135040380/"
   }
  ],
  "pagina": {
@@ -1112,7 +1111,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 3527,
-  "media_count": 273
+  "followers_count": 3529,
+  "media_count": 274
  }
 }
