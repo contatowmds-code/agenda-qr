@@ -1112,5 +1112,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3546405.mp4",
   "gh_asset": 987138940,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 2103554 Lago Açu: o maior lago natural do Maranhã",
+  "arquivo": "videos/mapa-norte-2103554.mp4",
+  "legenda": "Lago Açu: o maior lago natural do Maranhão! #nortenomapa #maranhao #conceicaodolagoacu",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T07:18:00-03:00",
+  "drive_id": "1b_Ujf2JDmjM84yj1eYzLcXFZwTfL-8zE",
+  "tamanho": 164492057,
+  "ia": true,
+  "sha256": "750f532903b557fce17e4a75d24e62363cad36e9b68ec3d1a5025226a5b979ff"
  }
 ]
