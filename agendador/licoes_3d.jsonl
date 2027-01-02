@@ -268,3 +268,4 @@
 {"quando": "02/01 12:41", "sigla": "PR", "cidade": "Reserva", "licao": "evitar 'bateu' (ateu) e portal repetido", "motor": "agentes feitos pelo próprio executor, sem subagentes"}
 {"quando": "02/01 12:58", "sigla": "MG", "cidade": "Cabeceira Grande", "licao": "Nunca usar título 'Capital de' sem fonte oficial; cena de soja em caixote fica fraca, preferir lavoura com colheitadeira.", "motor": ""}
 {"quando": "02/01 13:34", "sigla": "NO", "cidade": "Rio Maria", "licao": "Cidade sem marco: portal/palacio repetem; pavilhão de feira via palacio com medidas e cor próprias passou no fiscal.", "motor": "quemsabe automático abre em orla mesmo sem rio na fala"}
+{"quando": "02/01 13:45", "sigla": "SP", "cidade": "Brejo Alegre", "licao": "Cidade pequena sem marco: monumento arco com o nome da praça funciona quando portal repetiu no perfil.", "motor": ""}
