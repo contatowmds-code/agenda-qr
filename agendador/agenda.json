@@ -1685,5 +1685,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3108107.mp4",
   "gh_asset": 989524021,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 1101435 Nova União: terra do café e do cacau, com ca",
+  "arquivo": "videos/mapa-br-1101435.mp4",
+  "legenda": "Nova União: terra do café e do cacau, com cachoeira de 32 m #brasilnomapa #rondonia #novauniao",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T10:21:00-03:00",
+  "drive_id": "1OoaB6bqpJnWMORQPk-aACQQqk9GcDrcC",
+  "tamanho": 150479490,
+  "ia": true,
+  "sha256": "aea876085595c0ba18745c89e9bb9d8b6365810837f0bf1ac6e53144e230ab68"
  }
 ]
