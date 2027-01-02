@@ -1581,7 +1581,10 @@
   "drive_id": "1luBu19jQapUjFZmOqTNl6Anlq8E5eihE",
   "tamanho": 175702227,
   "ia": true,
-  "sha256": "4d403f0865f03a08c78a021c4b6c208cdaf969e6daff8ceb10e548ee0be68912"
+  "sha256": "4d403f0865f03a08c78a021c4b6c208cdaf969e6daff8ceb10e548ee0be68912",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-3540002.mp4",
+  "gh_asset": 989118249,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 2700805 Belém: a terra do inhame no agreste de Alago",
