@@ -1102,5 +1102,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sp-5208707.mp4",
   "gh_asset": 986733047,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1200393 Porto Walter: 27% do Parque Serra do Divi",
+  "arquivo": "videos/mapa-norte-1200393.mp4",
+  "legenda": "Porto Walter: 27% do Parque Serra do Divisor #nortenomapa #acre #portowalter",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-01T22:33:00-03:00",
+  "drive_id": "1cHBNNBSGP_6Ph_vIgXjjRq-TvvNiRZJf",
+  "tamanho": 156830817,
+  "ia": true,
+  "sha256": "71de120950f99125ee5bd1564c580e17dc0ec2afc3dd485a7be159a6d448e1d4"
  }
 ]
