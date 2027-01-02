@@ -1479,5 +1479,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-1200328.mp4",
   "gh_asset": 988404770,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4208500 Ituporanga: Capital Nacional da Cebola, 500 ",
+  "arquivo": "videos/mapa-sc-4208500.mp4",
+  "legenda": "Ituporanga: Capital Nacional da Cebola, 500 mil toneladas por ano #catarinensenomapa #santacatarina #ituporanga",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T15:30:00-03:00",
+  "drive_id": "1ys92gJ2RPINqoFuPMr8b6PKy_ABQxha3",
+  "tamanho": 166542582,
+  "ia": true,
+  "sha256": "a74f46a2a233dc0d44a59c7cb920c387aab866606239a91be61e9e359abcfd1a"
  }
 ]
