@@ -262,3 +262,4 @@
 {"quando": "02/01 11:16", "sigla": "SC", "cidade": "Porto União", "licao": "cartao palacio repete; usar ponte_arcos quando há ponte histórica", "motor": ""}
 {"quando": "02/01 11:20", "sigla": "NO", "cidade": "Panorama", "licao": "Fala que cita 'pôr do sol' sem lugar físico reprova orla/mirante; cite orla ou rio na frase da fama.", "motor": ""}
 {"quando": "02/01 11:37", "sigla": "PR", "cidade": "Aparecida de Goiânia", "licao": "Se o parque repetiu nos últimos vídeos, o motor troca por largo; cite o parque só com etiqueta e prefira 2 lugares distintos no gosto.", "motor": "industria mostra carreta de toras mesmo sem objeto; trocar por carga de indústria."}
+{"quando": "02/01 12:13", "sigla": "MT", "cidade": "Petrolina", "licao": "ponte_arcos e orla geram dique/parede; uva em lavoura sai como mesa com cestas.", "motor": "lavoura uva vira mesa de piquenique; orla termina em casa na água; marca do perfil MT aparece em cidade de PE"}
