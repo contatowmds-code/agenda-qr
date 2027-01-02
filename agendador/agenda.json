@@ -1623,5 +1623,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5107008-v2.mp4",
   "gh_asset": 988815705,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3540002 Pompéia: onde nasceu o 1º pulverizador do Br",
+  "arquivo": "videos/mapa-sp-3540002.mp4",
+  "legenda": "Pompéia: onde nasceu o 1º pulverizador do Brasil #paulistanomapa #sp #pompeia",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T21:15:00-03:00",
+  "drive_id": "1luBu19jQapUjFZmOqTNl6Anlq8E5eihE",
+  "tamanho": 175702227,
+  "ia": true,
+  "sha256": "4d403f0865f03a08c78a021c4b6c208cdaf969e6daff8ceb10e548ee0be68912"
  }
 ]
