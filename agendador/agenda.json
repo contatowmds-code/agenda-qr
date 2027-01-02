@@ -1439,5 +1439,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4311254.mp4",
   "gh_asset": 988302717,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 2208007 Picos no Piauí: a Capital do Mel!",
+  "arquivo": "videos/mapa-pr-2208007.mp4",
+  "legenda": "Picos no Piauí: a Capital do Mel! #paranaensenomapa #piaui #picos",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T15:36:00-03:00",
+  "drive_id": "1WxL7ckAlTcyq3KI-vW3WeUDX_0stK9f2",
+  "tamanho": 165167236,
+  "ia": true,
+  "sha256": "68315355fe1d6b77042026999880c9f666cb99b466daed050b9c935f7131b13f"
  }
 ]
