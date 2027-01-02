@@ -237,3 +237,4 @@
 {"quando": "02/01 03:48", "sigla": "NO", "cidade": "Caçu", "licao": "Cidade pequena: o motor troca passo repetido por lavoura; escreva quemsabe com bloco próprio desde a 1ª versão.", "motor": ""}
 {"quando": "02/01 04:06", "sigla": "MT", "cidade": "Barcarena", "licao": "Cidade com fala curta: conferir cada bloco da história (quemsabe) no cenas.json e evitar objeto repetido antes do primeiro cenas.", "motor": ""}
 {"quando": "02/01 04:29", "sigla": "RS", "cidade": "Lagoão", "licao": "Cidade sem marco: usar vale do rio no gosto; ovelhas aparecem sozinhas no vale, conferir.", "motor": "cartao livre recusa partes de nascente; quemsabe exigiu cena própria no cenas.json"}
+{"quando": "02/01 04:51", "sigla": "PR", "cidade": "Picos", "licao": "'coração' e 'concentração' contêm 'oração' e travam o fiscal de religião; evitar. Objeto mel saiu em vídeos recentes.", "motor": "conferência feita pelo próprio agente, sem subagentes"}
