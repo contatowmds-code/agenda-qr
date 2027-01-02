@@ -1046,5 +1046,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4308078.mp4",
   "gh_asset": 986590400,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 5208707 Goiânia: 22 prédios Art Déco tombados pelo I",
+  "arquivo": "videos/mapa-sp-5208707.mp4",
+  "legenda": "Goiânia: 22 prédios Art Déco tombados pelo IPHAN #paulistanomapa #goias #goiania",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T21:15:00-03:00",
+  "drive_id": "1XiFM0v6CjxjU90NRaSnyzKCUAKXZXPs3",
+  "tamanho": 162170596,
+  "ia": true,
+  "sha256": "b2004dfae3af201a6b60cc803faa6fc78308be8845a0bc95c32ac11d043a4e73"
  }
 ]
