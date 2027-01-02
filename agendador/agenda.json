@@ -1379,5 +1379,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-1100031.mp4",
   "gh_asset": 988057602,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 5204300 Caçu, GO: 89% da lavoura é cana e tem o S",
+  "arquivo": "videos/mapa-norte-5204300.mp4",
+  "legenda": "Caçu, GO: 89% da lavoura é cana e tem o Salto Marianinho #nortenomapa #goias #cacu",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T15:48:00-03:00",
+  "drive_id": "1sc7l6mVAGyYGp3r095Wl6RV2YuaKmQzh",
+  "tamanho": 162520946,
+  "ia": true,
+  "sha256": "e0c9162d551b7266fb83fbf9e04e8288c1e6b63efeb9a5ae9d30a9991993837d"
  }
 ]
