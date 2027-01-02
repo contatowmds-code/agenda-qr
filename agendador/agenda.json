@@ -1779,5 +1779,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3202009.mp4",
   "gh_asset": 990157339,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 5201405 Aparecida de Goiânia: 2ª maior cidade de Goi",
+  "arquivo": "videos/mapa-pr-5201405.mp4",
+  "legenda": "Aparecida de Goiânia: 2ª maior cidade de Goiás #paranaensenomapa #goias #aparecidadegoiania",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T13:51:00-03:00",
+  "drive_id": "1NjyFSLPno6fpd-LI51by5ur1MPobWnw2",
+  "tamanho": 168927704,
+  "ia": true,
+  "sha256": "0af3e30cf46f8a30a2c7cb7c0c31075a330b6a9ad89cdd9cd64d2f222161caa6"
  }
 ]
