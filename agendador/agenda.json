@@ -1179,5 +1179,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-3164803-v2.mp4",
   "gh_asset": 987464551,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4200408 Água Doce: 109 torres de vento na Capital Eó",
+  "arquivo": "videos/mapa-sc-4200408.mp4",
+  "legenda": "Água Doce: 109 torres de vento na Capital Eólica de SC #catarinensenomapa #santacatarina #aguadoce",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T07:00:00-03:00",
+  "drive_id": "1qyOPkGUxZEVRxDZZuSe6uiHCcf4ygkHy",
+  "tamanho": 188636390,
+  "ia": true,
+  "sha256": "2fcff40697d3a8d104e847a39991b04bae2463ee41227e051871dbd670c895c4"
  }
 ]
