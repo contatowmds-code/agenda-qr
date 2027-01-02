@@ -252,3 +252,4 @@
 {"quando": "02/01 08:20", "sigla": "MT", "cidade": "Duque de Caxias", "licao": "Montadora (linha) não serve para refinaria/lubrificante: use esteira com garrafa.", "motor": ""}
 {"quando": "02/01 08:40", "sigla": "SC", "cidade": "Maracanaú", "licao": "Cidade grande industrial: cartao portal repete; usar predio escalonado e evitar bitrem_cana.", "motor": "vale substitui parque de eventos por lagoa"}
 {"quando": "02/01 08:49", "sigla": "PR", "cidade": "Arapoti", "licao": "Passo montar é trocado por rua quando usado há pouco; prefira serrar/cavar/guincho listados como mais antigos na ficha.", "motor": ""}
+{"quando": "02/01 08:51", "sigla": "RS", "cidade": "Conceição do Pará", "licao": "Cidade sem foto do marco: livre com partes repete; estação de trem por partes passou. Feira substitui oficina em fama.", "motor": "foto_marco sem acesso; fama trocou oficina por feira"}
