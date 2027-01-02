@@ -1672,5 +1672,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-3117603.mp4",
   "gh_asset": 989406518,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 5003157 Coronel Sapucaia: R$ 99 milhões de soja p",
+  "arquivo": "videos/mapa-norte-5003157.mp4",
+  "legenda": "Coronel Sapucaia: R$ 99 milhões de soja por ano! #nortenomapa #matogrossodosul #coronelsapucaia",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T21:18:00-03:00",
+  "drive_id": "1itxSmM2smlsZhW3gnUbxo74Mdea-_pbS",
+  "tamanho": 150941883,
+  "ia": true,
+  "sha256": "ba657fab96a7b556cb65d1eb4bfe7c77400ad409f25a952bc9437945902bcb7d"
  }
 ]
