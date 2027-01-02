@@ -1759,5 +1759,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-3535408.mp4",
   "gh_asset": 990088193,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 3202009 Dores do Rio Preto: café arábica na divisa d",
+  "arquivo": "videos/mapa-br-3202009.mp4",
+  "legenda": "Dores do Rio Preto: café arábica na divisa de 3 estados #brasilnomapa #es #doresdoriopreto",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T14:06:00-03:00",
+  "drive_id": "1WkFk39IAhiS1pTATv2fkVo953tWNwICG",
+  "tamanho": 163465640,
+  "ia": true,
+  "sha256": "108674fa54f325d44675e739a6c850f95d829445f67b63a68b6df73276f992a2"
  }
 ]
