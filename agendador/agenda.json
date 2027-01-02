@@ -1612,5 +1612,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-3301702.mp4",
   "gh_asset": 989262990,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 2307650 Maracanaú: 2ª maior economia do Ceará",
+  "arquivo": "videos/mapa-sc-2307650.mp4",
+  "legenda": "Maracanaú: 2ª maior economia do Ceará #catarinensenomapa #ceara #maracanau",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T21:00:00-03:00",
+  "drive_id": "1x0Eif92vjD1ax1PsqbWHUf43pxIIv683",
+  "tamanho": 157090979,
+  "ia": true,
+  "sha256": "d1043748bb922a8c196d1c1e452b50c694d86b43a2e080628946381361322862"
  }
 ]
