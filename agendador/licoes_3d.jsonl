@@ -216,3 +216,4 @@
 {"quando": "01/01 19:37", "sigla": "PR", "cidade": "São Felipe D'Oeste", "licao": "quemsabe com orla é recusado (6 últimos vídeos): use rua/centro; gosto exige 2ª cena com na; 'coração' dispara filtro de religião (oração).", "motor": "filtro de religião pega 'oração' dentro de 'coração'"}
 {"quando": "01/01 20:59", "sigla": "SP", "cidade": "Goiânia", "licao": "Nome de lugar com 'Vaca' na fala puxa gado no sitio; evitar nomes assim em orgulho ou forçar lugar fixo.", "motor": "Rodízio troca a 2ª cena do bloco por sitio mesmo com lugar explícito."}
 {"quando": "01/01 21:16", "sigla": "SC", "cidade": "Marema", "licao": "Cidade sem marco confirmado: cartão livre com nome dos banhados passa; fale só rios e fatos do IBGE.", "motor": ""}
+{"quando": "01/01 21:17", "sigla": "MG", "cidade": "Jaqueira", "licao": "quemsabe exige cena própria que a fala cite; gosto de 12 s exige 2ª cena com na", "motor": "agentes feitos pelo próprio Claude, sem subagentes, por prazo"}
