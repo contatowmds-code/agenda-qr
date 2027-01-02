@@ -1601,7 +1601,10 @@
   "drive_id": "1EsNKLpCePxIR0EsyUgGyoGhwynuwHLxi",
   "tamanho": 164336135,
   "ia": true,
-  "sha256": "26d0626726c7bb422e882d8d812a8528d987bc1e6d818fce2039b111eca28a1c"
+  "sha256": "26d0626726c7bb422e882d8d812a8528d987bc1e6d818fce2039b111eca28a1c",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2700805.mp4",
+  "gh_asset": 989120115,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 2403251 Parnamirim: o cajueiro que cobre 8.500 m²",
