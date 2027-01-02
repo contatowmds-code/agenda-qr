@@ -235,3 +235,4 @@
 {"quando": "02/01 02:59", "sigla": "SP", "cidade": "Guaraçaí", "licao": "Cidade pequena: abacaxi não está na lista de lavoura do checador; use centro com objeto abacaxi.", "motor": ""}
 {"quando": "02/01 03:03", "sigla": "SP", "cidade": "Alagoinha", "licao": "Cidade pequena: sitio/pasto põe cavalos que a fala não cita; prefira terraco ou vale e confira a folha.", "motor": "terraco foi trocado por estrada sem aviso"}
 {"quando": "02/01 03:48", "sigla": "NO", "cidade": "Caçu", "licao": "Cidade pequena: o motor troca passo repetido por lavoura; escreva quemsabe com bloco próprio desde a 1ª versão.", "motor": ""}
+{"quando": "02/01 04:06", "sigla": "MT", "cidade": "Barcarena", "licao": "Cidade com fala curta: conferir cada bloco da história (quemsabe) no cenas.json e evitar objeto repetido antes do primeiro cenas.", "motor": ""}
