@@ -1495,7 +1495,10 @@
   "drive_id": "1ys92gJ2RPINqoFuPMr8b6PKy_ABQxha3",
   "tamanho": 166542582,
   "ia": true,
-  "sha256": "a74f46a2a233dc0d44a59c7cb920c387aab866606239a91be61e9e359abcfd1a"
+  "sha256": "a74f46a2a233dc0d44a59c7cb920c387aab866606239a91be61e9e359abcfd1a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4208500.mp4",
+  "gh_asset": 988454172,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sp 2608305 Jupi: a Serra de 937 metros do Agreste",
