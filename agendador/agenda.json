@@ -1595,7 +1595,10 @@
   "drive_id": "1iF1s4LUE4OIy7YOk3b6JseztwO6OfHrH",
   "tamanho": 173015714,
   "ia": true,
-  "sha256": "bb18f82b69ed2e8f9d433f78205ce22608ed876425378133989f80da43115f39"
+  "sha256": "bb18f82b69ed2e8f9d433f78205ce22608ed876425378133989f80da43115f39",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4209201-v2.mp4",
+  "gh_asset": 988813936,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5107008-v2 Poxoréu: berço do diamante e do Morro da ",
