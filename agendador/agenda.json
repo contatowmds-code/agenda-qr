@@ -1399,5 +1399,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-5204300.mp4",
   "gh_asset": 988151067,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 1501303 Barcarena: a maior refinaria de alumina fora",
+  "arquivo": "videos/mapa-mt-1501303.mp4",
+  "legenda": "Barcarena: a maior refinaria de alumina fora da China #matogrossonomapa #para #barcarena",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T15:42:00-03:00",
+  "drive_id": "1FJP6rN9VQV1S96WPNCAtPpqDpmuQe3kD",
+  "tamanho": 160073400,
+  "ia": true,
+  "sha256": "f1b85dfd56d837db3a861ebdff18f15cec84277a96b54d894f74acf2bd99c246"
  }
 ]
