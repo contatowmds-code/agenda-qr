@@ -1011,5 +1011,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-2705903.mp4",
   "gh_asset": 986959958,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 2404804 Ipueira RN: 63 anos de festa no Macedão",
+  "arquivo": "videos/mapa-sc-2404804.mp4",
+  "legenda": "Ipueira RN: 63 anos de festa no Macedão #catarinensenomapa #rn #ipueira",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T21:00:00-03:00",
+  "drive_id": "1LZd-VSiXEvPCeNBkxmpysvaiuJR62dPa",
+  "tamanho": 150534907,
+  "ia": true,
+  "sha256": "93e18ee8ddb9ba96a4fa62a2210fef8d0bd8db34a67261a955d2f389908a4b2e"
  }
 ]
