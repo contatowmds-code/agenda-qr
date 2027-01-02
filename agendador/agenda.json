@@ -1295,7 +1295,10 @@
   "drive_id": "1K2XbrPVqCtLxXMbDyiWiCFA2kkzJG5RB",
   "tamanho": 166656912,
   "ia": true,
-  "sha256": "6a23d9a9edb2ea90f65ecf8dc970eb80834cd304a29a6c2fac4dd2ce8583a1e5"
+  "sha256": "6a23d9a9edb2ea90f65ecf8dc970eb80834cd304a29a6c2fac4dd2ce8583a1e5",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-3204658.mp4",
+  "gh_asset": 987903034,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mt 5105507 Vila Bela: a cachoeira de 252 m e a 1ª capit",
