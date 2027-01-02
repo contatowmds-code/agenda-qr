@@ -1113,7 +1113,10 @@
   "drive_id": "1U0M55gldE3tvhAOx8ToDXfMzvaExaz-L",
   "tamanho": 173482611,
   "ia": true,
-  "sha256": "239b419b353b77a539e0faa1edbc7cb329c7ed0053423a6e8fcea759dc0f6d44"
+  "sha256": "239b419b353b77a539e0faa1edbc7cb329c7ed0053423a6e8fcea759dc0f6d44",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2210383.mp4",
+  "gh_asset": 986776984,
+  "drive_apagado": true
  },
  {
   "id": "mapa-sc 4210555-v2 Marema: 62% da riqueza vem da terra em SC",
