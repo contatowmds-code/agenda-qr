@@ -1798,5 +1798,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1506161.mp4",
   "gh_asset": 990736311,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3507753 Brejo Alegre: a Cavalgada que reúne mais de ",
+  "arquivo": "videos/mapa-sp-3507753.mp4",
+  "legenda": "Brejo Alegre: a Cavalgada que reúne mais de mil numa cidade de 2 mil #paulistanomapa #sp #brejoalegre",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T17:15:00-03:00",
+  "drive_id": "1PgzkciYRL4W2R-xsuPBvjRHZdfCyxAjF",
+  "tamanho": 147747267,
+  "ia": true,
+  "sha256": "e4ed215999749d6495decd7505e1b2f768f2fe419e0abc3ecc46ee4fe9dc0c43"
  }
 ]
