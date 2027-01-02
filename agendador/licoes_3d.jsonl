@@ -251,3 +251,4 @@
 {"quando": "02/01 07:39", "sigla": "MG", "cidade": "Ivaté", "licao": "Cidade sem marco físico: use orla/vale com nome; cartao livre é recusado e tipo desconhecido vira palácio.", "motor": "tipo orla em cartao cai em palácio; ovelhas aparecem sozinhas no rio. Revisão feita pelo próprio agente, sem subagentes."}
 {"quando": "02/01 08:20", "sigla": "MT", "cidade": "Duque de Caxias", "licao": "Montadora (linha) não serve para refinaria/lubrificante: use esteira com garrafa.", "motor": ""}
 {"quando": "02/01 08:40", "sigla": "SC", "cidade": "Maracanaú", "licao": "Cidade grande industrial: cartao portal repete; usar predio escalonado e evitar bitrem_cana.", "motor": "vale substitui parque de eventos por lagoa"}
+{"quando": "02/01 08:49", "sigla": "PR", "cidade": "Arapoti", "licao": "Passo montar é trocado por rua quando usado há pouco; prefira serrar/cavar/guincho listados como mais antigos na ficha.", "motor": ""}
