@@ -1099,5 +1099,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-2307304.mp4",
   "gh_asset": 987397793,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-rs 4317004 Santana da Boa Vista: a capital da cordialid",
+  "arquivo": "videos/mapa-rs-4317004.mp4",
+  "legenda": "Santana da Boa Vista: a capital da cordialidade #gauchonomapa #rs #santanadaboavista",
+  "conta": "mapa-rs",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T07:03:00-03:00",
+  "drive_id": "13ncDipdlUexGp0OTv0-vG7kfDjX42IR4",
+  "tamanho": 175380445,
+  "ia": true,
+  "sha256": "0bc9e4d8a39c85f270cca9ef6984f8c14a11810f122289f894b9b50b6a980a33"
  }
 ]
