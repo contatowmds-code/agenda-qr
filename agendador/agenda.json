@@ -1817,5 +1817,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-5201405.mp4",
   "gh_asset": 990172052,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 2611101 Petrolina: a Califórnia do Sertão e suas uva",
+  "arquivo": "videos/mapa-mt-2611101.mp4",
+  "legenda": "Petrolina: a Califórnia do Sertão e suas uvas #matogrossonomapa #pernambuco #petrolina",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-02T13:57:00-03:00",
+  "drive_id": "1YuExTYnTufu5ENlBJJKgdhSwdLJ09kw5",
+  "tamanho": 149544376,
+  "ia": true,
+  "sha256": "e8b51de0007aa2b4a526cf00a29512fcbaaba371b865e17cb9b6933cff48d800"
  }
 ]
