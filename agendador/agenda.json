@@ -1621,7 +1621,10 @@
   "drive_id": "1Q-i4ODOYR4QtT1wuDScwb3aaPMz2kxgM",
   "tamanho": 159581327,
   "ia": true,
-  "sha256": "6129f3c853b92bbb670e9aed1058b39f7f56e54738b90841b35c6d2cf093eef2"
+  "sha256": "6129f3c853b92bbb670e9aed1058b39f7f56e54738b90841b35c6d2cf093eef2",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-2403251.mp4",
+  "gh_asset": 989122815,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 4111555 Ivaté: onde a cana manda e o bicho-da-seda f",
