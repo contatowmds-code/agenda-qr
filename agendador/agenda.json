@@ -1632,5 +1632,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-2307650.mp4",
   "gh_asset": 989355488,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 4101606 Arapoti: a Capital do Mel do Paraná!",
+  "arquivo": "videos/mapa-pr-4101606.mp4",
+  "legenda": "Arapoti: a Capital do Mel do Paraná! #paranaensenomapa #parana #arapoti",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T21:06:00-03:00",
+  "drive_id": "14-ee4X6BrMu0EqYDpb_i8HWKNQ54vwGu",
+  "tamanho": 169222115,
+  "ia": true,
+  "sha256": "265ec9ac3cf922cae299cc5d819810f0eda2bb2c7045dea0f8568539357f60ed"
  }
 ]
