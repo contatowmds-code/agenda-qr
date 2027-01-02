@@ -220,3 +220,4 @@
 {"quando": "01/01 21:30", "sigla": "BR", "cidade": "São Miguel da Baixa Grande", "licao": "Cidade sem marco: cartao livre com partes de feira evita portal/serra repetidos; evitar 'coração' (filtro de oração).", "motor": ""}
 {"quando": "01/01 21:41", "sigla": "PR", "cidade": "Jundiaí do Sul", "licao": "Cena turismo à noite sai quase preta em cartao morro: use tarde.", "motor": ""}
 {"quando": "01/01 22:32", "sigla": "PR", "cidade": "Olho d'Água Grande", "licao": "Cidade pequena sem marco: portal com partes e fala citando fonte passa; quemsabe ganha orla automática que foge da fala.", "motor": "quemsabe_2 entra como orla (lago) mesmo sem a fala citar água"}
+{"quando": "01/01 22:47", "sigla": "RS", "cidade": "Pau D'Arco", "licao": "Cidade sem marco: serraria de 1972 (IBGE) como cartão; evitar gospel/violência na fala", "motor": "agentes em paralelo não disponíveis nesta sessão; papéis feitos pelo próprio modelo"}
