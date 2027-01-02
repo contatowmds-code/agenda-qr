@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-02T09:02:38+00:00",
+ "conferido": "2027-01-02T12:03:18+00:00",
  "reels": [
+  {
+   "id": "18106274735644143",
+   "quando": "2027-01-02T10:28:09+0000",
+   "legenda": "Orizânia: o café arábica nasce na nascente do Rio Carangola #mineironomapa #minasgerais #orizania",
+   "link": "https://www.instagram.com/reel/DhsKT5Fy8KT/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18037905641914527",
    "quando": "2027-01-02T00:15:04+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhrEJMasPQO/",
    "tipo": "REELS",
    "curtidas": 1,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18189396901425702",
@@ -443,23 +452,22 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18145410313629165",
-   "quando": "2026-12-24T17:07:49+0000",
-   "legenda": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
-   "link": "https://www.instagram.com/reel/DhVs28lT5qg/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Orizânia: o café arábica nasce na nascente do Rio Carangola #Shorts",
+   "quando": "2027-01-02T10:26:11Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/cos6B2YMFZI"
+  },
+  {
    "titulo": "Ilha das Flores: a terra do arroz na foz do São Francisco #Shorts",
    "quando": "2027-01-02T00:13:02Z",
-   "views": 140,
-   "curtidas": 3,
+   "views": 151,
+   "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/znJ3I6wYn-0"
   },
@@ -474,7 +482,7 @@
   {
    "titulo": "Buriti dos Montes: o Cânion do Poti que rasgou a serra #Shorts",
    "quando": "2027-01-01T18:48:16Z",
-   "views": 95,
+   "views": 97,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/fVxXkbxAIQM"
@@ -482,7 +490,7 @@
   {
    "titulo": "Araújos MG: o rodeio de junho no Parque de Exposições #Shorts",
    "quando": "2027-01-01T15:13:30Z",
-   "views": 284,
+   "views": 287,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/RxTXGYy5nQw"
@@ -490,7 +498,7 @@
   {
    "titulo": "Theobroma (RO): a cidade com o nome científico do cacau! #Shorts",
    "quando": "2027-01-01T10:14:39Z",
-   "views": 275,
+   "views": 276,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/crHscqR4ySA"
@@ -498,7 +506,7 @@
   {
    "titulo": "Varre-Sai: a Capital Estadual do Café do RJ #Shorts",
    "quando": "2027-01-01T03:58:41Z",
-   "views": 37,
+   "views": 39,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zcgdANxPCKo"
@@ -506,7 +514,7 @@
   {
    "titulo": "Monsenhor Paulo: 157 milhões por ano em café arábica #Shorts",
    "quando": "2027-01-01T01:56:46Z",
-   "views": 116,
+   "views": 118,
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/MJIUygmUpOw"
@@ -522,7 +530,7 @@
   {
    "titulo": "Claro dos Poções: 38% da lavoura é banana! #Shorts",
    "quando": "2026-12-31T21:56:11Z",
-   "views": 158,
+   "views": 160,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/nUexNcXEU_k"
@@ -538,7 +546,7 @@
   {
    "titulo": "Varjão de Minas: café arábica de R$ 190 milhões #Shorts",
    "quando": "2026-12-31T18:26:37Z",
-   "views": 76,
+   "views": 77,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/3WH0nXzrvpI"
@@ -766,17 +774,16 @@
    "curtidas": 3,
    "comentarios": 0,
    "link": "https://youtu.be/hELVN35FevQ"
-  },
-  {
-   "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #Shorts",
-   "quando": "2026-12-24T17:05:00Z",
-   "views": 399,
-   "curtidas": 9,
-   "comentarios": 1,
-   "link": "https://youtu.be/UcR-h0ucwF8"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Orizânia: o café arábica nasce na nascente do Rio Carangola #mineironomapa #minasgerais #orizania",
+   "quando": "2027-01-02T10:28:15+0000",
+   "views": 14,
+   "segundos": 101,
+   "link": "https://www.facebook.com/reel/1700426484910996/"
+  },
   {
    "titulo": "Ilha das Flores: a terra do arroz na foz do São Francisco #mineironomapa #sergipe #ilhadasflores",
    "quando": "2027-01-02T00:15:10+0000",
@@ -1049,13 +1056,6 @@
    "views": 3,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/1435227361762258/"
-  },
-  {
-   "titulo": "Santa Luzia: a cidade imperial que deu nome aos Luzias #mineironomapa #minasgerais #santaluzia",
-   "quando": "2026-12-24T17:07:54+0000",
-   "views": 56,
-   "segundos": 109,
-   "link": "https://www.facebook.com/reel/1857874835418472/"
   }
  ],
  "pagina": {
@@ -1065,7 +1065,7 @@
  },
  "instagram_conta": {
   "username": "mineironomapa",
-  "followers_count": 3594,
-  "media_count": 208
+  "followers_count": 3595,
+  "media_count": 209
  }
 }

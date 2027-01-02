@@ -1,6 +1,22 @@
 {
- "conferido": "2027-01-02T09:02:38+00:00",
+ "conferido": "2027-01-02T12:03:18+00:00",
  "reels": [
+  {
+   "id": "18132477592910903",
+   "quando": "2027-01-02T10:12:52+0000",
+   "legenda": "Miraselva: 83% da lavoura é cana e a Expomira agita a praça! #paranaensenomapa #parana #miraselva",
+   "link": "https://www.instagram.com/reel/DhsIZe-BpQY/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 2,
+   "insights_erro": "(#10) Application does not have permission for this action",
+   "comentarios_top": [
+    "Umuarama",
+    "Tropa de umuarama———————👉👉"
+   ],
+   "comentarios_lidos": 2,
+   "mapa_nos_comentarios": 0
+  },
   {
    "id": "17924075841497787",
    "quando": "2027-01-02T00:26:59+0000",
@@ -8,8 +24,7 @@
    "link": "https://www.instagram.com/reel/DhrFcyDsxFP/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17924682429515178",
@@ -458,23 +473,22 @@
    "tipo": "REELS",
    "curtidas": 6,
    "comentarios": 0
-  },
-  {
-   "id": "17943039564126804",
-   "quando": "2026-12-24T19:20:41+0000",
-   "legenda": "Rancho Alegre D'Oeste: tilápia no tacho e soja #paranaensenomapa #parana #ranchoalegredoeste",
-   "link": "https://www.instagram.com/reel/DhV8ApizaHf/",
-   "tipo": "REELS",
-   "curtidas": 18,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Miraselva: 83% da lavoura é cana e a Expomira agita a praça! #Shorts",
+   "quando": "2027-01-02T10:08:32Z",
+   "views": 11,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/m3cYruNcKGI"
+  },
+  {
    "titulo": "Parari PB: a Farra da Cabra em cidade de 1.739 moradores #Shorts",
    "quando": "2027-01-02T00:24:19Z",
-   "views": 86,
-   "curtidas": 2,
+   "views": 89,
+   "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/SSdmQqqrILQ"
   },
@@ -489,7 +503,7 @@
   {
    "titulo": "Jateí: a maior fogueira do Brasil tem 65 metros! #Shorts",
    "quando": "2027-01-01T18:37:39Z",
-   "views": 54,
+   "views": 55,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/JMQSzD_qqqs"
@@ -781,17 +795,16 @@
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/amOf532S848"
-  },
-  {
-   "titulo": "Rancho Alegre D'Oeste: tilápia no tacho e soja #Shorts",
-   "quando": "2026-12-24T19:17:40Z",
-   "views": 77,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/GQPHoS5TniA"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Miraselva: 83% da lavoura é cana e a Expomira agita a praça! #paranaensenomapa #parana #miraselva",
+   "quando": "2027-01-02T10:12:59+0000",
+   "views": 11,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/2249433175668488/"
+  },
   {
    "titulo": "Parari PB: a Farra da Cabra em cidade de 1.739 moradores #paranaensenomapa #paraiba #parari",
    "quando": "2027-01-02T00:27:06+0000",
@@ -802,7 +815,7 @@
   {
    "titulo": "Paula Freitas: a Capital da Melancia, com festa há 31 edições! #paranaensenomapa #parana #paulafreitas",
    "quando": "2027-01-01T21:47:14+0000",
-   "views": 35,
+   "views": 36,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1491251956455275/"
   },
@@ -816,7 +829,7 @@
   {
    "titulo": "Farol: o nome nasceu num cruzamento e 98% das lavouras são soja e milho #paranaensenomapa #parana #farol",
    "quando": "2027-01-01T15:39:08+0000",
-   "views": 225,
+   "views": 278,
    "segundos": 111,
    "link": "https://www.facebook.com/reel/1881841366484972/"
   },
@@ -844,7 +857,7 @@
   {
    "titulo": "Manfrinópolis: o rio que nasceu de um cantil #paranaensenomapa #parana #manfrinopolis",
    "quando": "2026-12-31T23:45:21+0000",
-   "views": 115,
+   "views": 116,
    "segundos": 103,
    "link": "https://www.facebook.com/reel/1898106434649771/"
   },
@@ -956,7 +969,7 @@
   {
    "titulo": "Uraí: Capital Mundial do Rami, nascida colônia japonesa #paranaensenomapa #parana #urai",
    "quando": "2026-12-26T10:10:02+0000",
-   "views": 14032,
+   "views": 14048,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1457502692791402/"
   },
@@ -1005,7 +1018,7 @@
   {
    "titulo": "Nova América da Colina: 391 mil caixas de laranja #paranaensenomapa #parana #novaamericadacolina",
    "quando": "2026-12-25T20:06:23+0000",
-   "views": 8229,
+   "views": 8234,
    "segundos": 116,
    "link": "https://www.facebook.com/reel/1039706299191093/"
   },
@@ -1064,13 +1077,6 @@
    "views": 119,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2418262912297954/"
-  },
-  {
-   "titulo": "Rancho Alegre D'Oeste: tilápia no tacho e soja #paranaensenomapa #parana #ranchoalegredoeste",
-   "quando": "2026-12-24T19:20:31+0000",
-   "views": 106,
-   "segundos": 115,
-   "link": "https://www.facebook.com/reel/1482970873391401/"
   }
  ],
  "pagina": {
@@ -1080,7 +1086,7 @@
  },
  "instagram_conta": {
   "username": "paranaensenomapa",
-  "followers_count": 380,
-  "media_count": 208
+  "followers_count": 381,
+  "media_count": 209
  }
 }

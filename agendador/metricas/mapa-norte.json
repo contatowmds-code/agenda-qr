@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-02T09:02:38+00:00",
+ "conferido": "2027-01-02T12:03:18+00:00",
  "reels": [
+  {
+   "id": "18183501166449115",
+   "quando": "2027-01-02T10:34:55+0000",
+   "legenda": "Piquet Carneiro: Peão de Boiadeiros e tomate #nortenomapa #ceara #piquetcarneiro",
+   "link": "https://www.instagram.com/reel/DhsLC2XOE4H/",
+   "tipo": "REELS",
+   "curtidas": 2,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18179153530421971",
    "quando": "2027-01-02T01:36:28+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhrNbKhpO2G/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "17907888594608910",
@@ -26,7 +35,7 @@
    "legenda": "Canapi, AL: a cidade que nasceu de uma ponte em 1948 #nortenomapa #alagoas #canapi",
    "link": "https://www.instagram.com/reel/Dhq1LddvXyI/",
    "tipo": "REELS",
-   "curtidas": 1,
+   "curtidas": 2,
    "comentarios": 0
   },
   {
@@ -376,18 +385,17 @@
    "tipo": "REELS",
    "curtidas": 1,
    "comentarios": 0
-  },
-  {
-   "id": "18120125357016304",
-   "quando": "2026-12-24T19:56:23+0000",
-   "legenda": "Lavandeira, TO: 13 destinos de rio e cachoeira #nortenomapa #tocantins #lavandeira",
-   "link": "https://www.instagram.com/reel/DhWAL1cpIZw/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "Piquet Carneiro: Peão de Boiadeiros e tomate #Shorts",
+   "quando": "2027-01-02T10:32:29Z",
+   "views": 38,
+   "curtidas": 1,
+   "comentarios": 1,
+   "link": "https://youtu.be/Gae_5WUu7zc"
+  },
   {
    "titulo": "Porto Walter: 27% do Parque Serra do Divisor #Shorts",
    "quando": "2027-01-02T01:34:54Z",
@@ -399,23 +407,23 @@
   {
    "titulo": "Calçoene: o Stonehenge da Amazônia, 127 blocos! #Shorts",
    "quando": "2027-01-02T00:44:32Z",
-   "views": 27,
-   "curtidas": 1,
+   "views": 28,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/47tnIuUGGCQ"
   },
   {
    "titulo": "Canapi, AL: a cidade que nasceu de uma ponte em 1948 #Shorts",
    "quando": "2027-01-01T22:02:09Z",
-   "views": 127,
-   "curtidas": 5,
+   "views": 131,
+   "curtidas": 6,
    "comentarios": 1,
    "link": "https://youtu.be/JKNUoZFbdxs"
   },
   {
    "titulo": "Manoel Urbano: o Festival de Praia que nasce no Rio Purus #Shorts",
    "quando": "2027-01-01T19:04:47Z",
-   "views": 108,
+   "views": 120,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/jBF1ca0gR4E"
@@ -423,7 +431,7 @@
   {
    "titulo": "Frei Paulo: 134 países num museu do sertão! #Shorts",
    "quando": "2027-01-01T15:20:25Z",
-   "views": 163,
+   "views": 168,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/SNYYztPuKLk"
@@ -431,15 +439,15 @@
   {
    "titulo": "Água Fria: vila desde 1727 na Estrada Real dos Ávilas #Shorts",
    "quando": "2027-01-01T10:35:09Z",
-   "views": 984,
-   "curtidas": 23,
+   "views": 985,
+   "curtidas": 22,
    "comentarios": 5,
    "link": "https://youtu.be/LCi8ZWDG8Mw"
   },
   {
    "titulo": "Maruim: terra do Casamento da Viúva #Shorts",
    "quando": "2027-01-01T02:09:04Z",
-   "views": 56,
+   "views": 57,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/kwYt4da20wQ"
@@ -447,7 +455,7 @@
   {
    "titulo": "Marechal Thaumaturgo: onde o Juruá encontra o Amônia #Shorts",
    "quando": "2027-01-01T00:11:56Z",
-   "views": 244,
+   "views": 246,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/8qXPlRd1xHQ"
@@ -455,7 +463,7 @@
   {
    "titulo": "Rolim de Moura: a força do café robusta em Rondônia! #Shorts",
    "quando": "2026-12-31T22:41:38Z",
-   "views": 296,
+   "views": 300,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/3s5TJUeGipY"
@@ -463,7 +471,7 @@
   {
    "titulo": "Humaitá: onde o rio Madeira vira praia na vazante #Shorts",
    "quando": "2026-12-31T20:03:33Z",
-   "views": 92,
+   "views": 95,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/xil9uD-VMTY"
@@ -471,15 +479,15 @@
   {
    "titulo": "Abaetetuba: Terra da Cachaça e do Miriti #Shorts",
    "quando": "2026-12-31T19:09:17Z",
-   "views": 798,
-   "curtidas": 24,
+   "views": 938,
+   "curtidas": 27,
    "comentarios": 2,
    "link": "https://youtu.be/e1KTEk_GFfk"
   },
   {
    "titulo": "Cacoal: capital do café robusta amazônico em Rondônia #Shorts",
    "quando": "2026-12-31T18:10:31Z",
-   "views": 508,
+   "views": 514,
    "curtidas": 19,
    "comentarios": 2,
    "link": "https://youtu.be/VK4s22YNafM"
@@ -487,7 +495,7 @@
   {
    "titulo": "Araguatins: a Praia da Ponta surge no meio do rio Araguaia #Shorts",
    "quando": "2026-12-31T14:10:36Z",
-   "views": 186,
+   "views": 189,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/QWQk2Kx9r-s"
@@ -699,17 +707,16 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8CZqUtwx0C4"
-  },
-  {
-   "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #Shorts",
-   "quando": "2026-12-24T19:55:07Z",
-   "views": 234,
-   "curtidas": 7,
-   "comentarios": 0,
-   "link": "https://youtu.be/9OLBWe2Kmfc"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Piquet Carneiro: Peão de Boiadeiros e tomate #nortenomapa #ceara #piquetcarneiro",
+   "quando": "2027-01-02T10:35:03+0000",
+   "views": 160,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/1484230910126940/"
+  },
   {
    "titulo": "Porto Walter: 27% do Parque Serra do Divisor #nortenomapa #acre #portowalter",
    "quando": "2027-01-02T01:36:34+0000",
@@ -720,7 +727,7 @@
   {
    "titulo": "Calçoene: o Stonehenge da Amazônia, 127 blocos! #nortenomapa #amapa #calcoene",
    "quando": "2027-01-02T00:42:13+0000",
-   "views": 243,
+   "views": 244,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1954483772759836/"
   },
@@ -982,13 +989,6 @@
    "views": 0,
    "segundos": 121,
    "link": "https://www.facebook.com/reel/2313068019267716/"
-  },
-  {
-   "titulo": "Lavandeira, TO: 13 destinos de rio e cachoeira #nortenomapa #tocantins #lavandeira",
-   "quando": "2026-12-24T19:56:30+0000",
-   "views": 0,
-   "segundos": 104,
-   "link": "https://www.facebook.com/reel/1526325012721228/"
   }
  ],
  "pagina": {
@@ -999,6 +999,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 107,
-  "media_count": 197
+  "media_count": 198
  }
 }

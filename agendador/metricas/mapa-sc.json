@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-02T09:02:38+00:00",
+ "conferido": "2027-01-02T12:03:18+00:00",
  "reels": [
+  {
+   "id": "17896559634652820",
+   "quando": "2027-01-02T10:04:04+0000",
+   "legenda": "Palestina, AL: a fábrica que fazia 10 mil litros de leite por dia #catarinensenomapa #alagoas #palestina",
+   "link": "https://www.instagram.com/reel/DhsHeixBlNB/",
+   "tipo": "REELS",
+   "curtidas": 1,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18018853682760629",
    "quando": "2027-01-02T00:05:01+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhrC2N5qYbm/",
    "tipo": "REELS",
    "curtidas": 2,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18121061096134248",
@@ -414,30 +423,29 @@
    ],
    "comentarios_lidos": 2,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18102678491406402",
-   "quando": "2026-12-24T22:48:06+0000",
-   "legenda": "Rio do Oeste: onde dois rios se encontram #catarinensenomapa #santacatarina #riodooeste",
-   "link": "https://www.instagram.com/reel/DhWTy8ZPLWx/",
-   "tipo": "REELS",
-   "curtidas": 2,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Palestina, AL: a fábrica que fazia 10 mil litros de leite por dia #Shorts",
+   "quando": "2027-01-02T10:00:54Z",
+   "views": 16,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/EWIji1H-esA"
+  },
+  {
    "titulo": "Irati SC: o nome vem do tupi e quer dizer mel em quantidade #Shorts",
    "quando": "2027-01-02T00:01:23Z",
-   "views": 108,
-   "curtidas": 1,
+   "views": 110,
+   "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/iy4zaH8gTYo"
   },
   {
    "titulo": "Catolândia, BA: a menor cidade da Bahia, com só 3 mil moradores #Shorts",
    "quando": "2027-01-01T21:31:58Z",
-   "views": 15,
+   "views": 17,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/yOKgs6y8Uwc"
@@ -737,17 +745,16 @@
    "curtidas": 16,
    "comentarios": 1,
    "link": "https://youtu.be/xFfsWHVEgI0"
-  },
-  {
-   "titulo": "Rio do Oeste: onde dois rios se encontram #Shorts",
-   "quando": "2026-12-24T22:45:21Z",
-   "views": 1027,
-   "curtidas": 5,
-   "comentarios": 0,
-   "link": "https://youtu.be/x-NRAl3zQu4"
   }
  ],
  "facebook": [
+  {
+   "titulo": "Palestina, AL: a fábrica que fazia 10 mil litros de leite por dia #catarinensenomapa #alagoas #palestina",
+   "quando": "2027-01-02T10:04:11+0000",
+   "views": 114,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1736426321493785/"
+  },
   {
    "titulo": "Irati SC: o nome vem do tupi e quer dizer mel em quantidade #catarinensenomapa #santacatarina #irati",
    "quando": "2027-01-02T00:04:52+0000",
@@ -758,7 +765,7 @@
   {
    "titulo": "Catolândia, BA: a menor cidade da Bahia, com só 3 mil moradores #catarinensenomapa #bahia #catolandia",
    "quando": "2027-01-01T21:36:07+0000",
-   "views": 203,
+   "views": 204,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/2153595258625748/"
   },
@@ -772,7 +779,7 @@
   {
    "titulo": "Nova Iorque MA: a praia de água doce que recebeu 12 mil num dia #catarinensenomapa #maranhao #novaiorque",
    "quando": "2027-01-01T15:04:46+0000",
-   "views": 234,
+   "views": 235,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1186865114318243/"
   },
@@ -1020,13 +1027,6 @@
    "views": 11,
    "segundos": 123,
    "link": "https://www.facebook.com/reel/1484036170554802/"
-  },
-  {
-   "titulo": "Rio do Oeste: onde dois rios se encontram #catarinensenomapa #santacatarina #riodooeste",
-   "quando": "2026-12-24T22:48:13+0000",
-   "views": 1,
-   "segundos": 117,
-   "link": "https://www.facebook.com/reel/2294335324797916/"
   }
  ],
  "pagina": {
@@ -1037,6 +1037,6 @@
  "instagram_conta": {
   "username": "catarinensenomapa",
   "followers_count": 13601,
-  "media_count": 286
+  "media_count": 287
  }
 }

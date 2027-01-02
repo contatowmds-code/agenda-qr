@@ -1,6 +1,16 @@
 {
- "conferido": "2027-01-02T09:02:38+00:00",
+ "conferido": "2027-01-02T12:03:18+00:00",
  "reels": [
+  {
+   "id": "18079370792769618",
+   "quando": "2027-01-02T10:18:34+0000",
+   "legenda": "Goiandira: a cidade que nasceu de uma estação de trem de 1913 #gauchonomapa #goias #goiandira",
+   "link": "https://www.instagram.com/reel/DhsJNR6xYmz/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18324699880303256",
    "quando": "2027-01-02T00:10:09+0000",
@@ -8,8 +18,7 @@
    "link": "https://www.instagram.com/reel/DhrDjQAh6eH/",
    "tipo": "REELS",
    "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "comentarios": 0
   },
   {
    "id": "18038271764677320",
@@ -172,7 +181,7 @@
    "legenda": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "link": "https://www.instagram.com/reel/DhbwzUeMdpx/",
    "tipo": "REELS",
-   "curtidas": 352,
+   "curtidas": 353,
    "comentarios": 33,
    "comentarios_top": [
     "Foi por muitos anos a Capital da Ervilha!",
@@ -437,7 +446,12 @@
    "link": "https://www.instagram.com/reel/DhW-Kk5hHzi/",
    "tipo": "REELS",
    "curtidas": 5,
-   "comentarios": 1
+   "comentarios": 1,
+   "comentarios_top": [
+    "Alegrete"
+   ],
+   "comentarios_lidos": 1,
+   "mapa_nos_comentarios": 0
   },
   {
    "id": "18070169792674703",
@@ -477,30 +491,17 @@
    ],
    "comentarios_lidos": 32,
    "mapa_nos_comentarios": 0
-  },
-  {
-   "id": "18442758628145320",
-   "quando": "2026-12-24T18:26:32+0000",
-   "legenda": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
-   "link": "https://www.instagram.com/reel/DhV1544qwBt/",
-   "tipo": "REELS",
-   "curtidas": 3334,
-   "comentarios": 129,
-   "comentarios_top": [
-    "Alegrete Baita Chão ❤️",
-    "Meu alegrete❤️",
-    "Terra boa,terra de Oswaldo aranha, Mario Quintana e desse que vos fala.",
-    "Bahhhh que IA mais chulo pra representar Alegrete kkkkk",
-    "Cidade horrível kkkk pqp não tem uma festa, não tem nada!",
-    "Só dê lá",
-    "Pra falar errado preferia não ter",
-    "Minha Linda Terra Natal....onde está uma chuva ☔️ há dias e uma baita enchente😢"
-   ],
-   "comentarios_lidos": 50,
-   "mapa_nos_comentarios": 3
   }
  ],
  "youtube": [
+  {
+   "titulo": "Goiandira: a cidade que nasceu de uma estação de trem de 1913 #Shorts",
+   "quando": "2027-01-02T10:15:39Z",
+   "views": 17,
+   "curtidas": 0,
+   "comentarios": 1,
+   "link": "https://youtu.be/2EtAnanicB0"
+  },
   {
    "titulo": "Campinas do Sul: 59% da lavoura é soja! #Shorts",
    "quando": "2027-01-02T00:07:41Z",
@@ -544,7 +545,7 @@
   {
    "titulo": "Caucaia: onde 884 kitesurfistas bateram o Guinness! #Shorts",
    "quando": "2027-01-01T03:49:29Z",
-   "views": 91,
+   "views": 94,
    "curtidas": 3,
    "comentarios": 2,
    "link": "https://youtu.be/Z38EvjmqieY"
@@ -593,7 +594,7 @@
    "titulo": "Garibaldi: a Capital do Espumante com 20 vinícolas #Shorts",
    "quando": "2026-12-31T13:29:56Z",
    "views": 24,
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/Gh1W8_d-HH0"
   },
@@ -632,7 +633,7 @@
   {
    "titulo": "Erechim: a Capital da Amizade do RS! #Shorts",
    "quando": "2026-12-26T23:55:14Z",
-   "views": 36,
+   "views": 37,
    "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/47X8v3KTttY"
@@ -812,21 +813,20 @@
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/5B1kslfhwlI"
-  },
-  {
-   "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #Shorts",
-   "quando": "2026-12-24T18:24:21Z",
-   "views": 109,
-   "curtidas": 4,
-   "comentarios": 0,
-   "link": "https://youtu.be/AUmGDzMz7es"
   }
  ],
  "facebook": [
   {
+   "titulo": "Goiandira: a cidade que nasceu de uma estação de trem de 1913 #gauchonomapa #goias #goiandira",
+   "quando": "2027-01-02T10:18:42+0000",
+   "views": 136,
+   "segundos": 112,
+   "link": "https://www.facebook.com/reel/1745817923922798/"
+  },
+  {
    "titulo": "Campinas do Sul: 59% da lavoura é soja! #gauchonomapa #rs #campinasdosul",
    "quando": "2027-01-02T00:09:59+0000",
-   "views": 237,
+   "views": 239,
    "segundos": 114,
    "link": "https://www.facebook.com/reel/1478040007733255/"
   },
@@ -840,7 +840,7 @@
   {
    "titulo": "Putinga: cascata de 70 metros e erva-mate #gauchonomapa #rs #putinga",
    "quando": "2027-01-01T18:45:01+0000",
-   "views": 266,
+   "views": 317,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1187051250890683/"
   },
@@ -931,7 +931,7 @@
   {
    "titulo": "Rosário do Sul: 1.772 m de ponte e terra do arroz #gauchonomapa #rs #rosariodosul",
    "quando": "2026-12-27T01:37:32+0000",
-   "views": 404,
+   "views": 405,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1696777565320404/"
   },
@@ -959,7 +959,7 @@
   {
    "titulo": "Arroio Grande: Ponte Mauá de 1930 e o arroz #gauchonomapa #riograndedosul #arroiogrande",
    "quando": "2026-12-26T16:21:10+0000",
-   "views": 884,
+   "views": 886,
    "segundos": 108,
    "link": "https://www.facebook.com/reel/1747925673628937/"
   },
@@ -1043,7 +1043,7 @@
   {
    "titulo": "Jaguarão: a porta do Uruguai e 1º Patrimônio do Mercosul #gauchonomapa #riograndedosul #jaguarao",
    "quando": "2026-12-25T17:03:25+0000",
-   "views": 6877,
+   "views": 6878,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1754239352974588/"
   },
@@ -1095,13 +1095,6 @@
    "views": 6,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1115677094850880/"
-  },
-  {
-   "titulo": "Alegrete: a Capital da Linguiça Campeira do RS #gauchonomapa #riograndedosul #alegrete",
-   "quando": "2026-12-24T18:26:39+0000",
-   "views": 100,
-   "segundos": 115,
-   "link": "https://www.facebook.com/reel/1005020005698964/"
   }
  ],
  "pagina": {
@@ -1111,7 +1104,7 @@
  },
  "instagram_conta": {
   "username": "gauchonomapa",
-  "followers_count": 3537,
-  "media_count": 274
+  "followers_count": 3539,
+  "media_count": 275
  }
 }
