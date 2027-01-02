@@ -1579,5 +1579,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4308003.mp4",
   "gh_asset": 988776085,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sc 4209201-v2 Lacerdópolis: a antiga Barra Fria virou c",
+  "arquivo": "videos/mapa-sc-4209201-v2.mp4",
+  "legenda": "Lacerdópolis: a antiga Barra Fria virou cidade em 1963 #catarinensenomapa #santacatarina #lacerdopolis",
+  "conta": "mapa-sc",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T18:30:00-03:00",
+  "drive_id": "1iF1s4LUE4OIy7YOk3b6JseztwO6OfHrH",
+  "tamanho": 173015714,
+  "ia": true,
+  "sha256": "bb18f82b69ed2e8f9d433f78205ce22608ed876425378133989f80da43115f39"
  }
 ]
