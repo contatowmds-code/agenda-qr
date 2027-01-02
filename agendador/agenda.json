@@ -1199,5 +1199,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4200408.mp4",
   "gh_asset": 987550523,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 2802502 General Maynard: o menor município de Sergip",
+  "arquivo": "videos/mapa-br-2802502.mp4",
+  "legenda": "General Maynard: o menor município de Sergipe #brasilnomapa #sergipe #generalmaynard",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T12:21:00-03:00",
+  "drive_id": "17ORG-X-ptB1LE9VVJeZiTnCilQfZHv2V",
+  "tamanho": 137075951,
+  "ia": true,
+  "sha256": "19ebbcbd84303a80e9d24c647a36dfc999a218da2c8b5836554debfb9989344f"
  }
 ]
