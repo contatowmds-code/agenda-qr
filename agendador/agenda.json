@@ -1239,5 +1239,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-1709005.mp4",
   "gh_asset": 987696629,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-pr 1303809 São Gabriel da Cachoeira: a cidade mais indí",
+  "arquivo": "videos/mapa-pr-1303809.mp4",
+  "legenda": "São Gabriel da Cachoeira: a cidade mais indígena do Brasil #paranaensenomapa #amazonas #saogabrieldacachoeira",
+  "conta": "mapa-pr",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T12:06:00-03:00",
+  "drive_id": "1SApuyqBlEe-NQCG4hhbk035cYFH14ZXI",
+  "tamanho": 158285548,
+  "ia": true,
+  "sha256": "911129738b6096c49caf1f7196ceb622f3c2eab426e9f14b38d5b362b74f2132"
  }
 ]
