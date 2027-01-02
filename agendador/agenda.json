@@ -1592,5 +1592,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-4111555.mp4",
   "gh_asset": 989130416,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mt 3301702 Duque de Caxias: a Reduc e o teatro de Nieme",
+  "arquivo": "videos/mapa-mt-3301702.mp4",
+  "legenda": "Duque de Caxias: a Reduc e o teatro de Niemeyer #matogrossonomapa #rj #duquedecaxias",
+  "conta": "mapa-mt",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T21:12:00-03:00",
+  "drive_id": "1xDvD74upJsNPcAc4JMnSmoNmHZqqm-iw",
+  "tamanho": 156027243,
+  "ia": true,
+  "sha256": "caa8a1be502e4da391b80b8365c9e0aa61b5412bf3f1a822e8ed4e64f0c2ba5f"
  }
 ]
