@@ -1219,5 +1219,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-br-2802502.mp4",
   "gh_asset": 987606547,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-norte 1709005 Goiatins já se chamou Piacá: praia de rio",
+  "arquivo": "videos/mapa-norte-1709005.mp4",
+  "legenda": "Goiatins já se chamou Piacá: praia de rio e soja no Jalapão #nortenomapa #tocantins #goiatins",
+  "conta": "mapa-norte",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T12:18:00-03:00",
+  "drive_id": "1at2VrPXlflHi5qXms7p0Xv9OTFkTxd1f",
+  "tamanho": 182575208,
+  "ia": true,
+  "sha256": "68d4c827a0cfc9b119148b885687462310aa84aaca525a14b3981daf65218711"
  }
 ]
