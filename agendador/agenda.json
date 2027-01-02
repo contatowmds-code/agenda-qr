@@ -1728,7 +1728,10 @@
   "drive_id": "1nF85Egpz63ECBKTHJ_NNaPCpo5i7LpF8",
   "tamanho": 167004530,
   "ia": true,
-  "sha256": "4e855810c4f19be1ce8772af2092fb5d3d886a7f8623635156c7989826a4a54a"
+  "sha256": "4e855810c4f19be1ce8772af2092fb5d3d886a7f8623635156c7989826a4a54a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4121703-v2.mp4",
+  "gh_asset": 990501082,
+  "drive_apagado": true
  },
  {
   "id": "mapa-rs 2105989 Lajeado Novo: a cidade nascida da BR-226 no ",
