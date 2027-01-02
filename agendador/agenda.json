@@ -1135,7 +1135,10 @@
   "drive_id": "10HBNzksFZjb9tHJ94GPKp7qLHe4N5Clr",
   "tamanho": 165398783,
   "ia": true,
-  "sha256": "1fb18eeba848b5de0bc59be07c3dfa2e87725f3a336e0e268453651d5f856d72"
+  "sha256": "1fb18eeba848b5de0bc59be07c3dfa2e87725f3a336e0e268453651d5f856d72",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-1707702.mp4",
+  "gh_asset": 987458652,
+  "drive_apagado": true
  },
  {
   "id": "mapa-mg 3122454 Divisópolis: a cidade mineira que nasceu na ",
