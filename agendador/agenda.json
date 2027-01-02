@@ -1133,7 +1133,10 @@
   "drive_id": "1UgUnCcwX7X9FLg2YJwJh2A8iqSLA1UfA",
   "tamanho": 153438651,
   "ia": true,
-  "sha256": "573c8182a759233a299811bc5c154729be193ce2547a84f0e08ae217204d656a"
+  "sha256": "573c8182a759233a299811bc5c154729be193ce2547a84f0e08ae217204d656a",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-sc-4210555-v2.mp4",
+  "gh_asset": 986777849,
+  "drive_apagado": true
  },
  {
   "id": "mapa-pr 4112900 Jundiaí do Sul: grutas na pedra e ex-polo ma",
