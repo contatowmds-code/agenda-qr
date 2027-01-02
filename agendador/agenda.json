@@ -1152,7 +1152,10 @@
   "drive_id": "1DubW2Djp3_dDnlcU7YBvAXdYqzLMemIh",
   "tamanho": 167390344,
   "ia": true,
-  "sha256": "dcc3a87fa80678cc8e1a04c4e6a15a8e8c8d1ef0b29776f1438ac09bbc164ff1"
+  "sha256": "dcc3a87fa80678cc8e1a04c4e6a15a8e8c8d1ef0b29776f1438ac09bbc164ff1",
+  "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mg-3122454.mp4",
+  "gh_asset": 987457615,
+  "drive_apagado": true
  },
  {
   "id": "mapa-br 3164803-v2 São Sebastião do Rio Preto: a 3ª menor ci",
