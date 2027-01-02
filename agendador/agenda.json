@@ -1319,5 +1319,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-mt-5105507.mp4",
   "gh_asset": 987910047,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3517802 Guaraçaí: a Terra do Abacaxi de SP",
+  "arquivo": "videos/mapa-sp-3517802.mp4",
+  "legenda": "Guaraçaí: a Terra do Abacaxi de SP #paulistanomapa #sp #guaracai",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T12:15:00-03:00",
+  "drive_id": "1ax-TlH_Kdrg65DU2QvUKkBqZs7FMMWou",
+  "tamanho": 164150340,
+  "ia": true,
+  "sha256": "7a6c85ce790f24bc26e930dabc700b0bc00dd8428337d29b785513da987709c9"
  }
 ]
