@@ -1539,5 +1539,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-norte-2105609.mp4",
   "gh_asset": 988534524,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-br 2806909 São Francisco SE: nasceu de um engenho de 18",
+  "arquivo": "videos/mapa-br-2806909.mp4",
+  "legenda": "São Francisco SE: nasceu de um engenho de 1860 #brasilnomapa #sergipe #saofrancisco",
+  "conta": "mapa-br",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T18:51:00-03:00",
+  "drive_id": "1cGUkFd1mPtA3kIX2x8RRJoenKEBTCX8H",
+  "tamanho": 148726783,
+  "ia": true,
+  "sha256": "9752d51bd9ec36279cea4fdf2863fd1a3107f5c995fcc5827f217d4587fc46e9"
  }
 ]
