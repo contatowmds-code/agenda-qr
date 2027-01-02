@@ -1092,5 +1092,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-pr-4103222.mp4",
   "gh_asset": 987044486,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-sp 3546405 Santa Cruz do Rio Pardo: estação de 1908 e F",
+  "arquivo": "videos/mapa-sp-3546405.mp4",
+  "legenda": "Santa Cruz do Rio Pardo: estação de 1908 e Festa de Peão #paulistanomapa #saopaulo #santacruzdoriopardo",
+  "conta": "mapa-sp",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T07:15:00-03:00",
+  "drive_id": "1JRNQGByXA_k-nVh2S9bS11VCpU_8fOsK",
+  "tamanho": 186663245,
+  "ia": true,
+  "sha256": "b11d9d174c252cde1dfecf4ed22ed40bb088a89865bf01e3ccbed9c09685b99e"
  }
 ]
