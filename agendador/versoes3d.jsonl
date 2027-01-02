@@ -167,4 +167,4 @@
 {"sigla":"BR","cod":"2210375","quando":"2027-01-02T12:58","v":{"praca":["planta","planta","planta"],"sitio":["planta"],"lavoura":["planta"],"centro":["planta"],"largo":["planta"],"real":["planta"],"c_enquete":["bifurcacao"],"c_mapa":["lousa"]}}
 {"sigla":"MT","cod":"5106232","quando":"2027-01-02T13:14","v":{"largo":["planta"],"real":["planta","planta","planta","planta"],"lavoura":["planta"],"sitio":["planta"],"rua":["planta"],"praca":["planta"],"centro":["planta"]}}
 {"sigla":"SC","cod":"4208450","quando":"2027-01-02T13:41","v":{"real":["planta","planta","planta","planta"],"estrada":["planta"],"orla":["planta"],"vale":["planta"],"centro":["planta"]}}
-{"sigla":"RS","cod":"4321477","quando":"2027-01-02T13:42","v":{"real":["planta","planta","planta","planta"],"lavoura":["planta"],"sitio":["planta","planta"],"vale":["planta"],"praca":["planta"]}}
+{"sigla":"RS","cod":"4321477","quando":"2027-01-02T13:45","v":{"real":["planta","planta","planta","planta"],"lavoura":["planta"],"vale":["planta"],"centro":["planta"]}}
