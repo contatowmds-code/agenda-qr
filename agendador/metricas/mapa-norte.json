@@ -1,15 +1,24 @@
 {
- "conferido": "2027-01-02T01:02:11+00:00",
+ "conferido": "2027-01-02T03:32:11+00:00",
  "reels": [
+  {
+   "id": "18179153530421971",
+   "quando": "2027-01-02T01:36:28+0000",
+   "legenda": "Porto Walter: 27% do Parque Serra do Divisor #nortenomapa #acre #portowalter",
+   "link": "https://www.instagram.com/reel/DhrNbKhpO2G/",
+   "tipo": "REELS",
+   "curtidas": 0,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "17907888594608910",
    "quando": "2027-01-02T00:42:06+0000",
    "legenda": "Calçoene: o Stonehenge da Amazônia, 127 blocos! #nortenomapa #amapa #calcoene",
    "link": "https://www.instagram.com/reel/DhrHPUEP7Gp/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 1,
+   "comentarios": 0
   },
   {
    "id": "17928611004224411",
@@ -376,22 +385,21 @@
    "tipo": "REELS",
    "curtidas": 4,
    "comentarios": 0
-  },
-  {
-   "id": "17970926471981820",
-   "quando": "2026-12-24T17:29:14+0000",
-   "legenda": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
-   "link": "https://www.instagram.com/reel/DhVvTkpB54L/",
-   "tipo": "REELS",
-   "curtidas": 4,
-   "comentarios": 0
   }
  ],
  "youtube": [
   {
+   "titulo": "Porto Walter: 27% do Parque Serra do Divisor #Shorts",
+   "quando": "2027-01-02T01:34:54Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/xO07KmN9XpM"
+  },
+  {
    "titulo": "Calçoene: o Stonehenge da Amazônia, 127 blocos! #Shorts",
    "quando": "2027-01-02T00:44:32Z",
-   "views": 0,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/47tnIuUGGCQ"
@@ -399,23 +407,23 @@
   {
    "titulo": "Canapi, AL: a cidade que nasceu de uma ponte em 1948 #Shorts",
    "quando": "2027-01-01T22:02:09Z",
-   "views": 68,
-   "curtidas": 3,
+   "views": 101,
+   "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/JKNUoZFbdxs"
   },
   {
    "titulo": "Manoel Urbano: o Festival de Praia que nasce no Rio Purus #Shorts",
    "quando": "2027-01-01T19:04:47Z",
-   "views": 52,
-   "curtidas": 1,
+   "views": 82,
+   "curtidas": 2,
    "comentarios": 1,
    "link": "https://youtu.be/jBF1ca0gR4E"
   },
   {
    "titulo": "Frei Paulo: 134 países num museu do sertão! #Shorts",
    "quando": "2027-01-01T15:20:25Z",
-   "views": 128,
+   "views": 156,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/SNYYztPuKLk"
@@ -423,7 +431,7 @@
   {
    "titulo": "Água Fria: vila desde 1727 na Estrada Real dos Ávilas #Shorts",
    "quando": "2027-01-01T10:35:09Z",
-   "views": 974,
+   "views": 977,
    "curtidas": 23,
    "comentarios": 5,
    "link": "https://youtu.be/LCi8ZWDG8Mw"
@@ -431,7 +439,7 @@
   {
    "titulo": "Maruim: terra do Casamento da Viúva #Shorts",
    "quando": "2027-01-01T02:09:04Z",
-   "views": 51,
+   "views": 55,
    "curtidas": 0,
    "comentarios": 1,
    "link": "https://youtu.be/kwYt4da20wQ"
@@ -439,7 +447,7 @@
   {
    "titulo": "Marechal Thaumaturgo: onde o Juruá encontra o Amônia #Shorts",
    "quando": "2027-01-01T00:11:56Z",
-   "views": 223,
+   "views": 233,
    "curtidas": 9,
    "comentarios": 0,
    "link": "https://youtu.be/8qXPlRd1xHQ"
@@ -447,7 +455,7 @@
   {
    "titulo": "Rolim de Moura: a força do café robusta em Rondônia! #Shorts",
    "quando": "2026-12-31T22:41:38Z",
-   "views": 256,
+   "views": 282,
    "curtidas": 4,
    "comentarios": 3,
    "link": "https://youtu.be/3s5TJUeGipY"
@@ -455,7 +463,7 @@
   {
    "titulo": "Humaitá: onde o rio Madeira vira praia na vazante #Shorts",
    "quando": "2026-12-31T20:03:33Z",
-   "views": 79,
+   "views": 89,
    "curtidas": 1,
    "comentarios": 1,
    "link": "https://youtu.be/xil9uD-VMTY"
@@ -463,7 +471,7 @@
   {
    "titulo": "Abaetetuba: Terra da Cachaça e do Miriti #Shorts",
    "quando": "2026-12-31T19:09:17Z",
-   "views": 762,
+   "views": 796,
    "curtidas": 20,
    "comentarios": 2,
    "link": "https://youtu.be/e1KTEk_GFfk"
@@ -471,7 +479,7 @@
   {
    "titulo": "Cacoal: capital do café robusta amazônico em Rondônia #Shorts",
    "quando": "2026-12-31T18:10:31Z",
-   "views": 451,
+   "views": 476,
    "curtidas": 19,
    "comentarios": 2,
    "link": "https://youtu.be/VK4s22YNafM"
@@ -479,7 +487,7 @@
   {
    "titulo": "Araguatins: a Praia da Ponta surge no meio do rio Araguaia #Shorts",
    "quando": "2026-12-31T14:10:36Z",
-   "views": 167,
+   "views": 177,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/QWQk2Kx9r-s"
@@ -487,7 +495,7 @@
   {
    "titulo": "Castanhal: a cidade da locomotiva 28 e do Junino #Shorts",
    "quando": "2026-12-27T08:23:08Z",
-   "views": 915,
+   "views": 917,
    "curtidas": 25,
    "comentarios": 7,
    "link": "https://youtu.be/5X3N2rw2BqI"
@@ -495,7 +503,7 @@
   {
    "titulo": "Maués: Capital Nacional do Guaraná #Shorts",
    "quando": "2026-12-27T06:15:43Z",
-   "views": 206,
+   "views": 207,
    "curtidas": 5,
    "comentarios": 1,
    "link": "https://youtu.be/z76rsuIlCQE"
@@ -503,7 +511,7 @@
   {
    "titulo": "Colinas do Tocantins: nasceu da BR-153 e vive de abacaxi #Shorts",
    "quando": "2026-12-27T04:15:58Z",
-   "views": 202,
+   "views": 203,
    "curtidas": 5,
    "comentarios": 0,
    "link": "https://youtu.be/DUGtp0khX4E"
@@ -511,7 +519,7 @@
   {
    "titulo": "Tabatinga: onde o Brasil encontra Colômbia e Peru #Shorts",
    "quando": "2026-12-27T02:55:54Z",
-   "views": 329,
+   "views": 330,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/Uj5VhVr6xNw"
@@ -519,7 +527,7 @@
   {
    "titulo": "Teixeirópolis: a cidade do chocolate das agricultoras #Shorts",
    "quando": "2026-12-26T22:48:05Z",
-   "views": 49,
+   "views": 50,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/fjN5yQZ4jJA"
@@ -527,7 +535,7 @@
   {
    "titulo": "Abel Figueiredo: terra da soja e da Festa do Chapéu #Shorts",
    "quando": "2026-12-26T22:11:00Z",
-   "views": 353,
+   "views": 354,
    "curtidas": 5,
    "comentarios": 3,
    "link": "https://youtu.be/QH_D3oA2g2M"
@@ -535,7 +543,7 @@
   {
    "titulo": "São Félix do Tocantins: o capim dourado do Jalapão #Shorts",
    "quando": "2026-12-26T21:16:02Z",
-   "views": 593,
+   "views": 594,
    "curtidas": 14,
    "comentarios": 4,
    "link": "https://youtu.be/DiSm7dZTaQE"
@@ -543,7 +551,7 @@
   {
    "titulo": "Caracaraí: a Cidade Porto e a ponte de 700 metros #Shorts",
    "quando": "2026-12-26T20:02:43Z",
-   "views": 255,
+   "views": 256,
    "curtidas": 6,
    "comentarios": 0,
    "link": "https://youtu.be/nMWIqx-8Y-g"
@@ -551,7 +559,7 @@
   {
    "titulo": "Bujari: a cidade que nasceu na beira da BR-364 #Shorts",
    "quando": "2026-12-26T14:45:41Z",
-   "views": 62,
+   "views": 63,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/QGM73fWh_aU"
@@ -559,7 +567,7 @@
   {
    "titulo": "Tartarugalzinho: a terra do ouro, das quedas e das tartarugas #Shorts",
    "quando": "2026-12-26T13:25:21Z",
-   "views": 331,
+   "views": 333,
    "curtidas": 10,
    "comentarios": 0,
    "link": "https://youtu.be/9Bp1jgX2sMY"
@@ -567,7 +575,7 @@
   {
    "titulo": "Porto Acre: a cachoeira que nasceu em 2023 #Shorts",
    "quando": "2026-12-26T10:19:41Z",
-   "views": 412,
+   "views": 415,
    "curtidas": 8,
    "comentarios": 1,
    "link": "https://youtu.be/9-yTGm9s0ps"
@@ -575,7 +583,7 @@
   {
    "titulo": "Marabá: onde o Tocantins encontra o Itacaiúnas #Shorts",
    "quando": "2026-12-26T08:33:15Z",
-   "views": 572,
+   "views": 573,
    "curtidas": 15,
    "comentarios": 1,
    "link": "https://youtu.be/zYzr3whiIHI"
@@ -583,7 +591,7 @@
   {
    "titulo": "Vilhena: onde a soja manda em 46% das lavouras! #Shorts",
    "quando": "2026-12-26T06:13:57Z",
-   "views": 176,
+   "views": 177,
    "curtidas": 8,
    "comentarios": 0,
    "link": "https://youtu.be/pbsBAzsmj6k"
@@ -591,7 +599,7 @@
   {
    "titulo": "Coari: onde jorra o petróleo e o gás de Urucu #Shorts",
    "quando": "2026-12-26T04:40:07Z",
-   "views": 122,
+   "views": 123,
    "curtidas": 3,
    "comentarios": 1,
    "link": "https://youtu.be/b5_0yb5VcpU"
@@ -599,7 +607,7 @@
   {
    "titulo": "Acrelândia, a Terra do Café do Acre: 48% da lavoura é café #Shorts",
    "quando": "2026-12-26T00:24:50Z",
-   "views": 207,
+   "views": 208,
    "curtidas": 4,
    "comentarios": 0,
    "link": "https://youtu.be/mJnGyIe7_ag"
@@ -607,7 +615,7 @@
   {
    "titulo": "Parecis: 53% do valor da terra vem da soja! #Shorts",
    "quando": "2026-12-25T22:17:45Z",
-   "views": 131,
+   "views": 132,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/xRfBlO2IBG0"
@@ -615,7 +623,7 @@
   {
    "titulo": "Pacaraima: a porta do Brasil pra Venezuela, a 220 km de Boa Vista #Shorts",
    "quando": "2026-12-25T20:18:07Z",
-   "views": 285,
+   "views": 286,
    "curtidas": 2,
    "comentarios": 0,
    "link": "https://youtu.be/2ZAWZEkp9wQ"
@@ -623,7 +631,7 @@
   {
    "titulo": "Acrelândia: a Terra do Café, 60% do café do Acre #Shorts",
    "quando": "2026-12-25T18:24:39Z",
-   "views": 200,
+   "views": 201,
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/kRCw-mg8Xtw"
@@ -631,7 +639,7 @@
   {
    "titulo": "Santarém Novo: a terra do carimbó e do Festival do Caranguejo #Shorts",
    "quando": "2026-12-25T17:13:04Z",
-   "views": 841,
+   "views": 844,
    "curtidas": 24,
    "comentarios": 3,
    "link": "https://youtu.be/DClPzf9T1Mg"
@@ -639,7 +647,7 @@
   {
    "titulo": "Pedra Branca do Amapari: a cidade do manganês e do ouro #Shorts",
    "quando": "2026-12-25T10:56:18Z",
-   "views": 428,
+   "views": 429,
    "curtidas": 10,
    "comentarios": 1,
    "link": "https://youtu.be/mLkJ2ryZuEA"
@@ -647,7 +655,7 @@
   {
    "titulo": "Parintins, a Ilha da Magia: o festival que para o Amazonas #Shorts",
    "quando": "2026-12-25T09:10:58Z",
-   "views": 621,
+   "views": 623,
    "curtidas": 16,
    "comentarios": 2,
    "link": "https://youtu.be/OfvYkYPEInA"
@@ -655,7 +663,7 @@
   {
    "titulo": "Ariquemes: do cacau de 1794 à Expoari #Shorts",
    "quando": "2026-12-25T07:23:28Z",
-   "views": 957,
+   "views": 958,
    "curtidas": 34,
    "comentarios": 0,
    "link": "https://youtu.be/uE2ZFEXgLi8"
@@ -687,7 +695,7 @@
   {
    "titulo": "Manacapuru, a Princesinha do Solimões e sua ciranda #Shorts",
    "quando": "2026-12-24T21:32:32Z",
-   "views": 93,
+   "views": 94,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/8CZqUtwx0C4"
@@ -699,21 +707,20 @@
    "curtidas": 7,
    "comentarios": 0,
    "link": "https://youtu.be/9OLBWe2Kmfc"
-  },
-  {
-   "titulo": "Plácido de Castro, AC: a praia no meio do Acre #Shorts",
-   "quando": "2026-12-24T17:27:34Z",
-   "views": 551,
-   "curtidas": 20,
-   "comentarios": 2,
-   "link": "https://youtu.be/3ZKvh-v_Y5M"
   }
  ],
  "facebook": [
   {
+   "titulo": "Porto Walter: 27% do Parque Serra do Divisor #nortenomapa #acre #portowalter",
+   "quando": "2027-01-02T01:36:34+0000",
+   "views": 15,
+   "segundos": 108,
+   "link": "https://www.facebook.com/reel/1181862104640998/"
+  },
+  {
    "titulo": "Calçoene: o Stonehenge da Amazônia, 127 blocos! #nortenomapa #amapa #calcoene",
    "quando": "2027-01-02T00:42:13+0000",
-   "views": 93,
+   "views": 243,
    "segundos": 109,
    "link": "https://www.facebook.com/reel/1954483772759836/"
   },
@@ -755,7 +762,7 @@
   {
    "titulo": "Marechal Thaumaturgo: onde o Juruá encontra o Amônia #nortenomapa #acre #marechalthaumaturgo",
    "quando": "2027-01-01T00:14:35+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 107,
    "link": "https://www.facebook.com/reel/29981251658172202/"
   },
@@ -895,7 +902,7 @@
   {
    "titulo": "Acrelândia, a Terra do Café do Acre: 48% da lavoura é café #nortenomapa #acre #acrelandia",
    "quando": "2026-12-26T00:26:57+0000",
-   "views": 5,
+   "views": 6,
    "segundos": 98,
    "link": "https://www.facebook.com/reel/1166621865992627/"
   },
@@ -982,13 +989,6 @@
    "views": 0,
    "segundos": 104,
    "link": "https://www.facebook.com/reel/1526325012721228/"
-  },
-  {
-   "titulo": "Plácido de Castro, AC: a praia no meio do Acre #nortenomapa #acre #placidodecastro",
-   "quando": "2026-12-24T17:29:20+0000",
-   "views": 221,
-   "segundos": 114,
-   "link": "https://www.facebook.com/reel/1962331535174933/"
   }
  ],
  "pagina": {
@@ -999,6 +999,6 @@
  "instagram_conta": {
   "username": "nortenomapa",
   "followers_count": 107,
-  "media_count": 196
+  "media_count": 197
  }
 }

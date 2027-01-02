@@ -1,15 +1,24 @@
 {
- "conferido": "2027-01-02T01:02:11+00:00",
+ "conferido": "2027-01-02T03:32:11+00:00",
  "reels": [
+  {
+   "id": "18001056468052344",
+   "quando": "2027-01-02T01:39:54+0000",
+   "legenda": "São Miguel da Baixa Grande: feira do Vale do Sambito na 4ª menor cidade do PI #brasilnomapa #piaui #saomigueldabaixagran",
+   "link": "https://www.instagram.com/reel/DhrN2UkBYmK/",
+   "tipo": "REELS",
+   "curtidas": 6,
+   "comentarios": 0,
+   "insights_erro": "(#10) Application does not have permission for this action"
+  },
   {
    "id": "18110528939014011",
    "quando": "2027-01-02T00:38:19+0000",
    "legenda": "São Francisco do Maranhão: praia de rio e 98% de soja #brasilnomapa #maranhao #saofranciscodomaranhao",
    "link": "https://www.instagram.com/reel/DhrGzkVNkrG/",
    "tipo": "REELS",
-   "curtidas": 0,
-   "comentarios": 0,
-   "insights_erro": "(#10) Application does not have permission for this action"
+   "curtidas": 3,
+   "comentarios": 0
   },
   {
    "id": "18671475379015612",
@@ -380,18 +389,17 @@
    "tipo": "REELS",
    "curtidas": 0,
    "comentarios": 0
-  },
-  {
-   "id": "18140828377743495",
-   "quando": "2026-12-23T20:08:14+0000",
-   "legenda": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
-   "link": "https://www.instagram.com/reel/DhTcvwcy4vE/",
-   "tipo": "REELS",
-   "curtidas": 5,
-   "comentarios": 0
   }
  ],
  "youtube": [
+  {
+   "titulo": "São Miguel da Baixa Grande: feira do Vale do Sambito na 4ª menor cidade do PI #Shorts",
+   "quando": "2027-01-02T01:38:21Z",
+   "views": 0,
+   "curtidas": 0,
+   "comentarios": 0,
+   "link": "https://youtu.be/Hbl8W2f83dI"
+  },
   {
    "titulo": "São Francisco do Maranhão: praia de rio e 98% de soja #Shorts",
    "quando": "2027-01-02T00:36:17Z",
@@ -411,7 +419,7 @@
   {
    "titulo": "São Domingos GO: cavernas com boca de 96 metros #Shorts",
    "quando": "2027-01-01T18:59:21Z",
-   "views": 1,
+   "views": 3,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/zKpdxRuc844"
@@ -539,7 +547,7 @@
   {
    "titulo": "São Gonçalo: a Cidade do Trabalho com casarão de 38 cômodos #Shorts",
    "quando": "2026-12-26T16:29:34Z",
-   "views": 31,
+   "views": 32,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/I2l3fU-tB3o"
@@ -563,7 +571,7 @@
   {
    "titulo": "Campina Grande: 33 dias de forró no Parque do Povo #Shorts",
    "quando": "2026-12-26T10:28:46Z",
-   "views": 28,
+   "views": 29,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/4hdD1CNReMM"
@@ -579,7 +587,7 @@
   {
    "titulo": "Cuiabá: o centro da América do Sul fica aqui! #Shorts",
    "quando": "2026-12-26T04:48:06Z",
-   "views": 12,
+   "views": 13,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/VysqRmFwbjQ"
@@ -611,7 +619,7 @@
   {
    "titulo": "Anhanguera: a menor cidade de Goiás faz a maior caipirinha do mundo #Shorts",
    "quando": "2026-12-25T20:38:31Z",
-   "views": 13,
+   "views": 14,
    "curtidas": 1,
    "comentarios": 0,
    "link": "https://youtu.be/dLHnm_rKU6Y"
@@ -691,7 +699,7 @@
   {
    "titulo": "Catanduvas SC: a capital catarinense do chimarrão #Shorts",
    "quando": "2026-12-24T20:53:24Z",
-   "views": 22,
+   "views": 23,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/3L-izSK29j4"
@@ -699,21 +707,20 @@
   {
    "titulo": "Rorainópolis RR: a cidade no Equador e terra do dendê #Shorts",
    "quando": "2026-12-24T16:07:44Z",
-   "views": 14,
+   "views": 16,
    "curtidas": 0,
    "comentarios": 0,
    "link": "https://youtu.be/jQv8-0mPe6A"
-  },
-  {
-   "titulo": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #Shorts",
-   "quando": "2026-12-23T20:06:51Z",
-   "views": 0,
-   "curtidas": 0,
-   "comentarios": 0,
-   "link": "https://youtu.be/jLv4TLPGF6A"
   }
  ],
  "facebook": [
+  {
+   "titulo": "São Miguel da Baixa Grande: feira do Vale do Sambito na 4ª menor cidade do PI #brasilnomapa #piaui #saomigueldabaixagran",
+   "quando": "2027-01-02T02:01:28+0000",
+   "views": 0,
+   "segundos": 115,
+   "link": "https://www.facebook.com/reel/1174942392005962/"
+  },
   {
    "titulo": "São Francisco do Maranhão: praia de rio e 98% de soja #brasilnomapa #maranhao #saofranciscodomaranhao",
    "quando": "2027-01-02T00:47:14+0000",
@@ -724,35 +731,35 @@
   {
    "titulo": "Espírito Santo RN: 9 em 10 reais da lavoura vêm da cana #brasilnomapa #brasil #riograndedonorte",
    "quando": "2027-01-01T22:18:31+0000",
-   "views": 177,
+   "views": 198,
    "segundos": 119,
    "link": "https://www.facebook.com/reel/2414941219276582/"
   },
   {
    "titulo": "São Domingos GO: cavernas com boca de 96 metros #brasilnomapa #goias #saodomingos",
    "quando": "2027-01-01T19:17:37+0000",
-   "views": 212,
+   "views": 213,
    "segundos": 113,
    "link": "https://www.facebook.com/reel/1693554959172305/"
   },
   {
    "titulo": "São Vicente do Seridó: a terra da buchada de bode e do queijo coalho #brasilnomapa #paraiba #saovicentedoserido",
    "quando": "2027-01-01T15:52:49+0000",
-   "views": 127,
+   "views": 132,
    "segundos": 129,
    "link": "https://www.facebook.com/reel/3092563967772658/"
   },
   {
    "titulo": "São João da Baliza: banana e bolo de 42 metros #brasilnomapa #roraima #saojoaodabaliza",
    "quando": "2027-01-01T10:52:11+0000",
-   "views": 199,
+   "views": 201,
    "segundos": 112,
    "link": "https://www.facebook.com/reel/1037657736083088/"
   },
   {
    "titulo": "Piçarra: a cidade que se chama cascalho #brasilnomapa #para #picarra",
    "quando": "2027-01-01T02:54:29+0000",
-   "views": 1,
+   "views": 2,
    "segundos": 115,
    "link": "https://www.facebook.com/reel/2366381757255721/"
   },
@@ -986,13 +993,6 @@
    "views": 200,
    "segundos": 106,
    "link": "https://www.facebook.com/reel/4034923673470050/"
-  },
-  {
-   "titulo": "Rio de Janeiro: deixou de ser capital e é a 2ª maior do Brasil #brasilnomapa #riodejaneiro #rj",
-   "quando": "2026-12-23T20:24:36+0000",
-   "views": 202,
-   "segundos": 110,
-   "link": "https://www.facebook.com/reel/1200697389514974/"
   }
  ],
  "pagina": {
@@ -1002,7 +1002,7 @@
  },
  "instagram_conta": {
   "username": "brasilnomapaofc",
-  "followers_count": 110,
-  "media_count": 178
+  "followers_count": 111,
+  "media_count": 179
  }
 }
