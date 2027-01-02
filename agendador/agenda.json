@@ -1119,5 +1119,22 @@
   "gh_url": "https://github.com/contatowmds-code/agenda-qr/releases/download/cofre-videos/mapa-rs-4317004.mp4",
   "gh_asset": 987441321,
   "drive_apagado": true
+ },
+ {
+  "id": "mapa-mg 1707702 Filadélfia: a Fila Beach tem 30 dias de show",
+  "arquivo": "videos/mapa-mg-1707702.mp4",
+  "legenda": "Filadélfia: a Fila Beach tem 30 dias de shows na areia do Rio Tocantins #mineironomapa #tocantins #filadelfia",
+  "conta": "mapa-mg",
+  "plataformas": [
+   "instagram",
+   "facebook",
+   "youtube",
+   "tiktok"
+  ],
+  "quando": "2027-01-03T07:09:00-03:00",
+  "drive_id": "10HBNzksFZjb9tHJ94GPKp7qLHe4N5Clr",
+  "tamanho": 165398783,
+  "ia": true,
+  "sha256": "1fb18eeba848b5de0bc59be07c3dfa2e87725f3a336e0e268453651d5f856d72"
  }
 ]
